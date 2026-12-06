@@ -108,6 +108,15 @@ A fault found in reading saw one section at a time: an undefined term may be def
 conflicting definition may apply to a narrower scope than it seems. The screening notes on the logic faults mark the
 cases the official text itself makes doubtful; they are not a second proof.
 
+## More
+
+- [Blog post](https://lexifina.com/blog/logical-errors-in-us-law): the logic faults found while writing US federal law in Lean, and what it would take to fix them
+- [Visualisations](visualisations/): charts of the faults found
+
+## Video
+
+https://github.com/user-attachments/assets/6b338320-1ef3-49ce-aec3-30d4b37fc87b
+
 ## Licence
 
 CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are works of the United States
