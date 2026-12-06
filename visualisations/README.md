@@ -6,11 +6,11 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in US federal
 
 > Old taxonomy: the repository's own families, kinds and bases, unchanged. Section 4 gives the results under the new taxonomy.
 
-### By body of law (old taxonomy)
+### Faults by body of law and family (old taxonomy)
 
-The CFR holds 41,601 faults (64%), the US Code 17,279 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
+Of the 64,650 faults, the CFR holds 41,627, the US Code 17,299 and the Constitution 2. Reference faults lead (32,181), then text (22,251), currency (7,681) and structure (2,120); 417 are logic faults, 302 of them in the CFR and 91 in the US Code.
 
-![By body of law (old taxonomy)](01-corpus.png)
+![Faults by body of law and family (old taxonomy)](01-corpus.png)
 
 ### US Code by title (old taxonomy)
 
