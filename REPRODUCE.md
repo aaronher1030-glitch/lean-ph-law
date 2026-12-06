@@ -57,6 +57,8 @@ Then:
 | Rules | `python3 tools/gen_rules.py build .` | `UsLaw/Rules` |
 | Faults | `python3 tools/gen_faults.py build .` | `UsLaw/Faults`, `data/faults.jsonl` |
 | Report | `python3 tools/report.py build .` | `REPORT.md`, `data/summary.json` |
+| Logic screen | `python3 tools/screen_logic.py build data/faults.jsonl data/logic_screen.jsonl` | `data/logic_screen.jsonl` |
+| Results | `python3 tools/export_results.py` (needs `pyarrow` and `openpyxl`) | `results/`, the README's results section |
 
 The structure, reference and fault layers follow from the official text by these programs alone, except where a fault's
 evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`, `build/ext/triage.jsonl`), the
