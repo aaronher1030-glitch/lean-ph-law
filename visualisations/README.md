@@ -4,152 +4,210 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in US federal
 
 ## 1. Where the faults are
 
-### By body of law
+> Old taxonomy: the repository's own families, kinds and bases, unchanged. Section 4 gives the results under the new taxonomy.
 
-The CFR holds 64% of faults; the US Code has the higher rate.
+### By body of law (old taxonomy)
 
-![By body of law](01-corpus.png)
+The CFR holds 41,603 faults (64%), the US Code 17,289; by rate the US Code leads, at 22.8 per 1,000 against 19.8.
 
-### US Code by title
+![By body of law (old taxonomy)](01-corpus.png)
 
-45 Railroads (66.7), 30 Mineral Lands and Mining (46.9) and 43 Public Lands (43.7) have the highest rates per 1,000; 36 Patriotic and National Observances, Ceremonies, and Organizations the lowest (4.2).
+### US Code by title (old taxonomy)
 
-![US Code by title](02-usc.png)
+Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Commerce and Trade (1,341) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
 
-### CFR by title, with the main agencies
+![US Code by title (old taxonomy)](02-usc.png)
 
-26 CFR leads both ways: 7,770 faults, 54.0 per 1,000; 6,612 of them cite tax-code or regulation sections that no longer exist or are repealed. 37 CFR Patents, Trademarks, and Copyrights is lowest at 6.7.
+### CFR by title, with the main agencies (old taxonomy)
 
-![CFR by title, with the main agencies](03-cfr.png)
+26 CFR has the most faults (7,770), then 40 CFR (6,065) and 7 CFR (2,413); by rate 26 CFR also leads at 54.0 per 1,000. 6,612 of its faults cite tax-code or regulation sections that no longer exist or are repealed.
 
-### Logic faults by title and kind
+![CFR by title, with the main agencies (old taxonomy)](03-cfr.png)
+
+### Logic faults by title and kind (old taxonomy)
 
 40 CFR holds 86 of the 394 logic faults, 59 of them figures that disagree; conflicting definitions cluster in 10 CFR, 42 CFR and 42 U.S.C.
 
-![Logic faults by title and kind](04-logic.png)
+![Logic faults by title and kind (old taxonomy)](04-logic.png)
 
-### Sections and CFR parts with the most faults
+### Sections and CFR parts with the most faults (old taxonomy)
 
 26 CFR part 1 alone holds 6,296 faults, 15% of all CFR faults; 5,476 of them cite sections that are gone or repealed.
 
-![Sections and CFR parts with the most faults](05-tops.png)
+![Sections and CFR parts with the most faults (old taxonomy)](05-tops.png)
 
 ## 2. What kind of fault
 
-### Family × kind, by how the fault is known
+> Old taxonomy: the repository's own families, kinds and bases, unchanged. Section 4 gives the results under the new taxonomy.
+
+### Family × kind, by how the fault is known (old taxonomy)
 
 Only reference and structure faults are proved. typo is the largest kind (20,664) and is split between OLRC notes and reading; every logic and currency fault rests on reading.
 
-![Family × kind, by how the fault is known](06-matrix.png)
+![Family × kind, by how the fault is known (old taxonomy)](06-matrix.png)
 
-### Where proofs are possible
+### Where proofs are possible (old taxonomy)
 
 41% of faults are proved: most reference and structure faults, and no text, logic or currency fault. Beyond the codes, proofs cover only the references.
 
-![Where proofs are possible](07-proof.png)
+![Where proofs are possible (old taxonomy)](07-proof.png)
 
 ## 3. Is the taxonomy clean?
 
-### Faults by family and body of law
+> Old taxonomy: the repository's own families, kinds and bases, unchanged. Section 4 gives the results under the new taxonomy.
 
-Reference faults set the rate everywhere: 11.7 per 1,000 in the CFR and 14.2 in guidance. Text faults are densest in the US Code (11.2) and logic faults are rare in every body (at most 0.1).
+### Faults by family and body of law (old taxonomy)
 
-![Faults by family and body of law](08-fambody.png)
+The CFR holds 24,435 reference and 12,258 text faults, more than any other body; by rate, text faults are densest in the US Code (11.2 per 1,000).
 
-### Hand check: is the fault real?
+![Faults by family and body of law (old taxonomy)](08-fambody.png)
 
-127 of 150 are real. conflictingDefinition (3 of 10) and refToInactive (2 of 5) hold least often; most proved and check-based kinds hold in every sample.
+> A full secondary review of every logic fault under the new taxonomy is under way: 490 faults across US, Brazilian and Romanian law. Its results will replace the sample figures here when they land.
 
-![Hand check: is the fault real?](09-handreal.png)
+### Secondary review: is the fault real? (old taxonomy)
 
-### Hand check: does the kind fit?
+127 of 150 held on secondary review. conflictingDefinition (3 of 10) and refToInactive (2 of 5) hold least often; most proved and check-based kinds hold in every sample.
+
+![Secondary review: is the fault real? (old taxonomy)](09-review.png)
+
+### Secondary review: does the kind fit? (old taxonomy)
 
 The kind fits 90 of 137. It fits none of the OLRC-based typo and missingWord or the check-based wrongReference sampled (0 of 11), and few circular (2 of 8) or wrongLevelWord (1 of 4).
 
-![Hand check: does the kind fit?](10-handfit.png)
+![Secondary review: does the kind fit? (old taxonomy)](10-reviewfit.png)
 
-### The same defect counted twice
+### The same defect counted twice (old taxonomy)
 
 647 of the 5,649 reading wrongReference faults repeat a proved danglingRef on the same words, and 677 of 797 text faults on provisions typed unbalancedParens are about those parentheses.
 
-![The same defect counted twice](11-dups.png)
+![The same defect counted twice (old taxonomy)](11-dups.png)
 
-### What the typo faults are
+### What the typo faults are (old taxonomy)
 
 Only 38% of reading typos and 35% of OLRC-note typos are wrong or misspelt words; the rest are missing or extra words, punctuation, grammar and references.
 
-![What the typo faults are](12-typo.png)
+![What the typo faults are (old taxonomy)](12-typo.png)
 
-### What the OLRC notes behind each kind say
+### What the OLRC notes behind each kind say (old taxonomy)
 
 Only 35% of the OLRC notes typed typo are word substitutions, and 65% of missingWord notes are extra words.
 
-![What the OLRC notes behind each kind say](13-compiler.png)
+![What the OLRC notes behind each kind say (old taxonomy)](13-compiler.png)
 
-### What the wrongReference faults are
+### What the wrongReference faults are (old taxonomy)
 
 4,958 of 7,242 are mis-aimed references; 1,459 cite a CFR part or subdivision that is gone, which the repo's own definitions make danglingRef or refToInactive.
 
-![What the wrongReference faults are](14-wrongref.png)
+![What the wrongReference faults are (old taxonomy)](14-wrongref.png)
 
-### circular against self-citation
+### circular against self-citation (old taxonomy)
 
 33 of 41 circular faults are a provision citing itself, and 182 more self-citations sit in wrongReference.
 
-![circular against self-citation](15-circ.png)
+![circular against self-citation (old taxonomy)](15-circ.png)
 
-### conflictingDefinition: nested or equal scope
+### conflictingDefinition: nested or equal scope (old taxonomy)
 
 Only 22 of the 90 pairs share a scope. In 68 one definition's scope lies inside the other's, where the narrower governs; 49 of those are still counted.
 
-![conflictingDefinition: nested or equal scope](16-defs.png)
+![conflictingDefinition: nested or equal scope (old taxonomy)](16-defs.png)
 
-### Why reference candidates fail
+### Why reference candidates fail (old taxonomy)
 
 The same causes run through every reference kind: a repealed or removed target explains 7,965 dangling and 6,619 inactive candidates, a renumbered one 5,913 and 2,494. The kind records the symptom; the cause is dropped.
 
-![Why reference candidates fail](17-cause.png)
+![Why reference candidates fail (old taxonomy)](17-cause.png)
 
-### One gone target, many faults
+### One gone target, many faults (old taxonomy)
 
 74% of authorityMissing and 57% of refToInactive faults cite a target cited five times or more: 13,260 danglingRef faults point at 8,182 targets.
 
-![One gone target, many faults](18-conc.png)
+![One gone target, many faults (old taxonomy)](18-conc.png)
 
-### How the second reading judged each first-reading type
+### How the second reading judged each first-reading type (old taxonomy)
 
 The second reading rejected 66% of undefined-term and 54% of contradiction finds, and retyped a third of circular ones; spent deadlines and stale names were rarely in doubt.
 
-![How the second reading judged each first-reading type](19-second.png)
+![How the second reading judged each first-reading type (old taxonomy)](19-second.png)
 
-### Severity exists only for reading faults
+### Severity exists only for reading faults (old taxonomy)
 
 83% of reference and all structure faults have no severity; 98% of currency faults are rated low, so severity says more about the route than the effect.
 
-![Severity exists only for reading faults](20-severity.png)
+![Severity exists only for reading faults (old taxonomy)](20-severity.png)
 
-### Kinds found by more than one route
+### Kinds found by more than one route (old taxonomy)
 
 Five kinds mix routes: typo is 3,704 OLRC notes and 16,960 readings, wrongReference 1,593 checks and 5,649 readings. "Mechanical" and "logical" record the route, not the error.
 
-![Kinds found by more than one route](21-routes.png)
+![Kinds found by more than one route (old taxonomy)](21-routes.png)
 
-### What the published files hold
+### What the published files hold (old taxonomy)
 
 mechanical.csv (34,137) and logical.csv (417) leave out 30,269 reading faults of the other families, 47% of the whole.
 
-![What the published files hold](22-files.png)
+![What the published files hold (old taxonomy)](22-files.png)
 
-### Faults that come from build errors
+### Faults that come from build errors (old taxonomy)
 
 66 proved refToInactive faults rest on executive-order revocations read backwards: the build reads "EO 12958, revoked by EO 13526" as EO 13526 revoked, and 37 orders carry the same inversion.
 
-![Faults that come from build errors](23-builderr.png)
+![Faults that come from build errors (old taxonomy)](23-builderr.png)
 
 ## 4. A cleaner taxonomy
 
-### From 24 kinds to the proposed defect classes
+> New taxonomy: all 64,823 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
 
-Most faults keep their class. The changes: 1,324 duplicates merge, 134 are dropped, 1,459 wrongReference faults become target absent, 910 OLRC notes move from Text to Reference and 211 self-references split out.
+### Before and after (new taxonomy)
 
-![From 24 kinds to the proposed defect classes](24-flow.png)
+64,823 old faults − 1,876 merged − 134 not faults = 62,813 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
+
+![Before and after (new taxonomy)](24-nhead.png)
+
+### Old kinds to new defects (new taxonomy)
+
+Most faults keep their class. 1,876 merge, 134 are dropped, 1,459 wrongReference faults become target absent, 1,883 text faults move to Reference and 211 self-references split out.
+
+![Old kinds to new defects (new taxonomy)](25-flow.png)
+
+### Faults by defect (new taxonomy)
+
+Reference is the largest class (33,560), led by targets that do not exist (16,422) or are not in force (9,827); then Text (21,001), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
+
+![Faults by defect (new taxonomy)](26-ntotal.png)
+
+### Defect class by body of law (new taxonomy)
+
+The CFR holds 24,703 reference faults, 74% of the class, and 12,819 text faults; the US Code holds the most temporal faults (3,683) and all 21 held unconstitutional. By rate, reference faults are densest in agency guidance (14.0 per 1,000) and text faults in the US Code (8.9).
+
+![Defect class by body of law (new taxonomy)](27-nbody.png)
+
+### How each class is known (new taxonomy)
+
+24,623 reference faults are proved, 73% of the class. Text faults rest on two readings (14,960) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
+
+![How each class is known (new taxonomy)](28-nev.png)
+
+### Effect by class (new taxonomy)
+
+38,341 faults are editorial and 718 operative; 23,754 stay undetermined, 19,714 of them references whose effect turns on the cited rule.
+
+![Effect by class (new taxonomy)](29-neff.png)
+
+### Scope by class (new taxonomy)
+
+20,691 reference faults cite another instrument, 77% of those with a recorded target; 5,075 cite another provision of the same instrument. Text, temporal and designation faults sit within one provision.
+
+![Scope by class (new taxonomy)](30-nscope.png)
+
+### Cause of reference faults (new taxonomy)
+
+A repealed or removed target explains 6,730 absent and 6,834 not-in-force references, a renumbered or moved one 6,364 and 2,809. Most mis-aimed references cite a wrong number (2,725); 3,563 name no cause.
+
+![Cause of reference faults (new taxonomy)](31-ncause.png)
+
+### Shared targets of reference faults (new taxonomy)
+
+26,097 reference faults with a known target cite 8,923 targets. 157 targets cited 20 times or more account for 8,399 faults; the most cited, 40 U.S.C. 486, accounts for 295.
+
+![Shared targets of reference faults (new taxonomy)](32-nroot.png)

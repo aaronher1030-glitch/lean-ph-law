@@ -7,6 +7,10 @@ find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 
+**By body of law.** The CFR holds 41,603 faults (64%), the US Code 17,289; by rate the US Code leads, at 22.8 per 1,000 against 19.8.
+
+![Faults by body of law](visualisations/01-corpus.png)
+
 ## Sources
 
 | Corpus | Edition | Publisher |
@@ -113,6 +117,14 @@ cases the official text itself makes doubtful; they are not a second proof.
 - [Blog post](https://lexifina.com/blog/logical-errors-in-us-law): the logic faults found while writing US federal law in Lean, and what it would take to fix them
 - [Visualisations](visualisations/): charts of the faults found
 - [Mechanical tests](tests/mechanical-test-results.html): checks of the build itself (proof mutations, re-derived structure, quote fidelity, broken references) and of the law (missing authority, cycles, uncited sections, duties, deadlines passed, defunct bodies); run on 5 Dec 2026
+
+## Key visualisations
+
+**US Code by title.** Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Commerce and Trade (1,341) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
+
+![US Code faults by title](visualisations/02-usc.png)
+
+[All visualisations](visualisations/)
 
 ## Video
 
