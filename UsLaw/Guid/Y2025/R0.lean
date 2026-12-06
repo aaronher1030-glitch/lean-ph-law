@@ -120,6 +120,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h39/p1", some 160⟩, ⟨UsLaw.Cfr.T13.«s124.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h42/p4", some 176⟩, ⟨UsLaw.Usc.T43.«s1602», "m", some 12⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h42/p4", some 176⟩, ⟨UsLaw.Cfr.T13.«s124.3», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h54/p1", some 217⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h55/p1", some 219⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h55/p3", some 221⟩, ⟨UsLaw.Cfr.T5.«s1320.11», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h56/p1", some 228⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
@@ -131,6 +132,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h65/p1", some 250⟩, ⟨UsLaw.Usc.T5.«s801», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00331», "h65/p1", some 250⟩, ⟨UsLaw.Usc.T5.«s804», "2", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00284», "h38/p3", some 147⟩, ⟨UsLaw.Usc.T31.«s3713», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-00284», "h51/p1", some 189⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00284», "h52/p1", some 191⟩, ⟨UsLaw.Usc.T44.«s3507», "d", some 24⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00284», "h52/p11", some 201⟩, ⟨UsLaw.Usc.T26.«s6103», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-00284», "h55", some 206⟩, ⟨UsLaw.Pres.Eo.«13132», "", none⟩⟩,
@@ -178,15 +180,16 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h5/p2", some 46⟩, ⟨UsLaw.Usc.T49.«s32902», "b/1/C", some 5⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h5/p3", some 47⟩, ⟨UsLaw.Usc.T49.«s32902», "k/2", some 50⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h5/p4", some 48⟩, ⟨UsLaw.Usc.T49.«s32912», "e", some 26⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p1", some 50⟩, ⟨UsLaw.Pres.Eo.«14148», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p1", some 50⟩, ⟨UsLaw.Pres.Eo.«14154», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p2", some 51⟩, ⟨UsLaw.Pres.Eo.«14148», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p1", some 50⟩, ⟨UsLaw.Pres.Eo.«14148», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p1", some 50⟩, ⟨UsLaw.Pres.Eo.«14154», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p2", some 51⟩, ⟨UsLaw.Pres.Eo.«14148», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h6/p9", some 58⟩, ⟨UsLaw.Pres.Eo.«14219», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h7", some 63⟩, ⟨UsLaw.Usc.T49.«s32902», "h", some 36⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h7/p4", some 67⟩, ⟨UsLaw.Usc.T49.«s32902», "f", some 32⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h7/p7", some 70⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h8/p4", some 77⟩, ⟨UsLaw.Usc.T42.«s7507», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h9/p3", some 86⟩, ⟨UsLaw.Usc.T49.«s32905», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h9/p9", some 92⟩, ⟨UsLaw.Usc.T49.«s32902», "b/2", some 6⟩⟩,
@@ -205,6 +208,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h12/p20", some 138⟩, ⟨UsLaw.Usc.T49.«s32903», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h12/p20", some 138⟩, ⟨UsLaw.Usc.T49.«s32902», "k/2", some 50⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h12/p22", some 140⟩, ⟨UsLaw.Usc.T49.«s32902», "h", some 36⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p1", some 150⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p1", some 150⟩, ⟨UsLaw.Pres.Eo.«13563», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p1", some 150⟩, ⟨UsLaw.Pres.Eo.«14192», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p1", some 150⟩, ⟨UsLaw.Pres.Eo.«14219», "", none⟩⟩,
@@ -213,10 +217,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p1", some 150⟩, ⟨UsLaw.Pres.Eo.«13175», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p2", some 151⟩, ⟨UsLaw.Usc.T5.«s553», "b/A", some 8⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h14/p2", some 151⟩, ⟨UsLaw.Usc.T5.«s553», "d/2", some 13⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15", some 152⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15", some 152⟩, ⟨UsLaw.Pres.Eo.«13563», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15", some 152⟩, ⟨UsLaw.Pres.Eo.«14192», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15", some 152⟩, ⟨UsLaw.Pres.Eo.«14219», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15/p1", some 153⟩, ⟨UsLaw.Pres.Eo.«13563», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15/p1", some 153⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15/p2", some 154⟩, ⟨UsLaw.Pres.Eo.«14192», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h15/p3", some 155⟩, ⟨UsLaw.Pres.Eo.«14219», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-10586», "h16", some 156⟩, ⟨UsLaw.Pres.Eo.«13132», "", none⟩⟩,
@@ -264,6 +270,8 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h3/p4", some 7⟩, ⟨UsLaw.Usc.T29.«s1002», "14", some 22⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h3/p5", some 8⟩, ⟨UsLaw.Cfr.T29.«s2510.3-101», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h3/p7", some 10⟩, ⟨UsLaw.Cfr.T29.«s2550.408c-2», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h5", some 19⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h5/p2", some 21⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h6/p1", some 23⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h6/p2", some 24⟩, ⟨UsLaw.Usc.T5.«s605», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-11613», "h7/p1", some 26⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩,
@@ -295,7 +303,10 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p5", some 10⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 267⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p6", some 11⟩, ⟨UsLaw.Usc.T8.«s1253», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p9", some 14⟩, ⟨UsLaw.Usc.T8.«s1641», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p10", some 15⟩, ⟨UsLaw.Usc.T8.«s1611», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p10", some 15⟩, ⟨UsLaw.Usc.T8.«s1611», "", none⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p10", some 15⟩, ⟨UsLaw.Usc.T8.«s1611», "c/1/A", some 14⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h4/p10", some 15⟩, ⟨UsLaw.Usc.T8.«s1611», "c/1/B", some 15⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p3", some 19⟩, ⟨UsLaw.Usc.T8.«s1611», "c", some 12⟩⟩,
@@ -303,10 +314,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p3", some 19⟩, ⟨UsLaw.Usc.T8.«s1611», "c/2/A", some 17⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p3", some 19⟩, ⟨UsLaw.Usc.T8.«s1643», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p4", some 20⟩, ⟨UsLaw.Usc.T8.«s1611», "c", some 12⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p10", some 26⟩, ⟨UsLaw.Usc.T8.«s1611», "b/1/A", some 3⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
-
-noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p10", some 26⟩, ⟨UsLaw.Usc.T8.«s1611», "b/1/A", some 3⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p10", some 26⟩, ⟨UsLaw.Usc.T8.«s1611», "b/1/B", some 4⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p13", some 29⟩, ⟨UsLaw.Usc.T8.«s1611», "c/1", some 13⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-12925», "h5/p13", some 29⟩, ⟨UsLaw.Usc.T8.«s1611», "b/1", some 2⟩⟩,
@@ -336,6 +344,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-13267», "h2/p10", some 12⟩, ⟨UsLaw.Pres.Eo.«14294», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-13267», "h2/p11", some 13⟩, ⟨UsLaw.Pres.Eo.«14294», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15293», "h9/p1", some 18⟩, ⟨UsLaw.Usc.T5.«s801», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-15293», "h17/p1", some 48⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15370», "h4/p6", some 11⟩, ⟨UsLaw.Cfr.T23.«s680.112», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15370», "h4/p9", some 14⟩, ⟨UsLaw.Pres.Eo.«14154», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h3/p1", some 4⟩, ⟨UsLaw.Cfr.T10.«s72.48», "", none⟩⟩,
@@ -361,6 +370,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h8/p1", some 32⟩, ⟨UsLaw.Cfr.T10.«s72.48», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h8/p1", some 32⟩, ⟨UsLaw.Cfr.T10.«s72.212», "b/5", some 9⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h9/p1", some 34⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h11/p1", some 38⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h12/p1", some 40⟩, ⟨UsLaw.Usc.T5.«s801», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h13/p4", some 45⟩, ⟨UsLaw.Cfr.T10.«s72.48», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-15565», "h13/p5", some 46⟩, ⟨UsLaw.Cfr.T10.«s72.212», "", none⟩⟩,
@@ -416,7 +426,10 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s78cc», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s77aaaa», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s77aaa», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s80a–46», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s80a–46», "a", some 0⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s80a–1», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s80b–15», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h8/p2", some 50⟩, ⟨UsLaw.Usc.T15.«s80b–1», "", none⟩⟩,
@@ -426,12 +439,10 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h9/p10", some 63⟩, ⟨UsLaw.Usc.T15.«s78aa», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h9/p26", some 79⟩, ⟨UsLaw.Usc.T15.«s80b–5», "f", some 15⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h10/p8", some 88⟩, ⟨UsLaw.Usc.T15.«s1», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h10/p8", some 88⟩, ⟨UsLaw.Usc.T15.«s12», "", none⟩⟩]
-theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
-
-noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h10/p8", some 88⟩, ⟨UsLaw.Usc.T15.«s12», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h10/p8", some 88⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h12/p2", some 101⟩, ⟨UsLaw.Usc.T5.«s801», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h12/p3", some 102⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18238», "h12/p3", some 102⟩, ⟨UsLaw.Usc.T5.«s804», "2", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18155», "h3/p1", some 4⟩, ⟨UsLaw.Usc.T38.«s5302B», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-18155», "h3/p2", some 5⟩, ⟨UsLaw.Usc.T38.«s5302B», "", none⟩⟩,
@@ -452,6 +463,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h9/p4", some 109⟩, ⟨UsLaw.Usc.T15.«s1681», "b", some 5⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h10/p3", some 119⟩, ⟨UsLaw.Usc.T15.«s1681c», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h11/p2", some 126⟩, ⟨UsLaw.Usc.T12.«s5512», "b/1", some 2⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h11/p4", some 128⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h11/p5", some 129⟩, ⟨UsLaw.Usc.T5.«s804», "2", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h11/p6", some 130⟩, ⟨UsLaw.Usc.T5.«s801», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2025.«2025-19671», "h11/p8", some 132⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩]

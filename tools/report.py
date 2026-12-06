@@ -154,6 +154,29 @@ for k in ["Kernel", "Constitution", "Structure and references", "Beyond the code
         w(f"| {k} | {fmt(files[k])} | {fmt(theorems[k])} |")
 w(f"| **all** | **{fmt(sum(files.values()))}** | **{fmt(sum(theorems.values()))}** |\n")
 w("Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.\n")
+# corrections to the build since its first release, newest last (hand-written: what changed, and the counts before and after)
+CHANGES = [
+    "**Executive orders read as revoked by the orders that revoked them** (6 December 2026). The Federal Register's notes on an "
+    "executive order list related orders under labels (\"Revokes:\", \"Amended by:\", \"Revoked by:\", \"See:\"). Where several labels "
+    "stood on one line, every order on the line was filed under the first label, so the orders after \"Revoked by:\" or \"See:\" were "
+    "read as revoked: the notes of Executive Order 12958 (\"Revokes: EO 12356 ...; Revoked by: EO 13526\") made Executive Order 13526 "
+    "read as revoked. Each order is now filed under its own label, an order is revoked only by a later one, and the words of an "
+    "instrument revoke only the orders they name as revoked in whole (not one named in passing, as in \"which amended Executive Order "
+    "12866\", nor sections of one), whether or not that instrument is itself still in force. The status of every presidential "
+    "instrument was derived again and each change checked against the Federal Register's disposition notes and the instruments' "
+    "words: 62 instruments not in force before are in force (57 executive orders, among them 12866 and 13526, and 5 proclamations; "
+    "executive orders in force 1,541 to 1,593), and 6 are no longer (5 executive orders the notes record as revoked or superseded, and "
+    "Proclamation 10014, revoked by Proclamation 10149). Faults 64,823 to 64,662, proved 26,387 to 26,226: 190 proved `refToInactive` "
+    "faults cited instruments in force and are now proved references; 29 references from the instruments now in force to revoked ones "
+    "are faults, by the judgment already given for the same cited instrument; 42 references to the instruments no longer in force await "
+    "a judgment and are not counted. The 62 instruments now in force have not been read into rules: their 1,311 subdivisions with "
+    "words are listed as not yet read.",
+]
+if CHANGES:
+    w("## Changes\n")
+    for c in CHANGES:
+        w("- " + c)
+    w("")
 (L / "REPORT.md").write_text("\n".join(out) + "\n", encoding="utf-8")
 summary = {"structure": {f"{a} {b}": v for (a, b), v in st.items()}, "constitution_units": len(const), "references": refs, "rules": rules,
            "beyond_the_codes": {"references": ext_refs, "rules": ext_rules, "sources": ext_src},

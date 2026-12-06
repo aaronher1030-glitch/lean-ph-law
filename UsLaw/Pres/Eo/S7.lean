@@ -8,7 +8,7 @@ noncomputable def «12193» : Sec := ⟨"/us/pres/eo/12193", .repealed, []⟩
 /-- Executive Order No. 12194 -/
 noncomputable def «12194» : Sec := ⟨"/us/pres/eo/12194", .repealed, []⟩
 /-- Ex. Ord. No. 12196. Occupational Safety and Health Programs for Federal Employees -/
-noncomputable def «12196» : Sec := ⟨"/us/pres/eo/12196", .repealed, []⟩
+noncomputable def «12196» : Sec := ⟨"/us/pres/eo/12196", .inForce, [("p1", .inForce)]⟩
 /-- Executive Order No. 12202 -/
 noncomputable def «12202» : Sec := ⟨"/us/pres/eo/12202", .repealed, []⟩
 /-- Ex. Ord. No. 12208. Consultations on the Admission of Refugees -/
@@ -16,7 +16,7 @@ noncomputable def «12208» : Sec := ⟨"/us/pres/eo/12208", .inForce, [("a", .i
 /-- Executive Order No. 12212 -/
 noncomputable def «12212» : Sec := ⟨"/us/pres/eo/12212", .repealed, []⟩
 /-- Ex. Ord. No. 12214. Administration of Export Administration Act -/
-noncomputable def «12214» : Sec := ⟨"/us/pres/eo/12214", .repealed, []⟩
+noncomputable def «12214» : Sec := ⟨"/us/pres/eo/12214", .inForce, [("b", .inForce)]⟩
 /-- Ex. Ord. No. 12215. Delegation of Panama Canal Functions -/
 noncomputable def «12215» : Sec := ⟨"/us/pres/eo/12215", .inForce, [("p1", .inForce)]⟩
 /-- Ex. Ord. No. 12216. President’s Committee on the International Labor Organization -/
@@ -132,7 +132,7 @@ noncomputable def «12364» : Sec := ⟨"/us/pres/eo/12364", .repealed, []⟩
 /-- Ex. Ord. No. 12372. Intergovernmental Review of Federal Programs -/
 noncomputable def «12372» : Sec := ⟨"/us/pres/eo/12372", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
 /-- Ex. Ord. No. 12382. President’s National Security Telecommunications Advisory Committee -/
-noncomputable def «12382» : Sec := ⟨"/us/pres/eo/12382", .repealed, []⟩
+noncomputable def «12382» : Sec := ⟨"/us/pres/eo/12382", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
 /-- Ex. Ord. No. 12391. Partial Suspension of Federal Service Labor-Management Relations -/
 noncomputable def «12391» : Sec := ⟨"/us/pres/eo/12391", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce)]⟩
 /-- Ex. Ord. No. 12396. Delegation of Functions to Secretary of Defense -/
@@ -346,7 +346,7 @@ noncomputable def «12744» : Sec := ⟨"/us/pres/eo/12744", .inForce, [("p1", .
 /-- Ex. Ord. No. 12747. National Nutrition Monitoring Advisory Council -/
 noncomputable def «12747» : Sec := ⟨"/us/pres/eo/12747", .inForce, [("1", .inForce), ("2", .inForce), ("2/B", .inForce), ("2/B/1", .inForce), ("2/B/2", .inForce), ("2/B/3", .inForce), ("2/C", .inForce), ("2/D", .inForce), ("2/E", .inForce), ("2/F", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("6", .inForce), ("7", .inForce)]⟩
 /-- Ex. Ord. No. 12748. Providing for Federal Pay Administration -/
-noncomputable def «12748» : Sec := ⟨"/us/pres/eo/12748", .repealed, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce)]⟩
+noncomputable def «12748» : Sec := ⟨"/us/pres/eo/12748", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce)]⟩
 /-- Ex. Ord. No. 12750. Designation of Arabian Peninsula Areas, Airspace, and Adjacent Waters as Persian Gulf Desert Shield  -/
 noncomputable def «12750» : Sec := ⟨"/us/pres/eo/12750", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce)]⟩
 /-- Executive Order No. 12751 -/
@@ -402,7 +402,7 @@ noncomputable def «12820» : Sec := ⟨"/us/pres/eo/12820", .repealed, []⟩
 /-- Ex. Ord. No. 12824. Establishing the Homeland Security Distinguished Service Medal -/
 noncomputable def «12824» : Sec := ⟨"/us/pres/eo/12824", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
 /-- Ex. Ord. No. 12828. Delegation of Certain Personnel Management Authorities -/
-noncomputable def «12828» : Sec := ⟨"/us/pres/eo/12828", .repealed, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce)]⟩
+noncomputable def «12828» : Sec := ⟨"/us/pres/eo/12828", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce)]⟩
 /-- Ex. Ord. No. 12829. National Industrial Security Program -/
 noncomputable def «12829» : Sec := ⟨"/us/pres/eo/12829", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Ex. Ord. No. 12830. Military Outstanding Volunteer Service Medal -/
@@ -446,7 +446,7 @@ noncomputable def «12863» : Sec := ⟨"/us/pres/eo/12863", .repealed, []⟩
 /-- Executive Order No. 12864 -/
 noncomputable def «12864» : Sec := ⟨"/us/pres/eo/12864", .repealed, []⟩
 /-- Ex. Ord. No. 12866. Regulatory Planning and Review -/
-noncomputable def «12866» : Sec := ⟨"/us/pres/eo/12866", .repealed, []⟩
+noncomputable def «12866» : Sec := ⟨"/us/pres/eo/12866", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/1", .inForce), ("1/b/2", .inForce), ("1/b/3", .inForce), ("1/b/4", .inForce), ("1/b/5", .inForce), ("1/b/6", .inForce), ("1/b/7", .inForce), ("1/b/8", .inForce), ("1/b/9", .inForce), ("1/b/10", .inForce), ("1/b/11", .inForce), ("1/b/12", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/d/1", .inForce), ("3/d/2", .inForce), ("3/d/3", .inForce), ("3/d/4", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/f/1", .inForce), ("3/f/2", .inForce), ("3/f/3", .inForce), ("3/f/4", .inForce), ("4", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/c/A", .inForce), ("4/c/B", .inForce), ("4/c/C", .inForce), ("4/c/D", .inForce), ("4/c/E", .inForce), ("4/c/F", .inForce), ("4/c/F/2", .inForce), ("4/c/F/3", .inForce), ("4/c/F/4", .inForce), ("4/c/F/5", .inForce), ("4/c/F/6", .inForce), ("4/c/F/7", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/a/2", .inForce), ("6/a/3", .inForce), ("6/a/3/A", .inForce), ("6/a/3/B", .inForce), ("6/a/3/B/i", .inForce), ("6/a/3/B/ii", .inForce), ("6/a/3/C", .inForce), ("6/a/3/C/i", .inForce), ("6/a/3/C/ii", .inForce), ("6/a/3/C/iii", .inForce), ("6/a/3/D", .inForce), ("6/a/3/E", .inForce), ("6/a/3/E/i", .inForce), ("6/a/3/E/ii", .inForce), ("6/a/3/E/iii", .inForce), ("6/a/3/F", .inForce), ("6/b", .inForce), ("6/b/1", .inForce), ("6/b/2", .inForce), ("6/b/2/A", .inForce), ("6/b/2/B", .inForce), ("6/b/2/C", .inForce), ("6/b/3", .inForce), ("6/b/4", .inForce), ("6/b/4/A", .inForce), ("6/b/4/B", .inForce), ("6/ii", .inForce), ("6/iii", .inForce), ("6/iii/C", .inForce), ("6/iii/C/i", .inForce), ("6/iii/C/ii", .inForce), ("6/iii/C/iii", .inForce), ("6/iii/D", .inForce), ("6/iii/D/5", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce)]⟩
 /-- Ex. Ord. No. 12870. Trade Promotion Coordinating Committee -/
 noncomputable def «12870» : Sec := ⟨"/us/pres/eo/12870", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("1/k", .inForce), ("1/l", .inForce), ("1/m", .inForce), ("1/n", .inForce), ("1/o", .inForce), ("1/p", .inForce), ("1/q", .inForce), ("1/r", .inForce), ("1/s", .inForce), ("1/t", .inForce), ("1/u", .inForce), ("1/v", .inForce), ("1/w", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/c/1", .inForce), ("4/c/2", .inForce), ("4/c/3", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("5/e", .inForce), ("6", .inForce)]⟩
 /-- Executive Order No. 12871 -/

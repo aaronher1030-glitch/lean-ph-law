@@ -8,7 +8,7 @@ noncomputable def «11340» : Sec := ⟨"/us/pres/eo/11340", .inForce, [("p1", .
 /-- Executive Order No. 11345 -/
 noncomputable def «11345» : Sec := ⟨"/us/pres/eo/11345", .repealed, []⟩
 /-- Ex. Ord. No. 11348. Further Training of Government Employees -/
-noncomputable def «11348» : Sec := ⟨"/us/pres/eo/11348", .repealed, [("p1", .inForce)]⟩
+noncomputable def «11348» : Sec := ⟨"/us/pres/eo/11348", .inForce, [("p1", .inForce)]⟩
 /-- Ex. Ord. No. 11357. Administration of Traffic and Motor Vehicle Safety Through National Highway Safety Bureau and Its Di -/
 noncomputable def «11357» : Sec := ⟨"/us/pres/eo/11357", .inForce, [("p1", .inForce)]⟩
 /-- Executive Order No. 11359 -/
@@ -108,7 +108,7 @@ noncomputable def «11534» : Sec := ⟨"/us/pres/eo/11534", .repealed, []⟩
 /-- Ex. Ord. No. 11539. Delegations of Authority Concerning Certain Meats -/
 noncomputable def «11539» : Sec := ⟨"/us/pres/eo/11539", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
 /-- Ex. Ord. No. 11541. Prescribing Duties of Office of Management and Budget and Domestic Council -/
-noncomputable def «11541» : Sec := ⟨"/us/pres/eo/11541", .repealed, [("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/d/1", .inForce), ("1/d/2", .inForce), ("1/d/3", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce)]⟩
+noncomputable def «11541» : Sec := ⟨"/us/pres/eo/11541", .inForce, [("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/d/1", .inForce), ("1/d/2", .inForce), ("1/d/3", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce)]⟩
 /-- Executive Order No. 11544 -/
 noncomputable def «11544» : Sec := ⟨"/us/pres/eo/11544", .repealed, []⟩
 /-- Ex. Ord. No. 11545. Defense Distinguished Service Medal -/
@@ -422,7 +422,7 @@ noncomputable def «11998» : Sec := ⟨"/us/pres/eo/11998", .repealed, []⟩
 /-- Ex. Ord. No. 12001. Transferring Certain Bicenten­nial Functions to Secretary of the Interior -/
 noncomputable def «12001» : Sec := ⟨"/us/pres/eo/12001", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
 /-- Ex. Ord. No. 12002. Administration of Export Administration Act -/
-noncomputable def «12002» : Sec := ⟨"/us/pres/eo/12002", .repealed, []⟩
+noncomputable def «12002» : Sec := ⟨"/us/pres/eo/12002", .inForce, [("1", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
 /-- Executive Order No. 12008 -/
 noncomputable def «12008» : Sec := ⟨"/us/pres/eo/12008", .repealed, []⟩
 /-- Executive Order No. 12009 -/
@@ -540,7 +540,7 @@ noncomputable def «12129» : Sec := ⟨"/us/pres/eo/12129", .repealed, []⟩
 /-- Executive Order No. 12130 -/
 noncomputable def «12130» : Sec := ⟨"/us/pres/eo/12130", .repealed, []⟩
 /-- Ex. Ord. No. 12131. President’s Export Council -/
-noncomputable def «12131» : Sec := ⟨"/us/pres/eo/12131", .repealed, []⟩
+noncomputable def «12131» : Sec := ⟨"/us/pres/eo/12131", .inForce, [("p1", .inForce)]⟩
 /-- Executive Order No. 12133 -/
 noncomputable def «12133» : Sec := ⟨"/us/pres/eo/12133", .repealed, []⟩
 /-- Ex. Ord. No. 12134. Transfer of Printing and Duplicating Service Activity of Office of Administration to Department of N -/
@@ -578,7 +578,7 @@ noncomputable def «12157» : Sec := ⟨"/us/pres/eo/12157", .repealed, []⟩
 /-- Ex. Ord. No. 12160. Enhancement and Coordination of Federal Consumer Programs -/
 noncomputable def «12160» : Sec := ⟨"/us/pres/eo/12160", .inForce, [("p1", .inForce)]⟩
 /-- Ex. Ord. No. 12163. Administration of Foreign Assistance and Related Functions -/
-noncomputable def «12163» : Sec := ⟨"/us/pres/eo/12163", .repealed, [("p1", .inForce)]⟩
+noncomputable def «12163» : Sec := ⟨"/us/pres/eo/12163", .inForce, [("p1", .inForce)]⟩
 /-- Ex. Ord. No. 12166. Delegation of Function of President Relating to Application for Credit to Secretary of State -/
 noncomputable def «12166» : Sec := ⟨"/us/pres/eo/12166", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
 /-- Ex. Ord. No. 12171. Exclusions From Coverage of Program -/

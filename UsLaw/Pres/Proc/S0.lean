@@ -44,7 +44,7 @@ noncomputable def «6857» : Sec := ⟨"/us/pres/proc/6857", .inForce, [("1", .i
 /-- To Modify the Tariff-Rate Quota on Italian-Type Cheeses From Poland -/
 noncomputable def «6859» : Sec := ⟨"/us/pres/proc/6859", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce)]⟩
 /-- Declaration of a National Emergency and Invocation of Emergency Authority Relating to the Regulation of the Anchorage an -/
-noncomputable def «6867» : Sec := ⟨"/us/pres/proc/6867", .repealed, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «6867» : Sec := ⟨"/us/pres/proc/6867", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
 /-- Oklahoma City Bombing -/
 noncomputable def «6880» : Sec := ⟨"/us/pres/proc/6880", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
 /-- Declaration of a State of Emergency and Release of Feed Grain From the Disaster Reserve -/
@@ -268,7 +268,7 @@ noncomputable def «7748» : Sec := ⟨"/us/pres/proc/7748", .inForce, [("1", .i
 /-- To Suspend Entry as Immigrants or Nonimmigrants of Persons Engaged in or Benefiting from Corruption -/
 noncomputable def «7750» : Sec := ⟨"/us/pres/proc/7750", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
 /-- Expanding the Scope of the National Emergency and Invocation of Emergency Authority Relating to the Regulation of the An -/
-noncomputable def «7757» : Sec := ⟨"/us/pres/proc/7757", .repealed, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «7757» : Sec := ⟨"/us/pres/proc/7757", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
 /-- To Modify Duty-Free Treatment Under the Generalized System of Preferences -/
 noncomputable def «7758» : Sec := ⟨"/us/pres/proc/7758", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/1/a", .inForce), ("7/1/b", .inForce), ("7/1/c", .inForce), ("7/7", .inForce)]⟩
 /-- To Modify Duty-Free Treatment Under the Generalized System of Preferences -/

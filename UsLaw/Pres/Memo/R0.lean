@@ -150,16 +150,17 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Memo.«2010-27679», "p8", some 7⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2010-32463», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2010-32463», "p1", some 0⟩, ⟨UsLaw.Usc.T5.«s7301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2011-1387», "p6", some 5⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-3818», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-9729», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-9729», "p1", some 0⟩, ⟨UsLaw.Usc.T32.«s315», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-9729», "p1", some 0⟩, ⟨UsLaw.Usc.T32.«s325», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-9729», "p2", some 1⟩, ⟨UsLaw.Usc.T32.«s325», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Memo.«2011-14236», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Memo.«2011-23937», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Memo.«2011-14236», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Pres.Memo.«2011-23937», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-31096», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13589», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2011-31740», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2012-1544», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -193,6 +194,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Memo.«2013-14132», "5/a", some 31⟩, ⟨UsLaw.Pres.Eo.«13604», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2013-14132», "5/b", some 32⟩, ⟨UsLaw.Pres.Eo.«13175», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2013-14160», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2013-14971», "2/b", some 5⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2013-15234», "p1", some 0⟩, ⟨UsLaw.Usc.T10.«s491», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2013-28857», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2014-17938», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -277,12 +279,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Memo.«2019-25618», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«13840», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2020-04809», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2020-04926», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Memo.«2020-06398», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Memo.«2020-06398», "1/a", some 1⟩, ⟨UsLaw.Usc.T31.«s5302», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Memo.«2020-08643», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Memo.«2020-06398», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Pres.Memo.«2020-06398», "1/a", some 1⟩, ⟨UsLaw.Usc.T31.«s5302», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2020-08643», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2020-10749», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2020-12859», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2020-16601», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -328,12 +330,16 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Pres.Memo.«2023-11903», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-11905», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-14935», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«6867», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7757», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9398», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9699», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«10371», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-14935», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-25627», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12046», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-25627», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13175», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2023-25627», "6/b", some 23⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2023-25627», "7/a/ii", some 27⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2023-27999», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2024-03754», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2024-04073», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -353,6 +359,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Pres.Memo.«2025-00953», "p1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2025-00953», "p1", some 0⟩, ⟨UsLaw.Usc.T10.«s7271», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2025-01905», "p6", some 5⟩, ⟨UsLaw.Usc.T5.«s3161», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Memo.«2025-01906», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2025-02042», "", none⟩, ⟨UsLaw.Usc.T5.«s3131», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2025-02042», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3395», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Memo.«2025-02042», "e", some 1⟩, ⟨UsLaw.Usc.T5.«s3131», "", none⟩⟩,

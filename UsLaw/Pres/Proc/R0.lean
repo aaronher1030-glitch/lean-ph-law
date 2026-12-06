@@ -37,6 +37,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«6780», "9", some 13⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«6780», "9/1", some 14⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«6821», "6", some 13⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«6867», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«6914», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«6914», "5", some 4⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«6925», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -142,14 +143,16 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«7748», "10", some 9⟩, ⟨UsLaw.Pres.Proc.«7616», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7748», "10", some 9⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7750», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«7757», "", none⟩, ⟨UsLaw.Pres.Proc.«6867», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«7757», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7857», "7", some 6⟩, ⟨UsLaw.Pres.Eo.«11651», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«7857», "8", some 7⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«7858», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7561», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«7858», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«7350», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«7858», "5", some 4⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Proc.«7857», "8", some 7⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«7858», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7561», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«7858», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«7350», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«7858», "5", some 4⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7870», "4", some 3⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7912», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«6942», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«7912», "25", some 24⟩, ⟨UsLaw.Pres.Eo.«13191», "", none⟩⟩,
@@ -266,13 +269,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«8334», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«7746», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8334», "11", some 10⟩, ⟨UsLaw.Pres.Proc.«7857», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8334», "14", some 13⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8335», "", none⟩, ⟨UsLaw.Pres.Eo.«12962», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8335», "", none⟩, ⟨UsLaw.Pres.Eo.«13352», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8336», "", none⟩, ⟨UsLaw.Pres.Eo.«12962», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8336», "", none⟩, ⟨UsLaw.Pres.Eo.«13352», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Proc.«8335», "", none⟩, ⟨UsLaw.Pres.Eo.«12962», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«8335», "", none⟩, ⟨UsLaw.Pres.Eo.«13352», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«8336», "", none⟩, ⟨UsLaw.Pres.Eo.«12962», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«8336», "", none⟩, ⟨UsLaw.Pres.Eo.«13352», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8337», "", none⟩, ⟨UsLaw.Pres.Eo.«13352», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8337», "", none⟩, ⟨UsLaw.Pres.Eo.«12962», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8342», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -389,13 +392,13 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«8921», "19", some 18⟩, ⟨UsLaw.Pres.Proc.«8771», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8921», "21", some 20⟩, ⟨UsLaw.Pres.Proc.«8840», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8921», "22", some 21⟩, ⟨UsLaw.Pres.Proc.«8894», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8921», "24", some 23⟩, ⟨UsLaw.Pres.Proc.«8894», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8946», "p23", some 22⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8947», "p18", some 17⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«8997», "12", some 11⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Proc.«8921», "24", some 23⟩, ⟨UsLaw.Pres.Proc.«8894», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«8946», "p23", some 22⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«8947», "p18", some 17⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«8997», "12", some 11⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8997», "13", some 12⟩, ⟨UsLaw.Pres.Proc.«7011», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8997», "13", some 12⟩, ⟨UsLaw.Pres.Proc.«8840», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«8997», "14", some 13⟩, ⟨UsLaw.Pres.Proc.«8818», "", none⟩⟩,
@@ -479,6 +482,8 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9396», "p20", some 19⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9396», "p23", some 22⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9396», "p31", some 30⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9398», "", none⟩, ⟨UsLaw.Pres.Proc.«6867», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9398», "", none⟩, ⟨UsLaw.Pres.Proc.«7757», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9398», "", none⟩, ⟨UsLaw.Pres.Eo.«12807», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9398», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9406», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7350», "", none⟩⟩,
@@ -510,15 +515,15 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9549», "15/9", some 38⟩, ⟨UsLaw.Pres.Proc.«9466», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9549», "15/9", some 38⟩, ⟨UsLaw.Pres.Eo.«13742», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«7748», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9555», "13", some 12⟩, ⟨UsLaw.Pres.Proc.«7826», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9555», "13", some 12⟩, ⟨UsLaw.Pres.Proc.«7826», "", none⟩⟩]
+theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
+
+noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8334», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8467», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8618», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8770», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8921», "", none⟩⟩]
-theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
-
-noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«8921», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«9072», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«9223», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9555», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«9383», "", none⟩⟩,
@@ -606,6 +611,8 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9693», "15/1", some 17⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9694», "13", some 15⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9694», "13/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9699», "", none⟩, ⟨UsLaw.Pres.Proc.«6867», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9699», "", none⟩, ⟨UsLaw.Pres.Proc.«7757», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9699», "", none⟩, ⟨UsLaw.Pres.Proc.«9398», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9699», "", none⟩, ⟨UsLaw.Pres.Eo.«12807», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9699», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -631,17 +638,17 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9739», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9710», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9739», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9710», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9739», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9710», "", none⟩⟩]
+theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
+
+noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9739», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9710», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "9", some 8⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "9/1", some 9⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "9/1", some 9⟩, ⟨UsLaw.Pres.Proc.«9710», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9739», "9/1", some 9⟩, ⟨UsLaw.Cfr.T19.«s146.43», "", none⟩⟩]
-theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
-
-noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«9739», "9/1", some 9⟩, ⟨UsLaw.Cfr.T19.«s146.43», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9739», "9/1", some 9⟩, ⟨UsLaw.Cfr.T19.«s146.41», "e", some 4⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9740», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9740», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9711», "", none⟩⟩,
@@ -754,17 +761,17 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9834», "36/10/a", some 38⟩, ⟨UsLaw.Pres.Proc.«8783», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9834», "36/13", some 41⟩, ⟨UsLaw.Pres.Proc.«9771», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9842», "", none⟩, ⟨UsLaw.Pres.Proc.«9822», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9842», "2/b", some 3⟩, ⟨UsLaw.Usc.T6.«s279», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9842», "2/b", some 3⟩, ⟨UsLaw.Usc.T6.«s279», "", none⟩⟩]
+theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
+
+noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9842», "2/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1232», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9844», "", none⟩, ⟨UsLaw.Usc.T10.«s12302», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9844», "", none⟩, ⟨UsLaw.Usc.T10.«s2808», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9880», "", none⟩, ⟨UsLaw.Pres.Proc.«9822», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9880», "", none⟩, ⟨UsLaw.Pres.Proc.«9842», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9880», "2/b", some 3⟩, ⟨UsLaw.Usc.T6.«s279», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«9880», "2/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1232», "", none⟩⟩]
-theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
-
-noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«9880», "2/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1232», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9886», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9886», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9711», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9886», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
@@ -826,6 +833,27 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9974», "24", some 23⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9974», "24", some 23⟩, ⟨UsLaw.Pres.Proc.«7746», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9979», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9758», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9740», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9759», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9739», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9740», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "9", some 8⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "9", some 8⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11", some 10⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11/1", some 11⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11/1", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11/2", some 12⟩, ⟨UsLaw.Cfr.T19.«s146.43», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11/2", some 12⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«9980», "11/2", some 12⟩, ⟨UsLaw.Cfr.T19.«s146.41», "e", some 4⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9984», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9992», "", none⟩, ⟨UsLaw.Pres.Proc.«9984», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9992», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -840,8 +868,6 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«9996», "", none⟩, ⟨UsLaw.Pres.Proc.«9993», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9996», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«9996», "4", some 21⟩, ⟨UsLaw.Pres.Proc.«9984», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10014», "", none⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10014», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10041», "", none⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10041», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10041», "4", some 21⟩, ⟨UsLaw.Pres.Proc.«9984», "", none⟩⟩,
@@ -850,11 +876,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10049», "", none⟩, ⟨UsLaw.Pres.Proc.«9496», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10049», "", none⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10049», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9496», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10052», "", none⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10052», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10052», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10052», "1/a", some 1⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10052», "4/a/i", some 17⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "11", some 10⟩, ⟨UsLaw.Pres.Eo.«11651», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "11", some 10⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "15", some 14⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩,
@@ -862,7 +884,10 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10053», "19", some 18⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "19", some 18⟩, ⟨UsLaw.Pres.Proc.«7747», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "21", some 20⟩, ⟨UsLaw.Pres.Proc.«8818», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10053», "23", some 22⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10053», "23", some 22⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩]
+theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
+
+noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10053», "23", some 22⟩, ⟨UsLaw.Pres.Proc.«8818», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "24", some 23⟩, ⟨UsLaw.Pres.Proc.«8818», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10053», "26", some 25⟩, ⟨UsLaw.Pres.Proc.«8783», "", none⟩⟩,
@@ -884,10 +909,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10060», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10060», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10060», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10060», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩]
-theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
-
-noncomputable def r7 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«10060», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10060», "9", some 8⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10060», "11", some 10⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10060», "11/1", some 11⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
@@ -939,11 +961,9 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10128», "11", some 10⟩, ⟨UsLaw.Pres.Proc.«9687», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10128», "11", some 10⟩, ⟨UsLaw.Pres.Proc.«9834», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10128», "11", some 10⟩, ⟨UsLaw.Pres.Proc.«9974», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10131», "", none⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10131», "", none⟩, ⟨UsLaw.Pres.Proc.«10052», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10131», "", none⟩, ⟨UsLaw.Pres.Proc.«10054», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10131», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10131», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10131», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«10052», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10133», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9694», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10133», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9887», "", none⟩⟩,
@@ -969,10 +989,8 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10144», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10144», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10144», "7", some 6⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10149», "", none⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10149», "", none⟩, ⟨UsLaw.Pres.Proc.«10052», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10149», "", none⟩, ⟨UsLaw.Pres.Proc.«10131», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10149», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«10014», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p3", some 2⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p3", some 2⟩, ⟨UsLaw.Pres.Proc.«9681», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p4", some 3⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
@@ -989,7 +1007,10 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10285», "p55", some 54⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p57", some 56⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p60", some 59⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10285», "p60", some 59⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10285», "p60", some 59⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩]
+theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
+
+noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10285», "p60", some 59⟩, ⟨UsLaw.Pres.Proc.«9681», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p63", some 62⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10285», "p63", some 62⟩, ⟨UsLaw.Pres.Proc.«9681», "", none⟩⟩,
@@ -1007,10 +1028,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10286», "p46", some 45⟩, ⟨UsLaw.Pres.Proc.«9682», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p46", some 45⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p48", some 47⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10286», "p50", some 49⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩]
-theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
-
-noncomputable def r8 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«10286», "p50", some 49⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p51", some 50⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p54", some 53⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p55", some 54⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
@@ -1020,6 +1038,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10286», "p62", some 61⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p62", some 61⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10286», "p63", some 62⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10294», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10309», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10326», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10326», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«6763», "", none⟩⟩,
@@ -1053,8 +1072,10 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10328», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10328», "10", some 9⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10328», "10/1", some 10⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10328», "10/1", some 10⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10328», "10/1", some 10⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10328», "10/1", some 10⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10329», "", none⟩, ⟨UsLaw.Pres.Proc.«10294», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10339», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10339», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10339», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«10101», "", none⟩⟩,
@@ -1071,6 +1092,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10356», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10356», "8", some 7⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10356», "8/1", some 8⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10356», "8/3", some 10⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10356», "8/4", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10356», "8/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10403», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
@@ -1079,6 +1101,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10403», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10403», "8", some 7⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10403», "8/1", some 8⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10403», "8/2", some 10⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10403», "8/3", some 11⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10403», "8/3", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10405», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
@@ -1093,6 +1116,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10406», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10406», "9", some 8⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10406», "9/1", some 9⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10406», "9/1/b", some 10⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10406», "9/4", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10406», "9/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10414», "1/a", some 1⟩, ⟨UsLaw.Usc.T19.«s1318», "a", some 0⟩⟩,
@@ -1106,7 +1130,10 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10476», "p43", some 42⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10509», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7853», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10509», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«7826», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10509», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«8334», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10509», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«8334», "", none⟩⟩]
+theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
+
+noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10509», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«7971», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10509», "9", some 8⟩, ⟨UsLaw.Pres.Proc.«9549», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10509», "9", some 8⟩, ⟨UsLaw.Pres.Proc.«10326», "", none⟩⟩,
@@ -1115,7 +1142,9 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10522», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10522», "11", some 11⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10522», "11/2", some 13⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10522», "11/3", some 14⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10522», "11/4", some 15⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10522», "11/4", some 15⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10522», "11/8", some 19⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10523», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10523», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
@@ -1129,11 +1158,9 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10534», "p13", some 12⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10534», "p21", some 20⟩, ⟨UsLaw.Usc.T54.«s320301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10534», "p26", some 25⟩, ⟨UsLaw.Pres.Eo.«13007», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10575», "", none⟩, ⟨UsLaw.Pres.Proc.«10294», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10588», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9711», "", none⟩⟩]
-theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
-
-noncomputable def r9 : List Ref := [
+  ⟨⟨UsLaw.Pres.Proc.«10588», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9711», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10403», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«10403», "", none⟩⟩,
@@ -1142,6 +1169,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10588», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "9", some 8⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "9/1", some 9⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10588», "9/3", some 11⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "9/3", some 11⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "9/3", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10588», "9/3", some 11⟩, ⟨UsLaw.Pres.Proc.«10328», "", none⟩⟩,
@@ -1225,35 +1253,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10771», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9711», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10771», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10403», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10771», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10588», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«10403», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«10588», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«10403», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«10588», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8", some 7⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8/1", some 8⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8/4", some 11⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8/4", some 11⟩, ⟨UsLaw.Pres.Proc.«10328», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10771», "8/4", some 11⟩, ⟨UsLaw.Pres.Proc.«10691», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10101», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "4", some 5⟩, ⟨UsLaw.Pres.Proc.«10101», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "5", some 6⟩, ⟨UsLaw.Pres.Proc.«10339», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "5", some 6⟩, ⟨UsLaw.Pres.Proc.«9693», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "5", some 6⟩, ⟨UsLaw.Pres.Proc.«10101», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10779», "5/a", some 7⟩, ⟨UsLaw.Pres.Proc.«10339», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«9893», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9893», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "5", some 4⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "6", some 5⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "7", some 6⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10782», "8", some 7⟩, ⟨UsLaw.Pres.Proc.«9893», "", none⟩⟩]
+  ⟨⟨UsLaw.Pres.Proc.«10771», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10588», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Pres.Proc.R0

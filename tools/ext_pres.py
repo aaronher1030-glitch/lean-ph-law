@@ -6,7 +6,7 @@ the Federal Register from 1994, and the executive orders the US Code sets out in
 
 In force, decided from the record (no reading): an executive order is out of force when the Federal Register's notes
 say it was revoked or superseded (in whole), when a later order's notes list it as revoked or superseded, when the Code's
-note says so, or when the words of a later order in force revoke it; a proclamation is spent when its title is
+note says so, or when the words of a later instrument revoke it (whether or not that instrument is itself still in force); a proclamation is spent when its title is
 ceremonial (a day, week or month of observance, an anniversary, a death or a day of mourning) unless the title shows a
 lasting effect (tariffs, trade, monuments, entry of aliens, emergencies, boundaries); a notice continuing a national
 emergency is superseded by the next one for the same emergency, and the latest lapses when it is more than 13 months old
@@ -56,19 +56,29 @@ def load_meta():
 
 
 def eo_lists(notes):
-    """{'revoked by': [...], 'revokes': [(num, partial)], ...} from the Federal Register's executive order notes."""
+    """{'revoked by': [...], 'revokes': [(num, partial)], ...} from the Federal Register's executive order notes.
+
+    The notes list items under labels ("Revokes:", "Amended by:", "Revoked by:", "See:", ...), the items separated by
+    semicolons. A label's items run to the next label, whether each label starts a line of its own or the labels follow
+    one another on one line ("Revokes: EO 12356, ...; Amended by: EO 12972, ...; Revoked by: EO 13526, ..."): an item is
+    filed under the last label before it. A label that says "in part" ("Superseded by (in part):", "Revokes in part:") is
+    filed under its plain form ("superseded by", "revokes"), its items marked partial."""
     d = collections.defaultdict(list)
-    for line in re.split(r"[\r\n]+", notes or ""):
-        m = re.match(r"\s*([A-Za-z ]+?):\s*(.*)$", line)
-        if not m:
+    key, key_part = None, False
+    for item in re.split(r"[\r\n;]+", notes or ""):
+        m = re.match(r"\s*([A-Za-z][A-Za-z ()]*?)\s*:\s*(.*)$", item)
+        if m:
+            label = m.group(1).strip().lower()
+            key_part = "in part" in label
+            key, item = re.sub(r"\s+", " ", re.sub(r"\(?\bin part\b\)?", "", label)).strip(), m.group(2)
+        if key is None or not item.strip():
             continue
-        key = m.group(1).strip().lower()
-        for item in m.group(2).split(";"):
-            n = re.search(r"\bEO\s*(\d{4,5})", item)
-            if n:
-                d[key].append((n.group(1), "in part" in item.lower()))
-            elif key in ("revoked by", "superseded by"):
-                d[key].append((None, "in part" in item.lower()))
+        part = key_part or "in part" in item.lower()
+        n = re.search(r"\bEO\s*(\d{4,5})", item)
+        if n:
+            d[key].append((n.group(1), part))
+        elif key in ("revoked by", "superseded by"):
+            d[key].append((None, part))
     return d
 
 
@@ -81,10 +91,16 @@ def select():
         d = eo_lists(r.get("executive_order_notes"))
         for key in ("revoked by", "superseded by"):
             for by, part in d.get(key, []):
+                if by and int(by) <= int(n):     # an order is revoked only by a later one
+                    stats["notes: revoked by an order not later (ignored)"] += 1
+                    continue
                 if not part and key in d:
                     revoked.setdefault(n, f"Federal Register notes: {key} EO {by}" if by else f"Federal Register notes: {key}")
         for key in ("revokes", "supersedes"):
             for tgt, part in d.get(key, []):
+                if int(tgt) >= int(n):
+                    stats["notes: revokes an order not earlier (ignored)"] += 1
+                    continue
                 if not part:
                     revoked.setdefault(tgt, f"Federal Register notes of EO {n}: {key} EO {tgt}")
     code_eo = {}
@@ -184,8 +200,45 @@ def body_of(raw):
     return paras, len("\n".join(lines[end:]))
 
 
-REVOKES = re.compile(r"\b(?:Executive Orders?|Proclamations?)\s+(?:No\.\s*)?\d{3,5}[^.;]{0,200}?\b(?:is|are)\s+(?:hereby\s+)?(?:revoked|superseded)",
-                     re.I)
+REVOKES = re.compile(r"\b(?:Executive Orders?|Proclamations?)\s+(?:Nos?\.\s*)?\d{3,5}(?:[^.;]|(?<=\bNo)\.|(?<=\bNos)\.){0,240}?"
+                     r"\b(?:is|are)\s+(?:hereby\s+)?(?:revoked|superseded)", re.I)
+DATE = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}")
+NOT_WHOLE = re.compile(r"\bin part\b|\binconsistent\b|\bexcept\b|\buntil\b|\bto the extent\b", re.I)
+PART_OF = re.compile(r"\b(?:sections?|subsections?|paragraphs?|clauses?|parts?|provisions?|annex(?:es)?|items?)\b[^.;]{0,80}?\bof\s*$", re.I)
+IN_PASSING = re.compile(r"(?:\b(?:which|that)\s+(?:amended|amends|amend|supplemented|supplements|implemented|implements)\b|\bas amended by|"
+                        r"\bamending|\bsuspension of|\bpursuant to|\bunder|\bissued by)[^,;]*$", re.I)
+NUM = re.compile(r"(Executive Orders?|Proclamations?|No\.|,|and)\s+(?:No\.\s*)?(\d{3,5})\b")
+
+
+def revoked_in_words(w, k, key):
+    """[(kind, number)]: the orders and proclamations the words `w` of instrument `k` `key` revoke or supersede in whole.
+    Each must be named as the subject of "is (hereby) revoked" or "are superseded": not an order named in passing ("which
+    amended Executive Order 12866", "as amended by", a title in parentheses or quotation marks, a date), nor one revoked in
+    part ("sections 1, 2, and 4 of", "the provisions of ... that are inconsistent", "except sections ..."). An order or a
+    proclamation revokes only earlier ones of its own kind (numbers run in order of signing)."""
+    out = []
+    for m in REVOKES.finditer(w):
+        g = DATE.sub("(date)", m.group(0))
+        that_order = re.search(r"\band that (?:order|proclamation) is hereby revoked", g)   # "... section 8 of EO 13519 and that order is hereby revoked"
+        rest = re.split(r"[.;]", w[m.end():], maxsplit=1)[0]          # "are hereby superseded to the extent that they are inconsistent"
+        if NOT_WHOLE.search(g) or re.match(r"\s*,?\s*(?:to the extent|insofar|in part|only (?:as|to|with)|with respect to)", rest) or (PART_OF.search(w[max(0, m.start() - 120):m.start()]) and not that_order):
+            continue
+        g = re.sub(r"\([^()]*\)", "( )", g)
+        g = re.sub(r"``[^`']*''|“[^”]*”", "“ ”", g)
+        last, kind, passing = 0, None, False
+        for x in NUM.finditer(g):
+            lead, n = x.group(1), x.group(2)
+            listed = lead in (",", "and")          # "Executive Orders 12983 and 13156": the second shares the first's role
+            kind = "eo" if lead.startswith("Executive") else "proc" if lead.startswith("Proclamation") else kind
+            before = g[last:x.start()]
+            last = x.end()
+            passing = (passing and listed) or bool(PART_OF.search(before + " ") or IN_PASSING.search(before))
+            if kind is None or len(n) < 4 or passing:
+                continue
+            if kind == k and key.isdigit() and int(n) >= int(key):
+                continue
+            out.append((kind, n))
+    return out
 
 
 def build():
@@ -209,6 +262,14 @@ def build():
             units[sid] = {"sid": sid, "status": "repealed", "heading": s["title"], "subs": [], "refs": [],
                           "meta": {"kind": k, "num": num, "doc": s["doc"], "why": s["why"], "date": s["date"]}}
             stats[f"{k} revoked (structure only)"] += 1
+            # what it revoked stays revoked: a later revocation of the revoking order does not revive the orders it revoked
+            if s.get("code"):
+                paras = [x for x in code[num]["paras"][1:] if x] if num in code else []
+            else:
+                paras = body_of(texts[s["doc"]])[0] if texts.get(s["doc"]) else []
+            for w in paras:
+                for kk, n in revoked_in_words(w, k, key):
+                    revoked_by_text.setdefault((kk, n), f"revoked by the words of {k.upper()} {key}")
             continue
         if s["decision"] != "in-force":
             continue
@@ -243,12 +304,8 @@ def build():
                         stats["citation of an order in a revoking clause (not checked)"] += 1
                         continue
                     refs.append([path, tgt, words])
-            for m in REVOKES.finditer(w):
-                if re.search(r"\b[Ss]ections?\s+\S+\s+of\s+(?:Executive Order|Proclamation)", m.group(0)) or "in part" in m.group(0):
-                    continue
-                for n in re.findall(r"(?:Executive Orders?|Proclamations?|,|and)\s+(?:No\.\s*)?(\d{4,5})\b", m.group(0)):
-                    kk = "proc" if "Proclamation" in m.group(0) else "eo"
-                    revoked_by_text.setdefault((kk, n), f"revoked by the words of {k.upper()} {key}")
+            for kk, n in revoked_in_words(w, k, key):
+                revoked_by_text.setdefault((kk, n), f"revoked by the words of {k.upper()} {key}")
         units[sid] = {"sid": sid, "status": "in-force", "heading": s["title"], "subs": [[p, "in-force"] for p, _ in items if p],
                       "refs": refs, "meta": {"kind": k, "num": num, "doc": s["doc"], "date": s["date"], "citation": s["citation"]},
                       "_items": items}

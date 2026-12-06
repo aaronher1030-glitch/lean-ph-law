@@ -1,18 +1,18 @@
 {
- "faults": 64823,
+ "faults": 64662,
  "by_basis": {
-  "proved": 26387,
+  "proved": 26226,
   "mechanical": 7750,
   "reading": 30686
  },
  "by_family": {
-  "reference": 32346,
+  "reference": 32185,
   "structure": 2120,
   "text": 22259,
   "logic": 417,
   "currency": 7681
  },
- "in_force": 64800,
+ "in_force": 64639,
  "screened": 28,
  "rows": [
   {
@@ -43,7 +43,7 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
-   "faults": 8160
+   "faults": 7999
   },
   {
    "family": "reference",
@@ -191,14 +191,14 @@
   }
  ],
  "files": {
-  "faults": 64823,
-  "by-family/reference": 32346,
+  "faults": 64662,
+  "by-family/reference": 32185,
   "by-family/structure": 2120,
   "by-family/text": 22259,
   "by-family/logic": 417,
   "by-family/currency": 7681,
-  "mechanical": 34137,
+  "mechanical": 33976,
   "logical": 417,
-  "proved": 26387
+  "proved": 26226
  }
 }

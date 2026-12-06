@@ -374,6 +374,18 @@ noncomputable def c_6859 : Coverage :=
       { loc := ⟨UsLaw.Pres.Proc.«6859», "4/2", some 5⟩, rules := [{ kind := .effect, who := "this proclamation", what := "effective on or after date of signature", when := "1995-12-13", quote := "effective with respect to goods entered" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
+noncomputable def c_6867 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«6867»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "2", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "3", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "5", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«6867», "6", some 5⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
 noncomputable def c_6880 : Coverage :=
   { sec := UsLaw.Pres.Proc.«6880»,
     items := [
@@ -2267,26 +2279,12 @@ noncomputable def c_7616 : Coverage :=
         { kind := .effect, who := "/us/pres/proc/7616", what := "effective on the date of signature", when := "2002-10-31", quote := "effective on the date of signature" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_7626 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«7626»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7626», "4/1", some 4⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex I", refs := [⟨UsLaw.Usc.T19.«s2703», "b/2/A", some 29⟩], quote := "the HTS is modified as provided in Annex I" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex II", refs := [⟨UsLaw.Usc.T19.«s3721», "b", some 1⟩], quote := "the HTS is modified as provided in Annex II" },
-        { kind := .effect, who := "previous proclamations and Executive Orders", what := "amended: superseded to extent of inconsistency", quote := "superseded to the extent of such" },
-        { kind := .effect, who := "/us/pres/proc/7626", what := "effective on or after August 6, 2002", when := "on or after 2002-08-06", quote := "effective with respect to eligible articles entered" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_2012_27143, c_6650, c_6655, c_6662, c_6676, c_6685, c_6704, c_6714, c_6726, c_6730, c_6740, c_6749, c_6763, c_6767, c_6778, c_6780, c_6804, c_6813, c_6821, c_6857, c_6859, c_6880, c_6907, c_6914, c_6920, c_6922, c_6925, c_6942, c_6948, c_6951, c_6955, c_6958, c_6961, c_6962, c_6969, c_6982, c_6988, c_7007, c_7011, c_7016, c_7060, c_7062, c_7103, c_7107, c_7112, c_7113, c_7114, c_7125, c_7154, c_7161, c_7202, c_7206, c_7207, c_7208, c_7210, c_7214, c_7219, c_7235, c_7249, c_7263, c_7264, c_7265, c_7266, c_7273, c_7274, c_7275, c_7295, c_7314, c_7317, c_7318, c_7319, c_7320, c_7325, c_7326, c_7328, c_7329, c_7335, c_7350, c_7351, c_7359, c_7364, c_7373, c_7374, c_7383, c_7388, c_7389, c_7392, c_7393, c_7394, c_7395, c_7396, c_7397, c_7398, c_7399, c_7400, c_7401, c_7402, c_7445, c_7449, c_7452, c_7454, c_7463, c_7464, c_7468, c_7502, c_7505, c_7512, c_7515, c_7516, c_7524, c_7529, c_7533, c_7553, c_7554, c_7561, c_7576, c_7585, c_7586, c_7616, c_7626]
+noncomputable def all : List Coverage := [c_2012_27143, c_6650, c_6655, c_6662, c_6676, c_6685, c_6704, c_6714, c_6726, c_6730, c_6740, c_6749, c_6763, c_6767, c_6778, c_6780, c_6804, c_6813, c_6821, c_6857, c_6859, c_6867, c_6880, c_6907, c_6914, c_6920, c_6922, c_6925, c_6942, c_6948, c_6951, c_6955, c_6958, c_6961, c_6962, c_6969, c_6982, c_6988, c_7007, c_7011, c_7016, c_7060, c_7062, c_7103, c_7107, c_7112, c_7113, c_7114, c_7125, c_7154, c_7161, c_7202, c_7206, c_7207, c_7208, c_7210, c_7214, c_7219, c_7235, c_7249, c_7263, c_7264, c_7265, c_7266, c_7273, c_7274, c_7275, c_7295, c_7314, c_7317, c_7318, c_7319, c_7320, c_7325, c_7326, c_7328, c_7329, c_7335, c_7350, c_7351, c_7359, c_7364, c_7373, c_7374, c_7383, c_7388, c_7389, c_7392, c_7393, c_7394, c_7395, c_7396, c_7397, c_7398, c_7399, c_7400, c_7401, c_7402, c_7445, c_7449, c_7452, c_7454, c_7463, c_7464, c_7468, c_7502, c_7505, c_7512, c_7515, c_7516, c_7524, c_7529, c_7533, c_7553, c_7554, c_7561, c_7576, c_7585, c_7586, c_7616]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_2012_27143, c_6650, c_6655, c_6662, c_6676, c_6685, c_6704, c_6714, c_6726, c_6730, c_6740, c_6749, c_6763, c_6767, c_6778, c_6780, c_6804, c_6813, c_6821, c_6857, c_6859, c_6880, c_6907, c_6914, c_6920, c_6922, c_6925, c_6942, c_6948, c_6951, c_6955].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_6958, c_6961, c_6962, c_6969, c_6982, c_6988, c_7007, c_7011, c_7016, c_7060, c_7062, c_7103, c_7107, c_7112, c_7113, c_7114, c_7125, c_7154, c_7161, c_7202, c_7206, c_7207, c_7208, c_7210, c_7214, c_7219, c_7235, c_7249, c_7263, c_7264, c_7265, c_7266].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_7273, c_7274, c_7275, c_7295, c_7314, c_7317, c_7318, c_7319, c_7320, c_7325, c_7326, c_7328, c_7329, c_7335, c_7350, c_7351, c_7359, c_7364, c_7373, c_7374, c_7383].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_7388, c_7389, c_7392, c_7393, c_7394, c_7395, c_7396, c_7397, c_7398, c_7399, c_7400, c_7401, c_7402, c_7445, c_7449, c_7452, c_7454, c_7463, c_7464, c_7468, c_7502, c_7505, c_7512].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_7515, c_7516, c_7524, c_7529, c_7533, c_7553, c_7554, c_7561, c_7576, c_7585, c_7586, c_7616, c_7626].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_2012_27143, c_6650, c_6655, c_6662, c_6676, c_6685, c_6704, c_6714, c_6726, c_6730, c_6740, c_6749, c_6763, c_6767, c_6778, c_6780, c_6804, c_6813, c_6821, c_6857, c_6859, c_6867, c_6880, c_6907, c_6914, c_6920, c_6922, c_6925, c_6942, c_6948].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_6951, c_6955, c_6958, c_6961, c_6962, c_6969, c_6982, c_6988, c_7007, c_7011, c_7016, c_7060, c_7062, c_7103, c_7107, c_7112, c_7113, c_7114, c_7125, c_7154, c_7161, c_7202, c_7206, c_7207, c_7208, c_7210, c_7214, c_7219, c_7235, c_7249, c_7263, c_7264, c_7265].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_7266, c_7273, c_7274, c_7275, c_7295, c_7314, c_7317, c_7318, c_7319, c_7320, c_7325, c_7326, c_7328, c_7329, c_7335, c_7350, c_7351, c_7359, c_7364, c_7373, c_7374].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_7383, c_7388, c_7389, c_7392, c_7393, c_7394, c_7395, c_7396, c_7397, c_7398, c_7399, c_7400, c_7401, c_7402, c_7445, c_7449, c_7452, c_7454, c_7463, c_7464, c_7468, c_7502].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_7505, c_7512, c_7515, c_7516, c_7524, c_7529, c_7533, c_7553, c_7554, c_7561, c_7576, c_7585, c_7586, c_7616].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Pres.Proc.N0

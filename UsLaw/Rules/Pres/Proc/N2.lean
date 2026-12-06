@@ -6,8 +6,6 @@ import UsLaw.Pres.Eo.S3
 import UsLaw.Pres.Proc.S0
 import UsLaw.Pres.Proc.S1
 import UsLaw.Usc.T10.S1
-import UsLaw.Usc.T10.S11
-import UsLaw.Usc.T10.S12
 import UsLaw.Usc.T10.S6
 import UsLaw.Usc.T16.S1
 import UsLaw.Usc.T19.S0
@@ -31,6 +29,59 @@ import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Pres.Proc.N2
 open UsLaw
+
+noncomputable def c_9383 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«9383»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "9", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "10", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "11", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "12", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "13", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "14", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "15", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "16", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "17", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "18", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "19", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "20", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "21", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/1", some 21⟩, rules := [{ kind := .effect, who := "the Republic of Burundi", what := "designation as beneficiary sub-Saharan African country terminated", when := "effective on January 1, 2016", refs := [⟨UsLaw.Usc.T19.«s2466a», "", none⟩], quote := "designation of Burundi as a beneficiary" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: general note 16(a) modified deleting Republic of Burundi", when := "beginning on January 1, 2016", quote := "general note 16(a) to the" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex I", quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex II", refs := [⟨UsLaw.Pres.Eo.«13651», "", none⟩], quote := "HTS is modified as provided in" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex III", quote := "HTS is modified as provided in" },
+        { kind := .effect, who := "eligible agricultural products of Israel", what := "Annex III HTS modifications effective for entered or withdrawn goods", when := "on or after January 1, 2016", scope := "Israel", quote := "effective with respect to eligible agricultural" }] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/1/b", some 22⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "subchapter VII of chapter 99 continues in effect through 2016-12-31", when := "through December 31, 2016", quote := "shall continue in effect through December" }] },
+      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/7", some 23⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8921», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8894», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8818», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8039», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8783», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "previous proclamations and Executive Orders", what := "superseded to extent of inconsistency", quote := "superseded to the extent of such" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_9384 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«9384»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«9384», "5/1", some 5⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex", refs := [⟨UsLaw.Usc.T19.«s4202», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s2483», "", none⟩], quote := "HTS is modified as set forth" },
+        { kind := .effect, who := "goods entered or withdrawn from warehouse", what := "Annex modifications effective on or after December 31, 2015", when := "on or after December 31, 2015", quote := "effective with respect to goods entered" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_9394 : Coverage :=
   { sec := UsLaw.Pres.Proc.«9394»,
@@ -1710,41 +1761,6 @@ noncomputable def c_C1_2014_01413 : Coverage :=
       { loc := ⟨UsLaw.Pres.Proc.«C1-2014-01413», "p1", some 0⟩, rules := [{ kind := .effect, who := "Proclamation 9077", what := "amended: date following Proclamation number corrected to January 16, 2014", refs := [⟨UsLaw.Pres.Proc.«9077», "", none⟩], quote := "date following the Proclamation number should read" }] }],
     worded := [some 0] }
 
-noncomputable def c_10014 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«10014»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩, rules := [{ kind := .prohibition, who := "alien", what := "entry as immigrant suspended", refs := [⟨UsLaw.Pres.Proc.«10014», "2", some 1⟩], quote := "entry into the United States of aliens" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/a", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/a/i", some 3⟩, rules := [{ kind := .other, who := "alien", what := "outside the United States on effective date", refs := [⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩], quote := "are outside the United States" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/a/ii", some 4⟩, rules := [{ kind := .other, who := "alien", what := "lacking valid immigrant visa on effective date", refs := [⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩], quote := "do not have an immigrant visa" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/a/iii", some 5⟩, rules := [{ kind := .other, who := "alien", what := "lacking valid official travel document other than visa", refs := [⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩], quote := "do not have an official travel document" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/i", some 7⟩, rules := [{ kind := .exemption, who := "lawful permanent resident", what := "suspension does not apply", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "lawful permanent resident of the United States" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/ii", some 8⟩, rules := [{ kind := .exemption, who := "alien", what := "healthcare or COVID-19 research professional and family exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "physician, nurse, or other healthcare professional" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/iii", some 9⟩, rules := [{ kind := .exemption, who := "alien", what := "EB-5 visa applicant exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "EB-5 Immigrant Investor Program" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/iv", some 10⟩, rules := [{ kind := .exemption, who := "alien", what := "spouse of United States citizen exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "spouse of a United States citizen" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/v", some 11⟩, rules := [{ kind := .exemption, who := "alien", what := "minor child of US citizen or adoptee exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "child of a United States citizen" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/vi", some 12⟩, rules := [{ kind := .exemption, who := "alien", what := "furthering law enforcement objectives exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "further important United States law enforcement" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/vii", some 13⟩, rules := [{ kind := .exemption, who := "member of the Armed Forces", what := "armed forces member and family exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "member of the United States Armed Forces" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/viii", some 14⟩, rules := [{ kind := .exemption, who := "alien", what := "Special Immigrant Visa SI or SQ holder exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "Special Immigrant Visa in the SI" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "2/b/ix", some 15⟩, rules := [{ kind := .exemption, who := "alien", what := "entry in national interest exempted", refs := [⟨UsLaw.Pres.Proc.«10014», "1", some 0⟩], quote := "entry would be in the national interest" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "3/a", some 17⟩, rules := [{ kind := .power, who := "consular officer", what := "determine eligibility for section 2(b) exception", refs := [⟨UsLaw.Pres.Proc.«10014», "2/b", some 6⟩], quote := "determine, in his or her discretion" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "3/b", some 18⟩, rules := [{ kind := .duty, who := "Department of Homeland Security", what := "prioritize removal of alien committing fraud or illegal entry", quote := "priority for removal by the Department" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "4", some 19⟩, rules := [{ kind := .effect, who := "/us/pres/proc/10014", what := "expires 60 days from effective date unless continued", refs := [⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩], quote := "expire 60 days from its effective date" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩, rules := [{ kind := .effect, who := "/us/pres/proc/10014", what := "effective at 11:59 p.m. EDT April 23, 2020", quote := "effective at 11:59 p.m. eastern daylight time" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "6", some 21⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "review nonimmigrant programs and recommend economic measures", when := "within 30 days of effective date", refs := [⟨UsLaw.Pres.Proc.«10014», "5", some 20⟩], quote := "review nonimmigrant programs and shall recommend" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "7", some 22⟩, rules := [{ kind := .purpose, who := "President", what := "enforce proclamation to maximum extent possible", refs := [⟨UsLaw.Pres.Proc.«10014», "7/a", some 23⟩], quote := "enforce this proclamation to the maximum extent" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "7/a", some 23⟩, rules := [{ kind := .other, who := "President", what := "provisions held invalid are severable", quote := "remainder of this proclamation and the application" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "8", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "8/a", some 25⟩, rules := [{ kind := .exemption, who := "President", what := "executive authorities and OMB functions preserved", refs := [⟨UsLaw.Pres.Proc.«10014», "8/a/i", some 26⟩, ⟨UsLaw.Pres.Proc.«10014», "8/a/ii", some 27⟩], quote := "construed to impair or otherwise affect" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "8/a/i", some 26⟩, rules := [{ kind := .exemption, who := "executive department or agency", what := "agency statutory authority not impaired", quote := "authority granted by law to an executive" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "8/a/ii", some 27⟩, rules := [{ kind := .exemption, who := "Director of the Office of Management and Budget", what := "OMB budgetary functions preserved", quote := "functions of the Director of the Office" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10014», "8/b", some 28⟩, rules := [{ kind := .other, who := "President", what := "proclamation creates no enforceable private rights", quote := "not intended to, and does not, create" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
 noncomputable def c_10041 : Coverage :=
   { sec := UsLaw.Pres.Proc.«10041»,
     items := [
@@ -2485,6 +2501,57 @@ noncomputable def c_10286 : Coverage :=
       { loc := ⟨UsLaw.Pres.Proc.«10286», "p67", some 66⟩, rules := [{ kind := .other, who := "the President", what := "severability of invalid provisions or parcel applications", quote := "remainder of this proclamation and its" }] },
       { loc := ⟨UsLaw.Pres.Proc.«10286», "p68", some 67⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67] }
+
+noncomputable def c_10294 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«10294»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/b/i", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/b/ii", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/b/iii", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/b/iv", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/i", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/ii", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/iii", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/iv", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/v", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "2/c/vi", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/a", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/i", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/ii", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/iii", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/iv", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/v", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/vi", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/vii", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/viii", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/ix", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "3/b/x", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4", some 27⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/i", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/ii", some 30⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/iii", some 31⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/iv", some 32⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/v", some 33⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/a/vi", some 34⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "4/b", some 35⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "5", some 36⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "6", some 37⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "7", some 38⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8", some 39⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8/a", some 40⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8/a/i", some 41⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8/a/ii", some 42⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8/b", some 43⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10294», "8/c", some 44⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
 
 noncomputable def c_10309 : Coverage :=
   { sec := UsLaw.Pres.Proc.«10309»,
@@ -3540,6 +3607,44 @@ noncomputable def c_10771 : Coverage :=
         { kind := .effect, who := "previous proclamations and Executive Orders", what := "amended: superseded to extent of inconsistency", quote := "superseded to the extent of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
+noncomputable def c_10773 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«10773»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "1", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "2", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "2/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "2/b", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/a", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/i", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/ii", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/iii", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/iv", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/v", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/v/A", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/v/B", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/v/C", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/v/D", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/vi", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/b/vii", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "3/c", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4/a", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4/a/i", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4/a/ii", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4/a/iii", some 24⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "4/b", some 25⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "5", some 26⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "6", some 27⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "6/a", some 28⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "6/a/i", some 29⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "6/a/ii", some 30⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«10773», "6/b", some 31⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
 noncomputable def c_10779 : Coverage :=
   { sec := UsLaw.Pres.Proc.«10779»,
     items := [
@@ -3570,87 +3675,15 @@ noncomputable def c_10779 : Coverage :=
         { kind := .effect, who := "previous proclamations and Executive Orders", what := "amended: superseded to extent of inconsistency", quote := "superseded to the extent of such" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
-noncomputable def c_10780 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«10780»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "", none⟩, rules := [{ kind := .effect, who := "persons convicted under former Article 125 UCMJ", what := "granted full complete and unconditional pardon", exc := ["aggravated offenses", "persons under 18", "nonconsensual conduct"], refs := [⟨UsLaw.Usc.T10.«s925», "", none⟩, ⟨UsLaw.Usc.T10.«s880», "", none⟩, ⟨UsLaw.Usc.T10.«s881», "", none⟩, ⟨UsLaw.Usc.T10.«s882», "", none⟩, ⟨UsLaw.Pres.Proc.«10780», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«10780», "2", some 1⟩, ⟨UsLaw.Pres.Proc.«10780», "3", some 2⟩, ⟨UsLaw.Pres.Proc.«10780», "4", some 3⟩, ⟨UsLaw.Pres.Proc.«10780», "5", some 4⟩], quote := "do hereby grant a full, complete," }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10780», "5", some 4⟩, rules := [{ kind := .duty, who := "the Military Departments", what := "provide information and publicize application procedures", refs := [⟨UsLaw.Pres.Proc.«10780», "", none⟩], quote := "shall provide information about and publicize" },
-        { kind := .procedure, who := "an applicant", what := "submit application to relevant Military Department or DHS", refs := [⟨UsLaw.Pres.Proc.«10780», "", none⟩], quote := "is to submit an application to" },
-        { kind := .duty, who := "the relevant Department", what := "submit determination to Attorney General", cond := ["applicant satisfies criteria under this proclamation"], refs := [⟨UsLaw.Pres.Proc.«10780», "", none⟩], quote := "the Department shall submit that determination" },
-        { kind := .duty, who := "the Attorney General", what := "issue certificate of pardon and discharge upgrade info", cond := ["relevant Department determines applicant satisfies criteria"], refs := [⟨UsLaw.Pres.Proc.«10780», "", none⟩], quote := "who shall then issue a certificate" },
-        { kind := .purpose, who := "the President", what := "expeditiously consider pardon determinations for other LGBTQI+ individuals", quote := "policy of my Administration to expeditiously" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_10782 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«10782»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "8", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "10", some 9⟩, rules := [{ kind := .effect, who := "/us/pres/proc/10522", what := "continues to apply to Mexican aluminum smelted or cast in Russia", refs := [⟨UsLaw.Pres.Proc.«10522», "", none⟩, ⟨UsLaw.Pres.Proc.«10782», "10", some 9⟩], quote := "Proclamation 10522 shall continue to apply" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "11", some 10⟩, rules := [{ kind := .duty, who := "the United States Trade Representative", what := "advise President if surge in aluminum imports occurs", refs := [⟨UsLaw.Pres.Proc.«9704», "", none⟩], quote := "advise me if there is a surge" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "12", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "13", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "14", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10782», "14/1", some 14⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule of the United States", what := "amended: modify US note 19 and add headings", refs := [⟨UsLaw.Pres.Proc.«10522», "", none⟩], quote := "amendments to U.S. note 19" },
-        { kind := .exemption, who := "imports of aluminum articles from Mexico", what := "exempt from new duty", exc := ["contains primary aluminum smelted or cast in specified countries"], refs := [⟨UsLaw.Pres.Proc.«10522», "", none⟩], quote := "shall be exempt from the new duty" },
-        { kind := .duty, who := "importers", what := "accompany eligible aluminum articles with certificate of analysis", quote := "must be accompanied by a certificate" },
-        { kind := .definition, who := "Primary country of smelt", what := "country producing largest volume of new aluminum metal", quote := "defined as the country where the largest" },
-        { kind := .definition, who := "Secondary country of smelt", what := "country producing second largest volume of new aluminum", quote := "country where the second largest volume" },
-        { kind := .definition, who := "Country of most recent cast", what := "country where aluminum was last liquified and cast", quote := "country where the aluminum (with or without" },
-        { kind := .power, who := "the Secretary of Commerce", what := "take actions necessary to ensure compliance", quote := "authorized to take such actions as are" },
-        { kind := .duty, who := "importers", what := "provide CBP smelt and cast identification information", refs := [⟨UsLaw.Pres.Proc.«9704», "", none⟩], quote := "importers shall provide to CBP the information" },
-        { kind := .duty, who := "U.S. Customs and Border Protection", what := "implement smelt and cast information requirements", quote := "CBP shall implement the smelt and cast" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule of the United States", what := "effective with respect to goods entered or withdrawn", when := "on or after 12:01 a.m. EDT July 10, 2024", quote := "effective with respect to goods entered" },
-        { kind := .effect, who := "imports of aluminum articles from Mexico", what := "subject upon entry to prior proclamations", cond := ["admitted under privileged foreign status before July 10, 2024"], when := "on or after 12:01 a.m. EDT July 10, 2024", refs := [⟨UsLaw.Pres.Proc.«9893», "", none⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩, ⟨UsLaw.Pres.Proc.«10522», "", none⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩], quote := "shall be subject upon entry for consumption" },
-        { kind := .effect, who := "previous proclamations and Executive Orders", what := "superseded to extent of inconsistency", quote := "superseded to the extent of such inconsistency" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_10783 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«10783»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "8", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "10", some 9⟩, rules := [{ kind := .duty, who := "the United States Trade Representative", what := "advise President on import surges from Mexico", quote := "shall advise me if there is" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "11", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "12", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "13", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«10783», "13/1", some 13⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule of the United States", what := "amended: melt and pour rules and duty for Mexican steel", when := "on or after July 10, 2024", refs := [⟨UsLaw.Pres.Proc.«9705», "", none⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩, ⟨UsLaw.Pres.Proc.«9894», "", none⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩], quote := "amendments to U.S. note 16" },
-        { kind := .exemption, who := "steel articles products of Mexico", what := "exempt from duty if melted and poured in USMCA", cond := ["melted and poured in Mexico, Canada, US"], quote := "shall be exempt from the duty" },
-        { kind := .duty, who := "importers of steel and steel derivative articles", what := "provide CBP country info where steel melted and poured", refs := [⟨UsLaw.Pres.Proc.«9705», "", none⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩], quote := "shall provide to CBP the information" },
-        { kind := .duty, who := "U.S. Customs and Border Protection", what := "implement melt and pour info requirements as practicable", when := "as soon as practicable", quote := "CBP shall implement the melt" },
-        { kind := .effect, who := "steel articles admitted into foreign trade zone", what := "subject to Proclamations 9894 and 9980 upon entry", when := "on or after July 10, 2024", refs := [⟨UsLaw.Pres.Proc.«9894», "", none⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩, ⟨UsLaw.Cfr.T19.«s146.41», "", none⟩], quote := "shall be subject upon entry for" },
-        { kind := .effect, who := "previous proclamations and Executive Orders", what := "superseded to extent of inconsistency", quote := "is superseded to the extent of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def all : List Coverage := [c_9394, c_9395, c_9396, c_9398, c_9406, c_9423, c_9465, c_9466, c_9476, c_9478, c_9492, c_9496, c_9549, c_9555, c_9558, c_9559, c_9563, c_9564, c_9565, c_9566, c_9567, c_9625, c_9681, c_9682, c_9683, c_9687, c_9693, c_9694, c_9699, c_9704, c_9705, c_9710, c_9711, c_9739, c_9740, c_9758, c_9759, c_9771, c_9772, c_9776, c_9777, c_9811, c_9813, c_9822, c_9834, c_9842, c_9844, c_9852, c_9880, c_9886, c_9887, c_9888, c_9893, c_C1_2010_7240, c_C1_2014_01413, c_10014, c_10041, c_10042, c_10043, c_10049, c_10052, c_10053, c_10054, c_10060, c_10064, c_10071, c_10101, c_10106, c_10107, c_10126, c_10128, c_10131, c_10133, c_10138, c_10141, c_10143, c_10144, c_10148, c_10149, c_10209, c_10285, c_10286, c_10309, c_10322, c_10326, c_10327, c_10328, c_10329, c_10339, c_10356, c_10371, c_10394, c_10403, c_10405, c_10406, c_10414, c_10420, c_10467, c_10476, c_10509, c_10522, c_10523, c_10533, c_10534, c_10575, c_10588, c_10602, c_10606, c_10685, c_10688, c_10690, c_10691, c_10692, c_10745, c_10746, c_10771, c_10779, c_10780, c_10782, c_10783]
+noncomputable def all : List Coverage := [c_9383, c_9384, c_9394, c_9395, c_9396, c_9398, c_9406, c_9423, c_9465, c_9466, c_9476, c_9478, c_9492, c_9496, c_9549, c_9555, c_9558, c_9559, c_9563, c_9564, c_9565, c_9566, c_9567, c_9625, c_9681, c_9682, c_9683, c_9687, c_9693, c_9694, c_9699, c_9704, c_9705, c_9710, c_9711, c_9739, c_9740, c_9758, c_9759, c_9771, c_9772, c_9776, c_9777, c_9811, c_9813, c_9822, c_9834, c_9842, c_9844, c_9852, c_9880, c_9886, c_9887, c_9888, c_9893, c_C1_2010_7240, c_C1_2014_01413, c_10041, c_10042, c_10043, c_10049, c_10052, c_10053, c_10054, c_10060, c_10064, c_10071, c_10101, c_10106, c_10107, c_10126, c_10128, c_10131, c_10133, c_10138, c_10141, c_10143, c_10144, c_10148, c_10149, c_10209, c_10285, c_10286, c_10294, c_10309, c_10322, c_10326, c_10327, c_10328, c_10329, c_10339, c_10356, c_10371, c_10394, c_10403, c_10405, c_10406, c_10414, c_10420, c_10467, c_10476, c_10509, c_10522, c_10523, c_10533, c_10534, c_10575, c_10588, c_10602, c_10606, c_10685, c_10688, c_10690, c_10691, c_10692, c_10745, c_10746, c_10771, c_10773, c_10779]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_9394, c_9395, c_9396, c_9398, c_9406, c_9423, c_9465, c_9466, c_9476, c_9478, c_9492, c_9496, c_9549].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_9383, c_9384, c_9394, c_9395, c_9396, c_9398, c_9406, c_9423, c_9465, c_9466, c_9476, c_9478, c_9492, c_9496, c_9549].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_9555, c_9558, c_9559, c_9563, c_9564, c_9565, c_9566, c_9567, c_9625].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_9681, c_9682, c_9683, c_9687, c_9693, c_9694, c_9699, c_9704, c_9705, c_9710, c_9711, c_9739, c_9740, c_9758, c_9759, c_9771, c_9772, c_9776, c_9777, c_9811].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_9813, c_9822, c_9834, c_9842, c_9844, c_9852, c_9880, c_9886, c_9887, c_9888, c_9893, c_C1_2010_7240, c_C1_2014_01413, c_10014, c_10041, c_10042, c_10043, c_10049, c_10052, c_10053].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_9813, c_9822, c_9834, c_9842, c_9844, c_9852, c_9880, c_9886, c_9887, c_9888, c_9893, c_C1_2010_7240, c_C1_2014_01413, c_10041, c_10042, c_10043, c_10049, c_10052, c_10053].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_10054, c_10060, c_10064, c_10071, c_10101, c_10106, c_10107, c_10126, c_10128, c_10131, c_10133, c_10138, c_10141, c_10143, c_10144, c_10148, c_10149, c_10209, c_10285].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_10286, c_10309, c_10322, c_10326, c_10327, c_10328, c_10329, c_10339, c_10356, c_10371, c_10394, c_10403, c_10405, c_10406, c_10414, c_10420, c_10467, c_10476].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_10286, c_10294, c_10309, c_10322, c_10326, c_10327, c_10328, c_10329, c_10339, c_10356, c_10371, c_10394, c_10403, c_10405, c_10406, c_10414, c_10420, c_10467, c_10476].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok6 : [c_10509, c_10522, c_10523, c_10533, c_10534, c_10575, c_10588, c_10602, c_10606, c_10685].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_10688, c_10690, c_10691, c_10692, c_10745, c_10746, c_10771, c_10779, c_10780, c_10782, c_10783].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok7 : [c_10688, c_10690, c_10691, c_10692, c_10745, c_10746, c_10771, c_10773, c_10779].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Pres.Proc.N2

@@ -150,6 +150,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-6705», "p39", some 38⟩, ⟨UsLaw.Usc.T44.«s3518», "c/1/B/ii", some 7⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-7059», "p7", some 6⟩, ⟨UsLaw.Usc.T42.«s6201», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-7059», "p14", some 13⟩, ⟨UsLaw.Usc.T42.«s6294», "a/2/C/i", some 6⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p27", some 26⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p31", some 30⟩, ⟨UsLaw.Cfr.T40.«s122.44», "d/1/vi/C", some 23⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p38", some 37⟩, ⟨UsLaw.Cfr.T40.«s130.7», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p38", some 37⟩, ⟨UsLaw.Cfr.T40.«s130.6», "", none⟩⟩,
@@ -157,6 +158,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p42", some 41⟩, ⟨UsLaw.Cfr.T40.«s122.2», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p43", some 42⟩, ⟨UsLaw.Cfr.T40.«s122.45», "f", some 25⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p48", some 47⟩, ⟨UsLaw.Cfr.T40.«s131.6», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p54", some 53⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p66", some 65⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p66", some 65⟩, ⟨UsLaw.Usc.T5.«s553», "b/B", some 9⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-6671», "p66", some 65⟩, ⟨UsLaw.Cfr.T40.«s9.1», "", none⟩⟩,
@@ -202,13 +204,15 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-8071», "p47", some 46⟩, ⟨UsLaw.Usc.T12.«s2601», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p4", some 3⟩, ⟨UsLaw.Cfr.T21.«s601.12», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p7", some 6⟩, ⟨UsLaw.Cfr.T21.«s601.12», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p23", some 22⟩, ⟨UsLaw.Cfr.T21.«s600.10», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p25", some 24⟩, ⟨UsLaw.Cfr.T21.«s600.10», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p11", some 10⟩, ⟨UsLaw.Usc.T49.«s20101», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p23", some 22⟩, ⟨UsLaw.Cfr.T21.«s600.10», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y1995.«95-8382», "p25", some 24⟩, ⟨UsLaw.Cfr.T21.«s600.10», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p11", some 10⟩, ⟨UsLaw.Usc.T49.«s20101», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p13", some 12⟩, ⟨UsLaw.Usc.T49.«s20104», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p17", some 16⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p18", some 17⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p20", some 19⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-10323», "p26", some 25⟩, ⟨UsLaw.Usc.T49.«s20106», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-11132», "p5", some 4⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
@@ -323,14 +327,16 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p32", some 31⟩, ⟨UsLaw.Usc.T42.«s11023», "c", some 11⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p32", some 31⟩, ⟨UsLaw.Usc.T42.«s11023», "f", some 38⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p32", some 31⟩, ⟨UsLaw.Cfr.T48.«s19.102», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p32", some 31⟩, ⟨UsLaw.Cfr.T40.«s372.27», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s11042», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s11001», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s13101», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-24608», "p8", some 7⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p32", some 31⟩, ⟨UsLaw.Cfr.T40.«s372.27», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s11042», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s11001», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s13101», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p39", some 38⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-24214», "p40", some 39⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-24608», "p8", some 7⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-24608», "p8", some 7⟩, ⟨UsLaw.Usc.T16.«s1801», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-24608», "p8", some 7⟩, ⟨UsLaw.Cfr.T50.«s402.16», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-24608», "p21", some 20⟩, ⟨UsLaw.Cfr.T50.«s402.16», "", none⟩⟩,
@@ -390,6 +396,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-27101», "p50", some 49⟩, ⟨UsLaw.Cfr.T20.«s615.8», "g/1", some 49⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-27101», "p50", some 49⟩, ⟨UsLaw.Cfr.T20.«s615.8», "d/4", some 23⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-27101», "p54", some 53⟩, ⟨UsLaw.Usc.T5.«s551», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-29051», "p13", some 12⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-29051», "p13", some 12⟩, ⟨UsLaw.Usc.T16.«s1801», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-29051», "p13", some 12⟩, ⟨UsLaw.Usc.T5.«s553», "b/A", some 8⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-29051», "p13", some 12⟩, ⟨UsLaw.Usc.T5.«s553», "d/2", some 13⟩⟩,
@@ -411,7 +418,8 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p40", some 39⟩, ⟨UsLaw.Usc.T47.«s390», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p47", some 46⟩, ⟨UsLaw.Usc.T47.«s394», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p47", some 46⟩, ⟨UsLaw.Usc.T47.«s394», "i/2", some 30⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p47", some 46⟩, ⟨UsLaw.Usc.T47.«s394», "a", some 0⟩⟩]
+  ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p47", some 46⟩, ⟨UsLaw.Usc.T47.«s394», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1995.«95-31089», "p58", some 57⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Guid.Y1995.R0

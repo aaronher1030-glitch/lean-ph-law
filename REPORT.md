@@ -38,27 +38,27 @@ Law in force that the two codes do not hold: statutes outside the Code (the Code
 | | Statutes outside the Code | Presidential instruments | Supreme Court holdings | Agency guidance |
 |---|---:|---:|---:|---:|
 | Units | 35,024 | 4,434 | 1,156 | 1,380 |
-| of which in force | 34,514 | 2,747 | 1,155 | 1,352 |
-| Subdivisions | 165,559 | 39,950 | 5,408 | 125,888 |
-| References read | 36,185 | 7,465 | 4,632 | 21,074 |
-| proved (to a provision in force) | 24,633 | 4,182 | 2,889 | 12,824 |
+| of which in force | 34,514 | 2,803 | 1,155 | 1,352 |
+| Subdivisions | 165,559 | 40,862 | 5,408 | 125,888 |
+| References read | 36,185 | 7,806 | 4,632 | 21,074 |
+| proved (to a provision in force) | 24,633 | 4,656 | 2,889 | 13,244 |
 | proved at the cited section | 738 | 4 | 67 | 582 |
-| outside the build (counted, not checked) | 8,698 | 1,362 | 5 | 4,215 |
-| Rules | 120,296 | 30,949 | 2,262 | 32,472 |
-| Faults | 2,902 | 497 | 20 | 2,466 |
+| outside the build (counted, not checked) | 8,698 | 1,419 | 5 | 4,215 |
+| Rules | 120,296 | 30,890 | 2,262 | 32,472 |
+| Faults | 2,902 | 353 | 20 | 2,449 |
 
 The Supreme Court's holdings give the 21 `heldUnconstitutional` faults below, which sit on the Code provisions they concern.
 
-Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: det spent (judged in reading) 506; det with an annex after the signature (left out) 20; eo revoked (structure only) 813; eo revoked by the words of a later order 25; eo with an annex after the signature (left out) 24; memo spent (judged in reading) 306; memo with an annex after the signature (left out) 7; notice spent (judged in reading) 23; proc revoked by the words of a later order 15; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
+Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: det spent (judged in reading) 506; det with an annex after the signature (left out) 20; eo revoked (structure only) 780; eo revoked by the words of a later order 5; eo with an annex after the signature (left out) 24; memo spent (judged in reading) 306; memo with an annex after the signature (left out) 7; notice spent (judged in reading) 23; proc revoked by the words of a later order 11; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
 
 ## Faults
 
-64,823 faults, 26,387 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+64,662 faults, 26,226 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
 | reference | danglingRef | cites a provision that does not exist | 13,260 | 13,260 |
-| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 8,160 | 8,160 |
+| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 7,999 | 7,999 |
 | reference | wrongReference | a reference that exists but cannot be the one meant | 7,242 | 0 |
 | reference | authorityMissing | a regulation's statutory authority cites no existing section | 1,681 | 1,681 |
 | reference | authorityInactive | a regulation's statutory authority cites a repealed or transferred section | 881 | 881 |
@@ -81,11 +81,11 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | currency | expired | a deadline or period long passed, still worded as live | 6,221 | 0 |
 | currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,439 | 0 |
 | currency | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **64,823** | **26,387** |
+| **all** | | | **64,662** | **26,226** |
 
 | Family | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
 |---|---:|---:|---:|---:|---:|---:|
-| reference | 4,495 | 24,455 | 1,231 | 352 | 6 | 1,807 |
+| reference | 4,495 | 24,455 | 1,231 | 208 | 6 | 1,790 |
 | structure | 542 | 1,578 | 0 | 0 | 0 | 0 |
 | text | 8,478 | 12,260 | 851 | 96 | 14 | 560 |
 | logic | 91 | 302 | 14 | 2 | 0 | 8 |
@@ -100,10 +100,14 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 | Kernel | 4 | 6 |
 | Constitution | 1 | 2 |
 | Structure and references | 2,419 | 10,331 |
-| Beyond the codes | 480 | 506 |
-| Rules | 2,907 | 9,829 |
-| Faults | 714 | 6,850 |
-| **all** | **6,525** | **27,524** |
+| Beyond the codes | 480 | 511 |
+| Rules | 2,908 | 9,832 |
+| Faults | 712 | 6,832 |
+| **all** | **6,524** | **27,514** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
+
+## Changes
+
+- **Executive orders read as revoked by the orders that revoked them** (6 December 2026). The Federal Register's notes on an executive order list related orders under labels ("Revokes:", "Amended by:", "Revoked by:", "See:"). Where several labels stood on one line, every order on the line was filed under the first label, so the orders after "Revoked by:" or "See:" were read as revoked: the notes of Executive Order 12958 ("Revokes: EO 12356 ...; Revoked by: EO 13526") made Executive Order 13526 read as revoked. Each order is now filed under its own label, an order is revoked only by a later one, and the words of an instrument revoke only the orders they name as revoked in whole (not one named in passing, as in "which amended Executive Order 12866", nor sections of one), whether or not that instrument is itself still in force. The status of every presidential instrument was derived again and each change checked against the Federal Register's disposition notes and the instruments' words: 62 instruments not in force before are in force (57 executive orders, among them 12866 and 13526, and 5 proclamations; executive orders in force 1,541 to 1,593), and 6 are no longer (5 executive orders the notes record as revoked or superseded, and Proclamation 10014, revoked by Proclamation 10149). Faults 64,823 to 64,662, proved 26,387 to 26,226: 190 proved `refToInactive` faults cited instruments in force and are now proved references; 29 references from the instruments now in force to revoked ones are faults, by the judgment already given for the same cited instrument; 42 references to the instruments no longer in force await a judgment and are not counted. The 62 instruments now in force have not been read into rules: their 1,311 subdivisions with words are listed as not yet read.
 

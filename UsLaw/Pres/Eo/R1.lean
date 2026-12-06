@@ -1,6 +1,7 @@
 import UsLaw.Cfr.T14.S20
 import UsLaw.Cfr.T17.S6
 import UsLaw.Cfr.T19.S2
+import UsLaw.Cfr.T19.S3
 import UsLaw.Cfr.T19.S5
 import UsLaw.Cfr.T2.S2
 import UsLaw.Cfr.T20.S5
@@ -9,6 +10,7 @@ import UsLaw.Cfr.T29.S11
 import UsLaw.Cfr.T31.S12
 import UsLaw.Cfr.T34.S10
 import UsLaw.Cfr.T34.S8
+import UsLaw.Cfr.T45.S3
 import UsLaw.Cfr.T47.S13
 import UsLaw.Cfr.T49.S22
 import UsLaw.Cfr.T5.S0
@@ -17,6 +19,8 @@ import UsLaw.Cfr.T5.S12
 import UsLaw.Cfr.T5.S3
 import UsLaw.Cfr.T5.S5
 import UsLaw.Cfr.T5.S9
+import UsLaw.Cfr.T50.S5
+import UsLaw.Cfr.T8.S1
 import UsLaw.Pres.Eo.S0
 import UsLaw.Pres.Eo.S1
 import UsLaw.Pres.Eo.S2
@@ -33,10 +37,13 @@ import UsLaw.Stat.C90.S0
 import UsLaw.Stat.C94.S0
 import UsLaw.Stat.C96.S1
 import UsLaw.Usc.T10.S0
+import UsLaw.Usc.T10.S1
 import UsLaw.Usc.T10.S3
 import UsLaw.Usc.T10.S5
 import UsLaw.Usc.T10.S6
 import UsLaw.Usc.T10.S7
+import UsLaw.Usc.T10.S8
+import UsLaw.Usc.T14.S0
 import UsLaw.Usc.T15.S10
 import UsLaw.Usc.T16.S1
 import UsLaw.Usc.T16.S17
@@ -45,26 +52,388 @@ import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S4
 import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T21.S1
 import UsLaw.Usc.T22.S5
 import UsLaw.Usc.T22.S9
 import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T3.S0
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T32.S0
 import UsLaw.Usc.T37.S0
+import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T38.S3
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S2
+import UsLaw.Usc.T42.S8
+import UsLaw.Usc.T43.S1
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T50.S2
+import UsLaw.Usc.T50.S6
 import UsLaw.Usc.T6.S0
 
 namespace UsLaw.Pres.Eo.R1
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«13884», "7", some 14⟩, ⟨UsLaw.Pres.Eo.«13692», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13886», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13886», "", none⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13886», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13887», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13894», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13894», "4", some 36⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13900», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«11582», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13902», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13902», "", none⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13902», "3", some 10⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13902», "4", some 11⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13902», "8", some 18⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13903», "3/a/ii", some 10⟩, ⟨UsLaw.Pres.Eo.«13898», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13904», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12549», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13904», "8/a", some 18⟩, ⟨UsLaw.Cfr.T19.«s128.1», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13907», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13908», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13909», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13909», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13909», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "2/b", some 3⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "3/a", some 5⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "4/a", some 8⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13911», "4/b", some 9⟩, ⟨UsLaw.Pres.Eo.«13909», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13912», "", none⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13912», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13912», "1", some 0⟩, ⟨UsLaw.Usc.T10.«s12302», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13913», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13916», "", none⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13916», "1/a", some 1⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13916», "1/a", some 1⟩, ⟨UsLaw.Usc.T19.«s1318», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13916», "1/b", some 2⟩, ⟨UsLaw.Usc.T19.«s1318», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13917», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13917», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13917», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13918», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13919», "", none⟩, ⟨UsLaw.Usc.T10.«s12304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13920», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13922», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13922», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13922», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13922», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13911», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13923», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13926», "6/b", some 15⟩, ⟨UsLaw.Pres.Eo.«13818», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13930», "5/a/i", some 22⟩, ⟨UsLaw.Cfr.T45.«s1356.71», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13930», "5/a/i", some 22⟩, ⟨UsLaw.Cfr.T45.«s1355.31», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13932», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13932», "4/a", some 10⟩, ⟨UsLaw.Usc.T5.«s2102», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13936», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13936», "2/a", some 2⟩, ⟨UsLaw.Usc.T19.«s1304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13936», "3/a", some 4⟩, ⟨UsLaw.Cfr.T8.«s212.4», "i", some 58⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13936», "7", some 24⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "2/a", some 3⟩, ⟨UsLaw.Usc.T41.«s3304», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "5", some 31⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "7/a", some 40⟩, ⟨UsLaw.Usc.T21.«s360», "a/1", some 1⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "7/a", some 40⟩, ⟨UsLaw.Usc.T42.«s247d–6a», "a/2/A", some 3⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "7/a", some 40⟩, ⟨UsLaw.Usc.T42.«s247d–6d», "i/7", some 133⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13944», "7/a", some 40⟩, ⟨UsLaw.Usc.T42.«s247d–6b», "c/1/B", some 70⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13948», "4", some 5⟩, ⟨UsLaw.Usc.T42.«s1315a», "b/2/A", some 14⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13949», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13949», "", none⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13949», "3", some 8⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13949», "5", some 11⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13949», "7", some 14⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13941», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«13937», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«13938», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«13939», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«13948», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«13877», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13879», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13941», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13890», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13861», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13887», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13951», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«13944», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "", none⟩, ⟨UsLaw.Pres.Eo.«13817», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "3", some 11⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "4/a/ii", some 14⟩, ⟨UsLaw.Usc.T42.«s16513», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "7", some 20⟩, ⟨UsLaw.Pres.Eo.«13817», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13953», "8/a", some 22⟩, ⟨UsLaw.Pres.Eo.«13817», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13955», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13855», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13959», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13960», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13859», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13960», "8/b", some 21⟩, ⟨UsLaw.Usc.T50.«s3003», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13961», "6", some 13⟩, ⟨UsLaw.Pres.Eo.«13618», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13961», "6/a", some 14⟩, ⟨UsLaw.Pres.Eo.«13618», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13961», "6/b", some 15⟩, ⟨UsLaw.Pres.Eo.«13618», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13961», "7", some 16⟩, ⟨UsLaw.Pres.Eo.«13618», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13965», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«11582», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13966», "", none⟩, ⟨UsLaw.Usc.T5.«s305», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13966», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13966», "5/b", some 21⟩, ⟨UsLaw.Usc.T44.«s3502», "1", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13966», "5/b", some 21⟩, ⟨UsLaw.Usc.T44.«s3502», "5", some 18⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13976», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13855», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13981», "6/c", some 22⟩, ⟨UsLaw.Usc.T50.«s3003», "4", some 3⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13982», "1", some 0⟩, ⟨UsLaw.Usc.T38.«s1710», "e/1/D", some 32⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13983», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13984», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13984», "", none⟩, ⟨UsLaw.Pres.Eo.«13694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«13984», "6", some 44⟩, ⟨UsLaw.Pres.Eo.«13694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14001», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14005», "2/a", some 2⟩, ⟨UsLaw.Usc.T44.«s3502», "1", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14005», "2/a", some 2⟩, ⟨UsLaw.Usc.T44.«s3502», "5", some 18⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14005», "4/c/ii/2", some 18⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14014», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14014», "3/b", some 20⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14014», "9", some 28⟩, ⟨UsLaw.Pres.Eo.«13742», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14017», "3/b/iii", some 6⟩, ⟨UsLaw.Pres.Eo.«13953», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14017», "3/b/iv", some 7⟩, ⟨UsLaw.Pres.Eo.«14001», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14017», "4/a/i", some 11⟩, ⟨UsLaw.Pres.Eo.«13806», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14017», "4/a/ii", some 12⟩, ⟨UsLaw.Pres.Eo.«14001», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14017», "6/a", some 43⟩, ⟨UsLaw.Pres.Eo.«13953», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14024», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14024», "3/b", some 32⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14025», "3/a", some 28⟩, ⟨UsLaw.Usc.T44.«s3502», "1", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14032», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14032», "", none⟩, ⟨UsLaw.Pres.Eo.«13959», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "", none⟩, ⟨UsLaw.Pres.Eo.«13219», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "", none⟩, ⟨UsLaw.Pres.Eo.«13304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "3", some 11⟩, ⟨UsLaw.Pres.Eo.«13219», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "3", some 11⟩, ⟨UsLaw.Pres.Eo.«13304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "4/b", some 13⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "7", some 18⟩, ⟨UsLaw.Pres.Eo.«13219», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14033», "7", some 18⟩, ⟨UsLaw.Pres.Eo.«13304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14034», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14034», "", none⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14034», "2/d", some 4⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "", none⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "1/a/i/A", some 2⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "1/a/i/B", some 3⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "1/a/v/D", some 11⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "3", some 18⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "4/d", some 21⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14038», "7", some 26⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14039», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14039», "", none⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14039», "5", some 7⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14039», "7", some 10⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14040», "3/a", some 7⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14040», "3/b/i", some 9⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14040», "3/b/iii", some 11⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14046», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14046», "4/b", some 28⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14047», "", none⟩, ⟨UsLaw.Usc.T42.«s264», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14047», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13295», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14047», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13375», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14047», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13674», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14051», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14051», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14051», "2", some 1⟩, ⟨UsLaw.Usc.T50.«s98f», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14051», "4/b", some 5⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14054», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14054», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12862», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13571», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13707», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/i", some 61⟩, ⟨UsLaw.Usc.T5.«s306», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/iii", some 63⟩, ⟨UsLaw.Usc.T31.«s1115», "g", some 50⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/iv", some 64⟩, ⟨UsLaw.Usc.T31.«s1120», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/v", some 65⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/vi", some 66⟩, ⟨UsLaw.Usc.T5.«s4312», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/a/vi", some 66⟩, ⟨UsLaw.Usc.T5.«s4302», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14058», "7/b", some 68⟩, ⟨UsLaw.Pres.Eo.«13707», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14059», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14059», "4/b", some 23⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14064», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Pres.Eo.«13660», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Pres.Eo.«13661», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Pres.Eo.«13662», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Pres.Eo.«13685», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "", none⟩, ⟨UsLaw.Pres.Eo.«13849», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "6/b", some 18⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "7", some 19⟩, ⟨UsLaw.Pres.Eo.«13660», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "7", some 19⟩, ⟨UsLaw.Pres.Eo.«13661», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "9", some 22⟩, ⟨UsLaw.Pres.Eo.«13660», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14065», "9", some 22⟩, ⟨UsLaw.Pres.Eo.«13661», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14066», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14066», "", none⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14066», "", none⟩, ⟨UsLaw.Pres.Eo.«14039», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14068», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14068», "", none⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14068», "", none⟩, ⟨UsLaw.Pres.Eo.«14039», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14068», "", none⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14071», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14071», "", none⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14071», "", none⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14071», "", none⟩, ⟨UsLaw.Pres.Eo.«14039», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14071», "", none⟩, ⟨UsLaw.Pres.Eo.«14068», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14073», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14073», "4/b", some 13⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14078», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14078», "", none⟩, ⟨UsLaw.Pres.Eo.«13698», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14078», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13698», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14078», "7/b", some 36⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14080», "2", some 1⟩, ⟨UsLaw.Usc.T44.«s3502», "1", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14083», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14083», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14034», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14083», "2/a/ii", some 4⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14083», "3/b/ii/B", some 21⟩, ⟨UsLaw.Pres.Eo.«14028», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«9158», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "2", some 10⟩, ⟨UsLaw.Pres.Eo.«8809», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "3", some 13⟩, ⟨UsLaw.Pres.Eo.«10694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "4", some 14⟩, ⟨UsLaw.Pres.Eo.«11046», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "5", some 16⟩, ⟨UsLaw.Pres.Eo.«13830», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14085», "6", some 39⟩, ⟨UsLaw.Pres.Eo.«11545», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14086», "4/e", some 149⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14086», "4/l", some 155⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14086», "5/g", some 161⟩, ⟨UsLaw.Pres.Eo.«13526», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "", none⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "1", some 0⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "5", some 10⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "6", some 11⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14088», "7", some 12⟩, ⟨UsLaw.Pres.Eo.«13851», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14097», "", none⟩, ⟨UsLaw.Pres.Eo.«14059», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14097», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14059», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14097», "1", some 0⟩, ⟨UsLaw.Usc.T10.«s12302», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "", none⟩, ⟨UsLaw.Pres.Eo.«13067», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "", none⟩, ⟨UsLaw.Pres.Eo.«13400», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "4", some 21⟩, ⟨UsLaw.Pres.Eo.«13067», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "4", some 21⟩, ⟨UsLaw.Pres.Eo.«13400», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "6/b", some 25⟩, ⟨UsLaw.Pres.Proc.«8693», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "8", some 28⟩, ⟨UsLaw.Pres.Eo.«13067», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "8", some 28⟩, ⟨UsLaw.Pres.Eo.«13400», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "11", some 31⟩, ⟨UsLaw.Pres.Eo.«13761», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14098», "11", some 31⟩, ⟨UsLaw.Pres.Eo.«13804», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14100», "2/a/v", some 7⟩, ⟨UsLaw.Pres.Eo.«13832», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14100», "3/a", some 10⟩, ⟨UsLaw.Pres.Eo.«13562», "", none⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14104», "7/b", some 24⟩, ⟨UsLaw.Pres.Eo.«14005», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14105», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2118», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2101», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2101», "a/1", some 1⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2121», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2104», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T14.«s2150», "f", some 5⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "1/a", some 1⟩, ⟨UsLaw.Usc.T10.«s571», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "2/a", some 2⟩, ⟨UsLaw.Usc.T14.«s2125», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14106», "2/b", some 3⟩, ⟨UsLaw.Usc.T14.«s3733», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14107», "", none⟩, ⟨UsLaw.Usc.T5.«s8425», "e", some 6⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14107», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s8425», "e", some 6⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14107», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s8425», "b/1", some 2⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11145», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11287», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12131», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12216», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12382», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12829», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12905», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12915», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12916», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12963», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12994», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13112», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13179», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13231», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Eo.«13265», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Eo.«13540», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Eo.«13549», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Eo.«13675», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«6920», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«8947», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«9559», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«10533», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14109», "1/r", some 2⟩, ⟨UsLaw.Pres.Proc.«10606», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14111», "8/a", some 49⟩, ⟨UsLaw.Usc.T5.«s105», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14111», "8/a", some 49⟩, ⟨UsLaw.Usc.T5.«s2105», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Pres.Eo.«14039», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Pres.Eo.«14068», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "", none⟩, ⟨UsLaw.Pres.Eo.«14071», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "2", some 10⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14114», "3", some 11⟩, ⟨UsLaw.Pres.Eo.«14068», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "", none⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "", none⟩, ⟨UsLaw.Pres.Eo.«14034», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "2/b/vii", some 15⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "2/b/vii", some 15⟩, ⟨UsLaw.Pres.Eo.«14034», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "2/b/vii", some 15⟩, ⟨UsLaw.Pres.Eo.«13913», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "3/a/i", some 30⟩, ⟨UsLaw.Pres.Eo.«13913», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "3/a/ii", some 31⟩, ⟨UsLaw.Pres.Eo.«13913», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14117», "3/a/iii", some 32⟩, ⟨UsLaw.Pres.Eo.«13913», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14118», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "3/a", some 4⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "3/b", some 5⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "4/b/iii", some 38⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "4/d", some 41⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14123», "4/d/iv", some 45⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14128», "", none⟩, ⟨UsLaw.Pres.Eo.«14125», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14129», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«11582», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12793», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13286», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2", some 3⟩, ⟨UsLaw.Pres.Eo.«11926», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2", some 3⟩, ⟨UsLaw.Pres.Eo.«13286», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2", some 3⟩, ⟨UsLaw.Pres.Eo.«13373», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2/a", some 4⟩, ⟨UsLaw.Pres.Eo.«12793», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2/b", some 5⟩, ⟨UsLaw.Pres.Eo.«12793», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14131», "2/d", some 7⟩, ⟨UsLaw.Pres.Eo.«12793», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14133», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«11582», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14140», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14140», "", none⟩, ⟨UsLaw.Pres.Eo.«13219», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14140», "", none⟩, ⟨UsLaw.Pres.Eo.«13304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14140», "", none⟩, ⟨UsLaw.Pres.Eo.«14033», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14140», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14033», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14142», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14142», "", none⟩, ⟨UsLaw.Pres.Eo.«13894», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14142», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13894», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14028», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "2/b", some 3⟩, ⟨UsLaw.Pres.Eo.«14028», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "3/b", some 22⟩, ⟨UsLaw.Pres.Eo.«14028», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "7/b/ii", some 112⟩, ⟨UsLaw.Cfr.T47.«s8.203», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "9", some 116⟩, ⟨UsLaw.Pres.Eo.«13694», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "9", some 116⟩, ⟨UsLaw.Pres.Eo.«13757», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "9", some 116⟩, ⟨UsLaw.Pres.Eo.«13984», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14144», "10/r", some 134⟩, ⟨UsLaw.Pres.Eo.«14028», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14146», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13961», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14147», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14147», "3/b", some 4⟩, ⟨UsLaw.Usc.T50.«s3003», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14149», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14152», "2/a", some 2⟩, ⟨UsLaw.Usc.T50.«s3003», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14153», "3/b/xvi", some 23⟩, ⟨UsLaw.Usc.T43.«s1629g–1», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14156», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14156», "5/i", some 13⟩, ⟨UsLaw.Cfr.T50.«s402.05», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14156», "7/b", some 21⟩, ⟨UsLaw.Usc.T10.«s2808», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14157», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14157», "3/a", some 8⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14158», "2/a", some 2⟩, ⟨UsLaw.Usc.T5.«s551», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14158», "3/b", some 5⟩, ⟨UsLaw.Usc.T5.«s3161», "", none⟩⟩,
@@ -78,11 +447,18 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14173», "3/a/iii", some 6⟩, ⟨UsLaw.Pres.Eo.«11478», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14173», "3/b/iii", some 14⟩, ⟨UsLaw.Pres.Eo.«13279», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14173», "3/b/iv/A", some 16⟩, ⟨UsLaw.Usc.T31.«s3729», "b/4", some 29⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14177», "4/b", some 14⟩, ⟨UsLaw.Pres.Eo.«12968», "", none⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14181», "2/b", some 3⟩, ⟨UsLaw.Usc.T16.«s1536», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14187», "8/a", some 23⟩, ⟨UsLaw.Usc.T18.«s116», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14188», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13899», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14188», "3/a", some 3⟩, ⟨UsLaw.Pres.Eo.«13899», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14190», "2/c", some 11⟩, ⟨UsLaw.Cfr.T34.«s77.1», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14192», "4", some 5⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14192», "4/a", some 6⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14192», "6/b", some 11⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14193», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14193», "", none⟩, ⟨UsLaw.Pres.Eo.«14157», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14193», "", none⟩, ⟨UsLaw.Usc.T19.«s1321», "", none⟩⟩,
@@ -132,7 +508,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14214», "2/a", some 2⟩, ⟨UsLaw.Cfr.T34.«s77.1», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14215», "2/a", some 2⟩, ⟨UsLaw.Usc.T5.«s2105», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14215», "2/a", some 2⟩, ⟨UsLaw.Usc.T44.«s3502», "5", some 18⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14215», "3/a", some 4⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14219», "2/b", some 10⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14219», "4", some 13⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14219», "6/b", some 17⟩, ⟨UsLaw.Pres.Eo.«14158», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14219», "6/b", some 17⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14221», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13877», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14221», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«13877», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14222», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14158», "", none⟩⟩,
@@ -161,7 +541,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14239», "3/b", some 4⟩, ⟨UsLaw.Pres.Eo.«14149», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14239», "3/b/iii", some 7⟩, ⟨UsLaw.Pres.Eo.«14017», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14239», "3/b/iv", some 8⟩, ⟨UsLaw.Pres.Eo.«14123», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14239», "3/c/i", some 10⟩, ⟨UsLaw.Pres.Eo.«13618», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14239», "3/c/ii", some 11⟩, ⟨UsLaw.Pres.Eo.«13961», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14239», "3/c/iv", some 13⟩, ⟨UsLaw.Pres.Eo.«14146», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14239», "3/c/iv", some 13⟩, ⟨UsLaw.Pres.Eo.«13961», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14239», "3/d/i", some 15⟩, ⟨UsLaw.Pres.Eo.«12656», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14240», "2/a", some 2⟩, ⟨UsLaw.Usc.T44.«s3502», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14241», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -184,13 +567,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14251», "4/a", some 30⟩, ⟨UsLaw.Pres.Eo.«12171», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14251», "5/b", some 36⟩, ⟨UsLaw.Usc.T5.«s7103», "b", some 56⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14251», "6/a", some 38⟩, ⟨UsLaw.Usc.T22.«s4116», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14251», "6/a", some 38⟩, ⟨UsLaw.Usc.T5.«s7121», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14251», "6/a", some 38⟩, ⟨UsLaw.Usc.T5.«s7121», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14251», "6/a", some 38⟩, ⟨UsLaw.Usc.T5.«s7122», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14251», "7", some 39⟩, ⟨UsLaw.Pres.Eo.«12171», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14252», "3/b/viii", some 21⟩, ⟨UsLaw.Pres.Eo.«14189», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14252», "3/b/viii", some 21⟩, ⟨UsLaw.Pres.Eo.«14189», "", none⟩⟩]
+theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
+
+noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14250», "3/b/ii", some 8⟩, ⟨UsLaw.Pres.Eo.«14147», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14250», "4", some 9⟩, ⟨UsLaw.Pres.Eo.«14230», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14256», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -205,6 +588,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14257», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«10895», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«10896», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14257», "3/b", some 4⟩, ⟨UsLaw.Pres.Proc.«10908», "", none⟩⟩,
@@ -238,6 +622,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14266», "4", some 4⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14266», "4/a", some 5⟩, ⟨UsLaw.Pres.Eo.«14256», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14267», "2/a", some 2⟩, ⟨UsLaw.Usc.T44.«s3502», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14267», "3/b", some 12⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14267», "3/b", some 12⟩, ⟨UsLaw.Pres.Eo.«14219», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14269», "20", some 54⟩, ⟨UsLaw.Pres.Eo.«14192», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14270», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14158», "", none⟩⟩,
@@ -263,6 +648,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14227», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14232», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Proc.«9980», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Proc.«10895», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14289», "2/a", some 2⟩, ⟨UsLaw.Pres.Proc.«10896», "", none⟩⟩,
@@ -270,6 +656,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14291», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13798», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14293», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13944», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14294», "3/a", some 4⟩, ⟨UsLaw.Usc.T5.«s105», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14294», "5/b", some 12⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14297», "5/b/iii", some 9⟩, ⟨UsLaw.Pres.Eo.«14273», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14298», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14298», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
@@ -306,11 +693,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14306», "3", some 13⟩, ⟨UsLaw.Pres.Eo.«13984», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14306», "3", some 13⟩, ⟨UsLaw.Pres.Eo.«14144», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14308», "3/b/ii", some 8⟩, ⟨UsLaw.Pres.Eo.«14239», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14308», "3/b/ii", some 8⟩, ⟨UsLaw.Pres.Eo.«14225», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14309», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+  ⟨⟨UsLaw.Pres.Eo.«14308», "3/b/ii", some 8⟩, ⟨UsLaw.Pres.Eo.«14225», "", none⟩⟩]
+theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
-noncomputable def r2 : List Ref := [
+noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14309», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14309», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14309», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14309», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
@@ -380,6 +767,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14326», "2/b", some 3⟩, ⟨UsLaw.Pres.Eo.«14298», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14326», "5/a", some 9⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14326», "5/b", some 10⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14327», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«13265», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14329», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14329», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14066», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14329», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14024», "", none⟩⟩,
@@ -428,12 +816,12 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14345», "6/b", some 20⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14345», "6/b", some 20⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14345», "6/b", some 20⟩, ⟨UsLaw.Pres.Proc.«9888», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14345», "6/b", some 20⟩, ⟨UsLaw.Pres.Proc.«10962», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14346», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14346», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩]
-theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+  ⟨⟨UsLaw.Pres.Eo.«14345», "6/b", some 20⟩, ⟨UsLaw.Pres.Proc.«10962», "", none⟩⟩]
+theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
-noncomputable def r3 : List Ref := [
+noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14346», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14346», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14257», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14346», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14326», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14346», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9704», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14346», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«9705», "", none⟩⟩,
@@ -453,9 +841,14 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14352», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14258», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14352», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14310», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14352», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14350», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11145», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12382», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12829», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12905», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12963», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«12994», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13179», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13265», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13540», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«13549», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14354», "1/a", some 1⟩, ⟨UsLaw.Pres.Proc.«9558», "", none⟩⟩,
@@ -508,9 +901,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14374», "", none⟩, ⟨UsLaw.Pres.Eo.«14349», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14377», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14181», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14377», "4/a", some 8⟩, ⟨UsLaw.Pres.Eo.«14181», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14378», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14180», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14380», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14380», "5", some 13⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14382», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14382», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«12957», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14382», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13059», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14382», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13902», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14382», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«13553», "", none⟩⟩,
@@ -544,7 +939,10 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14388», "5/a", some 5⟩, ⟨UsLaw.Pres.Eo.«14324», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14388», "5/b", some 6⟩, ⟨UsLaw.Pres.Eo.«14324», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14193», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14193», "", none⟩⟩]
+theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
+
+noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14194», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14195», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14245», "", none⟩⟩,
@@ -553,10 +951,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14329», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14380», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14382», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«14389», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14193», "", none⟩⟩]
-theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
-
-noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«14389», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14193», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14194», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14195», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14389», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14245», "", none⟩⟩,
@@ -573,6 +968,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«14391», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«14156», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14391», "3", some 2⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14397», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14180», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«14397», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14378», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14398», "6", some 7⟩, ⟨UsLaw.Usc.T31.«s3729», "b/4", some 29⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14403», "2/b/i/A", some 4⟩, ⟨UsLaw.Cfr.T29.«s2550.404c-5», "e/4/ii", some 44⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«14403», "2/b/i/B", some 5⟩, ⟨UsLaw.Cfr.T29.«s2550.404c-5», "e/4/iv", some 46⟩⟩,
@@ -652,12 +1048,28 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«12188», "d", some 9⟩, ⟨UsLaw.Pres.Eo.«11703», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12188», "e", some 27⟩, ⟨UsLaw.Pres.Eo.«11846», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12188», "f", some 28⟩, ⟨UsLaw.Pres.Eo.«11858», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12196», "p1", some 0⟩, ⟨UsLaw.Usc.T29.«s668», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12231», "p1", some 0⟩, ⟨UsLaw.Stat.C96.«294», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12261», "", none⟩, ⟨UsLaw.Stat.C96.«294», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12292», "4/b", some 10⟩, ⟨UsLaw.Usc.T5.«s5921», "3", some 2⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12501», "9/b", some 47⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12715», "p1", some 0⟩, ⟨UsLaw.Usc.T10.«s2606», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12721», "3", some 2⟩, ⟨UsLaw.Cfr.T5.«s8.2», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "", none⟩, ⟨UsLaw.Stat.C101.«509», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s5303», "g", some 13⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "2/a", some 5⟩, ⟨UsLaw.Usc.T5.«s5304», "d/1", some 29⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "2/a", some 5⟩, ⟨UsLaw.Usc.T5.«s5304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "2/b", some 6⟩, ⟨UsLaw.Usc.T5.«s5302», "1", some 0⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "2/b", some 6⟩, ⟨UsLaw.Usc.T5.«s5304», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "4", some 9⟩, ⟨UsLaw.Usc.T5.«s5527», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "4", some 9⟩, ⟨UsLaw.Usc.T5.«s5525», "", none⟩⟩]
+theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
+
+noncomputable def r8 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«12748», "4", some 9⟩, ⟨UsLaw.Usc.T5.«s5524a», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "4", some 9⟩, ⟨UsLaw.Stat.C101.«509», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "7/a", some 15⟩, ⟨UsLaw.Stat.C101.«509», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Eo.«12748», "7/b", some 16⟩, ⟨UsLaw.Stat.C101.«509», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12764», "", none⟩, ⟨UsLaw.Usc.T5.«s5304», "e", some 39⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12764», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s5304», "e/1", some 40⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12789», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
@@ -676,12 +1088,9 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Pres.Eo.«12870», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12881», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12884», "", none⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Eo.«12889», "", none⟩, ⟨UsLaw.Usc.T3.«s302», "", none⟩⟩]
-theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
-
-noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Pres.Eo.«12889», "", none⟩, ⟨UsLaw.Usc.T3.«s302», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12889», "4", some 3⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Eo.«12889», "6/b", some 25⟩, ⟨UsLaw.Usc.T28.«s1498», "", none⟩⟩]
-theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
+theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Pres.Eo.R1

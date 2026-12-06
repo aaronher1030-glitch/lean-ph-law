@@ -14,7 +14,7 @@ noncomputable def «13494» : Sec := ⟨"/us/pres/eo/13494", .inForce, [("1", .i
 /-- Nondisplacement of Qualified Workers Under Service Contracts -/
 noncomputable def «13495» : Sec := ⟨"/us/pres/eo/13495", .repealed, []⟩
 /-- Notification of Employee Rights Under Federal Labor Laws -/
-noncomputable def «13496» : Sec := ⟨"/us/pres/eo/13496", .repealed, []⟩
+noncomputable def «13496» : Sec := ⟨"/us/pres/eo/13496", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("6", .inForce), ("6/a", .inForce), ("7", .inForce), ("7/a", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("15/a", .inForce), ("15/a/i", .inForce), ("15/a/ii", .inForce), ("15/b", .inForce), ("16", .inForce)]⟩
 /-- Revocation of Certain Executive Orders Concerning Regulatory Planning and Review -/
 noncomputable def «13497» : Sec := ⟨"/us/pres/eo/13497", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
 /-- Amendments to Executive Order 13199 and Establishment of the President's Advisory Council for Faith-Based and Neighborho -/
@@ -54,7 +54,7 @@ noncomputable def «13514» : Sec := ⟨"/us/pres/eo/13514", .repealed, []⟩
 /-- Increasing Participation of Asian Americans and Pacific Islanders in Federal Programs -/
 noncomputable def «13515» : Sec := ⟨"/us/pres/eo/13515", .repealed, []⟩
 /-- Amending Executive Order 13462 -/
-noncomputable def «13516» : Sec := ⟨"/us/pres/eo/13516", .repealed, []⟩
+noncomputable def «13516» : Sec := ⟨"/us/pres/eo/13516", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
 /-- Amendments to Executive Orders 13183 and 13494 -/
 noncomputable def «13517» : Sec := ⟨"/us/pres/eo/13517", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce)]⟩
 /-- Employment of Veterans in the Federal Government -/
@@ -74,7 +74,7 @@ noncomputable def «13524» : Sec := ⟨"/us/pres/eo/13524", .inForce, [("p1", .
 /-- Adjustments of Certain Rates of Pay -/
 noncomputable def «13525» : Sec := ⟨"/us/pres/eo/13525", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
 /-- Correction -/
-noncomputable def «13526» : Sec := ⟨"/us/pres/eo/13526", .repealed, []⟩
+noncomputable def «13526» : Sec := ⟨"/us/pres/eo/13526", .inForce, [("p1", .inForce)]⟩
 /-- Establishing Federal Capability for the Timely Provision of Medical Countermeasures Following a Biological Attack -/
 noncomputable def «13527» : Sec := ⟨"/us/pres/eo/13527", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/a/i", .inForce), ("5/b", .inForce), ("5/c", .inForce)]⟩
 /-- Establishment of the Council of Governors -/
@@ -156,7 +156,7 @@ noncomputable def «13565» : Sec := ⟨"/us/pres/eo/13565", .inForce, [("1", .i
 /-- Blocking Property and Prohibiting Certain Transactions Related to Libya -/
 noncomputable def «13566» : Sec := ⟨"/us/pres/eo/13566", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/i", .inForce), ("1/a/ii", .inForce), ("1/a/iii", .inForce), ("1/a/iv", .inForce), ("1/a/v", .inForce), ("1/a/vi", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("6", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("8", .inForce), ("9", .inForce), ("9/a", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce)]⟩
 /-- Periodic Review of Individuals Detained at Guantánamo Bay Naval Station Pursuant to the Authorization for Use of Militar -/
-noncomputable def «13567» : Sec := ⟨"/us/pres/eo/13567", .repealed, []⟩
+noncomputable def «13567» : Sec := ⟨"/us/pres/eo/13567", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/1", .inForce), ("3/a/2", .inForce), ("3/a/3", .inForce), ("3/a/4", .inForce), ("3/a/5", .inForce), ("3/a/6", .inForce), ("3/a/7", .inForce), ("3/a/8", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/a/1", .inForce), ("5/a/2", .inForce), ("5/a/3", .inForce), ("5/a/4", .inForce), ("5/b", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/b", .inForce), ("10", .inForce), ("10/a", .inForce), ("10/b", .inForce), ("10/d", .inForce)]⟩
 /-- Extending Provisions of the International Organizations Immunities Act to the Office of the High Representative in Bosni -/
 noncomputable def «13568» : Sec := ⟨"/us/pres/eo/13568", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Amendments to Executive Orders 12824, 12835, 12859, and 13532, Reestablishment Pursuant to Executive Order 13498, and Re -/
@@ -204,7 +204,7 @@ noncomputable def «13589» : Sec := ⟨"/us/pres/eo/13589", .inForce, [("1", .i
 /-- Authorizing the Imposition of Certain Sanctions With Respect to the Provision of Goods, Services, Technology, or Support -/
 noncomputable def «13590» : Sec := ⟨"/us/pres/eo/13590", .repealed, []⟩
 /-- Continuance of Certain Federal Advisory Committees -/
-noncomputable def «13591» : Sec := ⟨"/us/pres/eo/13591", .repealed, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «13591» : Sec := ⟨"/us/pres/eo/13591", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
 /-- Improving American Indian and Alaska Native Educational Opportunities and Strengthening Tribal Colleges and Universities -/
 noncomputable def «13592» : Sec := ⟨"/us/pres/eo/13592", .repealed, []⟩
 /-- 2011 Amendments to the Manual for Courts-Martial, United States -/
@@ -258,7 +258,7 @@ noncomputable def «13616» : Sec := ⟨"/us/pres/eo/13616", .inForce, [("1", .i
 /-- Blocking Property of the Government of the Russian Federation Relating to the Disposition of Highly Enriched Uranium Ext -/
 noncomputable def «13617» : Sec := ⟨"/us/pres/eo/13617", .repealed, []⟩
 /-- Assignment of National Security and Emergency Preparedness Communications Functions -/
-noncomputable def «13618» : Sec := ⟨"/us/pres/eo/13618", .repealed, [("1", .inForce), ("2", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("5/b", .inForce), ("6", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/b/i", .inForce), ("7/b/ii", .inForce), ("7/e", .inForce)]⟩
+noncomputable def «13618» : Sec := ⟨"/us/pres/eo/13618", .inForce, [("1", .inForce), ("2", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("5/b", .inForce), ("6", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/b/i", .inForce), ("7/b/ii", .inForce), ("7/e", .inForce)]⟩
 /-- Blocking Property of Persons Threatening the Peace, Security, or Stability of Burma -/
 noncomputable def «13619» : Sec := ⟨"/us/pres/eo/13619", .repealed, []⟩
 /-- Taking Additional Steps to Address the National Emergency With Respect to Somalia -/
@@ -486,7 +486,7 @@ noncomputable def «13730» : Sec := ⟨"/us/pres/eo/13730", .inForce, [("1", .i
 /-- Global Entrepreneurship -/
 noncomputable def «13731» : Sec := ⟨"/us/pres/eo/13731", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce), ("8/b/i", .inForce), ("8/b/ii", .inForce), ("8/b/iii", .inForce), ("8/b/iv", .inForce), ("8/b/v", .inForce), ("8/b/vi", .inForce), ("8/b/vii", .inForce), ("8/b/viii", .inForce), ("8/b/ix", .inForce), ("8/b/x", .inForce), ("8/b/xi", .inForce), ("8/b/xii", .inForce), ("8/c", .inForce), ("8/c/i", .inForce), ("8/c/ii", .inForce), ("8/c/iii", .inForce), ("8/e", .inForce), ("8/e/i", .inForce), ("8/e/ii", .inForce), ("8/f", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/a/i", .inForce), ("9/a/ii", .inForce), ("9/b", .inForce)]⟩
 /-- United States Policy on Pre- and Post-Strike Measures To Address Civilian Casualties in U.S. Operations Involving the Us -/
-noncomputable def «13732» : Sec := ⟨"/us/pres/eo/13732", .repealed, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/a/iii", .inForce), ("2/a/iv", .inForce), ("2/a/v", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("2/b/iii", .inForce), ("2/b/iv", .inForce), ("3", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce)]⟩
+noncomputable def «13732» : Sec := ⟨"/us/pres/eo/13732", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/a/iii", .inForce), ("2/a/iv", .inForce), ("2/a/v", .inForce), ("2/b", .inForce), ("2/b/i", .inForce), ("2/b/ii", .inForce), ("2/b/iii", .inForce), ("2/b/iv", .inForce), ("3", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce)]⟩
 /-- Delegation of Certain Authorities and Assignment of Certain Functions Under the Trade Facilitation and Trade Enforcement -/
 noncomputable def «13733» : Sec := ⟨"/us/pres/eo/13733", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/i", .inForce), ("3/a/ii", .inForce), ("3/b", .inForce)]⟩
 /-- Amending Executive Order 13675 To Expand Membership on the President's Advisory Council on Doing Business in Africa -/
@@ -544,7 +544,7 @@ noncomputable def «13759» : Sec := ⟨"/us/pres/eo/13759", .inForce, [("1", .i
 /-- Exclusions From the Federal Labor-Management Relations Program -/
 noncomputable def «13760» : Sec := ⟨"/us/pres/eo/13760", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/1", .inForce), ("2/c/2", .inForce), ("2/c/3", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("2/k", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/a/4", .inForce), ("2/a/5", .inForce), ("2/a/6", .inForce), ("2/a/7", .inForce), ("2/l", .inForce), ("2/a/3/A", .inForce), ("2/a/3/B", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("2/b/3", .inForce), ("2/b/4", .inForce), ("2/b/5", .inForce), ("2/b/5/A", .inForce), ("2/b/5/B", .inForce), ("2/b/6", .inForce), ("2/f/1", .inForce), ("2/f/1/A", .inForce), ("2/f/1/B", .inForce), ("2/f/2", .inForce), ("2/f/2/A", .inForce), ("2/f/2/B", .inForce), ("2/j/1", .inForce), ("2/j/2", .inForce), ("2/j/3", .inForce), ("2/j/4", .inForce), ("2/j/5", .inForce), ("2/j/6", .inForce), ("2/j/7", .inForce), ("2/j/8", .inForce), ("2/k/1", .inForce), ("2/k/1/A", .inForce), ("2/k/1/B", .inForce), ("2/k/1/C", .inForce), ("2/k/1/C/i", .inForce), ("2/k/1/I", .inForce), ("2/k/1/II", .inForce), ("2/ii", .inForce), ("2/ii/I", .inForce), ("2/ii/II", .inForce), ("2/ii/D", .inForce), ("2/ii/D/2", .inForce), ("2/ii/A", .inForce), ("2/ii/B", .inForce), ("2/ii/C", .inForce), ("2/ii/E", .inForce), ("2/ii/F", .inForce), ("2/ii/G", .inForce), ("2/ii/H", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/i", .inForce), ("3/a/ii", .inForce), ("3/b", .inForce)]⟩
 /-- Recognizing Positive Actions by the Government of Sudan and Providing for the Revocation of Certain Sudan-Related Sancti -/
-noncomputable def «13761» : Sec := ⟨"/us/pres/eo/13761", .repealed, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11/a", .inForce), ("11/b", .inForce), ("12/a", .inForce), ("12/b", .inForce)]⟩
+noncomputable def «13761» : Sec := ⟨"/us/pres/eo/13761", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11/a", .inForce), ("11/b", .inForce), ("12/a", .inForce), ("12/b", .inForce)]⟩
 /-- Providing an Order of Succession Within the Department of Justice -/
 noncomputable def «13762» : Sec := ⟨"/us/pres/eo/13762", .repealed, []⟩
 /-- Providing an Order of Succession Within the Environmental Protection Agency -/

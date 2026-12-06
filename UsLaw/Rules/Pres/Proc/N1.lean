@@ -2,7 +2,6 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T50.S8
 import UsLaw.Pres.Eo.S0
 import UsLaw.Pres.Eo.S1
-import UsLaw.Pres.Eo.S2
 import UsLaw.Pres.Proc.S0
 import UsLaw.Usc.T16.S0
 import UsLaw.Usc.T16.S1
@@ -23,6 +22,20 @@ import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Pres.Proc.N1
 open UsLaw
+
+noncomputable def c_7626 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«7626»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Proc.«7626», "4/1", some 4⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex I", refs := [⟨UsLaw.Usc.T19.«s2703», "b/2/A", some 29⟩], quote := "the HTS is modified as provided in Annex I" },
+        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex II", refs := [⟨UsLaw.Usc.T19.«s3721», "b", some 1⟩], quote := "the HTS is modified as provided in Annex II" },
+        { kind := .effect, who := "previous proclamations and Executive Orders", what := "amended: superseded to extent of inconsistency", quote := "superseded to the extent of such" },
+        { kind := .effect, who := "/us/pres/proc/7626", what := "effective on or after August 6, 2002", when := "on or after 2002-08-06", quote := "effective with respect to eligible articles entered" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_7637 : Coverage :=
   { sec := UsLaw.Pres.Proc.«7637»,
@@ -264,6 +277,19 @@ noncomputable def c_7750 : Coverage :=
       { loc := ⟨UsLaw.Pres.Proc.«7750», "7", some 7⟩, rules := [{ kind := .effect, who := "/us/pres/proc/7750", what := "effective immediately", when := "2004-01-12", quote := "This proclamation is effective immediately." }] },
       { loc := ⟨UsLaw.Pres.Proc.«7750», "8", some 8⟩, rules := [{ kind := .other, who := "the United States", what := "creates no enforceable right or benefit", quote := "not intended to, and does not," }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_7757 : Coverage :=
+  { sec := UsLaw.Pres.Proc.«7757»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "1", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "2", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "3", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "4", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "5", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "6", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Pres.Proc.«7757», "7", some 6⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_7758 : Coverage :=
   { sec := UsLaw.Pres.Proc.«7758»,
@@ -3106,67 +3132,14 @@ noncomputable def c_9333 : Coverage :=
       { loc := ⟨UsLaw.Pres.Proc.«9333», "16/16", some 31⟩, rules := [{ kind := .effect, who := "/us/pres/proc/9333", what := "supersedes inconsistent provisions of prior proclamations and Executive Orders", quote := "Any provisions of previous proclamations and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
-noncomputable def c_9383 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«9383»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "6", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "7", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "8", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "9", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "10", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "11", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "12", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "13", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "14", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "15", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "16", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "17", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "18", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "19", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "20", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "21", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/1", some 21⟩, rules := [{ kind := .effect, who := "the Republic of Burundi", what := "designation as beneficiary sub-Saharan African country terminated", when := "effective on January 1, 2016", refs := [⟨UsLaw.Usc.T19.«s2466a», "", none⟩], quote := "designation of Burundi as a beneficiary" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: general note 16(a) modified deleting Republic of Burundi", when := "beginning on January 1, 2016", quote := "general note 16(a) to the" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex I", quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex II", refs := [⟨UsLaw.Pres.Eo.«13651», "", none⟩], quote := "HTS is modified as provided in" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as provided in Annex III", quote := "HTS is modified as provided in" },
-        { kind := .effect, who := "eligible agricultural products of Israel", what := "Annex III HTS modifications effective for entered or withdrawn goods", when := "on or after January 1, 2016", scope := "Israel", quote := "effective with respect to eligible agricultural" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/1/b", some 22⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "subchapter VII of chapter 99 continues in effect through 2016-12-31", when := "through December 31, 2016", quote := "shall continue in effect through December" }] },
-      { loc := ⟨UsLaw.Pres.Proc.«9383», "21/7", some 23⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8921», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8894», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8818», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8039», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex IV", refs := [⟨UsLaw.Pres.Proc.«8783», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "previous proclamations and Executive Orders", what := "superseded to extent of inconsistency", quote := "superseded to the extent of such" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_9384 : Coverage :=
-  { sec := UsLaw.Pres.Proc.«9384»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«9384», "5/1", some 5⟩, rules := [{ kind := .effect, who := "the Harmonized Tariff Schedule", what := "amended: modified as set forth in Annex", refs := [⟨UsLaw.Usc.T19.«s4202», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s2483», "", none⟩], quote := "HTS is modified as set forth" },
-        { kind := .effect, who := "goods entered or withdrawn from warehouse", what := "Annex modifications effective on or after December 31, 2015", when := "on or after December 31, 2015", quote := "effective with respect to goods entered" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_7637, c_7641, c_7647, c_7657, c_7689, c_7696, c_7725, c_7741, c_7746, c_7747, c_7748, c_7750, c_7758, c_7800, c_7808, c_7826, c_7853, c_7857, c_7858, c_7860, c_7870, c_7912, c_7924, c_7959, c_7970, c_7971, c_7981, c_7984, c_7987, c_7991, c_7995, c_7996, c_8015, c_8031, c_8033, c_8034, c_8039, c_8067, c_8095, c_8096, c_8097, c_8098, c_8111, c_8112, c_8114, c_8157, c_8158, c_8159, c_8180, c_8213, c_8214, c_8228, c_8240, c_8271, c_8272, c_8294, c_8296, c_8323, c_8327, c_8330, c_8331, c_8332, c_8334, c_8335, c_8336, c_8337, c_8341, c_8342, c_8394, c_8405, c_8414, c_8443, c_8467, c_8468, c_8536, c_8539, c_8596, c_8618, c_8682, c_8693, c_8697, c_8741, c_8742, c_8750, c_8770, c_8771, c_8783, c_8788, c_8803, c_8818, c_8840, c_8868, c_8884, c_8894, c_8920, c_8921, c_8943, c_8944, c_8945, c_8946, c_8947, c_8997, c_9072, c_9077, c_9089, c_9131, c_9145, c_9173, c_9188, c_9194, c_9223, c_9232, c_9233, c_9234, c_9297, c_9298, c_9299, c_9333, c_9383, c_9384]
+noncomputable def all : List Coverage := [c_7626, c_7637, c_7641, c_7647, c_7657, c_7689, c_7696, c_7725, c_7741, c_7746, c_7747, c_7748, c_7750, c_7757, c_7758, c_7800, c_7808, c_7826, c_7853, c_7857, c_7858, c_7860, c_7870, c_7912, c_7924, c_7959, c_7970, c_7971, c_7981, c_7984, c_7987, c_7991, c_7995, c_7996, c_8015, c_8031, c_8033, c_8034, c_8039, c_8067, c_8095, c_8096, c_8097, c_8098, c_8111, c_8112, c_8114, c_8157, c_8158, c_8159, c_8180, c_8213, c_8214, c_8228, c_8240, c_8271, c_8272, c_8294, c_8296, c_8323, c_8327, c_8330, c_8331, c_8332, c_8334, c_8335, c_8336, c_8337, c_8341, c_8342, c_8394, c_8405, c_8414, c_8443, c_8467, c_8468, c_8536, c_8539, c_8596, c_8618, c_8682, c_8693, c_8697, c_8741, c_8742, c_8750, c_8770, c_8771, c_8783, c_8788, c_8803, c_8818, c_8840, c_8868, c_8884, c_8894, c_8920, c_8921, c_8943, c_8944, c_8945, c_8946, c_8947, c_8997, c_9072, c_9077, c_9089, c_9131, c_9145, c_9173, c_9188, c_9194, c_9223, c_9232, c_9233, c_9234, c_9297, c_9298, c_9299, c_9333]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_7637, c_7641, c_7647, c_7657, c_7689, c_7696, c_7725, c_7741, c_7746, c_7747, c_7748, c_7750, c_7758, c_7800, c_7808, c_7826, c_7853, c_7857, c_7858, c_7860, c_7870, c_7912, c_7924, c_7959, c_7970].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_7626, c_7637, c_7641, c_7647, c_7657, c_7689, c_7696, c_7725, c_7741, c_7746, c_7747, c_7748, c_7750, c_7757, c_7758, c_7800, c_7808, c_7826, c_7853, c_7857, c_7858, c_7860, c_7870, c_7912, c_7924, c_7959, c_7970].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_7971, c_7981, c_7984, c_7987, c_7991, c_7995, c_7996, c_8015, c_8031, c_8033, c_8034, c_8039, c_8067, c_8095, c_8096, c_8097, c_8098, c_8111, c_8112, c_8114, c_8157].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_8158, c_8159, c_8180, c_8213, c_8214, c_8228, c_8240, c_8271, c_8272, c_8294, c_8296, c_8323, c_8327, c_8330, c_8331, c_8332, c_8334].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_8335, c_8336, c_8337, c_8341, c_8342, c_8394, c_8405, c_8414, c_8443, c_8467, c_8468, c_8536, c_8539, c_8596, c_8618, c_8682, c_8693, c_8697, c_8741, c_8742].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_8750, c_8770, c_8771, c_8783, c_8788, c_8803, c_8818, c_8840, c_8868, c_8884, c_8894, c_8920, c_8921].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_8943, c_8944, c_8945, c_8946, c_8947, c_8997, c_9072, c_9077, c_9089, c_9131, c_9145, c_9173, c_9188, c_9194].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_9223, c_9232, c_9233, c_9234, c_9297, c_9298, c_9299, c_9333, c_9383, c_9384].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_9223, c_9232, c_9233, c_9234, c_9297, c_9298, c_9299, c_9333].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Pres.Proc.N1

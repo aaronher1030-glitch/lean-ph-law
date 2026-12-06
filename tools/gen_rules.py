@@ -58,10 +58,12 @@ for f in (B / "struct.jsonl", B / "ext/struct.jsonl"):
             d.setdefault(p, i)
         pos[sid] = d
 worded = {}     # section id -> [paths with words of their own], in order ("" = the section's own words)
+corpus_of_sid = {}
 for corpus in CORPORA:
     for ln in open(B / f"sections/{corpus}.jsonl", encoding="utf-8"):
         r = json.loads(ln)
         sid = canon(r["sid"])
+        corpus_of_sid[sid] = corpus
         if corpus == "const":
             pos[sid] = {p: i for i, p in enumerate(r["paths"][1:])}
         w = []
@@ -293,6 +295,13 @@ def lines_of(corpus):
             yield from open(f, encoding="utf-8")
 
 
+def title_of(corpus, sid):
+    if corpus in EXTC:
+        q = sid.split("/")
+        return {"stat": "C" + q[3], "pres": q[3].capitalize(), "scotus": "OT" + q[3], "guid": "Y" + q[3]}[corpus]
+    return "" if corpus == "const" else re.match(r"/us/(?:usc|cfr)/t([^/]+)/", sid).group(1).lower()
+
+
 for corpus in CORPORA:
     if not (B / f"rules/{corpus}.jsonl").exists():
         continue
@@ -306,12 +315,16 @@ for corpus in CORPORA:
         if "error" in r or sid not in index or sid not in pos:
             stats["section parts with no usable reading"] += 1
             continue
-        if corpus in EXTC:
-            q = sid.split("/")
-            t = {"stat": "C" + q[3], "pres": q[3].capitalize(), "scotus": "OT" + q[3], "guid": "Y" + q[3]}[corpus]
-        else:
-            t = "" if corpus == "const" else re.match(r"/us/(?:usc|cfr)/t([^/]+)/", sid).group(1).lower()
-        by[t][sid].append(r)
+        if corpus_of_sid.get(sid) != corpus:      # read when in force; no longer in force (or without words) now
+            stats["reading of a section not in force now (dropped)"] += 1
+            continue
+        by[title_of(corpus, sid)][sid].append(r)
+    # a section with words and no usable reading (an instrument found in force after the reading, a reading that
+    # failed) still gets its coverage: every subdivision with words listed as not yet read
+    for sid in worded:
+        if sid in index and sid in pos and corpus_of_sid.get(sid) == corpus and sid not in by[title_of(corpus, sid)]:
+            by[title_of(corpus, sid)][sid] = []
+            stats["sections with no reading (every subdivision listed as not yet read)"] += 1
     gen(corpus, by)
 
 roots = defaultdict(list)

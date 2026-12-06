@@ -179,6 +179,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2006.«06-4317», "h3/p1", some 6⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-4317», "h10/p3", some 29⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-5072», "h4/p1", some 8⟩, ⟨UsLaw.Usc.T49.«s5334», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2006.«06-5072», "h5/p1", some 11⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-8845», "h1/p1", some 1⟩, ⟨UsLaw.Cfr.T24.«s115.202», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-5458», "h11/p1", some 92⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-5458», "h19/p9", some 161⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩⟩,
@@ -192,11 +193,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2006.«E6-10629», "h2/p4", some 6⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-10666», "h1/p1", some 1⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-10666», "h3/p1", some 5⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«E6-10666», "h7/p3", some 24⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«06-6410», "h3/p2", some 5⟩, ⟨UsLaw.Usc.T15.«s78bb», "e", some 11⟩⟩]
+  ⟨⟨UsLaw.Guid.Y2006.«E6-10666», "h7/p3", some 24⟩, ⟨UsLaw.Usc.T30.«s820», "c", some 10⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2006.«06-6410», "h3/p2", some 5⟩, ⟨UsLaw.Usc.T15.«s78bb», "e", some 11⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-6410», "h3/p3", some 6⟩, ⟨UsLaw.Usc.T15.«s78a», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-6410», "h3/p5", some 8⟩, ⟨UsLaw.Usc.T15.«s80b–1», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-6410», "h3/p8", some 11⟩, ⟨UsLaw.Usc.T15.«s78bb», "e", some 11⟩⟩,
@@ -263,6 +264,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2006.«E6-16871», "h13/p1", some 45⟩, ⟨UsLaw.Cfr.T10.«s50.36», "c", some 4⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-16871», "h16/p1", some 57⟩, ⟨UsLaw.Cfr.T10.«s70.52», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-16871», "h19/p2", some 79⟩, ⟨UsLaw.Usc.T5.«s552», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2006.«E6-17570», "h5/p1", some 8⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-17570», "h5/p1", some 8⟩, ⟨UsLaw.Pres.Eo.«13175», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-17570», "h5/p1", some 8⟩, ⟨UsLaw.Pres.Eo.«13132», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-17570», "h5/p1", some 8⟩, ⟨UsLaw.Pres.Eo.«13211», "", none⟩⟩,
@@ -274,6 +276,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2006.«E6-18513», "h10/p2", some 77⟩, ⟨UsLaw.Cfr.T17.«s140.99», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-18513», "h18/p6", some 143⟩, ⟨UsLaw.Usc.T7.«s13», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«E6-18513», "h18/p6", some 143⟩, ⟨UsLaw.Usc.T7.«s12a», "5", some 26⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2006.«06-9369», "h4", some 8⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9369», "h5", some 10⟩, ⟨UsLaw.Usc.T5.«s605», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9369», "h8", some 16⟩, ⟨UsLaw.Pres.Eo.«13132», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9369», "h8/p1", some 17⟩, ⟨UsLaw.Pres.Eo.«13132», "", none⟩⟩,
@@ -313,13 +316,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h12/p8", some 56⟩, ⟨UsLaw.Usc.T23.«s166», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p2", some 72⟩, ⟨UsLaw.Usc.T49.«s5307», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p2", some 72⟩, ⟨UsLaw.Usc.T49.«s5309», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p3", some 73⟩, ⟨UsLaw.Usc.T49.«s5307», "b", some 14⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p5", some 75⟩, ⟨UsLaw.Usc.T49.«s5309», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p5", some 75⟩, ⟨UsLaw.Usc.T49.«s5337», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p6", some 76⟩, ⟨UsLaw.Usc.T49.«s5307», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p3", some 73⟩, ⟨UsLaw.Usc.T49.«s5307», "b", some 14⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p5", some 75⟩, ⟨UsLaw.Usc.T49.«s5309», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p5", some 75⟩, ⟨UsLaw.Usc.T49.«s5337», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p6", some 76⟩, ⟨UsLaw.Usc.T49.«s5307», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p7", some 77⟩, ⟨UsLaw.Usc.T23.«s166», "d", some 33⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p7", some 77⟩, ⟨UsLaw.Usc.T49.«s5309», "d", some 34⟩⟩,
   ⟨⟨UsLaw.Guid.Y2006.«06-9873», "h14/p8", some 78⟩, ⟨UsLaw.Usc.T49.«s5301», "", none⟩⟩,

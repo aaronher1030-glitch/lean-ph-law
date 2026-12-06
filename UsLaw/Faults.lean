@@ -477,8 +477,6 @@ import UsLaw.Faults.Pres.Expired.F0
 import UsLaw.Faults.Pres.NumericInconsistency.F0
 import UsLaw.Faults.Pres.RefToInactive.F0
 import UsLaw.Faults.Pres.RefToInactive.F1
-import UsLaw.Faults.Pres.RefToInactive.F2
-import UsLaw.Faults.Pres.RefToInactive.F3
 import UsLaw.Faults.Pres.StaleName.F0
 import UsLaw.Faults.Pres.Typo.F0
 import UsLaw.Faults.Pres.WrongReference.F0

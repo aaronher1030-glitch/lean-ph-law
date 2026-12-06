@@ -120,7 +120,7 @@ noncomputable def «10077» : Sec := ⟨"/us/pres/eo/10077", .inForce, [("1", .i
 /-- Executive Order No. 10082 -/
 noncomputable def «10082» : Sec := ⟨"/us/pres/eo/10082", .repealed, []⟩
 /-- Ex. Ord. No. 10096. Uniform Government Patent Policy for Inventions by Government Employees -/
-noncomputable def «10096» : Sec := ⟨"/us/pres/eo/10096", .repealed, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce)]⟩
+noncomputable def «10096» : Sec := ⟨"/us/pres/eo/10096", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce)]⟩
 /-- Executive Order No. 10100 -/
 noncomputable def «10100» : Sec := ⟨"/us/pres/eo/10100", .repealed, []⟩
 /-- Ex. Ord. No. 10104. Defining Certain Vital Military and Naval Installations and Equipment as Requiring Protection Agains -/
@@ -438,7 +438,7 @@ noncomputable def «11046» : Sec := ⟨"/us/pres/eo/11046", .inForce, [("1", .i
 /-- Ex. Ord. No. 11047. Delegation of Authority to Secretary of Defense and Administrator -/
 noncomputable def «11047» : Sec := ⟨"/us/pres/eo/11047", .inForce, [("1", .inForce), ("2", .inForce), ("3/a", .inForce), ("3/a/1", .inForce), ("3/a/2", .inForce), ("3/b", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
 /-- Ex. Ord. No. 11048. Administration of Wake Island and Midway Island -/
-noncomputable def «11048» : Sec := ⟨"/us/pres/eo/11048", .repealed, [("p1", .inForce)]⟩
+noncomputable def «11048» : Sec := ⟨"/us/pres/eo/11048", .inForce, [("p1", .inForce)]⟩
 /-- Executive Order No. 11049 -/
 noncomputable def «11049» : Sec := ⟨"/us/pres/eo/11049", .repealed, []⟩
 /-- Executive Order No. 11051 -/
@@ -448,7 +448,7 @@ noncomputable def «11057» : Sec := ⟨"/us/pres/eo/11057", .inForce, [("i", .i
 /-- Ex. Ord. No. 11060. Delegation of Authority To Prescribe Regulations -/
 noncomputable def «11060» : Sec := ⟨"/us/pres/eo/11060", .inForce, [("1", .inForce), ("2", .inForce)]⟩
 /-- Ex. Ord. No. 11063. Equal Opportunity in Housing -/
-noncomputable def «11063» : Sec := ⟨"/us/pres/eo/11063", .repealed, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
+noncomputable def «11063» : Sec := ⟨"/us/pres/eo/11063", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce)]⟩
 /-- Executive Order No. 11073 -/
 noncomputable def «11073» : Sec := ⟨"/us/pres/eo/11073", .repealed, []⟩
 /-- Executive Order No. 11075 -/
@@ -504,7 +504,7 @@ noncomputable def «11142» : Sec := ⟨"/us/pres/eo/11142", .repealed, []⟩
 /-- Executive Order No. 11143 -/
 noncomputable def «11143» : Sec := ⟨"/us/pres/eo/11143", .repealed, []⟩
 /-- Ex. Ord. No. 11145. Curator of White House; Committee for Preservation of White House -/
-noncomputable def «11145» : Sec := ⟨"/us/pres/eo/11145", .repealed, []⟩
+noncomputable def «11145» : Sec := ⟨"/us/pres/eo/11145", .inForce, [("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce)]⟩
 /-- Ex. Ord. No. 11155. Providing for the Recognition of Certain Students as Presidential Scholars -/
 noncomputable def «11155» : Sec := ⟨"/us/pres/eo/11155", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/3/i", .inForce), ("2/3/ii", .inForce), ("2/3/iii", .inForce), ("2/3/iv", .inForce), ("2/4", .inForce), ("2/5", .inForce), ("2/6", .inForce), ("3", .inForce), ("4", .inForce)]⟩
 /-- Executive Order No. 11157 -/
@@ -572,7 +572,7 @@ noncomputable def «11281» : Sec := ⟨"/us/pres/eo/11281", .inForce, [("1", .i
 /-- Executive Order No. 11282 -/
 noncomputable def «11282» : Sec := ⟨"/us/pres/eo/11282", .repealed, []⟩
 /-- Ex. Ord. No. 11287. Award and Presentation of National Medal of Science -/
-noncomputable def «11287» : Sec := ⟨"/us/pres/eo/11287", .repealed, []⟩
+noncomputable def «11287» : Sec := ⟨"/us/pres/eo/11287", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/1", .inForce), ("1/b/2", .inForce), ("1/b/2/A", .inForce), ("1/b/2/B", .inForce), ("1/b/3", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/c/1", .inForce), ("2/c/2", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce)]⟩
 /-- Executive Order No. 11288 -/
 noncomputable def «11288» : Sec := ⟨"/us/pres/eo/11288", .repealed, []⟩
 /-- Executive Order No. 11294 -/

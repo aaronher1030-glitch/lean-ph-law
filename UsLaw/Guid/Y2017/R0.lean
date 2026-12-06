@@ -16,6 +16,7 @@ import UsLaw.Guid.Y2017.S0
 import UsLaw.Pres.Eo.S0
 import UsLaw.Pres.Eo.S2
 import UsLaw.Pres.Eo.S6
+import UsLaw.Pres.Eo.S7
 import UsLaw.Stat.C104.S0
 import UsLaw.Stat.C94.S0
 import UsLaw.Stat.C95.S0
@@ -252,6 +253,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h3/p13", some 22⟩, ⟨UsLaw.Usc.T12.«s1757», "11", some 30⟩⟩,
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h3/p15", some 24⟩, ⟨UsLaw.Cfr.T12.«s1026.12», "d", some 28⟩⟩,
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h3/p16", some 25⟩, ⟨UsLaw.Cfr.T32.«s232.5», "b/3", some 8⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h5", some 28⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h5", some 28⟩, ⟨UsLaw.Pres.Eo.«13563», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h5/p1", some 29⟩, ⟨UsLaw.Pres.Eo.«13563», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2017.«2017-26974», "h5/p2", some 30⟩, ⟨UsLaw.Cfr.T32.«s232.3», "f/2/ii", some 11⟩⟩,

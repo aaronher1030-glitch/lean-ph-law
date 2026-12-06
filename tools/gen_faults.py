@@ -394,6 +394,9 @@ for corpus in ("usc", "cfr", "stat", "pres", "guid", "scotus"):
         s, p = site_of(r["sid"] + ("/" + r["p"] if r.get("p") else ""))
         if not s or not kind:
             continue
+        if struct[s][0] != "in-force":      # read while in force; revoked since (a presidential instrument re-dated)
+            stats[f"reading fault on a {corpus} provision no longer in force (dropped)"] += 1
+            continue
         fid = hashlib.sha1(r["fid"].encode()).hexdigest()[:12]
         imports_of[fid] = {index[s][1]}
         add(fid, kind, (s, p), "", r.get("q", ""), r.get("why", ""), f".reading {lit(r.get('q', ''))} {lit(r.get('why', ''))}", True, False,

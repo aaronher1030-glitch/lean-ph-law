@@ -42,6 +42,7 @@ import UsLaw.Cfr.T49.S27
 import UsLaw.Cfr.T49.S4
 import UsLaw.Guid.Y1997.S0
 import UsLaw.Pres.Eo.S0
+import UsLaw.Pres.Eo.S7
 import UsLaw.Stat.C104.S0
 import UsLaw.Usc.T12.S0
 import UsLaw.Usc.T12.S2
@@ -99,6 +100,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-3465», "p36", some 35⟩, ⟨UsLaw.Cfr.T10.«s76.68», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-3465», "p36", some 35⟩, ⟨UsLaw.Cfr.T10.«s76.120», "d/2", some 27⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-4457», "p3", some 2⟩, ⟨UsLaw.Usc.T16.«s1801», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-4457», "p12", some 11⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-4457», "p12", some 11⟩, ⟨UsLaw.Usc.T5.«s553», "b/A", some 8⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-4457», "p12", some 11⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-4457», "p12", some 11⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
@@ -201,12 +203,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p30", some 29⟩, ⟨UsLaw.Cfr.T40.«s265.1081», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p54", some 53⟩, ⟨UsLaw.Usc.T42.«s11021», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p54", some 53⟩, ⟨UsLaw.Usc.T42.«s11047», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p61", some 60⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p71", some 70⟩, ⟨UsLaw.Cfr.T40.«s372.38», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p79", some 78⟩, ⟨UsLaw.Cfr.T40.«s372.65», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p61", some 60⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p61", some 60⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p71", some 70⟩, ⟨UsLaw.Cfr.T40.«s372.38», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p79", some 78⟩, ⟨UsLaw.Cfr.T40.«s372.65», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p85", some 84⟩, ⟨UsLaw.Cfr.T40.«s372.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p90", some 89⟩, ⟨UsLaw.Cfr.T40.«s372.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-11154», "p96", some 95⟩, ⟨UsLaw.Cfr.T40.«s372.3», "", none⟩⟩,
@@ -303,10 +306,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-21879», "p59", some 58⟩, ⟨UsLaw.Cfr.T10.«s50.33», "f", some 12⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-21879», "p59", some 58⟩, ⟨UsLaw.Cfr.T10.«s50.80», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-21879», "p59", some 58⟩, ⟨UsLaw.Cfr.T10.«s50.75», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p6", some 5⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p6", some 5⟩, ⟨UsLaw.Pres.Eo.«12988», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p15", some 14⟩, ⟨UsLaw.Usc.T28.«s2461», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p15", some 14⟩, ⟨UsLaw.Usc.T42.«s2282a», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p28", some 27⟩, ⟨UsLaw.Cfr.T10.«s820.60», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p30", some 29⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p31", some 30⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p33", some 32⟩, ⟨UsLaw.Usc.T44.«s3501», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p35", some 34⟩, ⟨UsLaw.Usc.T42.«s4321», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-26277», "p38", some 37⟩, ⟨UsLaw.Pres.Eo.«12988», "", none⟩⟩,
@@ -321,15 +327,15 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p16", some 15⟩, ⟨UsLaw.Cfr.T40.«s268.7», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s262.11», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s264.13», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s268.7», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s268.7», "a", some 0⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s268.7», "a/3", some 3⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p25", some 24⟩, ⟨UsLaw.Cfr.T40.«s268.7», "a/6", some 12⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p29", some 28⟩, ⟨UsLaw.Cfr.T40.«s261.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p29", some 28⟩, ⟨UsLaw.Cfr.T40.«s268.2», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p31", some 30⟩, ⟨UsLaw.Cfr.T40.«s261.3», "a/2/iv", some 6⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
-
-noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p31", some 30⟩, ⟨UsLaw.Cfr.T40.«s261.3», "a/2/iv", some 6⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p31", some 30⟩, ⟨UsLaw.Cfr.T40.«s261.3», "a/2/iii", some 5⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p31", some 30⟩, ⟨UsLaw.Cfr.T40.«s268.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p33", some 32⟩, ⟨UsLaw.Cfr.T40.«s262.11», "c", some 2⟩⟩,
@@ -379,6 +385,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p90", some 89⟩, ⟨UsLaw.Cfr.T40.«s264.13», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p90", some 89⟩, ⟨UsLaw.Cfr.T40.«s265.13», "c", some 27⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30528», "p90", some 89⟩, ⟨UsLaw.Cfr.T40.«s268.7», "c", some 35⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1997.«97-30704», "p7", some 6⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30704», "p7", some 6⟩, ⟨UsLaw.Usc.T5.«s591», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-30704», "p7", some 6⟩, ⟨UsLaw.Usc.T5.«s594», "1", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y1997.«97-31531», "p21", some 20⟩, ⟨UsLaw.Usc.T15.«s70», "", none⟩⟩,
