@@ -54,7 +54,7 @@ noncomputable def «13214» : Sec := ⟨"/us/pres/eo/13214", .repealed, []⟩
 /-- President’s Information Technology Advisory Committee, Further Amendment to Executive Order 13035, as Amended -/
 noncomputable def «13215» : Sec := ⟨"/us/pres/eo/13215", .inForce, [("1", .inForce), ("2", .inForce)]⟩
 /-- Amendment to Executive Order 13125, Increasing Participation of Asian Americans and Pacific Islanders in Federal Program -/
-noncomputable def «13216» : Sec := ⟨"/us/pres/eo/13216", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «13216» : Sec := ⟨"/us/pres/eo/13216", .omitted, [("1", .inForce), ("2", .inForce)]⟩
 /-- Community-Based Alternatives for Individuals With Disabilities -/
 noncomputable def «13217» : Sec := ⟨"/us/pres/eo/13217", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce)]⟩
 /-- 21st Century Workforce Initiative -/
@@ -132,7 +132,7 @@ noncomputable def «13253» : Sec := ⟨"/us/pres/eo/13253", .inForce, [("1", .i
 /-- Establishing the USA Freedom Corps -/
 noncomputable def «13254» : Sec := ⟨"/us/pres/eo/13254", .inForce, [("1", .inForce), ("2", .inForce), ("2/i", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/i", .inForce), ("3/a/ii", .inForce), ("3/a/iii", .inForce), ("3/a/iv", .inForce), ("3/a/v", .inForce), ("3/a/vi", .inForce), ("3/a/vii", .inForce), ("3/b", .inForce), ("3/b/i", .inForce), ("3/b/ii", .inForce), ("3/b/iii", .inForce), ("3/b/iv", .inForce), ("3/b/v", .inForce), ("3/b/vi", .inForce), ("3/b/vii", .inForce), ("3/b/viii", .inForce), ("3/b/ix", .inForce), ("3/b/x", .inForce), ("3/b/xi", .inForce), ("3/b/xii", .inForce), ("3/b/xiii", .inForce), ("3/c", .inForce), ("3/c/i", .inForce), ("3/c/ii", .inForce), ("3/c/iii", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce)]⟩
 /-- Amendment to Executive Order 13227, President's Commission on Excellence in Special Education -/
-noncomputable def «13255» : Sec := ⟨"/us/pres/eo/13255", .inForce, [("p1", .inForce)]⟩
+noncomputable def «13255» : Sec := ⟨"/us/pres/eo/13255", .omitted, [("p1", .inForce)]⟩
 /-- President's Board of Advisors on Historically Black Colleges and Universities -/
 noncomputable def «13256» : Sec := ⟨"/us/pres/eo/13256", .repealed, []⟩
 /-- President's Interagency Task Force To Monitor and Combat Trafficking in Persons -/
@@ -318,7 +318,7 @@ noncomputable def «13346» : Sec := ⟨"/us/pres/eo/13346", .inForce, [("1", .i
 /-- Individuals With Disabilities in Emergency Preparedness -/
 noncomputable def «13347» : Sec := ⟨"/us/pres/eo/13347", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/i", .inForce), ("3/a/ii", .inForce), ("3/a/iii", .inForce), ("3/b", .inForce), ("3/b/i", .inForce), ("3/b/ii", .inForce), ("3/b/iii", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/i", .inForce), ("4/a/ii", .inForce), ("4/b", .inForce), ("4/c", .inForce)]⟩
 /-- Amending Executive Order 13226 To Designate the President's Council of Advisors on Science and Technology To Serve as th -/
-noncomputable def «13349» : Sec := ⟨"/us/pres/eo/13349", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «13349» : Sec := ⟨"/us/pres/eo/13349", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Blocking Property of Certain Persons and Prohibiting the Importation of Certain Goods from Liberia -/
 noncomputable def «13348» : Sec := ⟨"/us/pres/eo/13348", .repealed, []⟩
 /-- Termination of Emergency Declared in Executive Order 12722 With Respect to Iraq and Modification of Executive Order 1329 -/
@@ -374,13 +374,13 @@ noncomputable def «13374» : Sec := ⟨"/us/pres/eo/13374", .inForce, [("1", .i
 /-- Amendment to Executive Order 13295 Relating to Certain Influenza Viruses and Quarantinable Communicable Diseases -/
 noncomputable def «13375» : Sec := ⟨"/us/pres/eo/13375", .inForce, [("1", .inForce), ("2", .inForce)]⟩
 /-- Amendments to Executive Order 12863, Relating to the President's Foreign Intelligence Advisory Board -/
-noncomputable def «13376» : Sec := ⟨"/us/pres/eo/13376", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «13376» : Sec := ⟨"/us/pres/eo/13376", .omitted, [("a", .inForce), ("b", .inForce)]⟩
 /-- Designating the African Union as a Public International Organization Entitled To Enjoy Certain Privileges, Exemptions, a -/
 noncomputable def «13377» : Sec := ⟨"/us/pres/eo/13377", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
 /-- Amendments to Executive Order 12788 Relating to the Defense Economic Adjustment Program -/
 noncomputable def «13378» : Sec := ⟨"/us/pres/eo/13378", .inForce, [("1", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce)]⟩
 /-- Amendment to Executive Order 13369, Relating to the President's Advisory Panel on Federal Tax Reform -/
-noncomputable def «13379» : Sec := ⟨"/us/pres/eo/13379", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «13379» : Sec := ⟨"/us/pres/eo/13379", .omitted, [("1", .inForce), ("2", .inForce)]⟩
 /-- Implementing Amendments to Agreement on Border -/
 noncomputable def «13380» : Sec := ⟨"/us/pres/eo/13380", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce)]⟩
 /-- Strengthening Processes Relating to Determining Eligibility for Access to Classified National Security Information -/
@@ -394,7 +394,7 @@ noncomputable def «13384» : Sec := ⟨"/us/pres/eo/13384", .inForce, [("1", .i
 /-- Continuance of Certain Federal Advisory Committees and Amendments to and Revocation of Other Executive Orders -/
 noncomputable def «13385» : Sec := ⟨"/us/pres/eo/13385", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("4", .inForce), ("5", .inForce), ("5/i", .inForce), ("5/ii", .inForce), ("5/iii", .inForce), ("5/iv", .inForce), ("5/v", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/c", .inForce), ("7", .inForce), ("8", .inForce), ("8/a", .inForce), ("9", .inForce), ("10", .inForce)]⟩
 /-- Further Amendment to Executive Order 13369, Relating to the President's Advisory Panel on Federal Tax Reform -/
-noncomputable def «13386» : Sec := ⟨"/us/pres/eo/13386", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «13386» : Sec := ⟨"/us/pres/eo/13386", .omitted, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
 /-- 2005 Amendments to the Manual for Courts-Martial, United States -/
 noncomputable def «13387» : Sec := ⟨"/us/pres/eo/13387", .inForce, [("1", .inForce), ("1/i", .inForce), ("1/viii", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/e/7", .inForce), ("4", .inForce), ("4/a", .inForce), ("5", .inForce), ("5/a", .inForce)]⟩
 /-- Further Strengthening the Sharing of Terrorism Information To Protect Americans -/
@@ -438,7 +438,7 @@ noncomputable def «13406» : Sec := ⟨"/us/pres/eo/13406", .inForce, [("1", .i
 /-- Public Alert and Warning System -/
 noncomputable def «13407» : Sec := ⟨"/us/pres/eo/13407", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/ix", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/b/i", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/a/i", .inForce), ("6/b", .inForce), ("6/c", .inForce)]⟩
 /-- Amending Executive Order 13381, As Amended, To Extend its Duration by One Year -/
-noncomputable def «13408» : Sec := ⟨"/us/pres/eo/13408", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «13408» : Sec := ⟨"/us/pres/eo/13408", .omitted, [("1", .inForce), ("2", .inForce)]⟩
 /-- Establishing an Emergency Board To Investigate a Dispute Between Southeastern Pennsylvania Transportation Authority and  -/
 noncomputable def «13409» : Sec := ⟨"/us/pres/eo/13409", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
 /-- Promoting Quality and Efficient Health Care in Federal Government Administered or Sponsored Health Care Programs -/
@@ -494,7 +494,7 @@ noncomputable def «13434» : Sec := ⟨"/us/pres/eo/13434", .inForce, [("1", .i
 /-- Expanding Approved Stem Cell Lines in Ethically Responsible Ways -/
 noncomputable def «13435» : Sec := ⟨"/us/pres/eo/13435", .repealed, []⟩
 /-- Further Amending Executive Order 13381, as Amended, To Extend Its Duration by One Year -/
-noncomputable def «13436» : Sec := ⟨"/us/pres/eo/13436", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «13436» : Sec := ⟨"/us/pres/eo/13436", .omitted, [("1", .inForce), ("2", .inForce)]⟩
 /-- Waiver Under the Trade Act of 1974 With Respect to Turkmenistan -/
 noncomputable def «13437» : Sec := ⟨"/us/pres/eo/13437", .inForce, [("p1", .inForce)]⟩
 /-- Blocking Property of Certain Persons Who Threaten Stabilization Efforts in Iraq -/

@@ -12,7 +12,9 @@ where a designation fits more than one level ('(i)' after '(h)'), the reading un
 follow fall into place wins; when nothing that follows decides, an '(i)' directly after '(h)' is the next letter, not a
 roman level of one item opened directly below the letters. A designation printed twice in a row is placed twice (the checker reports it); a reserved
 range ('(f)-(g) [Reserved]', '§§ 1777.16 through 1777.29 [Reserved]') stands for each designation or section in it.
-48 CFR and 41 CFR cite their own sections by bare number ('see 15.201'); those are read as references too.
+48 CFR and 41 CFR cite their own sections by bare number ('see 15.201'); those are read as references too. A mixed
+number printed with a superscript numerator ('1<sup>3</sup>⁄<sub>4</sub>') is read with its whole number set apart
+('1 3⁄4'), not as one figure ('13⁄4').
 """
 import json, re, sys
 from pathlib import Path
@@ -36,10 +38,19 @@ def reserved_range(raw):
     return m.group(1) if m else None
 
 
+def mixed_number(c, parts):
+    """A superscript figure after a whole number and before a fraction slash: the numerator of a mixed number
+    ("1<sup>3</sup>⁄<sub>4</sub>"), set apart from the whole number ("1 3⁄4"), as in the Code."""
+    return (c.tag == "sup" and (c.text or "").strip().isdigit() and (c.tail or "").lstrip().startswith("\u2044")
+            and "".join(parts)[-1:].isdigit())
+
+
 def text_of(el, skip=SKIPTEXT):
     parts = [el.text or ""]
     for c in el:
         if c.tag not in skip:
+            if mixed_number(c, parts):
+                parts.append(" ")
             parts.append(text_of(c, skip))
         parts.append(c.tail or "")
     return "".join(parts)

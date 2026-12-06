@@ -1,9 +1,9 @@
 family,kind,basis,faults
 reference,authorityInactive,proved,881
 reference,authorityMissing,proved,1681
-reference,danglingRef,proved,13256
+reference,danglingRef,proved,13255
 reference,definitionRefMissing,mechanical,1
-reference,refToInactive,proved,7999
+reference,refToInactive,proved,7964
 reference,refToReserved,mechanical,414
 reference,refToReserved,proved,438
 reference,wrongLevelWord,proved,269

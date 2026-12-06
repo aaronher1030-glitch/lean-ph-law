@@ -38,27 +38,27 @@ Law in force that the two codes do not hold: statutes outside the Code (the Code
 | | Statutes outside the Code | Presidential instruments | Supreme Court holdings | Agency guidance |
 |---|---:|---:|---:|---:|
 | Units | 35,024 | 4,434 | 1,156 | 1,380 |
-| of which in force | 34,514 | 2,803 | 1,155 | 1,352 |
+| of which in force | 34,514 | 2,769 | 1,155 | 1,352 |
 | Subdivisions | 165,559 | 40,862 | 5,408 | 125,888 |
-| References read | 36,185 | 7,806 | 4,632 | 21,074 |
-| proved (to a provision in force) | 24,633 | 4,656 | 2,889 | 13,246 |
-| proved at the cited section | 738 | 4 | 67 | 580 |
-| outside the build (counted, not checked) | 8,698 | 1,419 | 5 | 4,215 |
-| Rules | 120,296 | 30,890 | 2,262 | 32,472 |
-| Faults | 2,902 | 353 | 20 | 2,447 |
+| References read | 36,185 | 7,540 | 4,632 | 21,074 |
+| proved (to a provision in force) | 24,633 | 4,633 | 2,889 | 13,246 |
+| proved at the cited section | 738 | 3 | 67 | 580 |
+| outside the build (counted, not checked) | 8,698 | 1,413 | 5 | 4,215 |
+| Rules | 120,296 | 30,841 | 2,262 | 32,472 |
+| Faults | 2,902 | 317 | 20 | 2,447 |
 
 The Supreme Court's holdings give the 21 `heldUnconstitutional` faults below, which sit on the Code provisions they concern.
 
-Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: det spent (judged in reading) 506; det with an annex after the signature (left out) 20; eo revoked (structure only) 780; eo revoked by the words of a later order 5; eo with an annex after the signature (left out) 24; memo spent (judged in reading) 306; memo with an annex after the signature (left out) 7; notice spent (judged in reading) 23; proc revoked by the words of a later order 11; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
+Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: citation of an order in a list of orders revoked (not checked) 128; det spent (judged in reading) 506; det with an annex after the signature (left out) 20; eo revoked (structure only) 780; eo revoked by the words of a later order 5; eo spent (amends only orders no longer in force) 34; eo with an annex after the signature (left out) 24; memo spent (judged in reading) 306; memo with an annex after the signature (left out) 7; notice spent (judged in reading) 23; proc revoked by the words of a later order 11; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
 
 ## Faults
 
-64,650 faults, 26,222 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+64,614 faults, 26,186 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
-| reference | danglingRef | cites a provision that does not exist | 13,256 | 13,256 |
-| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 7,999 | 7,999 |
+| reference | danglingRef | cites a provision that does not exist | 13,255 | 13,255 |
+| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 7,964 | 7,964 |
 | reference | wrongReference | a reference that exists but cannot be the one meant | 7,242 | 0 |
 | reference | authorityMissing | a regulation's statutory authority cites no existing section | 1,681 | 1,681 |
 | reference | authorityInactive | a regulation's statutory authority cites a repealed or transferred section | 881 | 881 |
@@ -81,11 +81,11 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | currency | expired | a deadline or period long passed, still worded as live | 6,221 | 0 |
 | currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,439 | 0 |
 | currency | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **64,650** | **26,222** |
+| **all** | | | **64,614** | **26,186** |
 
 | Family | Constitution | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| reference | 0 | 4,495 | 24,453 | 1,231 | 208 | 6 | 1,788 |
+| reference | 0 | 4,495 | 24,453 | 1,231 | 172 | 6 | 1,788 |
 | structure | 0 | 542 | 1,578 | 0 | 0 | 0 | 0 |
 | text | 2 | 8,468 | 12,260 | 851 | 96 | 14 | 560 |
 | logic | 0 | 91 | 302 | 14 | 2 | 0 | 8 |
@@ -101,9 +101,9 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 | Constitution | 1 | 2 |
 | Structure and references | 2,419 | 10,332 |
 | Beyond the codes | 480 | 511 |
-| Rules | 2,908 | 9,829 |
-| Faults | 713 | 6,832 |
-| **all** | **6,525** | **27,512** |
+| Rules | 2,908 | 9,831 |
+| Faults | 713 | 6,829 |
+| **all** | **6,525** | **27,511** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 
@@ -114,4 +114,6 @@ Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no
 - **The Constitution read for faults** (6 December 2026). Its reported faults had never gone to the second reading, and the fault layer left it out. It was read again in full; of the 3 faults reported, the second reading confirmed 2, both `typo`: "of the press; of the right" in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads "or the right"), and "the principal officers of the executive department" in the Twenty-fifth Amendment, § 4, which the official text marks "So in original". Faults 64,652 to 64,654.
 - **A note of the GPO edition read as words of Article I, Section 1** (6 December 2026). The GPO text prints its footnotes between two rule lines, each note after a star line. The last paragraph of footnote 1 ("The President informed Congress, on the 28th of January, 1790 ...", on the ratifications of North Carolina, Rhode Island and Vermont) has no star line after it, and was read as words of Article I, Section 1. A footnote block now runs to its closing rule line, and Article I, Section 1 holds its own words only. No rule, fault or structure changed.
 - **CFR paragraphs (i) placed under (h)** (6 December 2026). Where a CFR section's paragraphs ran "(h)", "(i)" and nothing after them showed whether "(i)" was the next letter or the first of a roman list, the parser opened a roman list under (h): 7 CFR 989.110(i) read as 989.110(h)(i). Such an "(i)" is now the next letter. 2,525 paragraph identifiers changed in 1,617 sections of 48 titles, and every reading, second reading, definition and judgment recorded under them was carried to the new identifier. The same rule reads 40 CFR 1045.145 "(i)-(m) [Reserved]" as the letters (i) to (m); it had been read as the roman numerals i to m (1 to 1,000) under (h). 418 more references now resolve to the paragraph they cite (1,214,485 to 1,214,903). Faults 64,654 to 64,650, proved 26,226 to 26,222 (`danglingRef` 13,260 to 13,256): three cited paragraphs the old placement hid exist (12 CFR 1024.7(i), cited twice by a 2014 notice, and 40 CFR 1045.145(k)), and two references in Appendix A to 49 CFR part 372 now stand in one paragraph. 61 faults moved with their paragraph, from (h)(i) to (i) and the like (25 of them under a new identifier, as a fault's identifier is drawn from its place). With the structure of 13 CFR rebuilt, "§§ 120.441-120.447 [Reserved]" is seven reserved sections, no longer one.
+- **Mixed numbers read as one figure** (6 December 2026). The CFR and the Code print a mixed number with a superscript numerator (`1<sup>3</sup>⁄<sub>4</sub>`), and both parsers joined the whole number to the numerator: 7 CFR 51.784 read "a circle 13⁄4 inches (31.8 mm) in diameter" for 1 3⁄4 inches, and 5 U.S.C. 8415(b) "multiplying 17⁄10 percent" for 1 7⁄10 percent. A superscript numerator after a figure is now set apart from it: 2,469 mixed numbers in 236 subdivisions of 210 sections in 29 titles of the CFR, and 22 in 20 subdivisions of 12 sections of the Code (titles 5 and 7). Nothing else in the words changed. Where the official markup itself sets a figure of a numerator outside the superscript, the words follow the markup: Table N-184-1 in 29 CFR 1910.184 now reads "4 5⁄64" where the column means 45⁄64. The checks of the words were run again on the corrected text (the words of 3 recorded candidates and of 2 definitions changed; no candidate came or went), and the quotes of 4 rules (27 CFR 40.351 and 40.352) now carry the space. Each of the 283 faults in the 222 sections whose words changed was compared with the corrected text, and none rests on a run-together number. One quotes a mixed number, 7 CFR 51.784, and its words now read "1 3⁄4 inches (31.8 mm)"; its claim stands, as 1 3⁄4 inches is 44.5 mm. Four faults that quote a fraction stand as well, as the official text prints no whole number before it: 7 CFR 51.914 ("3⁄16 equals 12.7" and "15⁄16 equals 28.8"), 7 CFR 51.2549 ("18⁄100 .46") and 29 CFR 1910.211(b)(13)(i) ("3⁄18"). 49 CFR 179.202-13(h)(1)(iv)(C) reads "twenty (20) 12-inch bolts" in the eCFR, in the 2024 annual edition and in the rule that made it (81 FR 53935), so its `typo` fault does not rest on the parse either. Fault counts unchanged.
+- **Citations of an order by the orders that amended or continued it** (6 December 2026). Executive Order 13539 (President's Council of Advisors on Science and Technology, 2010) was revoked by Executive Order 13895, § 7 (22 October 2019, 84 FR 57309); Executive Order 14007 (27 January 2021, 86 FR 7615) revoked 13895 and did not revive 13539, which stays revoked. Four references to it were faults (`refToInactive`): from Executive Order 13596, § 2(a) and (b), which amended it, and from Executive Orders 13591, § 1(a), and 13652, § 1(r), which continued the council until 30 September 2013 and 2015. An amendment lives in the order it amends, a revocation takes the order as amended, and a continuance ends on its date. So, as a revoking clause's citation of the order it revokes was already not checked: an executive order whose title says it amends named orders and nothing else is now spent once every order it names is out of force (34 orders, among them 12972 and 13142, which amended 12958; executive orders in force 1,593 to 1,559); the citation of the order an amending clause amends (51 citations), or of an order a continuance names once the continuance's date has passed (40), is not checked when that order left force after the citing order was made; and a list of orders under a lead-in that revokes them ("The following Executive orders ... are revoked:"), set out in subdivisions of its own, is a revoking clause (128 citations). Faults 64,650 to 64,614, proved 26,222 to 26,186 (`refToInactive` 7,999 to 7,964, `danglingRef` 13,256 to 13,255). Withdrawn: 12 references in amending clauses (among them the two in 13596 to 13539, and 13279 and 13665 to 11246) and 7 in continuances (13591 and 13652 to 13498, 13515, 13532, 13539 and 13555); 14 references by an order to orders it revoked itself (Executive Order 14148, § 2, to 13985, 13987, 13996, 14020, 14035 and 14091; 14173, § 3(a), to 11246, 12898 and 13583; 14182 to 14076 and 14079; 14236 to 13994; 13138 to 12961; 13345 to 12757); and 3 references of spent orders (13142 to 12958, twice, and 12935 to 37 U.S.C. 402(e)(1)). The 34 spent orders are no longer read into rules (49 rules). No reference became a new candidate.
 

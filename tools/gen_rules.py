@@ -58,6 +58,7 @@ for f in (B / "struct.jsonl", B / "ext/struct.jsonl"):
             d.setdefault(p, i)
         pos[sid] = d
 worded = {}     # section id -> [paths with words of their own], in order ("" = the section's own words)
+FRACTIONS = {}  # section id -> its words, for the sections of the codes with a fraction (see apart)
 corpus_of_sid = {}
 for corpus in CORPORA:
     for ln in open(B / f"sections/{corpus}.jsonl", encoding="utf-8"):
@@ -73,6 +74,8 @@ for corpus in CORPORA:
             if k not in w:
                 w.append(k)
         worded[sid] = w
+        if corpus in ("usc", "cfr") and "\u2044" in r["text"]:
+            FRACTIONS[sid] = re.sub(r"\s+", " ", r["text"])
 stats = Counter()
 modules = []
 
@@ -182,6 +185,30 @@ def official_quote(sid, p, q):
     return None
 
 
+# A whole number before a fraction printed with a superscript numerator ("1<sup>3</sup>⁄<sub>4</sub>") is set apart from
+# it ("1 3⁄4"). Readings made before the parsers did so quote the two run together ("13⁄4"): a quote not found as it stands
+# is found with a space inside the figures before a fraction slash, and given back as the section reads.
+RUN_TOGETHER = re.compile(r"[0-9]{2,}(?=\s?\u2044)")
+
+
+def apart(sid, q0):
+    w = FRACTIONS.get(sid)
+    if not q0 or not w or not RUN_TOGETHER.search(q0):
+        return q0
+    q = re.sub(r"\s+", " ", q0).strip()
+    if q in w:
+        return q0
+    pat, last = "", 0
+    for m in RUN_TOGETHER.finditer(q):
+        pat += re.escape(q[last:m.start()]) + " ?".join(m.group(0))
+        last = m.end()
+    m = re.search(pat + re.escape(q[last:]), w)
+    if not m:
+        return q0
+    stats["quote: whole number and fraction set apart"] += 1
+    return m.group(0)
+
+
 def norm_text(n, sid, imports):
     kind = n.get("k") if n.get("k") in KIND else "other"
     refs = []
@@ -199,6 +226,8 @@ def norm_text(n, sid, imports):
         elif "[ref]" in q:   # not found where it was read: the longest piece without a link
             q = max(q.split("[ref]"), key=lambda x: len(x.strip())).strip()
             stats["quote: link not found, cut at it"] += 1
+    if q and (sid.startswith("/us/usc/") or sid.startswith("/us/cfr/")):
+        q = apart(sid, q)
     if not q:
         stats["quote not found word for word (left empty)"] += 1
     stats["norms kept"] += 1

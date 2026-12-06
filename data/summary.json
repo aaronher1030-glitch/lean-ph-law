@@ -45,7 +45,8 @@
   "dropped: place not in section": 20110,
   "quote: numerator of a fraction given back": 26,
   "quote: link not found, cut at it": 5,
-  "sections with no reading (every subdivision listed as not yet read)": 7
+  "sections with no reading (every subdivision listed as not yet read)": 7,
+  "quote: whole number and fraction set apart": 4
  },
  "beyond_the_codes": {
   "references": {
@@ -69,19 +70,19 @@
    },
    "pres": {
     "units": 4434,
-    "units in force": 2803,
+    "units in force": 2769,
     "subdivisions": 40862,
-    "references read": 7806,
-    "references outside:act not modelled": 1125,
+    "references read": 7540,
+    "references outside:act not modelled": 1121,
     "references outside:code above section level": 51,
-    "candidate dangling-ref": 10,
-    "candidate ref-to-inactive": 530,
-    "references proved exact": 4656,
+    "candidate dangling-ref": 9,
+    "candidate ref-to-inactive": 304,
+    "references proved exact": 4633,
     "references proved exact into usc": 1146,
-    "references proved exact into this build": 3358,
-    "references proved section": 4,
-    "references proved section into usc": 4,
-    "references outside:pres not modelled": 243,
+    "references proved exact into this build": 3335,
+    "references proved section": 3,
+    "references proved section into usc": 3,
+    "references outside:pres not modelled": 241,
     "references proved exact into cfr": 152
    },
    "scotus": {
@@ -151,28 +152,28 @@
     "second reading of a placed subdivision (dropped)": 227
    },
    "pres": {
-    "reading of a section not in force now (dropped)": 8,
-    "sections with no reading (every subdivision listed as not yet read)": 62,
-    "norms read": 31093,
-    "norms kept": 30890,
-    "kind effect": 5155,
-    "subdivisions with words, not in the structure (left out)": 0,
-    "subdivisions with words": 38761,
-    "subdivisions not yet read (todo)": 1311,
-    "sections": 2803,
+    "reading of a section not in force now (dropped)": 37,
+    "sections with no reading (every subdivision listed as not yet read)": 57,
+    "norms read": 31044,
+    "norms kept": 30841,
     "kind definition": 1593,
     "kind duty": 11672,
     "kind exemption": 2431,
     "kind establishment": 864,
+    "kind effect": 5108,
     "kind power": 3167,
     "kind permission": 581,
-    "kind other": 2040,
+    "subdivisions with words, not in the structure (left out)": 0,
+    "subdivisions with words": 38680,
+    "subdivisions not yet read (todo)": 1290,
+    "sections": 2769,
+    "kind other": 2038,
     "kind prohibition": 1095,
     "kind procedure": 839,
     "dropped: place not in section": 173,
-    "reference dropped (not in structure)": 2450,
+    "reference dropped (not in structure)": 2444,
     "kind purpose": 1245,
-    "quote not found word for word (left empty)": 748,
+    "quote not found word for word (left empty)": 744,
     "kind right": 136,
     "second reading of a placed subdivision (dropped)": 30,
     "kind penalty": 29,
@@ -263,11 +264,12 @@
     "provisions repealed": 510
    },
    "pres": {
-    "eo in force": 1601,
+    "eo in force": 1567,
     "eo revoked (structure only)": 780,
     "eo no words": 71,
     "eo with an annex after the signature (left out)": 24,
     "citation of an order in a revoking clause (not checked)": 396,
+    "citation of an order in a list of orders revoked (not checked)": 128,
     "proc in force": 466,
     "proc with an annex after the signature (left out)": 16,
     "memo in force": 504,
@@ -277,10 +279,13 @@
     "det with an annex after the signature (left out)": 20,
     "eo revoked by the words of a later order": 5,
     "proc revoked by the words of a later order": 11,
+    "eo spent (amends only orders no longer in force)": 34,
+    "citation of the order an amending clause amends, out of force since (not checked)": 51,
+    "citation of an order named in a continuance whose date has passed, out of force since (not checked)": 40,
     "memo spent (judged in reading)": 306,
     "notice spent (judged in reading)": 23,
     "det spent (judged in reading)": 506,
-    "characters": 15405270
+    "characters": 15377519
    },
    "scotus": {
     "no holding in the syllabus (per curiam or summary; left out)": 62,
@@ -300,8 +305,8 @@
   }
  },
  "faults": {
-  "total": 64650,
-  "proved": 26222,
+  "total": 64614,
+  "proved": 26186,
   "by_kind": {
    "currency/expired": 6221,
    "currency/heldUnconstitutional": 21,
@@ -314,9 +319,9 @@
    "logic/undefinedTerm": 11,
    "reference/authorityInactive": 881,
    "reference/authorityMissing": 1681,
-   "reference/danglingRef": 13256,
+   "reference/danglingRef": 13255,
    "reference/definitionRefMissing": 1,
-   "reference/refToInactive": 7999,
+   "reference/refToInactive": 7964,
    "reference/refToReserved": 852,
    "reference/wrongLevelWord": 269,
    "reference/wrongReference": 7242,
@@ -339,10 +344,10 @@
    "Kernel": 4
   },
   "theorems": {
-   "Faults": 6832,
+   "Faults": 6829,
    "Structure and references": 10332,
    "Beyond the codes": 511,
-   "Rules": 9829,
+   "Rules": 9831,
    "Constitution": 2,
    "Kernel": 6
   }

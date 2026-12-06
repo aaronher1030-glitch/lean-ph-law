@@ -5,6 +5,7 @@ import UsLaw.Cfr.T5.S0
 import UsLaw.Cfr.T5.S10
 import UsLaw.Cfr.T5.S5
 import UsLaw.Cfr.T5.S9
+import UsLaw.Pres.Eo.S0
 import UsLaw.Pres.Eo.S1
 import UsLaw.Pres.Eo.S2
 import UsLaw.Pres.Eo.S3
@@ -20,10 +21,12 @@ import UsLaw.Usc.T10.S12
 import UsLaw.Usc.T10.S3
 import UsLaw.Usc.T10.S8
 import UsLaw.Usc.T10.S9
+import UsLaw.Usc.T12.S1
 import UsLaw.Usc.T12.S2
 import UsLaw.Usc.T12.S7
 import UsLaw.Usc.T14.S0
 import UsLaw.Usc.T15.S10
+import UsLaw.Usc.T15.S3
 import UsLaw.Usc.T15.S4
 import UsLaw.Usc.T15.S5
 import UsLaw.Usc.T15.S6
@@ -33,15 +36,14 @@ import UsLaw.Usc.T16.S1
 import UsLaw.Usc.T16.S17
 import UsLaw.Usc.T16.S2
 import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T18.S3
 import UsLaw.Usc.T18.S4
 import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T19.S2
 import UsLaw.Usc.T19.S3
 import UsLaw.Usc.T19.S4
+import UsLaw.Usc.T2.S5
 import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T20.S1
 import UsLaw.Usc.T20.S2
@@ -51,33 +53,39 @@ import UsLaw.Usc.T21.S2
 import UsLaw.Usc.T22.S0
 import UsLaw.Usc.T22.S2
 import UsLaw.Usc.T22.S3
+import UsLaw.Usc.T22.S4
 import UsLaw.Usc.T22.S5
 import UsLaw.Usc.T22.S7
 import UsLaw.Usc.T22.S9
 import UsLaw.Usc.T24.S0
 import UsLaw.Usc.T25.S1
+import UsLaw.Usc.T25.S6
 import UsLaw.Usc.T25.S7
-import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S2
 import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T3.S0
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T32.S0
 import UsLaw.Usc.T33.S0
 import UsLaw.Usc.T37.S0
 import UsLaw.Usc.T38.S0
+import UsLaw.Usc.T38.S1
 import UsLaw.Usc.T38.S2
 import UsLaw.Usc.T38.S3
 import UsLaw.Usc.T39.S0
-import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T40.S1
+import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S20
 import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S29
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T42.S6
 import UsLaw.Usc.T43.S3
@@ -89,765 +97,16 @@ import UsLaw.Usc.T5.S3
 import UsLaw.Usc.T50.S1
 import UsLaw.Usc.T50.S3
 import UsLaw.Usc.T50.S5
-import UsLaw.Usc.T52.S0
 import UsLaw.Usc.T54.S0
 import UsLaw.Usc.T6.S0
 import UsLaw.Usc.T6.S1
 import UsLaw.Usc.T7.S0
-import UsLaw.Usc.T7.S1
 import UsLaw.Usc.T7.S2
 import UsLaw.Usc.T7.S3
 import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Pres.Eo.N10
 open UsLaw
-
-noncomputable def c_11110 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11110»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11110», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11110», "1/a", some 1⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10289", what := "amended: add subparagraph 1(j) delegating silver certificate authority", refs := [⟨UsLaw.Pres.Eo.«10289», "", none⟩], quote := "adding at the end of paragraph 1" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11110», "1/b", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10289", what := "amended: revoke subparagraphs 2(b) and 2(c)", refs := [⟨UsLaw.Pres.Eo.«10289», "", none⟩], quote := "revoking subparagraphs (b) and (c) of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11110», "2", some 3⟩, rules := [{ kind := .exemption, who := "the United States", what := "prior acts, rights, suits, or proceedings unaffected by amendments", refs := [⟨UsLaw.Pres.Eo.«11110», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11110», "1/b", some 2⟩], quote := "shall not affect any act done" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_11137 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11137»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11137», "p1", some 0⟩, rules := [] }],
-    worded := [some 0] }
-
-noncomputable def c_11140 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11140»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/a", some 1⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "appoint commissioned officers of the Ready Reserve Corps", refs := [⟨UsLaw.Usc.T42.«s204», "", none⟩], quote := "appoint commissioned officers of the Reserve" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/b", some 2⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "prescribe titles for non-medical commissioned officers", refs := [⟨UsLaw.Usc.T42.«s207», "b", some 11⟩], quote := "prescribe titles, appropriate to the several" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/c", some 3⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "terminate commissions of Reserve Corps officers without consent", refs := [⟨UsLaw.Usc.T42.«s209», "a/2", some 2⟩], quote := "terminate commissions of officers of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/d", some 4⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "make or terminate temporary promotions of commissioned officers", refs := [⟨UsLaw.Usc.T42.«s211», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s211», "k", some 21⟩, ⟨UsLaw.Usc.T42.«s211», "l", some 22⟩], quote := "make or terminate temporary promotions of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/e", some 5⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "approve voluntary retirements of commissioned officers", refs := [⟨UsLaw.Usc.T42.«s212», "a/5", some 8⟩], quote := "approve voluntary retirements under that section" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/f", some 6⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "prescribe regulations under designated sections of Public Health Service Act", refs := [⟨UsLaw.Usc.T42.«s209», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s216», "a", some 0⟩], quote := "prescribe regulations under the following-designated Sections" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "1/g", some 7⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "approve selection of sites and establishment of institutions", refs := [⟨UsLaw.Usc.T42.«s248», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s267», "a", some 0⟩], quote := "approve the selection of suitable sites" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "2", some 8⟩, rules := [{ kind := .power, who := "the Surgeon General", what := "accept voluntary resignations of commissioned officers", refs := [⟨UsLaw.Usc.T42.«s204», "", none⟩, ⟨UsLaw.Usc.T42.«s209», "a/2", some 2⟩], quote := "accepting voluntary resignations of commissioned officers" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "3", some 9⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "exercise presidential authority under 37 U.S.C. 704 to prescribe regulations", refs := [⟨UsLaw.Usc.T37.«s704», "", none⟩], quote := "exercise the authority vested in the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "4", some 10⟩, rules := [{ kind := .power, who := "the Secretary of Health and Human Services", what := "redelegate section 1(a)–(d) functions to Senate-confirmed officers", refs := [⟨UsLaw.Pres.Eo.«11140», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11140», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11140», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«11140», "1/d", some 4⟩], quote := "redelegate all or any part of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "5", some 11⟩, rules := [{ kind := .other, who := "the Department of Health and Human Services", what := "prior actions and regulations remain in effect until modified", quote := "remain in effect until amended, modified" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "6", some 12⟩, rules := [{ kind := .definition, who := "functions", what := "duties, powers, responsibilities, authority, or discretion", quote := "term “functions” embraces duties, powers" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "7/a", some 13⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10506", what := "superseded", refs := [⟨UsLaw.Pres.Eo.«10506», "", none⟩], quote := "Executive Order No. 10506 of December 10, 1953, entitled “Delegating Certain Functions of the President under the Public Health Service Act,” is hereby superseded." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11140», "7/b", some 14⟩, rules := [{ kind := .effect, who := "/us/pres/eo/9993", what := "revoked", quote := "Executive Orders Nos. 9993 of August 31, 1948, 10031 of January 26, 1949, 10280 of August 16, 1951, 10354 of May 26, 1952, and 10497 of October 27, 1953, which prescribed regulations relating to commissioned officers and employees of the Public Health Service, are hereby revoked." },
-        { kind := .effect, who := "/us/pres/eo/10031", what := "revoked", quote := "Executive Orders Nos. 9993 of August 31, 1948, 10031 of January 26, 1949, 10280 of August 16, 1951, 10354 of May 26, 1952, and 10497 of October 27, 1953, which prescribed regulations relating to commissioned officers and employees of the Public Health Service, are hereby revoked." },
-        { kind := .effect, who := "/us/pres/eo/10280", what := "revoked", quote := "Executive Orders Nos. 9993 of August 31, 1948, 10031 of January 26, 1949, 10280 of August 16, 1951, 10354 of May 26, 1952, and 10497 of October 27, 1953, which prescribed regulations relating to commissioned officers and employees of the Public Health Service, are hereby revoked." },
-        { kind := .effect, who := "/us/pres/eo/10354", what := "revoked", quote := "Executive Orders Nos. 9993 of August 31, 1948, 10031 of January 26, 1949, 10280 of August 16, 1951, 10354 of May 26, 1952, and 10497 of October 27, 1953, which prescribed regulations relating to commissioned officers and employees of the Public Health Service, are hereby revoked." },
-        { kind := .effect, who := "/us/pres/eo/10497", what := "revoked", quote := "Executive Orders Nos. 9993 of August 31, 1948, 10031 of January 26, 1949, 10280 of August 16, 1951, 10354 of May 26, 1952, and 10497 of October 27, 1953, which prescribed regulations relating to commissioned officers and employees of the Public Health Service, are hereby revoked." },
-        { kind := .exemption, who := "the Surgeon General", what := "replacement regulations in 42 CFR Parts 21 and 22 unaffected", quote := "Nothing in this subsection shall be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_11141 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11141»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11141», "p6", some 5⟩, rules := [{ kind := .prohibition, who := "government contractors", what := "discriminate in employment against persons because of age", exc := ["bona fide occupational qualification, retirement plan, or statutory requirement"], quote := "shall not, in connection with the" },
-        { kind := .prohibition, who := "government contractors", what := "specify maximum age limit in employment solicitations or advertisements", exc := ["bona fide occupational qualification, retirement plan, or statutory requirement"], quote := "shall not specify, in solicitations or" },
-        { kind := .duty, who := "the agency head", what := "take appropriate action to enunciate age nondiscrimination policy", quote := "take appropriate action to enunciate this" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_11145 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11145»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "", none⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "1/a", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "1/b", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "2", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "3/a", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "3/b", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "3/c", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11145», "4", some 6⟩, rules := [], read := false }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_11155 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11155»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "1", some 0⟩, rules := [{ kind := .establishment, who := "the President", what := "established the Commission on Presidential Scholars", quote := "established the Commission on Presidential Scholars" },
-        { kind := .duty, who := "the President", what := "appoint qualified citizens to the Commission", quote := "appoint from time to time from" },
-        { kind := .effect, who := "the National Teacher of the Year", what := "member of the Commission for one year or until successor", quote := "shall be one of the members" },
-        { kind := .duty, who := "the President", what := "designate one member as chairman of the Commission", quote := "designate one of the members as" },
-        { kind := .other, who := "members of the Commission", what := "serve at President's pleasure without compensation", quote := "serve at the pleasure of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/1", some 2⟩, rules := [{ kind := .procedure, who := "the Commission", what := "choose Presidential Scholars from recent or imminent secondary graduates", quote := "chosen from among persons who have" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/2", some 3⟩, rules := [{ kind := .procedure, who := "the Commission", what := "choose Scholars based on outstanding scholarship", quote := "chosen on the basis of their" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/3/i", some 5⟩, rules := [{ kind := .duty, who := "the Commission", what := "choose one boy and one girl from each State", quote := "Each State of the United States." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/3/ii", some 6⟩, rules := [{ kind := .duty, who := "the Commission", what := "choose one boy and one girl from District of Columbia", quote := "The District of Columbia." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/3/iii", some 7⟩, rules := [{ kind := .duty, who := "the Commission", what := "choose one boy and one girl from Puerto Rico", quote := "The Commonwealth of Puerto Rico." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/3/iv", some 8⟩, rules := [{ kind := .duty, who := "the Commission", what := "choose one boy and girl collectively from specified territories or overseas", quote := "American Samoa, Canal Zone, Guam, Virgin" },
-        { kind := .exemption, who := "children overseas", what := "eligible only if parents are United States citizens", scope := "places overseas", quote := "only children whose parents are citizens" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/4", some 9⟩, rules := [{ kind := .permission, who := "the Commission", what := "choose at large up to fifteen additional Scholars", amt := "<= 15", refs := [⟨UsLaw.Pres.Eo.«11155», "2/3", some 4⟩], quote := "choose other Presidential Scholars, not exceeding" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/5", some 10⟩, rules := [{ kind := .permission, who := "the Commission", what := "choose at large up to twenty arts Scholars", amt := "<= 20", refs := [⟨UsLaw.Pres.Eo.«11155», "2/3", some 4⟩, ⟨UsLaw.Pres.Eo.«11155», "2/4", some 9⟩], quote := "choose other Presidential Scholars not exceeding" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "2/6", some 11⟩, rules := [{ kind := .permission, who := "the Commission", what := "choose at large up to twenty career and technical education Scholars", amt := "<= 20", refs := [⟨UsLaw.Pres.Eo.«11155», "2/3", some 4⟩, ⟨UsLaw.Pres.Eo.«11155», "2/4", some 9⟩, ⟨UsLaw.Pres.Eo.«11155», "2/5", some 10⟩], quote := "choose other Presidential Scholars not exceeding twenty in any one year. These Scholars shall be chosen at large, from the jurisdictions referred to in paragraph (3), on the basis of outstanding scholarship and demonstrated ability and accomplishment in career" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "3", some 12⟩, rules := [{ kind := .establishment, who := "the President", what := "established Presidential Scholars Medallion", quote := "established the Presidential Scholars Medallion" },
-        { kind := .duty, who := "the President", what := "approve design and material of Medallion", quote := "design and material as the President" },
-        { kind := .duty, who := "the Commission", what := "present Medallion to each chosen Presidential Scholar", quote := "presented to each Presidential Scholar chosen" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11155», "4", some 13⟩, rules := [{ kind := .duty, who := "the Office of Education", what := "facilitate carrying out purposes of this order", quote := "facilitate, or make arrangements for facilitating" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_11160 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11160»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/1", some 1⟩, rules := [{ kind := .definition, who := "Retired ships’ officer and retired crew member", what := "noncommissioned vessel employee active or retired by July 19, 1963", quote := "noncommissioned ships’ officer or crew member" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/2", some 2⟩, rules := [{ kind := .definition, who := "Active duty ships’ officer and active duty crew member", what := "noncommissioned vessel employee on continuous active duty from July 19, 1963", quote := "noncommissioned ships’ officer or crew member on" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/3/A", some 4⟩, rules := [{ kind := .definition, who := "Dependent members of families", what := "lawful wife of active duty or retired officer or crew member", quote := "the lawful wife;" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/3/B", some 5⟩, rules := [{ kind := .definition, who := "Dependent members of families", what := "unmarried legitimate child under twenty-one", quote := "unmarried legitimate child, including an adopted" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/3/C", some 6⟩, rules := [{ kind := .definition, who := "Dependent members of families", what := "dependent father or mother receiving over half support", quote := "father or mother, if in fact" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/4", some 7⟩, rules := [{ kind := .definition, who := "Relief stations", what := "Public Health Service outpatient clinics and outpatient offices", quote := "Public Health Service outpatient clinics and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/5", some 8⟩, rules := [{ kind := .definition, who := "Outpatient clinic", what := "full-time outpatient medical facility under supervision of medical officer", quote := "full-time outpatient medical facility, operated in" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "1/6", some 9⟩, rules := [{ kind := .definition, who := "Outpatient office", what := "part-time outpatient facility in charge of contract local private physician", quote := "part-time outpatient facility serving all classes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "2/1", some 11⟩, rules := [{ kind := .right, who := "retired ships’ officers and crew members", what := "entitled to medical care under these regulations", quote := "entitled to medical care under these" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "2/2", some 12⟩, rules := [{ kind := .right, who := "dependent family members of retired ships’ officers and crew members", what := "entitled to medical care under these regulations", refs := [⟨UsLaw.Pres.Eo.«11160», "2/1", some 11⟩], quote := "Dependent members of families of persons" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "2/3", some 13⟩, rules := [{ kind := .right, who := "dependent family members of active duty ships’ officers and crew members", what := "entitled to medical care under these regulations", quote := "Dependent members of families of active" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "3", some 14⟩, rules := [{ kind := .duty, who := "persons entitled to medical care", what := "produce proper identification issued by Coast and Geodetic Survey", refs := [⟨UsLaw.Pres.Eo.«11160», "2", some 10⟩], quote := "produce proper identification, as issued to" },
-        { kind := .duty, who := "the Service", what := "accept issued identification as evidence of eligibility", quote := "accepted as evidence of eligibility for" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "4/1", some 16⟩, rules := [{ kind := .duty, who := "the Service", what := "furnish medical, surgical, dental treatment and hospitalization", refs := [⟨UsLaw.Pres.Eo.«11160», "4/2", some 17⟩], quote := "" },
-        { kind := .exemption, who := "the Service", what := "not responsible for defraying costs procured elsewhere", quote := "not be responsible for defraying the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "4/2", some 17⟩, rules := [{ kind := .duty, who := "the Service", what := "furnish dental treatment where full-time dental officers available", quote := "Dental treatment shall be furnished to" },
-        { kind := .duty, who := "the Service", what := "limit dental treatment to emergency pain relief elsewhere", quote := "limited to emergency measures necessary to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/a", some 19⟩, rules := [{ kind := .duty, who := "the Service", what := "furnish medical advice, outpatient treatment, and available hospitalization", quote := "furnished medical advice and outpatient treatment" },
-        { kind := .exemption, who := "the Service", what := "not responsible for defraying costs procured elsewhere", quote := "not be responsible for defraying the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/b", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/b/1", some 21⟩, rules := [{ kind := .permission, who := "the Medical Officer in Charge", what := "include necessary services and supplies for outpatient treatment", quote := "may include such services and supplies" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/b/2", some 22⟩, rules := [{ kind := .duty, who := "the Service", what := "furnish hospitalization when accommodations available and patient condition requires", quote := "Hospitalization shall be furnished when, in" },
-        { kind := .permission, who := "the Medical Officer in Charge", what := "include necessary services and supplies in authorized hospitalization", quote := "may include such services and supplies" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/c", some 23⟩, rules := [{ kind := .duty, who := "the Service", what := "charge for hospitalization of dependent family members at prescribed rate", refs := [⟨UsLaw.Usc.T10.«s1078», "a", some 0⟩], quote := "Charges shall be made for hospitalization" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "5/d", some 24⟩, rules := [{ kind := .permission, who := "the Service", what := "furnish dental treatment where full-time dental officers are available", quote := "Dental treatment may be furnished to" },
-        { kind := .prohibition, who := "the Service", what := "not furnish dental care in private facilities at Service expense", quote := "not be furnished under any circumstances" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11160», "6", some 25⟩, rules := [{ kind := .effect, who := "/us/pres/eo/9703", what := "amended: conforming regulations relating to medical care of certain personnel", quote := "hereby amended to the extent necessary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_11161 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11161»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "1", some 0⟩, rules := [{ kind := .duty, who := "the Secretary of Defense and the Secretary of Transportation", what := "develop plans and courses of action anticipating wartime transfer of FAA", refs := [⟨UsLaw.Pres.Eo.«11161», "1/A", some 1⟩, ⟨UsLaw.Pres.Eo.«11161», "1/B", some 2⟩, ⟨UsLaw.Pres.Eo.«11161», "1/C", some 3⟩], quote := "prepare and develop plans, procedures, policies," }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "1/A", some 1⟩, rules := [{ kind := .procedure, who := "the Federal Aviation Administration", what := "function as Defense adjunct with Administrator responsible to Defense Secretary", quote := "function as an adjunct of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "1/B", some 2⟩, rules := [{ kind := .power, who := "the Secretary of Defense", what := "direct Administrator to place operational elements under military commanders", cond := ["war transfer occurs"], quote := "empowered to direct the Administrator to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "1/C", some 3⟩, rules := [{ kind := .procedure, who := "the Federal Aviation Administration", what := "remain organizationally intact with Administrator retaining statutory functions", cond := ["war transfer occurs"], quote := "remain organizationally intact and the Administrator" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "2/A", some 5⟩, rules := [{ kind := .duty, who := "the Secretary of Defense and the Secretary of Transportation", what := "ensure FAA satisfies national defense requirements during national emergency", cond := ["national emergency short of war"], quote := "make such arrangements and take such" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11161», "2/B", some 6⟩, rules := [{ kind := .duty, who := "the Secretary of Defense and the Secretary of Transportation", what := "ensure smooth rapid transfer and effective post-transfer operation", cond := ["war occurs"], refs := [⟨UsLaw.Pres.Eo.«11161», "1/A", some 1⟩, ⟨UsLaw.Pres.Eo.«11161», "1/B", some 2⟩, ⟨UsLaw.Pres.Eo.«11161», "1/C", some 3⟩], quote := "transfer of the Federal Aviation Administration" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_11190 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11190»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11190», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11190», "1", some 0⟩, rules := [{ kind := .power, who := "the Secretary of Defense and the Secretary of Homeland Security", what := "prescribe regulations for screening units and members of Ready Reserve", refs := [⟨UsLaw.Usc.T10.«s10149», "", none⟩], quote := "delegated to the Secretary of Defense" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11190», "2", some 1⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10651", what := "revoked", quote := "Executive Order No. 10651 of" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_11200 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11200»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "1/a", some 1⟩, rules := [{ kind := .effect, who := "designated areas", what := "recreation user fees shall be charged during 1965", when := "during 1965", quote := "are hereby designated, pursuant to Section" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩, rules := [{ kind := .duty, who := "designated agency heads", what := "designate additional recreation fee areas for 1965", when := "by April 1, 1965", quote := "shall, by April 1, 1965, designate" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "1/c", some 3⟩, rules := [{ kind := .procedure, who := "recreation user fees", what := "prescribed as provided in Section 5 of this Order", refs := [⟨UsLaw.Pres.Eo.«11200», "5", some 16⟩], quote := "shall be prescribed as provided in Section" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "2/a", some 5⟩, rules := [{ kind := .effect, who := "designated areas", what := "recreation user fees shall be charged after 1965", when := "years after 1965", refs := [⟨UsLaw.Pres.Eo.«11200», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11200», "2/b", some 6⟩], quote := "are hereby designated as areas for which" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "2/b", some 6⟩, rules := [{ kind := .duty, who := "designated agency heads", what := "review areas annually for fee designation or changes", when := "before January 1, 1966, and annually", refs := [⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11200», "2/a", some 5⟩, ⟨UsLaw.Pres.Eo.«11200», "3", some 9⟩, ⟨UsLaw.Pres.Eo.«11200», "6/c", some 23⟩], quote := "shall, before January 1, 1966, and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "2/c", some 7⟩, rules := [{ kind := .duty, who := "designated agency heads", what := "reduce or eliminate recreation user fees forthwith", when := "forthwith", refs := [⟨UsLaw.Pres.Eo.«11200», "2/b", some 6⟩], quote := "such action shall be taken forthwith" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "2/c/2", some 8⟩, rules := [{ kind := .prohibition, who := "designated agency heads", what := "charge new fee before posting requirements are satisfied", refs := [⟨UsLaw.Pres.Eo.«11200», "2/b", some 6⟩, ⟨UsLaw.Pres.Eo.«11200», "4", some 15⟩], quote := "such new fee shall be charged only" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3/1", some 10⟩, rules := [{ kind := .other, who := "designated area", what := "administered by any of the eight specified agencies", refs := [⟨UsLaw.Pres.Eo.«11200», "1/a", some 1⟩], quote := "administered by any of the eight agencies" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3/2", some 11⟩, rules := [{ kind := .other, who := "designated area", what := "administered primarily for scenic, scientific, historical, or recreational", quote := "administered primarily for scenic, scientific, historical" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3/3", some 12⟩, rules := [{ kind := .other, who := "designated area", what := "recreation facilities or services provided at Federal expense", quote := "recreation facilities or services provided at Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3/4", some 13⟩, rules := [{ kind := .other, who := "designated area", what := "fee collection is administratively and economically practical", quote := "fee collection is administratively and economically" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "3/4/b", some 14⟩, rules := [{ kind := .definition, who := "designated areas", what := "areas at which recreation user fees shall be charged", quote := "referred to as “designated areas.”" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "4", some 15⟩, rules := [{ kind := .duty, who := "agency and department heads", what := "post signs at all designated areas notifying public", refs := [⟨UsLaw.Pres.Eo.«11200», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11200», "2", some 4⟩], quote := "shall provide for the posting of signs" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "5", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "5/a", some 17⟩, rules := [{ kind := .duty, who := "designated agency heads", what := "establish recreation user fees from Interior schedule", refs := [⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11200», "6", some 19⟩], quote := "shall, subject to the criteria prescribed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "5/b", some 18⟩, rules := [{ kind := .power, who := "the Secretary of the Interior", what := "prescribe procedures for Land and Water Conservation Fund Sticker", refs := [⟨UsLaw.Pres.Eo.«11200», "6", some 19⟩], quote := "shall prescribe the procedures for the production" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/a", some 20⟩, rules := [{ kind := .duty, who := "the Secretary of the Interior", what := "adopt coordination measures after consultation with affected agencies", quote := "shall after consultation with the heads" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/b", some 21⟩, rules := [{ kind := .duty, who := "the Secretary of the Interior", what := "forthwith issue schedule of recreation user fees and criteria", when := "forthwith", quote := "shall, subject to the limitations imposed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/b/2", some 22⟩, rules := [{ kind := .power, who := "the Secretary of the Interior", what := "amend or replace schedule of fees and criteria", refs := [⟨UsLaw.Pres.Eo.«11200», "6/a", some 20⟩, ⟨UsLaw.Pres.Eo.«11200», "6/b", some 21⟩, ⟨UsLaw.Pres.Eo.«11200», "6/c", some 23⟩, ⟨UsLaw.Pres.Eo.«11200», "6/d", some 27⟩], quote := "may, from time to time, amend" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/c", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/c/1", some 24⟩, rules := [{ kind := .permission, who := "the Secretary of the Interior", what := "prepare and coordinate comprehensive statement of estimated requirements", quote := "Initial preparation and coordination of the comprehensive" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/c/2", some 25⟩, rules := [{ kind := .permission, who := "the Secretary of the Interior", what := "develop additional procedures and interpretive materials", quote := "Development of such additional procedures and interpretive" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/c/3", some 26⟩, rules := [{ kind := .permission, who := "the Secretary of the Interior", what := "review and revise criteria for designation", refs := [⟨UsLaw.Pres.Eo.«11200», "3", some 9⟩], quote := "Review and revision, if needed, of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "6/d", some 27⟩, rules := [{ kind := .procedure, who := "the Secretary of the Interior", what := "measures effective 30 days after presentation unless referred", refs := [⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11200», "6/b", some 21⟩], quote := "shall not become effective until 30 days" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "7", some 28⟩, rules := [{ kind := .duty, who := "designated agency heads", what := "review contracts with non-Federal entities and renegotiate restrictions", exc := ["otherwise prohibited by law"], refs := [⟨UsLaw.Pres.Eo.«11200», "1/b", some 2⟩], quote := "shall, within a reasonable time, review" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11200», "8", some 29⟩, rules := [{ kind := .power, who := "the Secretary of the Interior", what := "issue regulations necessary to carry out functions", quote := "authorized to issue such regulations as may" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_11203 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11203»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "1", some 0⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "convert Schedule B protective function appointment to career", refs := [⟨UsLaw.Pres.Eo.«11203», "1/1", some 1⟩, ⟨UsLaw.Pres.Eo.«11203», "1/2", some 2⟩, ⟨UsLaw.Pres.Eo.«11203», "1/3", some 3⟩, ⟨UsLaw.Pres.Eo.«11203», "1/4", some 4⟩], quote := "may have his appointment converted to a" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "1/1", some 1⟩, rules := [{ kind := .other, who := "employee", what := "completed three years full-time continuous protective function service", amt := "3 years", quote := "completed at least three years of full-time" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "1/2", some 2⟩, rules := [{ kind := .other, who := "the Secretary of the Treasury", what := "recommends conversion within 90 days of meeting requirements", amt := "90 days", quote := "recommends the conversion of the employee’s appointment" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "1/3", some 3⟩, rules := [{ kind := .other, who := "employee", what := "passed competitive examination or met OPM noncompetitive examination standards", quote := "shall have passed a competitive examination appropriate" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "1/4", some 4⟩, rules := [{ kind := .other, who := "employee", what := "meets all other requirements prescribed by OPM", refs := [⟨UsLaw.Pres.Eo.«11203», "5", some 11⟩], quote := "meets all other requirements prescribed by the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "2/1", some 6⟩, rules := [{ kind := .definition, who := "full-time continuous service", what := "service without a break of more than 30 calendar days", amt := "30 calendar days", quote := "“full-time continuous service” means service without" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "2/2", some 7⟩, rules := [{ kind := .effect, who := "active service in the Armed Forces", what := "deemed full-time continuous service in protective function", cond := ["employee reemployed within 120 days after discharge"], exc := ["paragraph (3) of this section applies"], amt := "120 days", refs := [⟨UsLaw.Pres.Eo.«11203», "2/3", some 8⟩], quote := "shall be deemed to be full-time" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "2/3", some 8⟩, rules := [{ kind := .exemption, who := "active service in the Armed Forces", what := "not deemed continuous service if exceeding four years plus law", amt := "4 years", quote := "shall not be deemed to be full-time" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "3", some 9⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "convert appointment of veteran meeting Section 1 requirements", cond := ["recommended within 90 days after re-employment"], amt := "90 days", refs := [⟨UsLaw.Pres.Eo.«11203», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11203», "2/2", some 7⟩], quote := "may have his appointment converted if the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "4", some 10⟩, rules := [{ kind := .duty, who := "the Secretary of the Treasury", what := "separate employee by current Schedule B appointment expiration date", cond := ["conversion not recommended or employee fails to qualify"], quote := "employee shall be separated by the date" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11203», "5", some 11⟩, rules := [{ kind := .power, who := "the Office of Personnel Management", what := "prescribe regulations necessary to carry out this Order", quote := "shall prescribe such regulations as may be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_11205 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11205»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11205», "p1", some 0⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10729", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«10729», "", none⟩], quote := "and that Order is hereby revoked." }] }],
-    worded := [some 0] }
-
-noncomputable def c_11216 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11216»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11216», "p1", some 0⟩, rules := [{ kind := .establishment, who := "the President", what := "designated Vietnam and adjacent waters as combat zone", refs := [⟨UsLaw.Pres.Eo.«11216», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«11216», "p3", some 2⟩], quote := "hereby designate, for the purposes of that" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11216», "p2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11216», "p3", some 2⟩, rules := [{ kind := .effect, who := "combat zone designation", what := "effective date of combatant activities is January 1 1964", when := "January 1, 1964", quote := "designated as January 1, 1964." }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_11219 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11219»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩, rules := [{ kind := .power, who := "the Office of Personnel Management", what := "appoint present or former Foreign Service member in competitive service", refs := [⟨UsLaw.Pres.Eo.«11219», "1/a", some 1⟩, ⟨UsLaw.Pres.Eo.«11219», "1/b", some 2⟩, ⟨UsLaw.Pres.Eo.«11219», "1/c", some 3⟩, ⟨UsLaw.Pres.Eo.«11219», "1/d", some 4⟩], quote := "may be appointed in the competitive service" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "1/a", some 1⟩, rules := [{ kind := .other, who := "applicant", what := "is qualified for the position in competitive service", quote := "qualified for the position in the competitive" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "1/b", some 2⟩, rules := [{ kind := .other, who := "applicant", what := "appointed in Foreign Service under specified statutory authority", quote := "Was appointed in the Foreign Service under" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "1/c", some 3⟩, rules := [{ kind := .other, who := "applicant", what := "served under unlimited career appointment and completed one year continuous service", amt := "1 year", quote := "completed at least one year of continuous" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "1/d", some 4⟩, rules := [{ kind := .other, who := "applicant", what := "appointed within 3 years, served 3 years, or veteran preference", amt := "3 years", quote := "appointed within 3 years after his separation" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "2/a", some 5⟩, rules := [{ kind := .effect, who := "appointee", what := "becomes a career-conditional employee upon Section 1 appointment", exc := ["paragraph (b) of this section applies"], refs := [⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11219», "2/b", some 6⟩], quote := "becomes a career conditional employee." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "2/b", some 6⟩, rules := [{ kind := .effect, who := "appointee", what := "becomes a career employee upon meeting specified criteria", refs := [⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11219», "2/b/1", some 7⟩, ⟨UsLaw.Pres.Eo.«11219», "2/b/2", some 8⟩, ⟨UsLaw.Pres.Eo.«11219», "2/b/3", some 9⟩], quote := "becomes a career employee when he:" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "2/b/1", some 7⟩, rules := [{ kind := .other, who := "appointee", what := "completed at least 3 years substantially continuous nontemporary Foreign Service", amt := "3 years", quote := "completed at least 3 years of substantially" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "2/b/2", some 8⟩, rules := [{ kind := .other, who := "appointee", what := "appointed to position required to be permanent or career basis", quote := "appointed to a position in the competitive" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "2/b/3", some 9⟩, rules := [{ kind := .other, who := "appointee", what := "completed service requirement for career tenure in competitive service", amt := "30 days", refs := [⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩], quote := "completed the service requirement for career tenure" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "3", some 10⟩, rules := [{ kind := .effect, who := "appointee", what := "acquires competitive status automatically upon nontemporary appointment", refs := [⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩], quote := "acquires a competitive status automatically on appointment." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "4", some 11⟩, rules := [{ kind := .prohibition, who := "applicant", what := "disqualified for competitive service appointment under any applicable law", refs := [⟨UsLaw.Pres.Eo.«11219», "1", some 0⟩], quote := "shall also disqualify a person for appointment" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11219», "5", some 12⟩, rules := [{ kind := .definition, who := "Foreign Service", what := "person appointed under Foreign Service Acts or replacing legislation", quote := "deemed to be a member of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_11223 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11223»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/1", some 1⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Act of March 26, 1934", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "The Act of March 26, 1934" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/2", some 2⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 3648 of the Revised Statutes", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 3648 of the Revised Statutes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/3", some 3⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 305 of FPASA of 1949", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 305 of the Federal Property" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/4", some 4⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 3709 of the Revised Statutes", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 3709 of the Revised Statutes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/5", some 5⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 3710 of the Revised Statutes", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 3710 of the Revised Statutes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/6", some 6⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 2, title III of March 3, 1933 Act", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 2 of title III of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/7", some 7⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 3735 of the Revised Statutes", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 3735 of the Revised Statutes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/8", some 8⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 304(c) of FPASA of 1949", scope := "continental limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 304(c) of the Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "1/9", some 9⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 901(a) of Merchant Marine Act", refs := [⟨UsLaw.Pres.Eo.«11223», "1", some 0⟩], quote := "Section 901(a) of the Merchant" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2/1", some 11⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from former Section 2276(a) of title 10", scope := "outside the limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩], quote := "Section 2276(a) of title 10" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2/2", some 12⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 2313(b) of title 10", scope := "outside the limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩], quote := "Section 2313(b) of title 10" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2/3", some 13⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 304(c) of FPASA of 1949", scope := "outside the limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩], quote := "Section 304(c) of the Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2/4", some 14⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 1301 of Second War Powers Act", scope := "outside the limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩], quote := "Section 1301 of the Second War" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "2/5", some 15⟩, rules := [{ kind := .exemption, who := "the United States", what := "exempt from Section 3(b) of August 28, 1958 Act", cond := ["deemed by department concerned to be impracticable"], scope := "outside the limits of the United States", refs := [⟨UsLaw.Pres.Eo.«11223», "2", some 10⟩], quote := "Section 3(b) of the Act of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "3", some 16⟩, rules := [{ kind := .permission, who := "the United States", what := "amend or modify cost-type contracts with non-profit institutions without consideration", quote := "amendments and modifications of such contracts may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "4", some 17⟩, rules := [{ kind := .permission, who := "the United States", what := "amend or modify contracts with or without consideration", cond := ["determined necessary to protect foreign policy interests"], quote := "amendments and modifications of such contracts may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "5", some 18⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10784", what := "superseded", refs := [⟨UsLaw.Pres.Eo.«10784», "", none⟩], quote := "Executive Order No. 10784 of October" },
-        { kind := .effect, who := "/us/pres/eo/10845", what := "superseded", refs := [⟨UsLaw.Pres.Eo.«10845», "", none⟩], quote := "Executive Order No. 10845 of October" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "6", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "6/1", some 20⟩, rules := [{ kind := .exemption, who := "the United States", what := "air base construction exempt from Title IX of FPASA", refs := [⟨UsLaw.Pres.Eo.«11223», "6", some 19⟩], quote := "Title IX of the Federal Property" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "6/2", some 21⟩, rules := [{ kind := .exemption, who := "the United States", what := "air base construction exempt from Section 612 of MCAA", refs := [⟨UsLaw.Pres.Eo.«11223», "6", some 19⟩], quote := "Section 612 of the Military Construction" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "6/3", some 22⟩, rules := [{ kind := .exemption, who := "the United States", what := "air base construction exempt from Section 719 of DPA", refs := [⟨UsLaw.Pres.Eo.«11223», "6", some 19⟩], quote := "Section 719 of the Defense Production" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11223», "6/4", some 23⟩, rules := [{ kind := .exemption, who := "the United States", what := "air base construction exempt from Section 111 of FPASA", refs := [⟨UsLaw.Pres.Eo.«11223», "6", some 19⟩], quote := "Section 111 of the Federal Property" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_11228 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11228»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1/1", some 1⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "issue regulations under Federal Employees Pay Act of 1945", refs := [⟨UsLaw.Usc.T5.«s5504», "c", some 5⟩, ⟨UsLaw.Usc.T5.«s5548», "", none⟩, ⟨UsLaw.Usc.T5.«s6101», "c", some 17⟩], quote := "designated and empowered to exercise, without" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1/2", some 2⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe leave of absence regulations", refs := [⟨UsLaw.Usc.T5.«s6305», "a", some 0⟩], quote := "prescribe regulations governing the granting of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1/3", some 3⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "exempt persons from automatic separation from service", exc := ["Presidential appointees"], refs := [⟨UsLaw.Usc.T5.«s3323», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s8335», "c", some 4⟩], quote := "exempt from automatic separation from the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1/4", some 4⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe rules excluding officers or employees from severance provisions", refs := [⟨UsLaw.Usc.T5.«s5595», "a/2", some 8⟩], quote := "prescribe rules and regulations excluding officers" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "1/5", some 5⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe rules and regulations governing severance pay", refs := [⟨UsLaw.Usc.T5.«s5595», "b/2", some 23⟩], quote := "prescribe rules and regulations governing severance" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2", some 6⟩, rules := [{ kind := .power, who := "Director of the Office of Personnel Management", what := "determine benefiting activity for civilian incentive awards", refs := [⟨UsLaw.Usc.T5.«s4502», "d", some 3⟩], quote := "determine the activity primarily benefiting, or" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2/1", some 7⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10530", what := "superseded: Part II", quote := "Part II of Executive Order No." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2/2", some 8⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10682", what := "superseded", quote := "Executive Order No. 10682 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2/3", some 9⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10800", what := "superseded: Section 5", quote := "Section 5 of Executive Order No." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2/4", some 10⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10835", what := "superseded", quote := "Executive Order No. 10835 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "2/5", some 11⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10903", what := "superseded: portion adding paragraph (e) of Section 2", refs := [⟨UsLaw.Pres.Eo.«10903», "", none⟩], quote := "So much of Section 2 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "4/a", some 12⟩, rules := [{ kind := .other, who := "the United States", what := "references to statutes include amendments", quote := "references in this Order to any statute" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "4/b", some 13⟩, rules := [{ kind := .other, who := "the United States", what := "references to superseded orders deemed to refer to this order", refs := [⟨UsLaw.Pres.Eo.«11228», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11228», "2", some 6⟩], quote := "shall hereafter be deemed to refer" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11228», "5", some 14⟩, rules := [{ kind := .other, who := "the United States", what := "prior presidential actions remain in effect until amended or revoked", refs := [⟨UsLaw.Pres.Eo.«11228», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11228», "2", some 6⟩], quote := "remain in effect until amended, modified," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_11269 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11269»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "1/a", some 1⟩, rules := [{ kind := .establishment, who := "National Advisory Council on International Monetary and Financial Policies", what := "established", quote := "established the National Advisory Council on" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "1/b", some 2⟩, rules := [{ kind := .other, who := "National Advisory Council on International Monetary and Financial Policies", what := "composition of Council specified", quote := "The Council shall be composed of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "1/c", some 3⟩, rules := [{ kind := .permission, who := "Chairman of the Council", what := "consult with unrepresented agencies and invite participation", refs := [⟨UsLaw.Pres.Eo.«11269», "1/b", some 2⟩], quote := "may consult with such agencies and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "2/a", some 5⟩, rules := [{ kind := .power, who := "National Advisory Council on International Monetary and Financial Policies", what := "exercise delegated presidential functions under Reorganization Plan No. 4", refs := [⟨UsLaw.Pres.Eo.«11269», "3", some 8⟩, ⟨UsLaw.Pres.Eo.«11269», "2/b", some 6⟩], quote := "all of the functions which are" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "2/b", some 6⟩, rules := [{ kind := .power, who := "National Advisory Council on International Monetary and Financial Policies", what := "coordinate policies under Bretton Woods Agreements Act", refs := [⟨UsLaw.Usc.T22.«s286b», "a", some 0⟩, ⟨UsLaw.Usc.T22.«s286b», "b/3", some 4⟩], quote := "to the extent that such functions" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "2/c", some 7⟩, rules := [{ kind := .power, who := "National Advisory Council on International Monetary and Financial Policies", what := "perform specified coordination functions for additional international financial institutions", refs := [⟨UsLaw.Pres.Eo.«11269», "2/a", some 5⟩, ⟨UsLaw.Pres.Eo.«11269», "2/b", some 6⟩], quote := "perform with respect to the Asian" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/a", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/a/1", some 10⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "instruct representatives of the United States to international financial organizations", refs := [⟨UsLaw.Pres.Eo.«11269», "7", some 21⟩], quote := "instruct representatives of the United States" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/a/2", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "exercise authority under Section 4(b)(4) of Bretton Woods Agreements Act", refs := [⟨UsLaw.Pres.Eo.«11269», "7", some 21⟩, ⟨UsLaw.Usc.T22.«s286b», "b/4", some 5⟩], quote := "Authority provided for in Section 4(b)(4)" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/b", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "consult with the Council in carrying out delegated functions", refs := [⟨UsLaw.Pres.Eo.«11269», "3/a", some 9⟩], quote := "the Secretary shall consult with the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/c", some 13⟩, rules := [{ kind := .other, who := "Secretary of State", what := "responsibilities with respect to foreign policy not derogated", quote := "Nothing in this order shall be" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/d", some 14⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "perform specified functions for additional international financial institutions", refs := [⟨UsLaw.Pres.Eo.«11269», "2/a", some 5⟩, ⟨UsLaw.Pres.Eo.«11269», "2/b", some 6⟩], quote := "perform, with respect to the Asian" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "3/e", some 15⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "exercise presidential functions under Act of May 31, 1976", refs := [⟨UsLaw.Pres.Eo.«11269», "7", some 21⟩, ⟨UsLaw.Usc.T22.«s290g–1», "", none⟩, ⟨UsLaw.Usc.T22.«s290g–5», "", none⟩], quote := "delegated the functions conferred upon the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "4/a", some 17⟩, rules := [{ kind := .duty, who := "agencies and officers of the Government", what := "keep Council and Secretary informed and provide requested information", refs := [⟨UsLaw.Pres.Eo.«11269», "2", some 4⟩, ⟨UsLaw.Pres.Eo.«11269», "3", some 8⟩], quote := "shall keep the Council or the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "4/b", some 18⟩, rules := [{ kind := .duty, who := "National Advisory Council on International Monetary and Financial Policies", what := "transmit policy statements and information to appropriate agencies and officers", quote := "transmit to all appropriate agencies and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "5", some 19⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10033", what := "amended: substitute National Advisory Council on International Monetary and Financial Policies", refs := [⟨UsLaw.Pres.Eo.«10033», "", none⟩], quote := "Section 2(a) of Executive Order" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "6", some 20⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11269", what := "effective January 1, 1966", when := "1966-01-01", quote := "effective as of January 1, 1966" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11269», "7", some 21⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "advise Secretary of Treasury and U.S. representatives on development aspects", quote := "The Secretary of State shall advise" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_11281 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11281»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "1", some 0⟩, rules := [{ kind := .effect, who := "/us/pres/eo/9989", what := "superseded", quote := "Executive Order No. 9989 is" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "administer controls and take action regarding blocked property", quote := "authorized and directed to take such" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "3", some 2⟩, rules := [{ kind := .other, who := "Secretary of the Treasury", what := "existing orders, regulations, rulings, instructions and licenses remain effective", refs := [⟨UsLaw.Pres.Eo.«11281», "2", some 1⟩], quote := "continue in full force and effect" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "4", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "challenge validity of action based on Treasury versus Justice jurisdiction", quote := "No person affected by any order," }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "5", some 4⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10644", what := "amended: section 1 amended", refs := [⟨UsLaw.Pres.Eo.«10644», "", none⟩], quote := "[Amended section 1 of Ex." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "6", some 5⟩, rules := [{ kind := .other, who := "/us/pres/eo/8389", what := "continued in force for duration of national emergency", quote := "hereby continued in force according to" },
-        { kind := .effect, who := "/us/pres/eo/10348", what := "superseded", quote := "Executive Order No. 10348 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "7", some 6⟩, rules := [{ kind := .exemption, who := "Secretary of the Treasury", what := "existing powers of Secretary and Attorney General not limited", refs := [⟨UsLaw.Pres.Eo.«10644», "", none⟩], quote := "Nothing in this order shall be" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11281», "8", some 7⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11281", what := "effective midnight May 15, 1966", when := "1966-05-15", quote := "become effective at midnight, May 15," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_11287 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11287»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "", none⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1", some 0⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/a", some 1⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b", some 2⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b/1", some 3⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b/2", some 4⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b/2/A", some 5⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b/2/B", some 6⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/b/3", some 7⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/c", some 8⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "1/d", some 9⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2", some 10⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/a", some 11⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/b", some 12⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/c", some 13⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/c/1", some 14⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/c/2", some 15⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/d", some 16⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "2/e", some 17⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "3", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "3/a", some 19⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "3/b", some 20⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "3/c", some 21⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "4", some 22⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "4/a", some 23⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "4/b", some 24⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "5", some 25⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "5/a", some 26⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "5/b", some 27⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "6", some 28⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "6/a", some 29⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Pres.Eo.«11287», "6/b", some 30⟩, rules := [], read := false }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
-
-noncomputable def c_11295 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11295»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary of State", what := "prescribe rules governing granting, issuing, and verifying of passports", refs := [⟨UsLaw.Usc.T22.«s211a», "", none⟩], quote := "designate and prescribe for and on" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "2/1", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/7856", what := "superseded", refs := [⟨UsLaw.Pres.Eo.«11295», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11295», "3", some 4⟩], quote := "Executive Order No. 7856 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "2/2", some 3⟩, rules := [{ kind := .effect, who := "/us/pres/eo/8820", what := "superseded", refs := [⟨UsLaw.Pres.Eo.«11295», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11295», "3", some 4⟩], quote := "Executive Order No. 8820 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11295», "3", some 4⟩, rules := [{ kind := .other, who := "the United States", what := "existing rules and regulations under revoked provisions remain in effect", refs := [⟨UsLaw.Pres.Eo.«11295», "2", some 1⟩], quote := "shall remain in full force and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_11297 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11297»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a", some 1⟩, rules := [{ kind := .duty, who := "the Secretary of Housing and Urban Development", what := "convene meetings of agency heads with programs affecting urban areas", refs := [⟨UsLaw.Pres.Eo.«11297», "1/a/1", some 2⟩, ⟨UsLaw.Pres.Eo.«11297», "1/a/2", some 3⟩, ⟨UsLaw.Pres.Eo.«11297», "1/a/3", some 4⟩, ⟨UsLaw.Pres.Eo.«11297», "1/a/4", some 8⟩], quote := "he shall convene, or authorize his representatives" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/1", some 2⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "provide a forum concerning Federal programs affecting urban areas", quote := "To provide a forum for consideration" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/2", some 3⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "promote cooperation among agencies for administration of urban programs", quote := "To promote cooperations among Federal departments" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/3/A", some 5⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "consult regarding State programs assisting communities", quote := "consultation and cooperation with State Governors" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/3/B", some 6⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "consult regarding technical information and clearinghouse service for communities", quote := "provision of technical information, a clearinghouse" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/3/C", some 7⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "consult regarding comprehensive planning and regional cooperation in development", quote := "encouragement of comprehensive planning of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/a/4", some 8⟩, rules := [{ kind := .purpose, who := "the Secretary of Housing and Urban Development", what := "identify urban development problems requiring interagency coordination", quote := "To identify urban development problems of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "1/b", some 9⟩, rules := [{ kind := .duty, who := "the Secretary of Housing and Urban Development", what := "make arrangements for working groups on urban problems", refs := [⟨UsLaw.Pres.Eo.«11297», "1/a", some 1⟩], quote := "The Secretary shall make arrangements with" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "2", some 10⟩, rules := [{ kind := .duty, who := "heads of Federal departments and agencies", what := "participate in convened meetings and furnish urban program information", cond := ["permitted by law and funds available"], quote := "shall participate in meetings convened pursuant" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "3", some 11⟩, rules := [{ kind := .exemption, who := "any Federal department or agency", what := "functions vested by law are not subject to other agencies", quote := "Nothing in this Order shall be construed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "4/a", some 13⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "furnish necessary assistance for effectuating this Order", refs := [⟨UsLaw.Usc.T31.«s1346», "b", some 6⟩, ⟨UsLaw.Pres.Eo.«11297», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11297», "2", some 10⟩], quote := "Each executive department and agency participating" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11297», "4/b", some 14⟩, rules := [{ kind := .duty, who := "the Department of Housing and Urban Development", what := "provide necessary administrative services pursuant to this Order", quote := "The Department of Housing and Urban" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_11298 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11298»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11298», "p1", some 0⟩, rules := [{ kind := .effect, who := "amounts deposited under 10 U.S.C. 1035", what := "accrue interest at ten percent per annum compounded quarterly", amt := "10% per annum", refs := [⟨UsLaw.Usc.T10.«s1035», "", none⟩], quote := "amounts deposited by members of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11298», "p2", some 1⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11298", what := "effective September 1, 1966", when := "September 1, 1966", quote := "This order shall be effective September" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_11302 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11302»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "1", some 0⟩, rules := [{ kind := .power, who := "the Administrator of Veterans’ Affairs", what := "approve actual necessary travel expenses for claimants or beneficiaries", refs := [⟨UsLaw.Usc.T38.«s111», "", none⟩], quote := "The Administrator of Veterans’ Affairs may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "2", some 1⟩, rules := [{ kind := .power, who := "the Administrator of Veterans’ Affairs", what := "approve mileage allowance and tolls in lieu of travel expenses", refs := [⟨UsLaw.Usc.T38.«s111», "", none⟩], quote := "The Administrator of Veterans’ Affairs may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "3", some 2⟩, rules := [{ kind := .permission, who := "the Administrator of Veterans’ Affairs", what := "allow travel expenses of non-employee attendant for claimant", refs := [⟨UsLaw.Pres.Eo.«11302», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11302», "2", some 1⟩], quote := "travel expenses of such attendant may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "4", some 3⟩, rules := [{ kind := .permission, who := "the Administrator of Veterans’ Affairs", what := "make specified travel payments before completion of travel", refs := [⟨UsLaw.Pres.Eo.«11302», "2", some 1⟩], quote := "Payment of the following expenses or" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "5", some 4⟩, rules := [{ kind := .power, who := "the Administrator of Veterans’ Affairs", what := "prescribe rules and regulations to effectuate this order", quote := "The Administrator of Veterans’ Affairs may" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11302», "6", some 5⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11142", what := "revoked", quote := "Executive Order No. 11142 of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_11311 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11311»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11311», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11311», "1", some 0⟩, rules := [{ kind := .effect, who := "Tariff Schedules of the United States", what := "amendments apply to articles entered on and after January 1, 1967", when := "on and after January 1, 1967", quote := "amendments to the Tariff Schedules of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11311», "2", some 1⟩, rules := [{ kind := .establishment, who := "the United States Information Agency", what := "designated to carry out Beirut Agreement and related regulations", quote := "the United States Information Agency is" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_11336 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«11336»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "1/a", some 0⟩, rules := [{ kind := .power, who := "the Secretary of Agriculture", what := "exercise presidential authority under section 407 of Agricultural Act", refs := [⟨UsLaw.Usc.T7.«s1427», "", none⟩, ⟨UsLaw.Pres.Eo.«11336», "1/b", some 1⟩], quote := "The Secretary of Agriculture is hereby" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "1/b", some 1⟩, rules := [{ kind := .power, who := "the Secretary of Agriculture", what := "declare reservation or Indian land to be acute distress area", refs := [⟨UsLaw.Pres.Eo.«11336», "1/a", some 0⟩], quote := "he may, under subsection (a)" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "2", some 2⟩, rules := [{ kind := .procedure, who := "Federal assistance in relieving distress", what := "terminate in each instance upon notice by the Secretary", quote := "Federal assistance in relieving distress, extended" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "3", some 3⟩, rules := [{ kind := .duty, who := "the Secretary of Agriculture", what := "maintain liaison and consult with Secretary of the Interior", quote := "the Secretary of Agriculture shall maintain" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«11336», "4", some 4⟩, rules := [{ kind := .effect, who := "acute distress area declaration for Indian lands", what := "continue in effect until January 1, 1968 or earlier notice", when := "until January 1, 1968", quote := "The declaration contained in the letter" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_14391 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14391»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "amend EO 13603 and clarify EO 14156", refs := [⟨UsLaw.Pres.Eo.«13603», "", none⟩, ⟨UsLaw.Pres.Eo.«14156», "", none⟩], quote := "This order amends Executive Order 13603" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "2", some 1⟩, rules := [{ kind := .effect, who := "/us/pres/eo/13603", what := "amended: add Secretary of Energy to exercise authority independently", refs := [⟨UsLaw.Pres.Eo.«13603», "", none⟩], quote := "Section 203 of Executive Order 13603" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "3", some 2⟩, rules := [{ kind := .duty, who := "an agency head", what := "recommend action to President only when authority is vested alone", refs := [⟨UsLaw.Pres.Eo.«14156», "", none⟩, ⟨UsLaw.Pres.Eo.«13603», "", none⟩], quote := "need only recommend action to the President" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4/a", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4/a/i", some 5⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14391", what := "does not impair lawful authority of executive departments", refs := [⟨UsLaw.Pres.Eo.«14391», "4/a", some 4⟩], quote := "Nothing in this order shall be construed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4/a/ii", some 6⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14391", what := "does not impair functions of OMB Director", refs := [⟨UsLaw.Pres.Eo.«14391», "4/a", some 4⟩], quote := "the functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4/b", some 7⟩, rules := [{ kind := .procedure, who := "the executive branch", what := "implement order consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and subject" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14391», "4/c", some 8⟩, rules := [{ kind := .other, who := "/us/pres/eo/14391", what := "creates no enforceable right or benefit", quote := "not intended to, and does not, create" },
-        { kind := .duty, who := "the Department of Energy", what := "bear publication costs of this order", quote := "publication of this order shall be borne" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_14392 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14392»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "ensure truthful Made in America advertising", quote := "Americans have a right to clear, accurate" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "2/a", some 2⟩, rules := [{ kind := .duty, who := "the Chairman of the Federal Trade Commission", what := "prioritize enforcement against unlawful Made in America claims", quote := "prioritize enforcement actions in cases in which" },
-        { kind := .duty, who := "the Federal Trade Commission", what := "consult with agencies with subject-matter expertise", when := "as needed", quote := "the FTC shall, as needed, consult" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "2/b", some 3⟩, rules := [{ kind := .duty, who := "the Federal Trade Commission", what := "consider proposed regulations on verifying country-of-origin claims", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "consider issuing proposed regulations providing that" },
-        { kind := .duty, who := "agencies with oversight of country-of-origin labeling", what := "consider regulations promoting voluntary country-of-origin labeling", quote := "consider promulgating regulations that promote voluntary" },
-        { kind := .duty, who := "agencies with oversight of country-of-origin labeling", what := "consult with one another on voluntary labeling guidance", when := "as appropriate", quote := "consult with one another, as appropriate" },
-        { kind := .duty, who := "agencies overseeing Government-wide contracts", what := "periodically review and verify American-origin claims", quote := "periodically review and verify any" },
-        { kind := .duty, who := "agencies overseeing Government-wide contracts", what := "remove misrepresented products and refer vendors to DOJ", quote := "remove the products from Government procurement" },
-        { kind := .permission, who := "the Department of Justice", what := "pursue actions under the False Claims Act", refs := [⟨UsLaw.Usc.T31.«s3729», "", none⟩], quote := "may pursue actions under the False" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "3/a", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "3/a/i", some 6⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14392", what := "does not impair lawful authority of executive departments", refs := [⟨UsLaw.Pres.Eo.«14392», "3/a", some 5⟩], quote := "Nothing in this order shall be construed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "3/a/ii", some 7⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14392", what := "does not impair functions of OMB Director", refs := [⟨UsLaw.Pres.Eo.«14392», "3/a", some 5⟩], quote := "the functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14392», "3/b", some 8⟩, rules := [{ kind := .procedure, who := "the executive branch", what := "implement order consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and subject" },
-        { kind := .other, who := "/us/pres/eo/14392", what := "creates no enforceable right or benefit", quote := "not intended to, and does not, create" },
-        { kind := .duty, who := "the Federal Trade Commission", what := "bear publication costs of this order", quote := "publication of this order shall be borne" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_14393 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14393»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "promote access to mortgage credit and reduce regulatory burdens", quote := "Every American seeking to buy a home" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/i", some 2⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider proposing amendments to Regulation Z tailoring smaller bank requirements", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "proposing amendments to Regulation Z that tailor" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/ii", some 3⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider replacing TRID timing rules with materiality-based standard", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "replacing TRID timing rules with a materiality-based" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/iii", some 4⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider exempting small mortgages from QM fee caps or modifying caps", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "exempting small-mortgage loans from caps on" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/iv", some 5⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider updating underwriting compliance regulations removing burdensome elements", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "updating regulations regarding banks' reasonable compliance" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/v", some 6⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider modernizing mortgage right to rescission", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "modernizing the right to rescission for" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/vi", some 7⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider streamlining rate-and-term refinancing requirements under Regulation X", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "streamlining the requirements applicable to rate-and-term" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/vii", some 8⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider exempting rate-and-term refinancing from rescission rights", refs := [⟨UsLaw.Pres.Eo.«14393», "2", some 1⟩], quote := "exempting rate-and-term refinancing (including cash-out" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/b/i", some 10⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider revising guidance to evaluate lending on underwriting effectiveness", refs := [⟨UsLaw.Pres.Eo.«14393», "2/b", some 9⟩], quote := "examiners evaluate mortgage lending based on" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "2/b/ii", some 11⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider revising guidance for correction-first treatment of compliance errors", refs := [⟨UsLaw.Pres.Eo.«14393», "2/b", some 9⟩], quote := "good-faith, technical compliance errors are subject" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "3", some 12⟩, rules := [{ kind := .duty, who := "the Consumer Financial Protection Bureau", what := "consider proposing Regulation C amendments raising asset thresholds and narrowing scope", quote := "proposing amendments to Regulation C to raise" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/i", some 15⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider tailoring capital risk weights for mortgages and credit lines", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "revising capital regulations, consistent with appropriate" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/ii", some 16⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider modernizing collateral valuation and transfer systems", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "modernizing collateral valuation and transfer systems" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/iii", some 17⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider expanding access to longer-dated FHLB advances", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "expanding access to longer-dated FHLB advances" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/iv", some 18⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider creating targeted FHLB liquidity programs", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "creating targeted FHLB liquidity programs for" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/v", some 19⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider accelerating collateral boarding and valuation processes", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "accelerating collateral boarding and valuation processes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/a/vi", some 20⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider refocusing FHLB Affordable Housing Program", refs := [⟨UsLaw.Pres.Eo.«14393», "4/a", some 14⟩], quote := "refocusing the FHLBs' Affordable Housing Program" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "4/b", some 21⟩, rules := [{ kind := .duty, who := "the Director of the FHFA and the Federal Reserve Vice Chairman", what := "consider authorizing FHLBs intermediate discount window access", quote := "authorizing FHLBs' intermediate access to the" },
-        { kind := .duty, who := "the Director of the Federal Housing Finance Agency", what := "submit report on housing finance market efficiency", when := "within 120 days", refs := [⟨UsLaw.Pres.Eo.«14393», "4/b", some 21⟩], quote := "submit a report to the Assistant to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "5", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "5/a", some 23⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider revising guidance on residential development and construction lending", quote := "revising supervisory guidance both to exclude" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/a", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/a/i", some 26⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider modernizing appraisal rules to expand alternative valuation models", refs := [⟨UsLaw.Pres.Eo.«14393», "6/a", some 25⟩], quote := "modernizing appraisal regulations and guidance to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/a/ii", some 27⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider simplifying appraiser qualification requirements", refs := [⟨UsLaw.Pres.Eo.«14393», "6/a", some 25⟩], quote := "simplifying appraiser qualification requirements; and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/a/iii", some 28⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider reducing appraisal requirements and setting clear timelines", refs := [⟨UsLaw.Pres.Eo.«14393», "6/a", some 25⟩], quote := "reducing appraisal requirements for low-risk transactions" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/b", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/b/i", some 30⟩, rules := [{ kind := .duty, who := "the Secretary of HUD and the Secretary of Veterans Affairs", what := "consider aligning FHA and VA appraisal standards", refs := [⟨UsLaw.Pres.Eo.«14393», "6/b", some 29⟩], quote := "aligning appraisal standards between the Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/b/ii", some 31⟩, rules := [{ kind := .duty, who := "the Secretary of HUD and the Secretary of Veterans Affairs", what := "consider clarifying safety versus cosmetic repair distinctions", refs := [⟨UsLaw.Pres.Eo.«14393», "6/b", some 29⟩], quote := "clarifying the distinction in an appraisal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "6/b/iii", some 32⟩, rules := [{ kind := .duty, who := "the Secretary of HUD and the Secretary of Veterans Affairs", what := "consider expanding post-closing repair flexibility", refs := [⟨UsLaw.Pres.Eo.«14393», "6/b", some 29⟩], quote := "expanding post-closing repair flexibility." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "7", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "7/a", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "7/a/i", some 35⟩, rules := [{ kind := .duty, who := "specified agency heads", what := "consider eliminating unnecessary wet-signature requirements", refs := [⟨UsLaw.Pres.Eo.«14393», "7/a", some 34⟩], quote := "eliminating unnecessary wet-signature requirements for disclosures" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "7/a/ii", some 36⟩, rules := [{ kind := .duty, who := "specified agency heads", what := "consider standardizing acceptance of electronic signatures and remote notarization", refs := [⟨UsLaw.Pres.Eo.«14393», "7/a", some 34⟩], quote := "standardizing acceptance of electronic signatures, e-notes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "7/a/iii", some 37⟩, rules := [{ kind := .duty, who := "specified agency heads", what := "consider promoting digital mortgage standards", refs := [⟨UsLaw.Pres.Eo.«14393», "7/a", some 34⟩], quote := "promoting digital mortgage standards." }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "8", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "8/a", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "8/a/i", some 40⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider aligning supervisory expectations to support portfolio servicing", refs := [⟨UsLaw.Pres.Eo.«14393», "8/a", some 39⟩], quote := "aligning supervisory expectations to support portfolio" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "8/a/ii", some 41⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider ensuring evaluations of performing portfolio loans avoid technical focus", refs := [⟨UsLaw.Pres.Eo.«14393», "8/a", some 39⟩], quote := "ensuring that supervisory evaluations of performing" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "9", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "9/a", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "9/a/i", some 44⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider policy discouraging civil monetary penalties absent willful violations", refs := [⟨UsLaw.Pres.Eo.«14393», "9/a", some 43⟩], quote := "discourages imposing civil monetary penalties, except" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "9/a/ii", some 45⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider good corporate conduct in enforcement policy", refs := [⟨UsLaw.Pres.Eo.«14393», "9/a", some 43⟩], quote := "considers good corporate conduct, including a" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "9/a/iii", some 46⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "allow institutions reasonable opportunity for self-identification and remediation", refs := [⟨UsLaw.Pres.Eo.«14393», "9/a", some 43⟩], quote := "allows institutions a reasonable opportunity for" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "10", some 47⟩, rules := [{ kind := .duty, who := "specified financial regulatory agency heads", what := "consider eliminating duplicative licensing requirements for smaller bank officers", quote := "eliminating duplicative or unnecessary requirements regarding" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "11", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "11/a", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "11/a/i", some 50⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14393", what := "does not impair lawful authority of executive departments", refs := [⟨UsLaw.Pres.Eo.«14393», "11/a", some 49⟩], quote := "Nothing in this order shall be construed" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "11/a/ii", some 51⟩, rules := [{ kind := .exemption, who := "/us/pres/eo/14393", what := "does not impair functions of OMB Director", refs := [⟨UsLaw.Pres.Eo.«14393», "11/a", some 49⟩], quote := "the functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14393», "11/b", some 52⟩, rules := [{ kind := .procedure, who := "the executive branch", what := "implement order consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and subject" },
-        { kind := .other, who := "/us/pres/eo/14393", what := "creates no enforceable right or benefit", quote := "not intended to, and does not, create" },
-        { kind := .duty, who := "the Department of the Treasury", what := "bear publication costs of this order", quote := "publication of this order shall be borne" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_14394 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14394»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "reduce regulatory barriers to building homes", quote := "reduce regulatory barriers to building homes" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a/i", some 3⟩, rules := [{ kind := .duty, who := "the Secretary of the Army and the Administrator of the EPA", what := "review and revise Construction General Permit requirements", refs := [⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩, ⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "review and revise requirements related to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a/ii", some 4⟩, rules := [{ kind := .duty, who := "the Secretary of the Army and the Administrator of the EPA", what := "review and revise federally issued Total Maximum Daily Loads", refs := [⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩], quote := "review and revise requirements related to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a/iii", some 5⟩, rules := [{ kind := .duty, who := "the Secretary of the Army and the Administrator of the EPA", what := "review and revise Municipal Separate Stormwater System requirements", refs := [⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩], quote := "review and revise requirements related to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a/iv", some 6⟩, rules := [{ kind := .duty, who := "the Secretary of the Army and the Administrator of the EPA", what := "review and revise Clean Water Act section 404 standards", refs := [⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩, ⟨UsLaw.Usc.T33.«s1344», "", none⟩], quote := "review and revise requirements related to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/a/v", some 7⟩, rules := [{ kind := .duty, who := "the Secretary of the Army and the Administrator of the EPA", what := "review and revise section 404(g) assumption standards", refs := [⟨UsLaw.Pres.Eo.«14394», "2/a", some 2⟩, ⟨UsLaw.Usc.T33.«s1344», "g", some 16⟩], quote := "review and revise requirements related to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/b", some 8⟩, rules := [{ kind := .duty, who := "the specified agency heads", what := "consider eliminating unduly burdensome rules constraining residential development", refs := [⟨UsLaw.Pres.Eo.«14394», "2/b/i", some 9⟩, ⟨UsLaw.Pres.Eo.«14394», "2/b/ii", some 10⟩, ⟨UsLaw.Pres.Eo.«14394», "2/b/iii", some 11⟩, ⟨UsLaw.Pres.Eo.«14394», "2/b/iv", some 12⟩], quote := "consider eliminating unduly burdensome rules and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/b/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/b/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/b/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/b/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/c", some 13⟩, rules := [{ kind := .duty, who := "the specified agency heads", what := "reform or eliminate unduly burdensome energy-efficiency or water-use requirements", refs := [⟨UsLaw.Pres.Eo.«14394», "2/c/i", some 14⟩, ⟨UsLaw.Pres.Eo.«14394», "2/c/ii", some 15⟩, ⟨UsLaw.Pres.Eo.«14394», "2/c/iii", some 16⟩, ⟨UsLaw.Pres.Eo.«14394», "2/c/iv", some 17⟩], quote := "take appropriate action to reform" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/c/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/c/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/c/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "2/c/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "3/a", some 19⟩, rules := [{ kind := .duty, who := "the Chairman of the CEQ", what := "provide guidance to agencies implementing NEPA to reduce housing burdens", quote := "provide guidance to executive departments and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "3/b", some 20⟩, rules := [{ kind := .duty, who := "the Chairman of the ACHP", what := "develop guidance on reducing burdens on housing under NHPA section 106", refs := [⟨UsLaw.Usc.T54.«s306108», "", none⟩], quote := "develop guidance on maximally exempting, or" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/a", some 22⟩, rules := [{ kind := .duty, who := "the Secretary of Housing and Urban Development", what := "promulgate regulatory best practices for State and local governments", when := "within 60 days of 2026-03-13", refs := [⟨UsLaw.Pres.Eo.«14394», "4/a/i", some 23⟩, ⟨UsLaw.Pres.Eo.«14394», "4/a/ii", some 24⟩, ⟨UsLaw.Pres.Eo.«14394», "4/a/iii", some 25⟩, ⟨UsLaw.Pres.Eo.«14394», "4/a/iv", some 26⟩], quote := "develop and promulgate a series of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/a/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/a/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/a/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/a/iv", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "4/b", some 27⟩, rules := [{ kind := .duty, who := "the specified agency heads", what := "revise documents and practices to advance subsection (a) best practices", refs := [⟨UsLaw.Pres.Eo.«14394», "4/a", some 22⟩], quote := "take steps to revise, as appropriate" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "5", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "5/a", some 29⟩, rules := [{ kind := .duty, who := "the Secretary of the Treasury and the Secretary of HUD", what := "jointly evaluate Administration actions aligning programs with Opportunity Zone incentives", refs := [⟨UsLaw.Usc.T26.«s1400Z–2», "", none⟩], quote := "jointly evaluate Administration actions to better" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "5/b", some 30⟩, rules := [{ kind := .duty, who := "the Secretary of the Treasury and the Secretary of HUD", what := "assess opportunities to coordinate Opportunity Zone and New Markets Tax Credits", refs := [⟨UsLaw.Pres.Eo.«14394», "5/a", some 29⟩, ⟨UsLaw.Usc.T26.«s45D», "", none⟩], quote := "assess opportunities to coordinate the Opportunity" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6/a", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6/a/i", some 33⟩, rules := [{ kind := .exemption, who := "executive departments and agencies", what := "order does not impair authority granted by law", refs := [⟨UsLaw.Pres.Eo.«14394», "6/a", some 32⟩], quote := "Nothing in this order shall be" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6/a/ii", some 34⟩, rules := [{ kind := .exemption, who := "the Director of the OMB", what := "order does not impair budgetary functions", refs := [⟨UsLaw.Pres.Eo.«14394», "6/a", some 32⟩], quote := "functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6/b", some 35⟩, rules := [{ kind := .procedure, who := "executive departments and agencies", what := "order implemented consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14394», "6/e", some 36⟩, rules := [{ kind := .duty, who := "the Department of Housing and Urban Development", what := "bear the costs for publication of this order", quote := "costs for publication of this order" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_14395 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14395»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "fight fraud, close loopholes, and enforce eligibility rules", quote := "fight fraud, close loopholes, enforce eligibility" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩, rules := [{ kind := .establishment, who := "the President", what := "Task Force to Eliminate Fraud", quote := "established within the Executive Office of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b", some 3⟩, rules := [{ kind := .duty, who := "the Vice President", what := "serve as Chairman of the Task Force", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«14395», "2/b/i", some 4⟩, ⟨UsLaw.Pres.Eo.«14395», "2/b/xii", some 15⟩], quote := "Vice President of the United States" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/vi", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/vii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/viii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/ix", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/x", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/xi", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/b/xii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "2/d", some 16⟩, rules := [{ kind := .duty, who := "the Chairman or the Vice Chairman", what := "convene meetings, determine agenda, direct work of Task Force", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩], quote := "convene regular meetings of the Task" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a", some 18⟩, rules := [{ kind := .duty, who := "the Task Force", what := "coordinate national strategy stopping fraud and waste in benefits programs", refs := [⟨UsLaw.Pres.Eo.«14395», "3/a/i", some 19⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/ii", some 20⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/iii", some 21⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/iv", some 22⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/v", some 23⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/vi", some 24⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/vii", some 25⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/viii", some 26⟩, ⟨UsLaw.Pres.Eo.«14395», "3/a/ix", some 27⟩], quote := "coordinate and accelerate a comprehensive national" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/iii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/iv", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/v", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/vi", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/vii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/viii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/a/ix", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "3/b", some 28⟩, rules := [{ kind := .duty, who := "agencies administering Federal benefit programs", what := "provide relevant program information to the Task Force", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩], quote := "provide to the Task Force information" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/a", some 30⟩, rules := [{ kind := .duty, who := "agencies administering Federal benefit programs", what := "submit descriptions of vulnerable transactions and anti-fraud measures", when := "within 30 days of 2026-03-16", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩], quote := "submit to the Chairman and Vice" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b", some 31⟩, rules := [{ kind := .duty, who := "the Task Force", what := "coordinate member agency efforts adopting minimum anti-fraud requirements", when := "within 60 days of 2026-03-16", refs := [⟨UsLaw.Pres.Eo.«14395», "4/a", some 30⟩, ⟨UsLaw.Pres.Eo.«14395», "4/b/i", some 32⟩, ⟨UsLaw.Pres.Eo.«14395», "4/b/ii", some 33⟩, ⟨UsLaw.Pres.Eo.«14395», "4/b/iii", some 34⟩, ⟨UsLaw.Pres.Eo.«14395», "4/b/iv", some 35⟩, ⟨UsLaw.Pres.Eo.«14395», "4/b/v", some 36⟩], quote := "coordinate member agency efforts to adopt" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b/iii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b/iv", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/b/v", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "4/c", some 37⟩, rules := [{ kind := .duty, who := "each member of the Task Force", what := "submit measurable implementation plan on anti-fraud measures", when := "within 90 days of 2026-03-16", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩], quote := "submit to the Chairman and the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "5", some 38⟩, rules := [{ kind := .duty, who := "heads of other agencies", what := "provide administrative support or information requested by Task Force", refs := [⟨UsLaw.Pres.Eo.«14395», "2/a", some 2⟩], quote := "provide administrative and technical support, or" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "6", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "6/a", some 40⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "promote pursuit by private persons of civil False Claims actions", refs := [⟨UsLaw.Pres.Eo.«14395», "6", some 39⟩, ⟨UsLaw.Usc.T31.«s3730», "", none⟩], quote := "take appropriate action to promote the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7/a", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7/a/i", some 43⟩, rules := [{ kind := .exemption, who := "executive departments and agencies", what := "order does not impair authority granted by law", refs := [⟨UsLaw.Pres.Eo.«14395», "7/a", some 42⟩], quote := "Nothing in this order shall be" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7/a/ii", some 44⟩, rules := [{ kind := .exemption, who := "the Director of the OMB", what := "order does not impair budgetary functions", refs := [⟨UsLaw.Pres.Eo.«14395», "7/a", some 42⟩], quote := "functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7/b", some 45⟩, rules := [{ kind := .procedure, who := "executive departments and agencies", what := "order implemented consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14395», "7/c", some 46⟩, rules := [{ kind := .duty, who := "the Department of the Treasury", what := "bear the costs for publication of this order", quote := "costs for publication of this order" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_14396 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14396»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "1", some 0⟩, rules := [{ kind := .purpose, who := "the United States", what := "avoid broadcast conflicts with the Army-Navy Game", quote := "no college football game, specifically" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "2/a", some 2⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce and the Chairman of the FCC", what := "coordinate to establish an exclusive broadcast window", refs := [⟨UsLaw.Pres.Eo.«14396», "1", some 0⟩], quote := "shall coordinate with the CFP Committee" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "2/b", some 3⟩, rules := [{ kind := .duty, who := "the Chairman of the FCC", what := "consider reviewing public interest obligations of broadcast licensees", quote := "shall consider reviewing the public" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3/a", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3/a/i", some 6⟩, rules := [{ kind := .exemption, who := "the President", what := "statutory authority of executive departments and agencies preserved", quote := "authority granted by law to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3/a/ii", some 7⟩, rules := [{ kind := .exemption, who := "the President", what := "functions of OMB Director relating to proposals preserved", quote := "functions of the Director of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3/b", some 8⟩, rules := [{ kind := .other, who := "the President", what := "order implemented consistent with law and subject to appropriations", quote := "implemented consistent with applicable law" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14396», "3/c", some 9⟩, rules := [{ kind := .other, who := "the President", what := "order creates no judicially enforceable rights", quote := "not intended to, and does" },
-        { kind := .duty, who := "the Department of Defense", what := "bear the publication costs of this order", quote := "publication of this order shall" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_14397 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14397»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "1", some 0⟩, rules := [{ kind := .effect, who := "the Federal Emergency Management Agency Review Council", what := "continued until 10 days post-report or May 29, 2026", refs := [⟨UsLaw.Pres.Eo.«14180», "3/c", some 9⟩, ⟨UsLaw.Pres.Eo.«14378», "", none⟩], quote := "is further continued until 10" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "2", some 1⟩, rules := [{ kind := .duty, who := "the Secretary of Homeland Security", what := "perform Presidential functions under the Federal Advisory Committee Act", quote := "shall be performed by the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "3", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/14378", what := "amended: sections 1 and 2 superseded", refs := [⟨UsLaw.Pres.Eo.«14378», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14378», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«14397», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«14397», "2", some 1⟩], quote := "sections 1 and 2 of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4/a", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4/a/i", some 5⟩, rules := [{ kind := .exemption, who := "the President", what := "statutory authority of executive departments and agencies preserved", quote := "authority granted by law to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4/a/ii", some 6⟩, rules := [{ kind := .exemption, who := "the President", what := "functions of OMB Director relating to proposals preserved", quote := "functions of the Director of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4/b", some 7⟩, rules := [{ kind := .other, who := "the President", what := "order implemented consistent with law and subject to appropriations", quote := "implemented consistent with applicable law" },
-        { kind := .other, who := "the President", what := "order creates no judicially enforceable rights", quote := "not intended to, and does" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14397», "4/d", some 8⟩, rules := [{ kind := .duty, who := "the Department of Homeland Security", what := "bear the publication costs of this order", quote := "costs for publication of this" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_14398 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14398»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "1", some 0⟩, rules := [{ kind := .purpose, who := "the United States", what := "promote economy and efficiency by preventing racial discrimination", refs := [⟨UsLaw.Pres.Eo.«14398», "2", some 1⟩], quote := "policy of the United States" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "2/a", some 2⟩, rules := [{ kind := .definition, who := "racially discriminatory DEI activities", what := "disparate treatment based on race or ethnicity in operations", quote := "racially discriminatory DEI activities'' means" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "2/b", some 3⟩, rules := [{ kind := .definition, who := "program participation", what := "membership, participation, access, or admission to specified programs", quote := "Program participation'' means membership or" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "ensure contracts and subcontracts include mandatory clause", refs := [⟨UsLaw.Usc.T40.«s102», "4/A", some 8⟩], quote := "shall, to the extent permitted" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4", some 5⟩, rules := [{ kind := .duty, who := "the Director of OMB", what := "issue guidance to contracting agencies ensuring compliance", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "shall issue guidance to contracting" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "6", some 7⟩, rules := [{ kind := .effect, who := "the President", what := "invalidity of provisions severed", quote := "remainder of this order and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/a", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/a/i", some 9⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "cancel, terminate, or suspend contracts for clause noncompliance", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "cancel, terminate, suspend, or cause" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/a/ii", some 10⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "take action to suspend and debar noncompliant contractors", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "take appropriate action to suspend" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/b", some 11⟩, rules := [{ kind := .duty, who := "the Director of OMB", what := "identify high-risk sectors and issue compliance guidance", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "shall identify economic sectors that" },
-        { kind := .duty, who := "the head of each agency", what := "review implementation of section 3 and report", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "each agency head shall review" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/b/i", some 12⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "consider bringing False Claims Act actions against violating contractors", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "consider whether to bring actions" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "4/b/ii", some 13⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "ensure prompt review of False Claims Act qui tam actions", refs := [⟨UsLaw.Usc.T31.«s3730», "b/1", some 2⟩, ⟨UsLaw.Usc.T31.«s3730», "b/4", some 5⟩, ⟨UsLaw.Usc.T31.«s3730», "b/2", some 3⟩], quote := "ensure prompt review of civil" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "5/a", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "5/a/i", some 15⟩, rules := [{ kind := .duty, who := "the Federal Acquisition Regulatory Council", what := "amend the FAR to include mandatory clause", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "provide for inclusion in Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "5/a/ii", some 16⟩, rules := [{ kind := .duty, who := "the Federal Acquisition Regulatory Council", what := "remove FAR provisions inconsistent with the clause", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩], quote := "remove any provisions that conflict" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "5/b", some 17⟩, rules := [{ kind := .duty, who := "the Federal Acquisition Regulatory Council", what := "issue deviation and interim guidance on clause implementation", when := "within 60 days", refs := [⟨UsLaw.Pres.Eo.«14398», "3", some 4⟩, ⟨UsLaw.Pres.Eo.«14398», "5/a", some 14⟩], quote := "issue deviation and interim guidance" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "7", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "7/a", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "7/a/i", some 20⟩, rules := [{ kind := .exemption, who := "the President", what := "statutory authority of executive departments and agencies preserved", quote := "authority granted by law to" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "7/a/ii", some 21⟩, rules := [{ kind := .exemption, who := "the President", what := "functions of OMB Director relating to proposals preserved", quote := "functions of the Director of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14398», "7/b", some 22⟩, rules := [{ kind := .other, who := "the President", what := "order implemented consistent with law and subject to appropriations", quote := "implemented consistent with applicable law" },
-        { kind := .other, who := "the President", what := "order creates no judicially enforceable rights", quote := "not intended to, and does" },
-        { kind := .duty, who := "the Department of Justice", what := "bear the publication costs of this order", quote := "costs for publication of this" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_14399 : Coverage :=
-  { sec := UsLaw.Pres.Eo.«14399»,
-    items := [
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "1", some 0⟩, rules := [{ kind := .purpose, who := "the President", what := "policy on reserving Federal voting rights exclusively for United States citizens", quote := "The right to vote in Federal" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "2", some 1⟩, rules := [{ kind := .duty, who := "the Secretary of Homeland Security", what := "compile and transmit State Citizenship List to State chief election officials", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "compile and transmit to the chief" },
-        { kind := .duty, who := "the Secretary of Homeland Security", what := "update and transmit State Citizenship List no fewer than 60 days", quote := "updated and transmitted to State election" },
-        { kind := .duty, who := "the Secretary of Homeland Security", what := "establish procedures for individual access, correction, and State supplementations", quote := "establish procedures to (i) allow individuals" },
-        { kind := .effect, who := "an individual", what := "identification on State Citizenship List does not indicate voter registration", quote := "identification on the State Citizenship List" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "2/b", some 2⟩, rules := [{ kind := .definition, who := "eligible to vote in a Federal election", what := "citizen, 18 or older by election date, otherwise qualified", quote := "eligible to vote in a Federal" },
-        { kind := .duty, who := "the Attorney General", what := "prioritize investigation and prosecution of officials issuing ballots to ineligibles", refs := [⟨UsLaw.Usc.T18.«s2», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s241», "", none⟩, ⟨UsLaw.Usc.T18.«s371», "", none⟩, ⟨UsLaw.Usc.T18.«s611», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T18.«s1015», "", none⟩, ⟨UsLaw.Usc.T52.«s10307», "", none⟩, ⟨UsLaw.Usc.T52.«s20511», "", none⟩], quote := "prioritize the investigation and, as appropriate," },
-        { kind := .duty, who := "the Attorney General", what := "prioritize investigation and prosecution regarding unauthorized distribution of ballots", quote := "similarly, the Attorney General shall prioritize" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/a", some 4⟩, rules := [{ kind := .purpose, who := "the President", what := "finding that unlawful use of mail in elections is prohibited", refs := [⟨UsLaw.Usc.T18.«s1341», "", none⟩, ⟨UsLaw.Usc.T18.«s1708», "", none⟩, ⟨UsLaw.Usc.T52.«s10307», "", none⟩, ⟨UsLaw.Usc.T52.«s20511», "", none⟩], quote := "The unlawful use of the mail" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/i/A", some 7⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose requirement that outbound ballot mail be marked Official Election Mail", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩, ⟨UsLaw.Usc.T39.«s401», "", none⟩], quote := "marked as Official Election Mail, including" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/i/B", some 8⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose requirement that outbound ballot mail bears Intelligent Mail barcode", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩], quote := "automation-compatible and bears a unique Intelligent" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/i/C", some 9⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose requirement of USPS envelope design review for compliance", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩], quote := "undergone a mail envelope design review" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/ii", some 10⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose provisions regarding State notification to USPS on transmitting ballots", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩], quote := "any State may choose to notify" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/iii", some 11⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose rule prohibiting USPS transmitting ballots without enrollment on list", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩, ⟨UsLaw.Pres.Eo.«14399», "3/b/iv", some 12⟩], quote := "USPS shall not transmit mail- in" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/iv", some 12⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose rule providing States with Mail-In and Absentee Participation Lists", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "USPS shall provide each State with" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/b/v", some 13⟩, rules := [{ kind := .duty, who := "the Postmaster General", what := "propose procedures enabling States to routinely supplement the Participation List", refs := [⟨UsLaw.Pres.Eo.«14399», "3/b", some 5⟩], quote := "procedures enabling each State to routinely" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "3/c", some 14⟩, rules := [{ kind := .duty, who := "the United States Postal Service", what := "coordinate with USPS Inspector General and Department of Justice", refs := [⟨UsLaw.Usc.T18.«s1341», "", none⟩], quote := "coordinate with the USPS Office of" },
-        { kind := .duty, who := "the Postmaster General", what := "issue final rule within 120 days of order", quote := "Any final rule pursuant to this" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "4/a", some 16⟩, rules := [{ kind := .duty, who := "the Secretary of Homeland Security", what := "coordinate with Secretary of Commerce on implementing this order", quote := "coordinate with the Secretary of Commerce" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "4/b", some 17⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "enforce statutory compliance and provide guidance to election officials", quote := "enforce compliance with the applicable Federal" },
-        { kind := .duty, who := "the Secretary of Homeland Security", what := "establish infrastructure and designate point of contact for Citizenship List", refs := [⟨UsLaw.Pres.Eo.«14399», "2", some 1⟩], quote := "establish the infrastructure necessary to compile," },
-        { kind := .duty, who := "the Commissioner of Social Security", what := "provide citizenship and identity data to DHS", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "provide all necessary citizenship and identity" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "5", some 18⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "take lawful steps to address noncompliance including withholding Federal funds", quote := "take all lawful steps to deter" },
-        { kind := .permission, who := "an agency head", what := "refer evidence of Federal election violations to Department of Justice", refs := [⟨UsLaw.Usc.T18.«s2», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s241», "", none⟩, ⟨UsLaw.Usc.T18.«s371», "", none⟩, ⟨UsLaw.Usc.T18.«s611», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T18.«s1015», "", none⟩, ⟨UsLaw.Usc.T52.«s10307», "", none⟩, ⟨UsLaw.Usc.T52.«s20511», "", none⟩], quote := "may be referred to the Department" },
-        { kind := .other, who := "States", what := "preserve voter participation records for a 5-year period", quote := "States and localities should preserve, for" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "6", some 19⟩, rules := [{ kind := .effect, who := "the order", what := "invalidity of any provision shall not affect remainder of order", quote := "remainder of this order and the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7/a", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7/a/i", some 22⟩, rules := [{ kind := .exemption, who := "executive departments and agencies", what := "statutory authority not impaired or affected", quote := "authority granted by law to an" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7/a/ii", some 23⟩, rules := [{ kind := .exemption, who := "the Director of the Office of Management and Budget", what := "budgetary, administrative, and legislative proposal functions not impaired", quote := "functions of the Director of the" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7/b", some 24⟩, rules := [{ kind := .procedure, who := "the President", what := "order implemented consistent with applicable law and subject to appropriations", quote := "implemented consistent with applicable law and" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«14399», "7/c", some 25⟩, rules := [{ kind := .other, who := "the United States", what := "creates no enforceable right or benefit against United States", quote := "not intended to, and does not," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_14400 : Coverage :=
   { sec := UsLaw.Pres.Eo.«14400»,
@@ -2968,14 +2227,525 @@ noncomputable def c_11689 : Coverage :=
         { kind := .effect, who := "families of officers of the Mission to the Commission of the European Communities", what := "granted diplomatic privileges and immunities", quote := "and to their families, the same" }] }],
     worded := [some 0] }
 
-noncomputable def all : List Coverage := [c_11110, c_11137, c_11140, c_11141, c_11145, c_11155, c_11160, c_11161, c_11190, c_11200, c_11203, c_11205, c_11216, c_11219, c_11223, c_11228, c_11269, c_11281, c_11287, c_11295, c_11297, c_11298, c_11302, c_11311, c_11336, c_14391, c_14392, c_14393, c_14394, c_14395, c_14396, c_14397, c_14398, c_14399, c_14400, c_14401, c_14402, c_14403, c_14404, c_14405, c_14406, c_14407, c_14408, c_14409, c_14410, c_14411, c_14412, c_14413, c_14414, c_14415, c_14416, c_14417, c_14418, c_14419, c_14420, c_14421, c_14422, c_14423, c_14424, c_14425, c_14426, c_14427, c_14428, c_14429, c_14430, c_14431, c_14432, c_14433, c_14434, c_14435, c_14436, c_14437, c_14438, c_14439, c_11340, c_11348, c_11357, c_11366, c_11374, c_11380, c_11390, c_11420, c_11435, c_11438, c_11440, c_11448, c_11456, c_11472, c_11477, c_11478, c_11491, c_11498, c_11514, c_11517, c_11518, c_11521, c_11523, c_11539, c_11541, c_11545, c_11552, c_11561, c_11564, c_11570, c_11579, c_11582, c_11583, c_11589, c_11592, c_11593, c_11609, c_11623, c_11625, c_11633, c_11645, c_11649, c_11651, c_11668, c_11672, c_11689]
+noncomputable def c_11690 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11690»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1", some 0⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "assist the President with respect to intergovernmental relations generally", quote := "assist the President with respect to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1/1", some 1⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "coordinate prompt handling and solution of Federal-State-local problems", quote := "serve as the coordinator for the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1/2", some 2⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "identify and report recurring intergovernmental problems to the President", quote := "identify and report to the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1/3", some 3⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "explore and report on strengthening Federal field office relationships", quote := "explore and report to the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1/4", some 4⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "maintain continuing liaison with intergovernmental units in Federal agencies", quote := "maintain continuing liaison with intergovernmental units" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "1/5", some 5⟩, rules := [{ kind := .duty, who := "the Executive Director of the Domestic Council", what := "review procedures for State and local consultation and propose methods", quote := "review procedures utilized by Federal executive" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "2/a", some 7⟩, rules := [{ kind := .duty, who := "Federal departments, agencies, and interagency councils", what := "extend full cooperation and assistance to the Director", quote := "shall extend full cooperation and assistance" },
+        { kind := .duty, who := "the Executive Director of the Domestic Council", what := "assist Federal agencies with State and local government problems", quote := "shall, upon request, assist all Federal" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "2/b", some 8⟩, rules := [{ kind := .duty, who := "the head of each Federal department and agency", what := "designate an appropriate official as a point of contact", quote := "designate an appropriate official with broad" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "3", some 9⟩, rules := [{ kind := .exemption, who := "any department, establishment, or other instrumentality", what := "not subjected to authority of any other agency or head", quote := "Nothing in this order shall be" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "4", some 10⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11455", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11455», "", none⟩], quote := "Executive Order No. 11455 of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "5", some 11⟩, rules := [{ kind := .effect, who := "the records, property, personnel, and unexpended balances", what := "transferred to the Domestic Council", refs := [⟨UsLaw.Pres.Eo.«11455», "", none⟩], quote := "are hereby transferred to the Domestic" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11690», "6", some 12⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11690", what := "effective thirty days after this date", quote := "effective thirty days after this date" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_11701 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11701»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "1", some 0⟩, rules := [{ kind := .duty, who := "the Secretary of Labor", what := "issue rules requiring agencies to list suitable employment openings", quote := "issue rules and regulations requiring each" },
+        { kind := .exemption, who := "each department and agency of the executive branch", what := "not required to employ referred individuals or supersede Civil Service Laws", quote := "This section shall not be construed" },
+        { kind := .procedure, who := "the Secretary of Labor", what := "develop rules and regulations in consultation with the Civil Service Commission", quote := "developed in consultation with the Civil" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "2", some 1⟩, rules := [{ kind := .power, who := "the Secretary of Labor", what := "exercise presidential authority under 38 U.S.C. 2012", refs := [⟨UsLaw.Usc.T38.«s2012», "", none⟩, ⟨UsLaw.Usc.T38.«s4212», "", none⟩], quote := "empowered to exercise, without the approval" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "3", some 2⟩, rules := [{ kind := .duty, who := "the Secretary of Labor", what := "gather information on effectiveness of the program", refs := [⟨UsLaw.Usc.T38.«s2012», "", none⟩, ⟨UsLaw.Usc.T38.«s4212», "", none⟩], quote := "gather information on the effectiveness of" },
+        { kind := .duty, who := "the Secretary of Labor", what := "report to the President concerning evaluation and recommendations", quote := "report to the President concerning his" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "4", some 3⟩, rules := [{ kind := .duty, who := "appropriate departments and agencies", what := "issue procurement rule amendments in consultation with the Secretary", refs := [⟨UsLaw.Usc.T38.«s2012», "", none⟩, ⟨UsLaw.Usc.T38.«s4212», "", none⟩], quote := "issue such amendments or additions to" },
+        { kind := .duty, who := "all executive departments and agencies", what := "cooperate, furnish information and assistance, and comply with Secretary rules", exc := ["otherwise provided by law"], quote := "directed to cooperate with the Secretary" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11701», "5", some 4⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11598", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11598», "", none⟩], quote := "Executive Order No. 11598 of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_11702 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11702»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11702», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11702», "1", some 0⟩, rules := [{ kind := .effect, who := "the Office of Consumer Affairs", what := "transferred from Executive Office of the President to HHS", refs := [⟨UsLaw.Pres.Eo.«11583», "", none⟩], quote := "hereby transferred from the Executive Office" },
+        { kind := .effect, who := "the Director of the Office of Consumer Affairs", what := "continue as Special Assistant to the President for Consumer Affairs", quote := "continue as the Special Assistant to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11702», "2", some 1⟩, rules := [{ kind := .effect, who := "the Cabinet Committee on Economic Policy", what := "abolished", quote := "Cabinet Committee on Economic Policy, together" },
+        { kind := .effect, who := "/us/pres/eo/11453", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11453», "", none⟩], quote := "Executive Order No. 11453 of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_11703 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11703»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "1", some 0⟩, rules := [{ kind := .establishment, who := "the Oil Policy Committee", what := "continued as reconstituted", quote := "Oil Policy Committee, as reconstituted by" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "2", some 1⟩, rules := [{ kind := .duty, who := "the Chairman of the Oil Policy Committee", what := "provide policy direction, coordination, and surveillance of oil import program", quote := "shall provide policy direction, coordination, and" },
+        { kind := .procedure, who := "the Chairman of the Oil Policy Committee", what := "perform functions after advice of Committee and guidance from presidential assistant", quote := "He shall perform those functions after" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "3", some 2⟩, rules := [{ kind := .establishment, who := "the Oil Policy Committee", what := "composed of specified members with USTR as chair", quote := "consist of the United States Trade" },
+        { kind := .power, who := "the President", what := "designate other officials to serve as members of the Committee", quote := "designate other officials to serve as" },
+        { kind := .power, who := "the Chairman of the Oil Policy Committee", what := "create subcommittees to study and report to the Committee", quote := "create subcommittees of the Committee to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "4", some 3⟩, rules := [{ kind := .duty, who := "the Oil Policy Committee", what := "consult with and advise Chairman on oil import policy", quote := "consult with and advise the Chairman" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "5", some 4⟩, rules := [{ kind := .effect, who := "/us/pres/proc/3279", what := "amended: replacing Section 6 on Chairman surveillance and price increases", refs := [⟨UsLaw.Usc.T19.«s1862», "", none⟩], quote := "is amended to read as follows" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11703», "6", some 5⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "determine and transfer personnel, property, records, and unexpended balances", refs := [⟨UsLaw.Pres.Eo.«11703», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11703», "5", some 4⟩], quote := "Director of the Office of Management" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_11717 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11717»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "1", some 0⟩, rules := [{ kind := .effect, who := "the Administrator of General Services", what := "transferred specified OMB financial and management functions as of April 13, 1973", when := "April 13, 1973", refs := [⟨UsLaw.Pres.Eo.«11717», "1/1", some 1⟩, ⟨UsLaw.Pres.Eo.«11717», "1/2", some 2⟩], quote := "transferred to the Administrator of General" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "1/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "1/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "2", some 3⟩, rules := [{ kind := .effect, who := "the Secretary of Commerce", what := "transferred OMB functions relating to Government-wide automatic data processing standards", quote := "transferred to the Secretary of Commerce" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "3/a", some 4⟩, rules := [{ kind := .exemption, who := "the Director of the Office of Management and Budget", what := "oversight responsibilities not transferred and transferred functions subject thereto", refs := [⟨UsLaw.Pres.Eo.«11717», "1", some 0⟩, ⟨UsLaw.Pres.Eo.«11717», "2", some 3⟩], quote := "do not include those performed in" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "3/b", some 5⟩, rules := [{ kind := .duty, who := "the Director of the Office of Management and Budget", what := "continue fiscal control functions under section 111(g) unaffected", quote := "continue to be performed by the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "4", some 6⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "determine and specify transfers of personnel, property, records, and funds", quote := "Director of the Office of Management" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "5", some 7⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11541", what := "revoked: to the extent of inconsistency", refs := [⟨UsLaw.Pres.Eo.«11541», "", none⟩], quote := "superseded to the extent that it" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11717», "6", some 8⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11717", what := "effective as of April 15, 1973", when := "April 15, 1973", quote := "effective as of April 15, 1973" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_11727 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11727»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "1", some 0⟩, rules := [{ kind := .power, who := "the Attorney General", what := "coordinate executive branch law enforcement activities respecting narcotics and dangerous drugs", quote := "authorized to coordinate all activities of" },
+        { kind := .duty, who := "each department and agency of the Federal Government", what := "assist Attorney General upon request to extent permitted by law", quote := "assist the Attorney General in the" },
+        { kind := .power, who := "the Attorney General", what := "utilize services of available and appropriate Federal and State agencies", quote := "utilize the services of any other" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "2", some 1⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11641", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11641», "", none⟩], quote := "Executive Order No. 11641 of" },
+        { kind := .duty, who := "the Attorney General", what := "reassign functions and abolish Office for Drug Abuse Law Enforcement", refs := [⟨UsLaw.Pres.Eo.«11641», "", none⟩], quote := "provide for the reassignment of the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "3", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11676", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11676», "", none⟩], quote := "Executive Order No. 11676 of" },
+        { kind := .duty, who := "the Attorney General", what := "reassign functions and abolish Office of National Narcotics Intelligence", refs := [⟨UsLaw.Pres.Eo.«11676», "", none⟩], quote := "Attorney General shall provide for the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "4", some 3⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11708", what := "amended: deleting level IV positions for ODALE and ONNI Directors", refs := [⟨UsLaw.Usc.T5.«s5317», "", none⟩], quote := "is hereby further amended by deleting" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "4/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "4/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "5", some 6⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "wind up affairs and reassign functions of the two offices", refs := [⟨UsLaw.Pres.Eo.«11727», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11727», "3", some 2⟩], quote := "winding up of the affairs of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11727», "6", some 7⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11727", what := "effective as of July 1, 1973", when := "July 1, 1973", quote := "effective as of July 1, 1973" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_11732 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11732»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11732», "p1", some 0⟩, rules := [{ kind := .power, who := "the Secretary of Housing and Urban Development", what := "exercise presidential functions under sections 305 and 301 of National Housing Act", refs := [⟨UsLaw.Usc.T3.«s301», "", none⟩, ⟨UsLaw.Usc.T12.«s1720», "", none⟩, ⟨UsLaw.Usc.T12.«s1716», "", none⟩], quote := "designated and empowered to exercise, without" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11738 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11738»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "1", some 0⟩, rules := [{ kind := .purpose, who := "the Federal Government", what := "improve environmental quality through procurement and assistance activities", refs := [⟨UsLaw.Usc.T42.«s7401», "", none⟩, ⟨UsLaw.Usc.T33.«s1251», "", none⟩], quote := "policy of the Federal Government to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "2/a", some 2⟩, rules := [{ kind := .duty, who := "the Administrator of the Environmental Protection Agency", what := "be responsible for attainment of purposes and objectives of order", quote := "responsible for the attainment of the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "2/b", some 3⟩, rules := [{ kind := .duty, who := "the Administrator of the Environmental Protection Agency", what := "designate convicted facilities and publish and circulate list to agencies", refs := [⟨UsLaw.Usc.T42.«s7413», "c/1", some 24⟩, ⟨UsLaw.Usc.T33.«s1319», "c", some 12⟩], quote := "designate facilities which have given rise" },
+        { kind := .duty, who := "the Administrator of the Environmental Protection Agency", what := "promptly remove facility and person from list when condition corrected", cond := ["condition giving rise to conviction corrected"], quote := "promptly remove the facility and the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "3/a", some 5⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "enter into procurement contract performed in designated facility", exc := ["provided in section 8"], refs := [⟨UsLaw.Pres.Eo.«11738», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11738», "8", some 11⟩], quote := "no Federal agency shall enter into" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "3/b", some 6⟩, rules := [{ kind := .prohibition, who := "Federal agencies", what := "extend assistance to support activity involving designated facility", exc := ["provided in section 8"], refs := [⟨UsLaw.Pres.Eo.«11738», "2", some 1⟩, ⟨UsLaw.Pres.Eo.«11738», "8", some 11⟩], quote := "no Federal agency authorized to extend" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "4", some 7⟩, rules := [{ kind := .duty, who := "Executive Branch agencies", what := "amend procurement and assistance regulations following consultation with Administrator", refs := [⟨UsLaw.Usc.T42.«s7401», "", none⟩, ⟨UsLaw.Usc.T33.«s1251», "", none⟩], quote := "following consultation with the Administrator, be" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "5", some 8⟩, rules := [{ kind := .power, who := "the Administrator of the Environmental Protection Agency", what := "issue rules, regulations, standards, and guidelines", quote := "issue such rules, regulations, standards" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "6", some 9⟩, rules := [{ kind := .duty, who := "the head of each Federal agency", what := "insure compliance officers are familiar with order and report noncompliance", quote := "take such steps as may be" },
+        { kind := .duty, who := "the head of each Federal agency", what := "transmit noncompliance reports from officers to the Administrator", quote := "transmit such reports to the Administrator" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "7", some 10⟩, rules := [{ kind := .permission, who := "the Administrator of the Environmental Protection Agency", what := "recommend legal proceedings or action for breach of required contract provision", refs := [⟨UsLaw.Pres.Eo.«11738», "4", some 7⟩], quote := "recommend to the Department of Justice" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8/a", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8/a/1", some 13⟩, rules := [{ kind := .power, who := "the head of a Federal agency", what := "exempt any contract, grant, or loan", cond := ["paramount interest of United States requires"], quote := "exempt any contract, grant, or loan" },
+        { kind := .duty, who := "the head of a Federal agency", what := "notify Administrator, review necessity annually, and report exemptions annually", cond := ["exemption granted under 8(a)(1)"], refs := [⟨UsLaw.Pres.Eo.«11738», "8/a/1", some 13⟩], quote := "promptly notify the Administrator of such" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8/a/2", some 14⟩, rules := [{ kind := .power, who := "the Administrator of the Environmental Protection Agency", what := "exempt classes of contracts, grants, or loans by rule", cond := ["paramount interest of United States requires"], quote := "exempt any or all Federal agencies" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8/b", some 15⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "reconsider exemption granted under subsection (a) when requested by Administrator", refs := [⟨UsLaw.Pres.Eo.«11738», "8/a", some 12⟩], quote := "reconsider any exemption granted under subsection" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "8/c", some 16⟩, rules := [{ kind := .duty, who := "the Administrator of the Environmental Protection Agency", what := "annually notify President and Congress of all exemptions", quote := "annually notify the President and the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "9", some 17⟩, rules := [{ kind := .exemption, who := "any person", what := "sanctions under order do not relieve duty to comply with Acts", refs := [⟨UsLaw.Usc.T42.«s7401», "", none⟩, ⟨UsLaw.Usc.T33.«s1251», "", none⟩], quote := "shall not relieve any person of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "10", some 18⟩, rules := [{ kind := .exemption, who := "contracts, grants, or loans involving facilities outside US", what := "order does not apply", scope := "facilities located outside the United States", quote := "not apply to contracts, grants, or" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "11", some 19⟩, rules := [{ kind := .duty, who := "the Administrator of the Environmental Protection Agency", what := "keep rules, regulations, standards, and guidelines uniform to maximum extent", refs := [⟨UsLaw.Usc.T33.«s1368», "", none⟩, ⟨UsLaw.Usc.T42.«s7401», "", none⟩, ⟨UsLaw.Pres.Eo.«11602», "", none⟩], quote := "to the maximum extent feasible, be" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11738», "12", some 20⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11602", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11602», "", none⟩], quote := "Executive Order No. 11602 of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_11742 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11742»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11742», "p1", some 0⟩, rules := [{ kind := .power, who := "Secretary of State", what := "perform environmental agreement functions under Water Pollution Control Act", quote := "authorize and empower the Secretary of State" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11747 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11747»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11747», "p1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11747», "p2", some 1⟩, rules := [{ kind := .power, who := "Chairman of the Water Resources Council", what := "exercise approval function for standards and procedures", refs := [⟨UsLaw.Usc.T42.«s1962a–2», "", none⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_11751 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11751»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11751», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11751», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary of Transportation", what := "grant daylight saving exemption or realign time zone limit", quote := "designated and empowered to exercise the authority" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11751», "2", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Transportation", what := "consider uniform time policy and energy conservation factors", refs := [⟨UsLaw.Pres.Eo.«11751», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s260», "", none⟩, ⟨UsLaw.Usc.T15.«s261», "", none⟩], quote := "the Secretary shall consider, among other" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11751», "3", some 2⟩, rules := [{ kind := .duty, who := "interested department or agency", what := "assist the Secretary to carry out this order", quote := "shall assist the Secretary, as necessary" },
+        { kind := .permission, who := "Secretary of Transportation", what := "consult agencies and call upon them for advice", quote := "may call upon those agencies" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_11755 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11755»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a", some 0⟩, rules := [{ kind := .duty, who := "executive department or agency", what := "stipulate forbidding convict labor in covered contracts", exc := ["otherwise provided by law"], scope := "performance in US jurisdictions", refs := [⟨UsLaw.Pres.Eo.«11755», "1/a/1", some 1⟩, ⟨UsLaw.Pres.Eo.«11755», "1/a/2", some 5⟩], quote := "shall, unless otherwise provided by law" },
+        { kind := .exemption, who := "federal contractor", what := "employ persons on parole, probation, or pardoned", quote := "shall not prohibit the employment" },
+        { kind := .exemption, who := "federal contractor", what := "employ non-Federal inmates authorized for community work", cond := ["1/a/1", "1/a/2"], quote := "Nor shall it prohibit the employment" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a/1", some 1⟩, rules := [{ kind := .other, who := "worker", what := "paid or in approved training on voluntary basis", quote := "paid or is in an approved" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a/1/B", some 2⟩, rules := [{ kind := .other, who := "local union organizations", what := "consulted regarding inmate employment", quote := "Representatives of local union central bodies" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a/1/C", some 3⟩, rules := [{ kind := .other, who := "inmate employment", what := "will not displace workers or impair contracts", quote := "will not result in the displacement" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a/1/D", some 4⟩, rules := [{ kind := .other, who := "inmate employment", what := "rates of pay and conditions meet locality standards", quote := "rates of pay and other conditions" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/a/2", some 5⟩, rules := [{ kind := .other, who := "Attorney General", what := "certified work-release laws conform with this order", quote := "Attorney General has certified that" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/b", some 6⟩, rules := [{ kind := .duty, who := "Attorney General", what := "revoke certification of non-conforming work-release program", refs := [⟨UsLaw.Pres.Eo.«11755», "1/a/2", some 5⟩], quote := "Attorney General shall revoke any such" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "1/c", some 7⟩, rules := [{ kind := .exemption, who := "purchases under micropurchase authority", what := "provisions of this order do not apply", refs := [⟨UsLaw.Usc.T41.«s1902», "", none⟩], quote := "do not apply to purchases made" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "2", some 8⟩, rules := [{ kind := .duty, who := "executive agencies", what := "revise procurement regulations to reflect this order", quote := "shall be revised to reflect the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "3", some 9⟩, rules := [{ kind := .effect, who := "/us/pres/eo/325A", what := "revoked", quote := "Executive Order No. 325A is hereby" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11755», "4", some 10⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11755", what := "effective January 1, 1974", when := "1974-01-01", quote := "effective as of January 1, 1974" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_11758 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11758»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11758», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11758», "1", some 0⟩, rules := [{ kind := .power, who := "Director of the Office of Management and Budget", what := "exercise Presidential authority to transfer unexpended appropriations", refs := [⟨UsLaw.Usc.T29.«s790», "", none⟩], quote := "designated and empowered to exercise" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11758», "2", some 1⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "prescribe regulations on employing qualified handicapped individuals", refs := [⟨UsLaw.Usc.T29.«s793», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s793», "c", some 2⟩], quote := "designated and empowered to exercise, without" },
+        { kind := .duty, who := "Secretary of Labor", what := "consult Defense and GSA before changing regulations", refs := [⟨UsLaw.Usc.T29.«s793», "a", some 0⟩], quote := "made only after consultation with the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11758», "3", some 2⟩, rules := [{ kind := .power, who := "head of a Federal agency", what := "exempt contracts from section 503 requirements", refs := [⟨UsLaw.Usc.T29.«s793», "c", some 2⟩, ⟨UsLaw.Pres.Eo.«11758», "2", some 1⟩], quote := "exempt any contract and, following consultation" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11758», "4", some 3⟩, rules := [{ kind := .duty, who := "executive agencies", what := "amend procurement regulations requiring section 503 compliance", refs := [⟨UsLaw.Usc.T29.«s793», "", none⟩, ⟨UsLaw.Pres.Eo.«11758», "2", some 1⟩], quote := "shall, following consultation with the Secretary" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_11762 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11762»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11762», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11762», "1/a", some 0⟩, rules := [{ kind := .power, who := "Administrator of Veterans’ Affairs", what := "exercise Presidential authority for Philippine veterans medical care", exc := ["1/b", "1/c"], refs := [⟨UsLaw.Usc.T38.«s1731», "", none⟩, ⟨UsLaw.Usc.T38.«s1732», "", none⟩, ⟨UsLaw.Usc.T38.«s1733», "", none⟩, ⟨UsLaw.Usc.T38.«s1734», "", none⟩], quote := "designated and empowered to exercise" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11762», "1/b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "negotiate agreement and modifications with Republic of Philippines", refs := [⟨UsLaw.Usc.T38.«s1731», "", none⟩, ⟨UsLaw.Usc.T38.«s1732», "", none⟩, ⟨UsLaw.Usc.T38.«s1733», "", none⟩, ⟨UsLaw.Usc.T38.«s1734», "", none⟩], quote := "Secretary of State shall negotiate the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11762», "1/c", some 2⟩, rules := [{ kind := .duty, who := "Administrator of Veterans’ Affairs", what := "obtain OMB Director approval for prescribed regulations", quote := "subject to prior approval by the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11762», "2", some 3⟩, rules := [{ kind := .other, who := "Administrator of Veterans’ Affairs", what := "existing delegated authority preserved", quote := "Nothing in this order shall be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_11770 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11770»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11770», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11770», "1", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Interior", what := "perform functions for 1975 Geothermal Energy Symposium", refs := [⟨UsLaw.Usc.T22.«s2452», "b/5", some 15⟩, ⟨UsLaw.Usc.T22.«s2452», "b/7", some 17⟩, ⟨UsLaw.Usc.T22.«s2452», "b/8", some 18⟩], quote := "authorized, with respect to the International" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11770», "2", some 1⟩, rules := [{ kind := .purpose, who := "President of the United States", what := "delegation serves act's purposes and efficient administration", quote := "find that the delegation made by" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11770», "3", some 2⟩, rules := [{ kind := .effect, who := "1", what := "effective upon expiration of sixty days in session", refs := [⟨UsLaw.Pres.Eo.«11770», "1", some 0⟩], quote := "effective upon the expiration of sixty" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_11772 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11772»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11772», "p1", some 0⟩, rules := [{ kind := .power, who := "Secretary of State", what := "certify national interest non-transfer under Fishermen’s Protective Act", refs := [⟨UsLaw.Usc.T22.«s1975», "b", some 5⟩, ⟨UsLaw.Usc.T22.«s2151», "", none⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11775 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11775»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11775», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11775», "1", some 0⟩, rules := [{ kind := .effect, who := "Energy Policy Office", what := "abolished", refs := [⟨UsLaw.Pres.Eo.«11726», "", none⟩], quote := "Energy Policy Office is hereby abolished" },
+        { kind := .effect, who := "/us/pres/eo/11726", what := "revoked", quote := "Executive Order No. 11726 of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11775», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11775», "3", some 2⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "wind up affairs and return unobligated funds", quote := "Administrator of General Services shall take" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_11785 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11785»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11785», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11785», "1", some 0⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10450", what := "amended: section 12 revised to revoke EO 9835", refs := [⟨UsLaw.Pres.Eo.«10450», "", none⟩], quote := "revised to read in its entirety" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11785», "2", some 1⟩, rules := [{ kind := .prohibition, who := "federal agencies", what := "designate organizations or circulate list of designated organizations", refs := [⟨UsLaw.Pres.Eo.«10450», "", none⟩], quote := "Neither the Attorney General, nor the" },
+        { kind := .effect, who := "list of previously designated organizations", what := "abolished", quote := "list of organizations previously designated is" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11785», "3", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/10450", what := "amended: section 8(a)(5) revised regarding organization membership", refs := [⟨UsLaw.Pres.Eo.«10450», "", none⟩], quote := "Subparagraph (5) of paragraph (a)" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11785», "4", some 3⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11605", what := "revoked", quote := "Executive Order No. 11605 of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_11790 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11790»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "1", some 0⟩, rules := [{ kind := .effect, who := "Federal Energy Administration Act of 1974", what := "effective June 27, 1974", when := "1974-06-27", quote := "effective as of June 27, 1974" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "2/a", some 1⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "exercise authority under Emergency Petroleum Allocation Act", refs := [⟨UsLaw.Usc.T15.«s751», "", none⟩], quote := "delegated to the Secretary of Energy" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "2/b", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Energy", what := "submit reports to Congress under section 4(c)(2)", quote := "Secretary shall submit to the Congress" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "3/a", some 3⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "exercise authority under Economic Stabilization Act", quote := "delegated to the Secretary the authority" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "3/b", some 4⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "exercise transferred Cost of Living Council authority", quote := "transferred to the Secretary to the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "4", some 5⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "exercise Defense Production Act energy authorities without approval", refs := [⟨UsLaw.Pres.Eo.«12919», "", none⟩, ⟨UsLaw.Usc.T50.«s4501», "", none⟩, ⟨UsLaw.Usc.T50.«s4558», "", none⟩], quote := "authorized to exercise the authority vested" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "5/a", some 6⟩, rules := [{ kind := .effect, who := "Federal Energy Office", what := "abolished", quote := "Federal Energy Office established by Executive" },
+        { kind := .effect, who := "/us/pres/eo/11748", what := "revoked", quote := "Executive order is hereby revoked" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "5/b", some 7⟩, rules := [{ kind := .effect, who := "Administrator of the Federal Energy Office", what := "deputy appointment and compensation authority revoked", refs := [⟨UsLaw.Usc.T5.«s5314», "", none⟩], quote := "appoint a Deputy Administrator of that" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "5/c", some 8⟩, rules := [{ kind := .effect, who := "existing directives and actions", what := "confirmed, ratified, and continued in full force", quote := "confirmed and ratified, and shall remain" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "5/d", some 9⟩, rules := [{ kind := .effect, who := "personnel and resources", what := "transferred from Federal Energy Office to Energy Secretary", quote := "are hereby transferred to the Secretary" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11790», "6", some 10⟩, rules := [{ kind := .power, who := "Secretary of Energy", what := "redelegate delegated or transferred authority", quote := "All authority delegated or transferred to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_11795 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11795»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11795», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11795», "3", some 0⟩, rules := [{ kind := .power, who := "Secretary of Agriculture", what := "exercise disaster food coupons and distribution authority", refs := [⟨UsLaw.Usc.T42.«s5179», "", none⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_11804 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11804»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11804», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11804», "1", some 0⟩, rules := [{ kind := .power, who := "Director of Selective Service", what := "administer alternate service program for draft evaders", quote := "designated and empowered, without the approval" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11804», "2", some 1⟩, rules := [{ kind := .duty, who := "executive departments and agencies", what := "cooperate and assist Director of Selective Service", quote := "shall, upon the request of the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_11817 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11817»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11817», "p1", some 0⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "concur with agency law enforcement and firefighter age limits", refs := [⟨UsLaw.Usc.T5.«s3307», "d", some 3⟩, ⟨UsLaw.Usc.T5.«s8331», "20", some 69⟩, ⟨UsLaw.Usc.T5.«s8331», "21", some 74⟩], quote := "designate the Office of Personnel Management" },
+        { kind := .effect, who := "/us/pres/eo/11817", what := "effective October 15, 1974", when := "1974-10-15", quote := "effective as of October 15, 1974" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11830 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11830»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1", some 0⟩, rules := [{ kind := .establishment, who := "the Interagency Committee on Handicapped Employees", what := "enlarged and composed of specified officials or high-level designees", quote := "the Interagency Committee on Handicapped Employees" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "1/12", some 12⟩, rules := [{ kind := .power, who := "the President", what := "designate other members", quote := "Such other members as the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11830», "2", some 13⟩, rules := [{ kind := .effect, who := "the Interagency Committee on Handicapped Employees", what := "also referred to as Interagency Committee on Employment of People with Disabilities", quote := "also be referred to as the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_11845 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11845»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11845», "p1", some 0⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "exercise designated reporting and transmission functions under the Act", when := "as of October 1, 1974", refs := [⟨UsLaw.Usc.T2.«s683», "", none⟩, ⟨UsLaw.Usc.T2.«s684», "", none⟩, ⟨UsLaw.Usc.T2.«s685», "e", some 6⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11846 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11846»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "1", some 0⟩, rules := [{ kind := .definition, who := "the trade agreements program", what := "all activities concerning negotiation or administration of specified trade agreements", refs := [⟨UsLaw.Usc.T19.«s1351», "", none⟩, ⟨UsLaw.Usc.T19.«s1801», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/a", some 2⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "perform such other functions as the President directs", refs := [⟨UsLaw.Usc.T19.«s2171», "", none⟩], quote := "responsible for such other functions as" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/c", some 4⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "prepare the annual report on trade agreements program", refs := [⟨UsLaw.Usc.T19.«s2213», "a", some 0⟩], quote := "prepare, for the President’s transmission" },
+        { kind := .duty, who := "other agencies", what := "assist in the preparation of that report", quote := "other agencies shall assist in the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/d", some 5⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "properly administer the trade agreements program", exc := ["expressly otherwise provided or prohibited"], quote := "responsible for the proper administration of" },
+        { kind := .power, who := "the Special Representative for Trade Negotiations", what := "assign incidental duties to head of any Executive agency", quote := "assign to the head of any" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/e", some 6⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "consult with the Trade Policy Committee and other agencies", quote := "consult with the Trade Policy Committee" },
+        { kind := .duty, who := "the Special Representative for Trade Negotiations", what := "consult with East-West Foreign Trade Board under Title IV", refs := [⟨UsLaw.Usc.T19.«s2431», "", none⟩], quote := "consult with the East-West Foreign Trade" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/f", some 7⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "prepare and submit Proclamations relating to trade agreements program", refs := [⟨UsLaw.Pres.Eo.«11030», "", none⟩], quote := "responsible for the preparation and submission" },
+        { kind := .exemption, who := "the Special Representative for Trade Negotiations", what := "Proclamation need not be submitted to OMB Director", refs := [⟨UsLaw.Pres.Eo.«11030», "", none⟩], quote := "need not be submitted to the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "2/g", some 8⟩, rules := [{ kind := .duty, who := "the Secretary of State", what := "advise Special Representative and Committee on foreign policy implications", quote := "" },
+        { kind := .duty, who := "the Special Representative for Trade Negotiations", what := "invite appropriate departments to participate in trade negotiations", quote := "invite appropriate departments to participate in" },
+        { kind := .duty, who := "the Department of State", what := "participate in trade negotiations impacting foreign policy", quote := "Department of State shall participate in" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/a", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/b", some 11⟩, rules := [{ kind := .power, who := "the Trade Policy Committee", what := "exercise statutory and delegated functions and others directed", refs := [⟨UsLaw.Usc.T19.«s1872», "", none⟩], quote := "Committee shall have the functions conferred" },
+        { kind := .procedure, who := "the Chairman of the Trade Policy Committee", what := "submit recommendations and advice of Committee to President", quote := "submitted to the President by the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/c", some 12⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "keep Committee informed and consult regarding basic policy issues", quote := "keep the Committee informed with respect" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/d", some 13⟩, rules := [{ kind := .procedure, who := "the Trade Policy Committee", what := "request advice of Adjustment Assistance Coordinating Committee before recommending", refs := [⟨UsLaw.Usc.T19.«s1872», "b/2", some 15⟩, ⟨UsLaw.Usc.T19.«s2392», "", none⟩], quote := "request the advice of the Adjustment" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "3/g", some 15⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11075", what := "abolished: Trade Expansion Act Advisory Committee abolished and records transferred", refs := [⟨UsLaw.Pres.Eo.«11075», "", none⟩], quote := "Advisory Committee established by Section 4" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/a", some 17⟩, rules := [{ kind := .power, who := "the Special Representative for Trade Negotiations", what := "exercise delegated presidential functions under Section 102", refs := [⟨UsLaw.Usc.T19.«s2112», "", none⟩], quote := "Section 102 of the Act" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/b", some 18⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "prepare proposed legislation and documents for trade agreements", quote := "prepare, for the President’s transmission" },
+        { kind := .duty, who := "the department or agency", what := "prepare and transmit proposed legislation requiring domestic law change", cond := ["agreement requires a change in domestic law"], quote := "department or agency having the primary" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/c", some 19⟩, rules := [{ kind := .power, who := "the Special Representative for Trade Negotiations", what := "exercise delegated functions under Sections 131, 132, and 133", refs := [⟨UsLaw.Usc.T19.«s2151», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s2151», "c", some 4⟩, ⟨UsLaw.Usc.T19.«s2152», "", none⟩, ⟨UsLaw.Usc.T19.«s2153», "", none⟩], quote := "delegated to the Special Representative" },
+        { kind := .duty, who := "the Special Representative for Trade Negotiations", what := "designate interagency committee to hold and conduct public hearings", refs := [⟨UsLaw.Usc.T19.«s2153», "", none⟩], quote := "designate an interagency committee to hold" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/d", some 20⟩, rules := [{ kind := .power, who := "the Special Representative for Trade Negotiations", what := "exercise delegated presidential functions regarding advisory committees", refs := [⟨UsLaw.Usc.T19.«s2155», "", none⟩], quote := "" },
+        { kind := .procedure, who := "the Special Representative for Trade Negotiations", what := "act through Commerce, Labor, and Agriculture Secretaries", quote := "act through the Secretaries of Commerce," }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/e", some 21⟩, rules := [{ kind := .power, who := "the Special Representative for Trade Negotiations", what := "exercise delegated functions determining ad valorem amounts and equivalents", refs := [⟨UsLaw.Usc.T19.«s2481», "", none⟩], quote := "Sections 601(3) and (4) of" },
+        { kind := .duty, who := "the Special Representative for Trade Negotiations", what := "seek Commission advice and consult Committee on ad valorem amounts", quote := "seek the advice of the Commission" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/f", some 22⟩, rules := [{ kind := .prohibition, who := "anyone", what := "release or disclose non-authorized ITC advice or reports", exc := ["authorized specifically by President or Special Representative"], refs := [⟨UsLaw.Usc.T19.«s2151», "", none⟩], quote := "shall not be released or disclosed" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "4/g", some 23⟩, rules := [{ kind := .procedure, who := "the International Trade Commission", what := "transmit required reports and information to President through Special Representative", quote := "transmitted to the President through the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "5", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "5/a", some 25⟩, rules := [{ kind := .power, who := "the Special Representative for Trade Negotiations", what := "request specified information from International Trade Commission", refs := [⟨UsLaw.Usc.T19.«s2252», "d", some 57⟩], quote := "request from the International Trade Commission" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "5/b", some 26⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "issue regulations governing quantitative restrictions and orderly marketing agreements", refs := [⟨UsLaw.Usc.T19.«s1982», "b", some 1⟩, ⟨UsLaw.Usc.T19.«s2253», "g", some 75⟩], quote := "authorized to issue, under Section 203(g)" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "5/c", some 27⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "exercise primary responsibility for monitoring imports under orderly marketing agreements", quote := "primary responsibility for monitoring imports under" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "6", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a", some 30⟩, rules := [{ kind := .establishment, who := "the East-West Foreign Trade Board", what := "established to consist of specified officials and additional designees", refs := [⟨UsLaw.Usc.T19.«s2441», "", none⟩], quote := "established the East-West Foreign Trade Board" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/2", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/4", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/5", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/6", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/7", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/8", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/9", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/a/10", some 40⟩, rules := [{ kind := .power, who := "the President", what := "designate Chairman, Deputy Chairman, and Executive Secretary", quote := "designate the Chairman and the Deputy" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/b", some 41⟩, rules := [{ kind := .duty, who := "the East-West Foreign Trade Board", what := "perform statutory functions and other functions directed by President", refs := [⟨UsLaw.Usc.T19.«s2441», "", none⟩], quote := "perform such functions as are required" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/c", some 42⟩, rules := [{ kind := .power, who := "the East-West Foreign Trade Board", what := "promulgate rules and regulations to carry out responsibilities", quote := "authorized to promulgate such rules and" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/d", some 43⟩, rules := [{ kind := .duty, who := "the Secretary of State", what := "advise President and prepare reports regarding Sections 402, 403, and 409", refs := [⟨UsLaw.Usc.T19.«s2432», "", none⟩, ⟨UsLaw.Usc.T19.«s2433», "", none⟩, ⟨UsLaw.Usc.T19.«s2439», "", none⟩], quote := "advise the President with respect to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "7/e", some 44⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11789", what := "abolished: Committee abolished and records transferred to Board", refs := [⟨UsLaw.Pres.Eo.«11789», "", none⟩, ⟨UsLaw.Pres.Eo.«11808», "", none⟩], quote := "Committee on East-West Trade Policy, established" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "8", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "8/a", some 46⟩, rules := [{ kind := .duty, who := "the Special Representative for Trade Negotiations", what := "administer generalized system of preferences in consultation with Secretary of State", refs := [⟨UsLaw.Usc.T19.«s2461», "", none⟩], quote := "responsible for the administration of the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "8/b", some 47⟩, rules := [{ kind := .duty, who := "the Trade Policy Committee", what := "advise President on beneficiary developing countries and eligible articles", quote := "advise the President as to which" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "8/c", some 48⟩, rules := [{ kind := .power, who := "the Trade Policy Committee", what := "publish and furnish eligible articles lists to ITC", refs := [⟨UsLaw.Usc.T19.«s2463», "a", some 0⟩], quote := "Section 503(a) of the Act" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "8/d", some 49⟩, rules := [{ kind := .power, who := "the Trade Policy Committee", what := "request investigations by and reports from International Trade Commission", refs := [⟨UsLaw.Usc.T19.«s1332», "g", some 14⟩], quote := "perform the functions of the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "9", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "9/a", some 51⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11789", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11789», "", none⟩, ⟨UsLaw.Pres.Eo.«11808», "", none⟩], quote := "Executive Order No. 11789 of" },
+        { kind := .effect, who := "/us/pres/eo/11808", what := "amended: Section 6(d) revoked", refs := [⟨UsLaw.Pres.Eo.«11808», "", none⟩], quote := "Section 6(d) of Executive Order" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11846», "9/b", some 52⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11075", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11075», "", none⟩], quote := "remainder of Executive Order No. 11075" },
+        { kind := .effect, who := "/us/pres/eo/11106", what := "revoked", quote := "Executive Order No. 11106 of" },
+        { kind := .effect, who := "/us/pres/eo/11113", what := "revoked", quote := "Executive Order No. 11113 of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_11850 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11850»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "", none⟩, rules := [{ kind := .purpose, who := "the United States", what := "renounces first use of chemical herbicides and riot control agents", quote := "renounces, as a matter of national" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "1", some 4⟩, rules := [{ kind := .duty, who := "the Secretary of Defense", what := "ensure military use of riot control agents and herbicides is prohibited", exc := ["use has advance Presidential approval"], quote := "Secretary of Defense shall take all" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11850», "2", some 5⟩, rules := [{ kind := .power, who := "the Secretary of Defense", what := "prescribe rules and regulations to ensure observation of national policy", quote := "prescribe the rules and regulations he" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_11851 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11851»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11851», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11851», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11851», "1/a", some 1⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "issue regulations preventing import of certain subsidized European cheeses", exc := ["for the Commonwealth of Puerto Rico"], refs := [⟨UsLaw.Usc.T7.«s1854», "", none⟩, ⟨UsLaw.Pres.Eo.«11851», "1", some 0⟩], quote := "to prevent the importation into the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11851», "1/b", some 2⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "issue regulations preventing import into Puerto Rico for transshipment", refs := [⟨UsLaw.Usc.T7.«s1854», "", none⟩, ⟨UsLaw.Pres.Eo.«11851», "1", some 0⟩], quote := "to prevent the importation of such" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11851», "2", some 3⟩, rules := [{ kind := .power, who := "agency heads", what := "redelegate assigned functions within their departments or agencies", refs := [⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "authorized to redelegate within their respective" },
+        { kind := .prohibition, who := "the Secretary of the Treasury", what := "redelegate Section 1 regulation-issuing authority to non-Senate-confirmed officials", refs := [⟨UsLaw.Usc.T3.«s301», "", none⟩, ⟨UsLaw.Pres.Eo.«11851», "1", some 0⟩], quote := "may be redelegated only to officials" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_11858 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11858»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "1", some 0⟩, rules := [{ kind := .purpose, who := "the United States", what := "support unequivocally international investment consistent with national security", quote := "policy of the United States" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "2/a", some 2⟩, rules := [{ kind := .definition, who := "Act", what := "section 721 of the Defense Production Act of 1950", quote := "" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "2/b", some 3⟩, rules := [{ kind := .definition, who := "terms defined in subsection 721(a) of the Act", what := "have the same meaning in this order", refs := [⟨UsLaw.Usc.T50.«s4565», "a", some 0⟩], quote := "same meaning in this order" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "2/c", some 4⟩, rules := [{ kind := .definition, who := "Risk mitigation measure", what := "any provision of a risk mitigation agreement or a condition", refs := [⟨UsLaw.Pres.Eo.«11858», "7", some 36⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/a", some 6⟩, rules := [{ kind := .establishment, who := "the President", what := "the Committee on Foreign Investment in the United States", quote := "established the Committee on Foreign" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/b/i", some 8⟩, rules := [{ kind := .establishment, who := "the United States Trade Representative", what := "member of the Committee on Foreign Investment in the United States", quote := "The United States Trade Representative" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/b/ii", some 9⟩, rules := [{ kind := .establishment, who := "the Director of the Office of Science and Technology Policy", what := "member of the Committee on Foreign Investment in the United States", quote := "The Director of the Office" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/b/iii", some 10⟩, rules := [{ kind := .power, who := "the President", what := "designate additional department, agency, or office heads as Committee members", quote := "" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c/i", some 12⟩, rules := [{ kind := .duty, who := "the Director of the Office of Management and Budget", what := "observe, participate in, and report on Committee activities", quote := "The Director of the Office" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c/ii", some 13⟩, rules := [{ kind := .duty, who := "the Chairman of the Council of Economic Advisers", what := "observe, participate in, and report on Committee activities", quote := "The Chairman of the Council" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c/iii", some 14⟩, rules := [{ kind := .duty, who := "the Assistant to the President for National Security Affairs", what := "observe, participate in, and report on Committee activities", quote := "The Assistant to the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c/iv", some 15⟩, rules := [{ kind := .duty, who := "the Assistant to the President for Economic Policy", what := "observe, participate in, and report on Committee activities", quote := "The Assistant to the President" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "3/c/v", some 16⟩, rules := [{ kind := .duty, who := "the Assistant to the President for Homeland Security and Counterterrorism", what := "observe, participate in, and report on Committee activities", quote := "Assistant to the President for Homeland" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/a", some 18⟩, rules := [{ kind := .effect, who := "the Secretary of the Treasury", what := "assigned specified presidential functions under section 721 of the Act", refs := [⟨UsLaw.Usc.T50.«s4565», "b/1/A", some 101⟩, ⟨UsLaw.Usc.T50.«s4565», "b/1/D", some 147⟩, ⟨UsLaw.Usc.T50.«s4565», "m/3/A", some 390⟩], quote := "assigned to the Secretary of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/b", some 19⟩, rules := [{ kind := .duty, who := "the Secretary of the Treasury", what := "issue regulations under section 721(h) after consulting the Committee", refs := [⟨UsLaw.Usc.T50.«s4565», "h", some 280⟩], quote := "perform the function of issuance" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/c/i", some 21⟩, rules := [{ kind := .power, who := "the chairperson", what := "act or authorize others to act on behalf of the Committee", quote := "act, or authorize others to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/c/ii", some 22⟩, rules := [{ kind := .power, who := "the chairperson", what := "communicate on behalf of the Committee with Congress and the public", quote := "communicate on behalf of the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/d", some 23⟩, rules := [{ kind := .duty, who := "the chairperson", what := "coordinate and transmit the annual report to Congress", quote := "coordinate the preparation of and" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "4/e", some 24⟩, rules := [{ kind := .duty, who := "the Director of National Intelligence", what := "provide analysis as soon as possible consistent with the Act", refs := [⟨UsLaw.Usc.T50.«s4565», "b/4", some 201⟩], quote := "provide the Director’s analysis as" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "5", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "5/a", some 26⟩, rules := [{ kind := .duty, who := "the lead agency", what := "exercise primary responsibility for designated specific Committee activities", quote := "have primary responsibility, on behalf" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "5/b", some 27⟩, rules := [{ kind := .duty, who := "the lead agency", what := "keep Committee informed and notify chairperson in advance of material actions", quote := "keep the Committee fully informed" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/a", some 29⟩, rules := [{ kind := .power, who := "any member of the Committee", what := "conduct inquiry regarding potential national security risk of a transaction", quote := "conduct its own inquiry with" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/b", some 30⟩, rules := [{ kind := .duty, who := "the Committee", what := "undertake investigation if a member advises of an unmitigated threat", quote := "undertake an investigation of a" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/c", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/c/i", some 32⟩, rules := [{ kind := .duty, who := "the Committee", what := "report to President requesting decision when recommending suspension or prohibition", quote := "send a report to the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/c/ii", some 33⟩, rules := [{ kind := .duty, who := "the Committee", what := "report to President requesting decision when unable to reach a decision", quote := "unable to reach a decision" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/c/iii", some 34⟩, rules := [{ kind := .duty, who := "the Committee", what := "report to President requesting decision when requesting a presidential determination", quote := "requests that the President make" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "6/d", some 35⟩, rules := [{ kind := .duty, who := "the chairperson", what := "transmit certified notice or report to Congress upon review completion", quote := "transmit such notice or report" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/a", some 37⟩, rules := [{ kind := .permission, who := "the Committee", what := "seek to mitigate national security risk through agreement or conditions", quote := "seek to mitigate any national" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/b", some 38⟩, rules := [{ kind := .duty, who := "the department or agency", what := "provide written risk statement to Committee before proposing mitigation measures", quote := "prepare and provide to the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/c", some 39⟩, rules := [{ kind := .prohibition, who := "the Committee", what := "require party to recognize, intent compliance, or consent to authorities", exc := ["extraordinary circumstances"], quote := "shall not, except in extraordinary" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/d", some 40⟩, rules := [{ kind := .duty, who := "the lead agency", what := "seek to ensure adequate resources are available for monitoring", quote := "seek to ensure that adequate" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/e", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/e/A", some 42⟩, rules := [{ kind := .exemption, who := "a department or agency", what := "conduct inquiries with respect to a transaction under other authorities", quote := "conduct inquiries with respect to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/e/B", some 43⟩, rules := [{ kind := .exemption, who := "a department or agency", what := "communicate with parties to a transaction under other authorities", quote := "communicate with the parties to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/e/C", some 44⟩, rules := [{ kind := .exemption, who := "a department or agency", what := "negotiate, enter into, impose, or enforce contractual provisions", quote := "negotiate, enter into, impose, or" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/ii", some 45⟩, rules := [{ kind := .prohibition, who := "a department or agency", what := "condition non-Act authorities upon exercise of authority under the Act", refs := [⟨UsLaw.Pres.Eo.«11858», "7/e", some 41⟩], quote := "shall not condition actions or" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "7/f", some 46⟩, rules := [{ kind := .power, who := "the Committee", what := "initiate review of previously reviewed transaction", exc := ["extraordinary circumstances provided in the Act"], quote := "initiate a review of a" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "8", some 47⟩, rules := [{ kind := .duty, who := "the Committee", what := "review implementation of Act and order and report recommendations to President", quote := "review the implementation of the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "9", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "9/a", some 49⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "obtain, consolidate, and analyze foreign investment information", quote := "obtain, consolidate, and analyze information" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "9/b", some 50⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "monitor and improve procedures for foreign investment information", quote := "monitor and, where necessary, improve" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "9/c", some 51⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "prepare foreign investment reports and trend analyses", quote := "prepare for the public, the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "9/d", some 52⟩, rules := [{ kind := .duty, who := "the Secretary of Commerce", what := "compile and evaluate data on significant foreign investment transactions", quote := "compile and evaluate data on" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/a", some 54⟩, rules := [{ kind := .duty, who := "the heads of departments and agencies", what := "provide requested information and assistance to the Committee", quote := "provide, as appropriate and to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/b", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/b/i", some 56⟩, rules := [{ kind := .exemption, who := "authority granted by law", what := "not impaired or affected by this order", quote := "Nothing in this order shall" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/b/ii", some 57⟩, rules := [{ kind := .exemption, who := "the functions of the Director of the Office of Management and Budget", what := "not impaired or affected by this order", quote := "functions of the Director of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/b/iii", some 58⟩, rules := [{ kind := .exemption, who := "existing mitigation agreements", what := "not impaired or affected by this order", quote := "existing mitigation agreements" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/c", some 59⟩, rules := [{ kind := .procedure, who := "the Committee", what := "order implemented consistent with applicable law and subject to appropriations", quote := "implemented consistent with applicable law" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "10/d", some 60⟩, rules := [{ kind := .duty, who := "officers of the United States", what := "ensure actions remain consistent with constitutional presidential authorities", quote := "ensure that, in carrying out" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11858», "11", some 61⟩, rules := [{ kind := .effect, who := "/us/pres/eo/12919", what := "revoked: section 801 revoked", refs := [⟨UsLaw.Pres.Eo.«12919», "", none⟩], quote := "Section 801 of Executive Order" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_11874 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11874»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11874», "p1", some 0⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "direct federal support functions be made available to Legal Services Corporation", refs := [⟨UsLaw.Usc.T42.«s2996k», "", none⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11878 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11878»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "1", some 0⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11803", what := "amended: Board submits final recommendations by September 15 1975", quote := "Section 9 of Executive Order" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "2", some 1⟩, rules := [{ kind := .effect, who := "the Attorney General", what := "transferred pending applications for Executive clemency and related files", quote := "transferred, together with the files" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "3", some 2⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "complete clemency process and report recommendations to President", refs := [⟨UsLaw.Pres.Eo.«11804», "", none⟩], quote := "report to the President his" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "4", some 3⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "ensure orderly and prompt termination of Presidential Clemency Board activities", quote := "designated and empowered to take" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "5", some 4⟩, rules := [{ kind := .duty, who := "departments and agencies in the Executive branch", what := "cooperate with and assist designated officials under this order", quote := "cooperate with and assist the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11878», "6", some 5⟩, rules := [{ kind := .duty, who := "the Attorney General", what := "complete responsibilities and submit final recommendations by March 31, 1976", when := "by March 31, 1976", quote := "completed no later than March" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_11879 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11879»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11879», "p1", some 0⟩, rules := [{ kind := .power, who := "the Secretary of Commerce", what := "exercise presidential functions under section 1441 of Public Health Service Act", refs := [⟨UsLaw.Usc.T42.«s300j», "", none⟩], quote := "delegated, with power to redelegate" }] }],
+    worded := [some 0] }
+
+noncomputable def c_11893 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11893»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "1", some 0⟩, rules := [{ kind := .effect, who := "the Director of the Office of Management and Budget", what := "transferred specified policy functions from General Services Administrator", refs := [⟨UsLaw.Pres.Eo.«11717», "", none⟩, ⟨UsLaw.Pres.Eo.«11867», "", none⟩], quote := "transferred to the Director of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "2", some 1⟩, rules := [{ kind := .duty, who := "the Director of the Office of Management and Budget", what := "perform policy formulation and general oversight regarding transferred functions", refs := [⟨UsLaw.Pres.Eo.«11717», "", none⟩, ⟨UsLaw.Pres.Eo.«11867», "", none⟩], quote := "continue to perform policy formulation" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "3", some 2⟩, rules := [{ kind := .power, who := "the Director of the Office of Management and Budget", what := "determine and specify transfer of attendant personnel, property, and records", quote := "transferred to the Office of" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "4", some 3⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11717", what := "amended: superseded to extent of inconsistency", refs := [⟨UsLaw.Pres.Eo.«11717», "", none⟩, ⟨UsLaw.Pres.Eo.«11867», "", none⟩], quote := "superseded to the extent that" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "5", some 4⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11861", what := "amended: deleted Associate Administrator for Federal Management Policy", quote := "deleting “(9) Associate Administrator for" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11893», "6", some 5⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11893", what := "effective as of December 31, 1975", when := "December 31, 1975", quote := "effective as of December 31" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_11895 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11895»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11895», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11895», "1", some 0⟩, rules := [{ kind := .power, who := "the Office of Personnel Management", what := "designate presidential appointees for training under 5 U.S.C. Chapter 41", exc := ["Section 2 applies"], refs := [⟨UsLaw.Usc.T5.«s4102», "a/2/B", some 7⟩, ⟨UsLaw.Pres.Eo.«11895», "2", some 1⟩], quote := "designated and empowered to exercise" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11895», "2", some 1⟩, rules := [{ kind := .power, who := "the Attorney General", what := "designate appointed U.S. Attorneys and Marshals for training", refs := [⟨UsLaw.Usc.T5.«s4102», "a/2/B", some 7⟩], quote := "designate individuals appointed by the" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11895», "3", some 2⟩, rules := [{ kind := .effect, who := "/us/pres/eo/11531", what := "revoked", refs := [⟨UsLaw.Pres.Eo.«11531», "", none⟩], quote := "Executive Order No. 11531 of" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_11899 : Coverage :=
+  { sec := UsLaw.Pres.Eo.«11899»,
+    items := [
+      { loc := ⟨UsLaw.Pres.Eo.«11899», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Pres.Eo.«11899», "1", some 0⟩, rules := [{ kind := .power, who := "the Office of Personnel Management", what := "issue regulations under section 105(i) of the Act", refs := [⟨UsLaw.Usc.T25.«s5323», "i", some 11⟩], quote := "designated and empowered to exercise" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11899», "2", some 1⟩, rules := [{ kind := .duty, who := "the Office of Personnel Management", what := "issue regulations providing reemployment rights for employees joining tribal organizations", quote := "issue regulations, as it deems" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«11899», "3", some 2⟩, rules := [{ kind := .power, who := "the Secretary of Labor", what := "issue regulations under section 105(e)(1) of the Act", exc := ["provided in section 1"], refs := [⟨UsLaw.Usc.T25.«s5323», "i", some 11⟩, ⟨UsLaw.Usc.T25.«s5323», "e/1", some 2⟩, ⟨UsLaw.Pres.Eo.«11899», "1", some 0⟩], quote := "designated and empowered to exercise" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_14400, c_14401, c_14402, c_14403, c_14404, c_14405, c_14406, c_14407, c_14408, c_14409, c_14410, c_14411, c_14412, c_14413, c_14414, c_14415, c_14416, c_14417, c_14418, c_14419, c_14420, c_14421, c_14422, c_14423, c_14424, c_14425, c_14426, c_14427, c_14428, c_14429, c_14430, c_14431, c_14432, c_14433, c_14434, c_14435, c_14436, c_14437, c_14438, c_14439, c_11340, c_11348, c_11357, c_11366, c_11374, c_11380, c_11390, c_11420, c_11435, c_11438, c_11440, c_11448, c_11456, c_11472, c_11477, c_11478, c_11491, c_11498, c_11514, c_11517, c_11518, c_11521, c_11523, c_11539, c_11541, c_11545, c_11552, c_11561, c_11564, c_11570, c_11579, c_11582, c_11583, c_11589, c_11592, c_11593, c_11609, c_11623, c_11625, c_11633, c_11645, c_11649, c_11651, c_11668, c_11672, c_11689, c_11690, c_11701, c_11702, c_11703, c_11717, c_11727, c_11732, c_11738, c_11742, c_11747, c_11751, c_11755, c_11758, c_11762, c_11770, c_11772, c_11775, c_11785, c_11790, c_11795, c_11804, c_11817, c_11830, c_11845, c_11846, c_11850, c_11851, c_11858, c_11874, c_11878, c_11879, c_11893, c_11895, c_11899]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_11110, c_11137, c_11140, c_11141, c_11145, c_11155, c_11160, c_11161, c_11190, c_11200, c_11203, c_11205, c_11216, c_11219, c_11223, c_11228, c_11269, c_11281, c_11287, c_11295, c_11297, c_11298, c_11302, c_11311, c_11336, c_14391].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_14392, c_14393, c_14394, c_14395, c_14396, c_14397, c_14398, c_14399, c_14400, c_14401, c_14402].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_14403, c_14404, c_14405, c_14406, c_14407, c_14408, c_14409, c_14410, c_14411, c_14412, c_14413, c_14414].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_14415, c_14416, c_14417, c_14418, c_14419, c_14420, c_14421, c_14422, c_14423, c_14424, c_14425, c_14426, c_14427, c_14428, c_14429].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_14430, c_14431, c_14432, c_14433, c_14434, c_14435, c_14436, c_14437, c_14438, c_14439, c_11340, c_11348, c_11357, c_11366, c_11374, c_11380, c_11390, c_11420, c_11435, c_11438, c_11440].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_11448, c_11456, c_11472, c_11477, c_11478, c_11491, c_11498, c_11514, c_11517, c_11518, c_11521, c_11523, c_11539, c_11541, c_11545, c_11552, c_11561, c_11564, c_11570, c_11579, c_11582, c_11583, c_11589, c_11592, c_11593, c_11609].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_11623, c_11625, c_11633, c_11645, c_11649, c_11651, c_11668, c_11672, c_11689].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_14400, c_14401, c_14402, c_14403, c_14404, c_14405, c_14406, c_14407, c_14408, c_14409, c_14410, c_14411, c_14412].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_14413, c_14414, c_14415, c_14416, c_14417, c_14418, c_14419, c_14420, c_14421, c_14422, c_14423, c_14424].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_14425, c_14426, c_14427, c_14428, c_14429, c_14430, c_14431, c_14432, c_14433, c_14434, c_14435, c_14436, c_14437, c_14438].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_14439, c_11340, c_11348, c_11357, c_11366, c_11374, c_11380, c_11390, c_11420, c_11435, c_11438, c_11440, c_11448, c_11456, c_11472, c_11477, c_11478, c_11491, c_11498, c_11514, c_11517, c_11518, c_11521, c_11523, c_11539, c_11541, c_11545, c_11552, c_11561, c_11564, c_11570, c_11579, c_11582, c_11583].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_11589, c_11592, c_11593, c_11609, c_11623, c_11625, c_11633, c_11645, c_11649, c_11651, c_11668, c_11672, c_11689, c_11690, c_11701, c_11702, c_11703, c_11717, c_11727, c_11732, c_11738, c_11742, c_11747, c_11751, c_11755, c_11758, c_11762, c_11770, c_11772, c_11775, c_11785, c_11790, c_11795].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_11804, c_11817, c_11830, c_11845, c_11846, c_11850, c_11851, c_11858, c_11874, c_11878, c_11879, c_11893, c_11895, c_11899].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Pres.Eo.N10

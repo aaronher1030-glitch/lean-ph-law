@@ -1097,15 +1097,15 @@ noncomputable def c_s40_332 : Coverage :=
 noncomputable def c_s40_351 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s40.351»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s40.351», "", none⟩, rules := [{ kind := .effect, who := "cigarette papers up to 6 1/2 inches", what := "tax rate is $0.0315 per 50 papers", when := "April 1, 2009 and after", amt := "$0.0315 / 50 papers", refs := [⟨UsLaw.Usc.T26.«s5701», "c", some 6⟩], quote := "April 1, 2009 and after Cigarette papers up to 61⁄2″ long $ 0.0122 $ 0.0315" },
-        { kind := .effect, who := "cigarette papers over 6 1/2 inches", what := "count each 2 3/4 inches as one paper", refs := [⟨UsLaw.Usc.T26.«s5701», "c", some 6⟩], quote := "Cigarette papers over 61⁄2″ long Use rates above" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s40.351», "", none⟩, rules := [{ kind := .effect, who := "cigarette papers up to 6 1/2 inches", what := "tax rate is $0.0315 per 50 papers", when := "April 1, 2009 and after", amt := "$0.0315 / 50 papers", refs := [⟨UsLaw.Usc.T26.«s5701», "c", some 6⟩], quote := "April 1, 2009 and after Cigarette papers up to 6 1⁄2″ long $ 0.0122 $ 0.0315" },
+        { kind := .effect, who := "cigarette papers over 6 1/2 inches", what := "count each 2 3/4 inches as one paper", refs := [⟨UsLaw.Usc.T26.«s5701», "c", some 6⟩], quote := "Cigarette papers over 6 1⁄2″ long Use rates above" }] }],
     worded := [none] }
 
 noncomputable def c_s40_352 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s40.352»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s40.352», "", none⟩, rules := [{ kind := .effect, who := "cigarette tubes up to 6 1/2 inches", what := "tax rate is $0.0630 per 50 tubes", when := "April 1, 2009 and after", amt := "$0.0630 / 50 tubes", refs := [⟨UsLaw.Usc.T26.«s5701», "d", some 7⟩], quote := "April 1, 2009 and after Cigarette tubes up to 61⁄2” long $ 0.0244 $ 0.0630" },
-        { kind := .effect, who := "cigarette tubes over 6 1/2 inches", what := "count each 2 3/4 inches as one tube", refs := [⟨UsLaw.Usc.T26.«s5701», "d", some 7⟩], quote := "Cigarette tubes over 61⁄2” long Use rates above" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s40.352», "", none⟩, rules := [{ kind := .effect, who := "cigarette tubes up to 6 1/2 inches", what := "tax rate is $0.0630 per 50 tubes", when := "April 1, 2009 and after", amt := "$0.0630 / 50 tubes", refs := [⟨UsLaw.Usc.T26.«s5701», "d", some 7⟩], quote := "April 1, 2009 and after Cigarette tubes up to 6 1⁄2” long $ 0.0244 $ 0.0630" },
+        { kind := .effect, who := "cigarette tubes over 6 1/2 inches", what := "count each 2 3/4 inches as one tube", refs := [⟨UsLaw.Usc.T26.«s5701», "d", some 7⟩], quote := "Cigarette tubes over 6 1⁄2” long Use rates above" }] }],
     worded := [none] }
 
 noncomputable def c_s40_353 : Coverage :=

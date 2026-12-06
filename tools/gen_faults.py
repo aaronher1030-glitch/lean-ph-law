@@ -9,7 +9,7 @@ the strongest evidence available (see UsLaw/Kernel/Fault.lean); the evidence is 
 evaluate it, and a fault whose evidence would not check is written to data only, marked unproved. 300 faults a file,
 each file with a `decide +kernel` theorem that every fault in it checks.
 """
-import json, re, sys, hashlib, unicodedata
+import json, re, sys, hashlib, subprocess, unicodedata
 from collections import defaultdict, Counter
 from pathlib import Path
 
@@ -408,6 +408,42 @@ def lost_numerator(sid, q):
     return bool(with_figure) and not as_quoted
 
 
+# A whole number before a fraction printed with a superscript numerator ("1<sup>3</sup>⁄<sub>4</sub>") is set apart from
+# it ("1 3⁄4"); a reading made before the parsers did so quotes the two run together ("13⁄4"). The words of such a fault
+# are given as the section now reads them.
+RUN_TOGETHER = re.compile(r"[0-9]{2,}(?=\s?\u2044)")
+FRACTIONS = None
+
+
+def apart(sid, q0):
+    global FRACTIONS
+    q = re.sub(r"\s+", " ", q0 or "").strip()
+    if not RUN_TOGETHER.search(q):
+        return q0
+    if FRACTIONS is None:
+        FRACTIONS = {}
+        for corpus in ("usc", "cfr"):
+            f = B / f"sections/{corpus}.jsonl"
+            lines = (open(f, encoding="utf-8") if f.exists() else
+                     subprocess.run(["zstd", "-dc", str(f) + ".zst"], stdout=subprocess.PIPE, check=True).stdout.decode("utf-8").splitlines())
+            for ln in lines:
+                if "\u2044" in ln:
+                    r = json.loads(ln)
+                    FRACTIONS[canon(r["sid"])] = re.sub(r"\s+", " ", r["text"])
+    w = FRACTIONS.get(canon(sid), "")
+    if not w or q in w:
+        return q0
+    pat, last = "", 0
+    for m in RUN_TOGETHER.finditer(q):
+        pat += re.escape(q[last:m.start()]) + " ?".join(m.group(0))
+        last = m.end()
+    m = re.search(pat + re.escape(q[last:]), w)
+    if not m:
+        return q0
+    stats["reading fault words: whole number and fraction set apart"] += 1
+    return m.group(0)
+
+
 TYPEKIND = {"wrong-reference": "wrongReference", "contradiction": "contradiction", "circular": "circular", "undefined-term": "undefinedTerm",
             "impossible-condition": "impossibleCondition", "expired": "expired", "numeric-inconsistency": "numericInconsistency",
             "drafting-error": "typo", "stale-name": "staleName"}
@@ -435,7 +471,8 @@ for corpus in ("const", "usc", "cfr", "stat", "pres", "guid", "scotus"):
             continue
         fid = hashlib.sha1(r["fid"].encode()).hexdigest()[:12]
         imports_of[fid] = {index[s][1]}
-        add(fid, kind, (s, p), "", r.get("q", ""), r.get("why", ""), f".reading {lit(r.get('q', ''))} {lit(r.get('why', ''))}", True, False,
+        q = apart(r["sid"], r.get("q", "")) if corpus in ("usc", "cfr") else r.get("q", "")
+        add(fid, kind, (s, p), "", q, r.get("why", ""), f".reading {lit(q)} {lit(r.get('why', ''))}", True, False,
             "reading, confirmed by a second reviewer", r.get("sev", ""))
 
 # 4. conflicting definitions (defs.py, triage_defs.py)

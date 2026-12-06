@@ -15,10 +15,20 @@ spent. Memoranda, determinations and other notices are judged from their words i
 (build/ext/pres_status.jsonl: spent when what the instrument does is done, with no continuing effect, else in force);
 those judged spent are kept in the structure, marked omitted, as the Code marks provisions of spent effect.
 
+An amendment lives in the order it amends, and a revocation reaches an order as amended. So an executive order whose
+title says it amends named orders and nothing else ("Amendment to Executive Order 13539") is spent once every order it
+names is out of force (marked omitted, as above); and an amending clause's citation of the order it amends ("Section
+3(d) of Executive Order 13539 ... is further amended") is not checked once that order has left force after the clause
+was made, as a revoking clause's citation of the order it revokes is not (a list of orders under a lead-in that
+revokes them, "The following Executive orders ... are revoked:", is such a clause, in whichever subdivisions it is set
+out). A continuance ("each advisory committee
+listed below is continued until September 30, 2015") ends on its date: an order it names that left force after the
+continuance was made is not checked either.
+
 Writes build/ext/pres_select.jsonl (every document with its decision and reason), <fr dir>/pres_ids.txt (the documents
 whose text is fetched), and in build mode build/ext/pres.units.jsonl, build/sections/pres.jsonl, build/ext/pres_stats.json.
 """
-import json, re, sys, subprocess, collections, html
+import json, re, sys, subprocess, collections, html, datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -241,6 +251,42 @@ def revoked_in_words(w, k, key):
     return out
 
 
+AMENDS = re.compile(r"\b(?:is|are)\s+(?:hereby\s+)?(?:further\s+)?(?:amended|deleted|inserted|struck|stricken|redesignated|revised|added)\b", re.I)
+AMENDED_BY = re.compile(r"\bamended\s+by\s+(?:Executive Orders?\s+(?:Nos?\.\s*)?\d{4,5}\s*,?\s*(?:and\s+)?)*$", re.I)
+AMEND_TITLE = re.compile(r"^\s*(?:further\s+)?amend(?:ment|ments|ing)\b", re.I)
+NAMED = re.compile(r"\bExecutive Orders?\s+(?:Nos?\.\s*)?(\d{4,5}(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)\d{4,5})*)", re.I)
+REVOKING_LEAD = re.compile(r"\b(?:is|are)\s+(?:hereby\s+)?(?:revoked|superseded|rescinded)\s*:\s*$", re.I)
+CONTINUED = re.compile(r"\b(?:is|are)\s+(?:hereby\s+)?continued\s+until\s+((?:January|February|March|April|May|June|July|August|"
+                       r"September|October|November|December)\s+\d{1,2},?\s+\d{4})")
+
+
+def amended_in(sent):
+    """The executive orders a sentence amends: named before its verb ("Section 5(a) of Executive Order 13539, as
+    amended, is further amended"), outside the words it inserts, and not as the order that made an earlier amendment
+    ("as amended by Executive Order 13040")."""
+    w = re.sub(r"``.*?''|“.*?”", " ", sent)
+    m = AMENDS.search(w)
+    if not m:
+        return set()
+    subj = w[:m.start()]
+    return {n for x in NAMED.finditer(subj) if not AMENDED_BY.search(subj[:x.start()]) for n in re.findall(r"\d{4,5}", x.group(1))}
+
+
+def amended_by_title(title):
+    """The orders an executive order's title says it amends, when that is all the title says it does."""
+    t = re.sub(r"^Ex\. Ord\. No\. \d+\.\s*", "", title or "")
+    if not AMEND_TITLE.match(t):
+        return []
+    return [n for m in NAMED.finditer(t) for n in re.findall(r"\d{4,5}", m.group(1))]
+
+
+def iso(date):
+    try:
+        return datetime.datetime.strptime(date.replace(",", ""), "%B %d %Y").strftime("%Y-%m-%d")
+    except ValueError:
+        return None
+
+
 def build():
     sel = [json.loads(l) for l in open(B / "ext/pres_select.jsonl", encoding="utf-8")]
     texts = {}
@@ -254,6 +300,7 @@ def build():
         if c["kind"] == "eo" and c.get("num"):
             code.setdefault(re.sub(r"\D", "", c["num"].split("-")[0]), c)
     units, revoked_by_text = {}, {}
+    inert = set()   # (instrument, path, order, why): a citation that lapses with the order it names (see the docstring)
     for s in sel:
         k, num = s["kind"], s["num"]
         key = num if k in ("eo", "proc") and num else s["doc"]
@@ -294,15 +341,26 @@ def build():
             stats[f"{k} no words"] += 1
             continue
         refs = []
+        ended = [path for path, w in items for m in CONTINUED.finditer(w) if (iso(m.group(1)) or "9999") < TODAY]
+        leads = [path for path, w in items if REVOKING_LEAD.search(w)]
         for path, w in items:
+            lapsed = any(path == e or path.startswith(e + "/") or e == "" for e in ended)
+            listed = any(path.startswith(e + "/") or (e == "" and path) for e in leads)
             for sent in re.split(r"(?<=[.;])\s+", w):
-                skip = re.search(r"revok|supersed|rescind|replac", sent, re.I)
+                own = re.search(r"revok|supersed|rescind|replac", sent, re.I)
+                skip = own or listed
+                amended = amended_in(sent)
                 for tgt, words in cites(sent):
                     if tgt == sid:
                         continue
                     if skip and tgt.startswith("/us/pres/"):
-                        stats["citation of an order in a revoking clause (not checked)"] += 1
+                        stats["citation of an order in a revoking clause (not checked)" if own else
+                              "citation of an order in a list of orders revoked (not checked)"] += 1
                         continue
+                    if tgt.startswith("/us/pres/eo/") and tgt.rsplit("/", 1)[1] in amended:
+                        inert.add((sid, path, tgt, "the order an amending clause amends"))
+                    elif lapsed and tgt.startswith("/us/pres/"):
+                        inert.add((sid, path, tgt, "an order named in a continuance whose date has passed"))
                     refs.append([path, tgt, words])
             for kk, n in revoked_in_words(w, k, key):
                 revoked_by_text.setdefault((kk, n), f"revoked by the words of {k.upper()} {key}")
@@ -318,6 +376,40 @@ def build():
             u["status"] = "repealed"
             u["meta"]["why"] = why
             stats[f"{kk} revoked by the words of a later order"] += 1
+    # an executive order that only amends named orders is spent once every one of them is out of force
+    again = True
+    while again:
+        again = False
+        for sid, u in units.items():
+            if u["status"] != "in-force" or u["meta"]["kind"] != "eo":
+                continue
+            nums = amended_by_title(u["heading"])
+            amended = [units.get(f"/us/pres/eo/{n}") for n in nums]
+            if nums and all(a is not None and a["status"] != "in-force" for a in amended):
+                u["status"] = "omitted"
+                u["meta"]["why"] = "spent: it amends only " + ", ".join(f"EO {n}" for n in nums) + ", no longer in force"
+                stats["eo in force"] -= 1
+                stats["eo spent (amends only orders no longer in force)"] += 1
+                again = True
+
+    def left_force(t):
+        """When an order left force: the date of the instrument that revoked or superseded it, where the record says."""
+        why = t["meta"].get("why", "")
+        m = re.search(r"notes of EO (\d+)|(?:revoked|superseded) by (?:the words of )?(?:EO|Ex\. Ord\. No\.)\s*(\d+)", why)
+        by = units.get(f"/us/pres/eo/{m.group(1) or m.group(2)}") if m else None
+        return by["meta"].get("date") if by else None
+
+    # a citation of the order an amending clause amends, or of an order named in a continuance whose date has passed,
+    # is not checked once that order has left force after the instrument was made
+    for (sid, path, tgt, why) in sorted(inert):
+        u, t = units[sid], units.get(tgt)
+        if u["status"] != "in-force" or not t or t["status"] == "in-force":
+            continue
+        gone = left_force(t)
+        if gone and u["meta"].get("date") and gone > u["meta"]["date"]:
+            n = len(u["refs"])
+            u["refs"] = [r for r in u["refs"] if not (r[0] == path and r[1] == tgt)]
+            stats[f"citation of {why}, out of force since (not checked)"] += n - len(u["refs"])
     # memoranda, determinations and notices judged spent in reading
     if (B / "ext/pres_status.jsonl").exists():
         for ln in open(B / "ext/pres_status.jsonl", encoding="utf-8"):

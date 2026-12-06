@@ -112,6 +112,9 @@ def own_text(el):
             if e.tail:
                 parts.append(e.tail)
             return
+        if (inside and name == "sup" and (e.text or "").strip().isdigit() and (e.tail or "").lstrip().startswith("\u2044")
+                and "".join(parts)[-1:].isdigit()):
+            parts.append(" ")   # the numerator of a mixed number ("1<sup>7</sup>⁄<sub>10</sub>"): "1 7⁄10", not "17⁄10"
         if inside and e.text:
             parts.append(e.text)
         for c in e:
