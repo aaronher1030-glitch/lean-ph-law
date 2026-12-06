@@ -112,6 +112,7 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 - [Blog post](https://lexifina.com/blog/logical-errors-in-us-law): the logic faults found while writing US federal law in Lean, and what it would take to fix them
 - [Visualisations](visualisations/): charts of the faults found
+- [Mechanical tests](tests/mechanical-test-results.html): checks of the build itself (proof mutations, re-derived structure, quote fidelity, broken references) and of the law (missing authority, cycles, uncited sections, duties, deadlines passed, defunct bodies); run on 5 Dec 2026
 
 ## Video
 
