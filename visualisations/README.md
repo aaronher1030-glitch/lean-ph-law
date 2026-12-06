@@ -8,7 +8,7 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in US federal
 
 ### Faults by body of law and family (old taxonomy)
 
-Of the 64,650 faults, the CFR holds 41,627, the US Code 17,299 and the Constitution 2. Reference faults lead (32,181), then text (22,251), currency (7,681) and structure (2,120); 417 are logic faults, 302 of them in the CFR and 91 in the US Code.
+The CFR holds the most faults (41,627), then the US Code (17,299); the Constitution holds 2. Reference is the largest family in the CFR, statutes outside the Code, agency guidance and presidential instruments; text in the US Code, Supreme Court holdings and the Constitution. 417 are logic faults, 302 of them in the CFR.
 
 ![Faults by body of law and family (old taxonomy)](01-corpus.png)
 

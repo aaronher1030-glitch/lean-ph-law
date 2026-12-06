@@ -75,7 +75,7 @@ dl.defs{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-siz
 <p class="banner">Old taxonomy: the repository's own families, kinds and bases, unchanged. Section 4 gives the results under the new taxonomy.</p>
 <p>Each fault sits on one provision: a section or one of its subdivisions. Rates divide by the provisions in force (sections plus subdivisions) in the build's structure. The first chart counts every fault in results/ (64,650) by family; the others leave out the 46 doubtful faults listed in section 6, so they count 64,604.</p>
 
-<div class="card chart" id="c-corpus"><div class="card-head"><div><h3>Faults by body of law and family (old taxonomy)</h3><p class="take">Of the 64,650 faults, the CFR holds 41,627, the US Code 17,299 and the Constitution 2. Reference faults lead (32,181), then text (22,251), currency (7,681) and structure (2,120); 417 are logic faults, 302 of them in the CFR and 91 in the US Code.</p></div><div class="tools"><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:#3b6fb6"></span>Reference</li><li><span class="sw" style="background:#5aa9a0"></span>Structure</li><li><span class="sw" style="background:#9aa3b2"></span>Text</li><li><span class="sw" style="background:#c9b37e"></span>Currency</li><li><span class="sw" style="background:#e0457b"></span>Logic</li></ul><div class="plot"></div><p class="note">Every fault in results/, the 46 doubtful ones included. The Constitution (147 provisions) was read in full, like the other bodies, and a second reading confirmed 2 faults, both in its words: “of the press; of the right” in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads “or the right”), and “the principal officers of the executive department” in the second paragraph of the Twenty-fifth Amendment, § 4, which the official text marks “So in original. Probably should be ‘departments’.” Supreme Court holdings are the syllabi of decisions from October Term 2007 on.</p></div>
+<div class="card chart" id="c-corpus"><div class="card-head"><div><h3>Faults by body of law and family (old taxonomy)</h3><p class="take">The CFR holds the most faults (41,627), then the US Code (17,299); the Constitution holds 2. Reference is the largest family in the CFR, statutes outside the Code, agency guidance and presidential instruments; text in the US Code, Supreme Court holdings and the Constitution. 417 are logic faults, 302 of them in the CFR.</p></div><div class="tools"><button class="tbtn" type="button" aria-pressed="false">Table</button></div></div><ul class="legend"><li><span class="sw" style="background:#3b6fb6"></span>Reference</li><li><span class="sw" style="background:#5aa9a0"></span>Structure</li><li><span class="sw" style="background:#9aa3b2"></span>Text</li><li><span class="sw" style="background:#c9b37e"></span>Currency</li><li><span class="sw" style="background:#e0457b"></span>Logic</li></ul><div class="plot"></div><p class="note">Every fault in results/, the 46 doubtful ones included. The Constitution (147 provisions) was read in full, like the other bodies, and a second reading confirmed 2 faults, both in its words: “of the press; of the right” in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads “or the right”), and “the principal officers of the executive department” in the second paragraph of the Twenty-fifth Amendment, § 4, which the official text marks “So in original. Probably should be ‘departments’.” Supreme Court holdings are the syllabi of decisions from October Term 2007 on.</p></div>
 
 <p class="note">From here on, bars split by how each fault is known. Proved: a theorem Lean's kernel checks from the official structure. Check: a structure check, an OLRC "So in original" note or an official table, not proved. Reading: a reading confirmed by a second reading (reference, text and currency families). Logic: the logic family, all from reading.</p>
 <div class="filters" role="radiogroup" aria-label="Measure for the charts in this section">
@@ -757,69 +757,39 @@ window.NEW={"head": {"old": 64650, "merged": 1876, "dropped": 68, "new": 62706, 
   const S = (i) => css('--s' + i);
   const GRAY = () => css('--sgray');
 
-  // 1. bodies of law: every fault by family, counts only (the totals of results/). Logic, the lead family, sits at the
-  // end of each bar, and its count beside the bar's total. Family colours shared with the Brazil chart.
-  const FAM_ORDER = ['reference', 'structure', 'text', 'currency', 'logic'];
+  // 1. bodies of law: every fault by family, counts only (the totals of results/). Logic, the lead family, is stacked
+  // last in its own colour and its count stands beside every bar ("41,627 · logic 302"). As country.js draws the Brazil
+  // chart of the same kind: colours and order shared, labels measured and the bars redrawn narrower if they do not fit.
+  const FAM_STACK = ['reference', 'structure', 'text', 'currency', 'logic'];
   const FAM_COL = { reference: '#3b6fb6', structure: '#5aa9a0', text: '#9aa3b2', currency: '#c9b37e', logic: '#e0457b' };
   const FAM_NAME = { reference: 'Reference', structure: 'Structure', text: 'Text', currency: 'Currency', logic: 'Logic' };
-  const famTotal = (r) => FAM_ORDER.reduce((s, k) => s + r.fam[k], 0);
-  const famRows = () => D.corpora.slice().sort((a, b) => famTotal(b) - famTotal(a));
-  function famBars(box, rows) {
-    const V = window.VZ;
+  const famTot = (r) => FAM_STACK.reduce((s, k) => s + r.fam[k], 0);
+  card('c-corpus', (box) => {
+    const rows = D.corpora.slice().sort((a, b) => famTot(b) - famTot(a));
     box.replaceChildren();
-    const W = Math.max(280, box.clientWidth);
-    const narrow = W < 560;
-    const labelW = Math.min(220, Math.round(W * (narrow ? 0.36 : 0.3)));
-    const cv = document.createElement('canvas').getContext('2d');
-    const tw = (t) => { cv.font = '600 12px system-ui, -apple-system, "Segoe UI", sans-serif'; return cv.measureText(t).width; };
-    const lab = (r) => [fmt(famTotal(r)), ' · ', 'logic ' + fmt(r.fam.logic)];
-    const right = Math.max(...rows.map((r) => tw(lab(r).join('')))) + 14;
-    const plotW = W - labelW - right - 10;
-    const rowH = 24, barH = 14, top = 6, axisH = 24;
-    const plotH = rows.length * rowH, H = top + plotH + axisH;
-    const svg = el('svg', { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: 'img', 'aria-label': 'Faults by body of law and family' }, box);
-    const max = Math.max(1, ...rows.map(famTotal));
-    const raw = max / (narrow ? 3 : 5), mag = Math.pow(10, Math.floor(Math.log10(raw)));
-    const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= raw);
-    const x0 = labelW + 8;
-    for (let t = 0; t <= max + 1e-9; t += step) {
-      const x = x0 + (t / max) * plotW;
-      el('line', { x1: x, x2: x, y1: top - 2, y2: top + plotH, class: t === 0 ? 'axis' : 'grid' }, svg);
-      const tx = el('text', { x, y: H - 7, 'text-anchor': 'middle', class: 'tick' }, svg);
-      tx.textContent = V.compact(t);
-    }
-    rows.forEach((r, i) => {
-      const y = top + i * rowH, total = famTotal(r);
-      const g = el('g', { tabindex: 0, class: 'row' }, svg);
-      const tt = `${r.name}: ${fmt(total)} faults`;
-      const lines = FAM_ORDER.map((k) => [k, FAM_COL[k], FAM_NAME[k], fmt(r.fam[k])]);
-      g.setAttribute('aria-label', tt + '. ' + lines.map((l) => `${l[2]}: ${l[3]}`).join('; '));
-      el('rect', { x: 0, y, width: W, height: rowH, class: 'hit' }, g);
-      const lt = el('text', { x: 0, y: y + rowH / 2 + 4, class: 'rlab' }, g);
-      const ts = el('tspan', { class: 'rmain' }, lt);
-      ts.textContent = V.fit(r.name, labelW, '600 12px system-ui, -apple-system, "Segoe UI", sans-serif');
-      let x = x0;
-      const segs = FAM_ORDER.filter((k) => r.fam[k] > 0);
-      segs.forEach((k, j) => {
-        const w = (r.fam[k] / max) * plotW, last = j === segs.length - 1;
-        const p = el('path', { d: segPath(x, y + (rowH - barH) / 2, Math.max(0.6, last ? w : w - 2), barH, last), fill: FAM_COL[k], class: 'seg' }, g);
-        p.addEventListener('pointermove', (e) => V.showTip(e, tt, lines, k));
-        x += w;
+    const inner = window.VZ.h('div', null, null, box);
+    let spare = 0;
+    for (let pass = 0; pass < 2; pass += 1) {
+      inner.style.width = Math.max(280, box.clientWidth - spare) + 'px';
+      hbar(inner, {
+        rows, keys: FAM_STACK, colors: FAM_COL, names: FAM_NAME, labelW: 260, val: (r, k) => r.fam[k],
+        label: (r) => [r.name, ''],
+        title: (r) => `${r.name}: ${fmt(famTot(r))} faults, ${fmt(r.fam.logic)} of them logic`,
+        endLabel: (r, t) => `${fmt(t)} · `, aria: 'Faults by body of law and family',
       });
-      const et = el('text', { x: x0 + (total / max) * plotW + 6, y: y + rowH / 2 + 4, class: 'endlab' }, g);
-      const [a, sep, b] = lab(r);
-      el('tspan', {}, et).textContent = a;
-      el('tspan', { fill: css('--ink2') }, et).textContent = sep;
-      el('tspan', { fill: FAM_COL.logic, 'font-weight': 600 }, et).textContent = b;
-      g.addEventListener('pointermove', (e) => { if (!e.target.classList.contains('seg')) V.showTip(e, tt, lines, null); });
-      g.addEventListener('pointerleave', V.hideTip);
-      g.addEventListener('focus', (e) => V.showTip(e, tt, lines, null));
-      g.addEventListener('blur', V.hideTip);
-    });
-  }
-  card('c-corpus', (box) => famBars(box, famRows()),
-    (box) => tableView(box, ['Body of law', 'Faults', ...FAM_ORDER.map((k) => FAM_NAME[k])],
-      famRows().map((r) => [r.name, fmt(famTotal(r)), ...FAM_ORDER.map((k) => fmt(r.fam[k]))])));
+      const svg = inner.querySelector('svg');
+      svg.style.overflow = 'visible';
+      const labs = [...svg.querySelectorAll('text.endlab')];
+      labs.forEach((t, i) => {
+        const ts = window.VZ.el('tspan', { style: `fill:${FAM_COL.logic};font-weight:600` }, t);
+        ts.textContent = `logic ${fmt(rows[i].fam.logic)}`;
+      });
+      const over = Math.max(...labs.map((t) => t.getBBox().x + t.getBBox().width)) + 4 - box.clientWidth;
+      if (over <= 0) break;
+      spare += over;
+    }
+  }, (box) => tableView(box, ['Body of law', 'Faults', ...FAM_STACK.map((k) => FAM_NAME[k])],
+    D.corpora.slice().sort((a, b) => famTot(b) - famTot(a)).map((r) => [r.name, fmt(famTot(r)), ...FAM_STACK.map((k) => fmt(r.fam[k]))])));
 
   // 2-3. titles
   function titleCard(id, key, code) {
