@@ -1,0 +1,79 @@
+import UsLaw.Kernel.Fault
+import UsLaw.Stat.C100.S0
+import UsLaw.Stat.C100.S4
+import UsLaw.Stat.C101.S0
+import UsLaw.Stat.C102.S2
+import UsLaw.Stat.C103.S0
+import UsLaw.Stat.C106.S0
+import UsLaw.Stat.C113.S0
+import UsLaw.Stat.C114.S0
+import UsLaw.Stat.C116.S5
+import UsLaw.Stat.C117.S5
+import UsLaw.Stat.C118.S0
+import UsLaw.Stat.C118.S1
+import UsLaw.Stat.C119.S0
+import UsLaw.Stat.C119.S9
+import UsLaw.Stat.C99.S0
+import UsLaw.Usc.T50.S2
+import UsLaw.Usc.T50.S4
+import UsLaw.Usc.T52.Index
+import UsLaw.Usc.T6.Index
+import UsLaw.Usc.T6.S0
+import UsLaw.Usc.T6.S1
+import UsLaw.Usc.T7.Index
+import UsLaw.Usc.T7.S1
+import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T8.S0
+
+namespace UsLaw.Faults.Stat.DanglingRef.F3
+open UsLaw
+
+/-- /us/pl/116/260/dW/s310/a/3: Redesignated as 50 U.S.C. 3024(m)(1). -/
+noncomputable def f_d5406de05280 : Fault := { id := "d5406de05280", kind := .danglingRef, site := ⟨UsLaw.Stat.C116.«260_dW_s310», "a/3", some 3⟩, words := "50 U.S.C. 3024(n)(1)", evidence := .missing UsLaw.Usc.T50.«s3024» "n/1", note := "Redesignated as 50 U.S.C. 3024(m)(1)." }
+/-- /us/pl/118/31/dA/s812/f/4/C/i: Typo transposes digits to 50 U.S.C. 4318 instead of 4813(c)(1)(A). -/
+noncomputable def f_ff7e0efcf9ba : Fault := { id := "ff7e0efcf9ba", kind := .danglingRef, site := ⟨UsLaw.Stat.C118.«31_dA_s812», "f/4/C/i", some 36⟩, words := "50 U.S.C. 4318(c)(1)(A)", evidence := .missing UsLaw.Usc.T50.«s4318» "c/1/A", note := "Typo transposes digits to 50 U.S.C. 4318 instead of 4813(c)(1)(A)." }
+/-- /us/pl/100/581/s218/b: Enacted text cites 52 U.S.C. 1037 instead of 52 Stat. 1037 (25 U.S.C. 162a). -/
+noncomputable def f_ec6c76c6786c : Fault := { id := "ec6c76c6786c", kind := .danglingRef, site := ⟨UsLaw.Stat.C100.«581_s218», "b", some 6⟩, words := "52 U.S.C. 1037", evidence := .notAmong "1037" "/us/usc/t52, leading number 1037" UsLaw.Usc.T52.Idx.index 0 1, note := "Enacted text cites 52 U.S.C. 1037 instead of 52 Stat. 1037 (25 U.S.C. 162a)." }
+/-- /us/pl/118/103/s2/b/2/B/i: 6 U.S.C. 348(b)(7)(a) uses lowercase 'a' instead of uppercase '(A)'. -/
+noncomputable def f_f0e7d8f9b070 : Fault := { id := "f0e7d8f9b070", kind := .danglingRef, site := ⟨UsLaw.Stat.C118.«103_s2», "b/2/B/i", some 11⟩, words := "6 U.S.C. 348(b)(7)(a)", evidence := .missing UsLaw.Usc.T6.«s348» "b/7/a", note := "6 U.S.C. 348(b)(7)(a) uses lowercase 'a' instead of uppercase '(A)'." }
+/-- /us/pl/119/60/dA/s873/e: Cites nonexistent 6 U.S.C. 3601 note instead of 10 U.S.C. 3601 note. -/
+noncomputable def f_837d77c67b0a : Fault := { id := "837d77c67b0a", kind := .danglingRef, site := ⟨UsLaw.Stat.C119.«60_dA_s873», "e", some 6⟩, words := "6 U.S.C. 3601 note", evidence := .notAmong "3601" "/us/usc/t6, leading number 3601" UsLaw.Usc.T6.Idx.index 0 1, note := "Cites nonexistent 6 U.S.C. 3601 note instead of 10 U.S.C. 3601 note." }
+/-- /us/pl/117/88/s3/5: 6 U.S.C. 661(h) definition was moved to 6 U.S.C. 650(11). -/
+noncomputable def f_53a651f07738 : Fault := { id := "53a651f07738", kind := .danglingRef, site := ⟨UsLaw.Stat.C117.«88_s3», "5", some 6⟩, words := "6 U.S.C. 661(h)", evidence := .missing UsLaw.Usc.T6.«s661» "h", note := "6 U.S.C. 661(h) definition was moved to 6 U.S.C. 650(11)." }
+/-- /us/pl/102/393/s631/b/1/C/iii: Cites 7 U.S.C. 114a instead of 21 U.S.C. 114a. -/
+noncomputable def f_8a1a2e17773f : Fault := { id := "8a1a2e17773f", kind := .danglingRef, site := ⟨UsLaw.Stat.C102.«393_s631», "b/1/C/iii", some 22⟩, words := "7 U.S.C. 114a", evidence := .notAmong "114a" "/us/usc/t7, leading number 114" UsLaw.Usc.T7.Idx.index 0 1, note := "Cites 7 U.S.C. 114a instead of 21 U.S.C. 114a." }
+/-- /us/pl/100/418/s4309: Live sense-of-Congress note citing 7 U.S.C. 1431(d), which was repealed. -/
+noncomputable def f_8866ec087fba : Fault := { id := "8866ec087fba", kind := .danglingRef, site := ⟨UsLaw.Stat.C100.«418_s4309», "", none⟩, words := "7 U.S.C. 1431(d)", evidence := .missing UsLaw.Usc.T7.«s1431» "d", note := "Live sense-of-Congress note citing 7 U.S.C. 1431(d), which was repealed." }
+/-- /us/pl/99/661/dD/s4404: Live statutory directive cites 7 U.S.C. 1431e(a)(2), which no longer exists. -/
+noncomputable def f_5bf84944fa88 : Fault := { id := "5bf84944fa88", kind := .danglingRef, site := ⟨UsLaw.Stat.C99.«661_dD_s4404», "", none⟩, words := "7 U.S.C. 1431e(a)(2)", evidence := .missing UsLaw.Usc.T7.«s1431e» "a/2", note := "Live statutory directive cites 7 U.S.C. 1431e(a)(2), which no longer exists." }
+/-- /us/pl/101/220/s12/c: Live statutory note cites 7 U.S.C. 1983(c), which was reorganized into numbered paragraphs. -/
+noncomputable def f_3e69866ea17e : Fault := { id := "3e69866ea17e", kind := .danglingRef, site := ⟨UsLaw.Stat.C101.«220_s12», "c", some 5⟩, words := "7 U.S.C. 1983(c)", evidence := .missing UsLaw.Usc.T7.«s1983» "c", note := "Live statutory note cites 7 U.S.C. 1983(c), which was reorganized into numbered paragraphs." }
+/-- /us/pl/106/2/s1: Statutory note cites 7 U.S.C. 1994(b)(1)(D), which no longer exists. -/
+noncomputable def f_de6f7070e170 : Fault := { id := "de6f7070e170", kind := .danglingRef, site := ⟨UsLaw.Stat.C106.«2_s1», "", none⟩, words := "7 U.S.C. 1994(b)(1)(D)", evidence := .missing UsLaw.Usc.T7.«s1994» "b/1/D", note := "Statutory note cites 7 U.S.C. 1994(b)(1)(D), which no longer exists." }
+/-- /us/pl/101/624/s1861/c/1: Editorial bracket cites (iii) instead of (ii) for section 353(c)(6)(A)(ii). -/
+noncomputable def f_41b1aa91f3f8 : Fault := { id := "41b1aa91f3f8", kind := .danglingRef, site := ⟨UsLaw.Stat.C101.«624_s1861», "c/1", some 3⟩, words := "7 U.S.C. 2001(c)(6)(A)(iii)", evidence := .missing UsLaw.Usc.T7.«s2001» "c/6/A/iii", note := "Editorial bracket cites (iii) instead of (ii) for section 353(c)(6)(A)(ii)." }
+/-- /us/pl/113/79/s4003/b/1/A: 7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5). -/
+noncomputable def f_c8483ea396fa : Fault := { id := "c8483ea396fa", kind := .danglingRef, site := ⟨UsLaw.Stat.C113.«79_s4003», "b/1/A", some 2⟩, words := "7 U.S.C. 2012(p)(5)", evidence := .missing UsLaw.Usc.T7.«s2012» "p/5", note := "7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5)." }
+/-- /us/pl/113/79/s4003/b/1/B/iv: 7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5). -/
+noncomputable def f_4c99013b05af : Fault := { id := "4c99013b05af", kind := .danglingRef, site := ⟨UsLaw.Stat.C113.«79_s4003», "b/1/B/iv", some 7⟩, words := "7 U.S.C. 2012(p)(5)", evidence := .missing UsLaw.Usc.T7.«s2012» "p/5", note := "7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5)." }
+/-- /us/pl/113/79/s4003/b/2: 7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5). -/
+noncomputable def f_5cabbee166d7 : Fault := { id := "5cabbee166d7", kind := .danglingRef, site := ⟨UsLaw.Stat.C113.«79_s4003», "b/2", some 10⟩, words := "7 U.S.C. 2012(p)(5)", evidence := .missing UsLaw.Usc.T7.«s2012» "p/5", note := "7 U.S.C. 2012(p)(5) was renumbered to 7 U.S.C. 2012(o)(5)." }
+/-- /us/pl/103/201/s2: Typo: cites 7 U.S.C. 90 et seq. instead of 7 U.S.C. 901 et seq. -/
+noncomputable def f_7e0a7c82a086 : Fault := { id := "7e0a7c82a086", kind := .danglingRef, site := ⟨UsLaw.Stat.C103.«201_s2», "", none⟩, words := "7 U.S.C. 90", evidence := .notAmong "90" "/us/usc/t7, leading number 90" UsLaw.Usc.T7.Idx.index 11 1, note := "Typo: cites 7 U.S.C. 90 et seq. instead of 7 U.S.C. 901 et seq." }
+/-- /us/pl/114/44/s2/c/4: Omits subsection (a); should be 8 U.S.C. 1101(a)(20). -/
+noncomputable def f_9dd11c6b2c83 : Fault := { id := "9dd11c6b2c83", kind := .danglingRef, site := ⟨UsLaw.Stat.C114.«44_s2», "c/4", some 11⟩, words := "8 U.S.C. 1101(20)", evidence := .missing UsLaw.Usc.T8.«s1101» "20", note := "Omits subsection (a); should be 8 U.S.C. 1101(a)(20)." }
+/-- /us/pl/114/44/s2/c/5: Omits subsection (a); should be 8 U.S.C. 1101(a)(22). -/
+noncomputable def f_b1cfecb87ee5 : Fault := { id := "b1cfecb87ee5", kind := .danglingRef, site := ⟨UsLaw.Stat.C114.«44_s2», "c/5", some 12⟩, words := "8 U.S.C. 1101(22)", evidence := .missing UsLaw.Usc.T8.«s1101» "22", note := "Omits subsection (a); should be 8 U.S.C. 1101(a)(22)." }
+/-- /us/pl/114/44/s2/c/1: Omits subsection (a); should be 8 U.S.C. 1101(a)(3). -/
+noncomputable def f_88c77111d98a : Fault := { id := "88c77111d98a", kind := .danglingRef, site := ⟨UsLaw.Stat.C114.«44_s2», "c/1", some 8⟩, words := "8 U.S.C. 1101(3)", evidence := .missing UsLaw.Usc.T8.«s1101» "3", note := "Omits subsection (a); should be 8 U.S.C. 1101(a)(3)." }
+/-- /us/pl/119/75/dB/s109/b: 8 U.S.C. 1101(a)(15)(H)(ii) uses lowercase '(b)', not uppercase '(B)'. -/
+noncomputable def f_19aaff5ee6a0 : Fault := { id := "19aaff5ee6a0", kind := .danglingRef, site := ⟨UsLaw.Stat.C119.«75_dB_s109», "b", some 10⟩, words := "8 U.S.C. 1101(a)(15)(H)(ii)(B)", evidence := .missing UsLaw.Usc.T8.«s1101» "a/15/H/ii/B", note := "8 U.S.C. 1101(a)(15)(H)(ii) uses lowercase '(b)', not uppercase '(B)'." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0]
+/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
+theorem proved : [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all (fun f => f.evidence.proves) = true := by decide +kernel
+
+end UsLaw.Faults.Stat.DanglingRef.F3
