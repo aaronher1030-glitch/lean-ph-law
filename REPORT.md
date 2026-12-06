@@ -38,29 +38,28 @@ Law in force that the two codes do not hold: statutes outside the Code (the Code
 | | Statutes outside the Code | Presidential instruments | Supreme Court holdings | Agency guidance |
 |---|---:|---:|---:|---:|
 | Units | 35,024 | 4,434 | 1,156 | 1,380 |
-| of which in force | 34,514 | 3,582 | 1,155 | 1,352 |
+| of which in force | 34,514 | 2,747 | 1,155 | 1,352 |
 | Subdivisions | 165,559 | 39,950 | 5,408 | 125,888 |
-| References read | 36,185 | 8,098 | 4,632 | 21,074 |
-| proved (to a provision in force) | 24,633 | 4,336 | 2,889 | 12,824 |
+| References read | 36,185 | 7,465 | 4,632 | 21,074 |
+| proved (to a provision in force) | 24,633 | 4,182 | 2,889 | 12,824 |
 | proved at the cited section | 738 | 4 | 67 | 582 |
-| outside the build (counted, not checked) | 8,698 | 1,772 | 5 | 4,215 |
-| Faults | 0 | 0 | 0 | 0 |
-
-References that resolve to no provision in force (Statutes outside the Code 2,360; Presidential instruments 795; Agency guidance 2,878) await the second reading that the codes' candidates had, and are not counted as faults yet.
+| outside the build (counted, not checked) | 8,698 | 1,362 | 5 | 4,215 |
+| Rules | 120,296 | 30,949 | 2,262 | 32,472 |
+| Faults | 2,902 | 497 | 20 | 2,466 |
 
 The Supreme Court's holdings give the 21 `heldUnconstitutional` faults below, which sit on the Code provisions they concern.
 
-Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: det with an annex after the signature (left out) 20; eo revoked (structure only) 813; eo revoked by the words of a later order 25; eo with an annex after the signature (left out) 24; memo with an annex after the signature (left out) 7; proc revoked by the words of a later order 15; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
+Left out or marked not in force: Statutes outside the Code: reference in an editorial bracket (left out) 15,092. Presidential instruments: det spent (judged in reading) 506; det with an annex after the signature (left out) 20; eo revoked (structure only) 813; eo revoked by the words of a later order 25; eo with an annex after the signature (left out) 24; memo spent (judged in reading) 306; memo with an annex after the signature (left out) 7; notice spent (judged in reading) 23; proc revoked by the words of a later order 15; proc with an annex after the signature (left out) 16. Supreme Court holdings: no holding in the syllabus (per curiam or summary; left out) 62; overruled by a later decision 1.
 
 ## Faults
 
-58,938 faults, 23,601 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+64,823 faults, 26,387 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
-| reference | danglingRef | cites a provision that does not exist | 11,995 | 11,995 |
-| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 6,639 | 6,639 |
-| reference | wrongReference | a reference that exists but cannot be the one meant | 6,632 | 0 |
+| reference | danglingRef | cites a provision that does not exist | 13,260 | 13,260 |
+| reference | refToInactive | cites a provision that is repealed, omitted or transferred | 8,160 | 8,160 |
+| reference | wrongReference | a reference that exists but cannot be the one meant | 7,242 | 0 |
 | reference | authorityMissing | a regulation's statutory authority cites no existing section | 1,681 | 1,681 |
 | reference | authorityInactive | a regulation's statutory authority cites a repealed or transferred section | 881 | 881 |
 | reference | refToReserved | cites a reserved CFR part or section | 852 | 438 |
@@ -69,28 +68,28 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | structure | unbalancedParens | parentheses that do not balance | 1,854 | 1,464 |
 | structure | duplicateDesignation | two subdivisions under one parent with one designation | 195 | 163 |
 | structure | designationGap | a designation skipped in a sequence | 71 | 71 |
-| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 19,143 | 0 |
+| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 20,664 | 0 |
 | text | compilerFlagged | other words the official compiler marks "So in original" | 1,003 | 0 |
 | text | missingWord | a word missing | 343 | 0 |
 | text | punctuation | wrong or missing punctuation | 249 | 0 |
-| logic | numericInconsistency | figures that disagree | 165 | 0 |
+| logic | numericInconsistency | figures that disagree | 178 | 0 |
 | logic | conflictingDefinition | one term given two meanings in overlapping scopes, with no rule of priority | 90 | 0 |
-| logic | contradiction | two rules that cannot both be followed | 81 | 0 |
-| logic | circular | a definition or condition that depends on itself | 40 | 0 |
-| logic | impossibleCondition | a condition that can never hold | 9 | 0 |
-| logic | undefinedTerm | a term used as defined but never defined | 8 | 0 |
-| currency | expired | a deadline or period long passed, still worded as live | 5,338 | 0 |
-| currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,378 | 0 |
+| logic | contradiction | two rules that cannot both be followed | 84 | 0 |
+| logic | circular | a definition or condition that depends on itself | 41 | 0 |
+| logic | impossibleCondition | a condition that can never hold | 13 | 0 |
+| logic | undefinedTerm | a term used as defined but never defined | 11 | 0 |
+| currency | expired | a deadline or period long passed, still worded as live | 6,221 | 0 |
+| currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,439 | 0 |
 | currency | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **58,938** | **23,601** |
+| **all** | | | **64,823** | **26,387** |
 
-| Family | US Code | CFR |
-|---|---:|---:|
-| reference | 4,495 | 24,455 |
-| structure | 542 | 1,578 |
-| text | 8,478 | 12,260 |
-| logic | 91 | 302 |
-| currency | 3,703 | 3,034 |
+| Family | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
+|---|---:|---:|---:|---:|---:|---:|
+| reference | 4,495 | 24,455 | 1,231 | 352 | 6 | 1,807 |
+| structure | 542 | 1,578 | 0 | 0 | 0 | 0 |
+| text | 8,478 | 12,260 | 851 | 96 | 14 | 560 |
+| logic | 91 | 302 | 14 | 2 | 0 | 8 |
+| currency | 3,703 | 3,034 | 806 | 47 | 0 | 91 |
 
 Sources of faults: the mechanical checks (references, designations, parentheses), judged by a second reader where the structure alone could mislead; the official compiler's own "So in original" notes; a reading of every section, each reported fault confirmed by a second reviewer; and a comparison of every definition with every other of the same term.
 
@@ -101,10 +100,10 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 | Kernel | 4 | 6 |
 | Constitution | 1 | 2 |
 | Structure and references | 2,419 | 10,331 |
-| Beyond the codes | 480 | 507 |
-| Rules | 2,433 | 8,620 |
-| Faults | 637 | 6,218 |
-| **all** | **5,974** | **25,684** |
+| Beyond the codes | 480 | 506 |
+| Rules | 2,907 | 9,829 |
+| Faults | 714 | 6,850 |
+| **all** | **6,525** | **27,524** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 

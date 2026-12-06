@@ -1,18 +1,18 @@
 {
- "faults": 58938,
+ "faults": 64823,
  "by_basis": {
-  "proved": 23601,
-  "mechanical": 7747,
-  "reading": 27590
+  "proved": 26387,
+  "mechanical": 7750,
+  "reading": 30686
  },
  "by_family": {
-  "reference": 28950,
+  "reference": 32346,
   "structure": 2120,
-  "text": 20738,
-  "logic": 393,
-  "currency": 6737
+  "text": 22259,
+  "logic": 417,
+  "currency": 7681
  },
- "in_force": 58915,
+ "in_force": 64800,
  "screened": 28,
  "rows": [
   {
@@ -31,7 +31,7 @@
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "faults": 11995
+   "faults": 13260
   },
   {
    "family": "reference",
@@ -43,7 +43,7 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
-   "faults": 6639
+   "faults": 8160
   },
   {
    "family": "reference",
@@ -67,13 +67,13 @@
    "family": "reference",
    "kind": "wrongReference",
    "basis": "mechanical",
-   "faults": 1590
+   "faults": 1593
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "reading",
-   "faults": 5042
+   "faults": 5649
   },
   {
    "family": "structure",
@@ -133,13 +133,13 @@
    "family": "text",
    "kind": "typo",
    "basis": "reading",
-   "faults": 15439
+   "faults": 16960
   },
   {
    "family": "logic",
    "kind": "circular",
    "basis": "reading",
-   "faults": 40
+   "faults": 41
   },
   {
    "family": "logic",
@@ -151,31 +151,31 @@
    "family": "logic",
    "kind": "contradiction",
    "basis": "reading",
-   "faults": 81
+   "faults": 84
   },
   {
    "family": "logic",
    "kind": "impossibleCondition",
    "basis": "reading",
-   "faults": 9
+   "faults": 13
   },
   {
    "family": "logic",
    "kind": "numericInconsistency",
    "basis": "reading",
-   "faults": 165
+   "faults": 178
   },
   {
    "family": "logic",
    "kind": "undefinedTerm",
    "basis": "reading",
-   "faults": 8
+   "faults": 11
   },
   {
    "family": "currency",
    "kind": "expired",
    "basis": "reading",
-   "faults": 5338
+   "faults": 6221
   },
   {
    "family": "currency",
@@ -187,18 +187,18 @@
    "family": "currency",
    "kind": "staleName",
    "basis": "reading",
-   "faults": 1378
+   "faults": 1439
   }
  ],
  "files": {
-  "faults": 58938,
-  "by-family/reference": 28950,
+  "faults": 64823,
+  "by-family/reference": 32346,
   "by-family/structure": 2120,
-  "by-family/text": 20738,
-  "by-family/logic": 393,
-  "by-family/currency": 6737,
-  "mechanical": 31348,
-  "logical": 393,
-  "proved": 23601
+  "by-family/text": 22259,
+  "by-family/logic": 417,
+  "by-family/currency": 7681,
+  "mechanical": 34137,
+  "logical": 417,
+  "proved": 26387
  }
 }

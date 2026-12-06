@@ -54,7 +54,7 @@ Then:
 | Held unconstitutional, still in the Code | `python3 tools/ext_held.py src/usc/usc.zip build` | `build/ext/held.jsonl` |
 | Agency guidance | `python3 tools/ext_guid.py select ext/fr build`, fetch the texts, then `python3 tools/ext_guid.py build ext/fr build` | `build/ext/guid.units.jsonl` |
 | Structure and references beyond the codes | `python3 tools/gen_ext.py build .` | `UsLaw/Stat`, `UsLaw/Pres`, `UsLaw/Scotus`, `UsLaw/Guid` |
-| Rules | `python3 tools/gen_rules.py build .` | `UsLaw/Rules` |
+| Rules | `python3 tools/gen_rules.py build .` (beyond the codes: once per corpus, `--corpora stat --stats build/ext/rules_stats_stat.json`) | `UsLaw/Rules` |
 | Faults | `python3 tools/gen_faults.py build .` | `UsLaw/Faults`, `data/faults.jsonl` |
 | Report | `python3 tools/report.py build .` | `REPORT.md`, `data/summary.json` |
 | Logic screen | `python3 tools/screen_logic.py build data/faults.jsonl data/logic_screen.jsonl` | `data/logic_screen.jsonl` |
@@ -63,7 +63,8 @@ Then:
 The structure, reference and fault layers follow from the official text by these programs alone, except where a fault's
 evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`, `build/ext/triage.jsonl`), the
 readings of each section (`build/rules/*.jsonl`, the rules and the faults found in reading), their second review
-(`build/verify_*.jsonl`) and the review of overlapping definitions (`build/def_triage.jsonl`). A second reading of the
+(`build/verify_*.jsonl`), the review of overlapping definitions (`build/def_triage.jsonl`) and the judgement of which
+memoranda, determinations and notices of the President are spent (`build/ext/pres_status.jsonl`). A second reading of the
 subdivisions the first left unaccounted for (`build/rules/*_fill.jsonl`) only adds rules to those subdivisions. Those
 judgments are recorded in the Lean files themselves (each rule and each fault quotes its words and states its reason),
 not re-derived by the build. A judgment on a candidate carries over to a later parse when the citing provision, the

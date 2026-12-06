@@ -83,7 +83,8 @@ def cite(p):
         return f"Supreme Court No. {m.group(2)} (October Term {m.group(1)})" + (f", {m.group(3)[1:].replace('/', ' ')}" if m.group(3) else "")
     m = re.match(r"/us/fr/(\d+)/([^/]+)((?:/[^/]+)*)$", p)
     if m:
-        return f"FR Doc. {m.group(2)} ({m.group(1)})" + (f", {m.group(3)[1:]}" if m.group(3) else "")
+        rest = re.sub(r"\bp(\d+)", r"para. \1", re.sub(r"\bh(\d+)", r"heading \1", m.group(3)[1:].replace("/", ", "))) if m.group(3) else ""
+        return f"FR Doc. {m.group(2)} ({m.group(1)})" + (f", {rest}" if rest else "")
     return p
 
 
@@ -105,7 +106,7 @@ def link(p):
     m = re.match(r"/us/pl/(\d+)/(\d+)", p or "")
     if m:
         return f"https://www.govinfo.gov/link/plaw/{m.group(1)}/public/{m.group(2)}?link-type=html"
-    m = re.match(r"/us/fr/\d+/([^/]+)", p or "")
+    m = re.match(r"/us/fr/\d+/([^/]+)", p or "") or re.match(r"/us/pres/(?:memo|det|notice)/(\d\d-\d+)", p or "")
     if m:
         return f"https://www.federalregister.gov/d/{m.group(1)}"
     return ""

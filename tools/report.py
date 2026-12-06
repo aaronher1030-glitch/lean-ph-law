@@ -35,7 +35,7 @@ rules = load("rules_stats.json", {})
 EXT = [("stat", "Statutes outside the Code"), ("pres", "Presidential instruments"), ("scotus", "Supreme Court holdings"),
        ("guid", "Agency guidance")]
 ext_refs = load("ext/refs_stats.json", {})
-ext_rules = load("ext/rules_stats.json", {})
+ext_rules = {c: load(f"ext/rules_stats_{c}.json", {}) for c, _ in EXT}
 ext_src = {c: load(f"ext/{c}_stats.json", {}) for c, _ in EXT}
 theorems = Counter()
 files = Counter()
@@ -110,13 +110,13 @@ if ext_refs:
     w("| proved at the cited section | " + " | ".join(fmt(ext_refs[c].get("references proved section", 0)) for c in cs) + " |")
     w("| outside the build (counted, not checked) | " + " | ".join(
         fmt(sum(v for k, v in ext_refs[c].items() if k.startswith("references outside"))) for c in cs) + " |")
-    if ext_rules:
+    if any(ext_rules.values()):
         w("| Rules | " + " | ".join(fmt(ext_rules.get(c, {}).get("norms kept", 0)) for c in cs) + " |")
     w("| Faults | " + " | ".join(fmt(sum(v for (k, fa), v in corp.items() if k == c)) for c in cs) + " |")
     w("")
     cand = {c: sum(v for k, v in ext_refs[c].items() if k.startswith("candidate ")) for c in cs}
     held_n = kind.get(("currency", "heldUnconstitutional"), 0)
-    if any(cand.values()):
+    if any(cand.values()) and not (B / "ext/triage.jsonl").exists():
         w("References that resolve to no provision in force (" + "; ".join(f"{dict(EXT)[c]} {fmt(cand[c])}" for c in cs if cand[c])
           + ") await the second reading that the codes' candidates had, and are not counted as faults yet.\n")
     if held_n:
