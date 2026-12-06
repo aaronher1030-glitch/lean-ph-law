@@ -1,35 +1,30 @@
 # lean-us-law
 
-The federal law of the United States in force today, the Constitution, the United States Code, the Code of Federal
-Regulations and the law in force beside them (statutes outside the Code, presidential instruments, the Supreme Court's
-holdings, agency guidance), written in Lean 4, so that a proof checker can check what the text says about itself and
-find where it fails.
+The federal law of the United States in force today, written in Lean 4, so that a proof checker can check what the text
+says about itself and find where it fails.
 
-Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
+Every fault found: [results/](results/index.html). The findings, with examples: [blog post](https://lexifina.com/blog/logical-errors-in-us-law).
 
 ![Faults by body of law](visualisations/01-corpus.png)
 
 ## Sources
 
-![Provisions in force, by source](visualisations/readme-sources.png)
-
-| Corpus | Edition | Publisher |
-|---|---|---|
-| Constitution of the United States, as amended | House Document 110-50 | Government Publishing Office |
-| United States Code, all titles and appendices | release point 119-149 (current through Public Law 119-149, 23 Nov 2026) | Office of the Law Revision Counsel |
-| Code of Federal Regulations, titles 1-50 | eCFR, current to 3 Dec 2026 | Office of the Federal Register |
-| Statutes outside the Code | the Code's statutory notes that carry law (same release point); public laws of the 119th Congress | Office of the Law Revision Counsel; Government Publishing Office |
-| Presidential instruments | executive orders, proclamations, notices and reorganization plans, Federal Register 1994 on, and those the Code's notes carry | Office of the Federal Register; Office of the Law Revision Counsel |
-| Supreme Court holdings | United States Reports, volume 552 on, and slip opinions, October Term 2007 to now | Supreme Court of the United States |
-| Laws held unconstitutional; decisions overruled | Constitution Annotated, tables | Library of Congress |
-| Agency guidance | interpretive rules and statements of policy, Federal Register 1994 on | Office of the Federal Register |
-
 Only law in force is modelled. Repealed sections appear only so that references to them can be shown to fail, and the
-Eighteenth Amendment and clauses superseded by later amendments are marked not in force.
+Eighteenth Amendment and clauses superseded by later amendments are marked not in force. A provision is a section or one of its subdivisions.
+
+| Corpus | Provisions in force | Edition | Publisher |
+|---|---:|---|---|
+| Constitution of the United States, as amended | 147 | House Document 110-50 | Government Publishing Office |
+| United States Code, all titles and appendices | 757,209 | release point 119-149 (current through Public Law 119-149, 23 Nov 2026) | Office of the Law Revision Counsel |
+| Code of Federal Regulations, titles 1-50 | 2,097,039 | eCFR, current to 3 Dec 2026 | Office of the Federal Register |
+| Statutes outside the Code | 199,978 | the Code's statutory notes that carry law (same release point); public laws of the 119th Congress | Office of the Law Revision Counsel; Government Publishing Office |
+| Presidential instruments | 39,556 | executive orders, proclamations, notices and reorganization plans, Federal Register 1994 on, and those the Code's notes carry | Office of the Federal Register; Office of the Law Revision Counsel |
+| Supreme Court holdings | 6,557 | United States Reports, volume 552 on, and slip opinions, October Term 2007 to now | Supreme Court of the United States |
+| Laws held unconstitutional; decisions overruled | – | Constitution Annotated, tables | Library of Congress |
+| Agency guidance | 127,240 | interpretive rules and statements of policy, Federal Register 1994 on | Office of the Federal Register |
+| **All** | **3,227,726** | | |
 
 ## Layers
-
-![The build in four layers](visualisations/readme-layers.png)
 
 1. **Structure** (`UsLaw/Usc`, `UsLaw/Cfr`, `UsLaw/Stat`, `UsLaw/Pres`, `UsLaw/Scotus`, `UsLaw/Guid`, generated): every
    section, note, instrument, decision and guidance document as a Lean value, with every subdivision and its status.
@@ -75,7 +70,7 @@ Every fault, with how it is known: [results/index.html](results/index.html) (tot
 | [proved.csv](results/proved.csv) / .jsonl | proved in Lean | 26,186 |
 | [summary.json](results/summary.json) / .csv | counts by family, kind and basis | 29 |
 
-Each fault is known in one of three ways. **Proved** (26,186): a theorem checked by Lean's kernel from the official structure, such as a cited section being absent from its title's index. **Mechanical** (7,750): found by a check of the structure, the official compiler's own "So in original" note or an official table, and not proved. **Reading** (30,678): found in a reading of the words and kept only when a second reviewer confirmed it; a reading-only fault is never marked proved. Logic faults carry a `screen_note` where the official text makes them doubtful. Columns: [results/SCHEMA.md](results/SCHEMA.md); regenerate with `python3 tools/export_results.py`.
+Each fault is known in one of three ways. **Proved** (26,186): a theorem checked by Lean's kernel from the official structure, such as a cited section being absent from its title's index. **Mechanical** (7,750): found by a check of the structure, the official compiler's own "So in original" note or an official table, and not proved. **Reading** (30,678): found in a reading of the words and kept only when a second reading confirmed it; a reading-only fault is never marked proved. Logic faults carry a `screen_note` where the official text makes them doubtful. Columns: [results/SCHEMA.md](results/SCHEMA.md); regenerate with `python3 tools/export_results.py`.
 <!-- results:end -->
 
 The judgments behind the faults are in [data/verify/](data/verify): the second reading of each fault the first reading
@@ -114,7 +109,7 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 ## Video
 
-https://github.com/user-attachments/assets/6b338320-1ef3-49ce-aec3-30d4b37fc87b
+[![Logical errors in US federal law: play the film](visualisations/film-poster.png)](https://lexifina.com/blog-media/us-law-logic-errors.mp4)
 
 ## Licence
 

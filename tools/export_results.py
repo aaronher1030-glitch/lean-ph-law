@@ -481,7 +481,7 @@ if rd.exists():
                  f"from the official structure, such as a cited section being absent from its title's index. **Mechanical** "
                  f"({bb.get('mechanical', 0):,}): found by a check of the structure, the official compiler's own \"So in original\" "
                  f"note or an official table, and not proved. **Reading** ({bb.get('reading', 0):,}): found in a reading of the words "
-                 f"and kept only when a second reviewer confirmed it; a reading-only fault is never marked proved. Logic faults carry "
+                 f"and kept only when a second reading confirmed it; a reading-only fault is never marked proved. Logic faults carry "
                  f"a `screen_note` where the official text makes them doubtful. Columns: [results/SCHEMA.md](results/SCHEMA.md); "
                  f"regenerate with `python3 tools/export_results.py`.\n{b}")
         rd.write_text(txt[:txt.index(a)] + block + txt[txt.index(b) + len(b):], encoding="utf-8", newline="\n")
