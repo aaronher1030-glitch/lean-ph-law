@@ -668,7 +668,7 @@ noncomputable def c_s2008 : Coverage :=
       { loc := ⟨UsLaw.Usc.T25.«s2008», "d/1/B", some 49⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s2008», "d/1/B/i", some 50⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s2008», "d/1/B/ii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T25.«s2008», "d/2", some 52⟩, rules := [{ kind := .procedure, who := "administrative cost percentage rate", what := "determined to the 1/100 of a decimal point", quote := "determined to the" }] },
+      { loc := ⟨UsLaw.Usc.T25.«s2008», "d/2", some 52⟩, rules := [{ kind := .procedure, who := "administrative cost percentage rate", what := "determined to the 1/100 of a decimal point", quote := "determined to the 1⁄100 of" }] },
       { loc := ⟨UsLaw.Usc.T25.«s2008», "d/3", some 53⟩, rules := [{ kind := .effect, who := "administrative cost percentage rate", what := "shall not apply to other programs operated by tribe", quote := "shall not apply to other programs" }] },
       { loc := ⟨UsLaw.Usc.T25.«s2008», "e", some 54⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s2008», "e/1", some 55⟩, rules := [{ kind := .permission, who := "tribe or contract or grant school", what := "combine section grants into single administrative cost account", quote := "may be combined by the tribe" }] },

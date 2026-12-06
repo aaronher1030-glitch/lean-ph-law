@@ -2231,7 +2231,7 @@ noncomputable def c_s679 : Coverage :=
 noncomputable def c_s68 : Coverage :=
   { sec := UsLaw.Usc.T26.«s68»,
     items := [
-      { loc := ⟨UsLaw.Usc.T26.«s68», "a", some 0⟩, rules := [{ kind := .effect, who := "individual", what := "reduce allowable itemized deductions by 1/37 of lesser amount", refs := [⟨UsLaw.Usc.T26.«s68», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s68», "a/2", some 2⟩], quote := "shall be reduced by" }] },
+      { loc := ⟨UsLaw.Usc.T26.«s68», "a", some 0⟩, rules := [{ kind := .effect, who := "individual", what := "reduce allowable itemized deductions by 1/37 of lesser amount", refs := [⟨UsLaw.Usc.T26.«s68», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s68», "a/2", some 2⟩], quote := "shall be reduced by 2⁄37 of" }] },
       { loc := ⟨UsLaw.Usc.T26.«s68», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s68», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T26.«s68», "b", some 3⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "apply section after other itemized deduction limitations", quote := "applied after the application of any other" }] }],

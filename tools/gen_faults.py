@@ -66,7 +66,17 @@ if (EXT / "lean_index.json").exists():
     for ln in open(EXT / "struct.jsonl", encoding="utf-8"):
         sid, st, subs = json.loads(ln)
         struct[sid] = (st, subs)
-CORPUS_DIR = {"usc": "Usc", "cfr": "Cfr", "pl": "Stat", "pres": "Pres", "scotus": "Scotus", "fr": "Guid"}
+# the Constitution (const.py): its units' Lean names, and each unit's status and clauses as UsLaw/Const/Text.lean states them
+if (B / "const_index.json").exists() and (L / "UsLaw/Const/Text.lean").exists():
+    index.update({k: tuple(v) for k, v in json.load(open(B / "const_index.json", encoding="utf-8")).items()})
+
+    def _status(x):
+        return "in-force" if x == "inForce" else x
+    for ln in open(L / "UsLaw/Const/Text.lean", encoding="utf-8"):
+        m = re.search(r'Sec := ⟨"([^"]+)", \.(\w+), \[(.*)\]⟩', ln)
+        if m:
+            struct[m.group(1)] = (_status(m.group(2)), [(p, _status(x)) for p, x in re.findall(r'\("([^"]*)", \.(\w+)\)', m.group(3))])
+CORPUS_DIR = {"const": "Const", "usc": "Usc", "cfr": "Cfr", "pl": "Stat", "pres": "Pres", "scotus": "Scotus", "fr": "Guid"}
 nums = defaultdict(set)
 for sid in struct:
     m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s(\d[^/]*)$", sid)
@@ -375,10 +385,33 @@ for cid, c in cand.items():
     add(cid, kind, (s, p), "", "", note, f".compilerNote {lit(note)}", True, False, "official compiler")
 
 # 3. faults from reading, confirmed by the second reviewer
+# A Code fraction printed with a superscript numerator ("<sup>5</sup>⁄<sub>10</sub>ths") was read, before the parser
+# kept the numerator, as "⁄10ths": a fault the reading found in such a fraction is the parse's, not the Code's, when the
+# words quoted stand in the section only after a figure.
+NUMERATOR_LOST = re.compile(r"(?<![0-9])\u2044")
+USC_WORDS = None
+
+
+def lost_numerator(sid, q):
+    global USC_WORDS
+    q = re.sub(r"\s+", " ", q or "").strip()
+    if not NUMERATOR_LOST.search(q):
+        return False
+    if USC_WORDS is None:
+        USC_WORDS = {}
+        for ln in open(B / "sections/usc.jsonl", encoding="utf-8"):
+            r = json.loads(ln)
+            USC_WORDS[canon(r["sid"])] = re.sub(r"\s+", " ", r["text"])
+    w = USC_WORDS.get(canon(sid), "")
+    with_figure = re.search(NUMERATOR_LOST.sub("[0-9]+\u2044", re.escape(q)), w)
+    as_quoted = re.search(NUMERATOR_LOST.sub("(?<![0-9])\u2044", re.escape(q)), w)
+    return bool(with_figure) and not as_quoted
+
+
 TYPEKIND = {"wrong-reference": "wrongReference", "contradiction": "contradiction", "circular": "circular", "undefined-term": "undefinedTerm",
             "impossible-condition": "impossibleCondition", "expired": "expired", "numeric-inconsistency": "numericInconsistency",
             "drafting-error": "typo", "stale-name": "staleName"}
-for corpus in ("usc", "cfr", "stat", "pres", "guid", "scotus"):
+for corpus in ("const", "usc", "cfr", "stat", "pres", "guid", "scotus"):
     f = B / f"verify_{corpus}.jsonl"
     if not f.exists():
         continue
@@ -396,6 +429,9 @@ for corpus in ("usc", "cfr", "stat", "pres", "guid", "scotus"):
             continue
         if struct[s][0] != "in-force":      # read while in force; revoked since (a presidential instrument re-dated)
             stats[f"reading fault on a {corpus} provision no longer in force (dropped)"] += 1
+            continue
+        if corpus == "usc" and lost_numerator(r["sid"], r.get("q", "")):
+            stats["reading fault on a fraction whose numerator the parse had dropped (dropped)"] += 1
             continue
         fid = hashlib.sha1(r["fid"].encode()).hexdigest()[:12]
         imports_of[fid] = {index[s][1]}

@@ -138,8 +138,9 @@ w("| Family | Kind | What | Faults | Proved |\n|---|---|---|---:|---:|")
 for (fa, k), v in sorted(kind.items(), key=lambda kv: (["reference", "structure", "text", "logic", "currency"].index(kv[0][0]), -kv[1])):
     w(f"| {fa} | {k} | {KDESC.get(k, '')} | {fmt(v)} | {fmt(proved[(fa, k)])} |")
 w(f"| **all** | | | **{fmt(len(faults))}** | **{fmt(sum(proved.values()))}** |\n")
-cols = ["usc", "cfr"] + [c for c, _ in EXT if any(k == c for k, _ in corp)]
-names = {"usc": "US Code", "cfr": "CFR", "stat": "Statutes", "pres": "Presidential", "scotus": "Supreme Court", "guid": "Guidance"}
+cols = (["const"] if any(k == "const" for k, _ in corp) else []) + ["usc", "cfr"] + [c for c, _ in EXT if any(k == c for k, _ in corp)]
+names = {"const": "Constitution", "usc": "US Code", "cfr": "CFR", "stat": "Statutes", "pres": "Presidential", "scotus": "Supreme Court",
+         "guid": "Guidance"}
 w("| Family | " + " | ".join(names[c] for c in cols) + " |\n|---|" + "---:|" * len(cols))
 for fa in ["reference", "structure", "text", "logic", "currency"]:
     w(f"| {fa} | " + " | ".join(fmt(corp[(c, fa)]) for c in cols) + " |")
@@ -171,6 +172,24 @@ CHANGES = [
     "are faults, by the judgment already given for the same cited instrument; 42 references to the instruments no longer in force await "
     "a judgment and are not counted. The 62 instruments now in force have not been read into rules: their 1,311 subdivisions with "
     "words are listed as not yet read.",
+    "**Fractions in the Code read without their numerators** (6 December 2026). The Code prints some fractions with a "
+    "superscript numerator (\"5⁄10ths parts per billion\" in 42 U.S.C. 7671b(f)), and the parser took a superscript figure for a "
+    "footnote mark, so the words read \"⁄10ths parts per billion\". A superscript figure before a fraction slash is now kept: 112 "
+    "numerators came back in 98 subdivisions of 68 sections in 18 titles. The checks of the words were run again on the corrected "
+    "text (one recorded candidate and the words of 4 definitions changed, no fault), and the quotes of 26 rules now carry the "
+    "numerator. 10 `typo` faults said only that a numerator was missing (26 U.S.C. 68(a), 995(b)(1)(F)(ii) and 4161(b)(2)(B)(i), "
+    "42 U.S.C. 7671b(f) and 3024(a)(3)(C), among others) and are withdrawn: faults 64,662 to 64,652, `typo` 20,664 to 20,654, "
+    "proved unchanged.",
+    "**The Constitution read for faults** (6 December 2026). Its reported faults had never gone to the second reading, and the "
+    "fault layer left it out. It was read again in full; of the 3 faults reported, the second reading confirmed 2, both `typo`: "
+    "\"of the press; of the right\" in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads \"or the "
+    "right\"), and \"the principal officers of the executive department\" in the Twenty-fifth Amendment, § 4, which the official text "
+    "marks \"So in original\". Faults 64,652 to 64,654.",
+    "**A note of the GPO edition read as words of Article I, Section 1** (6 December 2026). The GPO text prints its footnotes "
+    "between two rule lines, each note after a star line. The last paragraph of footnote 1 (\"The President informed Congress, on "
+    "the 28th of January, 1790 ...\", on the ratifications of North Carolina, Rhode Island and Vermont) has no star line after it, "
+    "and was read as words of Article I, Section 1. A footnote block now runs to its closing rule line, and Article I, Section 1 "
+    "holds its own words only. No rule, fault or structure changed.",
 ]
 if CHANGES:
     w("## Changes\n")

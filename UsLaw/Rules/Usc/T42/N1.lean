@@ -841,7 +841,7 @@ noncomputable def c_s10411 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T42.«s10411», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "award grants for funding of State Domestic Violence Coalitions", quote := "The Secretary shall award grants for" }] },
       { loc := ⟨UsLaw.Usc.T42.«s10411», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T42.«s10411», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Secretary", what := "allot 1/56 of appropriated amount to each State and territory", amt := "1/56 of appropriated amount", scope := "50 States, DC, Puerto Rico, covered territories", quote := "an amount equal to" }] },
+      { loc := ⟨UsLaw.Usc.T42.«s10411», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Secretary", what := "allot 1/56 of appropriated amount to each State and territory", amt := "1/56 of appropriated amount", scope := "50 States, DC, Puerto Rico, covered territories", quote := "an amount equal to 1⁄56 of" }] },
       { loc := ⟨UsLaw.Usc.T42.«s10411», "b/2", some 3⟩, rules := [{ kind := .definition, who := "covered territories", what := "Guam, American Samoa, US Virgin Islands, and CNMI", quote := "the term “covered territories” means Guam" }] },
       { loc := ⟨UsLaw.Usc.T42.«s10411», "c", some 4⟩, rules := [{ kind := .procedure, who := "State Domestic Violence Coalition", what := "submit application to Secretary demonstrating required work", quote := "shall submit an application to the" }] },
       { loc := ⟨UsLaw.Usc.T42.«s10411», "c/1", some 5⟩, rules := [{ kind := .duty, who := "State Domestic Violence Coalition", what := "demonstrate meeting all applicable chapter requirements", quote := "meets all of the applicable requirements" }] },

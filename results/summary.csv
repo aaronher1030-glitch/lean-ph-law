@@ -18,7 +18,7 @@ text,compilerFlagged,mechanical,1003
 text,missingWord,mechanical,343
 text,punctuation,mechanical,249
 text,typo,mechanical,3704
-text,typo,reading,16960
+text,typo,reading,16952
 logic,circular,reading,41
 logic,conflictingDefinition,reading,90
 logic,contradiction,reading,84

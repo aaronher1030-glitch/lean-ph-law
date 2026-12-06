@@ -4,7 +4,8 @@
 
 Units: the Preamble; each section of an Article (or the Article, when it has no sections); each section of an
 Amendment (or the Amendment). Clauses are the numbered paragraphs of the GPO text ("cl1", "cl2", ...). The GPO's
-footnotes (page-foot notes between a rule line and the main text) are dropped; inline footnote markers are removed.
+footnotes (page-foot notes between two rule lines, each note after a star line) are dropped, the last note of a block
+with them (footnote 1 ends on a paragraph with no number of its own); inline footnote markers are removed.
 Status: a unit or clause the Constitution itself repealed or that a later amendment superseded is not in force
 (SUPERSEDED below, each with the provision that did it).
 
@@ -49,6 +50,9 @@ def text_of(src):
                             k += 1
                         if k < len(lines) and star.match(lines[k]):
                             continue
+                        if k < len(lines) and re.match(r"^-{20,}\s*$", lines[k]):
+                            i = k + 1      # the block's last note, up to its closing rule line
+                            break
                         i = j + 1
                         break
                 else:

@@ -53,7 +53,7 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 
 ## Faults
 
-64,662 faults, 26,226 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+64,654 faults, 26,226 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
@@ -68,7 +68,7 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | structure | unbalancedParens | parentheses that do not balance | 1,854 | 1,464 |
 | structure | duplicateDesignation | two subdivisions under one parent with one designation | 195 | 163 |
 | structure | designationGap | a designation skipped in a sequence | 71 | 71 |
-| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 20,664 | 0 |
+| text | typo | wrong word or spelling (incl. official "probably should be" notes) | 20,656 | 0 |
 | text | compilerFlagged | other words the official compiler marks "So in original" | 1,003 | 0 |
 | text | missingWord | a word missing | 343 | 0 |
 | text | punctuation | wrong or missing punctuation | 249 | 0 |
@@ -81,15 +81,15 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | currency | expired | a deadline or period long passed, still worded as live | 6,221 | 0 |
 | currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,439 | 0 |
 | currency | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **64,662** | **26,226** |
+| **all** | | | **64,654** | **26,226** |
 
-| Family | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
-|---|---:|---:|---:|---:|---:|---:|
-| reference | 4,495 | 24,455 | 1,231 | 208 | 6 | 1,790 |
-| structure | 542 | 1,578 | 0 | 0 | 0 | 0 |
-| text | 8,478 | 12,260 | 851 | 96 | 14 | 560 |
-| logic | 91 | 302 | 14 | 2 | 0 | 8 |
-| currency | 3,703 | 3,034 | 806 | 47 | 0 | 91 |
+| Family | Constitution | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| reference | 0 | 4,495 | 24,455 | 1,231 | 208 | 6 | 1,790 |
+| structure | 0 | 542 | 1,578 | 0 | 0 | 0 | 0 |
+| text | 2 | 8,468 | 12,260 | 851 | 96 | 14 | 560 |
+| logic | 0 | 91 | 302 | 14 | 2 | 0 | 8 |
+| currency | 0 | 3,703 | 3,034 | 806 | 47 | 0 | 91 |
 
 Sources of faults: the mechanical checks (references, designations, parentheses), judged by a second reader where the structure alone could mislead; the official compiler's own "So in original" notes; a reading of every section, each reported fault confirmed by a second reviewer; and a comparison of every definition with every other of the same term.
 
@@ -102,12 +102,15 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 | Structure and references | 2,419 | 10,331 |
 | Beyond the codes | 480 | 511 |
 | Rules | 2,908 | 9,832 |
-| Faults | 712 | 6,832 |
-| **all** | **6,524** | **27,514** |
+| Faults | 713 | 6,832 |
+| **all** | **6,525** | **27,514** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 
 ## Changes
 
 - **Executive orders read as revoked by the orders that revoked them** (6 December 2026). The Federal Register's notes on an executive order list related orders under labels ("Revokes:", "Amended by:", "Revoked by:", "See:"). Where several labels stood on one line, every order on the line was filed under the first label, so the orders after "Revoked by:" or "See:" were read as revoked: the notes of Executive Order 12958 ("Revokes: EO 12356 ...; Revoked by: EO 13526") made Executive Order 13526 read as revoked. Each order is now filed under its own label, an order is revoked only by a later one, and the words of an instrument revoke only the orders they name as revoked in whole (not one named in passing, as in "which amended Executive Order 12866", nor sections of one), whether or not that instrument is itself still in force. The status of every presidential instrument was derived again and each change checked against the Federal Register's disposition notes and the instruments' words: 62 instruments not in force before are in force (57 executive orders, among them 12866 and 13526, and 5 proclamations; executive orders in force 1,541 to 1,593), and 6 are no longer (5 executive orders the notes record as revoked or superseded, and Proclamation 10014, revoked by Proclamation 10149). Faults 64,823 to 64,662, proved 26,387 to 26,226: 190 proved `refToInactive` faults cited instruments in force and are now proved references; 29 references from the instruments now in force to revoked ones are faults, by the judgment already given for the same cited instrument; 42 references to the instruments no longer in force await a judgment and are not counted. The 62 instruments now in force have not been read into rules: their 1,311 subdivisions with words are listed as not yet read.
+- **Fractions in the Code read without their numerators** (6 December 2026). The Code prints some fractions with a superscript numerator ("5⁄10ths parts per billion" in 42 U.S.C. 7671b(f)), and the parser took a superscript figure for a footnote mark, so the words read "⁄10ths parts per billion". A superscript figure before a fraction slash is now kept: 112 numerators came back in 98 subdivisions of 68 sections in 18 titles. The checks of the words were run again on the corrected text (one recorded candidate and the words of 4 definitions changed, no fault), and the quotes of 26 rules now carry the numerator. 10 `typo` faults said only that a numerator was missing (26 U.S.C. 68(a), 995(b)(1)(F)(ii) and 4161(b)(2)(B)(i), 42 U.S.C. 7671b(f) and 3024(a)(3)(C), among others) and are withdrawn: faults 64,662 to 64,652, `typo` 20,664 to 20,654, proved unchanged.
+- **The Constitution read for faults** (6 December 2026). Its reported faults had never gone to the second reading, and the fault layer left it out. It was read again in full; of the 3 faults reported, the second reading confirmed 2, both `typo`: "of the press; of the right" in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads "or the right"), and "the principal officers of the executive department" in the Twenty-fifth Amendment, § 4, which the official text marks "So in original". Faults 64,652 to 64,654.
+- **A note of the GPO edition read as words of Article I, Section 1** (6 December 2026). The GPO text prints its footnotes between two rule lines, each note after a star line. The last paragraph of footnote 1 ("The President informed Congress, on the 28th of January, 1790 ...", on the ratifications of North Carolina, Rhode Island and Vermont) has no star line after it, and was read as words of Article I, Section 1. A footnote block now runs to its closing rule line, and Article I, Section 1 holds its own words only. No rule, fault or structure changed.
 

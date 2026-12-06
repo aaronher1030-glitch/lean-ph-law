@@ -114,14 +114,16 @@ def ref_loc(ref, sid):
 # The Code's words behind the reader's text: the reader saw each link as "[ref]" and no footnote marks, so a quote is
 # given back in the official words: each "[ref]" replaced by the words of the link, and a quote that runs across an
 # OLRC footnote mark (which the official text prints inside the words: "section 4605¹ of title") cut there, keeping
-# its longest piece. Only Code provisions carry either.
+# its longest piece. Only Code provisions carry either. Readings made before the parse kept the numerator of a fraction
+# printed with a superscript ("<sup>5</sup>⁄<sub>10</sub>ths") quote it without the figure ("⁄10ths"): such a quote is
+# found with any figure before the fraction slash, and given back with it.
 MARKED = {}       # provision id -> (reader's text, [(position, link words)], [footnote positions])
 BY_SEC = defaultdict(list)
 if "usc" in CORPORA:
     for f in sorted((B / "usc").glob("t*.json")):
         for pr in json.load(open(f, encoding="utf-8"))["provisions"]:
             t = pr.get("text") or ""
-            if "⟦REF⟧" not in t and "†" not in t:
+            if "⟦REF⟧" not in t and "†" not in t and "\u2044" not in t:
                 continue
             out, links, cuts, k = "", [], [], 0
             words = [w for _, w in pr.get("refwords", [])]
@@ -141,6 +143,9 @@ if "usc" in CORPORA:
                 BY_SEC[m.group(1)].append(pid)
 
 
+NUMERATOR_LOST = re.compile(r"(?<![0-9])\u2044")
+
+
 def official_quote(sid, p, q):
     """The quote in the Code's own words (see MARKED), or None when it is not found where the reader read it."""
     pid = f"{sid}/{p}" if p else sid
@@ -149,9 +154,14 @@ def official_quote(sid, p, q):
             continue
         text, links, cuts = MARKED[cand]
         a = text.find(q)
+        b = a + len(q)
+        if NUMERATOR_LOST.search(q):   # "⁄56 shall" stands inside "1⁄56 shall" too
+            m = re.search(NUMERATOR_LOST.sub("[0-9]+\u2044", re.escape(q)), text)
+            if m:
+                a, b = m.span()
+                stats["quote: numerator of a fraction given back"] += 1
         if a < 0:
             continue
-        b = a + len(q)
         inner = [c for c in cuts if a < c < b]
         if inner:   # the longest piece between footnote marks
             bounds = [a] + inner + [b]

@@ -87,8 +87,10 @@ def own_text(el):
         name = local(e.tag)
         if name in SKIP and not (name == "note" and (e.get("type") or "") == "footnote"):
             return
-        if name == "ref" and (e.get("class") or "") == "footnoteRef" or (name == "sup" and (e.text or "").strip().isdigit()):
-            # a footnote mark ("<ref class="footnoteRef">1</ref>", or a bare "<sup>1</sup>" for a note set out below)
+        if name == "ref" and (e.get("class") or "") == "footnoteRef" or (name == "sup" and (e.text or "").strip().isdigit()
+                                                                       and not (e.tail or "").lstrip().startswith(("⁄", "/"))):
+            # a footnote mark ("<ref class="footnoteRef">1</ref>", or a bare "<sup>1</sup>" for a note set out below); a
+            # superscript figure before a fraction slash is a numerator ("<sup>5</sup>⁄<sub>10</sub>ths"), kept as words
             parts.append(FNMARK)
             if e.tail:
                 parts.append(e.tail)

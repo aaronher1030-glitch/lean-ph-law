@@ -1939,7 +1939,7 @@ noncomputable def c_s3045 : Coverage :=
       { loc := ⟨UsLaw.Usc.T33.«s3045», "b/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T33.«s3045», "c", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T33.«s3045», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T33.«s3045», "c/1/A", some 8⟩, rules := [{ kind := .effect, who := "service computation", what := "full month beyond full years credited as 1/12 of year", amt := "1/12 year", refs := [⟨UsLaw.Usc.T33.«s3045», "a", some 0⟩], quote := "credited as" }] },
+      { loc := ⟨UsLaw.Usc.T33.«s3045», "c/1/A", some 8⟩, rules := [{ kind := .effect, who := "service computation", what := "full month beyond full years credited as 1/12 of year", amt := "1/12 year", refs := [⟨UsLaw.Usc.T33.«s3045», "a", some 0⟩], quote := "credited as 1⁄12 of a" }] },
       { loc := ⟨UsLaw.Usc.T33.«s3045», "c/1/B", some 9⟩, rules := [{ kind := .effect, who := "service computation", what := "remaining fractional part of month disregarded", refs := [⟨UsLaw.Usc.T33.«s3045», "a", some 0⟩], quote := "any remaining fractional part of a" }] },
       { loc := ⟨UsLaw.Usc.T33.«s3045», "c/2", some 10⟩, rules := [{ kind := .effect, who := "retired pay", what := "rounded to next lower multiple of $1", quote := "rounded to the next lower multiple" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }

@@ -277,7 +277,7 @@ noncomputable def c_s2504 : Coverage :=
       { loc := ⟨UsLaw.Usc.T14.«s2504», "b/1", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "b/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/A", some 14⟩, rules := [{ kind := .effect, who := "full month of service", what := "counted as one-twelfth of a year", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "⁄12 of a year" }] },
+      { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/A", some 14⟩, rules := [{ kind := .effect, who := "full month of service", what := "counted as one-twelfth of a year", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "counted as 1⁄12 of a year" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/1/B", some 15⟩, rules := [{ kind := .effect, who := "fractional part of month", what := "disregarded in computing credited service years", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩], quote := "fractional part of a month shall" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "c/2", some 16⟩, rules := [{ kind := .effect, who := "retired pay", what := "rounded to next lower multiple of $1", exc := ["multiple of $1"], quote := "rounded to the next lower multiple" }] },
       { loc := ⟨UsLaw.Usc.T14.«s2504», "d", some 17⟩, rules := [{ kind := .right, who := "full TSP member", what := "continuation pay pursuant to law", refs := [⟨UsLaw.Usc.T14.«s2504», "a", some 0⟩, ⟨UsLaw.Usc.T14.«s2504», "b", some 9⟩, ⟨UsLaw.Usc.T14.«s2504», "c", some 12⟩], quote := "is entitled to continuation pay pursuant" }] }],

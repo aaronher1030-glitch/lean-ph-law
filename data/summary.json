@@ -298,7 +298,7 @@
   }
  },
  "faults": {
-  "total": 64662,
+  "total": 64654,
   "proved": 26226,
   "by_kind": {
    "currency/expired": 6221,
@@ -324,12 +324,12 @@
    "text/compilerFlagged": 1003,
    "text/missingWord": 343,
    "text/punctuation": 249,
-   "text/typo": 20664
+   "text/typo": 20656
   }
  },
  "lean": {
   "files": {
-   "Faults": 712,
+   "Faults": 713,
    "Structure and references": 2419,
    "Beyond the codes": 480,
    "Rules": 2908,
