@@ -485,6 +485,16 @@ if rd.exists():
                  f"a `screen_note` where the official text makes them doubtful. Columns: [results/SCHEMA.md](results/SCHEMA.md); "
                  f"regenerate with `python3 tools/export_results.py`.\n{b}")
         rd.write_text(txt[:txt.index(a)] + block + txt[txt.index(b) + len(b):], encoding="utf-8", newline="\n")
+# results/README.md is written by hand and kept; only its files table, between the markers, is filled here
+rr = R / "README.md"
+if rr.exists():
+    txt = rr.read_text(encoding="utf-8")
+    a, b = "<!-- files:start -->", "<!-- files:end -->"
+    if a in txt and b in txt:
+        ftab = "\n".join(f"| [{x.split(' / ')[0]}]({x.split(' / ')[0]}){(' / ' + ' / '.join(x.split(' / ')[1:])) if ' / ' in x else ''} | {y} | {n:,} |"
+                         for x, y, n in files)
+        rr.write_text(txt[:txt.index(a)] + f"{a}\n| File | Holds | Rows |\n|---|---|---|\n{ftab}\n{b}" + txt[txt.index(b) + len(b):],
+                      encoding="utf-8", newline="\n")
 big = [p for p in R.rglob("*") if p.is_file() and p.stat().st_size > 50 * 2**20]
 for p in big:
     print("over 50 MB:", p, p.stat().st_size, file=sys.stderr)
