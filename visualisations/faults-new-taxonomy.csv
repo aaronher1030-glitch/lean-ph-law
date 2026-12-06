@@ -64822,3 +64822,5 @@ ffaa9775ac17,currency,staleName,reading,8 U.S.C. 1551,/us/usc/t8/s1551,fault,,,T
 259cbbc14b88,currency,staleName,reading,8 U.S.C. 1552,/us/usc/t8/s1552,fault,,,Temporal,Temporal: renamed or abolished body,two readings,two readings,editorial,within a provision,,,False
 f2c418c7d57a,currency,staleName,reading,8 U.S.C. 1701(4)(D),/us/usc/t8/s1701/4/D,fault,,,Temporal,Temporal: renamed or abolished body,two readings,two readings,editorial,within a provision,,,False
 dbdb4d73b422,currency,staleName,reading,8 U.S.C. 1701(4)(K),/us/usc/t8/s1701/4/K,fault,,,Temporal,Temporal: renamed or abolished body,two readings,two readings,editorial,within a provision,,,False
+3801da45a97a,text,typo,reading,U.S. Const. amend. I,/us/const/amdt1,fault,,,Text,Text: substitution,two readings,two readings,editorial,within a provision,,,False
+bd9cf06c6c61,text,typo,reading,"U.S. Const. amend. XXV, § 4",/us/const/amdt25/s4,fault,,,Text,Text: grammar,two readings,two readings,editorial,within a provision,,,False

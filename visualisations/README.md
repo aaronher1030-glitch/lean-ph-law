@@ -8,7 +8,7 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in US federal
 
 ### By body of law (old taxonomy)
 
-The CFR holds 41,603 faults (64%), the US Code 17,289; by rate the US Code leads, at 22.8 per 1,000 against 19.8.
+The CFR holds 41,603 faults (64%), the US Code 17,289 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
 
 ![By body of law (old taxonomy)](01-corpus.png)
 
@@ -42,7 +42,7 @@ Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Comm
 
 ### Family × kind, by how the fault is known (old taxonomy)
 
-Only reference and structure faults are proved. typo is the largest kind (20,664) and is split between OLRC notes and reading; every logic and currency fault rests on reading.
+Only reference and structure faults are proved. typo is the largest kind (20,666) and is split between OLRC notes and reading; every logic and currency fault rests on reading.
 
 ![Family × kind, by how the fault is known (old taxonomy)](06-matrix.png)
 
@@ -58,7 +58,7 @@ Only reference and structure faults are proved. typo is the largest kind (20,664
 
 ### Faults by family and body of law (old taxonomy)
 
-The CFR holds 24,435 reference and 12,258 text faults, more than any other body; by rate, text faults are densest in the US Code (11.2 per 1,000).
+The CFR holds 24,435 reference and 12,258 text faults, more than any other body; the Constitution holds 2, both text. By rate, text faults are densest in the US Code among the large bodies (11.2 per 1,000).
 
 ![Faults by family and body of law (old taxonomy)](08-fambody.png)
 
@@ -138,13 +138,13 @@ The second reading rejected 66% of undefined-term and 54% of contradiction finds
 
 ### Kinds found by more than one route (old taxonomy)
 
-Five kinds mix routes: typo is 3,704 OLRC notes and 16,960 readings, wrongReference 1,593 checks and 5,649 readings. "Mechanical" and "logical" record the route, not the error.
+Five kinds mix routes: typo is 3,704 OLRC notes and 16,962 readings, wrongReference 1,593 checks and 5,649 readings. "Mechanical" and "logical" record the route, not the error.
 
 ![Kinds found by more than one route (old taxonomy)](21-routes.png)
 
 ### What the published files hold (old taxonomy)
 
-mechanical.csv (34,137) and logical.csv (417) leave out 30,269 reading faults of the other families, 47% of the whole.
+mechanical.csv (34,137) and logical.csv (417) leave out 30,271 reading faults of the other families, 47% of the whole.
 
 ![What the published files hold (old taxonomy)](22-files.png)
 
@@ -156,11 +156,11 @@ mechanical.csv (34,137) and logical.csv (417) leave out 30,269 reading faults of
 
 ## 4. A cleaner taxonomy
 
-> New taxonomy: all 64,823 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
+> New taxonomy: all 64,825 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
 
 ### Before and after (new taxonomy)
 
-64,823 old faults − 1,876 merged − 134 not faults = 62,813 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
+64,825 old faults − 1,876 merged − 134 not faults = 62,815 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
 
 ![Before and after (new taxonomy)](24-nhead.png)
 
@@ -172,25 +172,25 @@ Most faults keep their class. 1,876 merge, 134 are dropped, 1,459 wrongReference
 
 ### Faults by defect (new taxonomy)
 
-Reference is the largest class (33,560), led by targets that do not exist (16,422) or are not in force (9,827); then Text (21,001), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
+Reference is the largest class (33,560), led by targets that do not exist (16,422) or are not in force (9,827); then Text (21,003), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
 
 ![Faults by defect (new taxonomy)](26-ntotal.png)
 
 ### Defect class by body of law (new taxonomy)
 
-The CFR holds 24,703 reference faults, 74% of the class, and 12,819 text faults; the US Code holds the most temporal faults (3,683) and all 21 held unconstitutional. By rate, reference faults are densest in agency guidance (14.0 per 1,000) and text faults in the US Code (8.9).
+The CFR holds 24,703 reference faults, 74% of the class, and 12,819 text faults; the US Code holds the most temporal faults (3,683) and all 21 held unconstitutional; the Constitution holds 2, both text. By rate among the large bodies, reference faults are densest in agency guidance (14.0 per 1,000) and text faults in the US Code (8.9).
 
 ![Defect class by body of law (new taxonomy)](27-nbody.png)
 
 ### How each class is known (new taxonomy)
 
-24,623 reference faults are proved, 73% of the class. Text faults rest on two readings (14,960) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
+24,623 reference faults are proved, 73% of the class. Text faults rest on two readings (14,962) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
 
 ![How each class is known (new taxonomy)](28-nev.png)
 
 ### Effect by class (new taxonomy)
 
-38,341 faults are editorial and 718 operative; 23,754 stay undetermined, 19,714 of them references whose effect turns on the cited rule.
+38,343 faults are editorial and 718 operative; 23,754 stay undetermined, 19,714 of them references whose effect turns on the cited rule.
 
 ![Effect by class (new taxonomy)](29-neff.png)
 

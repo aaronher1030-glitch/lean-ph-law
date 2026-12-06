@@ -7,7 +7,7 @@ find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 
-**By body of law.** The CFR holds 41,603 faults (64%), the US Code 17,289; by rate the US Code leads, at 22.8 per 1,000 against 19.8.
+**By body of law.** The CFR holds 41,603 faults (64%), the US Code 17,289 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
 
 ![Faults by body of law](visualisations/01-corpus.png)
 
