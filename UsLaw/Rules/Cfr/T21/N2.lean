@@ -400,7 +400,7 @@ noncomputable def c_s10_204 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s10.204», "f", some 5⟩, rules := [{ kind := .power, who := "presiding officer", what := "require pool sharing when space limits preclude cameras", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s10.204», "g", some 6⟩, rules := [{ kind := .procedure, who := "electronic media equipment", what := "remain stationary during proceeding and set up when not in progress", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s10.204», "h", some 7⟩, rules := [{ kind := .duty, who := "FDA's Press Relations Staff", what := "attempt arrangements to respond to short footage needs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s10.204», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "FDA", what := "commit to allowing electronic coverage of public administrative proceedings", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s10.204», "i", some 8⟩, rules := [{ kind := .purpose, who := "FDA", what := "commit to allowing electronic coverage of public administrative proceedings", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s10_205 : Coverage :=

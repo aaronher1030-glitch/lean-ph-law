@@ -700,7 +700,7 @@ noncomputable def c_s221_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s221.5», "f", some 5⟩, rules := [{ kind := .definition, who := "Red-orange-amber color range", what := "chromaticity coordinates bounded by spectrum locus and specified equations", scope := "49 CFR part 221", quote := "Red-orange-amber color range means those" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s221.5», "g", some 6⟩, rules := [{ kind := .definition, who := "Administrator", what := "Federal Railroad Administrator, Deputy Administrator, or delegated FRA official", scope := "49 CFR part 221", quote := "Administrator means the Federal Railroad Administrator" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s221.5», "h", some 7⟩, rules := [{ kind := .definition, who := "Effective intensity", what := "light intensity in candela under 1964 IES Guide", scope := "49 CFR part 221", quote := "Effective intensity means that intensity of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Qualified person", what := "person having skill for task and adequate instruction", scope := "49 CFR part 221", quote := "Qualified person means any person who" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "i", some 8⟩, rules := [{ kind := .definition, who := "Qualified person", what := "person having skill for task and adequate instruction", scope := "49 CFR part 221", quote := "Qualified person means any person who" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s221_7 : Coverage :=

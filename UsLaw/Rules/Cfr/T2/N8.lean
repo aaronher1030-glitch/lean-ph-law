@@ -277,7 +277,7 @@ noncomputable def c_s200_501 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T2.«s200.501», "g", some 10⟩, rules := [{ kind := .effect, who := "auditee", what := "awards expended as recipient or subrecipient subject to audit", exc := ["program is exempt by Federal statute"], refs := [⟨UsLaw.Cfr.T2.«s200.501», "", none⟩], quote := "Federal awards expended as a recipient" },
         { kind := .exemption, who := "contractor", what := "payments received as contractor under Federal award not subject to audit", refs := [⟨UsLaw.Cfr.T2.«s200.331», "", none⟩], quote := "contractor under a Federal award (see" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.501», "h", some 11⟩, rules := [{ kind := .duty, who := "auditee", what := "ensure contractor compliance when procurement makes contractor responsible for program requirements", refs := [⟨UsLaw.Cfr.T2.«s200.318», "b", some 1⟩], quote := "auditee must ensure those requirements are" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.501», "h/i", some 12⟩, rules := [{ kind := .exemption, who := "for-profit organization", what := "subpart does not apply to for-profit organizations", refs := [⟨UsLaw.Cfr.T2.«s200.332», "", none⟩], quote := "This subpart does not apply to" }] }],
+      { loc := ⟨UsLaw.Cfr.T2.«s200.501», "i", some 12⟩, rules := [{ kind := .exemption, who := "for-profit organization", what := "subpart does not apply to for-profit organizations", refs := [⟨UsLaw.Cfr.T2.«s200.332», "", none⟩], quote := "This subpart does not apply to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s200_502 : Coverage :=

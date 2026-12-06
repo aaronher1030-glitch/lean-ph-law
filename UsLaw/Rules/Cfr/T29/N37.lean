@@ -805,7 +805,7 @@ noncomputable def c_s780_817 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s780.817», "f", some 5⟩, rules := [{ kind := .effect, who := "employee conducting laboratory analytical or testing operations", what := "considered engaged in the processing of sugarcane", quote := "Laboratory analytical and testing operations at" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s780.817», "g", some 6⟩, rules := [{ kind := .effect, who := "employee loading out raw sugar or molasses", what := "considered engaged in the processing of sugarcane", when := "during the grinding season", quote := "Loading out raw sugar or molasses" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s780.817», "h", some 7⟩, rules := [{ kind := .effect, who := "employee handling, baling, or storing bagasse", what := "considered engaged in the processing of sugarcane", when := "during the grinding season", quote := "Handling, baling, or storing bagasse" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s780.817», "h/i", some 8⟩, rules := [{ kind := .effect, who := "employee firing boilers or operating plant machinery", what := "considered engaged in the processing of sugarcane", when := "during grinding operations", quote := "Firing boilers and other activities connected" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s780.817», "i", some 8⟩, rules := [{ kind := .effect, who := "employee firing boilers or operating plant machinery", what := "considered engaged in the processing of sugarcane", when := "during grinding operations", quote := "Firing boilers and other activities connected" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s780_818 : Coverage :=

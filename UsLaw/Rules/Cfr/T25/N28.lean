@@ -910,7 +910,7 @@ noncomputable def c_s166_903 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s166.903», "f/2", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s166.903», "g", some 10⟩, rules := [{ kind := .effect, who := "graduate scholarships", what := "available for up to five academic years", quote := "Graduate scholarships are available for a" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s166.903», "h", some 11⟩, rules := [{ kind := .duty, who := "scholarship recipient", what := "enter obligated service agreement for one year per program year", quote := "A recipient of assistance under the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s166.903», "h/i", some 12⟩, rules := [{ kind := .duty, who := "BIA", what := "pay all approved scholarships", cond := ["funding is available"], refs := [⟨UsLaw.Cfr.T25.«s166.900», "", none⟩], quote := "We will pay all scholarships approved" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s166.903», "i", some 12⟩, rules := [{ kind := .duty, who := "BIA", what := "pay all approved scholarships", cond := ["funding is available"], refs := [⟨UsLaw.Cfr.T25.«s166.900», "", none⟩], quote := "We will pay all scholarships approved" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s166_904 : Coverage :=

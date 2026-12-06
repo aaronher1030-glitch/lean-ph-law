@@ -912,7 +912,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T33.«s100.100», "c/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s100.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T33.«s100.100», "c/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s100.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T33.«s100.100», "c/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s100.15», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T33.«s100.100», "h/i", some 14⟩, ⟨UsLaw.Cfr.T33.«s100.100», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T33.«s100.100», "i", some 14⟩, ⟨UsLaw.Cfr.T33.«s100.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T33.«s100.110», "c/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s100.35», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T33.«s100.110», "c/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s100.110», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T33.«s100.110», "c/2/vi", some 16⟩, ⟨UsLaw.Cfr.T33.«s100.110», "a/6", some 6⟩⟩,

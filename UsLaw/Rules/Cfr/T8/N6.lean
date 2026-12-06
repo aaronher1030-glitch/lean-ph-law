@@ -399,7 +399,7 @@ noncomputable def c_s287_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T8.«s287.1», "f", some 12⟩, rules := [{ kind := .definition, who := "controlled substance", what := "substance in Schedules I-V and controlled substance analogues", refs := [⟨UsLaw.Usc.T21.«s801», "", none⟩, ⟨UsLaw.Usc.T21.«s802», "23", some 38⟩, ⟨UsLaw.Usc.T21.«s813», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T8.«s287.1», "g", some 13⟩, rules := [{ kind := .definition, who := "basic immigration law enforcement training", what := "specified training academy courses or equivalent training", refs := [⟨UsLaw.Cfr.T8.«s287.5», "", none⟩, ⟨UsLaw.Cfr.T8.«s287.8», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T8.«s287.1», "h", some 14⟩, rules := [{ kind := .definition, who := "references to specific titles of officers", what := "all individuals holding or acting in such positions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T8.«s287.1», "h/i", some 15⟩, rules := [{ kind := .effect, who := "DHS officers", what := "other authorities possessed are not limited", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T8.«s287.1», "i", some 15⟩, rules := [{ kind := .effect, who := "DHS officers", what := "other authorities possessed are not limited", quote := "" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s287_10 : Coverage :=

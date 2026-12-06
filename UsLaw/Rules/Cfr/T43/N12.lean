@@ -912,7 +912,7 @@ noncomputable def c_s4_1022 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s4.1022», "f/2", some 17⟩, rules := [{ kind := .duty, who := "party representative", what := "make good faith effort to agree on remaining schedule", when := "before initial prehearing conference", quote := "reach agreement on the schedule of" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.1022», "g", some 18⟩, rules := [{ kind := .effect, who := "absent party", what := "waives objections to conference agreements and orders", cond := ["party fails to attend after notice"], exc := ["ALJ orders otherwise"], quote := "waives all objections to any agreements" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.1022», "h", some 19⟩, rules := [{ kind := .power, who := "ALJ", what := "dispose of procedural matters during conference", quote := "dispose of any procedural matters related" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s4.1022», "h/i", some 20⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue order reciting conference agreements and rulings", when := "within 3 days after conference", amt := "3 days", quote := "Within 3 days after the conclusion" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s4.1022», "i", some 20⟩, rules := [{ kind := .duty, who := "ALJ", what := "issue order reciting conference agreements and rulings", when := "within 3 days after conference", amt := "3 days", quote := "Within 3 days after the conclusion" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s4_1023 : Coverage :=

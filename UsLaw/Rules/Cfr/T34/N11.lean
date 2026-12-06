@@ -1207,7 +1207,7 @@ noncomputable def c_s361_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s361.11», "f", some 7⟩, rules := [{ kind := .permission, who := "State agency", what := "seek Secretary's review of initial decision per 34 CFR 81.42", refs := [⟨UsLaw.Cfr.T34.«s81.42», "", none⟩], quote := "may seek the Secretary's review" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.11», "g", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "review initial decision in accordance with 34 CFR 81.43", refs := [⟨UsLaw.Cfr.T34.«s81.43», "", none⟩], quote := "Secretary reviews the initial decision" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.11», "h", some 9⟩, rules := [{ kind := .procedure, who := "Department", what := "make final decision in accordance with 34 CFR 81.44", refs := [⟨UsLaw.Cfr.T34.«s81.44», "", none⟩], quote := "final decision of the Department is made" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s361.11», "h/i", some 10⟩, rules := [{ kind := .right, who := "State", what := "appeal withholding decision by petition in Court of Appeals", refs := [⟨UsLaw.Cfr.T34.«s361.11», "h/i", some 10⟩], quote := "may appeal the Secretary's decision to withhold" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s361.11», "i", some 10⟩, rules := [{ kind := .right, who := "State", what := "appeal withholding decision by petition in Court of Appeals", refs := [⟨UsLaw.Cfr.T34.«s361.11», "i", some 10⟩], quote := "may appeal the Secretary's decision to withhold" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s361_110 : Coverage :=
@@ -1337,7 +1337,7 @@ noncomputable def c_s361_140 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s361.140», "f", some 20⟩, rules := [{ kind := .effect, who := "Combined State Plan partner program", what := "remains subject to applicable program-specific Federal requirements", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.140», "g", some 21⟩, rules := [{ kind := .definition, who := "appropriate Secretary", what := "head of Federal agency exercising approval or administrative authority", refs := [⟨UsLaw.Cfr.T34.«s361.140», "", none⟩, ⟨UsLaw.Cfr.T34.«s361.145», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.140», "h", some 22⟩, rules := [{ kind := .duty, who := "State", what := "submit other CSBG Plan elements directly to agency", cond := ["includes CSBG activities in Combined Plan"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s361.140», "h/i", some 23⟩, rules := [{ kind := .duty, who := "State", what := "submit other HUD planning documents directly to HUD", cond := ["includes HUD activities in Combined Plan"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s361.140», "i", some 23⟩, rules := [{ kind := .duty, who := "State", what := "submit other HUD planning documents directly to HUD", cond := ["includes HUD activities in Combined Plan"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s361_143 : Coverage :=
@@ -1359,7 +1359,7 @@ noncomputable def c_s361_143 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s361.143», "f/3", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.143», "g", some 14⟩, rules := [{ kind := .effect, who := "portion of Combined State Plan", what := "considered approved if no timely written determination issued", refs := [⟨UsLaw.Cfr.T34.«s361.143», "f", some 10⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.143», "h", some 15⟩, rules := [{ kind := .permission, who := "Secretaries of Labor and Education", what := "issue separate written determinations for core and partner programs", refs := [⟨UsLaw.Cfr.T34.«s361.140», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s361.143», "h/i", some 16⟩, rules := [{ kind := .definition, who := "criteria for approval of a plan or application", what := "includes requirement for performance measures agreement", refs := [⟨UsLaw.Cfr.T34.«s361.143», "f/1", some 11⟩, ⟨UsLaw.Cfr.T34.«s361.143», "f/3", some 13⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s361.143», "i", some 16⟩, rules := [{ kind := .definition, who := "criteria for approval of a plan or application", what := "includes requirement for performance measures agreement", refs := [⟨UsLaw.Cfr.T34.«s361.143», "f/1", some 11⟩, ⟨UsLaw.Cfr.T34.«s361.143», "f/3", some 13⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s361_145 : Coverage :=

@@ -390,7 +390,7 @@ noncomputable def c_s30_412 : Coverage :=
 noncomputable def c_s30_415 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s30.415»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "", none⟩, rules := [{ kind := .procedure, who := "attending physician", what := "include listed items in medical reports", refs := [⟨UsLaw.Cfr.T20.«s30.415», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.415», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.415», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.415», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.415», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.415», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.415», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.415», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.415», "h/i", some 8⟩], quote := "medical reports from the employee's attending physician" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "", none⟩, rules := [{ kind := .procedure, who := "attending physician", what := "include listed items in medical reports", refs := [⟨UsLaw.Cfr.T20.«s30.415», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s30.415», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s30.415», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s30.415», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s30.415», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s30.415», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s30.415», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s30.415», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s30.415», "i", some 8⟩], quote := "medical reports from the employee's attending physician" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "c", some 2⟩, rules := [] },
@@ -399,7 +399,7 @@ noncomputable def c_s30_415 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s30.415», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s30.415», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s30_416 : Coverage :=

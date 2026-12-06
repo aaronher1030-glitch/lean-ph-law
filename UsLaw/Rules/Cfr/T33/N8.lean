@@ -189,10 +189,10 @@ noncomputable def c_s209_325 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/7", some 33⟩, rules := [{ kind := .duty, who := "District Engineers", what := "send survey tracing prints direct to DMA and NOS", quote := "a print of each tracing will" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s209.325», "g/8", some 34⟩, rules := [{ kind := .duty, who := "District Engineers", what := "issue bulletins or notices on operations to regular users", cond := ["considered necessary"], quote := "brought to the attention of vessel" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h", some 35⟩, rules := [{ kind := .duty, who := "District Engineers", what := "submit numbered special reports promptly concerning navigation changes", quote := "Changes affecting navigation will be made" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/1", some 37⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "publish pamphlets, maps, and brochures on Civil Works", quote := "authorizes the Chief of Engineers to" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/2", some 38⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "sell publications and charge not less than reproduction cost", quote := "authorizes the Chief of Engineers to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/3", some 39⟩, rules := [{ kind := .power, who := "District Engineers", what := "publish and sell authorized Civil Works materials", quote := "District Engineers are authorized to publish" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "h/i/4", some 40⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "state survey dates and print required disclaimer notation", when := "on condition survey maps distributed publicly", quote := "Condition survey maps or charts, sold" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "i/1", some 37⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "publish pamphlets, maps, and brochures on Civil Works", quote := "authorizes the Chief of Engineers to" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "i/2", some 38⟩, rules := [{ kind := .power, who := "Chief of Engineers", what := "sell publications and charge not less than reproduction cost", quote := "authorizes the Chief of Engineers to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "i/3", some 39⟩, rules := [{ kind := .power, who := "District Engineers", what := "publish and sell authorized Civil Works materials", quote := "District Engineers are authorized to publish" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s209.325», "i/4", some 40⟩, rules := [{ kind := .duty, who := "Corps of Engineers", what := "state survey dates and print required disclaimer notation", when := "on condition survey maps distributed publicly", quote := "Condition survey maps or charts, sold" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40] }
 
 noncomputable def c_s209_335 : Coverage :=
@@ -1003,7 +1003,7 @@ noncomputable def c_s241_2 : Coverage :=
 noncomputable def c_s241_3 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s241.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "obtain referenced USACE and OPM publications", refs := [⟨UsLaw.Cfr.T33.«s241.3», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s241.3», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s241.3», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s241.3», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s241.3», "h/i", some 8⟩], quote := "may be obtained from USACE Pub. Depot" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "obtain referenced USACE and OPM publications", refs := [⟨UsLaw.Cfr.T33.«s241.3», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s241.3», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s241.3», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s241.3», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s241.3», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s241.3», "i", some 8⟩], quote := "may be obtained from USACE Pub. Depot" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "c", some 2⟩, rules := [] },
@@ -1012,7 +1012,7 @@ noncomputable def c_s241_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s241.3», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s241.3», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s241_4 : Coverage :=

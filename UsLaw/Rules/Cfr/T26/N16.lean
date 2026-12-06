@@ -1843,7 +1843,7 @@ noncomputable def c_s301_6111_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s301.6111-3», "c/11", some 47⟩, rules := [{ kind := .definition, who := "taxpayer", what := "meaning in § 1.6011-4(c)(1)", refs := [⟨UsLaw.Cfr.T26.«s1.6011-4», "c/1", some 35⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s301.6111-3», "c/12", some 48⟩, rules := [{ kind := .definition, who := "tax result protection", what := "includes tax result insurance", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s301.6111-3», "c/13", some 49⟩, rules := [{ kind := .definition, who := "transaction of interest", what := "meaning in § 1.6011-4(b)(6)", refs := [⟨UsLaw.Cfr.T26.«s1.6011-4», "b/6", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s301.6111-3», "h/i", some 57⟩, rules := [{ kind := .effect, who := "section provisions", what := "applicability dates for section provisions", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s301.6111-3», "i", some 57⟩, rules := [{ kind := .effect, who := "section provisions", what := "applicability dates for section provisions", quote := "" }] }],
     worded := [some 0, some 1, some 5, some 6, some 7, some 8, some 9, some 13, some 14, some 30, some 31, some 32, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 57] }
 
 noncomputable def c_s301_6112_1 : Coverage :=

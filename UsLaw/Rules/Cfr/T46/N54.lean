@@ -681,7 +681,7 @@ noncomputable def c_s122_604 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s122.604», "f", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "mark container items count, identification, and sizes", amt := ">= 50 mm letters, >= 100 mm symbols", quote := "number and identification of the items" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s122.604», "g", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "mark vessel name on life float paddle", quote := "name of the vessel must be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s122.604», "h", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "mark life jacket with Type I retroreflective material", quote := "marked with Type I retroreflective material" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s122.604», "h/i", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "mark rescue boat and buoy with Type II retroreflective", quote := "marked with Type II retroreflective material" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s122.604», "i", some 12⟩, rules := [{ kind := .duty, who := "vessel", what := "mark rescue boat and buoy with Type II retroreflective", quote := "marked with Type II retroreflective material" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s122_606 : Coverage :=
@@ -713,10 +713,10 @@ noncomputable def c_s122_612 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s122.612», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel", what := "mark sprinkler alarm SPRINKLER ALARM", quote := "alarm for an automatic sprinkler system" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s122.612», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "mark fixed gas system control cabinet or space", quote := "control cabinet or space containing valves" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s122.612», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "mark carbon dioxide storage space entrance", quote := "Spaces storing carbon dioxide—“CARBON DIOXIDE" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "mark carbon dioxide protected space entrance", quote := "Spaces protected by carbon dioxide—“CARBON DIOXIDE" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "mark entrance to space where carbon dioxide migrates", quote := "Spaces into which carbon dioxide might" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "i/1", some 9⟩, rules := [{ kind := .duty, who := "vessel", what := "mark carbon dioxide storage space entrance", quote := "Spaces storing carbon dioxide—“CARBON DIOXIDE" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "i/2", some 10⟩, rules := [{ kind := .duty, who := "vessel", what := "mark carbon dioxide protected space entrance", quote := "Spaces protected by carbon dioxide—“CARBON DIOXIDE" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s122.612», "i/3", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "mark entrance to space where carbon dioxide migrates", quote := "Spaces into which carbon dioxide might" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s122_614 : Coverage :=

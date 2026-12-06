@@ -1224,11 +1224,11 @@ noncomputable def c_s1690_107 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "f", some 5⟩, rules := [{ kind := .definition, who := "Issuance", what := "rule, guideline, order, directive, proposal, publication, or instrument", quote := "Issuance refers to any rule, regulation" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "g", some 6⟩, rules := [{ kind := .definition, who := "Order", what := "Executive Order 12067", quote := "Order means Executive Order 12067" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h", some 7⟩, rules := [{ kind := .definition, who := "Public announcement", what := "publication of document in final form", quote := "Public announcement means the publication of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Significant issuance", what := "issuance which public must be afforded opportunity to comment", refs := [⟨UsLaw.Cfr.T29.«s1690.107», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/3", some 11⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/4", some 12⟩], quote := "Significant issuance means any issuance which" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "h/i/4", some 12⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "i", some 8⟩, rules := [{ kind := .definition, who := "Significant issuance", what := "issuance which public must be afforded opportunity to comment", refs := [⟨UsLaw.Cfr.T29.«s1690.107», "i/1", some 9⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "i/2", some 10⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "i/3", some 11⟩, ⟨UsLaw.Cfr.T29.«s1690.107», "i/4", some 12⟩], quote := "Significant issuance means any issuance which" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "i/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1690.107», "i/4", some 12⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1690_201 : Coverage :=

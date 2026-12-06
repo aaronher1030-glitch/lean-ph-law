@@ -373,7 +373,7 @@ noncomputable def c_s637_104_70 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s637.104-70», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s637.104-70», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s637.104-70», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s637.104-70», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s637.104-70», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s637_104_71 : Coverage :=

@@ -17,7 +17,6 @@ open UsLaw
 
 noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T28.«s0.39c», "b", some 1⟩, ⟨UsLaw.Cfr.T28.«s0.39», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s0.131», "h/i/4", some 12⟩, ⟨UsLaw.Cfr.T28.«s0.131», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s2.80», "o", some 74⟩, ⟨UsLaw.Cfr.T28.«s2.80», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s2.102», "e", some 10⟩, ⟨UsLaw.Cfr.T28.«s2.101», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s2.106», "a", some 0⟩, ⟨UsLaw.Cfr.T28.«s2.208», "", none⟩⟩,
@@ -29,8 +28,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T28.«s11.21», "i/B/ii", some 60⟩, ⟨UsLaw.Cfr.T28.«s11.21», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s11.21», "i/B/iii", some 61⟩, ⟨UsLaw.Cfr.T28.«s11.21», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s15.12», "", none⟩, ⟨UsLaw.Cfr.T28.«s15.12», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s16.46», "a", some 0⟩, ⟨UsLaw.Cfr.T28.«s16.46», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s16.46», "d", some 6⟩, ⟨UsLaw.Cfr.T28.«s16.46», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s16.97», "d/1", some 21⟩, ⟨UsLaw.Cfr.T28.«s16.97», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s17.11», "a", some 0⟩, ⟨UsLaw.Cfr.T28.«s6.1», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s21.7», "", none⟩, ⟨UsLaw.Cfr.T28.«s21.7», "", none⟩⟩,
@@ -45,7 +42,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T28.«p35/app-Appendix-C-to-Part-35», "", none⟩, ⟨UsLaw.Cfr.T28.«s35.108», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«p35/app-Appendix-C-to-Part-35», "", none⟩, ⟨UsLaw.Cfr.T28.«s36.105», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«p35/app-Appendix-C-to-Part-35», "", none⟩, ⟨UsLaw.Cfr.T28.«s35.105», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«p35/app-Appendix-C-to-Part-35», "", none⟩, ⟨UsLaw.Cfr.T28.«s35.130», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s36.302», "e/2", some 31⟩, ⟨UsLaw.Cfr.T28.«s36.302», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s36.302», "f/1/i", some 35⟩, ⟨UsLaw.Cfr.T28.«s36.302», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s36.304», "d/1", some 29⟩, ⟨UsLaw.Cfr.T28.«s36.304», "", none⟩⟩,

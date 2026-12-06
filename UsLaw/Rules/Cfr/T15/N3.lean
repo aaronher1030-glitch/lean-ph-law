@@ -535,7 +535,7 @@ noncomputable def c_s2004_29 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s2004.29», "f", some 9⟩, rules := [{ kind := .duty, who := "USTR employee", what := "make reasonable efforts ensuring accuracy prior to disseminating records", exc := ["disclosures made to agency or under FOIA"], quote := "make reasonable efforts, prior to disseminating any" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s2004.29», "g", some 10⟩, rules := [{ kind := .duty, who := "USTR employee", what := "maintain accounting of record disclosures when required", when := "when required by Privacy Act", quote := "maintain an accounting in the specified form" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s2004.29», "h", some 11⟩, rules := [{ kind := .duty, who := "USTR employee", what := "maintain and use records carefully to prevent disclosure", exc := ["otherwise permitted by law"], quote := "Maintain and use records with care to" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s2004.29», "h/i", some 12⟩, rules := [{ kind := .duty, who := "USTR employee", what := "notify official of records containing impermissible information", exc := ["otherwise permitted by law"], quote := "Notify the appropriate official of any record" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s2004.29», "i", some 12⟩, rules := [{ kind := .duty, who := "USTR employee", what := "notify official of records containing impermissible information", exc := ["otherwise permitted by law"], quote := "Notify the appropriate official of any record" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s2004_3 : Coverage :=

@@ -319,7 +319,7 @@ noncomputable def c_s750_64 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s750.64», "f", some 5⟩, rules := [{ kind := .effect, who := "nonscope claims", what := "are payable for overseas local national DON employees", cond := ["injury caused by Government equipment"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s750.64», "g", some 6⟩, rules := [{ kind := .prohibition, who := "DON", what := "make payment on nonscope claim", exc := ["claimant accepts in full and signs"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s750.64», "h", some 7⟩, rules := [{ kind := .procedure, who := "field commands", what := "effect payment through local disbursing office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s750.64», "h/i", some 8⟩, rules := [{ kind := .duty, who := "DON", what := "promptly consider claims submitted solely under 2737", refs := [⟨UsLaw.Usc.T10.«s2737», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T32.«s750.64», "i", some 8⟩, rules := [{ kind := .duty, who := "DON", what := "promptly consider claims submitted solely under 2737", refs := [⟨UsLaw.Usc.T10.«s2737», "", none⟩], quote := "" },
         { kind := .duty, who := "DON", what := "inform claimant of denial and appeal rights", cond := ["nonscope claim is denied"], quote := "" },
         { kind := .right, who := "claimant", what := "appeal denial in writing to Secretary of Navy", when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T32.«s750.51», "b", some 1⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -1284,7 +1284,7 @@ noncomputable def c_s761_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s761.9», "f", some 5⟩, rules := [{ kind := .power, who := "Commander Third Fleet", what := "authorize entry of designated persons and vessels to specified Pacific areas", quote := "Commander Third Fleet. Authorization for U.S." }] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.9», "g", some 6⟩, rules := [{ kind := .power, who := "Commander U.S. Naval Forces, Marianas", what := "authorize foreign entry into Trust Territory with High Commissioner", scope := "Trust Territory", quote := "Commander U.S. Naval Forces, Marianas." }] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.9», "h", some 7⟩, rules := [{ kind := .power, who := "Senior naval commander in defense area", what := "issue emergency authorization in cases of emergency or distress", quote := "Emergency authorization for persons, ships, or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.9», "h/i", some 8⟩, rules := [{ kind := .power, who := "U.S. Coast Guard", what := "regulate shipping movement within Honolulu Harbor", scope := "Honolulu Harbor", quote := "The U.S. Coast Guard regulates" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s761.9», "i", some 8⟩, rules := [{ kind := .power, who := "U.S. Coast Guard", what := "regulate shipping movement within Honolulu Harbor", scope := "Honolulu Harbor", quote := "The U.S. Coast Guard regulates" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s765_12 : Coverage :=

@@ -1240,7 +1240,7 @@ noncomputable def c_s5_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s5.32», "g/3", some 23⟩, rules := [{ kind := .power, who := "Department", what := "require advance payment of fees", cond := ["requester failed to pay fee within 30 days"], when := "within 30 calendar days of billing", quote := "may require a requester who has previously" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s5.32», "g/4", some 24⟩, rules := [{ kind := .procedure, who := "Department", what := "toll request processing until advance payment received", when := "advance payment is required", quote := "does not consider the FOIA request received" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s5.32», "h", some 25⟩, rules := [{ kind := .effect, who := "time limit", what := "tolled until fee issues resolved with requester", when := "necessary to clarify fee assessment issues", quote := "the time limit for responding to the" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s5.32», "h/i", some 26⟩, rules := [{ kind := .exemption, who := "fee schedule", what := "does not apply to statutory record fees", cond := ["statute sets and collects specific fees"], quote := "fee schedule of this section does not" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s5.32», "i", some 26⟩, rules := [{ kind := .exemption, who := "fee schedule", what := "does not apply to statutory record fees", cond := ["statute sets and collects specific fees"], quote := "fee schedule of this section does not" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s5_33 : Coverage :=

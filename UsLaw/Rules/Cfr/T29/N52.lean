@@ -108,7 +108,7 @@ noncomputable def c_s1918_61 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1918.61», "f/2", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "inspect and test special gear under five tons", amt := "5 short tons", refs := [⟨UsLaw.Cfr.T29.«s1918.61», "d", some 5⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "e", some 6⟩], quote := "Special stevedoring gear provided by the" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1918.61», "g", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "inspect and proof load test non-ship spreaders", amt := "25 percent greater than capacity", quote := "Every spreader that is not a" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1918.61», "h", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "proof load test cargo handling gear every four years", when := "every 4 years", amt := "5 short tons", refs := [⟨UsLaw.Cfr.T29.«s1918.61», "d", some 5⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "e", some 6⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "f/2", some 9⟩, ⟨UsLaw.Cfr.T29.«s1918.61», "g", some 10⟩], quote := "All cargo handling gear covered by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1918.61», "h/i", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "make certificates and test records available for inspection", quote := "Certificates and inspection and test records" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1918.61», "i", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "make certificates and test records available for inspection", quote := "Certificates and inspection and test records" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1918_62 : Coverage :=
@@ -820,7 +820,7 @@ noncomputable def c_s1919_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1919.2», "g/1", some 13⟩, rules := [{ kind := .definition, who := "Competent person", what := "individual qualified to perform vessel cargo gear certification under 1919.37", refs := [⟨UsLaw.Cfr.T29.«s1919.2», "g", some 12⟩, ⟨UsLaw.Cfr.T29.«s1919.37», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1919.2», "g/2", some 14⟩, rules := [{ kind := .definition, who := "Competent person", what := "individual qualified under subparts F and G for shore handling devices", refs := [⟨UsLaw.Cfr.T29.«s1919.2», "g", some 12⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1919.2», "h", some 15⟩, rules := [{ kind := .definition, who := "Ton", what := "2,240 pounds for vessel gear; 2,000 pounds for shore gear", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1919.2», "h/i", some 16⟩, rules := [{ kind := .definition, who := "Nondestructive examination", what := "examination of structure or parts by suitable nondestructive methods", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1919.2», "i", some 16⟩, rules := [{ kind := .definition, who := "Nondestructive examination", what := "examination of structure or parts by suitable nondestructive methods", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s1919_20 : Coverage :=

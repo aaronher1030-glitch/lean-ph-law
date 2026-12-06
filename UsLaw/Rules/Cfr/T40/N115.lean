@@ -18,6 +18,14 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Cfr.T40.N115
 open UsLaw
 
+noncomputable def c_s124_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s124.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s124.7», "", none⟩, rules := [{ kind := .duty, who := "EPA", what := "prepare statement of basis for draft permit", exc := ["fact sheet prepared under § 124.8"], refs := [⟨UsLaw.Cfr.T40.«s124.8», "", none⟩], quote := "EPA shall prepare a statement of" },
+        { kind := .duty, who := "EPA", what := "describe derivation of conditions or tentative denial reasons", quote := "The statement of basis shall briefly" },
+        { kind := .duty, who := "EPA", what := "send statement to applicant and requesting persons", quote := "statement of basis shall be sent" }] }],
+    worded := [none] }
+
 noncomputable def c_s124_8 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s124.8»,
     items := [
@@ -2080,22 +2088,12 @@ noncomputable def c_s13_36 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s13.36», "", none⟩, rules := [{ kind := .duty, who := "EPA", what := "assess referral administrative charges on debt", refs := [⟨UsLaw.Cfr.T40.«s13.11», "", none⟩], quote := "all administrative charges incurred in connection" }] }],
     worded := [none] }
 
-noncomputable def c_s13_37 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s13.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "", none⟩, rules := [{ kind := .duty, who := "EPA", what := "provide 60 days written notice before offset", quote := "A request for reduction of an" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "a", some 0⟩, rules := [{ kind := .duty, who := "EPA", what := "state amount of debt in Notice of Intent", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "The amount of the debt" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "b", some 1⟩, rules := [{ kind := .duty, who := "EPA", what := "state intent to collect through IRS offset", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "EPA intends to collect the debt" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "c", some 2⟩, rules := [{ kind := .duty, who := "EPA", what := "state debtor right to present evidence", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "debtor has a right to present" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "d", some 3⟩, rules := [{ kind := .duty, who := "EPA", what := "state mailing address and contact details", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "mailing address for forwarding any written" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s124_8, c_s124_9, c_s125_1, c_s125_10, c_s125_11, c_s125_120, c_s125_121, c_s125_122, c_s125_123, c_s125_124, c_s125_130, c_s125_131, c_s125_132, c_s125_133, c_s125_134, c_s125_135, c_s125_136, c_s125_137, c_s125_138, c_s125_139, c_s125_2, c_s125_3, c_s125_30, c_s125_31, c_s125_32, c_s125_56, c_s125_57, c_s125_58, c_s125_59, c_s125_60, c_s125_61, c_s125_62, c_s125_63, c_s125_64, c_s125_65, c_s125_66, c_s125_67, c_s125_68, c_s125_70, c_s125_71, c_s125_72, c_s125_73, c_s125_80, c_s125_81, c_s125_82, c_s125_83, c_s125_84, c_s125_85, c_s125_86, c_s125_87, c_s125_88, c_s125_89, c_s125_90, c_s125_91, c_s125_92, c_s125_94, c_s125_95, c_s125_96, c_s125_97, c_s125_98, c_s127_1, c_s127_11, c_s127_12, c_s127_13, c_s127_14, c_s127_15, c_s127_16, c_s127_2, c_s127_21, c_s127_22, c_s127_23, c_s127_24, c_s127_25, c_s127_26, c_s127_27, c_s129_1, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_105, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6, c_s129_7, c_s129_8, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27, c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37]
+noncomputable def all : List Coverage := [c_s124_7, c_s124_8, c_s124_9, c_s125_1, c_s125_10, c_s125_11, c_s125_120, c_s125_121, c_s125_122, c_s125_123, c_s125_124, c_s125_130, c_s125_131, c_s125_132, c_s125_133, c_s125_134, c_s125_135, c_s125_136, c_s125_137, c_s125_138, c_s125_139, c_s125_2, c_s125_3, c_s125_30, c_s125_31, c_s125_32, c_s125_56, c_s125_57, c_s125_58, c_s125_59, c_s125_60, c_s125_61, c_s125_62, c_s125_63, c_s125_64, c_s125_65, c_s125_66, c_s125_67, c_s125_68, c_s125_70, c_s125_71, c_s125_72, c_s125_73, c_s125_80, c_s125_81, c_s125_82, c_s125_83, c_s125_84, c_s125_85, c_s125_86, c_s125_87, c_s125_88, c_s125_89, c_s125_90, c_s125_91, c_s125_92, c_s125_94, c_s125_95, c_s125_96, c_s125_97, c_s125_98, c_s127_1, c_s127_11, c_s127_12, c_s127_13, c_s127_14, c_s127_15, c_s127_16, c_s127_2, c_s127_21, c_s127_22, c_s127_23, c_s127_24, c_s127_25, c_s127_26, c_s127_27, c_s129_1, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_105, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6, c_s129_7, c_s129_8, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27, c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s124_8, c_s124_9, c_s125_1, c_s125_10, c_s125_11, c_s125_120, c_s125_121, c_s125_122, c_s125_123, c_s125_124, c_s125_130, c_s125_131, c_s125_132, c_s125_133, c_s125_134, c_s125_135, c_s125_136, c_s125_137, c_s125_138, c_s125_139, c_s125_2, c_s125_3, c_s125_30, c_s125_31, c_s125_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s125_56, c_s125_57, c_s125_58, c_s125_59, c_s125_60, c_s125_61, c_s125_62, c_s125_63, c_s125_64, c_s125_65, c_s125_66, c_s125_67, c_s125_68, c_s125_70, c_s125_71, c_s125_72, c_s125_73, c_s125_80, c_s125_81, c_s125_82, c_s125_83, c_s125_84, c_s125_85, c_s125_86].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s124_7, c_s124_8, c_s124_9, c_s125_1, c_s125_10, c_s125_11, c_s125_120, c_s125_121, c_s125_122, c_s125_123, c_s125_124, c_s125_130, c_s125_131, c_s125_132, c_s125_133, c_s125_134, c_s125_135, c_s125_136, c_s125_137, c_s125_138, c_s125_139, c_s125_2, c_s125_3, c_s125_30, c_s125_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s125_32, c_s125_56, c_s125_57, c_s125_58, c_s125_59, c_s125_60, c_s125_61, c_s125_62, c_s125_63, c_s125_64, c_s125_65, c_s125_66, c_s125_67, c_s125_68, c_s125_70, c_s125_71, c_s125_72, c_s125_73, c_s125_80, c_s125_81, c_s125_82, c_s125_83, c_s125_84, c_s125_85, c_s125_86].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s125_87, c_s125_88, c_s125_89, c_s125_90, c_s125_91, c_s125_92, c_s125_94, c_s125_95, c_s125_96, c_s125_97, c_s125_98, c_s127_1, c_s127_11, c_s127_12, c_s127_13, c_s127_14, c_s127_15, c_s127_16, c_s127_2, c_s127_21, c_s127_22, c_s127_23, c_s127_24, c_s127_25, c_s127_26, c_s127_27].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s129_1, c_s129_100, c_s129_101, c_s129_102, c_s129_103, c_s129_104, c_s129_105, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6, c_s129_7, c_s129_8, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27, c_s13_28, c_s13_29, c_s13_3, c_s13_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N115

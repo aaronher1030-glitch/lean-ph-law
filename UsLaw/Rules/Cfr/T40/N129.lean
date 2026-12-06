@@ -1,5 +1,6 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A3
 import UsLaw.Cfr.T40.S17
 import UsLaw.Cfr.T40.S18
 import UsLaw.Cfr.T40.S19
@@ -23,6 +24,12 @@ import UsLaw.Usc.T42.S29
 
 namespace UsLaw.Rules.Cfr.T40.N129
 open UsLaw
+
+noncomputable def c_s63_11650 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s63.11650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s63.11650», "", none⟩, rules := [{ kind := .effect, who := "source owner or operator", what := "General Provisions applicability is governed by Table 1", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-EEEEEEE-of-Part-63», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.16», "", none⟩], quote := "Table 1 to this subpart shows which" }] }],
+    worded := [none] }
 
 noncomputable def c_s63_11651 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s63.11651»,
@@ -278,13 +285,13 @@ noncomputable def c_s63_1183 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "f", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure and record average operating temperature of incinerator", refs := [⟨UsLaw.Cfr.T40.«s63.1185», "b", some 5⟩], quote := "measure and record the average operating temperature of the incinerator" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "g", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain three-hour block average operating temperature at or above established average", quote := "average operating temperature for each three-hour block period" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate and maintain incinerator per operations, maintenance, and monitoring plan", refs := [⟨UsLaw.Cfr.T40.«s63.1187», "", none⟩], quote := "Operate and maintain the incinerator as specified in your operations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i", some 8⟩, rules := [{ kind := .permission, who := "owner or operator", what := "perform short-term experimental production runs without prior additional testing", cond := ["approved in advance by Administrator"], refs := [⟨UsLaw.Cfr.T40.«s63.1183», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/3", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/4", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/5", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/6", some 14⟩], quote := "you may do short-term experimental production runs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "h/i/6", some 14⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i", some 8⟩, rules := [{ kind := .permission, who := "owner or operator", what := "perform short-term experimental production runs without prior additional testing", cond := ["approved in advance by Administrator"], refs := [⟨UsLaw.Cfr.T40.«s63.1183», "i/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "i/2", some 10⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "i/3", some 11⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "i/4", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "i/5", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.1183», "i/6", some 14⟩], quote := "you may do short-term experimental production runs" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1183», "i/6", some 14⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s63_1184 : Coverage :=
@@ -411,7 +418,7 @@ noncomputable def c_s63_1188 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1188», "f", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "measure emissions at outlet of control device", quote := "measure emissions at the outlet of the control device" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1188», "g", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "determine average melt rate during performance test runs", quote := "To determine the average melt rate, measure and record" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1188», "h", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "compute and record average emissions of three test runs", refs := [⟨UsLaw.Cfr.T40.«s63.1190», "", none⟩], quote := "Compute and record the average emissions of the three performance test runs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1188», "h/i", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with parameter monitoring requirements for performance testing", quote := "Comply with control device and process operating parameter" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1188», "i", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with parameter monitoring requirements for performance testing", quote := "Comply with control device and process operating parameter" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s63_11880 : Coverage :=
@@ -442,7 +449,7 @@ noncomputable def c_s63_1189 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1189», "f", some 5⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 10 in appendix A to 40 CFR 60", quote := "Method 10 in appendix A to part 60" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1189», "g", some 6⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 318 in appendix A to 40 CFR 63", quote := "Method 318 at 40 CFR part 60, appendix A" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1189», "h", some 7⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use free-formaldehyde test method in appendix A of subpart DDD", quote := "Method to determine the free-formaldehyde content" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1189», "h/i", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 26A or 320 for HF and HCl", quote := "Method 26A or 320 at 40 CFR part 60" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1189», "i", some 8⟩, rules := [{ kind := .duty, who := "owner or operator", what := "use Method 26A or 320 for HF and HCl", quote := "Method 26A or 320 at 40 CFR part 60" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s63_11890 : Coverage :=
@@ -1971,9 +1978,9 @@ noncomputable def c_s63_1204 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "d/2/iii/A", some 61⟩, rules := [{ kind := .duty, who := "kiln operator", what := "notify Administrator in initial performance test plan of emissions averaging election", refs := [⟨UsLaw.Cfr.T40.«s63.1207», "e", some 35⟩], quote := "you must notify the Administrator in the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "d/2/iii/B", some 62⟩, rules := [{ kind := .duty, who := "kiln operator", what := "include historical raw mill data and document estimated compliance in test plan", quote := "You must include historical raw mill operation" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "d/2/iii/C", some 63⟩, rules := [{ kind := .duty, who := "kiln operator", what := "document in notification of compliance that standard will not be exceeded", refs := [⟨UsLaw.Cfr.T40.«s63.1207», "j", some 157⟩, ⟨UsLaw.Cfr.T40.«s60.60», "", none⟩], quote := "You must document in the notification of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "h/i/1", some 78⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply upon placing Documentation of Compliance in record", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1211», "c", some 5⟩], quote := "placing a Documentation of Compliance in the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "h/i/2", some 79⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply upon submitting Notification of Compliance", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1210», "b", some 3⟩], quote := "submitting a Notification of Compliance pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "h/i/3", some 80⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply on compliance date for § 63.1220", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1206», "", none⟩], quote := "The date for your source to comply" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "i/1", some 78⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply upon placing Documentation of Compliance in record", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1211», "c", some 5⟩], quote := "placing a Documentation of Compliance in the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "i/2", some 79⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply upon submitting Notification of Compliance", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1210», "b", some 3⟩], quote := "submitting a Notification of Compliance pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1204», "i/3", some 80⟩, rules := [{ kind := .effect, who := "hazardous waste burning cement kiln", what := "section provisions no longer apply on compliance date for § 63.1220", refs := [⟨UsLaw.Cfr.T40.«s63.1220», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.1206», "", none⟩], quote := "The date for your source to comply" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 48, some 56, some 58, some 59, some 61, some 62, some 63, some 78, some 79, some 80] }
 
 noncomputable def c_s63_1205 : Coverage :=
@@ -3582,7 +3589,7 @@ noncomputable def c_s63_1255 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/i/B", some 188⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record schedule for monitoring connectors and valves", refs := [⟨UsLaw.Cfr.T40.«s63.174», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "e/4", some 110⟩], quote := "schedule for monitoring connectors subject to" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/i/C", some 189⟩, rules := [{ kind := .exemption, who := "owner or operator", what := "physical tagging to indicate organic HAP service not required", quote := "Physical tagging of the equipment to indicate" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/ii/A", some 191⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record list of ID numbers for equipment equipped with closed-vent system", refs := [⟨UsLaw.Cfr.T40.«s63.1255», "c/7", some 92⟩, ⟨UsLaw.Cfr.T40.«s63.164», "h", some 14⟩, ⟨UsLaw.Cfr.T40.«s63.165», "c", some 4⟩], quote := "list of identification numbers for equipment that" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/ii/B", some 192⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record list of ID numbers for compressors operating <500 ppm above background", quote := "list of identification numbers for compressors that" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/ii/B", some 192⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record list of ID numbers for compressors operating <500 ppm above background", refs := [⟨UsLaw.Cfr.T40.«s63.164», "i", some 15⟩], quote := "list of identification numbers for compressors that" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/iii/A", some 194⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record list of ID numbers for pressure relief devices under § 63.165(a)", refs := [⟨UsLaw.Cfr.T40.«s63.165», "a", some 0⟩], quote := "list of identification numbers for pressure relief" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/iii/B", some 195⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record list of ID numbers for pressure relief devices with rupture disks", refs := [⟨UsLaw.Cfr.T40.«s63.165», "d", some 5⟩], quote := "list of identification numbers for pressure relief devices equipped with" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/2/iv", some 196⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record identification of instrumentation systems subject to section", quote := "Identification of instrumentation systems subject to" }] },
@@ -3619,7 +3626,7 @@ noncomputable def c_s63_1255 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/5/v/C", some 226⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/5/v/D", some 227⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/5/v/E", some 228⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/6", some 229⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record dates and results of compressor and relief device compliance tests", refs := [⟨UsLaw.Cfr.T40.«s63.165», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.165», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/i", some 230⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/ii", some 231⟩], quote := "dates and results of each compliance test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/6", some 229⟩, rules := [{ kind := .duty, who := "owner or operator", what := "record dates and results of compressor and relief device compliance tests", refs := [⟨UsLaw.Cfr.T40.«s63.164», "i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.165», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.165», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/i", some 230⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/ii", some 231⟩], quote := "dates and results of each compliance test" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/i", some 230⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/6/ii", some 231⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.1255», "g/7", some 232⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain closed-vent system and control device records", amt := "life of equipment for (g)(7)(i); 2 years for (g)(7)(ii), (iii)", refs := [⟨UsLaw.Cfr.T40.«s63.1255», "b/4/ii", some 40⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/7/i", some 233⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/7/ii", some 238⟩, ⟨UsLaw.Cfr.T40.«s63.1255», "g/7/iii", some 242⟩], quote := "maintain records of the information specified in" }] },
@@ -5328,49 +5335,9 @@ noncomputable def c_s63_1291 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.1291», "b", some 1⟩, rules := [{ kind := .duty, who := "new or reconstructed affected source", what := "comply with all subpart provisions", when := "upon initial startup", quote := "New or reconstructed affected sources shall be" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s63_1292 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.1292»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.1292», "", none⟩, rules := [{ kind := .definition, who := "auxiliary blowing agent", what := "low-boiling liquid added to assist foaming", quote := "Auxiliary blowing agent, or ABA, means a" },
-        { kind := .definition, who := "breakthrough", what := "point when mass transfer zone reaches carbon outlet", quote := "Breakthrough means that point in the adsorption" },
-        { kind := .definition, who := "calibrate", what := "verify accuracy of measurement device against known standard", quote := "Calibrate means to verify the accuracy of" },
-        { kind := .definition, who := "canned motor pump", what := "pump with interconnected housings, motor rotors, pump casing", quote := "Canned motor pump means a pump with" },
-        { kind := .definition, who := "carbon adsorption system", what := "tank containing activated carbon used as control device", quote := "Carbon adsorption system means a system consisting" },
-        { kind := .definition, who := "connector", what := "joined fittings used to connect pipe lines or equipment", quote := "Connector means flanged, screwed, or other joined" },
-        { kind := .definition, who := "cured foam", what := "flexible polyurethane foam with fully developed physical properties", quote := "Cured foam means flexible polyurethane foam with" },
-        { kind := .definition, who := "curing area", what := "slabstock area where foam develops physical properties", quote := "Curing area means the area in a" },
-        { kind := .definition, who := "diaphragm pump", what := "pump driving member is flexible diaphragm", quote := "Diaphragm pump means a pump where the" },
-        { kind := .definition, who := "diisocyanate", what := "compound containing two isocyanate groups per molecule", quote := "Diisocyanate means a compound containing two isocyanate" },
-        { kind := .definition, who := "flexible polyurethane foam", what := "cellular polymer containing urea and carbamate linkages", quote := "Flexible polyurethane foam means a flexible cellular" },
-        { kind := .definition, who := "flexible polyurethane foam process", what := "equipment used to produce flexible polyurethane foam product", quote := "Flexible polyurethane foam process means the equipment" },
-        { kind := .definition, who := "foam fabrication process", what := "operation for cutting or bonding flexible foam pieces", quote := "Foam fabrication process means an operation for" },
-        { kind := .definition, who := "grade of foam", what := "foam with distinct IFD and density values", quote := "Grade of foam means foam with a" },
-        { kind := .definition, who := "HAP ABA", what := "methylene chloride or other HAP auxiliary blowing agent", quote := "HAP ABA means methylene chloride, or any" },
-        { kind := .definition, who := "HAP-based", what := "containing 5 percent or more by weight HAP", quote := "HAP-based means to contain 5 percent" },
-        { kind := .definition, who := "in diisocyanate service", what := "equipment that contains or contacts a diisocyanate", quote := "In diisocyanate service means a piece of" },
-        { kind := .definition, who := "initial startup", what := "first time new or reconstructed source begins production", quote := "Initial startup means the first time a" },
-        { kind := .definition, who := "isocyanate", what := "reactive grouping NCO or chemical compound containing it", quote := "Isocyanate means a reactive chemical grouping composed" },
-        { kind := .definition, who := "magnetic drive pump", what := "pump where magnet coupled to motor drives impeller", quote := "Magnetic drive pump means a pump where" },
-        { kind := .definition, who := "metering pump", what := "pump used to deliver reactants, ABA, or additives", quote := "Metering pump means a pump used to" },
-        { kind := .definition, who := "mixhead", what := "device mixing component streams before dispensing foam mixture", quote := "Mixhead means a device that mixes two" },
-        { kind := .definition, who := "molded flexible polyurethane foam", what := "foam produced by shooting mixture into a mold", quote := "Molded flexible polyurethane foam means a flexible" },
-        { kind := .definition, who := "mold release agent", what := "material applied to mold preventing foam sticking", quote := "Mold release agent means any material which," },
-        { kind := .definition, who := "plant site", what := "contiguous or adjoining property under common control", quote := "Plant site means all contiguous or adjoining" },
-        { kind := .definition, who := "polyol", what := "polyether or polyester polymer with multiple reactive hydroxyls", quote := "Polyol, for the purpose of this subpart," },
-        { kind := .definition, who := "rebond foam", what := "foam from adhering small foam particles together", quote := "Rebond foam means the foam resulting from" },
-        { kind := .definition, who := "rebond foam process", what := "equipment used to produce rebond foam product", quote := "Rebond foam process means the equipment used" },
-        { kind := .definition, who := "reconstructed source", what := "affected source undergoing reconstruction per subpart A", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "Reconstructed source means an affected source undergoing" },
-        { kind := .definition, who := "research and development process", what := "laboratory or pilot plant conducting R&D", quote := "Research and development process means a laboratory" },
-        { kind := .definition, who := "sealless pump", what := "canned-motor pump, diaphragm pump, or magnetic drive pump", quote := "Sealless pump means a canned-motor pump," },
-        { kind := .definition, who := "slabstock flexible polyurethane foam", what := "foam produced in continuous buns then cut", quote := "Slabstock flexible polyurethane foam means flexible polyurethane" },
-        { kind := .definition, who := "slabstock flexible polyurethane foam production line", what := "process from mixhead to complete foam curing", quote := "Slabstock flexible polyurethane foam production line includes" },
-        { kind := .definition, who := "storage vessel", what := "vessel 38 cubic meters or larger storing diisocyanates", amt := "38 m3", quote := "Storage vessel means a tank or other" },
-        { kind := .definition, who := "transfer pump", what := "non-metering pump used to transport diisocyanates", quote := "Transfer pump means all pumps used to" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s63_11651, c_s63_11652, c_s63_1166, c_s63_117, c_s63_1175, c_s63_1176, c_s63_1177, c_s63_1178, c_s63_1179, c_s63_118, c_s63_1180, c_s63_1181, c_s63_1182, c_s63_1183, c_s63_1184, c_s63_1185, c_s63_1186, c_s63_11860, c_s63_11865, c_s63_1187, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_1188, c_s63_11880, c_s63_11885, c_s63_1189, c_s63_11890, c_s63_11895, c_s63_11896, c_s63_119, c_s63_1190, c_s63_11900, c_s63_11905, c_s63_1191, c_s63_11910, c_s63_11915, c_s63_1192, c_s63_11920, c_s63_11925, c_s63_1193, c_s63_11930, c_s63_11935, c_s63_1194, c_s63_11940, c_s63_11945, c_s63_1195, c_s63_11950, c_s63_11955, c_s63_11956, c_s63_1196, c_s63_11960, c_s63_11965, c_s63_1197, c_s63_11970, c_s63_11975, c_s63_11980, c_s63_11985, c_s63_11990, c_s63_11995, c_s63_12, c_s63_120, c_s63_1200, c_s63_12000, c_s63_12005, c_s63_1201, c_s63_1203, c_s63_1204, c_s63_1205, c_s63_1206, c_s63_1207, c_s63_1208, c_s63_1209, c_s63_121, c_s63_1210, c_s63_1211, c_s63_1212, c_s63_1213, c_s63_1214, c_s63_1215, c_s63_1216, c_s63_1217, c_s63_1218, c_s63_1219, c_s63_122, c_s63_1220, c_s63_1221, c_s63_123, c_s63_124, c_s63_1250, c_s63_1251, c_s63_1252, c_s63_1253, c_s63_1254, c_s63_1255, c_s63_1256, c_s63_1257, c_s63_1258, c_s63_1259, c_s63_126, c_s63_1260, c_s63_1261, c_s63_127, c_s63_1270, c_s63_1271, c_s63_1274, c_s63_1275, c_s63_128, c_s63_1281, c_s63_1282, c_s63_1283, c_s63_1284, c_s63_1285, c_s63_1286, c_s63_1287, c_s63_129, c_s63_1290, c_s63_1291, c_s63_1292]
+noncomputable def all : List Coverage := [c_s63_11650, c_s63_11651, c_s63_11652, c_s63_1166, c_s63_117, c_s63_1175, c_s63_1176, c_s63_1177, c_s63_1178, c_s63_1179, c_s63_118, c_s63_1180, c_s63_1181, c_s63_1182, c_s63_1183, c_s63_1184, c_s63_1185, c_s63_1186, c_s63_11860, c_s63_11865, c_s63_1187, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_1188, c_s63_11880, c_s63_11885, c_s63_1189, c_s63_11890, c_s63_11895, c_s63_11896, c_s63_119, c_s63_1190, c_s63_11900, c_s63_11905, c_s63_1191, c_s63_11910, c_s63_11915, c_s63_1192, c_s63_11920, c_s63_11925, c_s63_1193, c_s63_11930, c_s63_11935, c_s63_1194, c_s63_11940, c_s63_11945, c_s63_1195, c_s63_11950, c_s63_11955, c_s63_11956, c_s63_1196, c_s63_11960, c_s63_11965, c_s63_1197, c_s63_11970, c_s63_11975, c_s63_11980, c_s63_11985, c_s63_11990, c_s63_11995, c_s63_12, c_s63_120, c_s63_1200, c_s63_12000, c_s63_12005, c_s63_1201, c_s63_1203, c_s63_1204, c_s63_1205, c_s63_1206, c_s63_1207, c_s63_1208, c_s63_1209, c_s63_121, c_s63_1210, c_s63_1211, c_s63_1212, c_s63_1213, c_s63_1214, c_s63_1215, c_s63_1216, c_s63_1217, c_s63_1218, c_s63_1219, c_s63_122, c_s63_1220, c_s63_1221, c_s63_123, c_s63_124, c_s63_1250, c_s63_1251, c_s63_1252, c_s63_1253, c_s63_1254, c_s63_1255, c_s63_1256, c_s63_1257, c_s63_1258, c_s63_1259, c_s63_126, c_s63_1260, c_s63_1261, c_s63_127, c_s63_1270, c_s63_1271, c_s63_1274, c_s63_1275, c_s63_128, c_s63_1281, c_s63_1282, c_s63_1283, c_s63_1284, c_s63_1285, c_s63_1286, c_s63_1287, c_s63_129, c_s63_1290, c_s63_1291]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s63_11651, c_s63_11652, c_s63_1166, c_s63_117, c_s63_1175, c_s63_1176, c_s63_1177, c_s63_1178, c_s63_1179, c_s63_118, c_s63_1180, c_s63_1181, c_s63_1182, c_s63_1183, c_s63_1184, c_s63_1185, c_s63_1186, c_s63_11860, c_s63_11865, c_s63_1187, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_1188, c_s63_11880, c_s63_11885, c_s63_1189, c_s63_11890, c_s63_11895, c_s63_11896, c_s63_119].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s63_11650, c_s63_11651, c_s63_11652, c_s63_1166, c_s63_117, c_s63_1175, c_s63_1176, c_s63_1177, c_s63_1178, c_s63_1179, c_s63_118, c_s63_1180, c_s63_1181, c_s63_1182, c_s63_1183, c_s63_1184, c_s63_1185, c_s63_1186, c_s63_11860, c_s63_11865, c_s63_1187, c_s63_11870, c_s63_11871, c_s63_11872, c_s63_11875, c_s63_1188, c_s63_11880, c_s63_11885, c_s63_1189, c_s63_11890, c_s63_11895, c_s63_11896, c_s63_119].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s63_1190, c_s63_11900, c_s63_11905, c_s63_1191, c_s63_11910, c_s63_11915, c_s63_1192, c_s63_11920, c_s63_11925, c_s63_1193, c_s63_11930, c_s63_11935, c_s63_1194, c_s63_11940].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s63_11945, c_s63_1195, c_s63_11950, c_s63_11955, c_s63_11956, c_s63_1196, c_s63_11960, c_s63_11965, c_s63_1197, c_s63_11970, c_s63_11975, c_s63_11980, c_s63_11985, c_s63_11990].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s63_11995, c_s63_12, c_s63_120, c_s63_1200, c_s63_12000, c_s63_12005, c_s63_1201, c_s63_1203, c_s63_1204, c_s63_1205, c_s63_1206].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -5380,6 +5347,6 @@ theorem ok6 : [c_s63_124, c_s63_1250, c_s63_1251, c_s63_1252, c_s63_1253, c_s63_
 theorem ok7 : [c_s63_1256, c_s63_1257].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok8 : [c_s63_1258, c_s63_1259, c_s63_126, c_s63_1260, c_s63_1261, c_s63_127, c_s63_1270, c_s63_1271].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok9 : [c_s63_1274, c_s63_1275, c_s63_128, c_s63_1281, c_s63_1282].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok10 : [c_s63_1283, c_s63_1284, c_s63_1285, c_s63_1286, c_s63_1287, c_s63_129, c_s63_1290, c_s63_1291, c_s63_1292].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok10 : [c_s63_1283, c_s63_1284, c_s63_1285, c_s63_1286, c_s63_1287, c_s63_129, c_s63_1290, c_s63_1291].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N129

@@ -1102,7 +1102,7 @@ noncomputable def c_s21_67 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s21.67», "g/3", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T50.«s21.67», "g/4", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T50.«s21.67», "h", some 30⟩, rules := [{ kind := .duty, who := "import or export permittee", what := "comply with standard conditions in parts 13 and 14", quote := "standard conditions for your permit are set" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s21.67», "h/i", some 31⟩, rules := [{ kind := .effect, who := "import or export permit", what := "valid for designated period, not exceeding 5 years", amt := "5 years", quote := "valid for not more than 5 years" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s21.67», "i", some 31⟩, rules := [{ kind := .effect, who := "import or export permit", what := "valid for designated period, not exceeding 5 years", amt := "5 years", quote := "valid for not more than 5 years" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s21_70 : Coverage :=

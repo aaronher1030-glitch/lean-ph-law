@@ -388,7 +388,7 @@ noncomputable def c_s623_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s623.13», "f", some 13⟩, rules := [{ kind := .effect, who := "participant", what := "not relieved of obligation in contract easement or part", quote := "shall not relieve the program participant" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s623.13», "g", some 14⟩, rules := [{ kind := .duty, who := "WRPO", what := "provide for tree planting plan development with FS assistance", cond := ["appropriate"], quote := "provide for the development of a" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s623.13», "h", some 15⟩, rules := [{ kind := .duty, who := "WRPO", what := "provide for NRCS detailed plans development", cond := ["appropriate"], quote := "provide for the development by NRCS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s623.13», "h/i", some 16⟩, rules := [{ kind := .permission, who := "NRCS, FWS, and owner", what := "revise WRPO at any time", cond := ["all three parties concur"], quote := "Revisions of the WRPO to enhance" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s623.13», "i", some 16⟩, rules := [{ kind := .permission, who := "NRCS, FWS, and owner", what := "revise WRPO at any time", cond := ["all three parties concur"], quote := "Revisions of the WRPO to enhance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s623_14 : Coverage :=
@@ -671,7 +671,7 @@ noncomputable def c_s624_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s624.4», "f", some 16⟩, rules := [{ kind := .definition, who := "Natural occurrence", what := "natural disaster events including floods fires storms and drought", quote := "Natural occurrence includes, but is not" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s624.4», "g", some 17⟩, rules := [{ kind := .definition, who := "Project sponsor", what := "state local tribal entity with legal interest and required capabilities", refs := [⟨UsLaw.Usc.T25.«s450b», "", none⟩], quote := "Project sponsor means a State government" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s624.4», "h", some 18⟩, rules := [{ kind := .definition, who := "Watershed emergency", what := "adverse impacts when natural occurrence impairs watershed creating imminent threat", quote := "Watershed emergency means adverse impacts to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s624.4», "h/i", some 19⟩, rules := [{ kind := .definition, who := "Watershed impairment", what := "reduced watershed natural functions creating imminent threat to health life property", quote := "Watershed impairment means the situation that" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s624.4», "i", some 19⟩, rules := [{ kind := .definition, who := "Watershed impairment", what := "reduced watershed natural functions creating imminent threat to health life property", quote := "Watershed impairment means the situation that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s624_5 : Coverage :=
@@ -1201,7 +1201,7 @@ noncomputable def c_s63_109 : Coverage :=
         { kind := .duty, who := "Board", what := "confirm telephone votes promptly in writing", quote := "telephone votes shall be confirmed promptly" },
         { kind := .duty, who := "Board", what := "record all votes in Board minutes", quote := "All votes shall be recorded in" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s63.109», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Board member", what := "vote by proxy", quote := "There shall be no voting by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s63.109», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct meetings in accordance with approved bylaws", quote := "shall be in accordance with its" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s63.109», "i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct meetings in accordance with approved bylaws", quote := "shall be in accordance with its" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s63_11 : Coverage :=

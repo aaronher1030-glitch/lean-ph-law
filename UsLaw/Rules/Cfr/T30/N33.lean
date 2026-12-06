@@ -1499,7 +1499,7 @@ noncomputable def c_s254_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s254.42», "f", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "inform Chief, OSPD of exercise date at least 30 days prior", refs := [⟨UsLaw.Cfr.T30.«s254.42», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s254.42», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s254.42», "b/4", some 5⟩], quote := "You must inform the Chief, OSPD" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s254.42», "g", some 15⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "initiate unannounced drills periodically to test spill response preparedness", quote := "The Regional Supervisor periodically will initiate" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s254.42», "h", some 16⟩, rules := [{ kind := .power, who := "Chief, OSPD", what := "require changes in exercise frequency, location, equipment, or deployment procedures", quote := "The Chief, OSPD may require changes" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s254.42», "h/i", some 17⟩, rules := [{ kind := .effect, who := "PREP Guidelines compliance", what := "satisfies exercise requirements of section", refs := [⟨UsLaw.Cfr.T30.«s254.42», "", none⟩], quote := "PREP) Guidelines will satisfy the exercise" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s254.42», "i", some 17⟩, rules := [{ kind := .effect, who := "PREP Guidelines compliance", what := "satisfies exercise requirements of section", refs := [⟨UsLaw.Cfr.T30.«s254.42», "", none⟩], quote := "PREP) Guidelines will satisfy the exercise" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s254_43 : Coverage :=

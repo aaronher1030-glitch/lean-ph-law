@@ -129,7 +129,7 @@ noncomputable def c_s23_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s23.3», "g/1", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T15.«s23.3», "g/2", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T15.«s23.3», "h", some 15⟩, rules := [{ kind := .duty, who := "Department Contact Person", what := "conduct biannual meetings of departmental representatives", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s23.3», "h/i", some 16⟩, rules := [{ kind := .effect, who := "this regulation", what := "serve as sole program implementing regulation for DOC", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s23.3», "i", some 16⟩, rules := [{ kind := .effect, who := "this regulation", what := "serve as sole program implementing regulation for DOC", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s230_1 : Coverage :=

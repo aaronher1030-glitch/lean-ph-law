@@ -424,7 +424,7 @@ noncomputable def c_s700_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s700.1», "f", some 5⟩, rules := [{ kind := .effect, who := "contract building materials", what := "not consumer products", cond := ["consumer contracts to construct realty"], quote := "building materials to be used are" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s700.1», "g", some 6⟩, rules := [{ kind := .effect, who := "multiple-packaged items", what := "included in minimum dollar limits", cond := ["package cannot be broken below limit"], refs := [⟨UsLaw.Usc.T15.«s2302», "", none⟩, ⟨UsLaw.Usc.T15.«s2303», "", none⟩], quote := "minimum will be interpreted to include" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s700.1», "h", some 7⟩, rules := [{ kind := .duty, who := "warrantor", what := "comply with Act and rules", cond := ["warrants both repair parts and workmanship"], quote := "warranty must comply with the Act" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s700.1», "h/i", some 8⟩, rules := [{ kind := .effect, who := "exported consumer product", what := "not subject to FTC enforcement", exc := ["exported for military post exchanges"], refs := [⟨UsLaw.Usc.T15.«s2301», "13", some 17⟩], quote := "does not contemplate the enforcement of" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s700.1», "i", some 8⟩, rules := [{ kind := .effect, who := "exported consumer product", what := "not subject to FTC enforcement", exc := ["exported for military post exchanges"], refs := [⟨UsLaw.Usc.T15.«s2301», "13", some 17⟩], quote := "does not contemplate the enforcement of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s700_10 : Coverage :=

@@ -243,7 +243,7 @@ noncomputable def c_s95_15_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-10», "f", some 5⟩, rules := [{ kind := .duty, who := "systems under § 95.15-5(d)", what := "be fitted with delayed discharge alarm >= 20 seconds", exc := ["tanks, or <= 300 lbs with horizontal escape"], when := "installed on or after July 1, 1957", refs := [⟨UsLaw.Cfr.T46.«s95.15-5», "d", some 7⟩], quote := "shall be fitted with an approved" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-10», "g", some 6⟩, rules := [{ kind := .duty, who := "distribution valves and controls", what := "be approved and suitably protected", quote := "All distribution valves and controls shall" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-10», "h", some 7⟩, rules := [{ kind := .duty, who := "operation instructions", what := "be located at controls and cylinder storage room", quote := "Complete but simple instructions for the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s95.15-10», "h/i", some 8⟩, rules := [{ kind := .duty, who := "locked carbon dioxide supply enclosure", what := "keep key in adjacent break-glass box", quote := "a key to the space or" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s95.15-10», "i", some 8⟩, rules := [{ kind := .duty, who := "locked carbon dioxide supply enclosure", what := "keep key in adjacent break-glass box", quote := "a key to the space or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s95_15_15 : Coverage :=
@@ -276,7 +276,7 @@ noncomputable def c_s95_15_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-20», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide at least 2 inches space under cylinders", cond := ["subject to moisture"], amt := "2 inches", quote := "provide a space of at least 2 inches" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-20», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mount cylinders upright or within specified inclination limits", amt := "30 degrees, 80 degrees", quote := "Cylinders shall be mounted in an upright position" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.15-20», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide plugs or caps for cylinder outlets lacking check valves", quote := "plugs or caps shall be provided for closing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s95.15-20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fabricate, test, and mark CO2 cylinders under specified sections", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance with §§ 147.60" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s95.15-20», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fabricate, test, and mark CO2 cylinders under specified sections", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance with §§ 147.60" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s95_15_25 : Coverage :=
@@ -483,7 +483,7 @@ noncomputable def c_s95_16_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s95.16-5», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide manual local control at cylinders for remote systems", quote := "system must have a manual local control at" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.16-5», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide mechanical override for remotely operated releasing controls", quote := "remotely operated releasing controls must have mechanical override" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s95.16-5», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide automatic discharge when agent stored in protected space", cond := ["gross volume less than 6,000 cubic feet"], amt := "6000 cubic feet", refs := [⟨UsLaw.Cfr.T46.«s95.16-20», "", none⟩], quote := "automatic discharge is required for spaces having a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s95.16-5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "equip system with at least two designated manual pilot cylinders", cond := ["system uses pilot pressure to actuate three or more cylinders"], quote := "must be equipped with at least" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s95.16-5», "i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "equip system with at least two designated manual pilot cylinders", cond := ["system uses pilot pressure to actuate three or more cylinders"], quote := "must be equipped with at least" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s95_16_50 : Coverage :=

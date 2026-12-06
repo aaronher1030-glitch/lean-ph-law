@@ -96,7 +96,7 @@ noncomputable def c_s604_27 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s604.27», "f", some 12⟩, rules := [{ kind := .procedure, who := "party", what := "substantiate statements with facts and accompany with supporting documentation", refs := [⟨UsLaw.Cfr.T49.«s604.27», "c", some 9⟩, ⟨UsLaw.Cfr.T49.«s604.27», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s604.27», "e", some 11⟩], quote := "answer, reply, and rebuttal shall, like" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s604.27», "g", some 13⟩, rules := [{ kind := .procedure, who := "respondent", what := "admit, deny, state lack of knowledge, and assert affirmative defenses", refs := [⟨UsLaw.Cfr.T49.«s604.27», "c", some 9⟩], quote := "answer shall deny or admit the allegations" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s604.27», "h", some 14⟩, rules := [{ kind := .permission, who := "respondent", what := "include motion to dismiss with supporting memorandum in answer", refs := [⟨UsLaw.Cfr.T49.«s604.27», "c", some 9⟩], quote := "respondent's answer may include a motion to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s604.27», "h/i", some 15⟩, rules := [{ kind := .permission, who := "complainant", what := "withdraw complaint at any time by serving Notification of Withdrawal", quote := "complainant may withdraw a complaint at any" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s604.27», "i", some 15⟩, rules := [{ kind := .permission, who := "complainant", what := "withdraw complaint at any time by serving Notification of Withdrawal", quote := "complainant may withdraw a complaint at any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s604_28 : Coverage :=
@@ -698,7 +698,7 @@ noncomputable def c_s611_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s611.205», "f", some 5⟩, rules := [{ kind := .other, who := "project sponsor", what := "greater level of local financial commitment expected as project proceeds", quote := "As a candidate project proceeds through engineering," }] },
       { loc := ⟨UsLaw.Cfr.T49.«s611.205», "g", some 6⟩, rules := [{ kind := .power, who := "FTA", what := "amend local financial commitment criteria measures through policy guidance", quote := "FTA may amend the measures for these" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s611.205», "h", some 7⟩, rules := [{ kind := .procedure, who := "FTA", what := "report measures as high to low; rate New Starts share", refs := [⟨UsLaw.Cfr.T49.«s611.205», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s611.205», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s611.205», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s611.205», "d", some 3⟩, ⟨UsLaw.Usc.T49.«s5309», "", none⟩], quote := "ratings for paragraphs (a) through (d)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s611.205», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "FTA", what := "combine measure ratings into summary local financial commitment rating", quote := "The ratings for each measure described in" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s611.205», "i", some 8⟩, rules := [{ kind := .procedure, who := "FTA", what := "combine measure ratings into summary local financial commitment rating", quote := "The ratings for each measure described in" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s611_207 : Coverage :=
@@ -786,7 +786,7 @@ noncomputable def c_s611_305 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s611.305», "f", some 5⟩, rules := [{ kind := .power, who := "FTA", what := "amend local financial commitment criteria measures through policy guidance", quote := "FTA may amend the measures for these" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s611.305», "g", some 6⟩, rules := [{ kind := .other, who := "project sponsor", what := "greater level of local financial commitment expected during project development", quote := "As a candidate project proceeds through project" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s611.305», "h", some 7⟩, rules := [{ kind := .procedure, who := "FTA", what := "report measures as high to low; rate Small Starts share", refs := [⟨UsLaw.Cfr.T49.«s611.305», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s611.305», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s611.305», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s611.305», "d", some 3⟩, ⟨UsLaw.Usc.T49.«s5309», "", none⟩], quote := "ratings for paragraphs (a) through (d)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s611.305», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "FTA", what := "combine measure ratings into summary local financial commitment rating", quote := "The ratings for each measure described in" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s611.305», "i", some 8⟩, rules := [{ kind := .procedure, who := "FTA", what := "combine measure ratings into summary local financial commitment rating", quote := "The ratings for each measure described in" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s611_307 : Coverage :=

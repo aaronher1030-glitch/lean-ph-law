@@ -129,7 +129,7 @@ noncomputable def c_s401_300 : Coverage :=
 noncomputable def c_s401_310 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s401.310»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s401.310», "", none⟩, rules := [{ kind := .procedure, who := "voluntary association", what := "file pilotage pool application on form obtained from Director", refs := [⟨UsLaw.Cfr.T46.«s401.310», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s401.310», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s401.310», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s401.310», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s401.310», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s401.310», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s401.310», "g", some 6⟩, ⟨UsLaw.Cfr.T46.«s401.310», "h", some 7⟩, ⟨UsLaw.Cfr.T46.«s401.310», "h/i", some 8⟩], quote := "application by a voluntary association for" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s401.310», "", none⟩, rules := [{ kind := .procedure, who := "voluntary association", what := "file pilotage pool application on form obtained from Director", refs := [⟨UsLaw.Cfr.T46.«s401.310», "a", some 0⟩, ⟨UsLaw.Cfr.T46.«s401.310», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s401.310», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s401.310», "d", some 3⟩, ⟨UsLaw.Cfr.T46.«s401.310», "e", some 4⟩, ⟨UsLaw.Cfr.T46.«s401.310», "f", some 5⟩, ⟨UsLaw.Cfr.T46.«s401.310», "g", some 6⟩, ⟨UsLaw.Cfr.T46.«s401.310», "h", some 7⟩, ⟨UsLaw.Cfr.T46.«s401.310», "i", some 8⟩], quote := "application by a voluntary association for" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "c", some 2⟩, rules := [] },
@@ -138,7 +138,7 @@ noncomputable def c_s401_310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s401.310», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s401.310», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s401.310», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s401_320 : Coverage :=

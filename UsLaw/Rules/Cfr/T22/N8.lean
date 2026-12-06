@@ -7,7 +7,6 @@ import UsLaw.Cfr.T22.S8
 import UsLaw.Cfr.T5.S1
 import UsLaw.Usc.T12.S0
 import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T21.S2
 import UsLaw.Usc.T22.S3
 import UsLaw.Usc.T22.S4
@@ -26,6 +25,19 @@ import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T22.N8
 open UsLaw
+
+noncomputable def c_s96_86 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s96.86»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s96.86», "a", some 0⟩, rules := [{ kind := .effect, who := "temporary debarment order", what := "takes effect on specified date", quote := "order will take effect on the" },
+        { kind := .duty, who := "Secretary", what := "specify petition date at least three years later", quote := "will specify a date, not earlier" },
+        { kind := .permission, who := "agency or person", what := "petition Secretary for withdrawal of temporary debarment", when := "on or after specified date", quote := "petition the Secretary for withdrawal of" },
+        { kind := .permission, who := "agency or person", what := "reapply to prior or jurisdictional accrediting entity", cond := ["temporary debarment withdrawn"], quote := "may then reapply for accreditation or" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s96.86», "b", some 1⟩, rules := [{ kind := .effect, who := "permanent debarment order", what := "takes effect on date specified in order", quote := "order will take effect on the" },
+        { kind := .prohibition, who := "agency or person", what := "apply for accreditation approval or debarment termination", scope := "permanent debarment", quote := "will not be permitted to apply" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s96.86», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw debarment based on mistake of fact or error", refs := [⟨UsLaw.Cfr.T22.«s96.83», "c", some 6⟩], quote := "withdrawing a debarment if the Secretary" },
+        { kind := .duty, who := "Secretary", what := "notify accrediting entity and entities in § 96.83(c)", when := "upon withdrawing debarment", refs := [⟨UsLaw.Cfr.T22.«s96.83», "c", some 6⟩], quote := "Secretary will take appropriate steps to" }] }],
+    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s96_87 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s96.87»,
@@ -1356,18 +1368,10 @@ noncomputable def c_s140_7 : Coverage :=
         { kind := .duty, who := "agency providing assistance", what := "stipulate entity makes reasonable efforts to ensure assistance not diverted", cond := ["recipient not designated by agency"], quote := "agreement with the multilateral institution or international" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s140_8 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s140.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s140.8», "a", some 0⟩, rules := [{ kind := .effect, who := "proposed recipients of scholarships, fellowships, or participant training in covered country", what := "subject to review procedures, criteria, and violation rules in § 140.6", exc := ["falling under exception in § 140.7(c)"], refs := [⟨UsLaw.Cfr.T22.«s140.6», "", none⟩, ⟨UsLaw.Cfr.T22.«s140.7», "c", some 2⟩], quote := "are subject to the review procedures, criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s140.8», "b", some 1⟩, rules := [{ kind := .duty, who := "proposed recipients of scholarships, fellowships, or participant training in covered country", what := "certify no narcotics conviction, drug trafficking, or collusion in past ten years", when := "prior to approval", quote := "shall also be required to certify" },
-        { kind := .penalty, who := "assistance recipient", what := "criminal prosecution under 18 USC 1001 and withdrawal of assistance", cond := ["false certification made"], refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "may subject the assistance recipient to U.S." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s96_87, c_s96_88, c_s96_89, c_s96_9, c_s96_90, c_s96_91, c_s96_92, c_s96_93, c_s96_94, c_s97_1, c_s97_2, c_s97_3, c_s97_4, c_s97_5, c_s98_1, c_s98_2, c_s99_1, c_s99_2, c_s9a_1, c_s9a_2, c_s9a_3, c_s9a_4, c_s9a_5, c_s9a_6, c_s9a_7, c_s9a_8, c_s9b_1, c_s9b_2, c_s9b_3, c_s9b_4, c_s9b_5, c_s9b_6, c_s9b_7, c_s9b_8, c_s133_115, c_s133_200, c_s133_205, c_s133_210, c_s133_215, c_s133_220, c_s133_225, c_s133_230, c_s133_300, c_s133_400, c_s133_500, c_s133_505, c_s133_510, c_s133_515, c_s133_605, c_s133_610, c_s133_615, c_s133_620, c_s133_625, c_s133_630, c_s133_635, c_s133_640, c_s133_645, c_s133_650, c_s133_655, c_s133_660, c_s133_665, c_s133_670, c_s134_1, c_s134_11, c_s134_12, c_s134_13, c_s134_14, c_s134_2, c_s134_21, c_s134_22, c_s134_23, c_s134_24, c_s134_25, c_s134_26, c_s134_27, c_s134_28, c_s134_29, c_s134_3, c_s134_30, c_s134_4, c_s134_5, c_s134_6, c_s134_7, c_s134_8, c_s135_1, c_s135_2, c_s135_3, c_s135_4, c_s136_1, c_s136_2, c_s136_3, c_s136_4, c_s136_5, c_s136_6, c_s138_100, c_s138_105, c_s138_110, c_s138_200, c_s138_205, c_s138_210, c_s138_300, c_s138_400, c_s138_405, c_s138_410, c_s138_500, c_s138_600, c_s138_605, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s140_6, c_s140_7, c_s140_8]
+noncomputable def all : List Coverage := [c_s96_86, c_s96_87, c_s96_88, c_s96_89, c_s96_9, c_s96_90, c_s96_91, c_s96_92, c_s96_93, c_s96_94, c_s97_1, c_s97_2, c_s97_3, c_s97_4, c_s97_5, c_s98_1, c_s98_2, c_s99_1, c_s99_2, c_s9a_1, c_s9a_2, c_s9a_3, c_s9a_4, c_s9a_5, c_s9a_6, c_s9a_7, c_s9a_8, c_s9b_1, c_s9b_2, c_s9b_3, c_s9b_4, c_s9b_5, c_s9b_6, c_s9b_7, c_s9b_8, c_s133_115, c_s133_200, c_s133_205, c_s133_210, c_s133_215, c_s133_220, c_s133_225, c_s133_230, c_s133_300, c_s133_400, c_s133_500, c_s133_505, c_s133_510, c_s133_515, c_s133_605, c_s133_610, c_s133_615, c_s133_620, c_s133_625, c_s133_630, c_s133_635, c_s133_640, c_s133_645, c_s133_650, c_s133_655, c_s133_660, c_s133_665, c_s133_670, c_s134_1, c_s134_11, c_s134_12, c_s134_13, c_s134_14, c_s134_2, c_s134_21, c_s134_22, c_s134_23, c_s134_24, c_s134_25, c_s134_26, c_s134_27, c_s134_28, c_s134_29, c_s134_3, c_s134_30, c_s134_4, c_s134_5, c_s134_6, c_s134_7, c_s134_8, c_s135_1, c_s135_2, c_s135_3, c_s135_4, c_s136_1, c_s136_2, c_s136_3, c_s136_4, c_s136_5, c_s136_6, c_s138_100, c_s138_105, c_s138_110, c_s138_200, c_s138_205, c_s138_210, c_s138_300, c_s138_400, c_s138_405, c_s138_410, c_s138_500, c_s138_600, c_s138_605, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s140_6, c_s140_7]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s96_87, c_s96_88, c_s96_89, c_s96_9, c_s96_90, c_s96_91, c_s96_92, c_s96_93, c_s96_94, c_s97_1, c_s97_2, c_s97_3, c_s97_4, c_s97_5, c_s98_1, c_s98_2, c_s99_1, c_s99_2, c_s9a_1, c_s9a_2, c_s9a_3, c_s9a_4, c_s9a_5, c_s9a_6, c_s9a_7, c_s9a_8, c_s9b_1, c_s9b_2, c_s9b_3, c_s9b_4, c_s9b_5, c_s9b_6, c_s9b_7, c_s9b_8, c_s133_115, c_s133_200, c_s133_205, c_s133_210, c_s133_215, c_s133_220, c_s133_225, c_s133_230, c_s133_300, c_s133_400, c_s133_500, c_s133_505].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s133_510, c_s133_515, c_s133_605, c_s133_610, c_s133_615, c_s133_620, c_s133_625, c_s133_630, c_s133_635, c_s133_640, c_s133_645, c_s133_650, c_s133_655, c_s133_660, c_s133_665, c_s133_670, c_s134_1, c_s134_11, c_s134_12, c_s134_13, c_s134_14, c_s134_2, c_s134_21, c_s134_22, c_s134_23, c_s134_24, c_s134_25, c_s134_26, c_s134_27, c_s134_28, c_s134_29, c_s134_3, c_s134_30, c_s134_4, c_s134_5, c_s134_6, c_s134_7, c_s134_8, c_s135_1, c_s135_2, c_s135_3, c_s135_4, c_s136_1, c_s136_2, c_s136_3, c_s136_4, c_s136_5, c_s136_6, c_s138_100, c_s138_105, c_s138_110, c_s138_200, c_s138_205, c_s138_210, c_s138_300, c_s138_400, c_s138_405, c_s138_410, c_s138_500, c_s138_600, c_s138_605, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s140_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s140_7, c_s140_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s96_86, c_s96_87, c_s96_88, c_s96_89, c_s96_9, c_s96_90, c_s96_91, c_s96_92, c_s96_93, c_s96_94, c_s97_1, c_s97_2, c_s97_3, c_s97_4, c_s97_5, c_s98_1, c_s98_2, c_s99_1, c_s99_2, c_s9a_1, c_s9a_2, c_s9a_3, c_s9a_4, c_s9a_5, c_s9a_6, c_s9a_7, c_s9a_8, c_s9b_1, c_s9b_2, c_s9b_3, c_s9b_4, c_s9b_5, c_s9b_6, c_s9b_7, c_s9b_8, c_s133_115, c_s133_200, c_s133_205, c_s133_210, c_s133_215, c_s133_220, c_s133_225, c_s133_230, c_s133_300, c_s133_400, c_s133_500].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s133_505, c_s133_510, c_s133_515, c_s133_605, c_s133_610, c_s133_615, c_s133_620, c_s133_625, c_s133_630, c_s133_635, c_s133_640, c_s133_645, c_s133_650, c_s133_655, c_s133_660, c_s133_665, c_s133_670, c_s134_1, c_s134_11, c_s134_12, c_s134_13, c_s134_14, c_s134_2, c_s134_21, c_s134_22, c_s134_23, c_s134_24, c_s134_25, c_s134_26, c_s134_27, c_s134_28, c_s134_29, c_s134_3, c_s134_30, c_s134_4, c_s134_5, c_s134_6, c_s134_7, c_s134_8, c_s135_1, c_s135_2, c_s135_3, c_s135_4, c_s136_1, c_s136_2, c_s136_3, c_s136_4, c_s136_5, c_s136_6, c_s138_100, c_s138_105, c_s138_110, c_s138_200, c_s138_205, c_s138_210, c_s138_300, c_s138_400, c_s138_405, c_s138_410, c_s138_500, c_s138_600, c_s138_605, c_s140_1, c_s140_10, c_s140_11, c_s140_12, c_s140_13, c_s140_14, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s140_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s140_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N8

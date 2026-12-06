@@ -28,6 +28,12 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N82
 open UsLaw
 
+noncomputable def c_s49_11101 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s49.11101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s49.11101», "", none⟩, rules := [{ kind := .effect, who := "implementation plan for Yakama Nation", what := "contained in §§ 49.11101 through 49.11130; consists of Tribal and Federal measures", scope := "Yakama Reservation", refs := [⟨UsLaw.Cfr.T40.«s49.11102», "", none⟩], quote := "contain the implementation plan for the Confederated Tribes" }] }],
+    worded := [none] }
+
 noncomputable def c_s49_11102 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s49.11102»,
     items := [
@@ -1693,7 +1699,7 @@ noncomputable def c_s49_4166 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s49.4166», "g/3", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "monitor visible smoke during combustor or flare operation", when := "quarterly", amt := "2 hours", refs := [⟨UsLaw.Cfr.T40.«s49.4166», "g", some 6⟩], quote := "Monitor for visible smoke during operation" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s49.4166», "g/4", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "respond to pilot flame, igniter, or monitor failure", refs := [⟨UsLaw.Cfr.T40.«s49.4166», "g", some 6⟩], quote := "Respond to any observation of any" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s49.4166», "h", some 11⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use SCADA system to monitor and record data", refs := [⟨UsLaw.Cfr.T40.«s49.4166», "", none⟩, ⟨UsLaw.Cfr.T40.«s49.4167», "", none⟩], quote := "may use a Supervisory Control and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s49.4166», "h/i", some 12⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use equivalent monitoring methods approved by EPA", quote := "may use equivalent methods of monitoring" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s49.4166», "i", some 12⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use equivalent monitoring methods approved by EPA", quote := "may use equivalent methods of monitoring" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s49_4167 : Coverage :=
@@ -2356,7 +2362,7 @@ noncomputable def c_s49_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s49.9», "g", some 8⟩, rules := [{ kind := .effect, who := "Indian tribe", what := "eligible to be treated as State under § 49.3", cond := ["Regional Administrator determines § 49.6 met"], refs := [⟨UsLaw.Cfr.T40.«s49.6», "", none⟩, ⟨UsLaw.Cfr.T40.«s49.3», "", none⟩], quote := "eligible to be treated in the" },
         { kind := .effect, who := "eligibility determination", what := "extends to exterior reservation boundaries and other tribal areas", refs := [⟨UsLaw.Cfr.T40.«s49.6», "", none⟩, ⟨UsLaw.Cfr.T40.«s49.3», "", none⟩], quote := "eligibility will extend to all areas" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s49.9», "h", some 9⟩, rules := [{ kind := .duty, who := "EPA", what := "review tribal Clean Air Act program like State submittal", refs := [⟨UsLaw.Cfr.T40.«s49.4», "", none⟩], quote := "will be reviewed by EPA in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s49.9», "h/i", some 10⟩, rules := [{ kind := .duty, who := "EPA Regional Administrator", what := "return incomplete or disapproved application with deficiencies summary", quote := "Regional Administrator shall return an incomplete" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s49.9», "i", some 10⟩, rules := [{ kind := .duty, who := "EPA Regional Administrator", what := "return incomplete or disapproved application with deficiencies summary", quote := "Regional Administrator shall return an incomplete" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s49_9861 : Coverage :=
@@ -2660,19 +2666,13 @@ noncomputable def c_s49_9988 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s49.9988», "", none⟩, rules := [{ kind := .duty, who := "new major stationary sources and major modifications", what := "obtain permits to construct pursuant to 40 CFR 52.21", refs := [⟨UsLaw.Cfr.T40.«s52.21», "", none⟩], quote := "Permits to construct are required for new major" }] }],
     worded := [none] }
 
-noncomputable def c_s49_9989 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s49.9989»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s49.9989», "", none⟩, rules := [{ kind := .duty, who := "sources not subject to 40 CFR Part 71", what := "obtain permits to operate in accordance with § 49.139", refs := [⟨UsLaw.Cfr.T40.«s49.139», "", none⟩], quote := "Permits to operate are required for sources not" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s49_11102, c_s49_11105, c_s49_11106, c_s49_11108, c_s49_11109, c_s49_11110, c_s49_121, c_s49_122, c_s49_123, c_s49_124, c_s49_125, c_s49_126, c_s49_127, c_s49_128, c_s49_129, c_s49_130, c_s49_131, c_s49_132, c_s49_133, c_s49_134, c_s49_135, c_s49_137, c_s49_138, c_s49_139, c_s49_151, c_s49_152, c_s49_153, c_s49_154, c_s49_155, c_s49_156, c_s49_157, c_s49_158, c_s49_159, c_s49_160, c_s49_161, c_s49_162, c_s49_163, c_s49_164, c_s49_166, c_s49_167, c_s49_168, c_s49_169, c_s49_170, c_s49_171, c_s49_172, c_s49_173, c_s49_2, c_s49_201, c_s49_202, c_s49_3, c_s49_4, c_s49_4161, c_s49_4162, c_s49_4163, c_s49_4164, c_s49_4165, c_s49_4166, c_s49_4167, c_s49_4168, c_s49_4169, c_s49_4170, c_s49_4171, c_s49_4172, c_s49_4173, c_s49_4174, c_s49_4175, c_s49_4176, c_s49_4177, c_s49_4178, c_s49_4179, c_s49_4180, c_s49_4181, c_s49_4182, c_s49_4183, c_s49_4184, c_s49_4200, c_s49_471, c_s49_5, c_s49_5511, c_s49_5512, c_s49_5514, c_s49_5515, c_s49_6, c_s49_7, c_s49_8, c_s49_9, c_s49_9861, c_s49_9862, c_s49_9865, c_s49_9866, c_s49_9868, c_s49_9869, c_s49_9870, c_s49_9891, c_s49_9892, c_s49_9895, c_s49_9896, c_s49_9898, c_s49_9899, c_s49_9900, c_s49_9921, c_s49_9922, c_s49_9925, c_s49_9926, c_s49_9928, c_s49_9929, c_s49_9930, c_s49_9951, c_s49_9952, c_s49_9955, c_s49_9956, c_s49_9958, c_s49_9959, c_s49_9960, c_s49_9981, c_s49_9982, c_s49_9985, c_s49_9986, c_s49_9988, c_s49_9989]
+noncomputable def all : List Coverage := [c_s49_11101, c_s49_11102, c_s49_11105, c_s49_11106, c_s49_11108, c_s49_11109, c_s49_11110, c_s49_121, c_s49_122, c_s49_123, c_s49_124, c_s49_125, c_s49_126, c_s49_127, c_s49_128, c_s49_129, c_s49_130, c_s49_131, c_s49_132, c_s49_133, c_s49_134, c_s49_135, c_s49_137, c_s49_138, c_s49_139, c_s49_151, c_s49_152, c_s49_153, c_s49_154, c_s49_155, c_s49_156, c_s49_157, c_s49_158, c_s49_159, c_s49_160, c_s49_161, c_s49_162, c_s49_163, c_s49_164, c_s49_166, c_s49_167, c_s49_168, c_s49_169, c_s49_170, c_s49_171, c_s49_172, c_s49_173, c_s49_2, c_s49_201, c_s49_202, c_s49_3, c_s49_4, c_s49_4161, c_s49_4162, c_s49_4163, c_s49_4164, c_s49_4165, c_s49_4166, c_s49_4167, c_s49_4168, c_s49_4169, c_s49_4170, c_s49_4171, c_s49_4172, c_s49_4173, c_s49_4174, c_s49_4175, c_s49_4176, c_s49_4177, c_s49_4178, c_s49_4179, c_s49_4180, c_s49_4181, c_s49_4182, c_s49_4183, c_s49_4184, c_s49_4200, c_s49_471, c_s49_5, c_s49_5511, c_s49_5512, c_s49_5514, c_s49_5515, c_s49_6, c_s49_7, c_s49_8, c_s49_9, c_s49_9861, c_s49_9862, c_s49_9865, c_s49_9866, c_s49_9868, c_s49_9869, c_s49_9870, c_s49_9891, c_s49_9892, c_s49_9895, c_s49_9896, c_s49_9898, c_s49_9899, c_s49_9900, c_s49_9921, c_s49_9922, c_s49_9925, c_s49_9926, c_s49_9928, c_s49_9929, c_s49_9930, c_s49_9951, c_s49_9952, c_s49_9955, c_s49_9956, c_s49_9958, c_s49_9959, c_s49_9960, c_s49_9981, c_s49_9982, c_s49_9985, c_s49_9986, c_s49_9988]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s49_11102, c_s49_11105, c_s49_11106, c_s49_11108, c_s49_11109, c_s49_11110, c_s49_121, c_s49_122, c_s49_123, c_s49_124, c_s49_125, c_s49_126, c_s49_127, c_s49_128, c_s49_129, c_s49_130, c_s49_131, c_s49_132, c_s49_133, c_s49_134, c_s49_135, c_s49_137, c_s49_138].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s49_11101, c_s49_11102, c_s49_11105, c_s49_11106, c_s49_11108, c_s49_11109, c_s49_11110, c_s49_121, c_s49_122, c_s49_123, c_s49_124, c_s49_125, c_s49_126, c_s49_127, c_s49_128, c_s49_129, c_s49_130, c_s49_131, c_s49_132, c_s49_133, c_s49_134, c_s49_135, c_s49_137, c_s49_138].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s49_139, c_s49_151, c_s49_152, c_s49_153, c_s49_154, c_s49_155, c_s49_156, c_s49_157, c_s49_158, c_s49_159].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s49_160, c_s49_161, c_s49_162, c_s49_163, c_s49_164, c_s49_166, c_s49_167, c_s49_168, c_s49_169, c_s49_170, c_s49_171].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s49_172, c_s49_173, c_s49_2, c_s49_201, c_s49_202, c_s49_3, c_s49_4, c_s49_4161, c_s49_4162, c_s49_4163, c_s49_4164, c_s49_4165, c_s49_4166, c_s49_4167, c_s49_4168, c_s49_4169, c_s49_4170, c_s49_4171, c_s49_4172, c_s49_4173].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s49_4174, c_s49_4175, c_s49_4176, c_s49_4177, c_s49_4178, c_s49_4179, c_s49_4180, c_s49_4181, c_s49_4182, c_s49_4183, c_s49_4184, c_s49_4200, c_s49_471, c_s49_5, c_s49_5511, c_s49_5512, c_s49_5514, c_s49_5515, c_s49_6, c_s49_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s49_8, c_s49_9, c_s49_9861, c_s49_9862, c_s49_9865, c_s49_9866, c_s49_9868, c_s49_9869, c_s49_9870, c_s49_9891, c_s49_9892, c_s49_9895, c_s49_9896, c_s49_9898, c_s49_9899, c_s49_9900, c_s49_9921, c_s49_9922, c_s49_9925, c_s49_9926, c_s49_9928, c_s49_9929, c_s49_9930, c_s49_9951, c_s49_9952, c_s49_9955, c_s49_9956, c_s49_9958, c_s49_9959, c_s49_9960, c_s49_9981, c_s49_9982, c_s49_9985, c_s49_9986, c_s49_9988, c_s49_9989].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s49_8, c_s49_9, c_s49_9861, c_s49_9862, c_s49_9865, c_s49_9866, c_s49_9868, c_s49_9869, c_s49_9870, c_s49_9891, c_s49_9892, c_s49_9895, c_s49_9896, c_s49_9898, c_s49_9899, c_s49_9900, c_s49_9921, c_s49_9922, c_s49_9925, c_s49_9926, c_s49_9928, c_s49_9929, c_s49_9930, c_s49_9951, c_s49_9952, c_s49_9955, c_s49_9956, c_s49_9958, c_s49_9959, c_s49_9960, c_s49_9981, c_s49_9982, c_s49_9985, c_s49_9986, c_s49_9988].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N82

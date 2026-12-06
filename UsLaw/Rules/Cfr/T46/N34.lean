@@ -85,7 +85,7 @@ noncomputable def c_s42_13_30 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s42.13-30», "f", some 17⟩, rules := [{ kind := .exemption, who := "vessel assigned greater than minimum freeboard", what := "mark only fresh water load line", cond := ["load line marked at or below lowest seasonal line"], quote := "only the fresh water load line need" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s42.13-30», "g", some 18⟩, rules := [{ kind := .exemption, who := "sailing vessels", what := "mark only fresh water and winter North Atlantic load lines", quote := "sailing vessels only the fresh water load" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s42.13-30», "h", some 19⟩, rules := [{ kind := .duty, who := "vessel", what := "mark winter North Atlantic load line as W", cond := ["identical with winter load line for same vertical line"], quote := "this load line shall be marked W" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s42.13-30», "h/i", some 20⟩, rules := [{ kind := .permission, who := "assigning authority", what := "mark additional required lines at right angles abaft vertical line", refs := [⟨UsLaw.Cfr.T46.«s42.13-30», "a", some 0⟩], quote := "Additional load lines required by other international" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s42.13-30», "i", some 20⟩, rules := [{ kind := .permission, who := "assigning authority", what := "mark additional required lines at right angles abaft vertical line", refs := [⟨UsLaw.Cfr.T46.«s42.13-30», "a", some 0⟩], quote := "Additional load lines required by other international" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s42_13_35 : Coverage :=

@@ -406,7 +406,7 @@ noncomputable def c_s389_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s389.5», "f", some 8⟩, rules := [{ kind := .duty, who := "Maritime Administration", what := "issue determination of non-availability", cond := ["no suitable coastwise-qualified vessel reasonably available"], quote := "will issue a determination of non-availability" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s389.5», "g", some 9⟩, rules := [{ kind := .duty, who := "Maritime Administration", what := "issue determination within 90 days of Federal Register notice", when := "within 90 days from application notice", amt := "90 days", quote := "will be issued within ninety (90)" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s389.5», "h", some 10⟩, rules := [{ kind := .effect, who := "determination of non-availability", what := "expires 120 days after issuance unless extended", amt := "120 days", quote := "will expire one-hundred and twenty (120)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s389.5», "h/i", some 11⟩, rules := [{ kind := .purpose, who := "Maritime Administration", what := "determinations do not set new Federal maritime precedents", quote := "should not be interpreted as a" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s389.5», "i", some 11⟩, rules := [{ kind := .purpose, who := "Maritime Administration", what := "determinations do not set new Federal maritime precedents", quote := "should not be interpreted as a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s39_1001 : Coverage :=
@@ -1189,7 +1189,7 @@ noncomputable def c_s391_3 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s391.3»,
     items := [
       { loc := ⟨UsLaw.Cfr.T46.«s391.3», "a", some 0⟩, rules := [{ kind := .other, who := "Secretary of Transportation", what := "describes statutory framework for nontaxability of deposits", refs := [⟨UsLaw.Cfr.T46.«s391.2», "", none⟩], quote := "Section 607(d) of the Act sets" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s391.3», "b", some 1⟩, rules := [{ kind := .effect, who := "party", what := "reduces taxable income by deposited agreement vessel earnings", refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T46.«s391.3», "h/i", some 29⟩], quote := "taxable income of the party" },
+      { loc := ⟨UsLaw.Cfr.T46.«s391.3», "b", some 1⟩, rules := [{ kind := .effect, who := "party", what := "reduces taxable income by deposited agreement vessel earnings", refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T46.«s391.3», "i", some 29⟩], quote := "taxable income of the party" },
         { kind := .effect, who := "party", what := "excludes agreement vessel net proceeds gain from gross income", cond := ["amount equal to net proceeds deposited"], refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/1/iii", some 4⟩], quote := "is not to be taken into" },
         { kind := .effect, who := "party", what := "excludes fund investment earnings from gross income", cond := ["amount equal to earnings deposited"], refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/1/iv", some 5⟩], quote := "shall not be taken into account" },
         { kind := .effect, who := "party", what := "determines ratable monthly original issue discount without section 607(d)(1)(C)", quote := "ratable monthly portion of original issue" },
@@ -1201,7 +1201,7 @@ noncomputable def c_s391_3 : Coverage :=
         { kind := .effect, who := "party", what := "deems timely deposits made on date of actual deposit", exc := ["paragraph (b)(4)(ii), (iii), 391.2(a)(2)(i), or 391.10(b)"], refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T46.«s391.10», "b", some 1⟩], quote := "deemed to have been made on" },
         { kind := .effect, who := "taxpayer", what := "deems certain qualifying deposits made on actual date or year-end", quote := "shall be deemed to have been" },
         { kind := .effect, who := "taxpayer", what := "deems qualifying deposits made on actual date or year-end", when := "on or before January 9, 1973", quote := "shall be deemed to have been made" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s391.3», "h/i", some 29⟩, rules := [{ kind := .effect, who := "party", what := "calculates foreign tax credit limitation after applying section 607(d)", refs := [⟨UsLaw.Usc.T26.«s901», "", none⟩, ⟨UsLaw.Usc.T26.«s904», "", none⟩], quote := "party's taxable income from any source" },
+      { loc := ⟨UsLaw.Cfr.T46.«s391.3», "i", some 29⟩, rules := [{ kind := .effect, who := "party", what := "calculates foreign tax credit limitation after applying section 607(d)", refs := [⟨UsLaw.Usc.T26.«s901», "", none⟩, ⟨UsLaw.Usc.T26.«s904», "", none⟩], quote := "party's taxable income from any source" },
         { kind := .effect, who := "agreement vessel deposit", what := "apportioned to foreign source income via gross income fraction", refs := [⟨UsLaw.Cfr.T46.«s391.2», "a/2/i/b/2", some 11⟩], quote := "allocable to sources without the United" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s391.3», "d", some 24⟩, rules := [{ kind := .effect, who := "party", what := "excludes amounts held in fund from accumulated taxable income", refs := [⟨UsLaw.Usc.T26.«s531», "", none⟩], quote := "are not to be taken into" },
         { kind := .effect, who := "amounts in fund", what := "deemed held for qualified vessel acquisition, construction, or debt", quote := "considered held for the purpose of" }] },

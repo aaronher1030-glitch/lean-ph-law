@@ -321,7 +321,7 @@ noncomputable def c_s101_8_303 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s101-8.303», "f", some 17⟩, rules := [{ kind := .effect, who := "aid, benefit, or service", what := "includes any provided in facility federally acquired or improved", quote := "includes any aid, benefit, or service" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s101-8.303», "g", some 18⟩, rules := [{ kind := .exemption, who := "recipient", what := "excluding nonhandicapped or specific class when limited by authority", quote := "is not prohibited by this subpart." }] },
       { loc := ⟨UsLaw.Cfr.T41.«s101-8.303», "h", some 19⟩, rules := [{ kind := .duty, who := "Recipients", what := "ensure communications are available to persons with impaired senses", quote := "Recipients shall take appropriate steps to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s101-8.303», "h/i", some 20⟩, rules := [{ kind := .effect, who := "enumeration", what := "specific prohibitions do not limit § 101-8.302 generality", refs := [⟨UsLaw.Cfr.T41.«s101-8.302», "", none⟩], quote := "does not limit the generality of" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s101-8.303», "i", some 20⟩, rules := [{ kind := .effect, who := "enumeration", what := "specific prohibitions do not limit § 101-8.302 generality", refs := [⟨UsLaw.Cfr.T41.«s101-8.302», "", none⟩], quote := "does not limit the generality of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s101_8_304 : Coverage :=
@@ -757,7 +757,7 @@ noncomputable def c_s102_118_140 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.140», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "develop adjudication policies and procedures", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.140», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "create unique agency numbering system", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.140», "h", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "provide detailed rejection notices to TSPs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-118.140», "h/i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include transportation audit clause in reimbursable contracts", amt := "> $100", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-118.140», "i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include transportation audit clause in reimbursable contracts", amt := "> $100", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s60_30_3 : Coverage :=
@@ -981,7 +981,7 @@ noncomputable def c_s60_300_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.20», "f", some 5⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to fringe benefits available by virtue of employment", refs := [⟨UsLaw.Cfr.T41.«s60-300.20», "", none⟩], quote := "Fringe benefits available by virtue of" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.20», "g", some 6⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to selection and financial support for training", refs := [⟨UsLaw.Cfr.T41.«s60-300.20», "", none⟩], quote := "Selection and financial support for training" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.20», "h", some 7⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to contractor-sponsored activities including social and recreational programs", refs := [⟨UsLaw.Cfr.T41.«s60-300.20», "", none⟩], quote := "Activities sponsored by the contractor including" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s60-300.20», "h/i", some 8⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to any other term, condition, or privilege of employment", refs := [⟨UsLaw.Cfr.T41.«s60-300.20», "", none⟩], quote := "Any other term, condition, or privilege" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s60-300.20», "i", some 8⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to any other term, condition, or privilege of employment", refs := [⟨UsLaw.Cfr.T41.«s60-300.20», "", none⟩], quote := "Any other term, condition, or privilege" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s60_300_21 : Coverage :=
@@ -1000,7 +1000,7 @@ noncomputable def c_s60_300_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.21», "f/3", some 13⟩, rules := [{ kind := .effect, who := "qualified disabled veteran or pre-JVA special disabled veteran", what := "not considered qualified if rejecting essential reasonable accommodation prevents performance", quote := "will not be considered a qualified" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.21», "g", some 14⟩, rules := [{ kind := .prohibition, who := "contractor", what := "use selection criteria screening out veterans unless job-related and business necessity", refs := [⟨UsLaw.Usc.T38.«s4212», "", none⟩], quote := "unlawful for the contractor to use" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-300.21», "h", some 17⟩, rules := [{ kind := .duty, who := "contractor", what := "select and administer tests effectively reflecting skills rather than impairment", exc := ["sensory, manual, speaking skills are tested"], quote := "unlawful for the contractor to fail" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s60-300.21», "h/i", some 18⟩, rules := [{ kind := .prohibition, who := "contractor", what := "reduce compensation offered to veterans because of external disability or pension", quote := "unlawful for the contractor to reduce" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s60-300.21», "i", some 18⟩, rules := [{ kind := .prohibition, who := "contractor", what := "reduce compensation offered to veterans because of external disability or pension", quote := "unlawful for the contractor to reduce" }] }],
     worded := [none, some 0, some 1, some 2, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 17, some 18] }
 
 noncomputable def c_s60_300_22 : Coverage :=

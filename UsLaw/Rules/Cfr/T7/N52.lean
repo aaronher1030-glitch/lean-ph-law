@@ -1003,7 +1003,7 @@ noncomputable def c_s301_86_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s301.86-2», "f", some 5⟩, rules := [{ kind := .definition, who := "regulated article", what := "soil, compost, humus, muck, peat, manure, and associated products", quote := "Soil, compost, humus, muck, peat" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s301.86-2», "g", some 6⟩, rules := [{ kind := .definition, who := "regulated article", what := "hay, straw, and fodder", quote := "Hay, straw, and fodder." }] },
       { loc := ⟨UsLaw.Cfr.T7.«s301.86-2», "h", some 7⟩, rules := [{ kind := .definition, who := "regulated article", what := "equipment or conveyance from infested or associated field carrying soil", quote := "Any equipment or conveyance used in an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s301.86-2», "h/i", some 8⟩, rules := [{ kind := .power, who := "inspector", what := "designate additional items presenting risk of spreading nematode", when := "after written notification", quote := "Any other product, article, or means" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s301.86-2», "i", some 8⟩, rules := [{ kind := .power, who := "inspector", what := "designate additional items presenting risk of spreading nematode", when := "after written notification", quote := "Any other product, article, or means" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s301_86_3 : Coverage :=

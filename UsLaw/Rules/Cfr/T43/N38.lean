@@ -56,7 +56,7 @@ noncomputable def c_s3191_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3191.2», "f", some 5⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "provide in delegation for annual program review", quote := "The delegation shall provide for annual" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3191.2», "g", some 6⟩, rules := [{ kind := .duty, who := "Bureau of Land Management", what := "provide in delegation for annual budget and program reporting", quote := "The delegation shall provide for annual budget" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3191.2», "h", some 7⟩, rules := [{ kind := .right, who := "Director, BLM", what := "make inspections on Federal and Indian leases inspected by State", quote := "The Director reserves the right to make" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3191.2», "h/i", some 8⟩, rules := [{ kind := .right, who := "Director, BLM", what := "act independently to carry out legal responsibilities", quote := "The Director reserves the right to act" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3191.2», "i", some 8⟩, rules := [{ kind := .right, who := "Director, BLM", what := "act independently to carry out legal responsibilities", quote := "The Director reserves the right to act" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3191_3_1 : Coverage :=
@@ -543,7 +543,7 @@ noncomputable def c_s3200_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3200.4», "f", some 5⟩, rules := [{ kind := .duty, who := "person taking actions or operations under part", what := "comply with conditions of approval", quote := "Conditions of approval;" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3200.4», "g", some 6⟩, rules := [{ kind := .duty, who := "person taking actions or operations under part", what := "comply with verbal orders from BLM confirmed in writing", quote := "Verbal orders from BLM that will be" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3200.4», "h", some 7⟩, rules := [{ kind := .duty, who := "person taking actions or operations under part", what := "comply with other instructions from BLM", quote := "Other instructions from BLM; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3200.4», "h/i", some 8⟩, rules := [{ kind := .duty, who := "person taking actions", what := "comply with any other applicable laws and regulations", quote := "Any other applicable laws and regulations." }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3200.4», "i", some 8⟩, rules := [{ kind := .duty, who := "person taking actions", what := "comply with any other applicable laws and regulations", quote := "Any other applicable laws and regulations." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3200_5 : Coverage :=
@@ -1008,7 +1008,7 @@ noncomputable def c_s3207_12 : Coverage :=
         { kind := .power, who := "BLM", what := "approve work and expenditures claimed before crediting", refs := [⟨UsLaw.Cfr.T43.«s3207.12», "f", some 14⟩, ⟨UsLaw.Cfr.T43.«s3207.12», "g", some 18⟩], quote := "We must approve the type of work" },
         { kind := .duty, who := "BLM", what := "notify lessee if requirements have not been met", refs := [⟨UsLaw.Cfr.T43.«s3207.12», "f", some 14⟩, ⟨UsLaw.Cfr.T43.«s3207.12», "g", some 18⟩], quote := "We will notify you if you have" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3207.12», "h", some 19⟩, rules := [{ kind := .duty, who := "BLM", what := "terminate lease at end of year", cond := ["lessee fails requirements and lacks drilling extension"], refs := [⟨UsLaw.Cfr.T43.«s3207.13», "", none⟩], quote := "BLM will terminate your lease at the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3207.12», "h/i", some 20⟩, rules := [{ kind := .effect, who := "work expenditure and in-lieu amounts", what := "updated every 3 calendar years by GDP deflator", amt := "3 years", quote := "automatically be updated" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3207.12», "i", some 20⟩, rules := [{ kind := .effect, who := "work expenditure and in-lieu amounts", what := "updated every 3 calendar years by GDP deflator", amt := "3 years", quote := "automatically be updated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s3207_13 : Coverage :=

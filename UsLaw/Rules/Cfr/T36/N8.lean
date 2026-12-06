@@ -387,7 +387,7 @@ noncomputable def c_s1254_88 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1254.88», "f", some 5⟩, rules := [{ kind := .effect, who := "NARA", what := "not responsible for hook-up, compatibility, quality", quote := "not responsible for assisting with “hook-up”" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1254.88», "g", some 6⟩, rules := [{ kind := .duty, who := "research room attendant", what := "mark personal media NARA-approved personal property", when := "brought into unrestricted area", quote := "marks the recording media “NARA-approved personal" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1254.88», "h", some 7⟩, rules := [{ kind := .permission, who := "researcher", what := "reserve video copying station for 90 minutes", amt := "90 minutes, fee in 1258.12", refs := [⟨UsLaw.Cfr.T36.«s1258.12», "", none⟩], quote := "reserve a NARA-furnished video copying station" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1254.88», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "researcher", what := "take personal recording device into restricted area", scope := "restricted viewing area", quote := "not take any personal recording device or" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s1254.88», "i", some 8⟩, rules := [{ kind := .prohibition, who := "researcher", what := "take personal recording device into restricted area", scope := "restricted viewing area", quote := "not take any personal recording device or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1254_90 : Coverage :=

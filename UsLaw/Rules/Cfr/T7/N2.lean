@@ -225,7 +225,7 @@ noncomputable def c_s1_411 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.411», "f", some 7⟩, rules := [{ kind := .definition, who := "Judge", what := "Administrative Law Judge appointed and assigned to proceeding", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Judge means any Administrative Law Judge" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.411», "g", some 8⟩, rules := [{ kind := .definition, who := "Judicial Officer", what := "official delegated authority or Secretary if exercising authority", refs := [⟨UsLaw.Usc.T7.«s450c», "", none⟩], quote := "Judicial Officer means an official of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.411», "h", some 9⟩, rules := [{ kind := .definition, who := "Party of record or Party", what := "applicant, holder, and timely written comment submitters", quote := "Party of record or Party is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.411», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Sourcing Area Application", what := "application for sourcing area or for formal review", quote := "Sourcing Area Application means the application" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1.411», "i", some 10⟩, rules := [{ kind := .definition, who := "Sourcing Area Application", what := "application for sourcing area or for formal review", quote := "Sourcing Area Application means the application" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1_412 : Coverage :=
@@ -1510,7 +1510,7 @@ noncomputable def c_s1_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.8», "g/2", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.8», "g/3", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.8», "h", some 23⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter of lawsuit compelling disclosure", when := "requester files lawsuit", refs := [⟨UsLaw.Cfr.T7.«s1.8», "b/1", some 2⟩], quote := "will promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.8», "h/i", some 24⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of submitter notices or lawsuit", quote := "must notify the requester whenever it" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1.8», "i", some 24⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of submitter notices or lawsuit", quote := "must notify the requester whenever it" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s1_800 : Coverage :=

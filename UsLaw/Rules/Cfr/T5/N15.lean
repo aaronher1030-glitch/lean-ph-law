@@ -34,9 +34,9 @@ noncomputable def c_s841_504 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s841.504», "f", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "report deductions and contributions each pay period", quote := "An agency must report the" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.504», "g", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "make other prescribed reports of costs and contributions", quote := "An agency must make such" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.504», "h", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "remit in full total normal cost amount", when := "received on day of employee pay", quote := "An agency must remit in" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "h/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "h/i/1", some 11⟩, rules := [{ kind := .duty, who := "employing agency", what := "certify hours entitled to basic pay", when := "upon death of less than full-time employee", refs := [⟨UsLaw.Cfr.T5.«s841.504», "h/i", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "h/i/2", some 12⟩, rules := [{ kind := .duty, who := "employing agency", what := "certify number of hours in tour of duty", cond := ["employee tour of duty was part time"], when := "upon death of less than full-time employee", refs := [⟨UsLaw.Cfr.T5.«s841.504», "h/i", some 10⟩], quote := "the number of hours of work" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "i/1", some 11⟩, rules := [{ kind := .duty, who := "employing agency", what := "certify hours entitled to basic pay", when := "upon death of less than full-time employee", refs := [⟨UsLaw.Cfr.T5.«s841.504», "i", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s841.504», "i/2", some 12⟩, rules := [{ kind := .duty, who := "employing agency", what := "certify number of hours in tour of duty", cond := ["employee tour of duty was part time"], when := "upon death of less than full-time employee", refs := [⟨UsLaw.Cfr.T5.«s841.504», "i", some 10⟩], quote := "the number of hours of work" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s841_505 : Coverage :=

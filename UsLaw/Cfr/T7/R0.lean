@@ -335,7 +335,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T7.«s1.169», "c", some 5⟩, ⟨UsLaw.Cfr.T7.«s1.170», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T7.«s1.169», "c", some 5⟩, ⟨UsLaw.Cfr.T7.«s1.175», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T7.«s1.170», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.168», "g/2", some 22⟩⟩,
-  ⟨⟨UsLaw.Cfr.T7.«s1.170», "h/i", some 8⟩, ⟨UsLaw.Cfr.T7.«s1.175», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T7.«s1.170», "i", some 8⟩, ⟨UsLaw.Cfr.T7.«s1.175», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T7.«s1.171», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.169», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T7.«s1.171», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.170», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T7.«s1.180», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.132», "", none⟩⟩,

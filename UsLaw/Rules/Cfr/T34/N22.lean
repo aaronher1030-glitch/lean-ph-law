@@ -1254,7 +1254,7 @@ noncomputable def c_s681_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s681.5», "f", some 18⟩, rules := [{ kind := .duty, who := "accelerated medical, dental, or osteopathic student", what := "be enrolled in last 4 years", scope := "6-year program direct from secondary", quote := "must be enrolled in the last" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s681.5», "g", some 19⟩, rules := [{ kind := .duty, who := "student borrower", what := "agree to use loan funds solely for educational expenses", quote := "agree that all funds received under" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s681.5», "h", some 20⟩, rules := [{ kind := .duty, who := "student borrower", what := "require loan to pursue course of study", refs := [⟨UsLaw.Cfr.T34.«s681.51», "f", some 10⟩], quote := "must require the loan to pursue" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s681.5», "h/i", some 21⟩, rules := [{ kind := .duty, who := "student borrower", what := "present and submit to selective service registration", cond := ["required under section 3 Selective Service Act"], quote := "must have presented himself and submitted" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s681.5», "i", some 21⟩, rules := [{ kind := .duty, who := "student borrower", what := "present and submit to selective service registration", cond := ["required under section 3 Selective Service Act"], quote := "must have presented himself and submitted" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s681_50 : Coverage :=

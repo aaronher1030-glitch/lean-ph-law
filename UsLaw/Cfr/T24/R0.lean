@@ -1016,7 +1016,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Cfr.T24.«s15.108», "e", some 6⟩, ⟨UsLaw.Cfr.T24.«s15.108», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T24.«s15.108», "g", some 11⟩, ⟨UsLaw.Cfr.T24.«s15.108», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T24.«s15.108», "g", some 11⟩, ⟨UsLaw.Cfr.T24.«s15.108», "f", some 7⟩⟩,
-  ⟨⟨UsLaw.Cfr.T24.«s15.108», "h/i", some 16⟩, ⟨UsLaw.Cfr.T24.«s15.108», "f", some 7⟩⟩,
+  ⟨⟨UsLaw.Cfr.T24.«s15.108», "i", some 16⟩, ⟨UsLaw.Cfr.T24.«s15.108», "f", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T24.«s15.202», "", none⟩, ⟨UsLaw.Cfr.T24.«s15.201», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T24.«s15.203», "b", some 13⟩, ⟨UsLaw.Cfr.T24.«s15.204», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T24.«s15.203», "b", some 13⟩, ⟨UsLaw.Cfr.T24.«s15.203», "a", some 0⟩⟩,

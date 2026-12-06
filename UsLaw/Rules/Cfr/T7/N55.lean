@@ -855,7 +855,7 @@ noncomputable def c_s1206_34 : Coverage :=
         { kind := .duty, who := "National Mango Board", what := "confirm telephone votes in writing and record minutes", quote := "telephone votes shall be confirmed promptly" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.34», "g", some 6⟩, rules := [{ kind := .prohibition, who := "Board member", what := "vote by proxy", quote := "There shall be no voting by" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.34», "h", some 7⟩, rules := [{ kind := .duty, who := "chairperson", what := "reside in US and serve as voting member", scope := "United States", quote := "chairperson shall be a voting member" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1206.34», "h/i", some 8⟩, rules := [{ kind := .duty, who := "National Mango Board", what := "establish bylaws for organization and meetings subject to approval", quote := "established by the Board and approved" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1206.34», "i", some 8⟩, rules := [{ kind := .duty, who := "National Mango Board", what := "establish bylaws for organization and meetings subject to approval", quote := "established by the Board and approved" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1206_35 : Coverage :=
@@ -918,7 +918,7 @@ noncomputable def c_s1206_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1206.40», "f", some 9⟩, rules := [{ kind := .power, who := "Board", what := "accept voluntary contributions for programs", quote := "Board may accept voluntary contributions, but" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.40», "g", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Department for expenses under Order", refs := [⟨UsLaw.Cfr.T7.«s1206.40», "h", some 11⟩], quote := "Board shall reimburse the Department for" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.40», "h", some 11⟩, rules := [{ kind := .prohibition, who := "Board", what := "expend over 15 percent for administration", amt := "max 15%", refs := [⟨UsLaw.Cfr.T7.«s1206.40», "g", some 10⟩], quote := "may not expend for administration, maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1206.40», "h/i", some 12⟩, rules := [{ kind := .power, who := "Board", what := "establish operating monetary reserve and carry over", cond := ["reserve funds max one fiscal budget"], quote := "Board may establish an operating monetary" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1206.40», "i", some 12⟩, rules := [{ kind := .power, who := "Board", what := "establish operating monetary reserve and carry over", cond := ["reserve funds max one fiscal budget"], quote := "Board may establish an operating monetary" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1206_41 : Coverage :=
@@ -944,7 +944,7 @@ noncomputable def c_s1206_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1206.42», "f", some 8⟩, rules := [{ kind := .penalty, who := "person failing to remit", what := "late payment charge prescribed by Department", quote := "late payment charge shall be imposed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.42», "g", some 9⟩, rules := [{ kind := .penalty, who := "person subject to late charge", what := "interest charge on outstanding amount", quote := "An additional charge shall be imposed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1206.42», "h", some 10⟩, rules := [{ kind := .penalty, who := "person failing to remit", what := "subject to federal debt collection procedures", quote := "subject to actions under federal debt" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1206.42», "h/i", some 11⟩, rules := [{ kind := .power, who := "Board", what := "authorize other organizations to collect assessments", cond := ["approved by Department"], quote := "Board may authorize other organizations to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1206.42», "i", some 11⟩, rules := [{ kind := .power, who := "Board", what := "authorize other organizations to collect assessments", cond := ["approved by Department"], quote := "Board may authorize other organizations to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1206_43 : Coverage :=

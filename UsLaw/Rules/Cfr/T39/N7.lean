@@ -1,6 +1,5 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T31.S3
-import UsLaw.Cfr.T39.S0
 import UsLaw.Cfr.T39.S2
 import UsLaw.Cfr.T39.S3
 import UsLaw.Usc.T18.S0
@@ -674,6 +673,12 @@ noncomputable def c_s955_9 : Coverage :=
         { kind := .duty, who := "parties", what := "file prehearing briefs at least 15 days before hearing", exc := ["otherwise ordered by the Board"], when := "at least 15 days before", quote := "they must be filed at least" }] }],
     worded := [none] }
 
+noncomputable def c_s956_1__Rule_1_ : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s956.1 (Rule 1)»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s956.1 (Rule 1)», "", none⟩, rules := [], read := false }],
+    worded := [none] }
+
 noncomputable def c_s956_10 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s956.10»,
     items := [
@@ -704,6 +709,33 @@ noncomputable def c_s956_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s956.13», "a", some 0⟩, rules := [{ kind := .definition, who := "Ex parte communication", what := "unrecorded communication with one party without reasonable notice", quote := "Ex parte communication means an oral" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s956.13», "b", some 1⟩, rules := [{ kind := .duty, who := "Hearing Official", what := "transmit memorandum of communication with party to both parties", quote := "memorandum of any communication between the" }] }],
     worded := [none, some 0, some 1] }
+
+noncomputable def c_s956_2__Rule_2_ : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s956.2 (Rule 2)»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s956.2 (Rule 2)», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.2 (Rule 2)», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.2 (Rule 2)», "b/1", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.2 (Rule 2)», "b/2", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.2 (Rule 2)», "c", some 4⟩, rules := [], read := false }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s956_3__Rule_3_ : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s956.3 (Rule 3)»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "", none⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "a", some 0⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "b", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "c", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "d", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "e", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "f", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "g", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "h", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "i", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "j", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Cfr.T39.«s956.3 (Rule 3)», "k", some 10⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s956_4 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s956.4»,
@@ -886,7 +918,7 @@ noncomputable def c_s957_4 : Coverage :=
         { kind := .prohibition, who := "anyone", what := "receive proof in evidence after hearing completes", exc := ["Hearing Officer otherwise orders"], quote := "no proof shall be received in" },
         { kind := .power, who := "Hearing Officer", what := "require either party to submit additional relevant evidence", quote := "require either party, with appropriate notice" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s957.4», "h", some 7⟩, rules := [{ kind := .power, who := "Hearing Officer", what := "grant reasonable time extensions or relief for good cause", quote := "Granting reasonable time extensions or other" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s957.4», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Hearing Officer", what := "issue findings of fact to Vice President", when := "within 30 days from close of record", quote := "issue findings of fact to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s957.4», "i", some 8⟩, rules := [{ kind := .duty, who := "Hearing Officer", what := "issue findings of fact to Vice President", when := "within 30 days from close of record", quote := "issue findings of fact to the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s957_5 : Coverage :=
@@ -1243,48 +1275,9 @@ noncomputable def c_s959_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s959.15», "d", some 3⟩, rules := [{ kind := .duty, who := "respondent", what := "promptly file notice of change of attorney", quote := "respondent must promptly file a notice of" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s959_16 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s959.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "a", some 0⟩, rules := [{ kind := .establishment, who := "presiding officer", what := "Administrative Law Judge or Judicial Officer", quote := "presiding officer shall be either an Administrative" },
-        { kind := .duty, who := "Chief Administrative Law Judge", what := "assign cases to Administrative Law Judges on rotational basis", quote := "Chief Administrative Law Judge shall assign cases" },
-        { kind := .power, who := "Judicial Officer", what := "preside at evidence reception upon party request", cond := ["good cause found"], quote := "Judicial Officer may, for good cause" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩, rules := [{ kind := .power, who := "presiding officer", what := "exercise enumerated presiding authorities at hearing", quote := "presiding officer shall have authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/1", some 2⟩, rules := [{ kind := .power, who := "presiding officer", what := "administer oaths and affirmations", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Administer oaths and affirmations" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/2", some 3⟩, rules := [{ kind := .power, who := "presiding officer", what := "examine witnesses", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Examine witnesses" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/3", some 4⟩, rules := [{ kind := .power, who := "presiding officer", what := "rule upon offers of proof, evidence admissibility, and procedure", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Rule upon offers of proof, admissibility" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/4", some 5⟩, rules := [{ kind := .power, who := "presiding officer", what := "order pleading amended upon motion before close of hearing", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Order any pleading amended upon motion" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/5", some 6⟩, rules := [{ kind := .power, who := "presiding officer", what := "maintain discipline and decorum and exclude indecorous persons", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Maintain discipline and decorum and exclude" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/6", some 7⟩, rules := [{ kind := .power, who := "presiding officer", what := "require filing of briefs or memoranda of law", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Require the filing of briefs or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/7", some 8⟩, rules := [{ kind := .power, who := "presiding officer", what := "order prehearing conferences for settlement or simplification", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Order prehearing conferences for the purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/8", some 9⟩, rules := [{ kind := .power, who := "presiding officer", what := "order proceeding reopened for additional evidence before decision", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Order the proceeding reopened at any" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.16», "b/9", some 10⟩, rules := [{ kind := .power, who := "presiding officer", what := "render initial, tentative, or final decision", refs := [⟨UsLaw.Cfr.T39.«s959.16», "b", some 1⟩], quote := "Render an initial decision if the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s959_17 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s959.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "a", some 0⟩, rules := [{ kind := .procedure, who := "District courts civil nonjury rules of evidence", what := "govern proceedings", exc := ["otherwise provided in these rules"], quote := "the rules of evidence governing civil" },
-        { kind := .power, who := "presiding officer", what := "relax civil nonjury rules of evidence", quote := "such rules may be relaxed to" },
-        { kind := .duty, who := "presiding officer", what := "exclude irrelevant, immaterial or repetitious evidence", quote := "The presiding officer shall exclude irrelevant" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "b", some 1⟩, rules := [{ kind := .duty, who := "witness", what := "testify under oath or affirmation and face cross-examination", quote := "Testimony shall be under oath or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "c", some 2⟩, rules := [{ kind := .permission, who := "presiding officer", what := "receive agreed statements of fact into evidence", quote := "Agreed statements of fact may be" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "d", some 3⟩, rules := [{ kind := .permission, who := "presiding officer", what := "take official notice of matters judicially noticeable", quote := "Official notice or knowledge may be" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "e", some 4⟩, rules := [{ kind := .permission, who := "presiding officer", what := "receive written statement of competent witness into evidence", cond := ["statement relevant", "witness testifies under oath", "expert correctly states opinion"], quote := "The written statement of a competent" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s959.17», "f", some 5⟩, rules := [{ kind := .duty, who := "party", what := "state grounds briefly when objecting to evidence admission", quote := "A party who objects to the" },
-        { kind := .effect, who := "party", what := "formal exceptions to presiding officer rulings are unnecessary", quote := "Formal exceptions to the rulings of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s959_18 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s959.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s959.18», "", none⟩, rules := [{ kind := .effect, who := "Postal Service", what := "lacks statutory authority to issue subpoenas", refs := [⟨UsLaw.Cfr.T39.«s233.1», "c", some 11⟩], quote := "The Postal Service is not authorized" },
-        { kind := .power, who := "Chief Postal Inspector", what := "issue subpoenas for documents or information", refs := [⟨UsLaw.Cfr.T39.«s233.1», "c", some 11⟩], quote := "authority of the Chief Postal Inspector" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s953_7, c_s953_8, c_s953_9, c_s954_1, c_s954_10, c_s954_11, c_s954_12, c_s954_13, c_s954_14, c_s954_15, c_s954_16, c_s954_17, c_s954_18, c_s954_19, c_s954_2, c_s954_20, c_s954_21, c_s954_22, c_s954_23, c_s954_24, c_s954_25, c_s954_26, c_s954_3, c_s954_4, c_s954_5, c_s954_6, c_s954_7, c_s954_8, c_s954_9, c_s955_1, c_s955_10, c_s955_11, c_s955_12, c_s955_13, c_s955_14, c_s955_15, c_s955_16, c_s955_17, c_s955_18, c_s955_19, c_s955_2, c_s955_20, c_s955_21, c_s955_22, c_s955_23, c_s955_24, c_s955_25, c_s955_26, c_s955_27, c_s955_28, c_s955_29, c_s955_3, c_s955_30, c_s955_4, c_s955_5, c_s955_6, c_s955_7, c_s955_8, c_s955_9, c_s956_10, c_s956_11, c_s956_12, c_s956_13, c_s956_4, c_s956_5, c_s956_6, c_s956_7, c_s956_8, c_s956_9, c_s957_1, c_s957_10, c_s957_11, c_s957_12, c_s957_13, c_s957_14, c_s957_15, c_s957_16, c_s957_17, c_s957_18, c_s957_2, c_s957_3, c_s957_4, c_s957_5, c_s957_6, c_s957_7, c_s957_8, c_s957_9, c_s958_1, c_s958_10, c_s958_11, c_s958_12, c_s958_13, c_s958_14, c_s958_15, c_s958_16, c_s958_17, c_s958_18, c_s958_19, c_s958_2, c_s958_20, c_s958_21, c_s958_22, c_s958_23, c_s958_3, c_s958_4, c_s958_5, c_s958_6, c_s958_7, c_s958_8, c_s958_9, c_s959_1, c_s959_10, c_s959_11, c_s959_12, c_s959_13, c_s959_14, c_s959_15, c_s959_16, c_s959_17, c_s959_18]
+noncomputable def all : List Coverage := [c_s953_7, c_s953_8, c_s953_9, c_s954_1, c_s954_10, c_s954_11, c_s954_12, c_s954_13, c_s954_14, c_s954_15, c_s954_16, c_s954_17, c_s954_18, c_s954_19, c_s954_2, c_s954_20, c_s954_21, c_s954_22, c_s954_23, c_s954_24, c_s954_25, c_s954_26, c_s954_3, c_s954_4, c_s954_5, c_s954_6, c_s954_7, c_s954_8, c_s954_9, c_s955_1, c_s955_10, c_s955_11, c_s955_12, c_s955_13, c_s955_14, c_s955_15, c_s955_16, c_s955_17, c_s955_18, c_s955_19, c_s955_2, c_s955_20, c_s955_21, c_s955_22, c_s955_23, c_s955_24, c_s955_25, c_s955_26, c_s955_27, c_s955_28, c_s955_29, c_s955_3, c_s955_30, c_s955_4, c_s955_5, c_s955_6, c_s955_7, c_s955_8, c_s955_9, c_s956_1__Rule_1_, c_s956_10, c_s956_11, c_s956_12, c_s956_13, c_s956_2__Rule_2_, c_s956_3__Rule_3_, c_s956_4, c_s956_5, c_s956_6, c_s956_7, c_s956_8, c_s956_9, c_s957_1, c_s957_10, c_s957_11, c_s957_12, c_s957_13, c_s957_14, c_s957_15, c_s957_16, c_s957_17, c_s957_18, c_s957_2, c_s957_3, c_s957_4, c_s957_5, c_s957_6, c_s957_7, c_s957_8, c_s957_9, c_s958_1, c_s958_10, c_s958_11, c_s958_12, c_s958_13, c_s958_14, c_s958_15, c_s958_16, c_s958_17, c_s958_18, c_s958_19, c_s958_2, c_s958_20, c_s958_21, c_s958_22, c_s958_23, c_s958_3, c_s958_4, c_s958_5, c_s958_6, c_s958_7, c_s958_8, c_s958_9, c_s959_1, c_s959_10, c_s959_11, c_s959_12, c_s959_13, c_s959_14, c_s959_15]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s953_7, c_s953_8, c_s953_9, c_s954_1, c_s954_10, c_s954_11, c_s954_12, c_s954_13, c_s954_14, c_s954_15, c_s954_16, c_s954_17, c_s954_18, c_s954_19, c_s954_2, c_s954_20, c_s954_21, c_s954_22, c_s954_23, c_s954_24, c_s954_25, c_s954_26, c_s954_3, c_s954_4, c_s954_5, c_s954_6, c_s954_7, c_s954_8, c_s954_9, c_s955_1, c_s955_10, c_s955_11, c_s955_12, c_s955_13, c_s955_14, c_s955_15, c_s955_16, c_s955_17, c_s955_18, c_s955_19, c_s955_2, c_s955_20, c_s955_21, c_s955_22, c_s955_23, c_s955_24, c_s955_25, c_s955_26, c_s955_27, c_s955_28, c_s955_29, c_s955_3, c_s955_30, c_s955_4, c_s955_5, c_s955_6, c_s955_7, c_s955_8, c_s955_9, c_s956_10, c_s956_11, c_s956_12, c_s956_13, c_s956_4, c_s956_5, c_s956_6, c_s956_7, c_s956_8, c_s956_9, c_s957_1, c_s957_10, c_s957_11, c_s957_12, c_s957_13, c_s957_14, c_s957_15, c_s957_16, c_s957_17, c_s957_18, c_s957_2, c_s957_3, c_s957_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s957_5, c_s957_6, c_s957_7, c_s957_8, c_s957_9, c_s958_1, c_s958_10, c_s958_11, c_s958_12, c_s958_13, c_s958_14, c_s958_15, c_s958_16, c_s958_17, c_s958_18, c_s958_19, c_s958_2, c_s958_20, c_s958_21, c_s958_22, c_s958_23, c_s958_3, c_s958_4, c_s958_5, c_s958_6, c_s958_7, c_s958_8, c_s958_9, c_s959_1, c_s959_10, c_s959_11, c_s959_12, c_s959_13, c_s959_14, c_s959_15, c_s959_16, c_s959_17, c_s959_18].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s953_7, c_s953_8, c_s953_9, c_s954_1, c_s954_10, c_s954_11, c_s954_12, c_s954_13, c_s954_14, c_s954_15, c_s954_16, c_s954_17, c_s954_18, c_s954_19, c_s954_2, c_s954_20, c_s954_21, c_s954_22, c_s954_23, c_s954_24, c_s954_25, c_s954_26, c_s954_3, c_s954_4, c_s954_5, c_s954_6, c_s954_7, c_s954_8, c_s954_9, c_s955_1, c_s955_10, c_s955_11, c_s955_12, c_s955_13, c_s955_14, c_s955_15, c_s955_16, c_s955_17, c_s955_18, c_s955_19, c_s955_2, c_s955_20, c_s955_21, c_s955_22, c_s955_23, c_s955_24, c_s955_25, c_s955_26, c_s955_27, c_s955_28, c_s955_29, c_s955_3, c_s955_30, c_s955_4, c_s955_5, c_s955_6, c_s955_7, c_s955_8, c_s955_9, c_s956_1__Rule_1_, c_s956_10, c_s956_11, c_s956_12, c_s956_13, c_s956_2__Rule_2_, c_s956_3__Rule_3_, c_s956_4, c_s956_5, c_s956_6, c_s956_7, c_s956_8, c_s956_9, c_s957_1, c_s957_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s957_11, c_s957_12, c_s957_13, c_s957_14, c_s957_15, c_s957_16, c_s957_17, c_s957_18, c_s957_2, c_s957_3, c_s957_4, c_s957_5, c_s957_6, c_s957_7, c_s957_8, c_s957_9, c_s958_1, c_s958_10, c_s958_11, c_s958_12, c_s958_13, c_s958_14, c_s958_15, c_s958_16, c_s958_17, c_s958_18, c_s958_19, c_s958_2, c_s958_20, c_s958_21, c_s958_22, c_s958_23, c_s958_3, c_s958_4, c_s958_5, c_s958_6, c_s958_7, c_s958_8, c_s958_9, c_s959_1, c_s959_10, c_s959_11, c_s959_12, c_s959_13, c_s959_14, c_s959_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T39.N7

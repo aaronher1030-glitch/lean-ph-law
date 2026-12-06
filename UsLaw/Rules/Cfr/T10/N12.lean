@@ -12,10 +12,51 @@ import UsLaw.Usc.T11.S0
 import UsLaw.Usc.T42.S11
 import UsLaw.Usc.T42.S27
 import UsLaw.Usc.T42.S28
+import UsLaw.Usc.T42.S8
 import UsLaw.Usc.T49.S2
 
 namespace UsLaw.Rules.Cfr.T10.N12
 open UsLaw
+
+noncomputable def c_s609_3 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s609.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "DOE", what := "provide loan Guarantees under Title XVII categories", refs := [⟨UsLaw.Cfr.T10.«s609.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iv", some 5⟩, ⟨UsLaw.Usc.T42.«s16513», "", none⟩, ⟨UsLaw.Usc.T42.«s16516», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/2", some 6⟩, rules := [{ kind := .effect, who := "Project", what := "constitutes an Eligible Project under Title XVII", cond := ["meets applicable eligibility requirements set forth herein"], refs := [⟨UsLaw.Cfr.T10.«s609.3», "b", some 7⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c", some 13⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d", some 23⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b", some 7⟩, rules := [{ kind := .definition, who := "Innovative Energy Project", what := "project under 1703(b), US located, single technology, avoids emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "b/1", some 8⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/2", some 9⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/3", some 10⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/4", some 11⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/5", some 12⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c", some 13⟩, rules := [{ kind := .definition, who := "Innovative Supply Chain Project", what := "project manufacturing 1703(b) product using/representing new technology, reducing emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "c/1", some 14⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/2", some 15⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/4", some 17⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/5", some 20⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d", some 23⟩, rules := [{ kind := .definition, who := "State Energy Financing Institution Project", what := "1703(b) project receiving State Energy Financing Institution support reducing emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "d/1", some 24⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/2", some 25⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/3", some 26⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/4", some 27⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/5", some 28⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/3", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/4", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/5", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e", some 29⟩, rules := [{ kind := .definition, who := "Energy Dominance Financing Project", what := "US project retooling, increasing capacity, or supporting grid reliability", refs := [⟨UsLaw.Cfr.T10.«s609.3», "e/1", some 30⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e/2", some 31⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e/3", some 35⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/1", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/i", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/iii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/3", some 35⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
 noncomputable def c_s609_4 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s609.4»,
@@ -1458,20 +1499,10 @@ noncomputable def c_s625_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s625.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Standard Sales Provisions", what := "set of terms and conditions for petroleum sold from SPR", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s625_3 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s625.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s625.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Standard Sales Provisions", what := "contain contract clauses applicable to price competitive SPR sales", quote := "" },
-        { kind := .power, who := "Secretary", what := "specify applicable or revised sales provisions in Notice of Sale", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s625.3», "b", some 1⟩, rules := [{ kind := .duty, who := "offerors", what := "agree without exception to applicable terms in Notice of Sale", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s625.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "DOE", what := "award SPR sales contract to offeror lacking unconditional agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s625.3», "d", some 3⟩, rules := [{ kind := .permission, who := "DOE", what := "incorporate applicable terms into contract by referencing Notice of Sale", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s609_4, c_s609_5, c_s609_6, c_s609_7, c_s609_8, c_s609_9, c_s61_1, c_s61_10, c_s61_11, c_s61_12, c_s61_13, c_s61_14, c_s61_15, c_s61_16, c_s61_2, c_s61_20, c_s61_21, c_s61_22, c_s61_23, c_s61_24, c_s61_25, c_s61_26, c_s61_27, c_s61_28, c_s61_29, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_4, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_57, c_s61_58, c_s61_59, c_s61_6, c_s61_61, c_s61_62, c_s61_63, c_s61_7, c_s61_70, c_s61_71, c_s61_72, c_s61_73, c_s61_8, c_s61_80, c_s61_81, c_s61_82, c_s61_83, c_s61_84, c_s61_9, c_s61_9a, c_s61_9b, c_s611_1, c_s611_100, c_s611_101, c_s611_102, c_s611_103, c_s611_105, c_s611_106, c_s611_107, c_s611_108, c_s611_109, c_s611_110, c_s611_111, c_s611_112, c_s611_2, c_s611_200, c_s611_201, c_s611_202, c_s611_203, c_s611_204, c_s611_205, c_s611_206, c_s611_207, c_s611_3, c_s611_4, c_s612_1, c_s612_2, c_s612_3, c_s612_4, c_s612_5, c_s612_6, c_s62_1, c_s62_11, c_s62_12, c_s62_13, c_s62_14, c_s62_15, c_s62_16, c_s62_17, c_s62_18, c_s62_2, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_26, c_s62_3, c_s62_31, c_s62_4, c_s62_5, c_s62_8, c_s622_103, c_s624_102_4, c_s625_1, c_s625_2, c_s625_3]
+noncomputable def all : List Coverage := [c_s609_3, c_s609_4, c_s609_5, c_s609_6, c_s609_7, c_s609_8, c_s609_9, c_s61_1, c_s61_10, c_s61_11, c_s61_12, c_s61_13, c_s61_14, c_s61_15, c_s61_16, c_s61_2, c_s61_20, c_s61_21, c_s61_22, c_s61_23, c_s61_24, c_s61_25, c_s61_26, c_s61_27, c_s61_28, c_s61_29, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_4, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_57, c_s61_58, c_s61_59, c_s61_6, c_s61_61, c_s61_62, c_s61_63, c_s61_7, c_s61_70, c_s61_71, c_s61_72, c_s61_73, c_s61_8, c_s61_80, c_s61_81, c_s61_82, c_s61_83, c_s61_84, c_s61_9, c_s61_9a, c_s61_9b, c_s611_1, c_s611_100, c_s611_101, c_s611_102, c_s611_103, c_s611_105, c_s611_106, c_s611_107, c_s611_108, c_s611_109, c_s611_110, c_s611_111, c_s611_112, c_s611_2, c_s611_200, c_s611_201, c_s611_202, c_s611_203, c_s611_204, c_s611_205, c_s611_206, c_s611_207, c_s611_3, c_s611_4, c_s612_1, c_s612_2, c_s612_3, c_s612_4, c_s612_5, c_s612_6, c_s62_1, c_s62_11, c_s62_12, c_s62_13, c_s62_14, c_s62_15, c_s62_16, c_s62_17, c_s62_18, c_s62_2, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_26, c_s62_3, c_s62_31, c_s62_4, c_s62_5, c_s62_8, c_s622_103, c_s624_102_4, c_s625_1, c_s625_2]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s609_4, c_s609_5, c_s609_6, c_s609_7, c_s609_8, c_s609_9, c_s61_1, c_s61_10, c_s61_11, c_s61_12, c_s61_13, c_s61_14, c_s61_15, c_s61_16, c_s61_2, c_s61_20, c_s61_21, c_s61_22, c_s61_23, c_s61_24, c_s61_25, c_s61_26, c_s61_27, c_s61_28, c_s61_29, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_4, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_57, c_s61_58, c_s61_59, c_s61_6, c_s61_61, c_s61_62, c_s61_63, c_s61_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s61_70, c_s61_71, c_s61_72, c_s61_73, c_s61_8, c_s61_80, c_s61_81, c_s61_82, c_s61_83, c_s61_84, c_s61_9, c_s61_9a, c_s61_9b, c_s611_1, c_s611_100, c_s611_101, c_s611_102, c_s611_103, c_s611_105, c_s611_106, c_s611_107, c_s611_108, c_s611_109, c_s611_110, c_s611_111, c_s611_112, c_s611_2, c_s611_200, c_s611_201, c_s611_202, c_s611_203, c_s611_204, c_s611_205, c_s611_206, c_s611_207, c_s611_3, c_s611_4, c_s612_1, c_s612_2, c_s612_3, c_s612_4, c_s612_5, c_s612_6, c_s62_1, c_s62_11, c_s62_12, c_s62_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s62_14, c_s62_15, c_s62_16, c_s62_17, c_s62_18, c_s62_2, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_26, c_s62_3, c_s62_31, c_s62_4, c_s62_5, c_s62_8, c_s622_103, c_s624_102_4, c_s625_1, c_s625_2, c_s625_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s609_3, c_s609_4, c_s609_5, c_s609_6, c_s609_7, c_s609_8, c_s609_9, c_s61_1, c_s61_10, c_s61_11, c_s61_12, c_s61_13, c_s61_14, c_s61_15, c_s61_16, c_s61_2, c_s61_20, c_s61_21, c_s61_22, c_s61_23, c_s61_24, c_s61_25, c_s61_26, c_s61_27, c_s61_28, c_s61_29, c_s61_3, c_s61_30, c_s61_31, c_s61_32, c_s61_4, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_5, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s61_57, c_s61_58, c_s61_59, c_s61_6, c_s61_61, c_s61_62, c_s61_63, c_s61_7, c_s61_70, c_s61_71, c_s61_72, c_s61_73, c_s61_8, c_s61_80, c_s61_81, c_s61_82, c_s61_83, c_s61_84, c_s61_9, c_s61_9a, c_s61_9b, c_s611_1, c_s611_100, c_s611_101, c_s611_102, c_s611_103, c_s611_105, c_s611_106, c_s611_107, c_s611_108, c_s611_109, c_s611_110, c_s611_111, c_s611_112, c_s611_2, c_s611_200, c_s611_201, c_s611_202, c_s611_203, c_s611_204, c_s611_205, c_s611_206, c_s611_207, c_s611_3, c_s611_4, c_s612_1, c_s612_2, c_s612_3, c_s612_4, c_s612_5, c_s612_6, c_s62_1, c_s62_11, c_s62_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s62_13, c_s62_14, c_s62_15, c_s62_16, c_s62_17, c_s62_18, c_s62_2, c_s62_21, c_s62_22, c_s62_23, c_s62_24, c_s62_25, c_s62_26, c_s62_3, c_s62_31, c_s62_4, c_s62_5, c_s62_8, c_s622_103, c_s624_102_4, c_s625_1, c_s625_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N12

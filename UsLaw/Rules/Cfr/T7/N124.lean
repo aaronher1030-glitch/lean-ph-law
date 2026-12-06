@@ -194,7 +194,7 @@ noncomputable def c_s989_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s989.110», "f", some 5⟩, rules := [{ kind := .definition, who := "Zante Currant", what := "raisins possessing characteristics similar to Black or White Corinth grapes", refs := [⟨UsLaw.Cfr.T7.«s989.10», "", none⟩], quote := "Zante Currant includes all raisins that possess" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s989.110», "g", some 6⟩, rules := [{ kind := .definition, who := "Monukka", what := "all raisins produced from Monukka grapes", refs := [⟨UsLaw.Cfr.T7.«s989.10», "", none⟩], quote := "Monukka includes all raisins produced from Monukka" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s989.110», "h", some 7⟩, rules := [{ kind := .definition, who := "Other Seedless", what := "raisins from specified varieties not included in other seedless categories", refs := [⟨UsLaw.Cfr.T7.«s989.10», "", none⟩], quote := "Other Seedless includes all raisins produced from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s989.110», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Other Seedless-Sulfured", what := "artificially dehydrated and sulfured raisins not included in other categories", refs := [⟨UsLaw.Cfr.T7.«s989.10», "", none⟩], quote := "Other Seedless-Sulfured includes all raisins produced" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s989.110», "i", some 8⟩, rules := [{ kind := .definition, who := "Other Seedless-Sulfured", what := "artificially dehydrated and sulfured raisins not included in other categories", refs := [⟨UsLaw.Cfr.T7.«s989.10», "", none⟩], quote := "Other Seedless-Sulfured includes all raisins produced" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s989_111 : Coverage :=

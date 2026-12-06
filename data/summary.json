@@ -4,15 +4,15 @@
   "usc sections in force": 51001,
   "usc subdivisions": 706311,
   "usc subdivisions in force": 706208,
-  "cfr sections": 231945,
+  "cfr sections": 231951,
   "cfr sections in force": 224072,
-  "cfr subdivisions": 1879552,
-  "cfr subdivisions in force": 1873029
+  "cfr subdivisions": 1878504,
+  "cfr subdivisions in force": 1872967
  },
  "constitution_units": 74,
  "references": {
-  "exact": 1214485,
-  "section_level": 15863,
+  "exact": 1214903,
+  "section_level": 15468,
   "unchecked": 0
  },
  "rules": {
@@ -20,9 +20,9 @@
   "norms kept": 2175207,
   "kind prohibition": 125628,
   "subdivisions with words, not in the structure (left out)": 167,
-  "subdivisions with words": 2384749,
-  "subdivisions not yet read (todo)": 1068,
-  "sections": 273064,
+  "subdivisions with words": 2384709,
+  "subdivisions not yet read (todo)": 1090,
+  "sections": 273071,
   "kind effect": 344982,
   "kind exemption": 70565,
   "kind procedure": 94573,
@@ -31,7 +31,7 @@
   "kind establishment": 7573,
   "kind duty": 859672,
   "kind permission": 148968,
-  "reference dropped (not in structure)": 122268,
+  "reference dropped (not in structure)": 122069,
   "kind right": 37810,
   "kind definition": 258594,
   "kind purpose": 30694,
@@ -41,9 +41,11 @@
   "kind other": 38987,
   "second reading of a placed subdivision (dropped)": 5168,
   "quote: link given in the Code's words": 1362,
-  "quote cut at an OLRC footnote mark": 72,
+  "quote cut at an OLRC footnote mark": 56,
   "dropped: place not in section": 20110,
-  "quote: link not found, cut at it": 5
+  "quote: numerator of a fraction given back": 26,
+  "quote: link not found, cut at it": 5,
+  "sections with no reading (every subdivision listed as not yet read)": 7
  },
  "beyond_the_codes": {
   "references": {
@@ -52,16 +54,16 @@
     "units in force": 1352,
     "subdivisions": 125888,
     "references read": 21074,
-    "references proved exact": 13244,
+    "references proved exact": 13246,
     "references proved exact into usc": 7752,
-    "references proved section": 582,
+    "references proved section": 580,
     "references outside:act not modelled": 1141,
-    "candidate dangling-ref": 1577,
+    "candidate dangling-ref": 1575,
     "references outside:code above section level": 3063,
     "candidate ref-to-inactive": 881,
-    "references proved exact into cfr": 4301,
+    "references proved exact into cfr": 4303,
     "references proved exact into this build": 1191,
-    "references proved section into cfr": 309,
+    "references proved section into cfr": 307,
     "references proved section into usc": 273,
     "references outside:pres not modelled": 11
    },
@@ -212,7 +214,7 @@
     "subdivisions with words": 125888,
     "subdivisions not yet read (todo)": 136,
     "sections": 1352,
-    "reference dropped (not in structure)": 3570,
+    "reference dropped (not in structure)": 3565,
     "kind prohibition": 2222,
     "quote not found word for word (left empty)": 2912,
     "kind right": 326,
@@ -298,8 +300,8 @@
   }
  },
  "faults": {
-  "total": 64654,
-  "proved": 26226,
+  "total": 64650,
+  "proved": 26222,
   "by_kind": {
    "currency/expired": 6221,
    "currency/heldUnconstitutional": 21,
@@ -312,7 +314,7 @@
    "logic/undefinedTerm": 11,
    "reference/authorityInactive": 881,
    "reference/authorityMissing": 1681,
-   "reference/danglingRef": 13260,
+   "reference/danglingRef": 13256,
    "reference/definitionRefMissing": 1,
    "reference/refToInactive": 7999,
    "reference/refToReserved": 852,
@@ -338,9 +340,9 @@
   },
   "theorems": {
    "Faults": 6832,
-   "Structure and references": 10331,
+   "Structure and references": 10332,
    "Beyond the codes": 511,
-   "Rules": 9832,
+   "Rules": 9829,
    "Constitution": 2,
    "Kernel": 6
   }

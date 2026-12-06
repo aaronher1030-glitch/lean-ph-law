@@ -1148,7 +1148,7 @@ noncomputable def c_s3a_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s3a.23», "g", some 6⟩, rules := [{ kind := .establishment, who := "FERC Review Committee", what := "consists of Executive Director, Secretary, and Director of Public Information", quote := "FERC Review Committee will consist of" },
         { kind := .power, who := "FERC Review Committee", what := "act on suggestions and complaints regarding E.O. 11652 and part 3a", quote := "Review Committee has authority to act" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s3a.23», "h", some 7⟩, rules := [{ kind := .duty, who := "FERC Review Committee", what := "recommend appropriate administrative action to Chairman for violations", quote := "responsible for recommending to the chairman" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s3a.23», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Chairman of the Review Committee", what := "submit quarterly report to Interagency Classification Review Committee through FERC Chairman", quote := "submit through the chairman, FERC, a" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s3a.23», "i", some 8⟩, rules := [{ kind := .duty, who := "Chairman of the Review Committee", what := "submit quarterly report to Interagency Classification Review Committee through FERC Chairman", quote := "submit through the chairman, FERC, a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3a_31 : Coverage :=
@@ -1250,7 +1250,7 @@ noncomputable def c_s3a_71 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s3a.71», "f", some 10⟩, rules := [{ kind := .duty, who := "central control registry", what := "record regrading, declassification, or destruction in FPC Form 55", refs := [⟨UsLaw.Cfr.T18.«s3a.71», "d", some 3⟩], quote := "When classified documents are regraded, declassified" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s3a.71», "g", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "reproduce classified documents", exc := ["specific written authority of Security Officer"], quote := "Classified documents will not be reproduced" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s3a.71», "h", some 12⟩, rules := [{ kind := .duty, who := "OAO and Regional Engineers", what := "destroy classified material by burning with designated witnessing officials", quote := "In the Washington Office, classified material" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s3a.71», "h/i", some 13⟩, rules := [{ kind := .duty, who := "staff member", what := "immediately report loss or possible compromise to Director, OAO", quote := "It is the responsibility of any" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s3a.71», "i", some 13⟩, rules := [{ kind := .duty, who := "staff member", what := "immediately report loss or possible compromise to Director, OAO", quote := "It is the responsibility of any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s3a_81 : Coverage :=
@@ -1653,7 +1653,7 @@ noncomputable def c_s4_106 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s4.106», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "require facility modifications or revoke exemption", quote := "may require that the exempt facilities be" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s4.106», "g", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "revoke exemption", cond := ["material discrepancies or falsehoods made in application"], quote := "may revoke this exemption if, in the" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s4.106», "h", some 7⟩, rules := [{ kind := .effect, who := "exempted project", what := "subject to part 12 of Commission regulations", cond := ["meets specified height, storage, or hazard criteria"], refs := [⟨UsLaw.Cfr.T18.«s12.31», "c", some 10⟩], quote := "is subject to part 12 of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s4.106», "h/i", some 8⟩, rules := [{ kind := .duty, who := "exemption holder", what := "inform transferee of terms and conditions of exemption", when := "before transferring property interests", quote := "must inform the transferee of the terms" },
+      { loc := ⟨UsLaw.Cfr.T18.«s4.106», "i", some 8⟩, rules := [{ kind := .duty, who := "exemption holder", what := "inform transferee of terms and conditions of exemption", when := "before transferring property interests", quote := "must inform the transferee of the terms" },
         { kind := .duty, who := "exemption holder", what := "inform Commission of identity and address of transferee", when := "within 30 days of transferring property interests", quote := "must inform the Commission of the identity" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 

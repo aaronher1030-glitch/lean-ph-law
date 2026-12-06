@@ -135,7 +135,7 @@ noncomputable def c_s1301_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s1301.8», "g/2", some 21⟩, rules := [{ kind := .duty, who := "TVA", what := "provide submitter written notice containing description or copies of records", cond := ["\"TVA decides to disclose information over the\""], refs := [⟨UsLaw.Cfr.T18.«s1301.8», "g", some 19⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s1301.8», "g/3", some 22⟩, rules := [{ kind := .duty, who := "TVA", what := "provide submitter written notice containing specified disclosure date", cond := ["\"TVA decides to disclose information over the\""], refs := [⟨UsLaw.Cfr.T18.«s1301.8», "g", some 19⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s1301.8», "h", some 23⟩, rules := [{ kind := .duty, who := "TVA", what := "promptly notify submitter whenever lawsuit is filed to compel disclosure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s1301.8», "h/i", some 24⟩, rules := [{ kind := .duty, who := "TVA", what := "notify requester of submitter notices, disclosure intent, or submitter lawsuit", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s1301.8», "i", some 24⟩, rules := [{ kind := .duty, who := "TVA", what := "notify requester of submitter notices, disclosure intent, or submitter lawsuit", quote := "" }] }],
     worded := [some 0, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s1301_9 : Coverage :=

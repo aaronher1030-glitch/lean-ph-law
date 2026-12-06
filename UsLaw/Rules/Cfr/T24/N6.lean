@@ -315,9 +315,9 @@ noncomputable def c_s570_206 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s570.206», "g/5", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.206», "g/6", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.206», "h", some 26⟩, rules := [{ kind := .effect, who := "reasonable program management costs of Rental Rehabilitation programs", what := "eligible administrative costs", refs := [⟨UsLaw.Cfr.T24.«s570.206», "a", some 0⟩, ⟨UsLaw.Cfr.T24.«s570.206», "b", some 14⟩, ⟨UsLaw.Cfr.T24.«s570.206», "e", some 17⟩, ⟨UsLaw.Cfr.T24.«s570.206», "f", some 18⟩], quote := "Reasonable costs equivalent to those described" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "h/i", some 27⟩, rules := [{ kind := .effect, who := "reasonable costs for overall management of specified programs", what := "eligible administrative costs", refs := [⟨UsLaw.Cfr.T24.«s570.206», "a", some 0⟩, ⟨UsLaw.Cfr.T24.«s570.206», "b", some 14⟩, ⟨UsLaw.Cfr.T24.«s570.206», "e", some 17⟩, ⟨UsLaw.Cfr.T24.«s570.206», "f", some 18⟩, ⟨UsLaw.Cfr.T24.«s570.206», "h/i/1", some 28⟩, ⟨UsLaw.Cfr.T24.«s570.206», "h/i/2", some 29⟩], quote := "reasonable costs equivalent to those described" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "h/i/1", some 28⟩, rules := [{ kind := .effect, who := "overall program management of designated Zone or Community", what := "eligible administrative costs", refs := [⟨UsLaw.Cfr.T24.«s570.206», "h/i", some 27⟩], quote := "A Federally designated Empowerment Zone or" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "h/i/2", some 29⟩, rules := [{ kind := .effect, who := "overall program management of HOME program", what := "eligible administrative costs", refs := [⟨UsLaw.Usc.T42.«s12701», "", none⟩, ⟨UsLaw.Cfr.T24.«s570.206», "h/i", some 27⟩], quote := "The HOME program under title II" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "i", some 27⟩, rules := [{ kind := .effect, who := "reasonable costs for overall management of specified programs", what := "eligible administrative costs", refs := [⟨UsLaw.Cfr.T24.«s570.206», "a", some 0⟩, ⟨UsLaw.Cfr.T24.«s570.206», "b", some 14⟩, ⟨UsLaw.Cfr.T24.«s570.206», "e", some 17⟩, ⟨UsLaw.Cfr.T24.«s570.206», "f", some 18⟩, ⟨UsLaw.Cfr.T24.«s570.206», "i/1", some 28⟩, ⟨UsLaw.Cfr.T24.«s570.206», "i/2", some 29⟩], quote := "reasonable costs equivalent to those described" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "i/1", some 28⟩, rules := [{ kind := .effect, who := "overall program management of designated Zone or Community", what := "eligible administrative costs", refs := [⟨UsLaw.Cfr.T24.«s570.206», "i", some 27⟩], quote := "A Federally designated Empowerment Zone or" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s570.206», "i/2", some 29⟩, rules := [{ kind := .effect, who := "overall program management of HOME program", what := "eligible administrative costs", refs := [⟨UsLaw.Usc.T42.«s12701», "", none⟩, ⟨UsLaw.Cfr.T24.«s570.206», "i", some 27⟩], quote := "The HOME program under title II" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s570_207 : Coverage :=
@@ -856,7 +856,7 @@ noncomputable def c_s570_404 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s570.404», "g/2/iv", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.404», "g/3", some 21⟩, rules := [{ kind := .prohibition, who := "recipients participating in multi-year funding projects", what := "apply for additional grants for same project or activity", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.404», "h", some 22⟩, rules := [{ kind := .duty, who := "HUD", what := "communicate approval, disapproval, or conditional approval in writing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s570.404», "h/i", some 23⟩, rules := [{ kind := .duty, who := "HUD", what := "conduct environmental review before approving a proposal", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s570.404», "i", some 23⟩, rules := [{ kind := .duty, who := "HUD", what := "conduct environmental review before approving a proposal", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s570_405 : Coverage :=
@@ -2638,7 +2638,7 @@ noncomputable def c_s570_901 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s570.901», "f", some 5⟩, rules := [{ kind := .duty, who := "HUD", what := "review Insular Areas Program grants for compliance", refs := [⟨UsLaw.Cfr.T24.«s570.440», "", none⟩, ⟨UsLaw.Cfr.T24.«s570.441», "", none⟩, ⟨UsLaw.Cfr.T24.«s570.606», "", none⟩], quote := "For Insular Areas Program grants only," }] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.901», "g", some 6⟩, rules := [{ kind := .duty, who := "HUD", what := "review compliance with subpart J grant administration requirements", quote := "The grant administration requirements described in" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s570.901», "h", some 7⟩, rules := [{ kind := .duty, who := "HUD", what := "review compliance with subpart K applicable laws", quote := "Other applicable laws and program requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s570.901», "h/i", some 8⟩, rules := [{ kind := .duty, who := "HUD", what := "review compliance with loan guarantees and urban renewal requirements", quote := "Where applicable, the requirements pertaining to" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s570.901», "i", some 8⟩, rules := [{ kind := .duty, who := "HUD", what := "review compliance with loan guarantees and urban renewal requirements", quote := "Where applicable, the requirements pertaining to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s570_902 : Coverage :=

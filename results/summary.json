@@ -1,18 +1,18 @@
 {
- "faults": 64654,
+ "faults": 64650,
  "by_basis": {
-  "proved": 26226,
+  "proved": 26222,
   "mechanical": 7750,
   "reading": 30678
  },
  "by_family": {
-  "reference": 32185,
+  "reference": 32181,
   "structure": 2120,
   "text": 22251,
   "logic": 417,
   "currency": 7681
  },
- "in_force": 64631,
+ "in_force": 64627,
  "screened": 28,
  "rows": [
   {
@@ -31,7 +31,7 @@
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "faults": 13260
+   "faults": 13256
   },
   {
    "family": "reference",
@@ -191,14 +191,14 @@
   }
  ],
  "files": {
-  "faults": 64654,
-  "by-family/reference": 32185,
+  "faults": 64650,
+  "by-family/reference": 32181,
   "by-family/structure": 2120,
   "by-family/text": 22251,
   "by-family/logic": 417,
   "by-family/currency": 7681,
-  "mechanical": 33976,
+  "mechanical": 33972,
   "logical": 417,
-  "proved": 26226
+  "proved": 26222
  }
 }

@@ -1200,7 +1200,7 @@ noncomputable def c_s2_173 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s2.173», "f", some 9⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit amendment materially altering certification statement", refs := [⟨UsLaw.Cfr.T37.«s2.45», "a/4/i/A", some 6⟩, ⟨UsLaw.Cfr.T37.«s2.45», "a/4/ii/A", some 13⟩], quote := "materially alter the certification statement will" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s2.173», "g", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include request to make necessary conforming amendments", cond := ["registration includes disclaimer or statement"], quote := "must include a request to make" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s2.173», "h", some 11⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit elimination of disclaimer", exc := ["deletion of disclaimed portion sought"], quote := "No amendment seeking the elimination of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "h/i", some 12⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit addition or deletion of section 2(f) claim", quote := "An amendment seeking the addition or" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s2.173», "i", some 12⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "permit addition or deletion of section 2(f) claim", quote := "An amendment seeking the addition or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s2_174 : Coverage :=
@@ -1396,7 +1396,7 @@ noncomputable def c_s2_193 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s2.193», "g/1", some 30⟩, rules := [{ kind := .duty, who := "filer", what := "furnish separate copy of every document for each file", quote := "separate copy of every document filed" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s2.193», "g/2", some 31⟩, rules := [{ kind := .prohibition, who := "parties", what := "file duplicate copies of documents in single file", exc := ["Office requires filing of duplicate copies"], quote := "Parties should not file duplicate" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s2.193», "h", some 32⟩, rules := [{ kind := .duty, who := "correspondent", what := "contain each distinct subject, inquiry, or order in separate document", quote := "each distinct subject, inquiry or order" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "h/i", some 33⟩, rules := [{ kind := .prohibition, who := "filer", what := "submit copy or facsimile transmission of certification when certification required by statute", quote := "copy or facsimile transmission of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s2.193», "i", some 33⟩, rules := [{ kind := .prohibition, who := "filer", what := "submit copy or facsimile transmission of certification when certification required by statute", quote := "copy or facsimile transmission of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33] }
 
 noncomputable def c_s2_194 : Coverage :=

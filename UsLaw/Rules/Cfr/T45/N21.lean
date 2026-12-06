@@ -514,7 +514,7 @@ noncomputable def c_s80_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s80.5», "f", some 5⟩, rules := [{ kind := .prohibition, who := "recipient of surplus property", what := "not discriminate in health or educational uses", quote := "Upon transfers of real or personal surplus" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s80.5», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s80.5», "h", some 7⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not act indirectly to accomplish what is forbidden directly", quote := "A recipient may not take action" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s80.5», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s80.5», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s80_6 : Coverage :=
@@ -594,7 +594,7 @@ noncomputable def c_s800_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s800.101», "f", some 5⟩, rules := [{ kind := .duty, who := "MSP issuer", what := "comply with all standards set forth in this part", quote := "Comply with all standards set forth" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s800.101», "g", some 6⟩, rules := [{ kind := .duty, who := "MSP issuer", what := "timely comply with OPM instructions, directions, and applicable law", quote := "Timely comply with OPM instructions and" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s800.101», "h", some 7⟩, rules := [{ kind := .duty, who := "MSP issuer", what := "meet other requirements determined appropriate by OPM with HHS", quote := "Meet such other requirements as determined" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s800.101», "h/i", some 8⟩, rules := [{ kind := .duty, who := "MSP options and MSP issuers", what := "comply with applicable Federal and State non-discrimination laws", refs := [⟨UsLaw.Cfr.T45.«s156.125», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.200», "e", some 13⟩], quote := "must comply with applicable Federal and" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s800.101», "i", some 8⟩, rules := [{ kind := .duty, who := "MSP options and MSP issuers", what := "comply with applicable Federal and State non-discrimination laws", refs := [⟨UsLaw.Cfr.T45.«s156.125», "", none⟩, ⟨UsLaw.Cfr.T45.«s156.200», "e", some 13⟩], quote := "must comply with applicable Federal and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s800_102 : Coverage :=

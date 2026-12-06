@@ -380,7 +380,7 @@ noncomputable def c_s53_222 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s53.222», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "use SF 1444 for requesting additional classification and rate", refs := [⟨UsLaw.Cfr.T48.«s22.406-3», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s22.1019», "", none⟩], quote := "Request for Authorization of Additional Classification" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s53.222», "g", some 6⟩, rules := [{ kind := .duty, who := "interviewer", what := "use SF 1445 for labor standards interview", refs := [⟨UsLaw.Cfr.T48.«s22.406-7», "b", some 1⟩], quote := "Labor Standards Interview" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s53.222», "h", some 7⟩, rules := [{ kind := .duty, who := "investigator", what := "use SF 1446 for labor standards investigation summary", refs := [⟨UsLaw.Cfr.T48.«s22.406-8», "d", some 18⟩], quote := "Labor Standards Investigation Summary Sheet" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s53.222», "h/i", some 8⟩, rules := [{ kind := .permission, who := "contractor", what := "use Form WH-347 for payroll", refs := [⟨UsLaw.Cfr.T48.«s22.406-6», "a", some 0⟩], quote := "Payroll (for Contractor's Optional Use)" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s53.222», "i", some 8⟩, rules := [{ kind := .permission, who := "contractor", what := "use Form WH-347 for payroll", refs := [⟨UsLaw.Cfr.T48.«s22.406-6», "a", some 0⟩], quote := "Payroll (for Contractor's Optional Use)" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s53_228 : Coverage :=
@@ -925,7 +925,7 @@ noncomputable def c_s536_7105_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s536.7105-8», "f", some 5⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate contractor proposal comparing anticipated final cost to firm-fixed-price", quote := "should compare the anticipated final cost" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s536.7105-8», "g", some 6⟩, rules := [{ kind := .effect, who := "modification to convert to firm-fixed-price", what := "subject to cost and pricing data requirement", exc := ["exception in FAR 15.403-1 applies"], refs := [⟨UsLaw.Cfr.T48.«s15.403-1», "", none⟩], quote := "subject to the requirement to obtain cost" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s536.7105-8», "h", some 7⟩, rules := [{ kind := .effect, who := "modification to convert to firm-fixed-price", what := "subject to prenegotiation and price negotiation memo requirements", refs := [⟨UsLaw.Cfr.T48.«s15.406», "", none⟩], quote := "subject to the requirement for a prenegotiation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s536.7105-8», "h/i", some 8⟩, rules := [{ kind := .effect, who := "contract", what := "not subject to open book accounting, shared savings, settlement", when := "upon converting to firm-fixed-price", quote := "is no longer subject to open book" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s536.7105-8», "i", some 8⟩, rules := [{ kind := .effect, who := "contract", what := "not subject to open book accounting, shared savings, settlement", when := "upon converting to firm-fixed-price", quote := "is no longer subject to open book" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s536_7106 : Coverage :=

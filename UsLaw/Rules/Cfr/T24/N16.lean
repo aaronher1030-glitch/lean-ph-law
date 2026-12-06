@@ -936,7 +936,7 @@ noncomputable def c_s93_302 : Coverage :=
         { kind := .duty, who := "fixed units", what := "remain the same throughout period of affordability", quote := "" },
         { kind := .duty, who := "floating units", what := "be changed to maintain conformity with this section", quote := "" },
         { kind := .duty, who := "housing project", what := "select tenants in accordance with § 93.303", refs := [⟨UsLaw.Cfr.T24.«s93.303», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s93.302», "h/i", some 21⟩, rules := [{ kind := .other, who := "grantee", what := "refer to § 93.404(d) for ongoing responsibilities", refs := [⟨UsLaw.Cfr.T24.«s93.404», "d", some 38⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s93.302», "i", some 21⟩, rules := [{ kind := .other, who := "grantee", what := "refer to § 93.404(d) for ongoing responsibilities", refs := [⟨UsLaw.Cfr.T24.«s93.404», "d", some 38⟩], quote := "" }] }],
     worded := [some 0, some 1, some 4, some 21] }
 
 noncomputable def c_s93_303 : Coverage :=

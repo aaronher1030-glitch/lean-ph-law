@@ -210,7 +210,7 @@ noncomputable def c_s302_1_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-1.1», "f", some 5⟩, rules := [{ kind := .right, who := "student trainee", what := "eligibility for relocation expense allowances", when := "upon completion of college work", quote := "student trainee assigned to any position" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-1.1», "g", some 6⟩, rules := [{ kind := .right, who := "DoD overseas dependents school system teacher", what := "eligibility for relocation expense allowances", quote := "Department of Defense overseas dependents school" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-1.1», "h", some 7⟩, rules := [{ kind := .right, who := "career SES appointee or separating prior SES appointee", what := "eligibility for relocation expense allowances", refs := [⟨UsLaw.Usc.T5.«s3132», "a/4", some 19⟩], quote := "career appointee to the Senior Executive" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-1.1», "h/i", some 8⟩, rules := [{ kind := .right, who := "employee assigned to temporary duty station", what := "eligibility for relocation expense allowances", cond := ["in connection with long-term assignment"], quote := "assigned to a temporary duty station" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-1.1», "i", some 8⟩, rules := [{ kind := .right, who := "employee assigned to temporary duty station", what := "eligibility for relocation expense allowances", cond := ["in connection with long-term assignment"], quote := "assigned to a temporary duty station" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_1_100 : Coverage :=
@@ -430,7 +430,7 @@ noncomputable def c_s302_11_201 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-11.201», "f", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay finance charge under Truth in Lending Act", exc := ["specifically authorized in § 302-11.200"], refs := [⟨UsLaw.Cfr.T41.«s302-11.200», "", none⟩], quote := "Any fee, cost, charge, or expense" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-11.201», "g", some 6⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay expenses paid by non-employee non-immediate-family", quote := "Expenses paid by someone other than the" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-11.201», "h", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay expenses resulting from construction of residence", exc := ["as provided in § 302-11.200(f)(10)"], refs := [⟨UsLaw.Cfr.T41.«s302-11.200», "f/10", some 20⟩], quote := "Expenses that result from construction of a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-11.201», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay losses incurred on sale of residence", quote := "Losses incurred on the sale of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-11.201», "i", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay losses incurred on sale of residence", quote := "Losses incurred on the sale of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_11_3 : Coverage :=
@@ -923,7 +923,7 @@ noncomputable def c_s302_17_53 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-17.53», "f/2", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "pay RITA to employee before calendar year end", cond := ["calculation in (e) results in positive value"], when := "before end of calendar year", refs := [⟨UsLaw.Cfr.T41.«s302-17.53», "e", some 4⟩], quote := "agency will pay a RITA to" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-17.53», "g", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "provide one or two W-2 Forms shortly after year end", when := "shortly after end of calendar year", quote := "agency will provide one or two" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-17.53», "h", some 9⟩, rules := [{ kind := .duty, who := "employee", what := "use all W-2s received and report relocation income and withholding", quote := "Employees must use all W-2(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-17.53», "h/i", some 10⟩, rules := [{ kind := .effect, who := "employee", what := "conclude relocation tax process or repeat process for subsequent years", refs := [⟨UsLaw.Cfr.T41.«s302-17.53», "h/i", some 10⟩], quote := "tax returns for that calendar year" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-17.53», "i", some 10⟩, rules := [{ kind := .effect, who := "employee", what := "conclude relocation tax process or repeat process for subsequent years", refs := [⟨UsLaw.Cfr.T41.«s302-17.53», "i", some 10⟩], quote := "tax returns for that calendar year" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s302_17_60 : Coverage :=

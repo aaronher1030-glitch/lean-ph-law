@@ -332,15 +332,13 @@ noncomputable def c_p1010_app_Appendix_A_to_Part_1010 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d/2", some 12⟩, rules := [{ kind := .permission, who := "developer", what := "omit paragraph if all improvements completed or none proposed", cond := ["all improvements have been completed", "no improvements are proposed"], quote := "This paragraph may be omitted if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "h/d/5", some 15⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i/2", some 10⟩, rules := [{ kind := .permission, who := "developer", what := "omit paragraph if all improvements completed or none proposed", cond := ["all improvements have been completed", "no improvements are proposed"], quote := "This paragraph may be omitted if" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«p1010/app-Appendix-A-to-Part-1010», "i/5", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_p1013_app_Appendix_A_to_Part_1013 : Coverage :=
   { sec := UsLaw.Cfr.T12.«p1013/app-Appendix-A-to-Part-1013»,
@@ -1843,13 +1841,13 @@ noncomputable def c_p222_app_Appendix_J_to_Part_222 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "f", some 17⟩, rules := [{ kind := .permission, who := "financial institution or creditor", what := "close existing covered account", quote := "Closing an existing covered account" }] },
       { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "g", some 18⟩, rules := [{ kind := .permission, who := "financial institution or creditor", what := "not collect on or sell covered account", quote := "Not attempting to collect on a" }] },
       { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h", some 19⟩, rules := [{ kind := .permission, who := "financial institution or creditor", what := "notify law enforcement", quote := "Notifying law enforcement; or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/i", some 20⟩, rules := [{ kind := .duty, who := "financial institution or creditor", what := "update Program periodically based on changing risks", quote := "should update the Program (including the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/c", some 21⟩, rules := [{ kind := .duty, who := "financial institution or creditor", what := "consider changes in detection, prevention, and mitigation methods", quote := "Changes in methods to detect, prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d", some 22⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "provide oversight of Program", refs := [⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/1", some 23⟩, ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/2", some 24⟩, ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/3", some 25⟩], quote := "Oversight by the board of directors" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/1", some 23⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "assign specific responsibility for Program implementation", quote := "Assigning specific responsibility for the Program's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/2", some 24⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "review staff reports regarding compliance with § 222.90", refs := [⟨UsLaw.Cfr.T12.«s222.90», "", none⟩], quote := "Reviewing reports prepared by staff regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "h/d/3", some 25⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "approve material changes to Program", quote := "Approving material changes to the Program" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i", some 20⟩, rules := [{ kind := .duty, who := "financial institution or creditor", what := "update Program periodically based on changing risks", quote := "should update the Program (including the" },
+        { kind := .duty, who := "financial institution or creditor", what := "consider changes in detection, prevention, and mitigation methods", quote := "Changes in methods to detect, prevent" },
+        { kind := .duty, who := "board of directors or senior management", what := "provide oversight of Program", refs := [⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/1", some 21⟩, ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/2", some 22⟩, ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/3", some 23⟩], quote := "Oversight by the board of directors" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/1", some 21⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "assign specific responsibility for Program implementation", quote := "Assigning specific responsibility for the Program's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/2", some 22⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "review staff reports regarding compliance with § 222.90", refs := [⟨UsLaw.Cfr.T12.«s222.90», "", none⟩], quote := "Reviewing reports prepared by staff regarding" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«p222/app-Appendix-J-to-Part-222», "i/3", some 23⟩, rules := [{ kind := .duty, who := "board of directors or senior management", what := "approve material changes to Program", quote := "Approving material changes to the Program" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_p225_app_Appendix_A_to_Part_225 : Coverage :=
   { sec := UsLaw.Cfr.T12.«p225/app-Appendix-A-to-Part-225»,

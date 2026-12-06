@@ -1678,7 +1678,7 @@ noncomputable def c_s708b_304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s708b.304», "g", some 6⟩, rules := [{ kind := .duty, who := "continuing credit union", what := "complete and mail form NCUA 6309 to Regional Director", when := "within 30 calendar days after effective date", quote := "continuing credit union must complete this form and" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s708b.304», "h", some 7⟩, rules := [{ kind := .duty, who := "merging credit union and continuing credit union", what := "include PAS calculations for both credit unions", refs := [⟨UsLaw.Cfr.T12.«s708b.104», "", none⟩], quote := "merger package required by § 708b.104 must include" },
         { kind := .definition, who := "Probable Asset/Share Ratio (PAS)", what := "net value of assets divided by total shares", quote := "ratio is computed by dividing the net value" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s708b.304», "h/i", some 8⟩, rules := [{ kind := .duty, who := "merging credit union and continuing credit union", what := "include certification of no non-disclosed financial arrangements", refs := [⟨UsLaw.Cfr.T12.«s708b.104», "", none⟩], quote := "merger package required by § 708b.104 must include" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s708b.304», "i", some 8⟩, rules := [{ kind := .duty, who := "merging credit union and continuing credit union", what := "include certification of no non-disclosed financial arrangements", refs := [⟨UsLaw.Cfr.T12.«s708b.104», "", none⟩], quote := "merger package required by § 708b.104 must include" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s709_0 : Coverage :=

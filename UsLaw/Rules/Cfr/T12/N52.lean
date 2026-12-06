@@ -349,7 +349,7 @@ noncomputable def c_s1808_309 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1808.309», "f", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Bond Loan proceeds for salaries or administrative costs", exc := ["covered by Bond Issuance Fees"], refs := [⟨UsLaw.Usc.T12.«s4713a», "c/5", some 43⟩], quote := "salaries or administrative costs of the Qualified" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1808.309», "g", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Bond Loan proceeds to fund the Risk-Share Pool", refs := [⟨UsLaw.Usc.T12.«s4713a», "c/5", some 43⟩], quote := "To fund the Risk-Share Pool" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1808.309», "h", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Bond Loan proceeds to pay fees other than Bond Issuance Fees", refs := [⟨UsLaw.Usc.T12.«s4713a», "c/5", some 43⟩], quote := "pay fees other than Bond Issuance Fees" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1808.309», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Bond Loan proceeds for any other use specified in NOGA", refs := [⟨UsLaw.Usc.T12.«s4713a», "c/5", some 43⟩], quote := "Any other use as may be specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1808.309», "i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use Bond Loan proceeds for any other use specified in NOGA", refs := [⟨UsLaw.Usc.T12.«s4713a», "c/5", some 43⟩], quote := "Any other use as may be specified" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1808_400 : Coverage :=
@@ -568,7 +568,7 @@ noncomputable def c_s1808_606 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1808.606», "f/6", some 69⟩, rules := [{ kind := .establishment, who := "Master Servicer/Trustee", what := "establish Relending Fund and Relending Accounts", refs := [⟨UsLaw.Cfr.T12.«s1808.308», "", none⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "e/2/ii", some 53⟩], quote := "Relending Fund, and therein a Relending" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1808.606», "f/7", some 70⟩, rules := [{ kind := .power, who := "Master Servicer/Trustee", what := "establish other funds and accounts as required", refs := [⟨UsLaw.Cfr.T12.«s1808.606», "e/2/ii", some 53⟩], quote := "permitted to establish such other funds" },
         { kind := .prohibition, who := "Master Servicer/Trustee", what := "not commingle monies between accounts or subaccounts", quote := "No commingling of monies shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1808.606», "h/i", some 73⟩, rules := [{ kind := .duty, who := "Master Servicer/Trustee", what := "invest deposited monies only in U.S. Treasury securities", refs := [⟨UsLaw.Cfr.T12.«s1808.606», "f/2", some 62⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/3", some 63⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/5", some 68⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/6", some 69⟩], quote := "Monies on deposit in the Revenue Fund" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1808.606», "i", some 73⟩, rules := [{ kind := .duty, who := "Master Servicer/Trustee", what := "invest deposited monies only in U.S. Treasury securities", refs := [⟨UsLaw.Cfr.T12.«s1808.606», "f/2", some 62⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/3", some 63⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/5", some 68⟩, ⟨UsLaw.Cfr.T12.«s1808.606», "f/6", some 69⟩], quote := "Monies on deposit in the Revenue Fund" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 73] }
 
 noncomputable def c_s1808_607 : Coverage :=
@@ -773,9 +773,9 @@ noncomputable def c_s1808_619 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "f", some 22⟩, rules := [{ kind := .duty, who := "Qualified Issuer", what := "submit all required information and reports timely and completely", quote := "responsible for the timely and" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "g", some 23⟩, rules := [{ kind := .effect, who := "regulator information", what := "may be included in review of regulated entity", quote := "may also include information provided" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "h", some 24⟩, rules := [{ kind := .duty, who := "CDFI Fund", what := "make reports available for public inspection after deletions", quote := "make reports described in this" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "h/i", some 25⟩, rules := [{ kind := .other, who := "referenced publications", what := "are available from OMB and GAO", refs := [⟨UsLaw.Cfr.T12.«s1808.619», "h/i/1", some 26⟩, ⟨UsLaw.Cfr.T12.«s1808.619», "h/i/2", some 27⟩], quote := "publications referenced in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "h/i/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "h/i/2", some 27⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "i", some 25⟩, rules := [{ kind := .other, who := "referenced publications", what := "are available from OMB and GAO", refs := [⟨UsLaw.Cfr.T12.«s1808.619», "i/1", some 26⟩, ⟨UsLaw.Cfr.T12.«s1808.619», "i/2", some 27⟩], quote := "publications referenced in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "i/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1808.619», "i/2", some 27⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s1808_620 : Coverage :=

@@ -1118,7 +1118,7 @@ noncomputable def c_s245_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s245.9», "f", some 5⟩, rules := [{ kind := .purpose, who := "part 245", what := "authorized by Communications Act of 1934", quote := "Communications Act of 1934, as" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s245.9», "g", some 6⟩, rules := [{ kind := .purpose, who := "part 245", what := "authorized by Aviation and Transportation Security Act of 2001", quote := "Aviation and Transportation Security Act of" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s245.9», "h", some 7⟩, rules := [{ kind := .purpose, who := "part 245", what := "authorized by Homeland Security Act of 2002", quote := "Homeland Security Act of 2002 (Pub." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s245.9», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "part 245", what := "authorized by DoD Directive 5030.19", quote := "DoD Directive 5030.19, 1 “DoD" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s245.9», "i", some 8⟩, rules := [{ kind := .purpose, who := "part 245", what := "authorized by DoD Directive 5030.19", quote := "DoD Directive 5030.19, 1 “DoD" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s247_1 : Coverage :=

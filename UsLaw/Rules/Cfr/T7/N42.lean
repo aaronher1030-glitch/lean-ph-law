@@ -44,7 +44,7 @@ noncomputable def c_s28_24 : Coverage :=
 noncomputable def c_s28_25 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s28.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s28.25», "", none⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "draw, handle, identify, ship Form A samples per section", refs := [⟨UsLaw.Cfr.T7.«s28.25», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s28.25», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s28.25», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s28.25», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s28.25», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s28.25», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s28.25», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s28.25», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s28.25», "h/i", some 8⟩], quote := "shall be drawn, handled, identified, and shipped" },
+      { loc := ⟨UsLaw.Cfr.T7.«s28.25», "", none⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "draw, handle, identify, ship Form A samples per section", refs := [⟨UsLaw.Cfr.T7.«s28.25», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s28.25», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s28.25», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s28.25», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s28.25», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s28.25», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s28.25», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s28.25», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s28.25», "i", some 8⟩], quote := "shall be drawn, handled, identified, and shipped" },
         { kind := .power, who := "Area Director", what := "reject noncompliant samples or sets of samples", quote := "may be rejected by the Area Director" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s28.25», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "freshly draw samples", quote := "Samples shall be freshly drawn." }] },
       { loc := ⟨UsLaw.Cfr.T7.«s28.25», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "submit samples conforming to portion dimensions and weight", quote := "Each sample shall consist of two portions" }] },
@@ -55,7 +55,7 @@ noncomputable def c_s28_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s28.25», "g", some 6⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "mail, ship, deliver prepaid directly to Classing Office", quote := "Samples shall be addressed to and mailed" },
         { kind := .prohibition, who := "licensed warehouse", what := "consign or route samples through owner or custodian", quote := "in no case be consigned or routed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s28.25», "h", some 7⟩, rules := [{ kind := .power, who := "Area Director", what := "require crop year, gin name, and gin bale number", quote := "Area Director may require that any licensed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s28.25», "h/i", some 8⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "cooperate with inspections and draw additional samples free", quote := "The licensed warehouse shall cooperate with employees" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s28.25», "i", some 8⟩, rules := [{ kind := .duty, who := "licensed warehouse", what := "cooperate with inspections and draw additional samples free", quote := "The licensed warehouse shall cooperate with employees" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s28_26 : Coverage :=

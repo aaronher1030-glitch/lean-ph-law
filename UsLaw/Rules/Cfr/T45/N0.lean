@@ -1472,7 +1472,7 @@ noncomputable def c_s1148_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1148.7», "g/2", some 21⟩, rules := [{ kind := .duty, who := "Arts Endowment", what := "describe information or provide copies of records to be disclosed", refs := [⟨UsLaw.Cfr.T45.«s1148.7», "g", some 19⟩], quote := "description of the information to be" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1148.7», "g/3", some 22⟩, rules := [{ kind := .duty, who := "Arts Endowment", what := "specify disclosure date a reasonable time after notice", refs := [⟨UsLaw.Cfr.T45.«s1148.7», "g", some 19⟩], quote := "specified disclosure date, which will" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1148.7», "h", some 23⟩, rules := [{ kind := .duty, who := "Arts Endowment", what := "promptly notify submitter when requester files FOIA lawsuit", quote := "promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1148.7», "h/i", some 24⟩, rules := [{ kind := .duty, who := "Arts Endowment", what := "notify requester of submitter notice, disclosure intent, or lawsuit", quote := "will notify the requester whenever it" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1148.7», "i", some 24⟩, rules := [{ kind := .duty, who := "Arts Endowment", what := "notify requester of submitter notice, disclosure intent, or lawsuit", quote := "will notify the requester whenever it" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s1148_8 : Coverage :=

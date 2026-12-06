@@ -127,7 +127,7 @@ noncomputable def c_s60_741_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s60-741.20», "f", some 5⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to fringe benefits available by virtue of employment", quote := "Fringe benefits available by virtue of" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-741.20», "g", some 6⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to training selection and financial support", quote := "Selection and financial support for training" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s60-741.20», "h", some 7⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to contractor-sponsored activities including social and recreational programs", quote := "Activities sponsored by the contractor including" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s60-741.20», "h/i", some 8⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to any other term, condition, or privilege of employment", quote := "Any other term, condition, or privilege" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s60-741.20», "i", some 8⟩, rules := [{ kind := .effect, who := "prohibition against discrimination", what := "applies to any other term, condition, or privilege of employment", quote := "Any other term, condition, or privilege" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s60_741_21 : Coverage :=
@@ -1104,7 +1104,7 @@ noncomputable def c_s102_118_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.40», "f", some 5⟩, rules := [{ kind := .effect, who := "payments", what := "subject to applicable statutory limitations", quote := "All payments are subject to applicable" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.40», "g", some 6⟩, rules := [{ kind := .duty, who := "agencies", what := "establish procedures preventing duplicate payments and accounting for expenditures", quote := "Procedures (such as a unique numbering" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-118.40», "h", some 7⟩, rules := [{ kind := .duty, who := "agencies", what := "verify all transactions with any indebtedness list", quote := "All transactions are verified with any" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-118.40», "h/i", some 8⟩, rules := [{ kind := .duty, who := "agencies", what := "establish procedures to process unused tickets", quote := "Procedures are established to process any" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-118.40», "i", some 8⟩, rules := [{ kind := .duty, who := "agencies", what := "establish procedures to process unused tickets", quote := "Procedures are established to process any" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s102_118_45 : Coverage :=

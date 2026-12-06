@@ -1217,7 +1217,7 @@ noncomputable def c_s3570_273 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s3570.273», "g/1", some 25⟩, rules := [{ kind := .effect, who := "Agency", what := "award 10 points for commitment of other cash funds of 20%", amt := "10 points", quote := "other cash funds of 20%" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3570.273», "g/2", some 26⟩, rules := [{ kind := .effect, who := "Agency", what := "award 5 points for commitment of other cash funds of 10%", amt := "5 points", quote := "other cash funds of 10%" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3570.273», "h", some 27⟩, rules := [{ kind := .power, who := "State Director", what := "award up to 10 discretionary priority points documenting file", amt := "10 points", quote := "award up to 10 discretionary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s3570.273», "h/i", some 28⟩, rules := [{ kind := .power, who := "Administrator", what := "award up to 20 discretionary points for initiatives identified by Secretary", amt := "20 points", quote := "award up to 20 discretionary" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3570.273», "i", some 28⟩, rules := [{ kind := .power, who := "Administrator", what := "award up to 20 discretionary points for initiatives identified by Secretary", amt := "20 points", quote := "award up to 20 discretionary" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s3570_274 : Coverage :=

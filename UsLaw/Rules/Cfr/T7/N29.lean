@@ -757,7 +757,7 @@ noncomputable def c_s1150_139 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1150.139», "f", some 5⟩, rules := [{ kind := .power, who := "Board", what := "select committees and adopt business conduct rules", quote := "select committees and subcommittees of Board" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1150.139», "g", some 6⟩, rules := [{ kind := .power, who := "Board", what := "establish advisory committees and pay expenses and fees", quote := "establish advisory committees of persons other" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1150.139», "h", some 7⟩, rules := [{ kind := .power, who := "Board", what := "recommend amendments to this subpart to Secretary", quote := "recommend to the Secretary amendments to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1150.139», "h/i", some 8⟩, rules := [{ kind := .power, who := "Board", what := "invest assessment funds in specified government obligations with Secretary's approval", refs := [⟨UsLaw.Cfr.T7.«s1150.152», "", none⟩], quote := "invest, pending disbursement pursuant to a" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1150.139», "i", some 8⟩, rules := [{ kind := .power, who := "Board", what := "invest assessment funds in specified government obligations with Secretary's approval", refs := [⟨UsLaw.Cfr.T7.«s1150.152», "", none⟩], quote := "invest, pending disbursement pursuant to a" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1150_140 : Coverage :=
@@ -1185,7 +1185,7 @@ noncomputable def c_s1948_88 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1948.88», "f", some 13⟩, rules := [{ kind := .duty, who := "Governor", what := "submit State acquisition commitment, compensation plan, and legal authority evidence", when := "with direct acquisition request", quote := "Governor shall submit, with this request" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1948.88», "g", some 14⟩, rules := [{ kind := .duty, who := "Rural Development", what := "transfer acquired real property to requesting State by quitclaim deed", amt := "fair market value", quote := "shall be transferred to the State" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1948.88», "h", some 15⟩, rules := [{ kind := .duty, who := "Rural Development", what := "manage property under part 1955 subpart B prior to transfer", quote := "property shall be managed by Rural" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1948.88», "h/i", some 16⟩, rules := [{ kind := .duty, who := "State Director", what := "inform Governor acquisition is unlikely by purchase or trade", cond := ["negotiations failed after 90 days of request"], when := "within 90 days of request", quote := "State Director shall inform the Governor" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1948.88», "i", some 16⟩, rules := [{ kind := .duty, who := "State Director", what := "inform Governor acquisition is unlikely by purchase or trade", cond := ["negotiations failed after 90 days of request"], when := "within 90 days of request", quote := "State Director shall inform the Governor" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s1948_89 : Coverage :=

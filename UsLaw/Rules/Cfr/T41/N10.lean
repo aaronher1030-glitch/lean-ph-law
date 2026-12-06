@@ -859,9 +859,9 @@ noncomputable def c_s105_55_015 : Coverage :=
 noncomputable def c_s105_55_016 : Coverage :=
   { sec := UsLaw.Cfr.T41.«s105-55.016»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "charge interest, penalties, and administrative costs", exc := ["paragraphs (g), (h), or (i) apply"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h/i", some 11⟩], quote := "" },
-        { kind := .duty, who := "GSA", what := "send written notice explaining charge requirements", exc := ["included in contractual or repayment agreement"], refs := [⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h/i", some 11⟩], quote := "" },
-        { kind := .effect, who := "charges", what := "continue to accrue until resolved", refs := [⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h/i", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "charge interest, penalties, and administrative costs", exc := ["paragraphs (g), (h), or (i) apply"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "i", some 11⟩], quote := "" },
+        { kind := .duty, who := "GSA", what := "send written notice explaining charge requirements", exc := ["included in contractual or repayment agreement"], refs := [⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "i", some 11⟩], quote := "" },
+        { kind := .effect, who := "charges", what := "continue to accrue until resolved", refs := [⟨UsLaw.Cfr.T41.«s105-55.016», "g", some 9⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, ⟨UsLaw.Cfr.T41.«s105-55.016», "i", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "b/1", some 2⟩, rules := [{ kind := .effect, who := "interest", what := "accrue from date of delinquency or by law", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "b/2", some 3⟩, rules := [{ kind := .effect, who := "rate of interest", what := "be annual rate established by Secretary", exc := ["established in contract, agreement, or statute"], refs := [⟨UsLaw.Usc.T31.«s3717», "a/1", some 1⟩], quote := "" },
@@ -885,7 +885,7 @@ noncomputable def c_s105_55_016 : Coverage :=
         { kind := .power, who := "GSA", what := "extend 30-day waiver period case-by-case", quote := "" },
         { kind := .power, who := "GSA", what := "waive charges in whole or in part", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "h", some 10⟩, rules := [{ kind := .effect, who := "interest, penalties, and costs", what := "accrue during review suspension", exc := ["statute or regulation specifically prohibits collection"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "h/i", some 11⟩, rules := [{ kind := .power, who := "GSA", what := "impose interest and related charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-55.016», "i", some 11⟩, rules := [{ kind := .power, who := "GSA", what := "impose interest and related charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s105_55_017 : Coverage :=

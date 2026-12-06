@@ -444,7 +444,7 @@ noncomputable def c_s170_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s170.2», "f", some 16⟩, rules := [{ kind := .effect, who := "the administrative functions", what := "are contractible regardless of DOI organizational level", refs := [⟨UsLaw.Cfr.T25.«s170.2», "a/5", some 5⟩], quote := "are contractible without regard to" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s170.2», "g", some 17⟩, rules := [{ kind := .exemption, who := "the Secretaries", what := "need not reduce Tribe's funding for another", quote := "The Secretaries are not required" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s170.2», "h", some 18⟩, rules := [{ kind := .duty, who := "this part", what := "be liberally construed for Tribes' benefit", quote := "This part must be liberally" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s170.2», "h/i", some 19⟩, rules := [{ kind := .duty, who := "any ambiguities", what := "be construed in favor of the Tribes", refs := [⟨UsLaw.Usc.T23.«s201», "", none⟩, ⟨UsLaw.Usc.T23.«s202», "", none⟩], quote := "Any ambiguities in this part" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s170.2», "i", some 19⟩, rules := [{ kind := .duty, who := "any ambiguities", what := "be construed in favor of the Tribes", refs := [⟨UsLaw.Usc.T23.«s201», "", none⟩, ⟨UsLaw.Usc.T23.«s202», "", none⟩], quote := "Any ambiguities in this part" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s170_200 : Coverage :=

@@ -351,7 +351,7 @@ noncomputable def c_s91_115 : Coverage :=
         { kind := .duty, who := "citizen participation plan", what := "provide adopted plan, amendments, and reports be available publicly", quote := "must provide that the consolidated plan" },
         { kind := .duty, who := "citizen participation plan", what := "require State provide access to records from preceding 5 years", amt := "5 years", quote := "must require the State to provide" },
         { kind := .duty, who := "citizen participation plan", what := "describe procedures and require timely written response to complaints", quote := "shall describe the State's appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s91.115», "h/i", some 28⟩, rules := [{ kind := .duty, who := "State", what := "follow its citizen participation plan", quote := "must follow its citizen participation plan" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s91.115», "i", some 28⟩, rules := [{ kind := .duty, who := "State", what := "follow its citizen participation plan", quote := "must follow its citizen participation plan" }] }],
     worded := [some 0, some 4, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 28] }
 
 noncomputable def c_s91_15 : Coverage :=

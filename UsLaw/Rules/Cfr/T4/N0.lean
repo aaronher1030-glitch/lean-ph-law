@@ -180,7 +180,7 @@ noncomputable def c_s21_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s21.1», "f", some 16⟩, rules := [{ kind := .procedure, who := "protester", what := "file concise grounds without formal pleadings, separately per procurement", quote := "No formal briefs or other" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.1», "g", some 17⟩, rules := [{ kind := .procedure, who := "protester", what := "mark confidential information and file final redacted copy", when := "within 1 day after filing", quote := "If the protester believes that" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.1», "h", some 18⟩, rules := [{ kind := .prohibition, who := "filer", what := "file classified documents through EPDS", quote := "Protests and other documents containing" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.1», "h/i", some 19⟩, rules := [{ kind := .power, who := "GAO", what := "dismiss protest for noncompliance with requirements", exc := ["noncompliance with (d)", "contracting officer knows or agency unprejudiced"], refs := [⟨UsLaw.Cfr.T4.«s21.1», "d", some 11⟩, ⟨UsLaw.Cfr.T4.«s21.1», "e", some 15⟩], quote := "A protest may be dismissed" }] }],
+      { loc := ⟨UsLaw.Cfr.T4.«s21.1», "i", some 19⟩, rules := [{ kind := .power, who := "GAO", what := "dismiss protest for noncompliance with requirements", exc := ["noncompliance with (d)", "contracting officer knows or agency unprejudiced"], refs := [⟨UsLaw.Cfr.T4.«s21.1», "d", some 11⟩, ⟨UsLaw.Cfr.T4.«s21.1», "e", some 15⟩], quote := "A protest may be dismissed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s21_10 : Coverage :=
@@ -1091,10 +1091,10 @@ noncomputable def c_s28_12 : Coverage :=
         { kind := .permission, who := "charging party", what := "represent themselves or obtain other representation", quote := "may represent themselves or obtain other representation" },
         { kind := .duty, who := "Office of General Counsel", what := "close investigation upon notice of direct petition filing", quote := "shall close the investigation of the" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s28.12», "h", some 10⟩, rules := [{ kind := .effect, who := "settlement agreement", what := "be final disposition of case when transmitted", cond := ["agreed to by parties"], quote := "settlement agreement shall be the final" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s28.12», "h/i/1", some 12⟩, rules := [{ kind := .purpose, who := "Office of General Counsel", what := "protect against disclosure of documents obtained during investigation", quote := "policy to protect against the disclosure" },
+      { loc := ⟨UsLaw.Cfr.T4.«s28.12», "i/1", some 12⟩, rules := [{ kind := .purpose, who := "Office of General Counsel", what := "protect against disclosure of documents obtained during investigation", quote := "policy to protect against the disclosure" },
         { kind := .permission, who := "Office of General Counsel", what := "disclose witness identities and expected testimony synopsis", cond := ["petition filed on party's behalf"], quote := "Office may disclose the identity of" },
         { kind := .duty, who := "Office of General Counsel", what := "disclose hearing documents pursuant to section 28.56", refs := [⟨UsLaw.Cfr.T4.«s28.56», "", none⟩], quote := "may be disclosed as required by" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s28.12», "h/i/2", some 13⟩, rules := [{ kind := .prohibition, who := "employee of PAB Office of General Counsel", what := "not produce or disclose official information or records", exc := ["ordered by court of competent jurisdiction"], quote := "no employee of the Personnel Appeals" },
+      { loc := ⟨UsLaw.Cfr.T4.«s28.12», "i/2", some 13⟩, rules := [{ kind := .prohibition, who := "employee of PAB Office of General Counsel", what := "not produce or disclose official information or records", exc := ["ordered by court of competent jurisdiction"], quote := "no employee of the Personnel Appeals" },
         { kind := .duty, who := "employee of PAB Office of General Counsel", what := "notify General Counsel before disclosing records per court order", quote := "employee shall notify the General Counsel" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
 

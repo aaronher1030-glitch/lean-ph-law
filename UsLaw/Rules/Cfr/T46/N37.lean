@@ -667,7 +667,7 @@ noncomputable def c_s502_602 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s502.602», "f", some 5⟩, rules := [{ kind := .definition, who := "Respondent", what := "any person charged with a violation", quote := "Respondent means any person charged with" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s502.602», "g", some 6⟩, rules := [{ kind := .definition, who := "Settlement", what := "agreed civil penalty or disposition in formal docketed proceeding", quote := "Settlement means the process whereby a" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s502.602», "h", some 7⟩, rules := [{ kind := .definition, who := "Violation", what := "violation of specified statutory provisions or FMC orders or regulations", refs := [⟨UsLaw.Usc.T46.«s42104», "a", some 0⟩, ⟨UsLaw.Usc.T46.«s40101», "", none⟩, ⟨UsLaw.Usc.T46.«s44101», "", none⟩], quote := "Violation includes any violation of sections" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s502.602», "h/i", some 8⟩, rules := [{ kind := .other, who := "Commission", what := "interpret singular/plural, gender, and connective words", quote := "Words in the plural form shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s502.602», "i", some 8⟩, rules := [{ kind := .other, who := "Commission", what := "interpret singular/plural, gender, and connective words", quote := "Words in the plural form shall" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s502_603 : Coverage :=

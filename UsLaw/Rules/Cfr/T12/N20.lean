@@ -111,7 +111,7 @@ noncomputable def c_s327_36 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s327.36», "g/2", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s327.36», "g/3", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s327.36», "h", some 21⟩, rules := [{ kind := .right, who := "requesting or affected institution", what := "appeal Director's determination to Assessment Appeals Committee", when := "within 30 calendar days of determination", refs := [⟨UsLaw.Cfr.T12.«s327.36», "e", some 13⟩, ⟨UsLaw.Cfr.T12.«s327.36», "a/1", some 1⟩], quote := "may appeal to the FDIC's Assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s327.36», "h/i", some 22⟩, rules := [{ kind := .procedure, who := "FDIC", what := "reflect credit adjustment in next assessment invoice affecting future assessments", quote := "adjustment to an institution's credits resulting" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s327.36», "i", some 22⟩, rules := [{ kind := .procedure, who := "FDIC", what := "reflect credit adjustment in next assessment invoice affecting future assessments", quote := "adjustment to an institution's credits resulting" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s327_4 : Coverage :=
@@ -1261,9 +1261,9 @@ noncomputable def c_s329_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s329.33», "g/2", some 37⟩, rules := [{ kind := .effect, who := "broker-dealer segregated account inflow amount", what := "amount is positive difference between current and 30-day required balance", cond := ["30-day required balance is less than calculation date balance"], refs := [⟨UsLaw.Cfr.T12.«s329.32», "", none⟩, ⟨UsLaw.Cfr.T12.«s329.33», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s329.33», "g/3", some 38⟩, rules := [{ kind := .effect, who := "broker-dealer segregated account inflow amount", what := "amount is zero", cond := ["30-day required balance is more than calculation date balance"], amt := "0", refs := [⟨UsLaw.Cfr.T12.«s329.32», "", none⟩, ⟨UsLaw.Cfr.T12.«s329.33», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s329.33», "h", some 39⟩, rules := [{ kind := .effect, who := "FDIC-supervised institution", what := "include 0 percent of other cash inflow amounts", amt := "0%", refs := [⟨UsLaw.Cfr.T12.«s329.33», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s329.33», "c", some 10⟩, ⟨UsLaw.Cfr.T12.«s329.33», "d", some 11⟩, ⟨UsLaw.Cfr.T12.«s329.33», "e", some 14⟩, ⟨UsLaw.Cfr.T12.«s329.33», "f/1", some 16⟩, ⟨UsLaw.Cfr.T12.«s329.33», "f/2", some 24⟩, ⟨UsLaw.Cfr.T12.«s329.33», "g", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "h/i", some 40⟩, rules := [{ kind := .effect, who := "FDIC-supervised institution", what := "exclude intragroup transaction amounts from section inflows", refs := [⟨UsLaw.Cfr.T12.«s329.33», "h/i/1", some 41⟩, ⟨UsLaw.Cfr.T12.«s329.33», "h/i/2", some 42⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "h/i/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "h/i/2", some 42⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "i", some 40⟩, rules := [{ kind := .effect, who := "FDIC-supervised institution", what := "exclude intragroup transaction amounts from section inflows", refs := [⟨UsLaw.Cfr.T12.«s329.33», "i/1", some 41⟩, ⟨UsLaw.Cfr.T12.«s329.33», "i/2", some 42⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "i/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s329.33», "i/2", some 42⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
 
 noncomputable def c_s329_34 : Coverage :=

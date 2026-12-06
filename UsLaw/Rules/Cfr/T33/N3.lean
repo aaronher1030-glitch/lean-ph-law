@@ -1489,7 +1489,7 @@ noncomputable def c_s110_59 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s110.59», "f", some 5⟩, rules := [{ kind := .effect, who := "Harbor of Oyster Bay special anchorage", what := "designated as special anchorage area", scope := "Harbor of Oyster Bay", quote := "Harbor of Oyster Bay, Oyster Bay" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s110.59», "g", some 6⟩, rules := [{ kind := .effect, who := "Moses Point to Brickyard Point special anchorage", what := "designated as special anchorage area", scope := "Harbor of Oyster Bay", quote := "Harbor of Oyster Bay, New York" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s110.59», "h", some 7⟩, rules := [{ kind := .effect, who := "Coecles Harbor special anchorage", what := "designated as special anchorage area", scope := "Coecles Harbor at Shelter Island", quote := "Coecles Harbor at Shelter Island, New" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.59», "h/i", some 8⟩, rules := [{ kind := .effect, who := "West Neck Harbor special anchorage", what := "designated as special anchorage area", scope := "West Neck Harbor at Shelter Island", quote := "West Neck Harbor at Shelter Island" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s110.59», "i", some 8⟩, rules := [{ kind := .effect, who := "West Neck Harbor special anchorage", what := "designated as special anchorage area", scope := "West Neck Harbor at Shelter Island", quote := "West Neck Harbor at Shelter Island" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s110_6 : Coverage :=

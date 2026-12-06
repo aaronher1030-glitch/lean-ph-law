@@ -7,9 +7,19 @@ import UsLaw.Cfr.T40.S77
 import UsLaw.Cfr.T49.S24
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T40.N11
 open UsLaw
+
+noncomputable def c_s1031_210 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s1031.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s1031.210», "", none⟩, rules := [{ kind := .procedure, who := "EPA", what := "publish Federal Register document and ensure availability to enforce", quote := "To enforce any edition other than that" },
+        { kind := .effect, who := "approved material", what := "incorporated by reference and available for inspection", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference into" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1031.210», "a", some 0⟩, rules := [{ kind := .effect, who := "ICAO Annex 16", what := "incorporated by reference for 1031.140 and 1031.205", refs := [⟨UsLaw.Cfr.T40.«s1031.140», "", none⟩, ⟨UsLaw.Cfr.T40.«s1031.205», "", none⟩], quote := "Annex 16 to the Convention on" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1031.210», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
 
 noncomputable def c_s1031_30 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s1031.30»,
@@ -413,7 +423,7 @@ noncomputable def c_s1033_201 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s1033.201», "f", some 5⟩, rules := [{ kind := .effect, who := "application processing", what := "governed by provisions in § 1033.255", refs := [⟨UsLaw.Cfr.T40.«s1033.255», "", none⟩], quote := "See § 1033.255 for provisions describing" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1033.201», "g", some 6⟩, rules := [{ kind := .power, who := "EPA", what := "require delivery of test locomotives to designated facility", refs := [⟨UsLaw.Cfr.T40.«s1033.235», "c", some 2⟩], quote := "We may require you to deliver" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1033.201», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "accept responsibility for in-use performance of locomotives", quote := "By applying for a certificate of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1033.201», "h/i", some 8⟩, rules := [{ kind := .permission, who := "manufacturer or remanufacturer", what := "request certificate that excludes or covers only idle controls", refs := [⟨UsLaw.Cfr.T40.«s1033.115», "", none⟩], quote := "Manufacturer/remanufacturers may ask to obtain" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s1033.201», "i", some 8⟩, rules := [{ kind := .permission, who := "manufacturer or remanufacturer", what := "request certificate that excludes or covers only idle controls", refs := [⟨UsLaw.Cfr.T40.«s1033.115», "", none⟩], quote := "Manufacturer/remanufacturers may ask to obtain" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1033_205 : Coverage :=
@@ -578,14 +588,14 @@ noncomputable def c_s1033_235 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "f", some 14⟩, rules := [{ kind := .power, who := "EPA", what := "require testing of second locomotive of same or different configuration", refs := [⟨UsLaw.Cfr.T40.«s1033.235», "b", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "g", some 15⟩, rules := [{ kind := .power, who := "EPA", what := "reject data generated using alternate procedure", cond := ["alternate procedure testing does not produce equivalent results"], refs := [⟨UsLaw.Cfr.T40.«s1065.10», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "h", some 16⟩, rules := [{ kind := .exemption, who := "manufacturer or remanufacturer", what := "smoke emissions measurement requirement waived", exc := ["reason to believe locomotives do not meet applicable smoke standards"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "h/i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "measure CO2 with each test", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "i", some 17⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "measure CO2 with each test", quote := "" },
         { kind := .duty, who := "manufacturer or remanufacturer", what := "measure CH4 with each low-hour certification test per 1065", quote := "" },
         { kind := .duty, who := "manufacturer or remanufacturer", what := "measure N2O with low-hour test if family depends on NOx aftertreatment", quote := "" },
         { kind := .exemption, who := "small manufacturer or remanufacturer", what := "omit measurement of N2O and CH4", quote := "" },
         { kind := .duty, who := "manufacturer or remanufacturer", what := "report single weighted value for CO2, N2O, and CH4", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "h/i/1", some 18⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round CO2 to nearest 1 g/bhp-hr", amt := "1 g/bhp-hr", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "h/i/2", some 19⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round N2O to nearest 0.001 g/bhp-hr", amt := "0.001 g/bhp-hr", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "h/i/3", some 20⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round CH4 to nearest 0.001 g/bhp-hr", amt := "0.001 g/bhp-hr", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "i/1", some 18⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round CO2 to nearest 1 g/bhp-hr", amt := "1 g/bhp-hr", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "i/2", some 19⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round N2O to nearest 0.001 g/bhp-hr", amt := "0.001 g/bhp-hr", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1033.235», "i/3", some 20⟩, rules := [{ kind := .duty, who := "manufacturer or remanufacturer", what := "round CH4 to nearest 0.001 g/bhp-hr", amt := "0.001 g/bhp-hr", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s1033_240 : Coverage :=
@@ -1871,7 +1881,7 @@ noncomputable def c_s1036_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s1036.10», "f", some 5⟩, rules := [{ kind := .purpose, who := "Subpart F of part 1036", what := "describes how to test engines", quote := "describes how to test your engines" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1036.10», "g", some 6⟩, rules := [{ kind := .purpose, who := "Subpart G of part 1036", what := "describes provisions applying to manufacturers, owners, operators, and rebuilders", quote := "describes requirements, prohibitions, and other" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1036.10», "h", some 7⟩, rules := [{ kind := .purpose, who := "Subpart H of part 1036", what := "describes generating and using emission credits to certify engines", quote := "describes how you may generate and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1036.10», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "Subpart I of part 1036", what := "contains definitions and other reference information", quote := "contains definitions and other reference information" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s1036.10», "i", some 8⟩, rules := [{ kind := .purpose, who := "Subpart I of part 1036", what := "contains definitions and other reference information", quote := "contains definitions and other reference information" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1036_101 : Coverage :=
@@ -2715,25 +2725,13 @@ noncomputable def c_s1036_301 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s1036.301», "d", some 5⟩, rules := [{ kind := .power, who := "EPA", what := "suspend or revoke certificates within engine families based on audit outcome", refs := [⟨UsLaw.Cfr.T40.«s1036.301», "d", some 5⟩], quote := "We may suspend or revoke certificates" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1036_401 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s1036.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s1036.401», "a", some 0⟩, rules := [{ kind := .power, who := "EPA", what := "perform in-use testing of any engine family subject to part standards", refs := [⟨UsLaw.Cfr.T40.«s1036.235», "", none⟩], quote := "We may perform in-use testing of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1036.401», "b", some 1⟩, rules := [{ kind := .effect, who := "manufacturer-run field-testing program", what := "applies to engines subject to compression-ignition standards under § 1036.104", refs := [⟨UsLaw.Cfr.T40.«s1036.104», "", none⟩], quote := "This subpart describes a manufacturer-run" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1036.401», "c", some 2⟩, rules := [{ kind := .effect, who := "in-use test procedures", what := "apply for spark-ignition engines as described in § 1036.530", refs := [⟨UsLaw.Cfr.T40.«s1036.530», "", none⟩], quote := "In-use test procedures for engines subject" },
-        { kind := .exemption, who := "spark-ignition heavy-duty engines", what := "exempt from routine manufacturer-run field testing", refs := [⟨UsLaw.Cfr.T40.«s1036.401», "c", some 2⟩], quote := "We won't require routine manufacturer-run" },
-        { kind := .duty, who := "engine tester", what := "use good engineering judgment applying measurement procedures for non-gasoline fuels", refs := [⟨UsLaw.Cfr.T40.«s1036.401», "c", some 2⟩], quote := "Use good engineering judgment to apply" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1036.401», "d", some 3⟩, rules := [{ kind := .power, who := "EPA", what := "void certificate of conformity for failure to meet subpart obligations", refs := [⟨UsLaw.Cfr.T40.«s1036.401», "d", some 3⟩], quote := "We may void your certificate of" },
-        { kind := .power, who := "EPA", what := "void individual tests and require retesting or other appropriate measures", refs := [⟨UsLaw.Cfr.T40.«s1036.401», "d", some 3⟩], quote := "We may also void individual tests" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s1031_30, c_s1031_40, c_s1031_5, c_s1031_50, c_s1031_60, c_s1031_90, c_s1033_1, c_s1033_10, c_s1033_101, c_s1033_110, c_s1033_112, c_s1033_115, c_s1033_120, c_s1033_125, c_s1033_130, c_s1033_135, c_s1033_140, c_s1033_15, c_s1033_150, c_s1033_201, c_s1033_205, c_s1033_210, c_s1033_220, c_s1033_225, c_s1033_230, c_s1033_235, c_s1033_240, c_s1033_245, c_s1033_250, c_s1033_255, c_s1033_30, c_s1033_301, c_s1033_305, c_s1033_310, c_s1033_315, c_s1033_320, c_s1033_325, c_s1033_330, c_s1033_335, c_s1033_340, c_s1033_401, c_s1033_405, c_s1033_410, c_s1033_415, c_s1033_420, c_s1033_425, c_s1033_5, c_s1033_501, c_s1033_505, c_s1033_510, c_s1033_515, c_s1033_520, c_s1033_525, c_s1033_530, c_s1033_535, c_s1033_601, c_s1033_610, c_s1033_615, c_s1033_620, c_s1033_625, c_s1033_630, c_s1033_640, c_s1033_645, c_s1033_650, c_s1033_652, c_s1033_655, c_s1033_701, c_s1033_705, c_s1033_710, c_s1033_715, c_s1033_720, c_s1033_722, c_s1033_725, c_s1033_730, c_s1033_735, c_s1033_740, c_s1033_745, c_s1033_750, c_s1033_801, c_s1033_805, c_s1033_810, c_s1033_815, c_s1033_820, c_s1033_825, c_s1033_901, c_s1033_905, c_s1033_915, c_s1033_920, c_s1033_925, c_s1036_1, c_s1036_10, c_s1036_101, c_s1036_104, c_s1036_110, c_s1036_111, c_s1036_115, c_s1036_120, c_s1036_125, c_s1036_130, c_s1036_135, c_s1036_136, c_s1036_140, c_s1036_15, c_s1036_150, c_s1036_2, c_s1036_201, c_s1036_205, c_s1036_210, c_s1036_225, c_s1036_230, c_s1036_231, c_s1036_235, c_s1036_240, c_s1036_245, c_s1036_246, c_s1036_250, c_s1036_255, c_s1036_30, c_s1036_301, c_s1036_401]
+noncomputable def all : List Coverage := [c_s1031_210, c_s1031_30, c_s1031_40, c_s1031_5, c_s1031_50, c_s1031_60, c_s1031_90, c_s1033_1, c_s1033_10, c_s1033_101, c_s1033_110, c_s1033_112, c_s1033_115, c_s1033_120, c_s1033_125, c_s1033_130, c_s1033_135, c_s1033_140, c_s1033_15, c_s1033_150, c_s1033_201, c_s1033_205, c_s1033_210, c_s1033_220, c_s1033_225, c_s1033_230, c_s1033_235, c_s1033_240, c_s1033_245, c_s1033_250, c_s1033_255, c_s1033_30, c_s1033_301, c_s1033_305, c_s1033_310, c_s1033_315, c_s1033_320, c_s1033_325, c_s1033_330, c_s1033_335, c_s1033_340, c_s1033_401, c_s1033_405, c_s1033_410, c_s1033_415, c_s1033_420, c_s1033_425, c_s1033_5, c_s1033_501, c_s1033_505, c_s1033_510, c_s1033_515, c_s1033_520, c_s1033_525, c_s1033_530, c_s1033_535, c_s1033_601, c_s1033_610, c_s1033_615, c_s1033_620, c_s1033_625, c_s1033_630, c_s1033_640, c_s1033_645, c_s1033_650, c_s1033_652, c_s1033_655, c_s1033_701, c_s1033_705, c_s1033_710, c_s1033_715, c_s1033_720, c_s1033_722, c_s1033_725, c_s1033_730, c_s1033_735, c_s1033_740, c_s1033_745, c_s1033_750, c_s1033_801, c_s1033_805, c_s1033_810, c_s1033_815, c_s1033_820, c_s1033_825, c_s1033_901, c_s1033_905, c_s1033_915, c_s1033_920, c_s1033_925, c_s1036_1, c_s1036_10, c_s1036_101, c_s1036_104, c_s1036_110, c_s1036_111, c_s1036_115, c_s1036_120, c_s1036_125, c_s1036_130, c_s1036_135, c_s1036_136, c_s1036_140, c_s1036_15, c_s1036_150, c_s1036_2, c_s1036_201, c_s1036_205, c_s1036_210, c_s1036_225, c_s1036_230, c_s1036_231, c_s1036_235, c_s1036_240, c_s1036_245, c_s1036_246, c_s1036_250, c_s1036_255, c_s1036_30, c_s1036_301]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1031_30, c_s1031_40, c_s1031_5, c_s1031_50, c_s1031_60, c_s1031_90, c_s1033_1, c_s1033_10, c_s1033_101, c_s1033_110, c_s1033_112, c_s1033_115, c_s1033_120, c_s1033_125, c_s1033_130, c_s1033_135, c_s1033_140, c_s1033_15, c_s1033_150, c_s1033_201, c_s1033_205].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1031_210, c_s1031_30, c_s1031_40, c_s1031_5, c_s1031_50, c_s1031_60, c_s1031_90, c_s1033_1, c_s1033_10, c_s1033_101, c_s1033_110, c_s1033_112, c_s1033_115, c_s1033_120, c_s1033_125, c_s1033_130, c_s1033_135, c_s1033_140, c_s1033_15, c_s1033_150, c_s1033_201, c_s1033_205].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1033_210, c_s1033_220, c_s1033_225, c_s1033_230, c_s1033_235, c_s1033_240, c_s1033_245, c_s1033_250, c_s1033_255, c_s1033_30, c_s1033_301, c_s1033_305, c_s1033_310, c_s1033_315, c_s1033_320, c_s1033_325, c_s1033_330, c_s1033_335, c_s1033_340, c_s1033_401, c_s1033_405, c_s1033_410, c_s1033_415, c_s1033_420, c_s1033_425].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1033_5, c_s1033_501, c_s1033_505, c_s1033_510, c_s1033_515, c_s1033_520, c_s1033_525, c_s1033_530, c_s1033_535, c_s1033_601, c_s1033_610, c_s1033_615, c_s1033_620, c_s1033_625, c_s1033_630, c_s1033_640, c_s1033_645, c_s1033_650, c_s1033_652, c_s1033_655, c_s1033_701].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s1033_705, c_s1033_710, c_s1033_715, c_s1033_720, c_s1033_722, c_s1033_725, c_s1033_730, c_s1033_735, c_s1033_740, c_s1033_745, c_s1033_750, c_s1033_801, c_s1033_805, c_s1033_810, c_s1033_815, c_s1033_820, c_s1033_825, c_s1033_901, c_s1033_905, c_s1033_915, c_s1033_920, c_s1033_925, c_s1036_1, c_s1036_10, c_s1036_101, c_s1036_104, c_s1036_110, c_s1036_111, c_s1036_115].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s1036_120, c_s1036_125, c_s1036_130, c_s1036_135, c_s1036_136, c_s1036_140, c_s1036_15, c_s1036_150, c_s1036_2, c_s1036_201, c_s1036_205, c_s1036_210, c_s1036_225, c_s1036_230, c_s1036_231, c_s1036_235].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1036_240, c_s1036_245, c_s1036_246, c_s1036_250, c_s1036_255, c_s1036_30, c_s1036_301, c_s1036_401].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s1036_240, c_s1036_245, c_s1036_246, c_s1036_250, c_s1036_255, c_s1036_30, c_s1036_301].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N11

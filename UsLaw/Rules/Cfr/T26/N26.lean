@@ -513,7 +513,7 @@ noncomputable def c_s48_6412_2 : Coverage :=
         { kind := .definition, who := "new rate", what := "rate in effect on tax reduction or termination date", refs := [⟨UsLaw.Cfr.T26.«s48.6412-2», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s48.6412-2», "b", some 4⟩], quote := "“new rate” means the rate of" },
         { kind := .definition, who := "dealer request limitation date", what := "date prescribed by 6412(a)(1); January 1, 1989 for October 1, 1988 stocks", refs := [⟨UsLaw.Usc.T26.«s6412», "a/1", some 1⟩], quote := "“dealer request limitation date” is the" },
         { kind := .definition, who := "claim limitation date", what := "date prescribed by 6412(a)(1); March 31, 1989 for October 1, 1988 stocks", refs := [⟨UsLaw.Usc.T26.«s6412», "a/1", some 1⟩], quote := "“claim limitation date” means the last" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s48.6412-2», "h/i", some 17⟩, rules := [{ kind := .definition, who := "tax paid", what := "tax paid or offset by allowable credit on reported return", quote := "A tax is considered paid if" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s48.6412-2», "i", some 17⟩, rules := [{ kind := .definition, who := "tax paid", what := "tax paid or offset by allowable credit on reported return", quote := "A tax is considered paid if" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9, some 17] }
 
 noncomputable def c_s48_6412_3 : Coverage :=

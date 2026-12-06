@@ -364,7 +364,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T15.«s400.21», "c", some 2⟩, ⟨UsLaw.Cfr.T15.«s400.21», "d/1/iii", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s400.21», "d/1/i", some 11⟩, ⟨UsLaw.Cfr.T15.«s400.12», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s400.21», "d/4/vi", some 38⟩, ⟨UsLaw.Cfr.T15.«s400.14», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T15.«s400.21», "h/i", some 50⟩, ⟨UsLaw.Cfr.T15.«s400.4», "m", some 12⟩⟩,
+  ⟨⟨UsLaw.Cfr.T15.«s400.21», "i", some 50⟩, ⟨UsLaw.Cfr.T15.«s400.4», "m", some 12⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s400.22», "", none⟩, ⟨UsLaw.Cfr.T15.«s400.14», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s400.23», "", none⟩, ⟨UsLaw.Cfr.T15.«s400.21», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s400.23», "", none⟩, ⟨UsLaw.Cfr.T15.«s400.37», "c", some 2⟩⟩,

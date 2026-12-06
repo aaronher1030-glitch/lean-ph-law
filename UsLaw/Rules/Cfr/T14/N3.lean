@@ -15,6 +15,22 @@ import UsLaw.Usc.T51.S0
 namespace UsLaw.Rules.Cfr.T14.N3
 open UsLaw
 
+noncomputable def c_s117_21 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s117.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "a", some 0⟩, rules := [{ kind := .effect, who := "all reserve", what := "considered long-call reserve", exc := ["specifically designated as airport/standby or short-call"], quote := "all reserve is considered long-call reserve" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "b", some 1⟩, rules := [{ kind := .duty, who := "certificate holder", what := "designate reserve meeting definition as airport/standby reserve", quote := "must be designated as airport/standby reserve" },
+        { kind := .effect, who := "time spent in airport/standby reserve status", what := "part of flightcrew member's flight duty period", quote := "all time spent in a reserve" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "certificate holder", what := "schedule reserve availability period exceeding 14 hours", amt := "<= 14 hours", scope := "short call reserve", quote := "availability period may not exceed 14" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "certificate holder", what := "schedule reserve availability period unless crewmember receives required rest", refs := [⟨UsLaw.Cfr.T14.«s117.25», "e", some 4⟩], quote := "no certificate holder may schedule and" },
+        { kind := .prohibition, who := "flightcrew member", what := "accept reserve availability period assignment unless required rest received", refs := [⟨UsLaw.Cfr.T14.«s117.25», "e", some 4⟩], quote := "no flightcrew member may accept an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "flightcrew member", what := "spend hours in FDP and RAP exceeding lesser of Table B+4 or 16", scope := "unaugmented operation", quote := "may not exceed the lesser of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "flightcrew member", what := "spend hours in FDP and RAP exceeding Table C plus 4 hours", scope := "augmented operation", quote := "may not exceed the flight duty" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "d", some 7⟩, rules := [{ kind := .duty, who := "certificate holder", what := "provide 12 hour notice of report time", cond := ["long-call FDP begins before and operates into WOCL"], amt := "12 hour notice", quote := "must receive a 12 hour notice" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s117.21», "e", some 8⟩, rules := [{ kind := .permission, who := "certificate holder", what := "shift reserve status from long-call to short-call", cond := ["flightcrew member receives § 117.25(e) rest period"], refs := [⟨UsLaw.Cfr.T14.«s117.25», "e", some 4⟩], quote := "may shift a reserve flightcrew member's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
 noncomputable def c_s117_23 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s117.23»,
     items := [
@@ -797,7 +813,7 @@ noncomputable def c_s120_103 : Coverage :=
 noncomputable def c_s120_105 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s120.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s120.105», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "be subject to drug testing under implemented drug testing program", cond := ["performs safety-sensitive function listed in section"], refs := [⟨UsLaw.Cfr.T14.«s120.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s120.105», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s120.105», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s120.105», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s120.105», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s120.105», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s120.105», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s120.105», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s120.105», "h/i", some 8⟩], quote := "must be subject to drug testing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s120.105», "", none⟩, rules := [{ kind := .duty, who := "employee", what := "be subject to drug testing under implemented drug testing program", cond := ["performs safety-sensitive function listed in section"], refs := [⟨UsLaw.Cfr.T14.«s120.105», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s120.105», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s120.105», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s120.105», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s120.105», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s120.105», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s120.105», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s120.105», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s120.105», "i", some 8⟩], quote := "must be subject to drug testing" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "c", some 2⟩, rules := [] },
@@ -806,7 +822,7 @@ noncomputable def c_s120_105 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s120.105», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s120.105», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s120.105», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s120_107 : Coverage :=
@@ -1775,18 +1791,11 @@ noncomputable def c_s1203_600 : Coverage :=
         { kind := .duty, who := "NASA", what := "continue protecting information meeting classification requirements", refs := [⟨UsLaw.Cfr.T14.«s1203.400», "", none⟩], quote := "will continue to be protected in" }] }],
     worded := [none] }
 
-noncomputable def c_s1203_601 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.601», "", none⟩, rules := [{ kind := .permission, who := "DCA official", what := "declassify or downgrade information under NASA final jurisdiction", quote := "may declassify or downgrade information that" },
-        { kind := .duty, who := "DCA official", what := "declassify or downgrade information under subpart F", quote := "shall take such action in accordance" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s117_23, c_s117_25, c_s117_27, c_s117_29, c_s117_3, c_s117_5, c_s117_7, c_s117_9, c_s119_1, c_s119_21, c_s119_23, c_s119_25, c_s119_31, c_s119_33, c_s119_35, c_s119_36, c_s119_37, c_s119_39, c_s119_41, c_s119_43, c_s119_47, c_s119_49, c_s119_5, c_s119_51, c_s119_53, c_s119_55, c_s119_57, c_s119_59, c_s119_61, c_s119_63, c_s119_65, c_s119_67, c_s119_69, c_s119_7, c_s119_71, c_s119_73, c_s119_8, c_s119_9, c_s12, c_s120_1, c_s120_10, c_s120_101, c_s120_103, c_s120_105, c_s120_107, c_s120_109, c_s120_11, c_s120_111, c_s120_113, c_s120_115, c_s120_117, c_s120_119, c_s120_121, c_s120_123, c_s120_125, c_s120_13, c_s120_15, c_s120_17, c_s120_19, c_s120_201, c_s120_203, c_s120_205, c_s120_207, c_s120_209, c_s120_21, c_s120_211, c_s120_215, c_s120_217, c_s120_219, c_s120_221, c_s120_223, c_s120_225, c_s120_227, c_s120_3, c_s120_31, c_s120_33, c_s120_35, c_s120_37, c_s120_39, c_s120_5, c_s120_7, c_s120_9, c_s1201_100, c_s1201_101, c_s1201_102, c_s1201_103, c_s1201_200, c_s1201_300, c_s1203_100, c_s1203_1000, c_s1203_1001, c_s1203_1002, c_s1203_1003, c_s1203_101, c_s1203_200, c_s1203_201, c_s1203_202, c_s1203_203, c_s1203_300, c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600, c_s1203_601]
+noncomputable def all : List Coverage := [c_s117_21, c_s117_23, c_s117_25, c_s117_27, c_s117_29, c_s117_3, c_s117_5, c_s117_7, c_s117_9, c_s119_1, c_s119_21, c_s119_23, c_s119_25, c_s119_31, c_s119_33, c_s119_35, c_s119_36, c_s119_37, c_s119_39, c_s119_41, c_s119_43, c_s119_47, c_s119_49, c_s119_5, c_s119_51, c_s119_53, c_s119_55, c_s119_57, c_s119_59, c_s119_61, c_s119_63, c_s119_65, c_s119_67, c_s119_69, c_s119_7, c_s119_71, c_s119_73, c_s119_8, c_s119_9, c_s12, c_s120_1, c_s120_10, c_s120_101, c_s120_103, c_s120_105, c_s120_107, c_s120_109, c_s120_11, c_s120_111, c_s120_113, c_s120_115, c_s120_117, c_s120_119, c_s120_121, c_s120_123, c_s120_125, c_s120_13, c_s120_15, c_s120_17, c_s120_19, c_s120_201, c_s120_203, c_s120_205, c_s120_207, c_s120_209, c_s120_21, c_s120_211, c_s120_215, c_s120_217, c_s120_219, c_s120_221, c_s120_223, c_s120_225, c_s120_227, c_s120_3, c_s120_31, c_s120_33, c_s120_35, c_s120_37, c_s120_39, c_s120_5, c_s120_7, c_s120_9, c_s1201_100, c_s1201_101, c_s1201_102, c_s1201_103, c_s1201_200, c_s1201_300, c_s1203_100, c_s1203_1000, c_s1203_1001, c_s1203_1002, c_s1203_1003, c_s1203_101, c_s1203_200, c_s1203_201, c_s1203_202, c_s1203_203, c_s1203_300, c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s117_23, c_s117_25, c_s117_27, c_s117_29, c_s117_3, c_s117_5, c_s117_7, c_s117_9, c_s119_1, c_s119_21, c_s119_23, c_s119_25, c_s119_31, c_s119_33, c_s119_35, c_s119_36, c_s119_37, c_s119_39, c_s119_41, c_s119_43, c_s119_47, c_s119_49, c_s119_5, c_s119_51, c_s119_53].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s119_55, c_s119_57, c_s119_59, c_s119_61, c_s119_63, c_s119_65, c_s119_67, c_s119_69, c_s119_7, c_s119_71, c_s119_73, c_s119_8, c_s119_9, c_s12, c_s120_1, c_s120_10, c_s120_101, c_s120_103, c_s120_105, c_s120_107, c_s120_109, c_s120_11, c_s120_111, c_s120_113, c_s120_115, c_s120_117].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s117_21, c_s117_23, c_s117_25, c_s117_27, c_s117_29, c_s117_3, c_s117_5, c_s117_7, c_s117_9, c_s119_1, c_s119_21, c_s119_23, c_s119_25, c_s119_31, c_s119_33, c_s119_35, c_s119_36, c_s119_37, c_s119_39, c_s119_41, c_s119_43, c_s119_47, c_s119_49, c_s119_5, c_s119_51].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s119_53, c_s119_55, c_s119_57, c_s119_59, c_s119_61, c_s119_63, c_s119_65, c_s119_67, c_s119_69, c_s119_7, c_s119_71, c_s119_73, c_s119_8, c_s119_9, c_s12, c_s120_1, c_s120_10, c_s120_101, c_s120_103, c_s120_105, c_s120_107, c_s120_109, c_s120_11, c_s120_111, c_s120_113, c_s120_115, c_s120_117].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s120_119, c_s120_121, c_s120_123, c_s120_125, c_s120_13, c_s120_15, c_s120_17, c_s120_19, c_s120_201, c_s120_203, c_s120_205, c_s120_207, c_s120_209, c_s120_21, c_s120_211, c_s120_215, c_s120_217, c_s120_219, c_s120_221, c_s120_223, c_s120_225, c_s120_227, c_s120_3, c_s120_31, c_s120_33, c_s120_35, c_s120_37, c_s120_39, c_s120_5, c_s120_7, c_s120_9, c_s1201_100, c_s1201_101, c_s1201_102, c_s1201_103, c_s1201_200, c_s1201_300, c_s1203_100, c_s1203_1000, c_s1203_1001, c_s1203_1002, c_s1203_1003, c_s1203_101, c_s1203_200].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1203_201, c_s1203_202, c_s1203_203, c_s1203_300, c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600, c_s1203_601].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1203_201, c_s1203_202, c_s1203_203, c_s1203_300, c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N3

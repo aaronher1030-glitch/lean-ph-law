@@ -579,7 +579,7 @@ noncomputable def c_s551_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s551.3», "g", some 6⟩, rules := [{ kind := .duty, who := "Office of Stamp Services", what := "notify each recipient executive agency in writing", quote := "Office of Stamp Services will notify" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s551.3», "h", some 7⟩, rules := [{ kind := .power, who := "Citizens' Stamp Advisory Committee", what := "recommend semipostal stamp design to Postmaster General", quote := "may recommend to the postmaster general" },
         { kind := .power, who := "Postmaster General", what := "make final decision on semipostal stamp design", quote := "postmaster general will make a final" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "h/i", some 8⟩, rules := [{ kind := .effect, who := "Postmaster General decision", what := "final and not subject to challenge or review", quote := "final and not subject to challenge" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "i", some 8⟩, rules := [{ kind := .effect, who := "Postmaster General decision", what := "final and not subject to challenge or review", quote := "final and not subject to challenge" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s551_4 : Coverage :=
@@ -858,7 +858,7 @@ noncomputable def c_s601_108 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s601.108», "g", some 15⟩, rules := [{ kind := .effect, who := "SDR Official resolution", what := "final and binding", quote := "" },
         { kind := .duty, who := "contracting officer", what := "implement promptly SDR Official final resolution directing new action", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s601.108», "h", some 16⟩, rules := [{ kind := .right, who := "party lodging disagreement", what := "appeal final contract award to Federal court", cond := ["administrative remedies under §§ 601.107 and 601.108 exhausted"], refs := [⟨UsLaw.Cfr.T39.«s601.107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s601.108», "h/i", some 17⟩, rules := [{ kind := .purpose, who := "SDR Official", what := "resolve disagreements or contests generally within approximately 30 days", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s601.108», "i", some 17⟩, rules := [{ kind := .purpose, who := "SDR Official", what := "resolve disagreements or contests generally within approximately 30 days", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s601_109 : Coverage :=
@@ -1357,7 +1357,7 @@ noncomputable def c_s775_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s775.2», "f", some 10⟩, rules := [{ kind := .definition, who := "Jurisdiction by law", what := "agency authority to approve, veto, or finance proposal", quote := "Jurisdiction by law means agency authority" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s775.2», "g", some 11⟩, rules := [{ kind := .definition, who := "Record of Environmental Consideration (REC)", what := "Postal Service form identifying review of proposed activities under NEPA", quote := "Record of Environmental Consideration (REC) means" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s775.2», "h", some 12⟩, rules := [{ kind := .definition, who := "Related action", what := "action undertaken by an agency bearing relationship to other agency actions", quote := "Related action means an action undertaken" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s775.2», "h/i", some 13⟩, rules := [{ kind := .definition, who := "Reasonably foreseeable", what := "sufficiently likely to occur that ordinary prudence would consider it", quote := "Reasonably foreseeable means sufficiently likely to" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s775.2», "i", some 13⟩, rules := [{ kind := .definition, who := "Reasonably foreseeable", what := "sufficiently likely to occur that ordinary prudence would consider it", quote := "Reasonably foreseeable means sufficiently likely to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s775_3 : Coverage :=

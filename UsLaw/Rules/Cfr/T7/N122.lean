@@ -92,7 +92,7 @@ noncomputable def c_s985_154 : Coverage :=
 noncomputable def c_s985_155 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s985.155»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s985.155», "", none⟩, rules := [{ kind := .duty, who := "each producer", what := "furnish specified drum information to Committee", when := "prior to delivery; within 15 days if retained", refs := [⟨UsLaw.Cfr.T7.«s985.155», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s985.155», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s985.155», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s985.155», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s985.155», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s985.155», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s985.155», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s985.155», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s985.155», "h/i", some 8⟩], quote := "each producer shall furnish the following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s985.155», "", none⟩, rules := [{ kind := .duty, who := "each producer", what := "furnish specified drum information to Committee", when := "prior to delivery; within 15 days if retained", refs := [⟨UsLaw.Cfr.T7.«s985.155», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s985.155», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s985.155», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s985.155», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s985.155», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s985.155», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s985.155», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s985.155», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s985.155», "i", some 8⟩], quote := "each producer shall furnish the following" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "c", some 2⟩, rules := [] },
@@ -101,7 +101,7 @@ noncomputable def c_s985_155 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s985.155», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s985.155», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s985.155», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s985_156 : Coverage :=

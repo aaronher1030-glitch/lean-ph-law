@@ -706,7 +706,7 @@ noncomputable def c_s1150_157 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1150.157», "f", some 15⟩, rules := [{ kind := .duty, who := "assessment remitter", what := "maintain records of exempt producer name and number", refs := [⟨UsLaw.Cfr.T7.«s1150.152», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1150.172», "a", some 0⟩], quote := "shall maintain records showing the exempt" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1150.157», "g", some 16⟩, rules := [{ kind := .exemption, who := "organic importer", what := "exempt from assessment on certified organic products", when := "annually on or before July 1", refs := [⟨UsLaw.Cfr.T7.«s1150.157», "c", some 6⟩], quote := "may be exempt from the payment" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1150.157», "h", some 17⟩, rules := [{ kind := .effect, who := "exemption", what := "applies by last day of month following issuance", when := "last day of month following issuance", refs := [⟨UsLaw.Cfr.T7.«s1150.157», "d", some 13⟩], quote := "will apply not later than the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1150.157», "h/i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "apply to Secretary for reimbursement of assessments", refs := [⟨UsLaw.Cfr.T7.«s1150.157», "g", some 16⟩], quote := "shall be eligible for reimbursement of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1150.157», "i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "apply to Secretary for reimbursement of assessments", refs := [⟨UsLaw.Cfr.T7.«s1150.157», "g", some 16⟩], quote := "shall be eligible for reimbursement of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1150_161 : Coverage :=
@@ -1062,7 +1062,7 @@ noncomputable def c_s1160_208 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1160.208», "g", some 6⟩, rules := [{ kind := .power, who := "Board", what := "select committees, adopt bylaws, and adopt business conduct rules", quote := "To select committees and subcommittees, to adopt" },
         { kind := .power, who := "Board", what := "establish working committees of persons other than Board members", quote := "Board may establish working committees of persons" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1160.208», "h", some 7⟩, rules := [{ kind := .power, who := "Board", what := "recommend amendments to subpart to Secretary", quote := "To recommend to the Secretary amendments to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1160.208», "h/i", some 8⟩, rules := [{ kind := .power, who := "Board", what := "invest assessment funds in specified obligations or bank accounts", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1160.211», "", none⟩], quote := "With the approval of the Secretary, to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1160.208», "i", some 8⟩, rules := [{ kind := .power, who := "Board", what := "invest assessment funds in specified obligations or bank accounts", cond := ["approved by Secretary"], refs := [⟨UsLaw.Cfr.T7.«s1160.211», "", none⟩], quote := "With the approval of the Secretary, to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1160_209 : Coverage :=

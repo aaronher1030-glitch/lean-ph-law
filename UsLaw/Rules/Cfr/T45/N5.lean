@@ -41,7 +41,7 @@ noncomputable def c_s2522_520 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2522.520», "f", some 5⟩, rules := [{ kind := .definition, who := "End-outcomes", what := "significant and lasting change in communities or lives", quote := "End-outcomes specify a change that has" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2522.520», "g", some 6⟩, rules := [{ kind := .definition, who := "Grantee", what := "includes subgrantees, programs, and projects", quote := "Grantee includes subgrantees, programs, and" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2522.520», "h", some 7⟩, rules := [{ kind := .definition, who := "National performance measures", what := "performance measures that AmeriCorps develops", quote := "National performance measures are performance measures" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2522.520», "h/i", some 8⟩, rules := [{ kind := .definition, who := "You", what := "refers to a grantee or applicant organization", quote := "You refers to a grantee or" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2522.520», "i", some 8⟩, rules := [{ kind := .definition, who := "You", what := "refers to a grantee or applicant organization", quote := "You refers to a grantee or" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2522_530 : Coverage :=
@@ -1118,7 +1118,7 @@ noncomputable def c_s2540_220 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2540.220», "g/1", some 9⟩, rules := [{ kind := .duty, who := "sponsor", what := "continue comparable health coverage during participant's leave", cond := ["State, local, private program provides health insurance"], quote := "sponsor must continue to provide comparable health" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2540.220», "g/2", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "continue same health care coverage during participant's leave", cond := ["Federal program provides health insurance coverage"], quote := "sponsor must also continue to provide the" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2540.220», "h", some 11⟩, rules := [{ kind := .power, who := "program", what := "recover health insurance premium paid during unpaid leave", cond := ["participant fails to return after leave"], exc := ["serious health condition or circumstances beyond control"], quote := "program may recover the premium that he" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2540.220», "h/i", some 12⟩, rules := [{ kind := .effect, who := "absence due to family and medical leave", what := "not counted towards participant's term of service", quote := "will not be counted towards the participant's" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2540.220», "i", some 12⟩, rules := [{ kind := .effect, who := "absence due to family and medical leave", what := "not counted towards participant's term of service", quote := "will not be counted towards the participant's" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s2540_230 : Coverage :=

@@ -23,6 +23,12 @@ import UsLaw.Usc.T44.S0
 namespace UsLaw.Rules.Cfr.T10.N19
 open UsLaw
 
+noncomputable def c_s76_23 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s76.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s76.23», "", none⟩, rules := [{ kind := .power, who := "the Commission", what := "grant specific exemptions from certification regulations", quote := "The Commission may, upon its own initiative" }] }],
+    worded := [none] }
+
 noncomputable def c_s76_31 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s76.31»,
     items := [
@@ -214,7 +220,7 @@ noncomputable def c_s76_60 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s76.60», "f", some 11⟩, rules := [{ kind := .duty, who := "Corporation", what := "comply with applicable provisions of part 26", cond := ["Corporation engages in activities involving SSNM formula quantities"], refs := [⟨UsLaw.Cfr.T10.«s26.4», "d/1", some 9⟩], quote := "shall comply with the applicable provisions" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s76.60», "g", some 12⟩, rules := [{ kind := .duty, who := "Corporation", what := "comply with applicable provisions of part 71", quote := "shall comply with the applicable provisions" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s76.60», "h", some 13⟩, rules := [{ kind := .duty, who := "Corporation", what := "comply with physical security and MC&A provisions in subpart E", quote := "shall comply with the applicable provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s76.60», "h/i", some 14⟩, rules := [{ kind := .duty, who := "Corporation", what := "comply with applicable provisions of part 95 under subpart E", quote := "shall comply with the applicable provisions" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s76.60», "i", some 14⟩, rules := [{ kind := .duty, who := "Corporation", what := "comply with applicable provisions of part 95 under subpart E", quote := "shall comply with the applicable provisions" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s76_62 : Coverage :=
@@ -590,7 +596,7 @@ noncomputable def c_s765_11 : Coverage :=
 noncomputable def c_s765_12 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s765.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s765.12», "a", some 0⟩, rules := [{ kind := .effect, who := "statutory amounts", what := "$6.25, $350M, $365M, and $715M shall be adjusted for inflation", amt := "$6.25, $350,000,000, $365,000,000, $715,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.2», "e", some 4⟩, ⟨UsLaw.Cfr.T10.«s765.2», "f", some 5⟩, ⟨UsLaw.Cfr.T10.«s765.2», "g", some 6⟩], quote := "shall be adjusted for inflation as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s765.12», "a", some 0⟩, rules := [{ kind := .effect, who := "statutory amounts", what := "$6.25, $350M, $365M, and $715M shall be adjusted for inflation", amt := "$6.25, $350,000,000, $365,000,000, $715,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.2», "e", some 4⟩, ⟨UsLaw.Cfr.T10.«s765.2», "f", some 5⟩, ⟨UsLaw.Cfr.T10.«s765.2», "g", some 6⟩, ⟨UsLaw.Cfr.T10.«s765.2», "i", some 8⟩], quote := "shall be adjusted for inflation as provided" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "apply CPI-U annually to specified amounts beginning in 1994", when := "annually beginning in 1994", refs := [⟨UsLaw.Cfr.T10.«s765.12», "a", some 0⟩], quote := "the Department shall apply the CPI-U" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.12», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "adjust annually amounts paid to active uranium processing site licensee", refs := [⟨UsLaw.Cfr.T10.«s765.12», "c", some 2⟩], quote := "Department shall adjust annually, using the CPI-U" }] }],
     worded := [some 0, some 1, some 2] }
@@ -606,7 +612,7 @@ noncomputable def c_s765_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s765.2», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Department", what := "pay total reimbursement to all active uranium licensees exceeding $350 million", amt := "$350,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.12», "", none⟩], quote := "total amount of reimbursement paid to" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.2», "g", some 6⟩, rules := [{ kind := .prohibition, who := "Department", what := "pay total reimbursement to active thorium licensee exceeding $365 million", amt := "$365,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.12», "", none⟩], quote := "total amount of reimbursement paid to" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.2», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Department", what := "reimburse costs unless supported by documentation and claimed under subpart C", refs := [⟨UsLaw.Cfr.T10.«s765.20», "", none⟩], quote := "will only be made for costs" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s765.2», "h/i", some 8⟩, rules := [{ kind := .effect, who := "aggregate appropriation amount", what := "be adjusted for inflation by CPI-U and provided from Fund", amt := "$715,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.12», "", none⟩], quote := "$715 million aggregate amount authorized" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s765.2», "i", some 8⟩, rules := [{ kind := .effect, who := "aggregate appropriation amount", what := "be adjusted for inflation by CPI-U and provided from Fund", amt := "$715,000,000", refs := [⟨UsLaw.Cfr.T10.«s765.12», "", none⟩], quote := "$715 million aggregate amount authorized" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s765_20 : Coverage :=
@@ -631,7 +637,7 @@ noncomputable def c_s765_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s765.20», "g/5", some 13⟩, rules := [{ kind := .duty, who := "Department", what := "announce revision in per dry short ton limit after annual appropriation", refs := [⟨UsLaw.Cfr.T10.«s765.20», "g", some 8⟩], quote := "Any revision in the per dry short" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.20», "g/6", some 14⟩, rules := [{ kind := .duty, who := "Department", what := "announce other relevant information after annual appropriation", refs := [⟨UsLaw.Cfr.T10.«s765.20», "g", some 8⟩], quote := "Any other relevant information." }] },
       { loc := ⟨UsLaw.Cfr.T10.«s765.20», "h", some 15⟩, rules := [{ kind := .duty, who := "licensee", what := "certify work completed, costs and documentation are complete and accurate", quote := "A licensee shall certify, with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s765.20», "h/i", some 16⟩, rules := [{ kind := .duty, who := "claimant", what := "send all reimbursement claims by registered or certified return-receipt mail", quote := "All claims for reimbursement submitted to the" },
+      { loc := ⟨UsLaw.Cfr.T10.«s765.20», "i", some 16⟩, rules := [{ kind := .duty, who := "claimant", what := "send all reimbursement claims by registered or certified return-receipt mail", quote := "All claims for reimbursement submitted to the" },
         { kind := .power, who := "Department", what := "recover funds paid that audit finds noncompliant", quote := "reserves all rights under applicable law to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
@@ -1400,23 +1406,10 @@ noncomputable def c_s782_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s782.8», "", none⟩, rules := [{ kind := .effect, who := "allegation sent to non-specified addressee", what := "is not a claim until meeting § 782.5 requirements", refs := [⟨UsLaw.Cfr.T10.«s782.5», "", none⟩, ⟨UsLaw.Cfr.T10.«s782.5», "a", some 0⟩], quote := "communication shall not be considered a" }] }],
     worded := [none] }
 
-noncomputable def c_s783_1 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s783.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "", none⟩, rules := [{ kind := .power, who := "Department of Energy", what := "waive section 152 rights for inventions from specified materials and services", quote := "Department of Energy, hereinafter “DOE”, waives" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s783.1», "b/5", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def all : List Coverage := [c_s76_31, c_s76_33, c_s76_35, c_s76_36, c_s76_37, c_s76_39, c_s76_4, c_s76_41, c_s76_43, c_s76_45, c_s76_5, c_s76_51, c_s76_53, c_s76_55, c_s76_6, c_s76_60, c_s76_62, c_s76_64, c_s76_65, c_s76_66, c_s76_68, c_s76_7, c_s76_70, c_s76_72, c_s76_74, c_s76_76, c_s76_8, c_s76_81, c_s76_83, c_s76_85, c_s76_87, c_s76_89, c_s76_9, c_s76_91, c_s76_93, c_s76_95, c_s760_1, c_s765_1, c_s765_10, c_s765_11, c_s765_12, c_s765_2, c_s765_20, c_s765_21, c_s765_22, c_s765_23, c_s765_3, c_s765_30, c_s765_31, c_s765_32, c_s766_1, c_s766_100, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_2, c_s766_3, c_s770_1, c_s770_10, c_s770_11, c_s770_2, c_s770_3, c_s770_4, c_s770_5, c_s770_6, c_s770_7, c_s770_8, c_s770_9, c_s780_1, c_s780_10, c_s780_11, c_s780_2, c_s780_20, c_s780_21, c_s780_22, c_s780_23, c_s780_24, c_s780_3, c_s780_30, c_s780_31, c_s780_32, c_s780_33, c_s780_34, c_s780_35, c_s780_36, c_s780_4, c_s780_40, c_s780_41, c_s780_42, c_s780_43, c_s780_44, c_s780_45, c_s780_46, c_s780_47, c_s780_5, c_s780_50, c_s780_51, c_s780_52, c_s780_53, c_s780_6, c_s780_7, c_s780_8, c_s780_9, c_s781_1, c_s781_2, c_s781_4, c_s781_53, c_s781_65, c_s782_1, c_s782_2, c_s782_3, c_s782_5, c_s782_6, c_s782_7, c_s782_8, c_s783_1]
+noncomputable def all : List Coverage := [c_s76_23, c_s76_31, c_s76_33, c_s76_35, c_s76_36, c_s76_37, c_s76_39, c_s76_4, c_s76_41, c_s76_43, c_s76_45, c_s76_5, c_s76_51, c_s76_53, c_s76_55, c_s76_6, c_s76_60, c_s76_62, c_s76_64, c_s76_65, c_s76_66, c_s76_68, c_s76_7, c_s76_70, c_s76_72, c_s76_74, c_s76_76, c_s76_8, c_s76_81, c_s76_83, c_s76_85, c_s76_87, c_s76_89, c_s76_9, c_s76_91, c_s76_93, c_s76_95, c_s760_1, c_s765_1, c_s765_10, c_s765_11, c_s765_12, c_s765_2, c_s765_20, c_s765_21, c_s765_22, c_s765_23, c_s765_3, c_s765_30, c_s765_31, c_s765_32, c_s766_1, c_s766_100, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_2, c_s766_3, c_s770_1, c_s770_10, c_s770_11, c_s770_2, c_s770_3, c_s770_4, c_s770_5, c_s770_6, c_s770_7, c_s770_8, c_s770_9, c_s780_1, c_s780_10, c_s780_11, c_s780_2, c_s780_20, c_s780_21, c_s780_22, c_s780_23, c_s780_24, c_s780_3, c_s780_30, c_s780_31, c_s780_32, c_s780_33, c_s780_34, c_s780_35, c_s780_36, c_s780_4, c_s780_40, c_s780_41, c_s780_42, c_s780_43, c_s780_44, c_s780_45, c_s780_46, c_s780_47, c_s780_5, c_s780_50, c_s780_51, c_s780_52, c_s780_53, c_s780_6, c_s780_7, c_s780_8, c_s780_9, c_s781_1, c_s781_2, c_s781_4, c_s781_53, c_s781_65, c_s782_1, c_s782_2, c_s782_3, c_s782_5, c_s782_6, c_s782_7, c_s782_8]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s76_31, c_s76_33, c_s76_35, c_s76_36, c_s76_37, c_s76_39, c_s76_4, c_s76_41, c_s76_43, c_s76_45, c_s76_5, c_s76_51, c_s76_53, c_s76_55, c_s76_6, c_s76_60, c_s76_62, c_s76_64, c_s76_65, c_s76_66, c_s76_68, c_s76_7, c_s76_70, c_s76_72, c_s76_74, c_s76_76, c_s76_8, c_s76_81, c_s76_83, c_s76_85, c_s76_87, c_s76_89, c_s76_9, c_s76_91, c_s76_93, c_s76_95, c_s760_1, c_s765_1, c_s765_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s765_11, c_s765_12, c_s765_2, c_s765_20, c_s765_21, c_s765_22, c_s765_23, c_s765_3, c_s765_30, c_s765_31, c_s765_32, c_s766_1, c_s766_100, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_2, c_s766_3, c_s770_1, c_s770_10, c_s770_11, c_s770_2, c_s770_3, c_s770_4, c_s770_5, c_s770_6, c_s770_7, c_s770_8, c_s770_9, c_s780_1, c_s780_10, c_s780_11, c_s780_2, c_s780_20, c_s780_21, c_s780_22, c_s780_23, c_s780_24, c_s780_3, c_s780_30, c_s780_31, c_s780_32, c_s780_33, c_s780_34, c_s780_35, c_s780_36, c_s780_4, c_s780_40, c_s780_41, c_s780_42, c_s780_43, c_s780_44, c_s780_45, c_s780_46, c_s780_47, c_s780_5, c_s780_50, c_s780_51, c_s780_52, c_s780_53, c_s780_6, c_s780_7, c_s780_8, c_s780_9, c_s781_1, c_s781_2, c_s781_4, c_s781_53, c_s781_65, c_s782_1, c_s782_2, c_s782_3, c_s782_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s782_6, c_s782_7, c_s782_8, c_s783_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s76_23, c_s76_31, c_s76_33, c_s76_35, c_s76_36, c_s76_37, c_s76_39, c_s76_4, c_s76_41, c_s76_43, c_s76_45, c_s76_5, c_s76_51, c_s76_53, c_s76_55, c_s76_6, c_s76_60, c_s76_62, c_s76_64, c_s76_65, c_s76_66, c_s76_68, c_s76_7, c_s76_70, c_s76_72, c_s76_74, c_s76_76, c_s76_8, c_s76_81, c_s76_83, c_s76_85, c_s76_87, c_s76_89, c_s76_9, c_s76_91, c_s76_93, c_s76_95, c_s760_1, c_s765_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s765_10, c_s765_11, c_s765_12, c_s765_2, c_s765_20, c_s765_21, c_s765_22, c_s765_23, c_s765_3, c_s765_30, c_s765_31, c_s765_32, c_s766_1, c_s766_100, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_2, c_s766_3, c_s770_1, c_s770_10, c_s770_11, c_s770_2, c_s770_3, c_s770_4, c_s770_5, c_s770_6, c_s770_7, c_s770_8, c_s770_9, c_s780_1, c_s780_10, c_s780_11, c_s780_2, c_s780_20, c_s780_21, c_s780_22, c_s780_23, c_s780_24, c_s780_3, c_s780_30, c_s780_31, c_s780_32, c_s780_33, c_s780_34, c_s780_35, c_s780_36, c_s780_4, c_s780_40, c_s780_41, c_s780_42, c_s780_43, c_s780_44, c_s780_45, c_s780_46, c_s780_47, c_s780_5, c_s780_50, c_s780_51, c_s780_52, c_s780_53, c_s780_6, c_s780_7, c_s780_8, c_s780_9, c_s781_1, c_s781_2, c_s781_4, c_s781_53, c_s781_65, c_s782_1, c_s782_2, c_s782_3, c_s782_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s782_6, c_s782_7, c_s782_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N19

@@ -1069,8 +1069,8 @@ noncomputable def c_s231_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s231.2», "", none⟩, rules := [{ kind := .definition, who := "high-side cars", what := "cars with sides more than 36 inches above floor", quote := "Cars with sides more than 36 inches" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s231.2», "a", some 0⟩, rules := [{ kind := .duty, who := "hopper and high-side gondola cars", what := "equip hand brakes meeting § 231.1(a) specifications", refs := [⟨UsLaw.Cfr.T49.«s231.1», "a", some 0⟩], quote := "Same as specified for “Box and other" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s231.2», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "hopper and high-side gondola cars", what := "meet safety appliance specifications of referenced § 231.1 subdivisions", refs := [⟨UsLaw.Cfr.T49.«s231.1», "", none⟩], quote := "brake shaft shall be located on end" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s231.2», "h/i/1", some 21⟩, rules := [{ kind := .prohibition, who := "carrier", what := "extend parts within 12 inches of plane or buffer block", quote := "No part of car above end sills" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s231.2», "h/i/2", some 22⟩, rules := [{ kind := .exemption, who := "carrier", what := "change end-ladder clearance on July 1, 1911 cars", exc := ["car shopped for practically rebuilding body"], when := "until car is shopped", quote := "Carriers are not required to make changes" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s231.2», "i/1", some 21⟩, rules := [{ kind := .prohibition, who := "carrier", what := "extend parts within 12 inches of plane or buffer block", quote := "No part of car above end sills" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s231.2», "i/2", some 22⟩, rules := [{ kind := .exemption, who := "carrier", what := "change end-ladder clearance on July 1, 1911 cars", exc := ["car shopped for practically rebuilding body"], when := "until car is shopped", quote := "Carriers are not required to make changes" }] }],
     worded := [none, some 0, some 5, some 21, some 22] }
 
 noncomputable def c_s231_20 : Coverage :=

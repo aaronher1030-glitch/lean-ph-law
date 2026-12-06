@@ -1032,7 +1032,7 @@ noncomputable def c_s100_100 : Coverage :=
         { kind := .duty, who := "vessels", what := "stop immediately and comply when hailed or signaled", when := "hailed or signaled by official patrol vessel", quote := "vessel shall come to an immediate" },
         { kind := .penalty, who := "non-compliant vessel", what := "expulsion from area, citation, or both", cond := ["failure to comply with lawful direction"], quote := "Failure to comply with a lawful" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s100.100», "h", some 13⟩, rules := [{ kind := .power, who := "COTP or designated representative", what := "delay or terminate any marine event to ensure safety", quote := "may delay or terminate any marine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s100.100», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "non-participating vessels, swimmers, and personal watercraft", what := "entering or moving within regulated area of power boat races", exc := ["authorized by COTP or designated representative"], quote := "prohibited from entering or moving within" },
+      { loc := ⟨UsLaw.Cfr.T33.«s100.100», "i", some 14⟩, rules := [{ kind := .prohibition, who := "non-participating vessels, swimmers, and personal watercraft", what := "entering or moving within regulated area of power boat races", exc := ["authorized by COTP or designated representative"], quote := "prohibited from entering or moving within" },
         { kind := .duty, who := "vessels within regulated area", what := "anchor in spectator area or moor without interfering", scope := "power boat races", quote := "must be at anchor within a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 

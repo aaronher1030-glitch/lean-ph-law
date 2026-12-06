@@ -53,7 +53,7 @@ noncomputable def c_s902_75 : Coverage :=
         { kind := .duty, who := "troubled performer PHA", what := "make substantial improvement in each year of 2-year period", quote := "PHA must make substantial improvement in" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s902.75», "g/3", some 22⟩, rules := [{ kind := .other, who := "HUD", what := "illustrate failure to improve under MOA via example", quote := "following example illustrates the provisions of" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s902.75», "h", some 23⟩, rules := [{ kind := .power, who := "HUD", what := "perform audit review, select audit firm, and serve as committee", quote := "HUD may perform an audit review" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s902.75», "h/i", some 24⟩, rules := [{ kind := .duty, who := "PHA", what := "continue all services to residents uninterrupted to extent feasible", cond := ["PHA in troubled performer status"], quote := "all services to residents will continue" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s902.75», "i", some 24⟩, rules := [{ kind := .duty, who := "PHA", what := "continue all services to residents uninterrupted to extent feasible", cond := ["PHA in troubled performer status"], quote := "all services to residents will continue" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s902_79 : Coverage :=
@@ -2154,7 +2154,7 @@ noncomputable def c_s906_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s906.40», "f", some 14⟩, rules := [{ kind := .duty, who := "PHA", what := "submit legal counsel opinion certifying compliance", refs := [⟨UsLaw.Cfr.T24.«s906.15», "", none⟩, ⟨UsLaw.Cfr.T24.«s906.19», "d", some 11⟩, ⟨UsLaw.Cfr.T24.«s906.27», "", none⟩], quote := "opinion by legal counsel to" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s906.40», "g", some 15⟩, rules := [{ kind := .duty, who := "PHA", what := "submit Board of Commissioners resolution", refs := [⟨UsLaw.Cfr.T24.«s906.40», "g", some 15⟩], quote := "resolution by the PHA's Board" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s906.40», "h", some 16⟩, rules := [{ kind := .duty, who := "PHA", what := "submit Section 8(y) compliance certification", cond := ["providing Section 8(y) homeownership assistance"], refs := [⟨UsLaw.Cfr.T24.«s906.40», "h", some 16⟩], quote := "certification that the PHA will" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s906.40», "h/i", some 17⟩, rules := [{ kind := .duty, who := "PHA", what := "submit other information required by HUD", refs := [⟨UsLaw.Cfr.T24.«s906.40», "h/i", some 17⟩], quote := "information that may reasonably be" },
+      { loc := ⟨UsLaw.Cfr.T24.«s906.40», "i", some 17⟩, rules := [{ kind := .duty, who := "PHA", what := "submit other information required by HUD", refs := [⟨UsLaw.Cfr.T24.«s906.40», "i", some 17⟩], quote := "information that may reasonably be" },
         { kind := .exemption, who := "PHA", what := "need not submit non-excepted implementation documents", refs := [⟨UsLaw.Cfr.T24.«s906.39», "n", some 16⟩, ⟨UsLaw.Cfr.T24.«s906.49», "", none⟩], quote := "need not be submitted as" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 

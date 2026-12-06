@@ -375,7 +375,7 @@ noncomputable def c_s9701_409 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s9701.409», "f", some 16⟩, rules := [{ kind := .prohibition, who := "DHS", what := "lower rating of record of employee on approved absence", quote := "DHS may not lower the rating" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9701.409», "g", some 17⟩, rules := [{ kind := .right, who := "employee", what := "grieve rating of record through administrative or negotiated procedure", refs := [⟨UsLaw.Cfr.T5.«s9701.521», "g/2", some 30⟩], quote := "rating of record may be grieved" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9701.409», "h", some 18⟩, rules := [{ kind := .permission, who := "supervisor or other rating official", what := "prepare additional performance appraisal after minimum period", quote := "may prepare an additional performance appraisal" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s9701.409», "h/i", some 19⟩, rules := [{ kind := .duty, who := "DHS implementing directives", what := "establish policies and procedures crediting performance in reduction in force", refs := [⟨UsLaw.Cfr.T5.«s351.504», "", none⟩], quote := "directives will establish policies and procedures" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s9701.409», "i", some 19⟩, rules := [{ kind := .duty, who := "DHS implementing directives", what := "establish policies and procedures crediting performance in reduction in force", refs := [⟨UsLaw.Cfr.T5.«s351.504», "", none⟩], quote := "directives will establish policies and procedures" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s9701_410 : Coverage :=
@@ -1256,7 +1256,7 @@ noncomputable def c_s9800_106 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s9800.106», "g/2", some 20⟩, rules := [{ kind := .duty, who := "CIGIE", what := "include description of information to be disclosed in notice", when := "deciding to disclose over submitter objection", refs := [⟨UsLaw.Cfr.T5.«s9800.106», "g", some 18⟩], quote := "description of the information to be disclosed" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9800.106», "g/3", some 21⟩, rules := [{ kind := .duty, who := "CIGIE", what := "include specified disclosure date in notice", when := "deciding to disclose over submitter objection", refs := [⟨UsLaw.Cfr.T5.«s9800.106», "g", some 18⟩], quote := "specified disclosure date, which will be" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9800.106», "h", some 22⟩, rules := [{ kind := .duty, who := "CIGIE", what := "promptly notify submitter", when := "requester files lawsuit seeking to compel disclosure", quote := "promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s9800.106», "h/i", some 23⟩, rules := [{ kind := .duty, who := "CIGIE", what := "notify requester of submitter notice, disclosure intent, or submitter lawsuit", quote := "notify a requester whenever it provides the" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s9800.106», "i", some 23⟩, rules := [{ kind := .duty, who := "CIGIE", what := "notify requester of submitter notice, disclosure intent, or submitter lawsuit", quote := "notify a requester whenever it provides the" }] }],
     worded := [some 0, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s9800_107 : Coverage :=
@@ -1427,7 +1427,7 @@ noncomputable def c_s9801_103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s9801.103», "f", some 5⟩, rules := [{ kind := .definition, who := "Request for amendment of a record", what := "request made under Privacy Act subsection (d)(2)", scope := "this part", refs := [⟨UsLaw.Usc.T5.«s552a», "d/2", some 55⟩], quote := "Request for amendment of a record means" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9801.103», "g", some 6⟩, rules := [{ kind := .definition, who := "Request for an accounting", what := "request made under Privacy Act subsection (c)(3)", scope := "this part", refs := [⟨UsLaw.Usc.T5.«s552a», "c/3", some 51⟩], quote := "Request for an accounting means a request" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s9801.103», "h", some 7⟩, rules := [{ kind := .definition, who := "Requester", what := "individual who makes request for access, amendment, or accounting", scope := "this part", quote := "Requester means an individual who makes" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s9801.103», "h/i", some 8⟩, rules := [{ kind := .definition, who := "PRAC", what := "Pandemic Response Accountability Committee established under CARES Act", scope := "this part", quote := "PRAC means the Pandemic Response Accountability" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s9801.103», "i", some 8⟩, rules := [{ kind := .definition, who := "PRAC", what := "Pandemic Response Accountability Committee established under CARES Act", scope := "this part", quote := "PRAC means the Pandemic Response Accountability" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s9801_104 : Coverage :=

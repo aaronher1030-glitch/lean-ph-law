@@ -846,7 +846,7 @@ noncomputable def c_s1103_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s1103.20», "f", some 5⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "acquire pecuniary interest in subject matter of litigation", quote := "practitioner shall not purchase or otherwise" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1103.20», "g", some 6⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "agree to pay or bear expenses of litigation", quote := "may not properly agree with a" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1103.20», "h", some 7⟩, rules := [{ kind := .prohibition, who := "practitioner", what := "make witness compensation contingent on success of case", quote := "compensation of a witness is not" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1103.20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "practitioner", what := "report and safeguard client money and trust property", quote := "money of the client or other" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1103.20», "i", some 8⟩, rules := [{ kind := .duty, who := "practitioner", what := "report and safeguard client money and trust property", quote := "money of the client or other" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1103_21 : Coverage :=

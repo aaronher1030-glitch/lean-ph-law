@@ -686,7 +686,7 @@ noncomputable def c_s2_1049 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s2.1049», "f/2", some 24⟩, rules := [{ kind := .duty, who := "tester", what := "measure total rms deviation with random noise band test signal", refs := [⟨UsLaw.Cfr.T47.«s2.202», "e", some 11⟩], quote := "the total rms deviation of the" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s2.1049», "g", some 25⟩, rules := [{ kind := .duty, who := "tester", what := "modulate transmitter by full complement of rated signals", cond := ["modulating baseband comprises at most 3 channels"], quote := "when modulated by the full complement" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s2.1049», "h", some 26⟩, rules := [{ kind := .duty, who := "tester", what := "modulate digital transmitter at maximum rated amplitude and symbol rate", quote := "when modulated by an input signal" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.1049», "h/i", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "modulate transmitter by representative signal and supply description", cond := ["designed for other types of modulation"], quote := "when modulated by an appropriate signal" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s2.1049», "i", some 27⟩, rules := [{ kind := .duty, who := "tester", what := "modulate transmitter by representative signal and supply description", cond := ["designed for other types of modulation"], quote := "when modulated by an appropriate signal" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s2_105 : Coverage :=
@@ -3004,16 +3004,16 @@ noncomputable def c_s2_962 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s2.962», "g/2", some 21⟩, rules := [{ kind := .prohibition, who := "TCB", what := "take enforcement actions", quote := "Take enforcement actions; or" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s2.962», "g/3", some 22⟩, rules := [{ kind := .prohibition, who := "TCB", what := "authorize transfer of control of a grantee", quote := "Authorize a transfer of control of" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h", some 23⟩, rules := [{ kind := .effect, who := "all TCB actions", what := "are subject to Commission review", quote := "All TCB actions are subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i", some 24⟩, rules := [{ kind := .duty, who := "TCB", what := "perform post-market surveillance activities based on type testing samples", refs := [⟨UsLaw.Cfr.T47.«s2.910», "", none⟩, ⟨UsLaw.Cfr.T47.«s2.962», "h/i/1", some 25⟩, ⟨UsLaw.Cfr.T47.«s2.962», "h/i/2", some 26⟩, ⟨UsLaw.Cfr.T47.«s2.962», "h/i/3", some 27⟩, ⟨UsLaw.Cfr.T47.«s2.962», "h/i/4", some 28⟩, ⟨UsLaw.Cfr.T47.«s2.962», "h/i/5", some 29⟩], quote := "In accordance with ISO/IEC 17065" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i/1", some 25⟩, rules := [{ kind := .power, who := "Chief of OET", what := "develop procedures for TCB post-market surveillance", refs := [⟨UsLaw.Cfr.T47.«s0.241», "g", some 17⟩], quote := "The Chief of the Office of" },
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i", some 24⟩, rules := [{ kind := .duty, who := "TCB", what := "perform post-market surveillance activities based on type testing samples", refs := [⟨UsLaw.Cfr.T47.«s2.910», "", none⟩, ⟨UsLaw.Cfr.T47.«s2.962», "i/1", some 25⟩, ⟨UsLaw.Cfr.T47.«s2.962», "i/2", some 26⟩, ⟨UsLaw.Cfr.T47.«s2.962», "i/3", some 27⟩, ⟨UsLaw.Cfr.T47.«s2.962», "i/4", some 28⟩, ⟨UsLaw.Cfr.T47.«s2.962», "i/5", some 29⟩], quote := "In accordance with ISO/IEC 17065" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i/1", some 25⟩, rules := [{ kind := .power, who := "Chief of OET", what := "develop procedures for TCB post-market surveillance", refs := [⟨UsLaw.Cfr.T47.«s0.241», "g", some 17⟩], quote := "The Chief of the Office of" },
         { kind := .duty, who := "OET", what := "publish document on TCB post-market surveillance requirements", quote := "OET will publish a document on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i/2", some 26⟩, rules := [{ kind := .power, who := "OET", what := "request grantee submit sample for evaluation", quote := "OET may request that a grantee" },
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i/2", some 26⟩, rules := [{ kind := .power, who := "OET", what := "request grantee submit sample for evaluation", quote := "OET may request that a grantee" },
         { kind := .effect, who := "requested samples tested by TCB", what := "count toward minimum number of samples TCB must test", quote := "Any equipment samples requested by the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i/3", some 27⟩, rules := [{ kind := .permission, who := "TCB", what := "request samples directly from grantee of certification", refs := [⟨UsLaw.Cfr.T47.«s2.945», "", none⟩], quote := "TCBs may request samples of equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i/4", some 28⟩, rules := [{ kind := .duty, who := "TCB", what := "immediately notify grantee and Commission in writing of noncompliance", quote := "the TCB must immediately notify the" },
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i/3", some 27⟩, rules := [{ kind := .permission, who := "TCB", what := "request samples directly from grantee of certification", refs := [⟨UsLaw.Cfr.T47.«s2.945», "", none⟩], quote := "TCBs may request samples of equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i/4", some 28⟩, rules := [{ kind := .duty, who := "TCB", what := "immediately notify grantee and Commission in writing of noncompliance", quote := "the TCB must immediately notify the" },
         { kind := .duty, who := "grantee", what := "provide report to TCB describing corrective actions taken", quote := "The grantee must provide a report" },
         { kind := .duty, who := "TCB", what := "provide report of corrective actions to Commission within 30 days", amt := "within 30 days", quote := "the TCB must provide a report" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "h/i/5", some 29⟩, rules := [{ kind := .duty, who := "TCB", what := "submit periodic reports of surveillance activities to OET", quote := "TCBs must submit periodic reports to" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s2.962», "i/5", some 29⟩, rules := [{ kind := .duty, who := "TCB", what := "submit periodic reports of surveillance activities to OET", quote := "TCBs must submit periodic reports to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s2_964 : Coverage :=
@@ -3546,7 +3546,7 @@ noncomputable def c_s201_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s201.3», "f", some 9⟩, rules := [{ kind := .duty, who := "Federal decisionmakers", what := "direct telecommunications resources to national survival and recovery postattack", quote := "all decisions regarding the use of telecommunications" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s201.3», "g", some 10⟩, rules := [{ kind := .power, who := "Director of the Office of Science and Technology Policy", what := "serve as central authority to control telecommunications in wartime emergency", refs := [⟨UsLaw.Usc.T47.«s606», "", none⟩], quote := "Director of the Office of Science and" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s201.3», "h", some 11⟩, rules := [{ kind := .duty, who := "Federal Government", what := "employ telecommunications resources to serve continuity of government", quote := "Telecommunications resources of the Federal Government will" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s201.3», "h/i", some 12⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "minimize dependence upon telecommunications services for essential operations", quote := "Federal agencies will, in the development of" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s201.3», "i", some 12⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "minimize dependence upon telecommunications services for essential operations", quote := "Federal agencies will, in the development of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s202_0 : Coverage :=
@@ -3685,7 +3685,7 @@ noncomputable def c_s211_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s211.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Government", what := "Federal, foreign, State, county, municipal, and local agencies", quote := "Government means Federal, foreign, State, county," }] },
       { loc := ⟨UsLaw.Cfr.T47.«s211.2», "g", some 6⟩, rules := [{ kind := .definition, who := "National Communications System (NCS)", what := "system established by President's Memorandum of August 21, 1963", quote := "National Communications System (NCS) means that" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s211.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Executive Agent", what := "Executive Agent of the National Communications System", quote := "Executive Agent means the Executive Agent" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s211.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Communications Commission", quote := "Commission means the Federal Communications Commission." }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s211.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Communications Commission", quote := "Commission means the Federal Communications Commission." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s211_3 : Coverage :=

@@ -1288,7 +1288,7 @@ noncomputable def c_s12_6 : Coverage :=
         { kind := .duty, who := "superintendent", what := "retain court orders and pertinent documents in cemetery permanent records", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s12.6», "g", some 15⟩, rules := [{ kind := .duty, who := "superintendent", what := "accomplish directed exhumation without NPS expense or direct employee participation", cond := ["practicable"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s12.6», "h", some 16⟩, rules := [{ kind := .duty, who := "superintendent", what := "coordinate exhumation with court, assure law compliance, supervise activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s12.6», "h/i", some 17⟩, rules := [{ kind := .permission, who := "superintendent", what := "reassign gravesite if reinterment of exhumed remains is elsewhere", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s12.6», "i", some 17⟩, rules := [{ kind := .permission, who := "superintendent", what := "reassign gravesite if reinterment of exhumed remains is elsewhere", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s12_7 : Coverage :=

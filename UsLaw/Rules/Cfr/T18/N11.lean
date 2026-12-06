@@ -444,7 +444,7 @@ noncomputable def c_s385_1602 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s385.1602», "f", some 5⟩, rules := [{ kind := .effect, who := "civil penalty", what := "$1,659 per offense and $78 per day", amt := "$1,659, $78 per day", quote := "Interstate Commerce Act: $1,659 per offense" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s385.1602», "g", some 6⟩, rules := [{ kind := .effect, who := "civil penalty", what := "$16,590 per violation per day", amt := "$16,590 per day", quote := "Interstate Commerce Act: $16,590 per violation" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s385.1602», "h", some 7⟩, rules := [{ kind := .effect, who := "civil penalty", what := "$1,659 per offense per day", amt := "$1,659 per day", quote := "Interstate Commerce Act: $1,659 per offense," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s385.1602», "h/i", some 8⟩, rules := [{ kind := .effect, who := "civil penalty", what := "$1,659 per offense per day", amt := "$1,659 per day", quote := "Interstate Commerce Act: $1,659 per offense," }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s385.1602», "i", some 8⟩, rules := [{ kind := .effect, who := "civil penalty", what := "$1,659 per offense per day", amt := "$1,659 per day", quote := "Interstate Commerce Act: $1,659 per offense," }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s385_1901 : Coverage :=

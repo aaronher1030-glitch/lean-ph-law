@@ -1,4 +1,5 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T14.S12
 import UsLaw.Cfr.T14.S14
 import UsLaw.Cfr.T14.S15
 import UsLaw.Cfr.T14.S16
@@ -13,6 +14,14 @@ import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T14.N18
 open UsLaw
+
+noncomputable def c_s298_30 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s298.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "a", some 0⟩, rules := [{ kind := .duty, who := "air taxi and commuter air carrier", what := "conspicuously display sign detailing baggage liability and denied boarding compensation", scope := "United States", quote := "Every air taxi and commuter air" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "b", some 1⟩, rules := [{ kind := .duty, who := "air taxi or commuter air carrier", what := "provide written baggage liability notice on ticket for large aircraft flights", refs := [⟨UsLaw.Cfr.T14.«s254.5», "", none⟩], quote := "provide a written notice on or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "c", some 2⟩, rules := [{ kind := .effect, who := "air taxi or commuter air carrier", what := "ticket notice terms govern if counter sign differs", refs := [⟨UsLaw.Cfr.T14.«s298.30», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s298.30», "b", some 1⟩], quote := "required ticket notice govern." }] }],
+    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s298_31 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s298.31»,
@@ -1454,16 +1463,10 @@ noncomputable def c_s302_409 : Coverage :=
         { kind := .power, who := "DOT decisionmaker or administrative law judge", what := "permit late filing of answer for good cause shown", refs := [⟨UsLaw.Cfr.T14.«s302.408», "", none⟩], quote := "permit late filing of an answer" }] }],
     worded := [none] }
 
-noncomputable def c_s302_410 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s302.410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s302.410», "", none⟩, rules := [{ kind := .power, who := "DOT decisionmaker or Chief Administrative Law Judge", what := "consolidate or contemporaneously consider related enforcement proceedings", quote := "consolidate for hearing or for other" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s298_31, c_s298_32, c_s298_33, c_s298_35, c_s298_36, c_s298_37, c_s298_38, c_s298_4, c_s298_50, c_s298_51, c_s298_52, c_s298_53, c_s298_60, c_s298_61, c_s298_62, c_s298_63, c_s298_65, c_s298_66, c_s298_70, c_s298_80, c_s298_90, c_s298_92, c_s3, c_s3_1, c_s3_200, c_s3_205, c_s3_301, c_s3_302, c_s3_303, c_s3_401, c_s3_403, c_s3_405, c_s3_5, c_s300_0, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_2, c_s300_3, c_s300_4, c_s300_5, c_s300_6, c_s300_7, c_s300_8, c_s300_9, c_s302_1, c_s302_10, c_s302_11, c_s302_12, c_s302_13, c_s302_14, c_s302_15, c_s302_16, c_s302_17, c_s302_18, c_s302_19, c_s302_2, c_s302_20, c_s302_201, c_s302_202, c_s302_203, c_s302_204, c_s302_205, c_s302_206, c_s302_207, c_s302_208, c_s302_209, c_s302_21, c_s302_210, c_s302_211, c_s302_212, c_s302_213, c_s302_214, c_s302_215, c_s302_216, c_s302_217, c_s302_218, c_s302_219, c_s302_22, c_s302_220, c_s302_23, c_s302_24, c_s302_25, c_s302_26, c_s302_27, c_s302_28, c_s302_29, c_s302_3, c_s302_30, c_s302_301, c_s302_302, c_s302_303, c_s302_304, c_s302_305, c_s302_306, c_s302_307, c_s302_308, c_s302_309, c_s302_31, c_s302_310, c_s302_311, c_s302_32, c_s302_33, c_s302_34, c_s302_35, c_s302_36, c_s302_37, c_s302_38, c_s302_4, c_s302_401, c_s302_402, c_s302_403, c_s302_404, c_s302_405, c_s302_406, c_s302_407, c_s302_408, c_s302_409, c_s302_410]
+noncomputable def all : List Coverage := [c_s298_30, c_s298_31, c_s298_32, c_s298_33, c_s298_35, c_s298_36, c_s298_37, c_s298_38, c_s298_4, c_s298_50, c_s298_51, c_s298_52, c_s298_53, c_s298_60, c_s298_61, c_s298_62, c_s298_63, c_s298_65, c_s298_66, c_s298_70, c_s298_80, c_s298_90, c_s298_92, c_s3, c_s3_1, c_s3_200, c_s3_205, c_s3_301, c_s3_302, c_s3_303, c_s3_401, c_s3_403, c_s3_405, c_s3_5, c_s300_0, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_2, c_s300_3, c_s300_4, c_s300_5, c_s300_6, c_s300_7, c_s300_8, c_s300_9, c_s302_1, c_s302_10, c_s302_11, c_s302_12, c_s302_13, c_s302_14, c_s302_15, c_s302_16, c_s302_17, c_s302_18, c_s302_19, c_s302_2, c_s302_20, c_s302_201, c_s302_202, c_s302_203, c_s302_204, c_s302_205, c_s302_206, c_s302_207, c_s302_208, c_s302_209, c_s302_21, c_s302_210, c_s302_211, c_s302_212, c_s302_213, c_s302_214, c_s302_215, c_s302_216, c_s302_217, c_s302_218, c_s302_219, c_s302_22, c_s302_220, c_s302_23, c_s302_24, c_s302_25, c_s302_26, c_s302_27, c_s302_28, c_s302_29, c_s302_3, c_s302_30, c_s302_301, c_s302_302, c_s302_303, c_s302_304, c_s302_305, c_s302_306, c_s302_307, c_s302_308, c_s302_309, c_s302_31, c_s302_310, c_s302_311, c_s302_32, c_s302_33, c_s302_34, c_s302_35, c_s302_36, c_s302_37, c_s302_38, c_s302_4, c_s302_401, c_s302_402, c_s302_403, c_s302_404, c_s302_405, c_s302_406, c_s302_407, c_s302_408, c_s302_409]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s298_31, c_s298_32, c_s298_33, c_s298_35, c_s298_36, c_s298_37, c_s298_38, c_s298_4, c_s298_50, c_s298_51, c_s298_52, c_s298_53, c_s298_60, c_s298_61, c_s298_62, c_s298_63, c_s298_65, c_s298_66, c_s298_70, c_s298_80, c_s298_90, c_s298_92, c_s3, c_s3_1, c_s3_200, c_s3_205, c_s3_301, c_s3_302, c_s3_303, c_s3_401, c_s3_403, c_s3_405, c_s3_5, c_s300_0, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_2, c_s300_3, c_s300_4, c_s300_5, c_s300_6, c_s300_7, c_s300_8, c_s300_9, c_s302_1, c_s302_10, c_s302_11, c_s302_12, c_s302_13, c_s302_14, c_s302_15, c_s302_16, c_s302_17, c_s302_18].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s302_19, c_s302_2, c_s302_20, c_s302_201, c_s302_202, c_s302_203, c_s302_204, c_s302_205, c_s302_206, c_s302_207, c_s302_208, c_s302_209, c_s302_21, c_s302_210, c_s302_211, c_s302_212, c_s302_213, c_s302_214, c_s302_215, c_s302_216, c_s302_217, c_s302_218, c_s302_219, c_s302_22, c_s302_220, c_s302_23, c_s302_24, c_s302_25, c_s302_26, c_s302_27, c_s302_28, c_s302_29, c_s302_3, c_s302_30, c_s302_301, c_s302_302, c_s302_303, c_s302_304, c_s302_305, c_s302_306, c_s302_307, c_s302_308, c_s302_309, c_s302_31, c_s302_310, c_s302_311, c_s302_32, c_s302_33, c_s302_34, c_s302_35, c_s302_36, c_s302_37, c_s302_38, c_s302_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s302_401, c_s302_402, c_s302_403, c_s302_404, c_s302_405, c_s302_406, c_s302_407, c_s302_408, c_s302_409, c_s302_410].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s298_30, c_s298_31, c_s298_32, c_s298_33, c_s298_35, c_s298_36, c_s298_37, c_s298_38, c_s298_4, c_s298_50, c_s298_51, c_s298_52, c_s298_53, c_s298_60, c_s298_61, c_s298_62, c_s298_63, c_s298_65, c_s298_66, c_s298_70, c_s298_80, c_s298_90, c_s298_92, c_s3, c_s3_1, c_s3_200, c_s3_205, c_s3_301, c_s3_302, c_s3_303, c_s3_401, c_s3_403, c_s3_405, c_s3_5, c_s300_0, c_s300_1, c_s300_10, c_s300_11, c_s300_12, c_s300_2, c_s300_3, c_s300_4, c_s300_5, c_s300_6, c_s300_7, c_s300_8, c_s300_9, c_s302_1, c_s302_10, c_s302_11, c_s302_12, c_s302_13, c_s302_14, c_s302_15, c_s302_16, c_s302_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s302_18, c_s302_19, c_s302_2, c_s302_20, c_s302_201, c_s302_202, c_s302_203, c_s302_204, c_s302_205, c_s302_206, c_s302_207, c_s302_208, c_s302_209, c_s302_21, c_s302_210, c_s302_211, c_s302_212, c_s302_213, c_s302_214, c_s302_215, c_s302_216, c_s302_217, c_s302_218, c_s302_219, c_s302_22, c_s302_220, c_s302_23, c_s302_24, c_s302_25, c_s302_26, c_s302_27, c_s302_28, c_s302_29, c_s302_3, c_s302_30, c_s302_301, c_s302_302, c_s302_303, c_s302_304, c_s302_305, c_s302_306, c_s302_307, c_s302_308, c_s302_309, c_s302_31, c_s302_310, c_s302_311, c_s302_32, c_s302_33, c_s302_34, c_s302_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s302_36, c_s302_37, c_s302_38, c_s302_4, c_s302_401, c_s302_402, c_s302_403, c_s302_404, c_s302_405, c_s302_406, c_s302_407, c_s302_408, c_s302_409].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N18

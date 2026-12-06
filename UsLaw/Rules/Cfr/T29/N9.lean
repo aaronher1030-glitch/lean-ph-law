@@ -1775,7 +1775,7 @@ noncomputable def c_s2570_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "h", some 11⟩, rules := [{ kind := .permission, who := "applicant", what := "submit additional written data discussed at conference", when := "within 20 days after conference", quote := "applicant may submit to the Department" },
         { kind := .permission, who := "applicant", what := "request extension of time to furnish information", cond := ["unable to submit beyond its control"], when := "before expiration of time limit", quote := "applicant may request an extension" },
         { kind := .power, who := "Department", what := "grant information extension in unusual circumstances briefly", quote := "will only grant such an extension" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "h/i", some 12⟩, rules := [{ kind := .power, who := "Department", what := "hold conference with any party without applicant", refs := [⟨UsLaw.Cfr.T29.«s2570.40», "b", some 1⟩], quote := "may hold a conference with any" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2570.40», "i", some 12⟩, rules := [{ kind := .power, who := "Department", what := "hold conference with any party without applicant", refs := [⟨UsLaw.Cfr.T29.«s2570.40», "b", some 1⟩], quote := "may hold a conference with any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s2570_41 : Coverage :=

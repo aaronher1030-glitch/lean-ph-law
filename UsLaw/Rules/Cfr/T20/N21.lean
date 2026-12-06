@@ -1026,9 +1026,9 @@ noncomputable def c_s702_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s702.101», "f", some 11⟩, rules := [{ kind := .definition, who := "application, copy, filing, form, letter, written notice, or written request", what := "includes both hard-copy and electronic documents", quote := "includes both hard-copy and electronic documents" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s702.101», "g", some 12⟩, rules := [{ kind := .effect, who := "requirement that document be written, signed, executed, or certified", what := "does not preclude electronic submission or exchange", quote := "does not preclude its submission or" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s702.101», "h", some 13⟩, rules := [{ kind := .effect, who := "reference to transmitting information to an entity's address", what := "includes entity's electronic address or electronic portal", quote := "may include that entity's electronic address" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "h/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "h/i/1", some 15⟩, rules := [{ kind := .effect, who := "requirement to send to specific district director", what := "means sending to physical or electronic address provided", quote := "means that the document or information" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "h/i/2", some 16⟩, rules := [{ kind := .effect, who := "requirement to file with district director in office", what := "means filing in physical or electronic location specified", quote := "means that the document or information" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "i/1", some 15⟩, rules := [{ kind := .effect, who := "requirement to send to specific district director", what := "means sending to physical or electronic address provided", quote := "means that the document or information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s702.101», "i/2", some 16⟩, rules := [{ kind := .effect, who := "requirement to file with district director in office", what := "means filing in physical or electronic location specified", quote := "means that the document or information" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s702_102 : Coverage :=

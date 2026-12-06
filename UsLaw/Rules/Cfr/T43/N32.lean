@@ -412,9 +412,9 @@ noncomputable def c_s30_227 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s30.227», "g", some 9⟩, rules := [{ kind := .power, who := "judge", what := "determine weight given to admitted evidence", quote := "judge will determine the weight given to" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s30.227», "h", some 10⟩, rules := [{ kind := .duty, who := "objecting party", what := "concisely state grounds of objection", quote := "Any party objecting to the admission or" },
         { kind := .duty, who := "judge", what := "ensure ruling on every objection appears", quote := "A ruling on every objection must appear" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "h/i", some 11⟩, rules := [{ kind := .exemption, who := "attorney-client communication", what := "no privilege where claims through decedent", refs := [⟨UsLaw.Cfr.T43.«s30.227», "h/i/1", some 12⟩, ⟨UsLaw.Cfr.T43.«s30.227», "h/i/2", some 13⟩], quote := "There is no privilege under this part" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "h/i/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "h/i/2", some 13⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "i", some 11⟩, rules := [{ kind := .exemption, who := "attorney-client communication", what := "no privilege where claims through decedent", refs := [⟨UsLaw.Cfr.T43.«s30.227», "i/1", some 12⟩, ⟨UsLaw.Cfr.T43.«s30.227», "i/2", some 13⟩], quote := "There is no privilege under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "i/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.227», "i/2", some 13⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s30_228 : Coverage :=

@@ -274,7 +274,7 @@ noncomputable def c_s422_631 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s422.631», "e/3/i", some 48⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s422.631», "e/3/ii", some 49⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s422.631», "e/4", some 50⟩, rules := [{ kind := .duty, who := "applicable integrated plan", what := "dismiss request upon timely withdrawal submission", quote := "submits a timely request for withdrawal of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s422.631», "h/i", some 57⟩, rules := [{ kind := .permission, who := "requesting party", what := "withdraw request before decision is issued", quote := "may withdraw its request at any time" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s422.631», "i", some 57⟩, rules := [{ kind := .permission, who := "requesting party", what := "withdraw request before decision is issued", quote := "may withdraw its request at any time" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 23, some 24, some 38, some 39, some 40, some 41, some 45, some 46, some 47, some 48, some 49, some 50, some 57] }
 
 noncomputable def c_s422_632 : Coverage :=

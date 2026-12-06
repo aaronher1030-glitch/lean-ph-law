@@ -291,7 +291,7 @@ noncomputable def c_s1_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s1.15», "f/4", some 9⟩, rules := [{ kind := .duty, who := "Department of Veterans Affairs", what := "use research design yielding identical findings by others", refs := [⟨UsLaw.Cfr.T38.«s1.15», "f", some 5⟩], quote := "Reliability. Use of the same research" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.15», "g", some 10⟩, rules := [{ kind := .procedure, who := "Department of Veterans Affairs", what := "review final report for comments without unreasonable delay", quote := "The final program evaluation report will" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.15», "h", some 11⟩, rules := [{ kind := .procedure, who := "Department of Veterans Affairs", what := "forward final report and action plan for evaluation", quote := "The final program evaluation report will" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.15», "h/i", some 12⟩, rules := [{ kind := .duty, who := "Department of Veterans Affairs", what := "integrate evaluation results into plans and budget submissions", quote := "Program evaluation results should be integrated" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s1.15», "i", some 12⟩, rules := [{ kind := .duty, who := "Department of Veterans Affairs", what := "integrate evaluation results into plans and budget submissions", quote := "Program evaluation results should be integrated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1_17 : Coverage :=

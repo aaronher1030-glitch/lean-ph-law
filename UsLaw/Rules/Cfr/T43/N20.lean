@@ -598,7 +598,7 @@ noncomputable def c_s46_210 : Coverage :=
 noncomputable def c_s46_215 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s46.215»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s46.215», "", none⟩, rules := [{ kind := .effect, who := "individual action", what := "extraordinary circumstances exist for action", cond := ["meets criteria in (a) through (i)"], refs := [⟨UsLaw.Cfr.T43.«s46.205», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s46.215», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s46.215», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s46.215», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s46.215», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s46.215», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s46.215», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s46.215», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s46.215», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s46.215», "h/i", some 8⟩], quote := "exist for individual actions within categorical" },
+      { loc := ⟨UsLaw.Cfr.T43.«s46.215», "", none⟩, rules := [{ kind := .effect, who := "individual action", what := "extraordinary circumstances exist for action", cond := ["meets criteria in (a) through (i)"], refs := [⟨UsLaw.Cfr.T43.«s46.205», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s46.215», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s46.215», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s46.215», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s46.215», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s46.215», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s46.215», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s46.215», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s46.215», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s46.215», "i", some 8⟩], quote := "exist for individual actions within categorical" },
         { kind := .power, who := "Responsible Official", what := "determine applicability of extraordinary circumstances to categorical exclusions", quote := "determined by the Responsible Official" },
         { kind := .power, who := "Responsible Official", what := "determine categorical exclusion applies and conclude review", cond := ["extraordinary circumstance not present"], quote := "Responsible Official may determine that the categorical" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s46.215», "a", some 0⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for public health or safety", quote := "Have significant impacts on public health" }] },
@@ -609,7 +609,7 @@ noncomputable def c_s46_215 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s46.215», "f", some 5⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for National Register of Historic Places", quote := "Have significant impacts on properties listed" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s46.215», "g", some 6⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for listed species or critical habitat", quote := "Have significant impacts on species listed" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s46.215», "h", some 7⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for Indian sacred sites", quote := "Significantly limit access to and ceremonial" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s46.215», "h/i", some 8⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for noxious weeds or invasive species", quote := "Contribute to potentially significant effects resulting" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s46.215», "i", some 8⟩, rules := [{ kind := .effect, who := "individual action", what := "meets extraordinary circumstance criterion for noxious weeds or invasive species", quote := "Contribute to potentially significant effects resulting" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s46_220 : Coverage :=
@@ -774,7 +774,7 @@ noncomputable def c_s47_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s47.20», "f", some 8⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate extent exchange expands homestead communities", quote := "Expand homestead communities;" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s47.20», "g", some 9⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate extent exchange accommodates land use authorizations", quote := "Accommodate land use authorizations;" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s47.20», "h", some 10⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate extent exchange addresses HHCA beneficiary needs", quote := "Address HHCA beneficiary needs; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.20», "h/i", some 11⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate extent exchange advances other identifiable interests of beneficiaries", quote := "Advance other identifiable interests of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s47.20», "i", some 11⟩, rules := [{ kind := .procedure, who := "Secretary", what := "evaluate extent exchange advances other identifiable interests of beneficiaries", quote := "Advance other identifiable interests of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s47_30 : Coverage :=

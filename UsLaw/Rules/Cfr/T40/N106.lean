@@ -22,6 +22,59 @@ import UsLaw.Usc.T42.S29
 namespace UsLaw.Rules.Cfr.T40.N106
 open UsLaw
 
+noncomputable def c_s60_481a : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s60.481a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "", none⟩, rules := [{ kind := .definition, who := "unspecified terms", what := "defined in CAA or subpart A of part 60", scope := "subpart", quote := "all terms not defined herein shall" },
+        { kind := .definition, who := "capital expenditure", what := "expenditure for physical or operational change meeting conditions", refs := [⟨UsLaw.Cfr.T40.«s60.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s60.481a», "1", some 0⟩], quote := "Capital expenditure means, in addition to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1", some 0⟩, rules := [{ kind := .effect, who := "P", what := "P = R * A", quote := "product of the facility's replacement cost" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1/i", some 1⟩, rules := [{ kind := .effect, who := "A", what := "A = Y * (B / 100)", quote := "adjusted annual asset guideline repair allowance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1/ii", some 2⟩, rules := [{ kind := .effect, who := "Y", what := "Y = 1.0 - 0.575 log X", refs := [⟨UsLaw.Cfr.T40.«s60.481a», "1/ii/A", some 3⟩, ⟨UsLaw.Cfr.T40.«s60.481a», "1/ii/B", some 4⟩], quote := "Y = 1.0 − 0.575 log X" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1/ii/A", some 3⟩, rules := [{ kind := .effect, who := "X", what := "2006 minus year of construction", cond := ["change was on or after November 16, 2007"], quote := "2006 minus the year of construction" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1/ii/B", some 4⟩, rules := [{ kind := .effect, who := "X", what := "1982 minus year of construction", cond := ["change was prior to November 16, 2007"], quote := "1982 minus the year of construction" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "1/iii", some 5⟩, rules := [{ kind := .effect, who := "B", what := "selected from table consistent with applicable subpart", quote := "applicable basic annual asset guideline repair" },
+        { kind := .definition, who := "closed-loop system", what := "enclosed system returning process fluid to process", quote := "Closed-loop system means an enclosed system" },
+        { kind := .definition, who := "closed-purge system", what := "system and containers capturing purged liquids", quote := "Closed-purge system means a system or" },
+        { kind := .duty, who := "owner or operator", what := "cover or close purged liquid containers when not filling", quote := "Containers for purged liquids must be covered" },
+        { kind := .definition, who := "closed vent system", what := "system transporting gas or vapor to control device", quote := "Closed vent system means a system that" },
+        { kind := .definition, who := "connector", what := "joined fittings connecting pipes or closing pipe opening", quote := "Connector means flanged, screwed, or other" },
+        { kind := .exemption, who := "joined fittings", what := "circumference-welded fittings not considered connectors", quote := "Joined fittings welded completely around the" },
+        { kind := .definition, who := "control device", what := "enclosed combustion device, vapor recovery system, or flare", quote := "Control device means an enclosed combustion" },
+        { kind := .definition, who := "distance piece", what := "casing separating compressor cylinder from crankcase", quote := "Distance piece means an open or" },
+        { kind := .definition, who := "double block and bleed system", what := "two block valves in series with bleed valve", quote := "Double block and bleed system means two" },
+        { kind := .definition, who := "duct work", what := "conveyance system commonly used for heating and ventilation", quote := "Duct work means a conveyance system" },
+        { kind := .definition, who := "equipment", what := "specified pieces of equipment in VOC service", quote := "Equipment means each pump, compressor, pressure" },
+        { kind := .definition, who := "first attempt at repair", what := "action to stop or reduce organic material leakage", quote := "First attempt at repair means to take" },
+        { kind := .definition, who := "fuel gas", what := "gases combusted to derive useful work or heat", quote := "Fuel gas means gases that are combusted" },
+        { kind := .definition, who := "fuel gas system", what := "piping and control system transporting fuel gas", quote := "Fuel gas system means the offsite and" },
+        { kind := .definition, who := "hard-piping", what := "pipe or tubing installed using good engineering judgment", quote := "Hard-piping means pipe or tubing that" },
+        { kind := .definition, who := "in gas/vapor service", what := "equipment containing process fluid in gaseous state", quote := "In gas/vapor service means that the" },
+        { kind := .definition, who := "in heavy liquid service", what := "equipment not in gas/vapor or light liquid service", quote := "In heavy liquid service means that the" },
+        { kind := .definition, who := "in light liquid service", what := "equipment containing liquid meeting specified conditions", refs := [⟨UsLaw.Cfr.T40.«s60.485a», "e", some 15⟩], quote := "In light liquid service means that the" },
+        { kind := .definition, who := "in-situ sampling systems", what := "nonextractive samplers or in-line samplers", quote := "In-situ sampling systems means nonextractive" },
+        { kind := .definition, who := "in vacuum service", what := "equipment operating at least 5 kPa below ambient", amt := "5 kilopascals", quote := "In vacuum service means that equipment is" },
+        { kind := .definition, who := "in VOC service", what := "equipment containing or contacting fluid >= 10% VOC", amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s60.485a», "d", some 11⟩], quote := "In VOC service means that the piece" },
+        { kind := .definition, who := "initial calibration value", what := "concentration measured during initial daily calibration", refs := [⟨UsLaw.Cfr.T40.«s60.485a», "b/1", some 2⟩], quote := "Initial calibration value means the concentration" },
+        { kind := .definition, who := "liquids dripping", what := "visible leakage from seal including spraying or misting", quote := "Liquids dripping means any visible leakage from" },
+        { kind := .definition, who := "open-ended valve or line", what := "valve with seat contacting fluid and open atmosphere", quote := "Open-ended valve or line means any" },
+        { kind := .definition, who := "pressure release", what := "emission resulting from pressure exceeding set pressure", quote := "Pressure release means the emission of materials" },
+        { kind := .definition, who := "process improvement", what := "routine changes made for specified operational requirements", quote := "Process improvement means routine changes made for" },
+        { kind := .definition, who := "process unit", what := "components assembled to produce listed chemicals", refs := [⟨UsLaw.Cfr.T40.«s60.489a», "", none⟩], quote := "Process unit means components assembled to" },
+        { kind := .definition, who := "process unit shutdown", what := "work practice stopping production where clearing feasible", quote := "Process unit shutdown means a work practice" },
+        { kind := .exemption, who := "work practice", what := "unscheduled production stoppage < 24 hours not shutdown", amt := "24 hours", quote := "operational procedure that stops production from" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "2", some 6⟩, rules := [{ kind := .exemption, who := "work practice", what := "short unscheduled stop causing excess emissions not shutdown", quote := "operational procedure that would stop production" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s60.481a», "3", some 7⟩, rules := [{ kind := .exemption, who := "work practice", what := "spare equipment use and bypass not shutdown", quote := "The use of spare equipment and technically" },
+        { kind := .definition, who := "quarter", what := "3-month period with first quarter concluding specified day", amt := "3-month period", quote := "Quarter means a 3-month period; the" },
+        { kind := .definition, who := "repaired", what := "equipment adjusted or altered to eliminate leak", refs := [⟨UsLaw.Cfr.T40.«s60.482-2a», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T40.«s60.482-2a», "d/6/ii", some 33⟩, ⟨UsLaw.Cfr.T40.«s60.482-2a», "d/6/iii", some 34⟩, ⟨UsLaw.Cfr.T40.«s60.482-3a», "f", some 10⟩, ⟨UsLaw.Cfr.T40.«s60.482-10a», "f/1/ii", some 8⟩, ⟨UsLaw.Cfr.T40.«s60.485a», "b", some 1⟩], quote := "Repaired means that equipment is adjusted, or" },
+        { kind := .definition, who := "replacement cost", what := "capital needed to purchase all depreciable components", quote := "Replacement cost means the capital needed to" },
+        { kind := .definition, who := "sampling connection system", what := "equipment assembly in process unit to take samples", quote := "Sampling connection system means an assembly of" },
+        { kind := .definition, who := "sensor", what := "device measuring physical quantity or physical quantity change", quote := "Sensor means a device that measures a" },
+        { kind := .definition, who := "storage vessel", what := "tank or vessel storing specified organic liquids", quote := "Storage vessel means a tank or other" },
+        { kind := .definition, who := "synthetic organic chemicals manufacturing industry", what := "industry producing chemicals listed in § 60.489", refs := [⟨UsLaw.Cfr.T40.«s60.489», "", none⟩], quote := "Synthetic organic chemicals manufacturing industry means" },
+        { kind := .definition, who := "transfer rack", what := "collection of loading arms and hoses filling tanks", quote := "Transfer rack means the collection of loading" },
+        { kind := .definition, who := "volatile organic compounds", what := "reactive organic compounds defined in § 60.2", refs := [⟨UsLaw.Cfr.T40.«s60.2», "", none⟩], quote := "Volatile organic compounds or VOC means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
 noncomputable def c_s60_481b : Coverage :=
   { sec := UsLaw.Cfr.T40.«s60.481b»,
     items := [
@@ -3412,16 +3465,9 @@ noncomputable def c_s60_5060 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s60.5060», "c", some 5⟩, rules := [{ kind := .effect, who := "SSI unit changes", what := "compliance changes do not qualify as modifications under subpart LLLL", cond := ["changes made primarily to comply with state plan"], quote := "subpart LLLL of this part does not apply" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s60_5065 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s60.5065»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s60.5065», "", none⟩, rules := [{ kind := .exemption, who := "combustion unit", what := "exempt from state plan if not at domestic wastewater treatment facility", quote := "exempts combustion units that incinerate sewage sludge" },
-        { kind := .duty, who := "combustion unit owner or operator", what := "notify Administrator of exemption claim under section", cond := ["claiming exemption"], quote := "must notify the Administrator of an exemption" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s60_481b, c_s60_482_1, c_s60_482_10, c_s60_482_10a, c_s60_482_10b, c_s60_482_11b, c_s60_482_1a, c_s60_482_1b, c_s60_482_2, c_s60_482_2a, c_s60_482_2b, c_s60_482_3, c_s60_482_3a, c_s60_482_3b, c_s60_482_4, c_s60_482_4a, c_s60_482_4b, c_s60_482_5, c_s60_482_5a, c_s60_482_5b, c_s60_482_6, c_s60_482_6a, c_s60_482_6b, c_s60_482_7, c_s60_482_7a, c_s60_482_7b, c_s60_482_8, c_s60_482_8a, c_s60_482_8b, c_s60_482_9, c_s60_482_9a, c_s60_482_9b, c_s60_4820, c_s60_4825, c_s60_483_1, c_s60_483_1a, c_s60_483_1b, c_s60_483_2, c_s60_483_2a, c_s60_483_2b, c_s60_4830, c_s60_4835, c_s60_484, c_s60_4840, c_s60_4845, c_s60_484a, c_s60_484b, c_s60_485, c_s60_4850, c_s60_4855, c_s60_485a, c_s60_485b, c_s60_486, c_s60_4860, c_s60_4861, c_s60_4865, c_s60_486a, c_s60_486b, c_s60_487, c_s60_4870, c_s60_4875, c_s60_487a, c_s60_487b, c_s60_488, c_s60_4880, c_s60_4885, c_s60_488a, c_s60_488b, c_s60_489, c_s60_4890, c_s60_4895, c_s60_489a, c_s60_489b, c_s60_48Da, c_s60_48b, c_s60_48c, c_s60_490, c_s60_4900, c_s60_4905, c_s60_491, c_s60_4910, c_s60_4915, c_s60_492, c_s60_4920, c_s60_4925, c_s60_493, c_s60_4930, c_s60_494, c_s60_495, c_s60_496, c_s60_49Da, c_s60_49b, c_s60_5, c_s60_50, c_s60_500, c_s60_5000, c_s60_5005, c_s60_500a, c_s60_501, c_s60_5010, c_s60_5015, c_s60_501a, c_s60_502, c_s60_5020, c_s60_5025, c_s60_502a, c_s60_503, c_s60_5030, c_s60_5035, c_s60_503a, c_s60_5040, c_s60_5045, c_s60_504a, c_s60_505, c_s60_5050, c_s60_5055, c_s60_505a, c_s60_506, c_s60_5060, c_s60_5065]
+noncomputable def all : List Coverage := [c_s60_481a, c_s60_481b, c_s60_482_1, c_s60_482_10, c_s60_482_10a, c_s60_482_10b, c_s60_482_11b, c_s60_482_1a, c_s60_482_1b, c_s60_482_2, c_s60_482_2a, c_s60_482_2b, c_s60_482_3, c_s60_482_3a, c_s60_482_3b, c_s60_482_4, c_s60_482_4a, c_s60_482_4b, c_s60_482_5, c_s60_482_5a, c_s60_482_5b, c_s60_482_6, c_s60_482_6a, c_s60_482_6b, c_s60_482_7, c_s60_482_7a, c_s60_482_7b, c_s60_482_8, c_s60_482_8a, c_s60_482_8b, c_s60_482_9, c_s60_482_9a, c_s60_482_9b, c_s60_4820, c_s60_4825, c_s60_483_1, c_s60_483_1a, c_s60_483_1b, c_s60_483_2, c_s60_483_2a, c_s60_483_2b, c_s60_4830, c_s60_4835, c_s60_484, c_s60_4840, c_s60_4845, c_s60_484a, c_s60_484b, c_s60_485, c_s60_4850, c_s60_4855, c_s60_485a, c_s60_485b, c_s60_486, c_s60_4860, c_s60_4861, c_s60_4865, c_s60_486a, c_s60_486b, c_s60_487, c_s60_4870, c_s60_4875, c_s60_487a, c_s60_487b, c_s60_488, c_s60_4880, c_s60_4885, c_s60_488a, c_s60_488b, c_s60_489, c_s60_4890, c_s60_4895, c_s60_489a, c_s60_489b, c_s60_48Da, c_s60_48b, c_s60_48c, c_s60_490, c_s60_4900, c_s60_4905, c_s60_491, c_s60_4910, c_s60_4915, c_s60_492, c_s60_4920, c_s60_4925, c_s60_493, c_s60_4930, c_s60_494, c_s60_495, c_s60_496, c_s60_49Da, c_s60_49b, c_s60_5, c_s60_50, c_s60_500, c_s60_5000, c_s60_5005, c_s60_500a, c_s60_501, c_s60_5010, c_s60_5015, c_s60_501a, c_s60_502, c_s60_5020, c_s60_5025, c_s60_502a, c_s60_503, c_s60_5030, c_s60_5035, c_s60_503a, c_s60_5040, c_s60_5045, c_s60_504a, c_s60_505, c_s60_5050, c_s60_5055, c_s60_505a, c_s60_506, c_s60_5060]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s60_481b, c_s60_482_1, c_s60_482_10, c_s60_482_10a, c_s60_482_10b, c_s60_482_11b, c_s60_482_1a, c_s60_482_1b, c_s60_482_2, c_s60_482_2a, c_s60_482_2b, c_s60_482_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s60_481a, c_s60_481b, c_s60_482_1, c_s60_482_10, c_s60_482_10a, c_s60_482_10b, c_s60_482_11b, c_s60_482_1a, c_s60_482_1b, c_s60_482_2, c_s60_482_2a, c_s60_482_2b, c_s60_482_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s60_482_3a, c_s60_482_3b, c_s60_482_4, c_s60_482_4a, c_s60_482_4b, c_s60_482_5, c_s60_482_5a, c_s60_482_5b, c_s60_482_6, c_s60_482_6a, c_s60_482_6b, c_s60_482_7, c_s60_482_7a, c_s60_482_7b, c_s60_482_8, c_s60_482_8a, c_s60_482_8b, c_s60_482_9, c_s60_482_9a, c_s60_482_9b, c_s60_4820, c_s60_4825, c_s60_483_1, c_s60_483_1a, c_s60_483_1b, c_s60_483_2, c_s60_483_2a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s60_483_2b, c_s60_4830, c_s60_4835, c_s60_484, c_s60_4840, c_s60_4845, c_s60_484a, c_s60_484b, c_s60_485, c_s60_4850, c_s60_4855, c_s60_485a, c_s60_485b, c_s60_486, c_s60_4860, c_s60_4861, c_s60_4865, c_s60_486a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s60_486b, c_s60_487, c_s60_4870, c_s60_4875, c_s60_487a, c_s60_487b, c_s60_488, c_s60_4880, c_s60_4885].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -3429,6 +3475,5 @@ theorem ok4 : [c_s60_488a, c_s60_488b, c_s60_489, c_s60_4890, c_s60_4895, c_s60_
 theorem ok5 : [c_s60_4905, c_s60_491, c_s60_4910, c_s60_4915, c_s60_492, c_s60_4920, c_s60_4925, c_s60_493, c_s60_4930, c_s60_494, c_s60_495, c_s60_496, c_s60_49Da].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok6 : [c_s60_49b, c_s60_5, c_s60_50, c_s60_500, c_s60_5000, c_s60_5005, c_s60_500a, c_s60_501, c_s60_5010, c_s60_5015, c_s60_501a, c_s60_502, c_s60_5020, c_s60_5025, c_s60_502a, c_s60_503, c_s60_5030, c_s60_5035].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok7 : [c_s60_503a, c_s60_5040, c_s60_5045, c_s60_504a, c_s60_505, c_s60_5050, c_s60_5055, c_s60_505a, c_s60_506, c_s60_5060].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok8 : [c_s60_5065].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N106

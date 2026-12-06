@@ -1231,7 +1231,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T48.«s14.407-3», "g/2", some 14⟩, ⟨UsLaw.Cfr.T48.«s14.404-1», "d", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s14.407-3», "g/3", some 15⟩, ⟨UsLaw.Cfr.T48.«s14.407-3», "e", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s14.407-3», "h", some 29⟩, ⟨UsLaw.Cfr.T48.«s14.407-3», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s14.407-3», "h/i", some 30⟩, ⟨UsLaw.Cfr.T48.«s14.407-3», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s14.407-3», "i", some 30⟩, ⟨UsLaw.Cfr.T48.«s14.407-3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s14.407-4», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s14.407-4», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s14.407-4», "f", some 24⟩, ⟨UsLaw.Cfr.T48.«s14.407-4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s14.408-1», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s14.404-1», "d", some 16⟩⟩,

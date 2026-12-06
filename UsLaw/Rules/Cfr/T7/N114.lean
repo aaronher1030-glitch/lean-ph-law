@@ -573,7 +573,7 @@ noncomputable def c_s94_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s94.4», "f", some 5⟩, rules := [{ kind := .effect, who := "APHA Standard Methods for Dairy Products", what := "listed analytical method for mandatory egg product analyses", quote := "Standard Methods for the Examination of Dairy" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s94.4», "g", some 6⟩, rules := [{ kind := .effect, who := "Standard Methods for Water and Wastewater", what := "listed analytical method for mandatory egg product analyses", quote := "Standard Methods for the Examination of Water" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s94.4», "h", some 7⟩, rules := [{ kind := .effect, who := "EPA Test Methods SW-846", what := "listed analytical method for mandatory egg product analyses", quote := "Test Methods for Evaluating Solid Waste Physical/Chemical" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s94.4», "h/i", some 8⟩, rules := [{ kind := .effect, who := "FDA Pesticide Analytical Manuals Volumes I and II", what := "listed analytical method for mandatory egg product analyses", quote := "U.S. Food and Drug Administration, Pesticide" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s94.4», "i", some 8⟩, rules := [{ kind := .effect, who := "FDA Pesticide Analytical Manuals Volumes I and II", what := "listed analytical method for mandatory egg product analyses", quote := "U.S. Food and Drug Administration, Pesticide" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s94_5 : Coverage :=
@@ -594,7 +594,7 @@ noncomputable def c_s944_106 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s944.106», "f", some 5⟩, rules := [{ kind := .exemption, who := "any person", what := "import grapefruit without meeting requirements", amt := "up to 15 standard packed cartons", quote := "exempt from the requirements specified in" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.106», "g", some 6⟩, rules := [{ kind := .permission, who := "importer", what := "export or dispose of failing grapefruit", cond := ["under supervision of inspection service"], quote := "may be exported or disposed of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.106», "h", some 7⟩, rules := [{ kind := .purpose, who := "Secretary", what := "determine grapefruit competition with Florida grapefruit", quote := "determined that grapefruit imported into the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s944.106», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "importer", what := "requirements inapplicable to grapefruit for charitable, feed, processing", refs := [⟨UsLaw.Cfr.T7.«s944.350», "", none⟩], quote := "shall not be applicable to grapefruit" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s944.106», "i", some 8⟩, rules := [{ kind := .exemption, who := "importer", what := "requirements inapplicable to grapefruit for charitable, feed, processing", refs := [⟨UsLaw.Cfr.T7.«s944.350», "", none⟩], quote := "shall not be applicable to grapefruit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s944_28 : Coverage :=
@@ -646,7 +646,7 @@ noncomputable def c_s944_312 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s944.312», "f", some 5⟩, rules := [{ kind := .power, who := "Federal or Federal-State Inspection Service", what := "certify grade, size, quality, and maturity", scope := "United States", refs := [⟨UsLaw.Cfr.T7.«s944.400», "", none⟩], quote := "designated as the governmental inspection service" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.312», "g", some 6⟩, rules := [{ kind := .permission, who := "importer", what := "export or dispose of failing oranges", cond := ["under supervision of inspection service"], quote := "may be exported or disposed of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.312», "h", some 7⟩, rules := [{ kind := .exemption, who := "importer", what := "requirements inapplicable to oranges for charitable or processing", exc := ["shipped to fresh-repack processors"], refs := [⟨UsLaw.Cfr.T7.«s944.350», "", none⟩], quote := "shall not be applicable to oranges" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s944.312», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "Secretary", what := "determine oranges competition with Texas oranges", quote := "determined that oranges imported into the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s944.312», "i", some 8⟩, rules := [{ kind := .purpose, who := "Secretary", what := "determine oranges competition with Texas oranges", quote := "determined that oranges imported into the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s944_350 : Coverage :=
@@ -777,7 +777,7 @@ noncomputable def c_s944_700 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s944.700», "f", some 10⟩, rules := [{ kind := .definition, who := "importation", what := "release from custody of Customs Service", quote := "The term importation means release from" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.700», "g", some 11⟩, rules := [{ kind := .duty, who := "importer", what := "obtain inspection and certification service for imports", refs := [⟨UsLaw.Cfr.T7.«s944.400», "", none⟩], quote := "Inspection and certification service is required" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s944.700», "h", some 12⟩, rules := [{ kind := .permission, who := "importer", what := "export or dispose of failing lot under inspection supervision", exc := ["imported for charity, relief, or processing"], quote := "may be exported or disposed of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s944.700», "h/i", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "meet minimum grade, size and quality requirements", quote := "fresh prunes imported into the United" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s944.700», "i", some 13⟩, rules := [{ kind := .duty, who := "importer", what := "meet minimum grade, size and quality requirements", quote := "fresh prunes imported into the United" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s945_1 : Coverage :=

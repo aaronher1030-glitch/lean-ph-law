@@ -430,7 +430,7 @@ noncomputable def c_s265_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/3", some 21⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice specifying disclosure date", cond := ["Postal Service decides to disclose over objection"], when := "reasonable time subsequent to notice", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "provide the submitter written notice" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h", some 22⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter", cond := ["requester files lawsuit to compel disclosure"], quote := "component shall promptly notify the" },
         { kind := .duty, who := "component", what := "promptly notify requester", cond := ["submitter files lawsuit to prevent disclosure"], quote := "component shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h/i", some 23⟩, rules := [{ kind := .duty, who := "Postal Service", what := "notify requester", when := "Postal Service notifies submitter of intent to disclose", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "Postal Service shall notify a" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "i", some 23⟩, rules := [{ kind := .duty, who := "Postal Service", what := "notify requester", when := "Postal Service notifies submitter of intent to disclose", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "Postal Service shall notify a" }] }],
     worded := [some 0, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s265_8 : Coverage :=
@@ -1750,7 +1750,7 @@ noncomputable def c_s3010_102 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "f", some 22⟩, rules := [{ kind := .effect, who := "matter substance", what := "governs procedural requirements rather than docket type", quote := "substance of the matter presented" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "g", some 23⟩, rules := [{ kind := .duty, who := "filer", what := "include assigned docket designation on material filed", when := "following Secretary assignment of designation", quote := "shall include the assigned docket designation" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "h", some 24⟩, rules := [{ kind := .right, who := "person", what := "view public filed material at Docket Section", when := "during regular business hours", quote := "Public material filed within a docket" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "h/i", some 25⟩, rules := [{ kind := .power, who := "Commission", what := "close active dockets exclusively", quote := "Active dockets may only be closed" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "i", some 25⟩, rules := [{ kind := .power, who := "Commission", what := "close active dockets exclusively", quote := "Active dockets may only be closed" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s3010_103 : Coverage :=

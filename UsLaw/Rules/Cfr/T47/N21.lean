@@ -763,7 +763,7 @@ noncomputable def c_s1_77 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s1.77», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.77», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.77», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.77», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s1.77», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_771 : Coverage :=
@@ -1125,7 +1125,7 @@ noncomputable def c_s1_87 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s1.87», "h", some 11⟩, rules := [{ kind := .effect, who := "licensee or permittee", what := "deemed to have consented to proposed modification upon waiver", refs := [⟨UsLaw.Cfr.T47.«s1.87», "g", some 8⟩], quote := "licensee or permittee will be deemed" },
         { kind := .power, who := "Commission", what := "issue final decision accordingly where hearing is waived", quote := "final decision may be issued by" },
         { kind := .power, who := "Commission", what := "designate proposed modification for hearing on own motion", refs := [⟨UsLaw.Cfr.T47.«s1.87», "g", some 8⟩], quote := "Commission may, on its own motion" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.87», "h/i", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "include findings, grounds, effective date, and serve order", quote := "Any order of modification issued pursuant" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s1.87», "i", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "include findings, grounds, effective date, and serve order", quote := "Any order of modification issued pursuant" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1_88 : Coverage :=
@@ -1711,7 +1711,7 @@ noncomputable def c_s1_923 : Coverage :=
         { kind := .prohibition, who := "Commission", what := "publicly disclose applicant or licensee TINs", exc := ["authorized by law"], quote := "Commission will not publicly disclose applicant" },
         { kind := .duty, who := "Commission", what := "assign public identification number to registrant", quote := "assign a “public identification number” to" },
         { kind := .effect, who := "public identification number", what := "used for agency purposes other than debt collection", quote := "public identification number will be used" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.923», "h/i", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "specify email address for electronic correspondence", exc := ["exception set forth elsewhere in chapter"], quote := "applicant must specify an email address" },
+      { loc := ⟨UsLaw.Cfr.T47.«s1.923», "i", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "specify email address for electronic correspondence", exc := ["exception set forth elsewhere in chapter"], quote := "applicant must specify an email address" },
         { kind := .effect, who := "electronic correspondence", what := "deemed served when sent to email on file", quote := "deemed to have been served on" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
 
@@ -1835,7 +1835,7 @@ noncomputable def c_s1_927 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s1.927», "f", some 5⟩, rules := [{ kind := .effect, who := "amendment", what := "subject to service-specific rules in applicable parts", quote := "subject to the service-specific rules in applicable" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.927», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide exhibit showing factual basis under § 1.948(i)(2)", cond := ["amendment specifies substantial ownership or control change"], refs := [⟨UsLaw.Cfr.T47.«s1.948», "i/2", some 20⟩], quote := "applicant must provide an exhibit with the" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.927», "h", some 7⟩, rules := [{ kind := .effect, who := "major change amendment", what := "treated as new application for filing and notice", refs := [⟨UsLaw.Cfr.T47.«s1.929», "", none⟩], quote := "amendment shall be treated as a new" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.927», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "serve copy of amendment on petitioner or mutually exclusive applicants", cond := ["petition to deny or mutual exclusivity notice exists"], quote := "copy of any amendment (or other filing)" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s1.927», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "serve copy of amendment on petitioner or mutually exclusive applicants", cond := ["petition to deny or mutual exclusivity notice exists"], quote := "copy of any amendment (or other filing)" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_928 : Coverage :=

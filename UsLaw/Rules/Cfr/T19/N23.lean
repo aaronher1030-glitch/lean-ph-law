@@ -133,7 +133,7 @@ noncomputable def c_s206_34 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s206.34», "f", some 17⟩, rules := [{ kind := .duty, who := "petitioner", what := "include description of causes and statement on imports", refs := [⟨UsLaw.Cfr.T19.«s206.34», "e", some 7⟩], quote := "An enumeration and description of the causes" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s206.34», "g", some 18⟩, rules := [{ kind := .duty, who := "petitioner", what := "include statement describing import relief sought and purpose", quote := "A statement describing the import relief sought" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s206.34», "h", some 19⟩, rules := [{ kind := .duty, who := "petitioner", what := "include statement on efforts to make positive adjustment", quote := "A statement on the efforts being taken" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s206.34», "h/i", some 20⟩, rules := [{ kind := .duty, who := "petitioner", what := "include basis for critical circumstances and provisional relief statement", cond := ["petition alleges critical circumstances"], quote := "a statement setting forth the basis for" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s206.34», "i", some 20⟩, rules := [{ kind := .duty, who := "petitioner", what := "include basis for critical circumstances and provisional relief statement", cond := ["petition alleges critical circumstances"], quote := "a statement setting forth the basis for" }] }],
     worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s206_35 : Coverage :=

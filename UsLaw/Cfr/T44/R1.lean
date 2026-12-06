@@ -26,6 +26,7 @@ namespace UsLaw.Cfr.T44.Refs1
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T44.«s206.435», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s206.434», "c", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s206.436», "c/6", some 8⟩, ⟨UsLaw.Cfr.T44.«s206.434», "c", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s206.436», "f/1", some 18⟩, ⟨UsLaw.Cfr.T44.«s206.432», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s206.436», "f/2", some 19⟩, ⟨UsLaw.Cfr.T44.«s206.440», "", none⟩⟩,
@@ -144,11 +145,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.34», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s295.21», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩⟩]
+  ⟨⟨UsLaw.Cfr.T44.«s295.11», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.34», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T44.«s295.21», "b", some 1⟩, ⟨UsLaw.Cfr.T44.«s295.31», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.21», "d/1", some 4⟩, ⟨UsLaw.Cfr.T44.«s295.21», "e", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.21», "h", some 11⟩, ⟨UsLaw.Cfr.T44.«s295.10», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.21», "h", some 11⟩, ⟨UsLaw.Cfr.T44.«s295.33», "", none⟩⟩,
@@ -163,8 +164,8 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T44.«s295.34», "a/3", some 3⟩, ⟨UsLaw.Cfr.T44.«s295.21», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.34», "b", some 5⟩, ⟨UsLaw.Cfr.T44.«s295.34», "a/3", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.34», "b", some 5⟩, ⟨UsLaw.Cfr.T44.«s295.34», "a/4", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s295.41», "h/i", some 8⟩, ⟨UsLaw.Cfr.T44.«s295.42», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s295.41», "h/i", some 8⟩, ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T44.«s295.41», "i", some 8⟩, ⟨UsLaw.Cfr.T44.«s295.42», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T44.«s295.41», "i", some 8⟩, ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.43», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.50», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.30», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s295.50», "", none⟩, ⟨UsLaw.Usc.T28.«s1346», "b/1", some 4⟩⟩,
@@ -186,8 +187,8 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T44.«s296.35», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.21», "c/3", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s296.35», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.21», "c/1", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s296.41», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s296.32», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s296.41», "h/i", some 8⟩, ⟨UsLaw.Cfr.T44.«s296.42», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s296.41», "h/i", some 8⟩, ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T44.«s296.41», "i", some 8⟩, ⟨UsLaw.Cfr.T44.«s296.42», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T44.«s296.41», "i", some 8⟩, ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s300.1», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s5121», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s300.3», "a", some 0⟩, ⟨UsLaw.Usc.T48.«s1469a», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s302.2», "u", some 21⟩, ⟨UsLaw.Cfr.T44.«s302.3», "", none⟩⟩,
@@ -267,11 +268,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T44.«s350.13», "b", some 2⟩, ⟨UsLaw.Cfr.T44.«s350.13», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s350.13», "c", some 3⟩, ⟨UsLaw.Cfr.T44.«s350.15», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s350.14», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s350.7», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s350.14», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s350.12», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s350.14», "d", some 5⟩, ⟨UsLaw.Cfr.T44.«s350.14», "b", some 1⟩⟩]
+  ⟨⟨UsLaw.Cfr.T44.«s350.14», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s350.12», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T44.«s350.14», "d", some 5⟩, ⟨UsLaw.Cfr.T44.«s350.14», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s350.14», "d", some 5⟩, ⟨UsLaw.Cfr.T44.«s350.14», "c", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s350.15», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s350.12», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s350.15», "a", some 0⟩, ⟨UsLaw.Cfr.T44.«s350.13», "", none⟩⟩,

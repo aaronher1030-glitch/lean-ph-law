@@ -2029,7 +2029,7 @@ noncomputable def c_s679_22 : Coverage :=
         { kind := .other, who := "person", what := "cross-reference to overfishing closures", refs := [⟨UsLaw.Cfr.T50.«s679.20», "d", some 226⟩], quote := "See § 679.20(d)" },
         { kind := .other, who := "person", what := "cross-reference to prohibited species closures", refs := [⟨UsLaw.Cfr.T50.«s679.21», "", none⟩], quote := "See § 679.21" },
         { kind := .other, who := "person", what := "cross-reference to CDQ fisheries closures", refs := [⟨UsLaw.Cfr.T50.«s679.7», "d/5", some 138⟩], quote := "See § 679.7(d)(5) for time" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s679.22», "h/i", some 80⟩, rules := [{ kind := .other, who := "person", what := "cross-reference to forage fish closures", refs := [⟨UsLaw.Cfr.T50.«s679.20», "i/3", some 315⟩], quote := "See § 679.20(i)(3)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s679.22», "i", some 80⟩, rules := [{ kind := .other, who := "person", what := "cross-reference to forage fish closures", refs := [⟨UsLaw.Cfr.T50.«s679.20», "i/3", some 315⟩], quote := "See § 679.20(i)(3)" }] }],
     worded := [some 0, some 6, some 7, some 8, some 18, some 19, some 80] }
 
 noncomputable def c_s679_23 : Coverage :=
@@ -2050,7 +2050,7 @@ noncomputable def c_s679_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s679.23», "e/2/ii", some 22⟩, rules := [{ kind := .permission, who := "person", what := "directed fishing for pollock during B season", when := "1200 hours June 10 to 1200 hours Nov 1", scope := "BSAI", refs := [⟨UsLaw.Cfr.T50.«s679.23», "d/3/ii/B", some 14⟩], quote := "From 1200 hours, A.l.t., June 10" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s679.23», "e/4/iii", some 29⟩, rules := [{ kind := .permission, who := "person", what := "fishing for groundfish CDQ species", exc := ["paragraph (c) of this section applies"], when := "0001 hours Jan 1 through end of fishing year", scope := "BSAI", refs := [⟨UsLaw.Cfr.T50.«s679.23», "c", some 2⟩], quote := "Fishing for groundfish CDQ species, other" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s679.23», "e/5/ii/C", some 37⟩, rules := [{ kind := .procedure, who := "catcher vessel owner or operator", what := "stand down trawl gear transit requirements", refs := [⟨UsLaw.Cfr.T50.«s679.20», "", none⟩, ⟨UsLaw.Cfr.T50.«s679.21», "a", some 0⟩], quote := "If you own or operate a catcher" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s679.23», "h/i", some 53⟩, rules := [{ kind := .prohibition, who := "catcher vessels", what := "participating in directed fishing for pollock", exc := ["vessel <125 ft LOA fishing east of 157°00′ W"], refs := [⟨UsLaw.Cfr.T50.«s679.23», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T50.«s679.23», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T50.«s679.23», "e/2/i", some 21⟩, ⟨UsLaw.Cfr.T50.«s679.23», "e/2/ii", some 22⟩], quote := "Catcher vessels are prohibited from participating" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s679.23», "i", some 53⟩, rules := [{ kind := .prohibition, who := "catcher vessels", what := "participating in directed fishing for pollock", exc := ["vessel <125 ft LOA fishing east of 157°00′ W"], refs := [⟨UsLaw.Cfr.T50.«s679.23», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T50.«s679.23», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T50.«s679.23», "e/2/i", some 21⟩, ⟨UsLaw.Cfr.T50.«s679.23», "e/2/ii", some 22⟩], quote := "Catcher vessels are prohibited from participating" }] }],
     worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 21, some 22, some 29, some 37, some 53] }
 
 noncomputable def c_s679_24 : Coverage :=

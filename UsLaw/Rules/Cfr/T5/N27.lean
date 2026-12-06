@@ -589,7 +589,7 @@ noncomputable def c_s1820_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s1820.14», "f", some 5⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider whether testimony or production favors one litigant", quote := "Allowing such testimony or production of records would result" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s1820.14», "g", some 6⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider whether a substantial government interest is implicated", quote := "A substantial government interest is implicated" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s1820.14», "h", some 7⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider whether demand is within requesting party's authority", quote := "The demand or request is within" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s1820.14», "h/i", some 8⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider whether demand or request is sufficiently specific", quote := "The demand or request is sufficiently" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s1820.14», "i", some 8⟩, rules := [{ kind := .power, who := "General Counsel", what := "consider whether demand or request is sufficiently specific", quote := "The demand or request is sufficiently" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1820_15 : Coverage :=
@@ -853,7 +853,7 @@ noncomputable def c_s1820_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s1820.8», "g/4", some 14⟩, rules := [{ kind := .exemption, who := "OSC", what := "notice requirements do not apply", cond := ["designation under paragraph (c) appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T5.«s1820.8», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s1820.8», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s1820.8», "e", some 4⟩], quote := "designation made by the submitter under" },
         { kind := .duty, who := "OSC", what := "give submitter written notice prior to release date", cond := ["designation is obviously frivolous"], quote := "give the submitter written notice of" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s1820.8», "h", some 15⟩, rules := [{ kind := .duty, who := "OSC", what := "promptly notify submitter of lawsuit compelling release", cond := ["requestor files lawsuit compelling release"], quote := "promptly notify a submitter if a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s1820.8», "h/i", some 16⟩, rules := [{ kind := .duty, who := "OSC", what := "notify requestors of submitter opportunity, release, or lawsuit", refs := [⟨UsLaw.Cfr.T5.«s1820.8», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s1820.8», "g", some 10⟩], quote := "OSC shall notify requestor(s): that it" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s1820.8», "i", some 16⟩, rules := [{ kind := .duty, who := "OSC", what := "notify requestors of submitter opportunity, release, or lawsuit", refs := [⟨UsLaw.Cfr.T5.«s1820.8», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s1820.8», "g", some 10⟩], quote := "OSC shall notify requestor(s): that it" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s1820_9 : Coverage :=

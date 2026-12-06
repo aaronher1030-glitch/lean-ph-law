@@ -157,8 +157,8 @@ noncomputable def c_s1230_102 : Coverage :=
         { kind := .effect, who := "line item entry", what := "not subject to assessment if bearing assigned alphanumeric number", quote := "bearing this alphanumeric number assigned by the Board" },
         { kind := .duty, who := "exempt importer", what := "pay assessments associated with non-exempt imported products", quote := "Any importer so exempted shall continue to be" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1230.102», "h", some 17⟩, rules := [{ kind := .effect, who := "exemption", what := "applies immediately following issuance of Certificate of Exemption", quote := "The exemption will apply immediately following the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1230.102», "h/i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "apply to Secretary for reimbursement of assessments collected by Customs", refs := [⟨UsLaw.Cfr.T7.«s1230.102», "g", some 16⟩], quote := "shall be eligible for reimbursement of assessments collected" },
-        { kind := .duty, who := "importer applying for reimbursement", what := "submit satisfactory proof of payment on exempt organic products to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1230.102», "h/i", some 18⟩], quote := "The importer would be required to submit satisfactory" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1230.102», "i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "apply to Secretary for reimbursement of assessments collected by Customs", refs := [⟨UsLaw.Cfr.T7.«s1230.102», "g", some 16⟩], quote := "shall be eligible for reimbursement of assessments collected" },
+        { kind := .duty, who := "importer applying for reimbursement", what := "submit satisfactory proof of payment on exempt organic products to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1230.102», "i", some 18⟩], quote := "The importer would be required to submit satisfactory" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1230_11 : Coverage :=

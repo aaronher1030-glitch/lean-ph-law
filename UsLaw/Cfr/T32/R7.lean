@@ -9,6 +9,7 @@ namespace UsLaw.Cfr.T32.Refs7
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T32.«s2004.22», "c/3/iii", some 28⟩, ⟨UsLaw.Cfr.T32.«s2004.38», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s2004.22», "c/3/iv", some 29⟩, ⟨UsLaw.Cfr.T32.«s2004.26», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s2004.22», "c/3/v/C", some 33⟩, ⟨UsLaw.Cfr.T32.«s2004.40», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s2004.22», "c/3/viii", some 44⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩⟩,

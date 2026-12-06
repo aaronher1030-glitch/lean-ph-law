@@ -2113,7 +2113,7 @@ noncomputable def c_p97_app_Appendix_A_to_Part_97 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«p97/app-Appendix-A-to-Part-97», "f/2", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«p97/app-Appendix-A-to-Part-97», "g", some 18⟩, rules := [{ kind := .power, who := "Tort Litigation Branch, USALSA", what := "act as disclosure authority for medical recovery and property claims", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«p97/app-Appendix-A-to-Part-97», "h", some 19⟩, rules := [{ kind := .power, who := "Office of the Chief Counsel, USACE", what := "act as disclosure authority for USACE navigation and civil works", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«p97/app-Appendix-A-to-Part-97», "h/i", some 20⟩, rules := [{ kind := .prohibition, who := "DA personnel", what := "not release IG records or testimony without specified approval", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«p97/app-Appendix-A-to-Part-97», "i", some 20⟩, rules := [{ kind := .prohibition, who := "DA personnel", what := "not release IG records or testimony without specified approval", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_p97_app_Appendix_B_to_Part_97 : Coverage :=

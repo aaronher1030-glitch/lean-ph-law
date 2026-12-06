@@ -822,7 +822,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s404.506», "d", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.508», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.506», "d", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.509», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.506», "f/2", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1700», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.506», "h/i", some 30⟩, ⟨UsLaw.Cfr.T20.«s404.930», "a/7", some 7⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s404.506», "i", some 30⟩, ⟨UsLaw.Cfr.T20.«s404.930», "a/7", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.507», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.506», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.507», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.506», "b/1", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.507», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.501», "", none⟩⟩,

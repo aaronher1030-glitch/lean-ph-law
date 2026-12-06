@@ -416,7 +416,7 @@ noncomputable def c_s51_91 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s51.91», "f", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include detailed description of financial aspects if required by Director", refs := [⟨UsLaw.Cfr.T36.«s51.91», "", none⟩], quote := "detailed description of all financial" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s51.91», "g", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "include prospective financial statements in application if required by Director", refs := [⟨UsLaw.Cfr.T36.«s51.91», "", none⟩], quote := "Prospective financial statements (proformas)" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s51.91», "h", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "include asset allocation schedule and description of ownership and bases", refs := [⟨UsLaw.Cfr.T36.«s51.91», "", none⟩], quote := "schedule that allocates in detail" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s51.91», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "include other information required by Director to make determinations", refs := [⟨UsLaw.Cfr.T36.«s51.91», "", none⟩], quote := "Such other information as the" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s51.91», "i", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "include other information required by Director to make determinations", refs := [⟨UsLaw.Cfr.T36.«s51.91», "", none⟩], quote := "Such other information as the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s51_92 : Coverage :=

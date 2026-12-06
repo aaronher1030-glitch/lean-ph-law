@@ -313,7 +313,7 @@ noncomputable def c_s3550_211 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s3550.211», "g", some 12⟩, rules := [{ kind := .prohibition, who := "RHS", what := "cancel payment subsidy agreement upon acceleration", quote := "payment subsidy agreement will not be" },
         { kind := .prohibition, who := "RHS", what := "renew payment subsidy agreement", exc := ["account is reinstated"], quote := "but will not be renewed unless" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.211», "h", some 13⟩, rules := [{ kind := .exemption, who := "accelerated borrower", what := "eligibility for special servicing actions", quote := "borrower is not eligible for special" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s3550.211», "h/i", some 14⟩, rules := [{ kind := .power, who := "RHS", what := "report settled debt to IRS and credit bureaus", refs := [⟨UsLaw.Cfr.T7.«s3550.211», "h/i", some 14⟩], quote := "RHS may report to IRS and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3550.211», "i", some 14⟩, rules := [{ kind := .power, who := "RHS", what := "report settled debt to IRS and credit bureaus", refs := [⟨UsLaw.Cfr.T7.«s3550.211», "i", some 14⟩], quote := "RHS may report to IRS and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s3550_250 : Coverage :=
@@ -787,7 +787,7 @@ noncomputable def c_s3550_70 : Coverage :=
 noncomputable def c_s3550_71 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s3550.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "", none⟩, rules := [{ kind := .permission, who := "RHS", what := "make loans for condominium units", refs := [⟨UsLaw.Cfr.T7.«s3550.71», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "c", some 5⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "d", some 6⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "e", some 12⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "f", some 13⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "g", some 14⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "h", some 15⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "h/i", some 16⟩], quote := "loans may be made for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "", none⟩, rules := [{ kind := .permission, who := "RHS", what := "make loans for condominium units", refs := [⟨UsLaw.Cfr.T7.«s3550.71», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "c", some 5⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "d", some 6⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "e", some 12⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "f", some 13⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "g", some 14⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "h", some 15⟩, ⟨UsLaw.Cfr.T7.«s3550.71», "i", some 16⟩], quote := "loans may be made for" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "a", some 0⟩, rules := [{ kind := .effect, who := "condominium unit", what := "must be in HUD-, Fannie Mae-, or Freddie Mac-approved project", quote := "unit is in a project" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "b", some 1⟩, rules := [{ kind := .effect, who := "condominium project", what := "must comply with enabling statute and applicable laws", quote := "project complies with the requirements" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "b/1", some 2⟩, rules := [{ kind := .effect, who := "right of first refusal", what := "must not impair RHS right to foreclose or take title", quote := "will not impair the rights" }] },
@@ -805,7 +805,7 @@ noncomputable def c_s3550_71 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "f", some 13⟩, rules := [{ kind := .effect, who := "condominium documents", what := "must give RHS priority over insurance and condemnation awards", quote := "No provision of the condominium" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "g", some 14⟩, rules := [{ kind := .effect, who := "underlying lease", what := "must provide adequate security of tenure", cond := ["condominium project is on leasehold"], refs := [⟨UsLaw.Cfr.T7.«s3550.58», "b", some 1⟩], quote := "underlying lease provides adequate security" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "h", some 15⟩, rules := [{ kind := .effect, who := "condominium project", what := "requires at least 70 percent of units sold", amt := "70 percent", quote := "least 70 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "h/i", some 16⟩, rules := [{ kind := .effect, who := "condominium project", what := "no over 15 percent delinquent unit owners allowed", when := "at time loan is closed", amt := "15 percent", quote := "No more than 15 percent" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3550.71», "i", some 16⟩, rules := [{ kind := .effect, who := "condominium project", what := "no over 15 percent delinquent unit owners allowed", when := "at time loan is closed", amt := "15 percent", quote := "No more than 15 percent" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s3550_72 : Coverage :=

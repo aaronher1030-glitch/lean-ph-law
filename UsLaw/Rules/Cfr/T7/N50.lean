@@ -636,7 +636,7 @@ noncomputable def c_s292_12 : Coverage :=
         { kind := .permission, who := "household", what := "request conference prior to initiating hearing", quote := "may request a conference to provide" },
         { kind := .effect, who := "conference request", what := "must not prejudice or diminish fair hearing right", quote := "must not in any way prejudice" },
         { kind := .duty, who := "Summer EBT agency", what := "promptly schedule fair hearing if requested", quote := "must promptly schedule a fair hearing," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s292.12», "h/i", some 53⟩, rules := [{ kind := .duty, who := "Summer EBT agency", what := "keep streamlined certification information confidential", refs := [⟨UsLaw.Usc.T42.«s1758», "", none⟩], quote := "must be kept confidential and is" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s292.12», "i", some 53⟩, rules := [{ kind := .duty, who := "Summer EBT agency", what := "keep streamlined certification information confidential", refs := [⟨UsLaw.Usc.T42.«s1758», "", none⟩], quote := "must be kept confidential and is" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
 
 noncomputable def c_s292_13 : Coverage :=

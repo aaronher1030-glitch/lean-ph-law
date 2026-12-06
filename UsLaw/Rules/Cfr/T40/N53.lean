@@ -19,6 +19,14 @@ import UsLaw.Usc.T42.S28
 namespace UsLaw.Rules.Cfr.T40.N53
 open UsLaw
 
+noncomputable def c_s370_62 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s370.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s370.62», "", none⟩, rules := [{ kind := .permission, who := "LEPC", what := "ask owner or operator to submit facility SDS", quote := "ask a facility owner or operator to submit" },
+        { kind := .permission, who := "SERC, LEPC, or jurisdictional fire department", what := "ask owner or operator to submit Tier II information", quote := "ask a facility owner or operator to submit Tier II information" },
+        { kind := .duty, who := "facility owner or operator", what := "provide requested SDS or Tier II information", exc := ["SDS previously submitted to LEPC for chemical"], when := "within 30 days of receipt", quote := "provide the SDS (unless the owner or operator" }] }],
+    worded := [none] }
+
 noncomputable def c_s370_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s370.63»,
     items := [
@@ -864,7 +872,7 @@ noncomputable def c_s401_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s401.12», "f", some 5⟩, rules := [{ kind := .purpose, who := "statutory authority", what := "section 307(b) of the Act summarized", quote := "Section 307(b) provides that the Administrator" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s401.12», "g", some 6⟩, rules := [{ kind := .purpose, who := "statutory authority", what := "section 307(c) of the Act summarized", quote := "Section 307(c) of the Act provides" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s401.12», "h", some 7⟩, rules := [{ kind := .purpose, who := "statutory authority", what := "section 316(b) of the Act summarized", quote := "Section 316(b) of the Act provides" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s401.12», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "statutory authority", what := "section 402(a)(1) and 402(b)(1)(A) of the Act summarized", quote := "Section 402(a)(1) of the Act provides" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s401.12», "i", some 8⟩, rules := [{ kind := .purpose, who := "statutory authority", what := "section 402(a)(1) and 402(b)(1)(A) of the Act summarized", quote := "Section 402(a)(1) of the Act provides" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s401_13 : Coverage :=
@@ -1750,19 +1758,11 @@ noncomputable def c_s405_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s405.20», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "apply to discharges from manufacturing market milk, flavored milk, and cream", quote := "provisions of this subpart are applicable to" }] }],
     worded := [none] }
 
-noncomputable def c_s405_21 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s405.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s405.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s405.21», "a", some 0⟩, rules := [{ kind := .effect, who := "general definitions, abbreviations and methods of analysis", what := "apply to this subpart", exc := ["provided below"], quote := "general definitions, abbreviations and methods" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s405.21», "b", some 1⟩, rules := [{ kind := .definition, who := "BOD5 input", what := "biochemical oxygen demand of materials entered into process", quote := "“BOD5 input” shall mean the" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s370_63, c_s370_64, c_s370_65, c_s372_1, c_s372_10, c_s372_18, c_s372_20, c_s372_22, c_s372_23, c_s372_25, c_s372_27, c_s372_28, c_s372_3, c_s372_30, c_s372_38, c_s372_45, c_s372_5, c_s372_65, c_s372_85, c_s372_95, c_s373_1, c_s373_2, c_s373_3, c_s373_4, c_s374_1, c_s374_2, c_s374_3, c_s374_4, c_s374_5, c_s374_6, c_s4_1, c_s40_100, c_s40_105, c_s40_110, c_s40_115, c_s40_115_1, c_s40_115_2, c_s40_115_3, c_s40_115_4, c_s40_115_5, c_s40_115_6, c_s40_120, c_s40_125_1, c_s40_125_2, c_s40_130, c_s40_135_1, c_s40_135_2, c_s40_140, c_s40_140_1, c_s40_140_3, c_s40_145, c_s40_145_1, c_s40_145_2, c_s40_145_3, c_s40_150, c_s40_155, c_s40_160_1, c_s40_160_2, c_s40_160_3, c_s40_160_4, c_s40_160_5, c_s40_165, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s403_1, c_s403_10, c_s403_11, c_s403_12, c_s403_13, c_s403_14, c_s403_15, c_s403_16, c_s403_17, c_s403_18, c_s403_19, c_s403_2, c_s403_20, c_s403_3, c_s403_4, c_s403_5, c_s403_6, c_s403_7, c_s403_8, c_s403_9, c_s405_10, c_s405_100, c_s405_101, c_s405_102, c_s405_104, c_s405_105, c_s405_106, c_s405_107, c_s405_11, c_s405_110, c_s405_111, c_s405_112, c_s405_114, c_s405_115, c_s405_116, c_s405_117, c_s405_12, c_s405_120, c_s405_121, c_s405_122, c_s405_124, c_s405_125, c_s405_126, c_s405_127, c_s405_14, c_s405_15, c_s405_16, c_s405_17, c_s405_20, c_s405_21]
+noncomputable def all : List Coverage := [c_s370_62, c_s370_63, c_s370_64, c_s370_65, c_s372_1, c_s372_10, c_s372_18, c_s372_20, c_s372_22, c_s372_23, c_s372_25, c_s372_27, c_s372_28, c_s372_3, c_s372_30, c_s372_38, c_s372_45, c_s372_5, c_s372_65, c_s372_85, c_s372_95, c_s373_1, c_s373_2, c_s373_3, c_s373_4, c_s374_1, c_s374_2, c_s374_3, c_s374_4, c_s374_5, c_s374_6, c_s4_1, c_s40_100, c_s40_105, c_s40_110, c_s40_115, c_s40_115_1, c_s40_115_2, c_s40_115_3, c_s40_115_4, c_s40_115_5, c_s40_115_6, c_s40_120, c_s40_125_1, c_s40_125_2, c_s40_130, c_s40_135_1, c_s40_135_2, c_s40_140, c_s40_140_1, c_s40_140_3, c_s40_145, c_s40_145_1, c_s40_145_2, c_s40_145_3, c_s40_150, c_s40_155, c_s40_160_1, c_s40_160_2, c_s40_160_3, c_s40_160_4, c_s40_160_5, c_s40_165, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s403_1, c_s403_10, c_s403_11, c_s403_12, c_s403_13, c_s403_14, c_s403_15, c_s403_16, c_s403_17, c_s403_18, c_s403_19, c_s403_2, c_s403_20, c_s403_3, c_s403_4, c_s403_5, c_s403_6, c_s403_7, c_s403_8, c_s403_9, c_s405_10, c_s405_100, c_s405_101, c_s405_102, c_s405_104, c_s405_105, c_s405_106, c_s405_107, c_s405_11, c_s405_110, c_s405_111, c_s405_112, c_s405_114, c_s405_115, c_s405_116, c_s405_117, c_s405_12, c_s405_120, c_s405_121, c_s405_122, c_s405_124, c_s405_125, c_s405_126, c_s405_127, c_s405_14, c_s405_15, c_s405_16, c_s405_17, c_s405_20]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s370_63, c_s370_64, c_s370_65, c_s372_1, c_s372_10, c_s372_18, c_s372_20, c_s372_22, c_s372_23, c_s372_25, c_s372_27, c_s372_28, c_s372_3, c_s372_30, c_s372_38, c_s372_45, c_s372_5, c_s372_65, c_s372_85, c_s372_95, c_s373_1, c_s373_2, c_s373_3, c_s373_4, c_s374_1, c_s374_2, c_s374_3, c_s374_4, c_s374_5, c_s374_6, c_s4_1, c_s40_100, c_s40_105, c_s40_110, c_s40_115, c_s40_115_1, c_s40_115_2, c_s40_115_3, c_s40_115_4, c_s40_115_5, c_s40_115_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s40_120, c_s40_125_1, c_s40_125_2, c_s40_130, c_s40_135_1, c_s40_135_2, c_s40_140, c_s40_140_1, c_s40_140_3, c_s40_145, c_s40_145_1, c_s40_145_2, c_s40_145_3, c_s40_150, c_s40_155, c_s40_160_1, c_s40_160_2, c_s40_160_3, c_s40_160_4, c_s40_160_5, c_s40_165, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s403_1, c_s403_10, c_s403_11, c_s403_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s370_62, c_s370_63, c_s370_64, c_s370_65, c_s372_1, c_s372_10, c_s372_18, c_s372_20, c_s372_22, c_s372_23, c_s372_25, c_s372_27, c_s372_28, c_s372_3, c_s372_30, c_s372_38, c_s372_45, c_s372_5, c_s372_65, c_s372_85, c_s372_95, c_s373_1, c_s373_2, c_s373_3, c_s373_4, c_s374_1, c_s374_2, c_s374_3, c_s374_4, c_s374_5, c_s374_6, c_s4_1, c_s40_100, c_s40_105, c_s40_110, c_s40_115, c_s40_115_1, c_s40_115_2, c_s40_115_3, c_s40_115_4, c_s40_115_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s40_115_6, c_s40_120, c_s40_125_1, c_s40_125_2, c_s40_130, c_s40_135_1, c_s40_135_2, c_s40_140, c_s40_140_1, c_s40_140_3, c_s40_145, c_s40_145_1, c_s40_145_2, c_s40_145_3, c_s40_150, c_s40_155, c_s40_160_1, c_s40_160_2, c_s40_160_3, c_s40_160_4, c_s40_160_5, c_s40_165, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s403_1, c_s403_10, c_s403_11, c_s403_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s403_13, c_s403_14, c_s403_15, c_s403_16, c_s403_17, c_s403_18, c_s403_19, c_s403_2, c_s403_20, c_s403_3, c_s403_4, c_s403_5, c_s403_6, c_s403_7, c_s403_8, c_s403_9, c_s405_10, c_s405_100, c_s405_101, c_s405_102, c_s405_104, c_s405_105, c_s405_106].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s405_107, c_s405_11, c_s405_110, c_s405_111, c_s405_112, c_s405_114, c_s405_115, c_s405_116, c_s405_117, c_s405_12, c_s405_120, c_s405_121, c_s405_122, c_s405_124, c_s405_125, c_s405_126, c_s405_127, c_s405_14, c_s405_15, c_s405_16, c_s405_17, c_s405_20, c_s405_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s405_107, c_s405_11, c_s405_110, c_s405_111, c_s405_112, c_s405_114, c_s405_115, c_s405_116, c_s405_117, c_s405_12, c_s405_120, c_s405_121, c_s405_122, c_s405_124, c_s405_125, c_s405_126, c_s405_127, c_s405_14, c_s405_15, c_s405_16, c_s405_17, c_s405_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N53

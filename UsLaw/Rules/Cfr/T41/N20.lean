@@ -434,7 +434,7 @@ noncomputable def c_s302_3_500 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.500», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "establish policies for paying extended storage of HHG for TCS", quote := "Agencies must establish governing policies and" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.500», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "establish policies for storing one POV during contingency operation TCS", refs := [⟨UsLaw.Usc.T10.«s1482a», "c/2", some 7⟩], quote := "Agencies must establish governing policies and" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.500», "h", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "establish new appointee relocation allowance criteria per 5 CFR 572", quote := "Agencies must establish governing policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-3.500», "h/i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "establish procedures providing new appointees relocation benefits information", quote := "Agencies must establish governing policies and" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-3.500», "i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "establish procedures providing new appointees relocation benefits information", quote := "Agencies must establish governing policies and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_3_501 : Coverage :=
@@ -876,7 +876,7 @@ noncomputable def c_s302_7_400 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-7.400», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-7.400», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-7.400», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-7.400», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-7.400», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_7_401 : Coverage :=
@@ -1153,7 +1153,7 @@ noncomputable def c_s302_9_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s302-9.2», "f", some 5⟩, rules := [{ kind := .effect, who := "employee", what := "eligible for temporary storage of POV", when := "assigned TCS contingency operation and eligible expenses", refs := [⟨UsLaw.Usc.T10.«s1482a», "c/2", some 7⟩], quote := "employee is eligible for temporary storage" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-9.2», "g", some 6⟩, rules := [{ kind := .power, who := "head of agency", what := "authorize temporary storage of POV", cond := ["advantageous, cost and other factors considered"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-9.2», "h", some 7⟩, rules := [{ kind := .permission, who := "employee", what := "store one POV during TCS assignment", amt := "1 POV", quote := "authorized to store one POV at" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-9.2», "h/i", some 8⟩, rules := [{ kind := .power, who := "agency", what := "provide or reimburse storage for one POV", amt := "1 POV", quote := "Agencies may provide for storage, without" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s302-9.2», "i", some 8⟩, rules := [{ kind := .power, who := "agency", what := "provide or reimburse storage for one POV", amt := "1 POV", quote := "Agencies may provide for storage, without" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_9_200 : Coverage :=

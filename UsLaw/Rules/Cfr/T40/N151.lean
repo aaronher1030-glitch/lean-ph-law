@@ -20,6 +20,14 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Cfr.T40.N151
 open UsLaw
 
+noncomputable def c_s711_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s711.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s711.8», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "determine whether reporting is required for each manufactured substance", exc := ["/us/cfr/t40/s711.9, /us/cfr/t40/s711.10"], quote := "Persons must determine whether they must" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s711.8», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "report under this part", cond := ["manufactured 25,000 lb or more of substance"], amt := ">= 25,000 lb", refs := [⟨UsLaw.Cfr.T40.«s711.5», "", none⟩], quote := "Any person who manufactured (including imported)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s711.8», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "report under 711.8(a) with 2,500 lb threshold", cond := ["substance subject to specified TSCA actions"], amt := ">= 2,500 lb", refs := [⟨UsLaw.Cfr.T40.«s711.8», "a", some 0⟩], quote := "Any person who manufactured (including imported)" }] }],
+    worded := [none, some 0, some 1] }
+
 noncomputable def c_s711_9 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s711.9»,
     items := [
@@ -2324,18 +2332,12 @@ noncomputable def c_s720_57 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s720.57», "b", some 1⟩, rules := [{ kind := .effect, who := "principal importer or determined importer", what := "liable for compliance, completeness, and truthfulness of submission", refs := [⟨UsLaw.Cfr.T40.«s720.22», "b/2", some 6⟩], quote := "EPA will hold the principal importer, or" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s720_60 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s720.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s720.60», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "establishes procedures for EPA review of notices", quote := "This subpart establishes procedures that EPA will" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s711_9, c_s712_1, c_s712_15, c_s712_20, c_s712_25, c_s712_28, c_s712_3, c_s712_30, c_s712_5, c_s712_7, c_s713_1, c_s713_11, c_s713_13, c_s713_15, c_s713_17, c_s713_19, c_s713_21, c_s713_5, c_s713_7, c_s713_9, c_s716_1, c_s716_10, c_s716_105, c_s716_120, c_s716_20, c_s716_21, c_s716_25, c_s716_3, c_s716_30, c_s716_35, c_s716_40, c_s716_45, c_s716_5, c_s716_50, c_s716_55, c_s716_60, c_s716_65, c_s717_1, c_s717_10, c_s717_12, c_s717_15, c_s717_17, c_s717_19, c_s717_3, c_s717_5, c_s717_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_3, c_s72_30, c_s72_31, c_s72_32, c_s72_33, c_s72_4, c_s72_40, c_s72_41, c_s72_42, c_s72_43, c_s72_44, c_s72_5, c_s72_50, c_s72_51, c_s72_6, c_s72_60, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_7, c_s72_70, c_s72_71, c_s72_72, c_s72_73, c_s72_74, c_s72_8, c_s72_80, c_s72_81, c_s72_82, c_s72_83, c_s72_84, c_s72_85, c_s72_9, c_s72_90, c_s72_91, c_s72_92, c_s72_93, c_s72_94, c_s72_95, c_s72_96, c_s720_1, c_s720_102, c_s720_120, c_s720_122, c_s720_22, c_s720_25, c_s720_3, c_s720_30, c_s720_36, c_s720_38, c_s720_40, c_s720_45, c_s720_50, c_s720_57, c_s720_60]
+noncomputable def all : List Coverage := [c_s711_8, c_s711_9, c_s712_1, c_s712_15, c_s712_20, c_s712_25, c_s712_28, c_s712_3, c_s712_30, c_s712_5, c_s712_7, c_s713_1, c_s713_11, c_s713_13, c_s713_15, c_s713_17, c_s713_19, c_s713_21, c_s713_5, c_s713_7, c_s713_9, c_s716_1, c_s716_10, c_s716_105, c_s716_120, c_s716_20, c_s716_21, c_s716_25, c_s716_3, c_s716_30, c_s716_35, c_s716_40, c_s716_45, c_s716_5, c_s716_50, c_s716_55, c_s716_60, c_s716_65, c_s717_1, c_s717_10, c_s717_12, c_s717_15, c_s717_17, c_s717_19, c_s717_3, c_s717_5, c_s717_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_3, c_s72_30, c_s72_31, c_s72_32, c_s72_33, c_s72_4, c_s72_40, c_s72_41, c_s72_42, c_s72_43, c_s72_44, c_s72_5, c_s72_50, c_s72_51, c_s72_6, c_s72_60, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_7, c_s72_70, c_s72_71, c_s72_72, c_s72_73, c_s72_74, c_s72_8, c_s72_80, c_s72_81, c_s72_82, c_s72_83, c_s72_84, c_s72_85, c_s72_9, c_s72_90, c_s72_91, c_s72_92, c_s72_93, c_s72_94, c_s72_95, c_s72_96, c_s720_1, c_s720_102, c_s720_120, c_s720_122, c_s720_22, c_s720_25, c_s720_3, c_s720_30, c_s720_36, c_s720_38, c_s720_40, c_s720_45, c_s720_50, c_s720_57]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s711_9, c_s712_1, c_s712_15, c_s712_20, c_s712_25, c_s712_28, c_s712_3, c_s712_30, c_s712_5, c_s712_7, c_s713_1, c_s713_11, c_s713_13, c_s713_15, c_s713_17, c_s713_19, c_s713_21, c_s713_5, c_s713_7, c_s713_9, c_s716_1, c_s716_10, c_s716_105, c_s716_120, c_s716_20, c_s716_21, c_s716_25, c_s716_3, c_s716_30, c_s716_35, c_s716_40, c_s716_45, c_s716_5, c_s716_50, c_s716_55, c_s716_60, c_s716_65, c_s717_1, c_s717_10, c_s717_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s717_15, c_s717_17, c_s717_19, c_s717_3, c_s717_5, c_s717_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_3, c_s72_30, c_s72_31, c_s72_32, c_s72_33, c_s72_4, c_s72_40, c_s72_41, c_s72_42].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s711_8, c_s711_9, c_s712_1, c_s712_15, c_s712_20, c_s712_25, c_s712_28, c_s712_3, c_s712_30, c_s712_5, c_s712_7, c_s713_1, c_s713_11, c_s713_13, c_s713_15, c_s713_17, c_s713_19, c_s713_21, c_s713_5, c_s713_7, c_s713_9, c_s716_1, c_s716_10, c_s716_105, c_s716_120, c_s716_20, c_s716_21, c_s716_25, c_s716_3, c_s716_30, c_s716_35, c_s716_40, c_s716_45, c_s716_5, c_s716_50, c_s716_55, c_s716_60, c_s716_65, c_s717_1, c_s717_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s717_12, c_s717_15, c_s717_17, c_s717_19, c_s717_3, c_s717_5, c_s717_7, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_3, c_s72_30, c_s72_31, c_s72_32, c_s72_33, c_s72_4, c_s72_40, c_s72_41, c_s72_42].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s72_43, c_s72_44, c_s72_5, c_s72_50, c_s72_51, c_s72_6, c_s72_60, c_s72_61, c_s72_62, c_s72_63, c_s72_64, c_s72_65, c_s72_66, c_s72_67, c_s72_68, c_s72_69, c_s72_7, c_s72_70, c_s72_71, c_s72_72, c_s72_73, c_s72_74].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s72_8, c_s72_80, c_s72_81, c_s72_82, c_s72_83, c_s72_84, c_s72_85, c_s72_9, c_s72_90, c_s72_91, c_s72_92, c_s72_93, c_s72_94, c_s72_95, c_s72_96, c_s720_1, c_s720_102, c_s720_120, c_s720_122, c_s720_22, c_s720_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s720_3, c_s720_30, c_s720_36, c_s720_38, c_s720_40, c_s720_45, c_s720_50, c_s720_57, c_s720_60].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s720_3, c_s720_30, c_s720_36, c_s720_38, c_s720_40, c_s720_45, c_s720_50, c_s720_57].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N151

@@ -204,7 +204,7 @@ noncomputable def c_s3130_0_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3130.0-5», "f", some 5⟩, rules := [{ kind := .definition, who := "Special Areas", what := "Utokok River, Teshekpuk Lake, and designated areas", quote := "Special Areas means the Utokok River," }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3130.0-5», "g", some 6⟩, rules := [{ kind := .definition, who := "Production allocation methodology", what := "way of attributing production to committed unit tracts", quote := "Production allocation methodology means a way" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3130.0-5», "h", some 7⟩, rules := [{ kind := .definition, who := "Reservoir heterogeneity", what := "spatial differences in oil and gas reservoir properties", quote := "Reservoir heterogeneity means spatial differences in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3130.0-5», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Variation in reservoir producibility", what := "differences in rates wells produce from reservoir", quote := "Variation in reservoir producibility means differences" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3130.0-5», "i", some 8⟩, rules := [{ kind := .definition, who := "Variation in reservoir producibility", what := "differences in rates wells produce from reservoir", quote := "Variation in reservoir producibility means differences" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3130_1 : Coverage :=
@@ -808,7 +808,7 @@ noncomputable def c_s3137_23 : Coverage :=
         { kind := .duty, who := "applicant", what := "explain how methodology addresses heterogeneity and producibility", cond := ["unit includes non-Federal oil and gas"], refs := [⟨UsLaw.Cfr.T43.«s3137.23», "", none⟩], quote := "explain how the methodology takes into" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3137.23», "h", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "provide other documentation requested by BLM", refs := [⟨UsLaw.Cfr.T43.«s3137.23», "", none⟩], quote := "Other documentation that the BLM may" },
         { kind := .power, who := "BLM", what := "require additional copies of exhibits", refs := [⟨UsLaw.Cfr.T43.«s3137.23», "", none⟩], quote := "BLM may require additional copies of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3137.23», "h/i", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "submit processing fee in § 3000.120", refs := [⟨UsLaw.Cfr.T43.«s3137.23», "", none⟩, ⟨UsLaw.Cfr.T43.«s3000.120», "", none⟩], quote := "processing fee found in the fee" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3137.23», "i", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "submit processing fee in § 3000.120", refs := [⟨UsLaw.Cfr.T43.«s3137.23», "", none⟩, ⟨UsLaw.Cfr.T43.«s3000.120», "", none⟩], quote := "processing fee found in the fee" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s3137_24 : Coverage :=

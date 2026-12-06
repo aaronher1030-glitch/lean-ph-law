@@ -1015,7 +1015,7 @@ noncomputable def c_s905_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s905.31», "f", some 5⟩, rules := [{ kind := .duty, who := "Citrus Administrative Committee", what := "audit books through accountants annually and file audit reports", when := "at least once for each fiscal", quote := "cause its books to be audited" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s905.31», "g", some 6⟩, rules := [{ kind := .duty, who := "Citrus Administrative Committee", what := "prepare and publicly issue monthly statement of financial operations", when := "monthly", quote := "prepare and publicly issue a monthly" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s905.31», "h", some 7⟩, rules := [{ kind := .duty, who := "Citrus Administrative Committee", what := "provide crop determination system and make determinations", refs := [⟨UsLaw.Cfr.T7.«s905.31», "", none⟩], quote := "provide an adequate system for determining" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s905.31», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Citrus Administrative Committee", what := "perform assigned duties under section 32 of Agricultural Adjustment Act", quote := "perform such duties in connection with" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s905.31», "i", some 8⟩, rules := [{ kind := .duty, who := "Citrus Administrative Committee", what := "perform assigned duties under section 32 of Agricultural Adjustment Act", quote := "perform such duties in connection with" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s905_33 : Coverage :=

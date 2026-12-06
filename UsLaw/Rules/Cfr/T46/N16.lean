@@ -206,7 +206,7 @@ noncomputable def c_s193_15_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-10», "f", some 5⟩, rules := [{ kind := .duty, who := "systems under § 193.15-5(d)", what := "fit delayed discharge sounding alarm for 20 seconds before release", exc := ["tanks or spaces with suitable horizontal escape under 300 pounds"], amt := "at least 20 seconds; 300 pounds", refs := [⟨UsLaw.Cfr.T46.«s193.15-5», "d", some 7⟩], quote := "fitted with an approved delayed discharge so" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-10», "g", some 6⟩, rules := [{ kind := .duty, who := "distribution valves and controls", what := "be approved and suitably protected", quote := "All distribution valves and controls shall be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-10», "h", some 7⟩, rules := [{ kind := .duty, who := "vessels", what := "locate simple instructions at pull boxes, stop valves, and CO2 storage", quote := "Complete but simple instructions for the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s193.15-10», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessels", what := "place key in break-glass box adjacent to opening if locked", quote := "a key to the space or enclosure" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s193.15-10», "i", some 8⟩, rules := [{ kind := .duty, who := "vessels", what := "place key in break-glass box adjacent to opening if locked", quote := "a key to the space or enclosure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s193_15_15 : Coverage :=
@@ -256,7 +256,7 @@ noncomputable def c_s193_15_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-20», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide 2-inch clearance below cylinders", cond := ["subject to moisture"], amt := "2 inches", quote := "provide a space of at least" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-20», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "mount cylinders upright or within allowed inclination", amt := "30 to 80 degrees", quote := "mounted in an upright position" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s193.15-20», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide plugs or caps for cylinder outlets", exc := ["check valves fitted on cylinder discharge"], quote := "plugs or caps shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s193.15-20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fabricate test and mark cylinders per standards", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "All cylinders used for storing carbon" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s193.15-20», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "fabricate test and mark cylinders per standards", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "All cylinders used for storing carbon" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s193_15_25 : Coverage :=

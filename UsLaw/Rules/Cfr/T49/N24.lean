@@ -220,7 +220,7 @@ noncomputable def c_s26_55 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s26.55», "f", some 35⟩, rules := [{ kind := .prohibition, who := "recipient", what := "count participation towards DBE goals", cond := ["firm not certified at contract execution"], exc := ["provided in § 26.87(j)"], refs := [⟨UsLaw.Cfr.T49.«s26.87», "j", some 32⟩], quote := "do not count the firm's participation" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s26.55», "g", some 36⟩, rules := [{ kind := .prohibition, who := "recipient", what := "count dollar value after decertification", quote := "Do not count the dollar value" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s26.55», "h", some 37⟩, rules := [{ kind := .prohibition, who := "recipient", what := "count subcontractor participation before payment", quote := "Do not count the participation of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s26.55», "h/i", some 38⟩, rules := [{ kind := .prohibition, who := "recipient", what := "count participation before UCP reevaluation completion", when := "on or after October 3, 2025", refs := [⟨UsLaw.Cfr.T49.«s26.111», "", none⟩], quote := "you may not count any DBE" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s26.55», "i", some 38⟩, rules := [{ kind := .prohibition, who := "recipient", what := "count participation before UCP reevaluation completion", when := "on or after October 3, 2025", refs := [⟨UsLaw.Cfr.T49.«s26.111», "", none⟩], quote := "you may not count any DBE" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
 
 noncomputable def c_s26_61 : Coverage :=
@@ -641,7 +641,7 @@ noncomputable def c_s26_89 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s26.89», "f/7", some 18⟩, rules := [{ kind := .power, who := "Department", what := "summarily dismiss appeals", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s26.89», "g", some 19⟩, rules := [{ kind := .prohibition, who := "Department", what := "issue advisory opinions", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s26.89», "h", some 20⟩, rules := [{ kind := .effect, who := "Department decisions", what := "administratively final unless stated otherwise", refs := [⟨UsLaw.Cfr.T49.«s26.89», "f/1", some 12⟩, ⟨UsLaw.Cfr.T49.«s26.89», "f/2", some 13⟩, ⟨UsLaw.Cfr.T49.«s26.89», "f/4", some 15⟩, ⟨UsLaw.Cfr.T49.«s26.89», "f/7", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s26.89», "h/i", some 21⟩, rules := [{ kind := .duty, who := "DOCR", what := "post final decisions to designated website", refs := [⟨UsLaw.Cfr.T49.«s26.89», "h", some 20⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s26.89», "i", some 21⟩, rules := [{ kind := .duty, who := "DOCR", what := "post final decisions to designated website", refs := [⟨UsLaw.Cfr.T49.«s26.89», "h", some 20⟩], quote := "" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s26_9 : Coverage :=

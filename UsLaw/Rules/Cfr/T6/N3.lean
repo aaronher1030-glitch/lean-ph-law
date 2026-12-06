@@ -1505,7 +1505,7 @@ noncomputable def c_s29_8 : Coverage :=
         { kind := .effect, who := "PCII", what := "exempt from FOIA and State and Local disclosure laws", quote := "treated as exempt from disclosure under" },
         { kind := .duty, who := "Federal State or Local agency", what := "contact PCII Program Office regarding public disclosure questions", quote := "must contact the PCII Program Office" },
         { kind := .effect, who := "PCII", what := "not subject to ex parte communication rules or doctrines", refs := [⟨UsLaw.Usc.T6.«s673», "a/1/B", some 3⟩], quote := "not subject to any agency rules" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s29.8», "h/i", some 17⟩, rules := [{ kind := .prohibition, who := "Federal State or Local authority or third party", what := "use PCII directly in civil actions | without: written consent of submitter", refs := [⟨UsLaw.Usc.T6.«s673», "a/1/C", some 4⟩], quote := "used directly by any Federal, State" }] }],
+      { loc := ⟨UsLaw.Cfr.T6.«s29.8», "i", some 17⟩, rules := [{ kind := .prohibition, who := "Federal State or Local authority or third party", what := "use PCII directly in civil actions | without: written consent of submitter", refs := [⟨UsLaw.Usc.T6.«s673», "a/1/C", some 4⟩], quote := "used directly by any Federal, State" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 17] }
 
 noncomputable def c_s29_9 : Coverage :=

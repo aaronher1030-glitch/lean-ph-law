@@ -1108,10 +1108,10 @@ noncomputable def c_s295_20 : Coverage :=
         { kind := .power, who := "Administrator", what := "renew existing operating agreements if mutually acceptable and eligible", cond := ["funds appropriated in subsequent fiscal year"], quote := "existing operating agreements may be renewed" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s295.20», "g", some 10⟩, rules := [{ kind := .permission, who := "Contractor", what := "request termination under paragraph (f) and § 295.30", cond := ["CR does not provide sufficient appropriations"], refs := [⟨UsLaw.Cfr.T46.«s295.20», "f", some 9⟩, ⟨UsLaw.Cfr.T46.«s295.30», "", none⟩], quote := "Contractor may request termination of the" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s295.20», "h", some 11⟩, rules := [{ kind := .effect, who := "transferred vessel", what := "remain available to be requisitioned by Maritime Administration", scope := "to extent section 902 applicable", quote := "vessel shall remain available to be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "h/i", some 12⟩, rules := [{ kind := .permission, who := "Contractor", what := "transfer Agreement to eligible person under priority 652(i)(1)(A)", cond := ["conditions (1), (2), and (3) met"], refs := [⟨UsLaw.Cfr.T46.«s295.20», "h/i/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s295.20», "h/i/2", some 14⟩, ⟨UsLaw.Cfr.T46.«s295.20», "h/i/3", some 15⟩], quote := "Contractor subject to an Agreement may" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "h/i/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "h/i/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "h/i/3", some 15⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "i", some 12⟩, rules := [{ kind := .permission, who := "Contractor", what := "transfer Agreement to eligible person under priority 652(i)(1)(A)", cond := ["conditions (1), (2), and (3) met"], refs := [⟨UsLaw.Cfr.T46.«s295.20», "i/1", some 13⟩, ⟨UsLaw.Cfr.T46.«s295.20», "i/2", some 14⟩, ⟨UsLaw.Cfr.T46.«s295.20», "i/3", some 15⟩], quote := "Contractor subject to an Agreement may" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "i/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s295.20», "i/3", some 15⟩, rules := [] }],
     worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s295_21 : Coverage :=

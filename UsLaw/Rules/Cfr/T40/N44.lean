@@ -17,6 +17,24 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Cfr.T40.N44
 open UsLaw
 
+noncomputable def c_s271_22 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s271.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw program approval when State program noncompliant", quote := "The Administrator may withdraw program approval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/4", some 12⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
 noncomputable def c_s271_23 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s271.23»,
     items := [
@@ -1947,25 +1965,11 @@ noncomputable def c_s279_62 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s279.62», "b/2/vi", some 9⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s279_63 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s279.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "a", some 0⟩, rules := [{ kind := .duty, who := "used oil burner", what := "determine whether total halogen content exceeds 1000 ppm", refs := [⟨UsLaw.Cfr.T40.«s279.10», "b/1/ii", some 4⟩], quote := "must determine whether the total halogen" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "used oil burner", what := "determine halogen content by testing used oil", quote := "Testing the used oil" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "used oil burner", what := "determine halogen content by applying knowledge", quote := "Applying knowledge of the halogen content" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "used oil burner", what := "determine halogen content using processor/re-refiner information", cond := ["received from regulated processor/re-refiner"], quote := "using information provided by the processor/re-refiner" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "c", some 5⟩, rules := [{ kind := .effect, who := "used oil containing >= 1000 ppm halogens", what := "presumed to be hazardous waste from mixing", exc := ["presumption rebutted by demonstration"], refs := [⟨UsLaw.Cfr.T40.«s279.63», "c/1", some 6⟩, ⟨UsLaw.Cfr.T40.«s279.63», "c/2", some 7⟩], quote := "presumed to be a hazardous waste" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "c/1", some 6⟩, rules := [{ kind := .exemption, who := "metalworking oils/fluids", what := "rebuttable presumption does not apply to tolled oils", cond := ["processed through tolling arrangement"], exc := ["recycled otherwise or disposed"], refs := [⟨UsLaw.Cfr.T40.«s279.24», "c", some 8⟩], quote := "rebuttable presumption does not apply to metalworking" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "c/2", some 7⟩, rules := [{ kind := .exemption, who := "used oils contaminated with CFCs", what := "rebuttable presumption does not apply to refrigeration CFCs", cond := ["CFCs destined for reclamation"], exc := ["mixed with non-refrigeration used oil"], quote := "does not apply to used oils contaminated" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s279.63», "d", some 8⟩, rules := [{ kind := .duty, who := "used oil burner", what := "maintain analyses or determination records for 3 years", when := "at least 3 years", refs := [⟨UsLaw.Cfr.T40.«s279.63», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s279.63», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s279.63», "c", some 5⟩], quote := "must be maintained by the burner" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def all : List Coverage := [c_s271_23, c_s271_24, c_s271_25, c_s271_26, c_s271_27, c_s271_3, c_s271_4, c_s271_5, c_s271_6, c_s271_7, c_s271_8, c_s271_9, c_s272_1, c_s272_1150, c_s272_1151, c_s272_1201, c_s272_1300, c_s272_1301, c_s272_1351, c_s272_151, c_s272_1601, c_s272_1651, c_s272_1751, c_s272_1800, c_s272_1801, c_s272_1851, c_s272_2, c_s272_201, c_s272_2101, c_s272_2201, c_s272_2251, c_s272_2501, c_s272_2551, c_s272_501, c_s272_651, c_s272_700, c_s272_701, c_s272_751, c_s272_951, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_16, c_s273_17, c_s273_18, c_s273_19, c_s273_2, c_s273_20, c_s273_3, c_s273_30, c_s273_31, c_s273_32, c_s273_33, c_s273_34, c_s273_35, c_s273_36, c_s273_37, c_s273_38, c_s273_39, c_s273_4, c_s273_40, c_s273_5, c_s273_50, c_s273_51, c_s273_52, c_s273_53, c_s273_54, c_s273_55, c_s273_56, c_s273_6, c_s273_60, c_s273_61, c_s273_62, c_s273_70, c_s273_8, c_s273_80, c_s273_81, c_s273_9, c_s278_1, c_s278_2, c_s278_3, c_s278_4, c_s279_1, c_s279_10, c_s279_11, c_s279_12, c_s279_20, c_s279_21, c_s279_22, c_s279_23, c_s279_24, c_s279_30, c_s279_31, c_s279_32, c_s279_40, c_s279_41, c_s279_42, c_s279_43, c_s279_44, c_s279_45, c_s279_46, c_s279_47, c_s279_50, c_s279_51, c_s279_52, c_s279_53, c_s279_54, c_s279_55, c_s279_56, c_s279_57, c_s279_58, c_s279_59, c_s279_60, c_s279_61, c_s279_62, c_s279_63]
+noncomputable def all : List Coverage := [c_s271_22, c_s271_23, c_s271_24, c_s271_25, c_s271_26, c_s271_27, c_s271_3, c_s271_4, c_s271_5, c_s271_6, c_s271_7, c_s271_8, c_s271_9, c_s272_1, c_s272_1150, c_s272_1151, c_s272_1201, c_s272_1300, c_s272_1301, c_s272_1351, c_s272_151, c_s272_1601, c_s272_1651, c_s272_1751, c_s272_1800, c_s272_1801, c_s272_1851, c_s272_2, c_s272_201, c_s272_2101, c_s272_2201, c_s272_2251, c_s272_2501, c_s272_2551, c_s272_501, c_s272_651, c_s272_700, c_s272_701, c_s272_751, c_s272_951, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_16, c_s273_17, c_s273_18, c_s273_19, c_s273_2, c_s273_20, c_s273_3, c_s273_30, c_s273_31, c_s273_32, c_s273_33, c_s273_34, c_s273_35, c_s273_36, c_s273_37, c_s273_38, c_s273_39, c_s273_4, c_s273_40, c_s273_5, c_s273_50, c_s273_51, c_s273_52, c_s273_53, c_s273_54, c_s273_55, c_s273_56, c_s273_6, c_s273_60, c_s273_61, c_s273_62, c_s273_70, c_s273_8, c_s273_80, c_s273_81, c_s273_9, c_s278_1, c_s278_2, c_s278_3, c_s278_4, c_s279_1, c_s279_10, c_s279_11, c_s279_12, c_s279_20, c_s279_21, c_s279_22, c_s279_23, c_s279_24, c_s279_30, c_s279_31, c_s279_32, c_s279_40, c_s279_41, c_s279_42, c_s279_43, c_s279_44, c_s279_45, c_s279_46, c_s279_47, c_s279_50, c_s279_51, c_s279_52, c_s279_53, c_s279_54, c_s279_55, c_s279_56, c_s279_57, c_s279_58, c_s279_59, c_s279_60, c_s279_61, c_s279_62]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s271_23, c_s271_24, c_s271_25, c_s271_26, c_s271_27, c_s271_3, c_s271_4, c_s271_5, c_s271_6, c_s271_7, c_s271_8, c_s271_9, c_s272_1, c_s272_1150, c_s272_1151, c_s272_1201, c_s272_1300, c_s272_1301, c_s272_1351, c_s272_151, c_s272_1601, c_s272_1651, c_s272_1751, c_s272_1800, c_s272_1801, c_s272_1851, c_s272_2, c_s272_201, c_s272_2101, c_s272_2201].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s272_2251, c_s272_2501, c_s272_2551, c_s272_501, c_s272_651, c_s272_700, c_s272_701, c_s272_751, c_s272_951, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_16, c_s273_17, c_s273_18, c_s273_19, c_s273_2, c_s273_20, c_s273_3, c_s273_30, c_s273_31, c_s273_32, c_s273_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s271_22, c_s271_23, c_s271_24, c_s271_25, c_s271_26, c_s271_27, c_s271_3, c_s271_4, c_s271_5, c_s271_6, c_s271_7, c_s271_8, c_s271_9, c_s272_1, c_s272_1150, c_s272_1151, c_s272_1201, c_s272_1300, c_s272_1301, c_s272_1351, c_s272_151, c_s272_1601, c_s272_1651, c_s272_1751, c_s272_1800, c_s272_1801, c_s272_1851, c_s272_2, c_s272_201].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s272_2101, c_s272_2201, c_s272_2251, c_s272_2501, c_s272_2551, c_s272_501, c_s272_651, c_s272_700, c_s272_701, c_s272_751, c_s272_951, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_16, c_s273_17, c_s273_18, c_s273_19, c_s273_2, c_s273_20, c_s273_3, c_s273_30, c_s273_31, c_s273_32, c_s273_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s273_34, c_s273_35, c_s273_36, c_s273_37, c_s273_38, c_s273_39, c_s273_4, c_s273_40, c_s273_5, c_s273_50, c_s273_51, c_s273_52, c_s273_53, c_s273_54, c_s273_55, c_s273_56, c_s273_6, c_s273_60, c_s273_61, c_s273_62, c_s273_70, c_s273_8, c_s273_80, c_s273_81, c_s273_9, c_s278_1, c_s278_2, c_s278_3, c_s278_4, c_s279_1, c_s279_10, c_s279_11, c_s279_12, c_s279_20, c_s279_21, c_s279_22, c_s279_23, c_s279_24, c_s279_30, c_s279_31, c_s279_32, c_s279_40, c_s279_41, c_s279_42, c_s279_43, c_s279_44, c_s279_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s279_46, c_s279_47, c_s279_50, c_s279_51, c_s279_52, c_s279_53, c_s279_54, c_s279_55, c_s279_56, c_s279_57, c_s279_58, c_s279_59, c_s279_60, c_s279_61, c_s279_62, c_s279_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s279_46, c_s279_47, c_s279_50, c_s279_51, c_s279_52, c_s279_53, c_s279_54, c_s279_55, c_s279_56, c_s279_57, c_s279_58, c_s279_59, c_s279_60, c_s279_61, c_s279_62].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N44

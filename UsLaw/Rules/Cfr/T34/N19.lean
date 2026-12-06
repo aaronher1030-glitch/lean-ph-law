@@ -1293,7 +1293,7 @@ noncomputable def c_s668_116 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s668.116», "g/1", some 19⟩, rules := [{ kind := .power, who := "hearing official", what := "schedule oral argument to clarify issues", quote := "hearing official may schedule an oral" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.116», "g/2", some 20⟩, rules := [{ kind := .duty, who := "designated department official", what := "make transcribed record and provide copies", cond := ["oral argument is conducted"], quote := "makes a transcribed record of the" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.116», "h", some 21⟩, rules := [{ kind := .duty, who := "hearing official and parties", what := "hold oral argument in DC area", scope := "Washington, DC metropolitan area", quote := "Any oral argument shall take place" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.116», "h/i", some 22⟩, rules := [{ kind := .right, who := "either party", what := "be represented by counsel", quote := "Either party may be represented by" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s668.116», "i", some 22⟩, rules := [{ kind := .right, who := "either party", what := "be represented by counsel", quote := "Either party may be represented by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s668_117 : Coverage :=

@@ -713,7 +713,7 @@ noncomputable def c_s3261_12 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3261.12»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "", none⟩, rules := [{ kind := .definition, who := "operations plan", what := "plan describing how to drill and test", quote := "operations plan describes how you will" },
-        { kind := .duty, who := "operator", what := "submit sufficient operations plan information", refs := [⟨UsLaw.Cfr.T43.«s3261.12», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "h/i", some 8⟩], quote := "Your plan must tell BLM enough" }] },
+        { kind := .duty, who := "operator", what := "submit sufficient operations plan information", refs := [⟨UsLaw.Cfr.T43.«s3261.12», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s3261.12», "i", some 8⟩], quote := "Your plan must tell BLM enough" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "c", some 2⟩, rules := [] },
@@ -722,7 +722,7 @@ noncomputable def c_s3261_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3261.12», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3261_13 : Coverage :=
@@ -1028,7 +1028,7 @@ noncomputable def c_s3265_10 : Coverage :=
 noncomputable def c_s3265_11 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3265.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "keep complete records available for inspection", refs := [⟨UsLaw.Cfr.T43.«s3265.11», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "h/i", some 8⟩], quote := "keep a complete record of all" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "keep complete records available for inspection", refs := [⟨UsLaw.Cfr.T43.«s3265.11», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "d", some 3⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "e", some 4⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "g", some 6⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "h", some 7⟩, ⟨UsLaw.Cfr.T43.«s3265.11», "i", some 8⟩], quote := "keep a complete record of all" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "c", some 2⟩, rules := [] },
@@ -1037,7 +1037,7 @@ noncomputable def c_s3265_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3265.11», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3265_12 : Coverage :=

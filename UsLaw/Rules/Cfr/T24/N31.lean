@@ -288,7 +288,7 @@ noncomputable def c_s248_135 : Coverage :=
         { kind := .duty, who := "owner", what := "submit received comments to Commissioner", quote := "who will then submit the comments" },
         { kind := .prohibition, who := "Commissioner", what := "approve plan of action before end of 60-day comment period", when := "before end of 60-day period", scope := "subpart B", quote := "The Commissioner shall not approve a" },
         { kind := .duty, who := "Commissioner", what := "consider all comments received during 60-day period", quote := "all comments received during this period" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s248.135», "h/i", some 23⟩, rules := [{ kind := .duty, who := "owner", what := "notify tenants upon Commissioner approval of plan of action", quote := "the owner shall notify tenants of" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s248.135», "i", some 23⟩, rules := [{ kind := .duty, who := "owner", what := "notify tenants upon Commissioner approval of plan of action", quote := "the owner shall notify tenants of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s248_141 : Coverage :=

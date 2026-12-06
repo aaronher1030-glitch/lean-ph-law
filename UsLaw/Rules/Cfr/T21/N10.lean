@@ -46,7 +46,7 @@ noncomputable def c_s341_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s341.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Oral nasal decongestant drug", what := "drug taken by mouth acting systemically to reduce rhinitis nasal congestion", quote := "drug that is taken by mouth" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s341.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Topical nasal decongestant drug", what := "drug applied topically inside nose or inhaled intranasally reducing nasal congestion", quote := "drug that when applied topically inside" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s341.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Calibrated dropper", what := "dropper calibrated so liquid volume measurement error does not exceed 15 percent", quote := "dropper calibrated such that the volume" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s341.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Effervescent dosage form", what := "dosage form dissolved in water releasing carbon dioxide before administration", quote := "dosage form intended to be dissolved" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s341.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Effervescent dosage form", what := "dosage form dissolved in water releasing carbon dioxide before administration", quote := "dosage form intended to be dissolved" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s341_40 : Coverage :=
@@ -431,7 +431,7 @@ noncomputable def c_s346_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s346.10», "f", some 5⟩, rules := [{ kind := .effect, who := "product active ingredient", what := "consist of lidocaine 2 to 5 percent", amt := "2% to 5%", quote := "Lidocaine 2 to 5 percent." }] },
       { loc := ⟨UsLaw.Cfr.T21.«s346.10», "g", some 6⟩, rules := [{ kind := .effect, who := "product active ingredient", what := "consist of pramoxine hydrochloride 1 percent", amt := "1%", quote := "Pramoxine hydrochloride 1 percent." }] },
       { loc := ⟨UsLaw.Cfr.T21.«s346.10», "h", some 7⟩, rules := [{ kind := .effect, who := "product active ingredient", what := "consist of tetracaine 0.5 to 1 percent", amt := "0.5% to 1%", quote := "Tetracaine 0.5 to 1 percent." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s346.10», "h/i", some 8⟩, rules := [{ kind := .effect, who := "product active ingredient", what := "consist of tetracaine hydrochloride 0.5 to 1 percent", amt := "0.5% to 1%", quote := "Tetracaine hydrochloride 0.5 to 1" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s346.10», "i", some 8⟩, rules := [{ kind := .effect, who := "product active ingredient", what := "consist of tetracaine hydrochloride 0.5 to 1 percent", amt := "0.5% to 1%", quote := "Tetracaine hydrochloride 0.5 to 1" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s346_12 : Coverage :=
@@ -870,7 +870,7 @@ noncomputable def c_s349_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s349.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Eyewash, eye lotion, irrigating solution", what := "sterile aqueous solution for flushing the eye", quote := "A sterile aqueous solution intended for" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s349.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Hypertonicity agent", what := "agent drawing water across semipermeable membranes", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s349.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Isotonicity", what := "state where osmotic pressure in fluids equals", quote := "A state or quality in which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s349.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Vasoconstrictor", what := "agent causing transient constriction of conjunctival vessels", quote := "A pharmacologic agent which, when applied" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s349.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Vasoconstrictor", what := "agent causing transient constriction of conjunctival vessels", quote := "A pharmacologic agent which, when applied" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s349_30 : Coverage :=
@@ -1217,7 +1217,7 @@ noncomputable def c_s352_72 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s352.72», "h", some 11⟩, rules := [{ kind := .prohibition, who := "evaluator", what := "be the person who applied sunscreen or administered radiation doses", quote := "he/she must not be the same" },
         { kind := .duty, who := "tester", what := "record immediate responses and shield exposed areas for test day", quote := "all immediate responses shall be recorded" },
         { kind := .duty, who := "evaluator", what := "determine MED 22 to 24 hours postexposure under specified lighting", quote := "The MED is determined 22 to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s352.72», "h/i", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "reject test data under specified failure, absence, or noncompliance conditions", quote := "Test data shall be rejected if" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s352.72», "i", some 12⟩, rules := [{ kind := .duty, who := "tester", what := "reject test data under specified failure, absence, or noncompliance conditions", quote := "Test data shall be rejected if" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s352_73 : Coverage :=

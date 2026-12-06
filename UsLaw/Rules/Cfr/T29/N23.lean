@@ -857,12 +857,12 @@ noncomputable def c_s500_1 : Coverage :=
         { kind := .duty, who := "U.S. Employment Service", what := "restore facilities and services immediately upon compliance", refs := [⟨UsLaw.Cfr.T20.«s658.502», "a/4", some 12⟩], quote := "facilities and services of the U.S." }] },
       { loc := ⟨UsLaw.Cfr.T29.«s500.1», "g", some 6⟩, rules := [{ kind := .effect, who := "Subparts A through E", what := "set forth substantive regulations under Act", quote := "Subparts A through E set forth" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s500.1», "h", some 7⟩, rules := [{ kind := .effect, who := "Subpart F", what := "sets forth administrative hearing rules and penalty procedures", quote := "Subpart F sets forth the rules" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "farm labor contractors and employees", what := "obtain certificate of registration from Department of Labor", quote := "farm labor contractors obtain a certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "covered entity", what := "disclose wages, hours, working conditions, and housing terms", quote := "requires disclosure to migrant and seasonal" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "farm labor contractors, employers, and associations", what := "make, keep, preserve, and disclose payroll records", quote := "make, keep, preserve and disclose" },
+      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "i/1", some 9⟩, rules := [{ kind := .duty, who := "farm labor contractors and employees", what := "obtain certificate of registration from Department of Labor", quote := "farm labor contractors obtain a certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "i/2", some 10⟩, rules := [{ kind := .duty, who := "covered entity", what := "disclose wages, hours, working conditions, and housing terms", quote := "requires disclosure to migrant and seasonal" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "i/3", some 11⟩, rules := [{ kind := .duty, who := "farm labor contractors, employers, and associations", what := "make, keep, preserve, and disclose payroll records", quote := "make, keep, preserve and disclose" },
         { kind := .duty, who := "farm labor contractors", what := "submit housing identification and proof of compliance", when := "applying for housing authorization", quote := "submit information which identifies the housing" },
         { kind := .duty, who := "insurance industry", what := "disclose information pertaining to vehicle liability cancellation", quote := "disclosure by the insurance industry of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "h/i/4", some 12⟩, rules := [{ kind := .prohibition, who := "farm labor contractor", what := "knowingly employ or utilize unauthorized aliens", quote := "no farm labor contractor shall knowingly" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s500.1», "i/4", some 12⟩, rules := [{ kind := .prohibition, who := "farm labor contractor", what := "knowingly employ or utilize unauthorized aliens", quote := "no farm labor contractor shall knowingly" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s500_10 : Coverage :=

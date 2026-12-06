@@ -225,7 +225,7 @@ noncomputable def c_s25_34 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s25.34», "f", some 5⟩, rules := [{ kind := .exemption, who := "restricted device regulation issuance", what := "categorically excluded from EA and EIS preparation", cond := ["will not increase use or change uses"], quote := "are categorically excluded and, therefore, ordinarily" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s25.34», "g", some 6⟩, rules := [{ kind := .exemption, who := "IDE application or clinical investigation authorization", what := "categorically excluded from EA and EIS preparation", quote := "are categorically excluded and, therefore, ordinarily" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s25.34», "h", some 7⟩, rules := [{ kind := .exemption, who := "state device requirement preemption exemption action", what := "categorically excluded from EA and EIS preparation", quote := "are categorically excluded and, therefore, ordinarily" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s25.34», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "humanitarian device exemption approval", what := "categorically excluded from EA and EIS preparation", quote := "are categorically excluded and, therefore, ordinarily" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s25.34», "i", some 8⟩, rules := [{ kind := .exemption, who := "humanitarian device exemption approval", what := "categorically excluded from EA and EIS preparation", quote := "are categorically excluded and, therefore, ordinarily" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s25_35 : Coverage :=

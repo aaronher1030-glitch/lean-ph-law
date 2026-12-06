@@ -827,7 +827,7 @@ noncomputable def c_s28_245 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s28.245», "f", some 9⟩, rules := [{ kind := .duty, who := "each vessel", what := "place principal operating position of communication equipment at operating station", quote := "The principle operating position of the communication" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.245», "g", some 10⟩, rules := [{ kind := .duty, who := "each vessel", what := "install communication equipment safely and protected against hazards", quote := "Communication equipment must be installed to ensure" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.245», "h", some 11⟩, rules := [{ kind := .duty, who := "communication equipment", what := "comply with FCC technical standards and operating requirements", quote := "Communication equipment must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s28.245», "h/i", some 12⟩, rules := [{ kind := .duty, who := "all communication equipment", what := "be provided with emergency power complying with § 28.375", refs := [⟨UsLaw.Cfr.T46.«s28.375», "", none⟩], quote := "All communication equipment must be provided with" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s28.245», "i", some 12⟩, rules := [{ kind := .duty, who := "all communication equipment", what := "be provided with emergency power complying with § 28.375", refs := [⟨UsLaw.Cfr.T46.«s28.375», "", none⟩], quote := "All communication equipment must be provided with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s28_250 : Coverage :=
@@ -1226,7 +1226,7 @@ noncomputable def c_s28_405 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s28.405», "f", some 5⟩, rules := [{ kind := .duty, who := "controls for hydraulic equipment", what := "be arranged to allow operator to quickly disengage in emergency", quote := "Controls for hydraulic equipment must be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.405», "g", some 6⟩, rules := [{ kind := .duty, who := "hydraulically operated machinery", what := "be equipped with holding device preventing movement from pressure loss", quote := "Hydraulically operated machinery must be equipped" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.405», "h", some 7⟩, rules := [{ kind := .duty, who := "nonmetallic flexible hose", what := "be used only between relative motion points and meet SAE J1942", quote := "A nonmetallic flexible hose must only" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s28.405», "h/i", some 8⟩, rules := [{ kind := .duty, who := "nonmetallic flexible hose and assembly", what := "be installed per rating and limited to 30 inches without torsion", amt := "<= 30 inches", quote := "Each nonmetallic flexible hose and hose" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s28.405», "i", some 8⟩, rules := [{ kind := .duty, who := "nonmetallic flexible hose and assembly", what := "be installed per rating and limited to 30 inches without torsion", amt := "<= 30 inches", quote := "Each nonmetallic flexible hose and hose" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s28_410 : Coverage :=
@@ -1456,7 +1456,7 @@ noncomputable def c_s28_550 : Coverage :=
 noncomputable def c_s28_555 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s28.555»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s28.555», "a", some 0⟩, rules := [{ kind := .duty, who := "decked vessel fitted with bulwarks", what := "fit freeing ports", exc := ["/us/cfr/t46/s28.555/h/i"], refs := [⟨UsLaw.Cfr.T46.«s28.555», "h/i", some 8⟩], quote := "each decked vessel fitted with bulwarks" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s28.555», "a", some 0⟩, rules := [{ kind := .duty, who := "decked vessel fitted with bulwarks", what := "fit freeing ports", exc := ["/us/cfr/t46/s28.555/i"], refs := [⟨UsLaw.Cfr.T46.«s28.555», "i", some 8⟩], quote := "each decked vessel fitted with bulwarks" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "b", some 1⟩, rules := [{ kind := .duty, who := "vessel", what := "locate freeing ports to allow rapid water clearing", quote := "Freeing ports must be located to" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "c", some 2⟩, rules := [{ kind := .duty, who := "vessel", what := "provide freeing port aggregate clear area per formula", exc := ["/us/cfr/t46/s28.555/d, /us/cfr/t46/s28.555/e, /us/cfr/t46/s28.555/f, /us/cfr/t46/s28.555/g, /us/cfr/t46/s28.555/h"], quote := "aggregate clear area of freeing ports" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "d", some 3⟩, rules := [{ kind := .duty, who := "vessel with bulwark over 66ft", what := "provide freeing port aggregate clear area per formula", exc := ["/us/cfr/t46/s28.555/e, /us/cfr/t46/s28.555/f, /us/cfr/t46/s28.555/g, /us/cfr/t46/s28.555/h"], quote := "aggregate clear area of freeing ports on" }] },
@@ -1464,7 +1464,7 @@ noncomputable def c_s28_555 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "f", some 5⟩, rules := [{ kind := .permission, who := "vessel with bulwark under 3ft", what := "decrease required freeing port area by formula: r=[3-h]0.04q", amt := "r = [3 − h]0.04q", refs := [⟨UsLaw.Cfr.T46.«s28.555», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s28.555», "d", some 3⟩], quote := "required freeing port area, required by" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel without sheer", what := "increase freeing port area by 50 percent", amt := "50 percent", quote := "freeing port area must be increased" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s28.555», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operating on protected waters", what := "provide at least 50 percent of freeing port area", amt := "50 percent", refs := [⟨UsLaw.Cfr.T46.«s28.555», "c", some 2⟩, ⟨UsLaw.Cfr.T46.«s28.555», "d", some 3⟩], quote := "need only be 50 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s28.555», "h/i", some 8⟩, rules := [{ kind := .permission, who := "vessel", what := "install freeing port covers if required area maintained and water flows outboard", quote := "Freeing port covers are permitted provided" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s28.555», "i", some 8⟩, rules := [{ kind := .permission, who := "vessel", what := "install freeing port covers if required area maintained and water flows outboard", quote := "Freeing port covers are permitted provided" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s28_560 : Coverage :=

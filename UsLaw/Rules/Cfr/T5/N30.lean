@@ -53,7 +53,7 @@ noncomputable def c_s2424_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2424.2», "f", some 20⟩, rules := [{ kind := .definition, who := "Provision", what := "matter disapproved by agency head on review under 5 U.S.C. 7114(c)", refs := [⟨UsLaw.Usc.T5.«s7114», "c", some 21⟩], quote := "Provision means any matter that has been" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2424.2», "g", some 21⟩, rules := [{ kind := .definition, who := "Service", what := "delivery of Authority filings to representative and agency head", quote := "Service means the delivery of copies of" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2424.2», "h", some 22⟩, rules := [{ kind := .definition, who := "Severance", what := "division of proposal or provision into independent separate parts", quote := "Severance means the division of a proposal" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2424.2», "h/i", some 23⟩, rules := [{ kind := .definition, who := "Written allegation concerning the duty to bargain", what := "agency allegation that duty to bargain in good faith excludes proposal", quote := "Written allegation concerning the duty to bargain" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2424.2», "i", some 23⟩, rules := [{ kind := .definition, who := "Written allegation concerning the duty to bargain", what := "agency allegation that duty to bargain in good faith excludes proposal", quote := "Written allegation concerning the duty to bargain" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s2424_20 : Coverage :=
@@ -939,7 +939,7 @@ noncomputable def c_s2470_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2470.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Panel", what := "Federal Service Impasses Panel or a quorum thereof", refs := [⟨UsLaw.Usc.T5.«s7119», "c", some 4⟩], quote := "The term Panel means the" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2470.2», "g", some 6⟩, rules := [{ kind := .definition, who := "party", what := "agency or labor organization participating in negotiation", quote := "The term party means the" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2470.2», "h", some 7⟩, rules := [{ kind := .definition, who := "quorum", what := "majority of the members of the Panel", quote := "The term quorum means a" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2470.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "voluntary arrangements", what := "method adopted by parties to resolve negotiation dispute", refs := [⟨UsLaw.Usc.T5.«s7119», "", none⟩], quote := "The term voluntary arrangements means" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2470.2», "i", some 8⟩, rules := [{ kind := .definition, who := "voluntary arrangements", what := "method adopted by parties to resolve negotiation dispute", refs := [⟨UsLaw.Usc.T5.«s7119», "", none⟩], quote := "The term voluntary arrangements means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2471_1 : Coverage :=

@@ -718,7 +718,7 @@ noncomputable def c_s213_135 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s213.135», "f", some 5⟩, rules := [{ kind := .duty, who := "track owner", what := "maintain throw lever unoperable with lock in place", quote := "Each throw lever shall be maintained so" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.135», "g", some 6⟩, rules := [{ kind := .duty, who := "track owner", what := "maintain switch position indicator clearly visible at all times", quote := "Each switch position indicator shall be clearly" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.135», "h", some 7⟩, rules := [{ kind := .duty, who := "track owner", what := "repair or replace unusually chipped or worn switch points", quote := "Unusually chipped or worn switch points shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.135», "h/i", some 8⟩, rules := [{ kind := .permission, who := "track owner", what := "use Tongue & Plain Mate switches in Class 1 and excepted track", scope := "Class 1 and excepted track", quote := "Tongue & Plain Mate switches, which by" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s213.135», "i", some 8⟩, rules := [{ kind := .permission, who := "track owner", what := "use Tongue & Plain Mate switches in Class 1 and excepted track", scope := "Class 1 and excepted track", quote := "Tongue & Plain Mate switches, which by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s213_137 : Coverage :=
@@ -1187,9 +1187,9 @@ noncomputable def c_s213_329 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s213.329», "g/2", some 17⟩, rules := [{ kind := .duty, who := "railroad", what := "provide required documents to FRA with owner consent", quote := "A railroad that provides service with" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.329», "h", some 18⟩, rules := [{ kind := .effect, who := "vehicle type", what := "qualified for Eu 3 to 5 inches on Class 6", amt := "> 3 inches, <= 5 inches", refs := [⟨UsLaw.Cfr.T49.«s213.329», "f", some 14⟩], quote := "considered qualified under this section to" },
         { kind := .effect, who := "vehicle type", what := "qualified only for previously operated or identified segments", cond := ["Eu > 5 inches Class 6 or Eu > 3 Class 7-9"], quote := "considered qualified under this section to operate at those permitted cant deficiencies only" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "h/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "h/i/1", some 20⟩, rules := [{ kind := .definition, who := "Vehicle", what := "rolling equipment defined in § 229.5, § 215.5, or § 238.5", refs := [⟨UsLaw.Cfr.T49.«s229.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s215.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s238.5», "", none⟩], quote := "Vehicle means a locomotive, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "h/i/2", some 21⟩, rules := [{ kind := .definition, who := "Vehicle type", what := "like vehicles with variations not significantly changing dynamics", quote := "Vehicle type means like vehicles with" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "i/1", some 20⟩, rules := [{ kind := .definition, who := "Vehicle", what := "rolling equipment defined in § 229.5, § 215.5, or § 238.5", refs := [⟨UsLaw.Cfr.T49.«s229.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s215.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s238.5», "", none⟩], quote := "Vehicle means a locomotive, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s213.329», "i/2", some 21⟩, rules := [{ kind := .definition, who := "Vehicle type", what := "like vehicles with variations not significantly changing dynamics", quote := "Vehicle type means like vehicles with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s213_33 : Coverage :=
@@ -1306,7 +1306,7 @@ noncomputable def c_s213_335 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s213.335», "f", some 24⟩, rules := [{ kind := .duty, who := "track constructed without crossties", what := "meet requirements of paragraphs (b)(1)(i), (ii), and (iii)", refs := [⟨UsLaw.Cfr.T49.«s213.335», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s213.335», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s213.335», "b/1/iii", some 5⟩], quote := "meet the requirements of paragraphs (b)(1)(i)," }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.335», "g", some 25⟩, rules := [{ kind := .duty, who := "track", what := "have at least three non-defective ties each defective tie side", scope := "Classes 7, 8 and 9", quote := "at least three non-defective ties each" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.335», "h", some 26⟩, rules := [{ kind := .duty, who := "track", what := "have tie plates on at least nine of 10 ties", cond := ["timber crossties are in use"], quote := "tie plates under the running rails" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.335», "h/i", some 27⟩, rules := [{ kind := .prohibition, who := "track owner", what := "allow metal object solely supporting rail between base and tie plate", quote := "No metal object which causes a" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s213.335», "i", some 27⟩, rules := [{ kind := .prohibition, who := "track owner", what := "allow metal object solely supporting rail between base and tie plate", quote := "No metal object which causes a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s213_337 : Coverage :=
@@ -1444,9 +1444,9 @@ noncomputable def c_s213_345 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s213.345», "g", some 32⟩, rules := [{ kind := .duty, who := "track owner or railroad", what := "submit qualification program results report to FRA", when := "at least 60 days prior to revenue service", quote := "submit a report to FRA detailing all" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s213.345», "h", some 33⟩, rules := [{ kind := .duty, who := "FRA", what := "approve maximum train speed and cant deficiency", when := "normally within 45 days of receipt", quote := "FRA will approve a maximum train speed" },
         { kind := .power, who := "FRA", what := "impose conditions for safely operating at approved parameters", quote := "FRA may impose conditions necessary for safely" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "h/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "h/i/1", some 35⟩, rules := [{ kind := .duty, who := "track owner", what := "provide required qualification documents to FRA", refs := [⟨UsLaw.Cfr.T49.«s213.345», "", none⟩], quote := "The documents required by this section must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "h/i/2", some 36⟩, rules := [{ kind := .duty, who := "railroad", what := "provide required qualification documents to FRA with consent", refs := [⟨UsLaw.Cfr.T49.«s213.345», "", none⟩], quote := "railroad that provides service with the same" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "i/1", some 35⟩, rules := [{ kind := .duty, who := "track owner", what := "provide required qualification documents to FRA", refs := [⟨UsLaw.Cfr.T49.«s213.345», "", none⟩], quote := "The documents required by this section must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s213.345», "i/2", some 36⟩, rules := [{ kind := .duty, who := "railroad", what := "provide required qualification documents to FRA with consent", refs := [⟨UsLaw.Cfr.T49.«s213.345», "", none⟩], quote := "railroad that provides service with the same" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
 
 noncomputable def c_s213_347 : Coverage :=

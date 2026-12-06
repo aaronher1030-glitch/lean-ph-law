@@ -2831,7 +2831,7 @@ noncomputable def c_s4280_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s4280.15», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s4280.15», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s4280.15», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s4280.15», "h/i", some 8⟩, rules := [{ kind := .permission, who := "borrower", what := "use up to 10 percent for broadband infrastructure", amt := "up to 10 percent", quote := "permitted to use up to 10" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s4280.15», "i", some 8⟩, rules := [{ kind := .permission, who := "borrower", what := "use up to 10 percent for broadband infrastructure", amt := "up to 10 percent", quote := "permitted to use up to 10" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s4280_150 : Coverage :=

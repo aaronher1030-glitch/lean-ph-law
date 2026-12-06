@@ -1050,7 +1050,7 @@ noncomputable def c_s3_43 : Coverage :=
         { kind := .prohibition, who := "reporter", what := "include argument or debate on objections in transcript", exc := ["ordered by the Administrative Law Judge"], quote := "" },
         { kind := .duty, who := "Administrative Law Judge", what := "ensure rulings on all objections appear in record", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s3.43», "h", some 16⟩, rules := [{ kind := .effect, who := "adverse ruling", what := "formal exception is not required", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s3.43», "h/i", some 17⟩, rules := [{ kind := .right, who := "questioner", what := "make specific offer of proof upon sustained objection", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T16.«s3.43», "i", some 17⟩, rules := [{ kind := .right, who := "questioner", what := "make specific offer of proof upon sustained objection", quote := "" },
         { kind := .power, who := "Administrative Law Judge", what := "receive and report evidence in full", quote := "" },
         { kind := .duty, who := "Commission", what := "retain rejected exhibits marked for identification in record", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }

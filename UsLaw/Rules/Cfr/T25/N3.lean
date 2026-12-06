@@ -451,7 +451,7 @@ noncomputable def c_s101_13 : Coverage :=
         { kind := .duty, who := "tribe", what := "adhere to organizational documents when mortgaging or assigning", quote := "Tribes must adhere to the provisions" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s101.13», "h", some 8⟩, rules := [{ kind := .duty, who := "relending organization", what := "assign acquired securities to United States", exc := ["Commissioner determines repayment is reasonably assured"], quote := "required to assign to the United" },
         { kind := .duty, who := "tribe", what := "secure advance with assignment of enterprise net assets", exc := ["Commissioner determines assignment not feasible or assured"], quote := "Funds advanced to finance a tribal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s101.13», "h/i", some 9⟩, rules := [{ kind := .duty, who := "secured party", what := "file or record securing documents under applicable laws", exc := ["customarily filed in Bureau offices"], quote := "Securing documents or financing statements shall" },
+      { loc := ⟨UsLaw.Cfr.T25.«s101.13», "i", some 9⟩, rules := [{ kind := .duty, who := "secured party", what := "file or record securing documents under applicable laws", exc := ["customarily filed in Bureau offices"], quote := "Securing documents or financing statements shall" },
         { kind := .duty, who := "secured party", what := "file mortgage on documented vessel at home port", quote := "Mortgages on documented vessels will be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
@@ -1017,7 +1017,7 @@ noncomputable def c_s103_31 : Coverage :=
 noncomputable def c_s103_32 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s103.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s103.32», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "maintain specified loan documentation", refs := [⟨UsLaw.Cfr.T25.«s103.32», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s103.32», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s103.32», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s103.32», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s103.32», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s103.32», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s103.32», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s103.32», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s103.32», "h/i", some 8⟩], quote := "the lender must maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s103.32», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "maintain specified loan documentation", refs := [⟨UsLaw.Cfr.T25.«s103.32», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s103.32», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s103.32», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s103.32», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s103.32», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s103.32», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s103.32», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s103.32», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s103.32», "i", some 8⟩], quote := "the lender must maintain" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "c", some 2⟩, rules := [] },
@@ -1026,7 +1026,7 @@ noncomputable def c_s103_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s103.32», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s103.32», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s103.32», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s103_33 : Coverage :=

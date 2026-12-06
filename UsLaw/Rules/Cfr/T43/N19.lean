@@ -276,7 +276,7 @@ noncomputable def c_s429_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s429.3», "f", some 5⟩, rules := [{ kind := .effect, who := "organized recreational activities, gatherings, and special events", what := "regulated by this part", refs := [⟨UsLaw.Cfr.T43.«s429.3», "", none⟩], quote := "Organized recreational activities, public gatherings," }] },
       { loc := ⟨UsLaw.Cfr.T43.«s429.3», "g", some 6⟩, rules := [{ kind := .effect, who := "removal of or exploration for mineral resources", what := "regulated by this part", refs := [⟨UsLaw.Cfr.T43.«s429.3», "", none⟩], quote := "Removal of, or exploration for," }] },
       { loc := ⟨UsLaw.Cfr.T43.«s429.3», "h", some 7⟩, rules := [{ kind := .effect, who := "timber harvesting or commercial forest products removal", what := "regulated by this part", refs := [⟨UsLaw.Cfr.T43.«s429.3», "", none⟩], quote := "Timber harvesting, or removal of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s429.3», "h/i", some 8⟩, rules := [{ kind := .effect, who := "other uses deemed appropriate by Reclamation", what := "regulated by this part", exc := ["excluded under § 429.4"], refs := [⟨UsLaw.Cfr.T43.«s429.4», "", none⟩], quote := "Any other uses deemed appropriate" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s429.3», "i", some 8⟩, rules := [{ kind := .effect, who := "other uses deemed appropriate by Reclamation", what := "regulated by this part", exc := ["excluded under § 429.4"], refs := [⟨UsLaw.Cfr.T43.«s429.4», "", none⟩], quote := "Any other uses deemed appropriate" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s429_30 : Coverage :=

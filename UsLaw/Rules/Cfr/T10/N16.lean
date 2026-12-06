@@ -12,6 +12,23 @@ import UsLaw.Usc.T42.S30
 namespace UsLaw.Rules.Cfr.T10.N16
 open UsLaw
 
+noncomputable def c_s710_8 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s710.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Local Director of Security", what := "authorize consultation or other actions on derogatory question", cond := ["question arises as to access authorization eligibility"], quote := "shall authorize the conduct of a consultation" },
+        { kind := .permission, who := "Local Director of Security", what := "authorize granting access authorization based on consultation results", quote := "may authorize the granting of the individual's" },
+        { kind := .duty, who := "Local Director of Security", what := "submit matter to Manager recommending administrative review authority", cond := ["question not favorably resolved"], quote := "shall submit the matter to the Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Manager", what := "notify Director of proposal to conduct administrative review proceeding", cond := ["unresolved derogatory information present"], refs := [⟨UsLaw.Cfr.T10.«s710.8», "c", some 2⟩], quote := "shall notify the Director of the proposal" },
+        { kind := .duty, who := "Manager", what := "direct that access authorization be granted", cond := ["derogatory information favorably resolved"], quote := "shall direct that access authorization be granted" },
+        { kind := .permission, who := "Manager", what := "direct Local Director of Security to obtain additional information", quote := "may also direct the Local Director" },
+        { kind := .duty, who := "Manager", what := "render decision in matter", when := "within 10 calendar days of receipt", amt := "10 calendar days", quote := "shall be rendered by the Manager within" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "review matter and confer with Manager on options", when := "upon receipt of Manager's notification", refs := [⟨UsLaw.Cfr.T10.«s710.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s710.8», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s710.8», "c/3", some 5⟩], quote := "shall review the matter and confer" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "c/1", some 3⟩, rules := [{ kind := .other, who := "Director", what := "confer on institution of administrative review proceedings", refs := [⟨UsLaw.Cfr.T10.«s710.20», "", none⟩, ⟨UsLaw.Cfr.T10.«s710.30», "", none⟩], quote := "institution of administrative review proceedings set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "c/2", some 4⟩, rules := [{ kind := .other, who := "Director", what := "confer on granting of access authorization", quote := "granting of access authorization; or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "c/3", some 5⟩, rules := [{ kind := .other, who := "Director", what := "confer on other actions deemed appropriate", quote := "Other actions as the Director deems" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s710.8», "d", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "act pursuant to an option", exc := ["extension granted by Deputy Director for Security"], when := "within 30 calendar days of receipt", amt := "30 calendar days", refs := [⟨UsLaw.Cfr.T10.«s710.8», "c/1", some 3⟩, ⟨UsLaw.Cfr.T10.«s710.8», "c/2", some 4⟩, ⟨UsLaw.Cfr.T10.«s710.8», "c/3", some 5⟩], quote := "Director shall act pursuant to one" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
 noncomputable def c_s710_9 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s710.9»,
     items := [
@@ -285,9 +302,9 @@ noncomputable def c_s712_19 : Coverage :=
         { kind := .duty, who := "DOE or NNSA counsel", what := "review evaluative report for legal sufficiency", refs := [⟨UsLaw.Cfr.T10.«s712.19», "h", some 19⟩], quote := "must review the evaluative report for" },
         { kind := .duty, who := "Manager", what := "send revocation letter and appended report to individual", when := "upon completion of evaluative report", refs := [⟨UsLaw.Cfr.T10.«s712.19», "h", some 19⟩], quote := "Manager must send a letter by" },
         { kind := .power, who := "Manager", what := "withhold report portions exempt under Privacy Act or FOIA", refs := [⟨UsLaw.Cfr.T10.«s712.19», "h", some 19⟩], quote := "Manager may withhold such a report" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "h/i", some 20⟩, rules := [{ kind := .duty, who := "Manager", what := "reevaluate individual and direct reinstatement or revocation", when := "after specified actions completed", refs := [⟨UsLaw.Cfr.T10.«s712.19», "f/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s712.19», "g/3", some 18⟩], quote := "must be reevaluated after those actions" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "h/i/1", some 21⟩, rules := [{ kind := .power, who := "Manager", what := "direct reinstatement of individual", refs := [⟨UsLaw.Cfr.T10.«s712.19», "h/i", some 20⟩], quote := "Reinstatement of the individual; or" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "h/i/2", some 22⟩, rules := [{ kind := .power, who := "Manager", what := "direct revocation of individual's HRP certification", refs := [⟨UsLaw.Cfr.T10.«s712.19», "h/i", some 20⟩], quote := "Revocation of the individual's HRP" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "i", some 20⟩, rules := [{ kind := .duty, who := "Manager", what := "reevaluate individual and direct reinstatement or revocation", when := "after specified actions completed", refs := [⟨UsLaw.Cfr.T10.«s712.19», "f/2", some 13⟩, ⟨UsLaw.Cfr.T10.«s712.19», "g/3", some 18⟩], quote := "must be reevaluated after those actions" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "i/1", some 21⟩, rules := [{ kind := .power, who := "Manager", what := "direct reinstatement of individual", refs := [⟨UsLaw.Cfr.T10.«s712.19», "i", some 20⟩], quote := "Reinstatement of the individual; or" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s712.19», "i/2", some 22⟩, rules := [{ kind := .power, who := "Manager", what := "direct revocation of individual's HRP certification", refs := [⟨UsLaw.Cfr.T10.«s712.19», "i", some 20⟩], quote := "Revocation of the individual's HRP" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s712_2 : Coverage :=
@@ -809,7 +826,7 @@ noncomputable def c_s719_33 : Coverage :=
 noncomputable def c_s719_34 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s719.34»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s719.34», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "provide written statement with specified details when seeking settlement permission", refs := [⟨UsLaw.Cfr.T10.«s719.34», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s719.34», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s719.34», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s719.34», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s719.34», "e", some 4⟩, ⟨UsLaw.Cfr.T10.«s719.34», "f", some 5⟩, ⟨UsLaw.Cfr.T10.«s719.34», "g", some 6⟩, ⟨UsLaw.Cfr.T10.«s719.34», "h", some 7⟩, ⟨UsLaw.Cfr.T10.«s719.34», "h/i", some 8⟩], quote := "contractor must provide a written statement" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s719.34», "", none⟩, rules := [{ kind := .duty, who := "contractor", what := "provide written statement with specified details when seeking settlement permission", refs := [⟨UsLaw.Cfr.T10.«s719.34», "a", some 0⟩, ⟨UsLaw.Cfr.T10.«s719.34», "b", some 1⟩, ⟨UsLaw.Cfr.T10.«s719.34», "c", some 2⟩, ⟨UsLaw.Cfr.T10.«s719.34», "d", some 3⟩, ⟨UsLaw.Cfr.T10.«s719.34», "e", some 4⟩, ⟨UsLaw.Cfr.T10.«s719.34», "f", some 5⟩, ⟨UsLaw.Cfr.T10.«s719.34», "g", some 6⟩, ⟨UsLaw.Cfr.T10.«s719.34», "h", some 7⟩, ⟨UsLaw.Cfr.T10.«s719.34», "i", some 8⟩], quote := "contractor must provide a written statement" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "c", some 2⟩, rules := [] },
@@ -818,7 +835,7 @@ noncomputable def c_s719_34 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s719.34», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s719.34», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s719.34», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s719_35 : Coverage :=
@@ -1497,16 +1514,10 @@ noncomputable def c_s72_206 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s72.206», "", none⟩, rules := [{ kind := .duty, who := "representative", what := "include statement of basis of authority to act", quote := "shall include in the request or other submission" }] }],
     worded := [none] }
 
-noncomputable def c_s72_210 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s72.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s72.210», "", none⟩, rules := [{ kind := .effect, who := "person authorized under parts 50, 52, or 53", what := "general license issued for spent fuel storage at power reactor", refs := [⟨UsLaw.Cfr.T10.«s72.212», "", none⟩], quote := "general license is hereby issued for the storage" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s710_9, c_s712_1, c_s712_10, c_s712_11, c_s712_12, c_s712_13, c_s712_14, c_s712_15, c_s712_16, c_s712_17, c_s712_18, c_s712_19, c_s712_2, c_s712_20, c_s712_21, c_s712_22, c_s712_23, c_s712_24, c_s712_25, c_s712_3, c_s712_30, c_s712_31, c_s712_32, c_s712_33, c_s712_34, c_s712_35, c_s712_36, c_s712_37, c_s712_38, c_s712_4, c_s715_1, c_s715_2, c_s715_3, c_s719_1, c_s719_10, c_s719_11, c_s719_12, c_s719_13, c_s719_14, c_s719_15, c_s719_16, c_s719_17, c_s719_2, c_s719_20, c_s719_21, c_s719_3, c_s719_30, c_s719_31, c_s719_32, c_s719_33, c_s719_34, c_s719_35, c_s719_4, c_s719_40, c_s719_41, c_s719_42, c_s719_43, c_s719_44, c_s719_45, c_s719_46, c_s719_47, c_s719_5, c_s719_50, c_s719_51, c_s719_52, c_s719_6, c_s719_7, c_s719_8, c_s72_1, c_s72_10, c_s72_100, c_s72_102, c_s72_103, c_s72_104, c_s72_106, c_s72_108, c_s72_11, c_s72_12, c_s72_120, c_s72_122, c_s72_124, c_s72_126, c_s72_128, c_s72_13, c_s72_130, c_s72_140, c_s72_142, c_s72_144, c_s72_146, c_s72_148, c_s72_150, c_s72_152, c_s72_154, c_s72_156, c_s72_158, c_s72_16, c_s72_160, c_s72_162, c_s72_164, c_s72_166, c_s72_168, c_s72_170, c_s72_172, c_s72_174, c_s72_176, c_s72_18, c_s72_180, c_s72_182, c_s72_184, c_s72_186, c_s72_190, c_s72_192, c_s72_194, c_s72_2, c_s72_20, c_s72_200, c_s72_202, c_s72_204, c_s72_206, c_s72_210]
+noncomputable def all : List Coverage := [c_s710_8, c_s710_9, c_s712_1, c_s712_10, c_s712_11, c_s712_12, c_s712_13, c_s712_14, c_s712_15, c_s712_16, c_s712_17, c_s712_18, c_s712_19, c_s712_2, c_s712_20, c_s712_21, c_s712_22, c_s712_23, c_s712_24, c_s712_25, c_s712_3, c_s712_30, c_s712_31, c_s712_32, c_s712_33, c_s712_34, c_s712_35, c_s712_36, c_s712_37, c_s712_38, c_s712_4, c_s715_1, c_s715_2, c_s715_3, c_s719_1, c_s719_10, c_s719_11, c_s719_12, c_s719_13, c_s719_14, c_s719_15, c_s719_16, c_s719_17, c_s719_2, c_s719_20, c_s719_21, c_s719_3, c_s719_30, c_s719_31, c_s719_32, c_s719_33, c_s719_34, c_s719_35, c_s719_4, c_s719_40, c_s719_41, c_s719_42, c_s719_43, c_s719_44, c_s719_45, c_s719_46, c_s719_47, c_s719_5, c_s719_50, c_s719_51, c_s719_52, c_s719_6, c_s719_7, c_s719_8, c_s72_1, c_s72_10, c_s72_100, c_s72_102, c_s72_103, c_s72_104, c_s72_106, c_s72_108, c_s72_11, c_s72_12, c_s72_120, c_s72_122, c_s72_124, c_s72_126, c_s72_128, c_s72_13, c_s72_130, c_s72_140, c_s72_142, c_s72_144, c_s72_146, c_s72_148, c_s72_150, c_s72_152, c_s72_154, c_s72_156, c_s72_158, c_s72_16, c_s72_160, c_s72_162, c_s72_164, c_s72_166, c_s72_168, c_s72_170, c_s72_172, c_s72_174, c_s72_176, c_s72_18, c_s72_180, c_s72_182, c_s72_184, c_s72_186, c_s72_190, c_s72_192, c_s72_194, c_s72_2, c_s72_20, c_s72_200, c_s72_202, c_s72_204, c_s72_206]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s710_9, c_s712_1, c_s712_10, c_s712_11, c_s712_12, c_s712_13, c_s712_14, c_s712_15, c_s712_16, c_s712_17, c_s712_18, c_s712_19, c_s712_2, c_s712_20, c_s712_21, c_s712_22, c_s712_23, c_s712_24, c_s712_25, c_s712_3, c_s712_30, c_s712_31, c_s712_32, c_s712_33, c_s712_34, c_s712_35, c_s712_36].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s710_8, c_s710_9, c_s712_1, c_s712_10, c_s712_11, c_s712_12, c_s712_13, c_s712_14, c_s712_15, c_s712_16, c_s712_17, c_s712_18, c_s712_19, c_s712_2, c_s712_20, c_s712_21, c_s712_22, c_s712_23, c_s712_24, c_s712_25, c_s712_3, c_s712_30, c_s712_31, c_s712_32, c_s712_33, c_s712_34, c_s712_35, c_s712_36].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s712_37, c_s712_38, c_s712_4, c_s715_1, c_s715_2, c_s715_3, c_s719_1, c_s719_10, c_s719_11, c_s719_12, c_s719_13, c_s719_14, c_s719_15, c_s719_16, c_s719_17, c_s719_2, c_s719_20, c_s719_21, c_s719_3, c_s719_30, c_s719_31, c_s719_32, c_s719_33, c_s719_34, c_s719_35, c_s719_4, c_s719_40, c_s719_41, c_s719_42, c_s719_43, c_s719_44, c_s719_45, c_s719_46, c_s719_47, c_s719_5, c_s719_50, c_s719_51, c_s719_52, c_s719_6, c_s719_7, c_s719_8, c_s72_1, c_s72_10, c_s72_100, c_s72_102, c_s72_103, c_s72_104, c_s72_106, c_s72_108, c_s72_11, c_s72_12, c_s72_120, c_s72_122, c_s72_124, c_s72_126, c_s72_128, c_s72_13, c_s72_130, c_s72_140].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s72_142, c_s72_144, c_s72_146, c_s72_148, c_s72_150, c_s72_152, c_s72_154, c_s72_156, c_s72_158, c_s72_16, c_s72_160, c_s72_162, c_s72_164, c_s72_166, c_s72_168, c_s72_170, c_s72_172, c_s72_174, c_s72_176, c_s72_18, c_s72_180, c_s72_182, c_s72_184, c_s72_186, c_s72_190, c_s72_192, c_s72_194, c_s72_2, c_s72_20, c_s72_200, c_s72_202, c_s72_204, c_s72_206, c_s72_210].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s72_142, c_s72_144, c_s72_146, c_s72_148, c_s72_150, c_s72_152, c_s72_154, c_s72_156, c_s72_158, c_s72_16, c_s72_160, c_s72_162, c_s72_164, c_s72_166, c_s72_168, c_s72_170, c_s72_172, c_s72_174, c_s72_176, c_s72_18, c_s72_180, c_s72_182, c_s72_184, c_s72_186, c_s72_190, c_s72_192, c_s72_194, c_s72_2, c_s72_20, c_s72_200, c_s72_202, c_s72_204, c_s72_206].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N16

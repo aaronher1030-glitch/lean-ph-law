@@ -425,7 +425,7 @@ noncomputable def c_s22_1019 : Coverage :=
 noncomputable def c_s22_102_1 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s22.102-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "cooperate with labor requirement enforcement agencies", refs := [⟨UsLaw.Cfr.T48.«s22.102-1», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "h/i", some 8⟩], quote := "Agencies shall cooperate, and encourage contractors" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "cooperate with labor requirement enforcement agencies", refs := [⟨UsLaw.Cfr.T48.«s22.102-1», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s22.102-1», "i", some 8⟩], quote := "Agencies shall cooperate, and encourage contractors" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "c", some 2⟩, rules := [] },
@@ -434,7 +434,7 @@ noncomputable def c_s22_102_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s22.102-1», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s22_102_2 : Coverage :=
@@ -557,7 +557,7 @@ noncomputable def c_s22_103_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s22.103-4», "f", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "submit overtime requests exceeding authorized amount to administering office", when := "during contract performance", refs := [⟨UsLaw.Cfr.T48.«s52.222-2», "", none⟩], quote := "contractor requests for overtime exceeding the" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.103-4», "g", some 9⟩, rules := [{ kind := .duty, who := "agency approving official", what := "deny approval of overtime premiums at Government expense", cond := ["contractor is obligated to meet delivery date"], quote := "Overtime premiums at Government expense should" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.103-4», "h", some 10⟩, rules := [{ kind := .duty, who := "office administering contract and auditor", what := "periodically review overtime use for allowability", when := "overtime is authorized under contract", quote := "office administering the contract and the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s22.103-4», "h/i", some 11⟩, rules := [{ kind := .permission, who := "agency approving official", what := "grant retroactive overtime approval", cond := ["justified by emergency circumstances"], quote := "if justified by emergency circumstances, approvals" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s22.103-4», "i", some 11⟩, rules := [{ kind := .permission, who := "agency approving official", what := "grant retroactive overtime approval", cond := ["justified by emergency circumstances"], quote := "if justified by emergency circumstances, approvals" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s22_103_5 : Coverage :=

@@ -582,7 +582,7 @@ noncomputable def c_s2420_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2420.1», "f", some 5⟩, rules := [{ kind := .power, who := "Federal Labor Relations Authority", what := "resolve consultation rights regarding employment conditions", refs := [⟨UsLaw.Usc.T5.«s7117», "d", some 24⟩], quote := "Resolve issues relating to the granting" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2420.1», "g", some 6⟩, rules := [{ kind := .power, who := "Federal Labor Relations Authority", what := "conduct hearings and resolve unfair labor practice complaints", refs := [⟨UsLaw.Usc.T5.«s7118», "", none⟩], quote := "Conduct hearings and resolve complaints of" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2420.1», "h", some 7⟩, rules := [{ kind := .power, who := "Federal Labor Relations Authority", what := "resolve exceptions to arbitrators' awards", refs := [⟨UsLaw.Usc.T5.«s7122», "", none⟩], quote := "Resolve exceptions to arbitrators' awards" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2420.1», "h/i", some 8⟩, rules := [{ kind := .power, who := "Federal Labor Relations Authority", what := "take other necessary actions to administer chapter 71", quote := "Take such other actions as are" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2420.1», "i", some 8⟩, rules := [{ kind := .power, who := "Federal Labor Relations Authority", what := "take other necessary actions to administer chapter 71", quote := "Take such other actions as are" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2421_1 : Coverage :=

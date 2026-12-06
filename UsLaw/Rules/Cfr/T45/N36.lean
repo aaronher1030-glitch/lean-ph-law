@@ -74,7 +74,7 @@ noncomputable def c_s160_540 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s160.540», "f", some 5⟩, rules := [{ kind := .effect, who := "offers of compromise or settlement", what := "inadmissible under Federal Rule of Evidence 408", refs := [⟨UsLaw.Cfr.T45.«s160.540», "b", some 1⟩], quote := "inadmissible to the extent provided in Rule" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s160.540», "g", some 6⟩, rules := [{ kind := .effect, who := "other crimes, wrongs, or acts", what := "admissible to show motive, intent, knowledge, or scheme", refs := [⟨UsLaw.Cfr.T45.«s160.420», "", none⟩], quote := "Evidence of crimes, wrongs, or acts" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s160.540», "h", some 7⟩, rules := [{ kind := .duty, who := "the ALJ", what := "permit parties to introduce rebuttal witnesses and evidence", quote := "permit the parties to introduce rebuttal witnesses" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s160.540», "h/i", some 8⟩, rules := [{ kind := .duty, who := "the ALJ", what := "keep offered documents and evidence open to examination", exc := ["ordered otherwise for good cause"], quote := "open to examination by both parties, unless" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s160.540», "i", some 8⟩, rules := [{ kind := .duty, who := "the ALJ", what := "keep offered documents and evidence open to examination", exc := ["ordered otherwise for good cause"], quote := "open to examination by both parties, unless" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s160_542 : Coverage :=
@@ -1162,7 +1162,7 @@ noncomputable def c_s1611_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1611.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Extended service", what := "continuous representation involving multiple legal tasks", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1611.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Governmental program for low income individuals or families", what := "government program conditioning benefits on financial need", quote := "Governmental program for low income individuals or" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1611.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Governmental program for persons with disabilities", what := "government program conditioning benefits on disability", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1611.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Income", what := "actual current annual gross cash receipts of household", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1611.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Income", what := "actual current annual gross cash receipts of household", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1611_3 : Coverage :=

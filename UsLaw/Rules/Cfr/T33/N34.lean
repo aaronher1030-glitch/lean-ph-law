@@ -962,7 +962,7 @@ noncomputable def c_s165_1321 : Coverage :=
         { kind := .power, who := "Federal Law Enforcement Officer or Washington Law Enforcement Officer", what := "enforce rules in this section", cond := ["immediate action required", "CG representatives not present in sufficient force"], refs := [⟨UsLaw.Cfr.T33.«s6.04-11», "", none⟩], quote := "may enforce the rules contained in this" },
         { kind := .power, who := "other federal, state, or local agencies", what := "assist Captain of the Port in enforcing this section", refs := [⟨UsLaw.Cfr.T33.«s6.04-11», "", none⟩], quote := "may be assisted by other federal" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s165.1321», "h", some 10⟩, rules := [{ kind := .exemption, who := "public vessels", what := "exempt from requirements in this section", refs := [⟨UsLaw.Cfr.T33.«s165.1321», "b", some 1⟩], quote := "are exempt from the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s165.1321», "h/i", some 11⟩, rules := [{ kind := .power, who := "Captain of the Port Puget Sound", what := "waive any requirements of this section for any vessel", quote := "may waive any of the requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s165.1321», "i", some 11⟩, rules := [{ kind := .power, who := "Captain of the Port Puget Sound", what := "waive any requirements of this section for any vessel", quote := "may waive any of the requirements" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s165_1322 : Coverage :=
@@ -1882,7 +1882,7 @@ noncomputable def c_s165_1708 : Coverage :=
 noncomputable def c_s165_171 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s165.171»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "a", some 0⟩, rules := [{ kind := .effect, who := "fireworks displays and swim events", what := "general regulations in 33 CFR 165.23 and this section apply", refs := [⟨UsLaw.Cfr.T33.«s165.23», "", none⟩, ⟨UsLaw.Cfr.T33.«s165.171», "h/i", some 11⟩], quote := "apply to the fireworks displays and" },
+      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "a", some 0⟩, rules := [{ kind := .effect, who := "fireworks displays and swim events", what := "general regulations in 33 CFR 165.23 and this section apply", refs := [⟨UsLaw.Cfr.T33.«s165.23», "", none⟩, ⟨UsLaw.Cfr.T33.«s165.171», "i", some 11⟩], quote := "apply to the fireworks displays and" },
         { kind := .duty, who := "event sponsors", what := "submit marine event applications in accordance with 33 CFR 100.15", refs := [⟨UsLaw.Cfr.T33.«s100.15», "", none⟩], quote := "required to submit marine event applications" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s165.171», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s165.171», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Designated Representative", what := "Coast Guard Officer designated by COTP Sector Northern New England", quote := "A “Designated Representative” is any" }] },
@@ -1893,9 +1893,9 @@ noncomputable def c_s165_171 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s165.171», "e", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "proceed as directed upon being hailed by Coast Guard or Designated Representative", quote := "operator of the vessel shall proceed" },
         { kind := .penalty, who := "noncompliant vessel operator", what := "expulsion from the area, citation for failure to comply, or both", quote := "may result in expulsion from the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s165.171», "f", some 8⟩, rules := [{ kind := .power, who := "COTP or Designated Representative", what := "delay or terminate any marine event to ensure safety", quote := "may delay or terminate any marine" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "g", some 9⟩, rules := [{ kind := .effect, who := "regulated area for fireworks displays", what := "navigable waters within 200-yard radius of launch platform or site", exc := ["otherwise noted in Table 1 or LNM"], refs := [⟨UsLaw.Cfr.T33.«s165.171», "h/i", some 11⟩], quote := "that area of navigable waters within" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "h", some 10⟩, rules := [{ kind := .duty, who := "vessels not associated with event", what := "maintain separation of at least 200 feet from swim event participants", amt := "200 feet", refs := [⟨UsLaw.Cfr.T33.«s165.171», "h/i", some 11⟩], quote := "shall maintain a separation of at" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "h/i", some 11⟩, rules := [{ kind := .effect, who := "Table 1 events", what := "schedule, type, time, and regulated area coordinates as listed", quote := "specific calendar date upon which the" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "g", some 9⟩, rules := [{ kind := .effect, who := "regulated area for fireworks displays", what := "navigable waters within 200-yard radius of launch platform or site", exc := ["otherwise noted in Table 1 or LNM"], refs := [⟨UsLaw.Cfr.T33.«s165.171», "i", some 11⟩], quote := "that area of navigable waters within" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "h", some 10⟩, rules := [{ kind := .duty, who := "vessels not associated with event", what := "maintain separation of at least 200 feet from swim event participants", amt := "200 feet", refs := [⟨UsLaw.Cfr.T33.«s165.171», "i", some 11⟩], quote := "shall maintain a separation of at" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s165.171», "i", some 11⟩, rules := [{ kind := .effect, who := "Table 1 events", what := "schedule, type, time, and regulated area coordinates as listed", quote := "specific calendar date upon which the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s165_1710 : Coverage :=

@@ -302,7 +302,7 @@ noncomputable def c_s2_37 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s2.37», "f/2/iii", some 12⟩, rules := [{ kind := .effect, who := "noncompliance", what := "excused for court-ordered length", cond := ["court determines exceptional circumstances exist"], refs := [⟨UsLaw.Cfr.T43.«s2.70», "", none⟩], quote := "excused for the length of time" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2.37», "g", some 13⟩, rules := [{ kind := .exemption, who := "requester", what := "fee not charged", cond := ["processing fee is under $50"], exc := ["aggregated to $50 or more"], amt := "< $50", refs := [⟨UsLaw.Cfr.T43.«s2.54», "", none⟩], quote := "you will not be charged unless" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2.37», "h", some 14⟩, rules := [{ kind := .duty, who := "bureau", what := "suspend processing of requests and appeals for nonpayment", cond := ["FOIA fee unpaid within 30 calendar days"], amt := "30 calendar days", quote := "processing of any new or ongoing" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2.37», "h/i", some 15⟩, rules := [{ kind := .permission, who := "requester", what := "seek assistance from FOIA contact or Requester Center", refs := [⟨UsLaw.Cfr.T43.«s2.66», "", none⟩], quote := "seek assistance from the bureau's designated" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2.37», "i", some 15⟩, rules := [{ kind := .permission, who := "requester", what := "seek assistance from FOIA contact or Requester Center", refs := [⟨UsLaw.Cfr.T43.«s2.66», "", none⟩], quote := "seek assistance from the bureau's designated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s2_38 : Coverage :=

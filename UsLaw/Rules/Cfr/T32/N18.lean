@@ -122,7 +122,7 @@ noncomputable def c_s229_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s229.3», "f/3", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s229.3», "g", some 32⟩, rules := [{ kind := .definition, who := "Person", what := "individual, entity, or governmental department or instrumentality", quote := "Person means an individual, corporation, partnership," }] },
       { loc := ⟨UsLaw.Cfr.T32.«s229.3», "h", some 33⟩, rules := [{ kind := .definition, who := "State", what := "any fifty state, DC, Puerto Rico, Guam, or Virgin Islands", quote := "State means any of the fifty states" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s229.3», "h/i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "Act means the Archaeological Resources Protection" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s229.3», "i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "Act means the Archaeological Resources Protection" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s229_4 : Coverage :=

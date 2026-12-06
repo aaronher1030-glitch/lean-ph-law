@@ -822,7 +822,7 @@ noncomputable def c_s81_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s81.20», "g", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify parties if interlocutory review accepted", quote := "Secretary notifies the parties if a" },
         { kind := .power, who := "Secretary", what := "provide reasonable time to submit written argument or record material", quote := "may provide the parties a reasonable" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s81.20», "h", some 22⟩, rules := [{ kind := .effect, who := "request for interlocutory review", what := "deemed denied if Secretary takes no action within 15 days", when := "within 15 days of receipt", amt := "15 days", quote := "deemed to be denied." }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s81.20», "h/i", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "affirm, modify, set aside, or remand ALJ ruling", quote := "Secretary may affirm, modify, set" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s81.20», "i", some 23⟩, rules := [{ kind := .power, who := "Secretary", what := "affirm, modify, set aside, or remand ALJ ruling", quote := "Secretary may affirm, modify, set" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s81_3 : Coverage :=

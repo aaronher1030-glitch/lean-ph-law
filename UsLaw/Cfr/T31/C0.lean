@@ -85,7 +85,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T31.«s801.602», "", none⟩, ⟨UsLaw.Cfr.T31.«s801.602», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T31.«s802.215», "d", some 32⟩, ⟨UsLaw.Cfr.T31.«s802.215», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T31.«s901.3», "b/4/iii", some 25⟩, ⟨UsLaw.Cfr.T31.«s901.3», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T31.«s901.9», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s901.9», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T31.«s1010.100», "n", some 30⟩, ⟨UsLaw.Cfr.T31.«s1010.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T31.«s1010.100», "zz", some 153⟩, ⟨UsLaw.Cfr.T31.«s1010.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T31.«s1010.100», "zz/3", some 156⟩, ⟨UsLaw.Cfr.T31.«s1010.100», "", none⟩⟩,

@@ -2955,7 +2955,7 @@ noncomputable def c_s1_987_1T : Coverage :=
         { kind := .procedure, who := "electing taxpayer", what := "provide title, and name and address of each QBU", refs := [⟨UsLaw.Cfr.T26.«s1.987-8T», "d", some 3⟩], quote := "must be titled “Section 987 Annual" },
         { kind := .effect, who := "paragraphs (g)(2)(i)(B) and (g)(3)(i)(H)", what := "apply to first taxable year beginning on or after 12/07/2016", when := "on or after December 7, 2016", refs := [⟨UsLaw.Cfr.T26.«s1.987-1T», "b", some 1⟩, ⟨UsLaw.Cfr.T26.«s1.987-1T», "g/1/ii", some 8⟩], quote := "apply to the first taxable year beginning" },
         { kind := .effect, who := "specified paragraphs", what := "apply to taxable years beginning one year post-first year post-12/07/2016", exc := ["taxpayer makes election under § 1.987-11(b)"], refs := [⟨UsLaw.Cfr.T26.«s1.987-11», "b", some 1⟩], quote := "apply to taxable years beginning one year" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.987-1T», "h/i", some 10⟩, rules := [{ kind := .effect, who := "§ 1.987-1T", what := "applicability expires on December 6, 2019", when := "December 6, 2019", quote := "applicability of this section expires on December" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.987-1T», "i", some 10⟩, rules := [{ kind := .effect, who := "§ 1.987-1T", what := "applicability expires on December 6, 2019", when := "December 6, 2019", quote := "applicability of this section expires on December" }] }],
     worded := [some 0, some 1, some 7, some 8, some 10] }
 
 noncomputable def c_s1_987_2 : Coverage :=

@@ -147,7 +147,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T15.«s748.15», "f/2", some 40⟩, ⟨UsLaw.Cfr.T15.«s748.15», "e", some 28⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s748.15», "f/2", some 40⟩, ⟨UsLaw.Cfr.T15.«s748.15», "f/1", some 30⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s748.15», "h", some 42⟩, ⟨UsLaw.Cfr.T15.«s740.2», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T15.«s748.15», "h/i", some 43⟩, ⟨UsLaw.Cfr.T15.«s748.15», "f/2", some 40⟩⟩,
+  ⟨⟨UsLaw.Cfr.T15.«s748.15», "i", some 43⟩, ⟨UsLaw.Cfr.T15.«s748.15», "f/2", some 40⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s748.16», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s748.16», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.16», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s748.16», "", none⟩, ⟨UsLaw.Cfr.T15.«s748.16», "d", some 18⟩⟩,

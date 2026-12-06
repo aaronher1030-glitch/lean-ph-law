@@ -737,7 +737,7 @@ noncomputable def c_s4_807 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s4.807», "f", some 5⟩, rules := [{ kind := .power, who := "ALJ", what := "administer oaths and examine witnesses", quote := "Administer oaths, call witnesses on" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.807», "g", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "receive, rule on, exclude, limit evidence", quote := "Receive, rule on, exclude, or" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.807», "h", some 7⟩, rules := [{ kind := .power, who := "ALJ", what := "fix time limits for written submissions", quote := "Fix time limits for submission of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s4.807», "h/i", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "take action authorized by regulations or law", quote := "Take any action authorized by these" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s4.807», "i", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "take action authorized by regulations or law", quote := "Take any action authorized by these" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s4_808 : Coverage :=

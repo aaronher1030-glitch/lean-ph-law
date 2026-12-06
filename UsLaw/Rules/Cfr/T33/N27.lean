@@ -211,7 +211,7 @@ noncomputable def c_s150_435 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s150.435», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer cargo", cond := ["emergency shutdown system should have activated but failed"], scope := "deepwater port", quote := "Whenever the emergency shutdown system should have" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s150.435», "g", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer cargo by lighterage", exc := ["in bunkering operations or authorized by Commander"], scope := "deepwater port", quote := "By lighterage, except in bunkering operations" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s150.435», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer cargo", cond := ["weather fails minimum operating conditions in operations manual"], scope := "deepwater port", quote := "When the weather at the port does" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.435», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer cargo", cond := ["prescribed by deepwater port security plan under heightened security"], scope := "deepwater port", quote := "When prescribed by the deepwater port security" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s150.435», "i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer cargo", cond := ["prescribed by deepwater port security plan under heightened security"], scope := "deepwater port", quote := "When prescribed by the deepwater port security" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s150_440 : Coverage :=

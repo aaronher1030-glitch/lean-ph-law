@@ -1032,7 +1032,7 @@ noncomputable def c_s39_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s39.101», "f/2", some 13⟩, rules := [{ kind := .prohibition, who := "agencies", what := "contract with entity using covered telecommunications equipment", exc := ["exception applies", "waiver is granted"], quote := "agencies are prohibited from entering into" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s39.101», "g", some 14⟩, rules := [{ kind := .other, who := "reader", what := "cross-reference TikTok prohibition in 4.2202", refs := [⟨UsLaw.Cfr.T48.«s4.2202», "", none⟩], quote := "See the prohibition in 4.2202" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s39.101», "h", some 15⟩, rules := [{ kind := .prohibition, who := "executive agencies", what := "procure covered article or source prohibited by FASCSA order", refs := [⟨UsLaw.Cfr.T48.«s4.2303», "", none⟩], quote := "Executive agencies are prohibited from procuring" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s39.101», "h/i", some 16⟩, rules := [{ kind := .duty, who := "executive agencies", what := "comply with unmanned aircraft systems prohibitions", refs := [⟨UsLaw.Cfr.T48.«s40.202», "", none⟩], quote := "Executive agencies must comply with the" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s39.101», "i", some 16⟩, rules := [{ kind := .duty, who := "executive agencies", what := "comply with unmanned aircraft systems prohibitions", refs := [⟨UsLaw.Cfr.T48.«s40.202», "", none⟩], quote := "Executive agencies must comply with the" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s39_102 : Coverage :=

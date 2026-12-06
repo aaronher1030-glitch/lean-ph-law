@@ -1213,7 +1213,7 @@ noncomputable def c_s40_151 : Coverage :=
         { kind := .prohibition, who := "MRO", what := "verify cocaine negative based on coca tea consumption", quote := "You also must not accept such" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s40.151», "g", some 6⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept legitimate medical explanation for PCP, 6-AM, MDMA, or MDA", quote := "You must not accept an assertion" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s40.151», "h", some 7⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept soap, bleach, or glutaraldehyde as physiological explanation", quote := "You must not accept, as a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept creatinine below detection limit as physiological explanation", quote := "You must not accept, as a" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s40.151», "i", some 8⟩, rules := [{ kind := .prohibition, who := "MRO", what := "accept creatinine below detection limit as physiological explanation", quote := "You must not accept, as a" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s40_153 : Coverage :=
@@ -1560,7 +1560,7 @@ noncomputable def c_s40_193 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s40.193», "g", some 29⟩, rules := [{ kind := .duty, who := "referral physician", what := "state determination and reasons of permanent disability in written statement", cond := ["evaluation for pre-employment, return-to-duty, or follow-up"], refs := [⟨UsLaw.Cfr.T49.«s40.193», "f", some 28⟩], quote := "set forth your determination and the reasons" },
         { kind := .duty, who := "MRO", what := "follow section 40.195 requirements", cond := ["referral physician reports serious permanent disability"], refs := [⟨UsLaw.Cfr.T49.«s40.195», "", none⟩], quote := "follow the requirements of § 40.195" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s40.193», "h", some 30⟩, rules := [{ kind := .duty, who := "MRO", what := "seriously consider recommendations and report determination to DER in writing", refs := [⟨UsLaw.Cfr.T49.«s40.193», "d", some 20⟩, ⟨UsLaw.Cfr.T49.«s40.193», "f", some 28⟩], quote := "seriously consider and assess the referral" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.193», "h/i", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "take no further action regarding employee", cond := ["MRO reports test cancelled under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T49.«s40.193», "d/1", some 21⟩], quote := "you take no further action with respect" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s40.193», "i", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "take no further action regarding employee", cond := ["MRO reports test cancelled under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T49.«s40.193», "d/1", some 21⟩], quote := "you take no further action with respect" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s40_195 : Coverage :=
@@ -1857,7 +1857,7 @@ noncomputable def c_s40_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s40.23», "f/5", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "ensure collector conducts collection under direct observation", quote := "ensure that the collector conducts the" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s40.23», "g", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "direct employee to provide another specimen immediately", when := "cancelled test requires negative result", quote := "direct the employee to provide another" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s40.23», "h", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "take additional actions required by DOT agency regulations", quote := "required to take additional actions required" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s40.23», "h/i", some 13⟩, rules := [{ kind := .prohibition, who := "employer", what := "alter test result transmitted by MRO BAT or CTPA", quote := "must not alter a drug or" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s40.23», "i", some 13⟩, rules := [{ kind := .prohibition, who := "employer", what := "alter test result transmitted by MRO BAT or CTPA", quote := "must not alter a drug or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s40_231 : Coverage :=

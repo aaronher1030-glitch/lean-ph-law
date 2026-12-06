@@ -670,7 +670,7 @@ noncomputable def c_s190_233 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s190.233», "g", some 24⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "terminate corrective action order when facility no longer hazardous", quote := "Associate Administrator will terminate a corrective action" },
         { kind := .power, who := "Associate Administrator", what := "issue notice of probable violation under section 190.207", refs := [⟨UsLaw.Cfr.T49.«s190.207», "", none⟩], quote := "notice of probable violation may be issued" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s190.233», "h", some 25⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "request Attorney General to bring enforcement action", when := "after corrective action order becomes effective", refs := [⟨UsLaw.Cfr.T49.«s190.235», "", none⟩], quote := "may request the Attorney General to bring" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s190.233», "h/i", some 26⟩, rules := [{ kind := .power, who := "District Courts of the United States", what := "enforce orders issued under this section", quote := "shall have jurisdiction to enforce orders" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s190.233», "i", some 26⟩, rules := [{ kind := .power, who := "District Courts of the United States", what := "enforce orders issued under this section", quote := "shall have jurisdiction to enforce orders" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s190_235 : Coverage :=

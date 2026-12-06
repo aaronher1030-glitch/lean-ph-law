@@ -36,7 +36,7 @@ noncomputable def c_s157_124 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s157.124», "f/2", some 15⟩, rules := [{ kind := .duty, who := "cargo tank", what := "wash 85 percent or more vertical area directly", amt := "85%", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.124», "g", some 16⟩, rules := [{ kind := .duty, who := "single nozzle COW machine", what := "have external indicator of arc and rotation", cond := ["deck mounted"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.124», "h", some 17⟩, rules := [{ kind := .duty, who := "multi-nozzle COW machine", what := "have external indicator of movement during operations", cond := ["deck mounted"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s157.124», "h/i", some 18⟩, rules := [{ kind := .prohibition, who := "bottom-mounted COW machine without external movement indicator", what := "not be programmable", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s157.124», "i", some 18⟩, rules := [{ kind := .prohibition, who := "bottom-mounted COW machine without external movement indicator", what := "not be programmable", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s157_126 : Coverage :=
@@ -226,7 +226,7 @@ noncomputable def c_s157_12f : Coverage :=
 noncomputable def c_s157_12g : Coverage :=
   { sec := UsLaw.Cfr.T33.«s157.12g»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required monitoring system documentation to Marine Safety Center", refs := [⟨UsLaw.Cfr.T33.«s157.12g», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "h/i", some 8⟩], quote := "Adequate documentation must be prepared well" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required monitoring system documentation to Marine Safety Center", refs := [⟨UsLaw.Cfr.T33.«s157.12g», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s157.12g», "i", some 8⟩], quote := "Adequate documentation must be prepared well" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include pumping and piping diagram identifying operational cargo-tank outlets", quote := "A description of the monitoring system" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit equipment manuals containing major component details", quote := "Equipment manuals, supplied by manufacturers" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit complete monitoring system operations and technical manual", quote := "An operations and technical manual for" }] },
@@ -235,7 +235,7 @@ noncomputable def c_s157_12g : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit technical installation specification complying with manufacturer criteria", refs := [⟨UsLaw.Cfr.T33.«s157.12d», "b/6", some 35⟩], quote := "A technical installation specification defining, among" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "submit copy of certificate of type approval for meter", quote := "A copy of the certificate of" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit technical documentation and vibration report for main components", quote := "Technical documentation relevant to other main" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit recommended test and checkout procedure specific to system", quote := "A recommended test and checkout procedure" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s157.12g», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit recommended test and checkout procedure specific to system", quote := "A recommended test and checkout procedure" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s157_13 : Coverage :=

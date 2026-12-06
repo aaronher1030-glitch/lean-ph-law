@@ -1145,7 +1145,7 @@ noncomputable def c_s870_901 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s870.901», "g", some 6⟩, rules := [{ kind := .prohibition, who := "insured individual", what := "elect Living Benefit after assignment", refs := [⟨UsLaw.Cfr.T5.«s870.901», "g", some 6⟩], quote := "has assigned his/her insurance cannot elect" },
         { kind := .prohibition, who := "assignee", what := "elect Living Benefit on behalf of insured", refs := [⟨UsLaw.Cfr.T5.«s870.901», "g", some 6⟩], quote := "nor can an assignee elect a Living" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s870.901», "h", some 7⟩, rules := [{ kind := .permission, who := "insured individual", what := "assign remainder of insurance after Living Benefit", refs := [⟨UsLaw.Cfr.T5.«s870.901», "h", some 7⟩], quote := "may assign the remainder of his/her" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s870.901», "h/i", some 8⟩, rules := [{ kind := .power, who := "court", what := "direct insured to make irrevocable assignment", refs := [⟨UsLaw.Cfr.T5.«s870.902», "", none⟩, ⟨UsLaw.Cfr.T5.«s870.901», "h/i", some 8⟩], quote := "court order can direct that an insured" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s870.901», "i", some 8⟩, rules := [{ kind := .power, who := "court", what := "direct insured to make irrevocable assignment", refs := [⟨UsLaw.Cfr.T5.«s870.902», "", none⟩, ⟨UsLaw.Cfr.T5.«s870.901», "i", some 8⟩], quote := "court order can direct that an insured" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s870_902 : Coverage :=

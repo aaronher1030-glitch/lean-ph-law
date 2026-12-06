@@ -1266,9 +1266,9 @@ noncomputable def c_s404_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s404.1», "g/3", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s404.1», "g/4", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s404.1», "h", some 13⟩, rules := [{ kind := .definition, who := "Minor child", what := "son, daughter, stepson, or stepdaughter under 18 years", refs := [⟨UsLaw.Cfr.T29.«s404.1», "h", some 13⟩], quote := "Minor child means a son, daughter, stepson" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "h/i", some 14⟩, rules := [{ kind := .definition, who := "Trust in which a labor organization is interested", what := "trust created or managed by labor organization benefiting members", refs := [⟨UsLaw.Cfr.T29.«s404.1», "h/i", some 14⟩, ⟨UsLaw.Cfr.T29.«s404.1», "h/i/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s404.1», "h/i/2", some 16⟩], quote := "Trust in which a labor organization is" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "h/i/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "h/i/2", some 16⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "i", some 14⟩, rules := [{ kind := .definition, who := "Trust in which a labor organization is interested", what := "trust created or managed by labor organization benefiting members", refs := [⟨UsLaw.Cfr.T29.«s404.1», "i", some 14⟩, ⟨UsLaw.Cfr.T29.«s404.1», "i/1", some 15⟩, ⟨UsLaw.Cfr.T29.«s404.1», "i/2", some 16⟩], quote := "Trust in which a labor organization is" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "i/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s404.1», "i/2", some 16⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s404_2 : Coverage :=

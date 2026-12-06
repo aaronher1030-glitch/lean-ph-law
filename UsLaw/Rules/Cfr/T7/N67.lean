@@ -1239,7 +1239,7 @@ noncomputable def c_s400_94 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s400.94», "f", some 5⟩, rules := [{ kind := .duty, who := "appellant", what := "make contacts to arrange mediation in non-certified states | | | |", quote := "appellant is responsible for making all" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s400.94», "g", some 6⟩, rules := [{ kind := .prohibition, who := "appellant", what := "mediate an adverse decision more than once | | | |", quote := "appellant may only mediate an adverse" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s400.94», "h", some 7⟩, rules := [{ kind := .effect, who := "adverse decision", what := "remains in effect and appealable if mediation unresolved | | | |", quote := "adverse decision that was the subject" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s400.94», "h/i", some 8⟩, rules := [{ kind := .effect, who := "modified decision", what := "becomes new adverse decision for appeal to NAD | | | | q: modified decision becomes the new adverse", cond := ["modified as result of mediation"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s400.94», "i", some 8⟩, rules := [{ kind := .effect, who := "modified decision", what := "becomes new adverse decision for appeal to NAD | | | | q: modified decision becomes the new adverse", cond := ["modified as result of mediation"], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s400_95 : Coverage :=

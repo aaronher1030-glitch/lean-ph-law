@@ -44,7 +44,7 @@ noncomputable def c_s143_570 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s143.570», "f", some 7⟩, rules := [{ kind := .prohibition, who := "towing vessel", what := "use hull to carry current as conductor", exc := ["impressed-current cathodic-protection or engine start battery"], quote := "hull may not carry current as" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s143.570», "g", some 8⟩, rules := [{ kind := .prohibition, who := "towing vessel", what := "use cable armor to ground electrical equipment or systems", quote := "Cable armor may not be used" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s143.570», "h", some 9⟩, rules := [{ kind := .duty, who := "receptacle outlet and attachment plug", what := "have grounding pole and grounding conductor in portable cord", cond := ["operating at 100 or more volts"], amt := ">= 100 volts", quote := "have a grounding pole and a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s143.570», "h/i", some 10⟩, rules := [{ kind := .duty, who := "grounded distribution system", what := "use only grounded, three-prong appliances", exc := ["double-insulated or 50 volts or less"], amt := "<= 50 volts", quote := "only grounded, three-prong appliances may be" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s143.570», "i", some 10⟩, rules := [{ kind := .duty, who := "grounded distribution system", what := "use only grounded, three-prong appliances", exc := ["double-insulated or 50 volts or less"], amt := "<= 50 volts", quote := "only grounded, three-prong appliances may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s143_575 : Coverage :=
@@ -1305,7 +1305,7 @@ noncomputable def c_s148_250 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s148.250», "g/1", some 9⟩, rules := [{ kind := .duty, who := "vessel operator", what := "fit unmanned barge with vents for natural ventilation", scope := "unmanned barge", refs := [⟨UsLaw.Cfr.T46.«s148.250», "g", some 8⟩], quote := "The barge must be fitted with" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s148.250», "g/2", some 10⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep cargo hatches closed at all times after loading", scope := "unmanned barge", refs := [⟨UsLaw.Cfr.T46.«s148.250», "g", some 8⟩], quote := "The cargo hatches must be closed" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s148.250», "h", some 11⟩, rules := [{ kind := .duty, who := "vessel operator", what := "adequately protect radar and RDF scanners against dust", quote := "Radar and RDF scanners must be" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s148.250», "h/i", some 12⟩, rules := [{ kind := .permission, who := "cargo handlers", what := "use fine water spray during final discharge for dust", when := "during final discharge only", quote := "During final discharge only, a fine" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s148.250», "i", some 12⟩, rules := [{ kind := .permission, who := "cargo handlers", what := "use fine water spray during final discharge for dust", when := "during final discharge only", quote := "During final discharge only, a fine" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s148_255 : Coverage :=

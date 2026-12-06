@@ -378,7 +378,7 @@ noncomputable def c_s1149_41 : Coverage :=
 noncomputable def c_s1149_42 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s1149.42»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "", none⟩, rules := [{ kind := .power, who := "ALJ", what := "make protective order required by justice", refs := [⟨UsLaw.Cfr.T45.«s1149.42», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "g", some 6⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "h", some 7⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "h/i", some 8⟩], quote := "ALJ may make any order which" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "", none⟩, rules := [{ kind := .power, who := "ALJ", what := "make protective order required by justice", refs := [⟨UsLaw.Cfr.T45.«s1149.42», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "g", some 6⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "h", some 7⟩, ⟨UsLaw.Cfr.T45.«s1149.42», "i", some 8⟩], quote := "ALJ may make any order which" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "c", some 2⟩, rules := [] },
@@ -387,7 +387,7 @@ noncomputable def c_s1149_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1149.42», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1149_43 : Coverage :=

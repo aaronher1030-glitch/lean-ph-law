@@ -14,6 +14,22 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N117
 open UsLaw
 
+noncomputable def c_s61_32 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s61.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "a", some 0⟩, rules := [{ kind := .prohibition, who := "stationary source", what := "emit over 10 grams of beryllium per 24 hours", exc := ["paragraph (b) approval granted"], amt := "10 grams", refs := [⟨UsLaw.Cfr.T40.«s61.32», "b", some 1⟩], quote := "shall not exceed 10 grams" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b", some 1⟩, rules := [{ kind := .permission, who := "owner or operator", what := "request approval to meet 0.01 ug/m3 ambient limit", amt := "0.01 µg/m3", refs := [⟨UsLaw.Cfr.T40.«s61.32», "a", some 0⟩], quote := "may request approval from the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "approve ambient concentration limit request", refs := [⟨UsLaw.Cfr.T40.«s61.32», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s61.32», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii", some 5⟩], quote := "Approval of such requests may be" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/g", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/h", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/i", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify owner or operator of approval decision within 60 days", when := "within 60 days after receiving report", quote := "Within 60 days after receiving such" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 10, some 11, some 12, some 13, some 14] }
+
 noncomputable def c_s61_33 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s61.33»,
     items := [
@@ -1924,19 +1940,11 @@ noncomputable def c_s62_10390 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s62.10390», "", none⟩, rules := [{ kind := .effect, who := "negative declaration", what := "certifies no known existing sewage sludge incineration units", scope := "South Dakota", quote := "certifying that there are no known" }] }],
     worded := [none] }
 
-noncomputable def c_s62_104 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.104», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.104», "a", some 0⟩, rules := [{ kind := .effect, who := "plan", what := "applies to Solid Waste Disposal Authority MWC Huntsville", amt := "> 250 tons per day", quote := "Solid Waste Disposal Authority of the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.104», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s61_33, c_s61_34, c_s61_340, c_s61_341, c_s61_342, c_s61_343, c_s61_344, c_s61_345, c_s61_346, c_s61_347, c_s61_348, c_s61_349, c_s61_350, c_s61_351, c_s61_352, c_s61_353, c_s61_354, c_s61_355, c_s61_356, c_s61_357, c_s61_358, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_60, c_s61_61, c_s61_62, c_s61_63, c_s61_64, c_s61_65, c_s61_66, c_s61_67, c_s61_68, c_s61_69, c_s61_70, c_s61_71, c_s61_90, c_s61_91, c_s61_92, c_s61_93, c_s61_94, c_s61_95, c_s61_96, c_s61_97, c_s610_10, c_s610_11, c_s610_12, c_s610_13, c_s610_14, c_s610_15, c_s610_16, c_s610_17, c_s610_20, c_s610_21, c_s610_22, c_s610_23, c_s610_24, c_s610_25, c_s610_30, c_s610_31, c_s610_32, c_s610_33, c_s610_34, c_s610_35, c_s610_40, c_s610_41, c_s610_42, c_s610_43, c_s610_50, c_s610_51, c_s610_52, c_s610_60, c_s610_61, c_s610_62, c_s610_63, c_s610_64, c_s610_65, c_s62_01, c_s62_02, c_s62_03, c_s62_04, c_s62_05, c_s62_06, c_s62_07, c_s62_08, c_s62_09, c_s62_10, c_s62_100, c_s62_101, c_s62_10100, c_s62_10110, c_s62_10120, c_s62_10130, c_s62_10140, c_s62_10150, c_s62_10160, c_s62_10170, c_s62_10180, c_s62_10190, c_s62_102, c_s62_10200, c_s62_103, c_s62_10350, c_s62_10351, c_s62_10352, c_s62_10353, c_s62_10360, c_s62_10370, c_s62_10380, c_s62_10390, c_s62_104]
+noncomputable def all : List Coverage := [c_s61_32, c_s61_33, c_s61_34, c_s61_340, c_s61_341, c_s61_342, c_s61_343, c_s61_344, c_s61_345, c_s61_346, c_s61_347, c_s61_348, c_s61_349, c_s61_350, c_s61_351, c_s61_352, c_s61_353, c_s61_354, c_s61_355, c_s61_356, c_s61_357, c_s61_358, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_60, c_s61_61, c_s61_62, c_s61_63, c_s61_64, c_s61_65, c_s61_66, c_s61_67, c_s61_68, c_s61_69, c_s61_70, c_s61_71, c_s61_90, c_s61_91, c_s61_92, c_s61_93, c_s61_94, c_s61_95, c_s61_96, c_s61_97, c_s610_10, c_s610_11, c_s610_12, c_s610_13, c_s610_14, c_s610_15, c_s610_16, c_s610_17, c_s610_20, c_s610_21, c_s610_22, c_s610_23, c_s610_24, c_s610_25, c_s610_30, c_s610_31, c_s610_32, c_s610_33, c_s610_34, c_s610_35, c_s610_40, c_s610_41, c_s610_42, c_s610_43, c_s610_50, c_s610_51, c_s610_52, c_s610_60, c_s610_61, c_s610_62, c_s610_63, c_s610_64, c_s610_65, c_s62_01, c_s62_02, c_s62_03, c_s62_04, c_s62_05, c_s62_06, c_s62_07, c_s62_08, c_s62_09, c_s62_10, c_s62_100, c_s62_101, c_s62_10100, c_s62_10110, c_s62_10120, c_s62_10130, c_s62_10140, c_s62_10150, c_s62_10160, c_s62_10170, c_s62_10180, c_s62_10190, c_s62_102, c_s62_10200, c_s62_103, c_s62_10350, c_s62_10351, c_s62_10352, c_s62_10353, c_s62_10360, c_s62_10370, c_s62_10380, c_s62_10390]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s61_33, c_s61_34, c_s61_340, c_s61_341, c_s61_342, c_s61_343, c_s61_344, c_s61_345, c_s61_346, c_s61_347, c_s61_348, c_s61_349, c_s61_350, c_s61_351, c_s61_352, c_s61_353, c_s61_354, c_s61_355].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s61_32, c_s61_33, c_s61_34, c_s61_340, c_s61_341, c_s61_342, c_s61_343, c_s61_344, c_s61_345, c_s61_346, c_s61_347, c_s61_348, c_s61_349, c_s61_350, c_s61_351, c_s61_352, c_s61_353, c_s61_354, c_s61_355].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s61_356, c_s61_357, c_s61_358, c_s61_40, c_s61_41, c_s61_42, c_s61_43, c_s61_44, c_s61_50, c_s61_51, c_s61_52, c_s61_53, c_s61_54, c_s61_55, c_s61_56, c_s61_60, c_s61_61, c_s61_62, c_s61_63, c_s61_64, c_s61_65].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s61_66, c_s61_67, c_s61_68, c_s61_69, c_s61_70, c_s61_71, c_s61_90, c_s61_91, c_s61_92, c_s61_93, c_s61_94, c_s61_95, c_s61_96, c_s61_97, c_s610_10, c_s610_11, c_s610_12, c_s610_13, c_s610_14, c_s610_15, c_s610_16, c_s610_17, c_s610_20, c_s610_21, c_s610_22, c_s610_23, c_s610_24, c_s610_25, c_s610_30, c_s610_31, c_s610_32, c_s610_33, c_s610_34, c_s610_35, c_s610_40, c_s610_41, c_s610_42, c_s610_43, c_s610_50, c_s610_51].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s610_52, c_s610_60, c_s610_61, c_s610_62, c_s610_63, c_s610_64, c_s610_65, c_s62_01, c_s62_02, c_s62_03, c_s62_04, c_s62_05, c_s62_06, c_s62_07, c_s62_08, c_s62_09, c_s62_10, c_s62_100, c_s62_101, c_s62_10100, c_s62_10110, c_s62_10120, c_s62_10130, c_s62_10140, c_s62_10150, c_s62_10160, c_s62_10170, c_s62_10180, c_s62_10190, c_s62_102, c_s62_10200, c_s62_103, c_s62_10350, c_s62_10351, c_s62_10352, c_s62_10353, c_s62_10360, c_s62_10370, c_s62_10380, c_s62_10390, c_s62_104].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s610_52, c_s610_60, c_s610_61, c_s610_62, c_s610_63, c_s610_64, c_s610_65, c_s62_01, c_s62_02, c_s62_03, c_s62_04, c_s62_05, c_s62_06, c_s62_07, c_s62_08, c_s62_09, c_s62_10, c_s62_100, c_s62_101, c_s62_10100, c_s62_10110, c_s62_10120, c_s62_10130, c_s62_10140, c_s62_10150, c_s62_10160, c_s62_10170, c_s62_10180, c_s62_10190, c_s62_102, c_s62_10200, c_s62_103, c_s62_10350, c_s62_10351, c_s62_10352, c_s62_10353, c_s62_10360, c_s62_10370, c_s62_10380, c_s62_10390].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N117

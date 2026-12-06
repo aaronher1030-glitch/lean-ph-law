@@ -296,7 +296,7 @@ noncomputable def c_s3434_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s3434.8», "g", some 9⟩, rules := [{ kind := .procedure, who := "appellant", what := "submit request to Policy and Oversight Division", when := "within 30 days following Appeals Officer's decision", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s3434.8», "h", some 10⟩, rules := [{ kind := .effect, who := "institution", what := "not exhausted administrative remedies", exc := ["Deputy Director has issued final decision"], quote := "" },
         { kind := .effect, who := "decision of NIFA Deputy Director", what := "final administrative decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s3434.8», "h/i", some 11⟩, rules := [{ kind := .duty, who := "NIFA", what := "notify appellant in writing of any appeal decision", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3434.8», "i", some 11⟩, rules := [{ kind := .duty, who := "NIFA", what := "notify appellant in writing of any appeal decision", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s3434_9 : Coverage :=

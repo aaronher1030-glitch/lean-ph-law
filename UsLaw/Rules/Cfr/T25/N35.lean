@@ -1032,7 +1032,7 @@ noncomputable def c_s224_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s224.110», "f", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "include copy of Tribe's written decision responding to claims", quote := "A copy of any written decision the Tribe" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s224.110», "g", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "state Tribe issued no decision within reasonable time", cond := ["Tribe failed to issue timely decision"], quote := "statement that the Tribe has issued no written" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s224.110», "h", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "state and document Tribe failed to respond to records request", cond := ["Tribe failed to respond under § 224.105(a)"], refs := [⟨UsLaw.Cfr.T25.«s224.105», "a", some 0⟩], quote := "statement and supporting documentation that the Tribe did not respond" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s224.110», "h/i", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "include any other information relevant to petition", quote := "Any other information relevant to the petition" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s224.110», "i", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "include any other information relevant to petition", quote := "Any other information relevant to the petition" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s224_111 : Coverage :=

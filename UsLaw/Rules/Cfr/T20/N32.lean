@@ -147,7 +147,7 @@ noncomputable def c_s302_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s302.4», "f", some 5⟩, rules := [{ kind := .effect, who := "self-employment or investment earnings", what := "do not count as compensation", quote := "Earnings from self-employment or investments" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s302.4», "g", some 6⟩, rules := [{ kind := .effect, who := "military service pay", what := "does not count as compensation", quote := "Pay for military service" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s302.4», "h", some 7⟩, rules := [{ kind := .effect, who := "certain nonresident alien service remuneration", what := "does not count as compensation", quote := "Remuneration for service which is performed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s302.4», "h/i", some 8⟩, rules := [{ kind := .effect, who := "payments not subject to RUIA section 8 contributions", what := "do not count as compensation", quote := "Any payment that is not subject" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s302.4», "i", some 8⟩, rules := [{ kind := .effect, who := "payments not subject to RUIA section 8 contributions", what := "do not count as compensation", quote := "Any payment that is not subject" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s302_5 : Coverage :=

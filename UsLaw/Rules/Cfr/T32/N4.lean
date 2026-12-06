@@ -171,7 +171,7 @@ noncomputable def c_s1648_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s1648.5», "g", some 6⟩, rules := [{ kind := .power, who := "board chairman", what := "require advisor to leave hearing room", cond := ["informal administrative nature is unduly disrupted"], quote := "the board chairman may require the" },
         { kind := .duty, who := "board chairman", what := "put statement of reasons in registrant's file", cond := ["advisor required to leave hearing room"], quote := "the board chairman shall put a" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s1648.5», "h", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "make verbatim transcripts or use recording devices", quote := "are prohibited in proceedings before the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s1648.5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "local board", what := "keep proceedings open to the public", cond := ["requested or permitted by the registrant"], quote := "shall be open to the public" },
+      { loc := ⟨UsLaw.Cfr.T32.«s1648.5», "i", some 8⟩, rules := [{ kind := .duty, who := "local board", what := "keep proceedings open to the public", cond := ["requested or permitted by the registrant"], quote := "shall be open to the public" },
         { kind := .power, who := "board chairman", what := "limit number of persons attending hearing", quote := "The board chairman may limit the" },
         { kind := .power, who := "board chairman", what := "close the hearing", cond := ["presence of nonparticipants becomes disruptive"], quote := "the chairman may close the hearing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }

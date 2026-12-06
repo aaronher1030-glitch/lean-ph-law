@@ -346,7 +346,7 @@ noncomputable def c_s82_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s82.5», "f", some 5⟩, rules := [{ kind := .definition, who := "Project", what := "approved research program under application and cooperative agreement", quote := "any program for which an Application" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s82.5», "g", some 6⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of the Interior or delegated representative", quote := "Secretary of the Interior or his" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s82.5», "h", some 7⟩, rules := [{ kind := .definition, who := "State", what := "States, DC, Puerto Rico, Canal Zone, territories", quote := "the several states, the District of" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s82.5», "h/i", some 8⟩, rules := [{ kind := .definition, who := "State agency", what := "State entity empowered to administer marine mammal program", quote := "any department(s), commission(s), or officials(s)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s82.5», "i", some 8⟩, rules := [{ kind := .definition, who := "State agency", what := "State entity empowered to administer marine mammal program", quote := "any department(s), commission(s), or officials(s)" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s82_6 : Coverage :=
@@ -651,11 +651,11 @@ noncomputable def c_s84_46 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s84.46», "f", some 5⟩, rules := [{ kind := .prohibition, who := "coastal State", what := "use matching funds previously used for another Federal grant", quote := "No Federal monies, non-Federal monies, in-kind" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s84.46», "g", some 6⟩, rules := [{ kind := .duty, who := "coastal State", what := "ensure full amount of matching requirement", quote := "coastal State is responsible for ensuring" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "provide total Federal contributions exceeding maximum eligible Federal share", quote := "Total Federal contributions (including all Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h/i", some 8⟩, rules := [{ kind := .effect, who := "NRDA funds managed by non-Federal trustee", what := "considered non-Federal", cond := ["joint recovery under CERCLA or OPA", "non-Federal trustee has joint binding control", "co-trustees agree funds available as match", "monies transferred to non-Federal trustee"], refs := [⟨UsLaw.Cfr.T50.«s84.46», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T50.«s84.46», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T50.«s84.46», "h/i/3", some 11⟩, ⟨UsLaw.Cfr.T50.«s84.46», "h/i/4", some 12⟩], quote := "considered to be non-Federal, even if" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h/i/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "h/i/4", some 12⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "i", some 8⟩, rules := [{ kind := .effect, who := "NRDA funds managed by non-Federal trustee", what := "considered non-Federal", cond := ["joint recovery under CERCLA or OPA", "non-Federal trustee has joint binding control", "co-trustees agree funds available as match", "monies transferred to non-Federal trustee"], refs := [⟨UsLaw.Cfr.T50.«s84.46», "i/1", some 9⟩, ⟨UsLaw.Cfr.T50.«s84.46», "i/2", some 10⟩, ⟨UsLaw.Cfr.T50.«s84.46», "i/3", some 11⟩, ⟨UsLaw.Cfr.T50.«s84.46», "i/4", some 12⟩], quote := "considered to be non-Federal, even if" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "i/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T50.«s84.46», "i/4", some 12⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s84_47 : Coverage :=

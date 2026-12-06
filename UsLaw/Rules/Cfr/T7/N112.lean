@@ -705,7 +705,7 @@ noncomputable def c_s927_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s927.32», "f", some 5⟩, rules := [{ kind := .power, who := "Fresh Pear Committee and Processed Pear Committee", what := "appoint employees, determine compensation, and define duties", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s927.32», "g", some 6⟩, rules := [{ kind := .duty, who := "Fresh Pear Committee and Processed Pear Committee", what := "give Secretary same meeting notice as committee members", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s927.32», "h", some 7⟩, rules := [{ kind := .power, who := "Fresh Pear Committee and Processed Pear Committee", what := "select chairman and other officers and define duties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s927.32», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Fresh Pear Committee and Processed Pear Committee", what := "submit annual budget, explanatory report, and assessment recommendation", when := "as soon as practicable after period starts", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s927.32», "i", some 8⟩, rules := [{ kind := .duty, who := "Fresh Pear Committee and Processed Pear Committee", what := "submit annual budget, explanatory report, and assessment recommendation", when := "as soon as practicable after period starts", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s927_33 : Coverage :=

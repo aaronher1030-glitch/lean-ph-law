@@ -357,9 +357,9 @@ noncomputable def c_s299_325 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s299.325», "f", some 10⟩, rules := [{ kind := .duty, who := "CWR plan", what := "prescribe physical track inspection times and locations", quote := "Procedures which prescribe when and where" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s299.325», "g", some 11⟩, rules := [{ kind := .duty, who := "CWR plan", what := "include scheduling and procedures for crack inspections", quote := "Scheduling and procedures for inspections to" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s299.325», "h", some 12⟩, rules := [{ kind := .duty, who := "railroad", what := "have comprehensive training and periodic retraining program", quote := "railroad shall have in effect a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "h/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "h/i/1", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "retain laying temperature record until temperature adjusted", quote := "Each record shall be retained until" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "h/i/2", some 15⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain nonconforming work record until brought into conformance", quote := "be maintained until the CWR is" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "i/1", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "retain laying temperature record until temperature adjusted", quote := "Each record shall be retained until" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s299.325», "i/2", some 15⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain nonconforming work record until brought into conformance", quote := "be maintained until the CWR is" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s299_327 : Coverage :=

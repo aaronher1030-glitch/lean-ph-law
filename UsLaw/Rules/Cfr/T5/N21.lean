@@ -388,7 +388,7 @@ noncomputable def c_s894_501 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s894.501», "f", some 12⟩, rules := [{ kind := .permission, who := "individual", what := "may enroll", when := "31 days before marriage to 60 days after", quote := "From 31 days before you get" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s894.501», "g", some 13⟩, rules := [{ kind := .permission, who := "individual", what := "may enroll", when := "within 60 days after returning", quote := "Within 60 days after returning to" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s894.501», "h", some 14⟩, rules := [{ kind := .permission, who := "individual", what := "may enroll", when := "within 60 days of annuity restored", quote := "Within 60 days of your annuity" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s894.501», "h/i", some 15⟩, rules := [{ kind := .permission, who := "TEI", what := "may enroll", when := "within 60 days of pay restored", quote := "within 60 days of your uniformed" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s894.501», "i", some 15⟩, rules := [{ kind := .permission, who := "TEI", what := "may enroll", when := "within 60 days of pay restored", quote := "within 60 days of your uniformed" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s894_502 : Coverage :=
@@ -537,7 +537,7 @@ noncomputable def c_s894_601 : Coverage :=
         { kind := .duty, who := "sponsor", what := "notify family members of eligibility and enrollment changes", refs := [⟨UsLaw.Cfr.T5.«s894.815», "", none⟩], quote := "you must notify your family members of" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s894.601», "h", some 7⟩, rules := [{ kind := .effect, who := "vision plan enrollment of TEI family members", what := "terminates at end of pay period last paid", cond := ["active duty discontinues", "becomes retiree"], refs := [⟨UsLaw.Cfr.T5.«s894.815», "", none⟩], quote := "enrollment of your TEI family members terminates" },
         { kind := .duty, who := "sponsor", what := "notify family members of eligibility and enrollment changes", refs := [⟨UsLaw.Cfr.T5.«s894.815», "", none⟩], quote := "you must notify your family members of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s894.601», "h/i", some 8⟩, rules := [{ kind := .effect, who := "cancellation of enrollment", what := "effective at end of pay period submitted", cond := ["cancelled pursuant to § 894.602(c)"], refs := [⟨UsLaw.Cfr.T5.«s894.602», "c", some 2⟩], quote := "cancellation will become effective at the end" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s894.601», "i", some 8⟩, rules := [{ kind := .effect, who := "cancellation of enrollment", what := "effective at end of pay period submitted", cond := ["cancelled pursuant to § 894.602(c)"], refs := [⟨UsLaw.Cfr.T5.«s894.602», "c", some 2⟩], quote := "cancellation will become effective at the end" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s894_602 : Coverage :=

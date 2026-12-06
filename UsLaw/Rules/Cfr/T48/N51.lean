@@ -697,7 +697,7 @@ noncomputable def c_s14_407_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s14.407-3», "g/3/v/G", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s14.407-3», "g/4", some 28⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider bid as submitted and document actions", exc := ["unfair to bidder or other bidders"], quote := "contracting officer shall consider the" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s14.407-3», "h", some 29⟩, rules := [{ kind := .duty, who := "agency", what := "maintain records and include determinations in file", quote := "Each agency shall maintain records" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s14.407-3», "h/i", some 30⟩, rules := [{ kind := .permission, who := "agency", what := "submit doubtful cases to Comptroller General", quote := "Nothing contained in this subsection" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s14.407-3», "i", some 30⟩, rules := [{ kind := .permission, who := "agency", what := "submit doubtful cases to Comptroller General", quote := "Nothing contained in this subsection" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s14_407_4 : Coverage :=
@@ -873,7 +873,7 @@ noncomputable def c_s14_503_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s14.503-1», "f/2", some 25⟩, rules := [{ kind := .duty, who := "contracting officer", what := "fix time for discussions and categorize proposals based on added info", quote := "contracting officer shall fix an appropriate time" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s14.503-1», "g", some 26⟩, rules := [{ kind := .duty, who := "contracting officer", what := "promptly notify offeror of unacceptability and debrief upon written request", refs := [⟨UsLaw.Cfr.T48.«s15.505», "", none⟩, ⟨UsLaw.Cfr.T48.«s15.506», "", none⟩], quote := "contracting officer shall promptly notify the offeror" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s14.503-1», "h", some 27⟩, rules := [{ kind := .other, who := "contracting officer", what := "handle late technical proposals under 15.208(b), (c), and (f)", refs := [⟨UsLaw.Cfr.T48.«s15.208», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s15.208», "c", some 7⟩, ⟨UsLaw.Cfr.T48.«s15.208», "f", some 10⟩], quote := "Late technical proposals are governed by 15.208" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s14.503-1», "h/i", some 28⟩, rules := [{ kind := .duty, who := "contracting officer", what := "record discontinuance of two-step bidding in file and notify offerors", quote := "contracting officer shall include a statement of" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s14.503-1», "i", some 28⟩, rules := [{ kind := .duty, who := "contracting officer", what := "record discontinuance of two-step bidding in file and notify offerors", quote := "contracting officer shall include a statement of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s14_503_2 : Coverage :=

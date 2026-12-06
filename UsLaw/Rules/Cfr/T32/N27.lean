@@ -70,7 +70,7 @@ noncomputable def c_s553_19 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s553.19», "f", some 9⟩, rules := [{ kind := .prohibition, who := "divorced spouse", what := "inter, inurn, or memorialize in Army cemetery", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.19», "g", some 10⟩, rules := [{ kind := .prohibition, who := "derivatively eligible person", what := "inter or inurn if primary not interred", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.19», "h", some 11⟩, rules := [{ kind := .prohibition, who := "active duty service member dying under dishonorable circumstances", what := "inter, inurn, or memorialize in Army cemetery", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s553.19», "h/i", some 12⟩, rules := [{ kind := .prohibition, who := "any person", what := "inter or inurn animal remains", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T32.«s553.19», "i", some 12⟩, rules := [{ kind := .prohibition, who := "any person", what := "inter or inurn animal remains", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" },
         { kind := .permission, who := "cemetery authority", what := "inter commingled animal remains with eligible person", when := "\"unintentionally commingled and cannot be separated\"", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" },
         { kind := .prohibition, who := "cemetery authority", what := "inscribe identity of animal remains on niche marker", refs := [⟨UsLaw.Cfr.T32.«s553.19», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
@@ -418,7 +418,7 @@ noncomputable def c_s553_41 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s553.41», "g/3/ii", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "provide waiver of derivative claims by other family members", when := "interment of permanently dependent child", quote := "waive any derivative claim to be" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.41», "h", some 30⟩, rules := [{ kind := .right, who := "veterans or primary next of kin", what := "obtain copies of military records from NPRC", quote := "may obtain copies of their military" },
         { kind := .permission, who := "person other than veteran or next of kin", what := "request military record using Standard Form 180", quote := "All others may request a record" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s553.41», "h/i", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "bear burden of proving eligibility for burial", quote := "burden of proving eligibility lies with" },
+      { loc := ⟨UsLaw.Cfr.T32.«s553.41», "i", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "bear burden of proving eligibility for burial", quote := "burden of proving eligibility lies with" },
         { kind := .power, who := "Cemetery Commanders or Cemetery Responsible Officials", what := "determine sufficiency of evidence to support eligibility finding", quote := "determine whether the submitted evidence is" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
@@ -611,7 +611,7 @@ noncomputable def c_s553_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s553.9», "f", some 11⟩, rules := [{ kind := .duty, who := "Executive Director", what := "enforce one-gravesite-per-family policy for multiple pre-need reservations", exc := ["waived by Executive Director"], refs := [⟨UsLaw.Usc.T38.«s2410A», "", none⟩], quote := "one-gravesite-per-family policy will be enforced" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.9», "g", some 12⟩, rules := [{ kind := .duty, who := "Executive Director", what := "assign gravesite or niche to derivatively eligible person", cond := ["primary eligible interred in group or memorialized"], scope := "Arlington National Cemetery", quote := "Executive Director will assign a gravesite" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.9», "h", some 13⟩, rules := [{ kind := .prohibition, who := "Executive Director", what := "reserve or assign gravesites or niches prior to need", quote := "shall not be reserved or assigned" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s553.9», "h/i", some 14⟩, rules := [{ kind := .duty, who := "Executive Director", what := "select gravesites and niches", quote := "selection of gravesites and niches is" },
+      { loc := ⟨UsLaw.Cfr.T32.«s553.9», "i", some 14⟩, rules := [{ kind := .duty, who := "Executive Director", what := "select gravesites and niches", quote := "selection of gravesites and niches is" },
         { kind := .prohibition, who := "family or deceased representative", what := "select specific gravesites or niches at any time", quote := "selection of specific gravesites or niches" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
@@ -2625,7 +2625,7 @@ noncomputable def c_s631_16 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s631.16», "h", some 13⟩, rules := [{ kind := .duty, who := "security personnel", what := "enforce only parts and orders for persons under jurisdiction", cond := ["accompanying civilian police"], quote := "do so only to enforce" },
         { kind := .duty, who := "security personnel", what := "remain directly responsible to and under command of Navy superiors", cond := ["accompanying civilian police"], quote := "remain directly responsible to, and" },
         { kind := .permission, who := "security personnel", what := "aid civilian police to prevent felony or police officer injury", quote := "may come to the aid" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s631.16», "h/i", some 14⟩, rules := [{ kind := .power, who := "Navy authorities", what := "establish civilian police and court liaison", cond := ["Naval Criminal Investigative Service concurs"], quote := "may be established with concurrence" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s631.16», "i", some 14⟩, rules := [{ kind := .power, who := "Navy authorities", what := "establish civilian police and court liaison", cond := ["Naval Criminal Investigative Service concurs"], quote := "may be established with concurrence" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s631_17 : Coverage :=

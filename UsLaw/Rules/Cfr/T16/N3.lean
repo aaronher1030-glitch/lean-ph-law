@@ -682,7 +682,7 @@ noncomputable def c_s1031_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1031.5», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s1031.5», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s1031.5», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1031.5», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1031.5», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1031_6 : Coverage :=
@@ -1533,7 +1533,7 @@ noncomputable def c_s1102_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1102.10», "f/9/iv", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s1102.10», "g", some 37⟩, rules := [{ kind := .prohibition, who := "Commission", what := "accept report of harm from minor without consent", exc := ["consent of parent or guardian"], quote := "will not accept any report of" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1102.10», "h", some 38⟩, rules := [{ kind := .prohibition, who := "Commission", what := "publish incomplete reports of harm", quote := "will not be published, but will" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1102.10», "h/i", some 39⟩, rules := [{ kind := .effect, who := "Reports of harm submitted", what := "become official records of Commission", refs := [⟨UsLaw.Cfr.T16.«s1015.1», "", none⟩], quote := "become official records of the Commission" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1102.10», "i", some 39⟩, rules := [{ kind := .effect, who := "Reports of harm submitted", what := "become official records of Commission", refs := [⟨UsLaw.Cfr.T16.«s1015.1», "", none⟩], quote := "become official records of the Commission" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
 noncomputable def all : List Coverage := [c_s1027_1, c_s1027_10, c_s1027_11, c_s1027_12, c_s1027_2, c_s1027_3, c_s1027_4, c_s1027_5, c_s1027_6, c_s1027_7, c_s1027_8, c_s1027_9, c_s1028_101, c_s1028_102, c_s1028_103, c_s1028_104, c_s1028_107, c_s1028_108, c_s1028_109, c_s1028_110, c_s1028_111, c_s1028_112, c_s1028_113, c_s1028_114, c_s1028_115, c_s1028_116, c_s1028_117, c_s1028_118, c_s1028_119, c_s1028_120, c_s1028_122, c_s1028_123, c_s1028_124, c_s1031_1, c_s1031_10, c_s1031_11, c_s1031_12, c_s1031_13, c_s1031_14, c_s1031_15, c_s1031_16, c_s1031_17, c_s1031_18, c_s1031_2, c_s1031_3, c_s1031_4, c_s1031_5, c_s1031_6, c_s1031_7, c_s1031_8, c_s1031_9, c_s1033_1, c_s1033_2, c_s1034_101, c_s1034_102, c_s1034_103, c_s1034_110, c_s1034_111, c_s1034_130, c_s1034_140, c_s1034_149, c_s1034_150, c_s1034_151, c_s1034_160, c_s1034_170, c_s1051_1, c_s1051_10, c_s1051_11, c_s1051_2, c_s1051_3, c_s1051_4, c_s1051_5, c_s1051_6, c_s1051_7, c_s1051_8, c_s1051_9, c_s1052_1, c_s1052_2, c_s1052_3, c_s1052_4, c_s1061_1, c_s1061_10, c_s1061_11, c_s1061_12, c_s1061_2, c_s1061_3, c_s1061_4, c_s1061_5, c_s1061_6, c_s1061_7, c_s1061_8, c_s1061_9, c_s1101_1, c_s1101_11, c_s1101_12, c_s1101_13, c_s1101_2, c_s1101_21, c_s1101_22, c_s1101_23, c_s1101_24, c_s1101_25, c_s1101_26, c_s1101_31, c_s1101_32, c_s1101_33, c_s1101_34, c_s1101_41, c_s1101_42, c_s1101_43, c_s1101_44, c_s1101_45, c_s1101_46, c_s1101_51, c_s1101_52, c_s1101_61, c_s1101_62, c_s1101_63, c_s1101_71, c_s1102_10]

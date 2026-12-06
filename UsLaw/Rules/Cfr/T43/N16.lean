@@ -441,7 +441,7 @@ noncomputable def c_s404_38 : Coverage :=
 noncomputable def c_s404_39 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s404.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "consider specified factors in evaluating construction cost-share capability", refs := [⟨UsLaw.Cfr.T43.«s404.39», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.39», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s404.39», "c", some 5⟩, ⟨UsLaw.Cfr.T43.«s404.39», "d", some 18⟩, ⟨UsLaw.Cfr.T43.«s404.39», "e", some 19⟩, ⟨UsLaw.Cfr.T43.«s404.39», "f", some 20⟩, ⟨UsLaw.Cfr.T43.«s404.39», "g", some 21⟩, ⟨UsLaw.Cfr.T43.«s404.39», "h", some 22⟩, ⟨UsLaw.Cfr.T43.«s404.39», "h/i", some 23⟩], quote := "Reclamation will consider the following factors:" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "", none⟩, rules := [{ kind := .duty, who := "Reclamation", what := "consider specified factors in evaluating construction cost-share capability", refs := [⟨UsLaw.Cfr.T43.«s404.39», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s404.39», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s404.39», "c", some 5⟩, ⟨UsLaw.Cfr.T43.«s404.39», "d", some 18⟩, ⟨UsLaw.Cfr.T43.«s404.39», "e", some 19⟩, ⟨UsLaw.Cfr.T43.«s404.39», "f", some 20⟩, ⟨UsLaw.Cfr.T43.«s404.39», "g", some 21⟩, ⟨UsLaw.Cfr.T43.«s404.39», "h", some 22⟩, ⟨UsLaw.Cfr.T43.«s404.39», "i", some 23⟩], quote := "Reclamation will consider the following factors:" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "a/2", some 2⟩, rules := [] },
@@ -465,7 +465,7 @@ noncomputable def c_s404_39 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "f", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "g", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s404.39», "h", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "h/i", some 23⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s404.39», "i", some 23⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s404_4 : Coverage :=

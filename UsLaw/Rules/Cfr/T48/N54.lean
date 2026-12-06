@@ -76,7 +76,7 @@ noncomputable def c_s570_302 : Coverage :=
 noncomputable def c_s570_303_1 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s570.303-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "document SFO in writing or electronically including minimum required contents", refs := [⟨UsLaw.Cfr.T48.«s570.303-1», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "h/i", some 8⟩], quote := "Document each SFO in writing or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "document SFO in writing or electronically including minimum required contents", refs := [⟨UsLaw.Cfr.T48.«s570.303-1», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s570.303-1», "i", some 8⟩], quote := "Document each SFO in writing or" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "c", some 2⟩, rules := [] },
@@ -85,7 +85,7 @@ noncomputable def c_s570_303_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s570.303-1», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s570_303_2 : Coverage :=

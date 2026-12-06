@@ -727,7 +727,7 @@ noncomputable def c_s552_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s552.31», "f", some 5⟩, rules := [{ kind := .definition, who := "Industrial installation", what := "Army real property designed to produce military equipment or materials", quote := "Any unit of real property" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s552.31», "g", some 6⟩, rules := [{ kind := .definition, who := "Lease", what := "conveyance of real estate interest for term or revocable", quote := "A lease is a conveyance" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s552.31», "h", some 7⟩, rules := [{ kind := .definition, who := "License", what := "bare authority to do acts on land without estate", quote := "A license is a bare authority" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s552.31», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Easement", what := "conveyance of real estate interest for specified grant purposes", quote := "An easement is a conveyance" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s552.31», "i", some 8⟩, rules := [{ kind := .definition, who := "Easement", what := "conveyance of real estate interest for specified grant purposes", quote := "An easement is a conveyance" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s552_32 : Coverage :=
@@ -1479,7 +1479,7 @@ noncomputable def c_s553_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s553.10», "g/3/ii", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "provide waiver statement from family members", refs := [⟨UsLaw.Cfr.T32.«s553.10», "g", some 21⟩, ⟨UsLaw.Cfr.T32.«s553.10», "g/3", some 24⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s553.10», "h", some 27⟩, rules := [{ kind := .permission, who := "veterans or primary next of kin", what := "obtain copies of military records", refs := [⟨UsLaw.Cfr.T32.«s553.10», "", none⟩], quote := "" },
         { kind := .permission, who := "all others", what := "request record submitting Standard Form 180", refs := [⟨UsLaw.Cfr.T32.«s553.10», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s553.10», "h/i", some 28⟩, rules := [{ kind := .duty, who := "party requesting burial", what := "bear burden of proving eligibility", refs := [⟨UsLaw.Cfr.T32.«s553.10», "", none⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T32.«s553.10», "i", some 28⟩, rules := [{ kind := .duty, who := "party requesting burial", what := "bear burden of proving eligibility", refs := [⟨UsLaw.Cfr.T32.«s553.10», "", none⟩], quote := "" },
         { kind := .power, who := "Executive Director", what := "determine sufficiency of submitted evidence", refs := [⟨UsLaw.Cfr.T32.«s553.10», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 

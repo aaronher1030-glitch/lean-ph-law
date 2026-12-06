@@ -212,7 +212,7 @@ noncomputable def c_s382_7 : Coverage :=
         { kind := .prohibition, who := "Payor", what := "not seek to recoup, offset, or credit overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and Verifying Entity agreed otherwise"], quote := "shall not seek by any means" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s382.7», "h", some 7⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "pay cost of audit", exc := ["auditor determines underpayment of 10% or more"], quote := "Verifying Entity must pay the cost" },
         { kind := .duty, who := "Payor", what := "bear reasonable costs of audit", cond := ["auditor determines underpayment of 10% or more"], quote := "Payor must bear the reasonable costs" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "retain audit report for at least three years", when := "from date of issuance", quote := "must retain the report of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s382.7», "i", some 8⟩, rules := [{ kind := .duty, who := "Verifying Entity", what := "retain audit report for at least three years", when := "from date of issuance", quote := "must retain the report of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s383_1 : Coverage :=
@@ -298,7 +298,7 @@ noncomputable def c_s383_5 : Coverage :=
         { kind := .prohibition, who := "Payor", what := "seek recoupment, offset, or credit for overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and verifying entity agreed otherwise"], quote := "shall not seek by any means" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s383.5», "h", some 7⟩, rules := [{ kind := .duty, who := "verifying entity", what := "pay cost of verification procedure", exc := ["net underpayment of 10% or more"], quote := "verifying entity must pay the cost" },
         { kind := .duty, who := "Payor", what := "bear reasonable costs of verification procedure", cond := ["net underpayment of 10% or more"], quote := "Payor must bear the reasonable costs" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least three years", when := "not less than three years from date of issuance", quote := "must retain the report of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s383.5», "i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least three years", when := "not less than three years from date of issuance", quote := "must retain the report of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s383_6 : Coverage :=

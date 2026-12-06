@@ -947,7 +947,7 @@ noncomputable def c_s319_270_1 : Coverage :=
 noncomputable def c_s32_000 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s32.000»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s32.000», "", none⟩, rules := [{ kind := .purpose, who := "Part 32", what := "prescribes contract financing policies and procedures", refs := [⟨UsLaw.Cfr.T48.«s32.000», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s32.000», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s32.000», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s32.000», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s32.000», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s32.000», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s32.000», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s32.000», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s32.000», "h/i", some 8⟩], quote := "prescribes policies and procedures for contract" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s32.000», "", none⟩, rules := [{ kind := .purpose, who := "Part 32", what := "prescribes contract financing policies and procedures", refs := [⟨UsLaw.Cfr.T48.«s32.000», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s32.000», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s32.000», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s32.000», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s32.000», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s32.000», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s32.000», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s32.000», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s32.000», "i", some 8⟩], quote := "prescribes policies and procedures for contract" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "c", some 2⟩, rules := [] },
@@ -956,7 +956,7 @@ noncomputable def c_s32_000 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.000», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s32.000», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s32.000», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s32_001 : Coverage :=
@@ -1410,7 +1410,7 @@ noncomputable def c_s32_1102 : Coverage :=
 noncomputable def c_s32_1103 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s32.1103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "provide all contract payments through EFT", exc := ["exceptions in paragraphs (a) through (i)"], refs := [⟨UsLaw.Cfr.T48.«s32.1103», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "f", some 7⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "g", some 8⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "h", some 9⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "h/i", some 10⟩], quote := "Government shall provide all contract payments" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "", none⟩, rules := [{ kind := .duty, who := "Government", what := "provide all contract payments through EFT", exc := ["exceptions in paragraphs (a) through (i)"], refs := [⟨UsLaw.Cfr.T48.«s32.1103», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "f", some 7⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "g", some 8⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "h", some 9⟩, ⟨UsLaw.Cfr.T48.«s32.1103», "i", some 10⟩], quote := "Government shall provide all contract payments" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "a", some 0⟩, rules := [{ kind := .duty, who := "payment office", what := "make necessary non-EFT payments under clause", cond := ["office loses ability to release EFT"], refs := [⟨UsLaw.Cfr.T48.«s52.232-33», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.232-34», "", none⟩], quote := "payment office shall make necessary payments" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "b", some 1⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["payment received outside US and PR"], refs := [⟨UsLaw.Cfr.T48.«s32.1106», "b", some 1⟩], quote := "received by or on behalf of" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "c", some 2⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["contract paid in other than US currency"], refs := [⟨UsLaw.Cfr.T48.«s32.1106», "b", some 1⟩], quote := "paid in other than United States" }] },
@@ -1421,7 +1421,7 @@ noncomputable def c_s32_1103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "f", some 7⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["agency expects at most one recipient payment"], quote := "agency does not expect to make" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "g", some 8⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["unusual and compelling urgency injures Government"], quote := "unusual and compelling urgency that the" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "h", some 9⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["only one source and injury would occur"], quote := "There is only one source for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "h/i", some 10⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["authorized by Treasury regulations at 31 CFR 208"], quote := "Otherwise authorized by Department of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s32.1103», "i", some 10⟩, rules := [{ kind := .exemption, who := "Government", what := "EFT requirement", cond := ["authorized by Treasury regulations at 31 CFR 208"], quote := "Otherwise authorized by Department of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s32_1104 : Coverage :=

@@ -951,7 +951,7 @@ noncomputable def c_s38_9 : Coverage :=
         { kind := .permission, who := "recipient", what := "convey vital information orally if not translated", quote := "Vital information may be conveyed orally if not" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s38.9», "g/3", some 18⟩, rules := [{ kind := .duty, who := "recipient", what := "include Babel notice in all communications of vital information", quote := "Recipients must include a “Babel notice,” indicating" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s38.9», "h", some 19⟩, rules := [{ kind := .duty, who := "recipient", what := "convey vital information in preferred language once aware of preference", quote := "recipient must convey vital information in that language" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s38.9», "h/i", some 20⟩, rules := [{ kind := .duty, who := "recipient", what := "take reasonable steps to provide language assistance", quote := "Recipients are required to take reasonable steps to" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s38.9», "i", some 20⟩, rules := [{ kind := .duty, who := "recipient", what := "take reasonable steps to provide language assistance", quote := "Recipients are required to take reasonable steps to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s38_90 : Coverage :=
@@ -1002,7 +1002,7 @@ noncomputable def c_s38_93 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s38.93», "f", some 5⟩, rules := [{ kind := .duty, who := "conciliation agreement", what := "state that violations will not recur", quote := "State that the violation(s) will not" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s38.93», "g", some 6⟩, rules := [{ kind := .duty, who := "conciliation agreement", what := "state agreement disclosure by CRC is permitted", quote := "State that nothing in the agreement will" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s38.93», "h", some 7⟩, rules := [{ kind := .duty, who := "conciliation agreement", what := "state CRC may seek enforcement without reproving violations", quote := "State that, in any proceeding involving an" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s38.93», "h/i", some 8⟩, rules := [{ kind := .duty, who := "conciliation agreement", what := "provide for enforcement for breach", quote := "Provide for enforcement for a breach of" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s38.93», "i", some 8⟩, rules := [{ kind := .duty, who := "conciliation agreement", what := "provide for enforcement for breach", quote := "Provide for enforcement for a breach of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s38_94 : Coverage :=

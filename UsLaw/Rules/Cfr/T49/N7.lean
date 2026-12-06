@@ -31,7 +31,7 @@ noncomputable def c_s195_505 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s195.505», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "communicate task changes to individuals", quote := "Communicate changes that affect covered tasks" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s195.505», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "identify covered tasks and evaluation intervals", quote := "Identify those covered tasks and the" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s195.505», "h", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "provide training ensuring safe operation", when := "after December 16, 2004", quote := "provide training, as appropriate, to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s195.505», "h/i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "notify Administrator or state agency of significant modifications", when := "after December 16, 2004", quote := "notify the Administrator or a state" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s195.505», "i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "notify Administrator or state agency of significant modifications", when := "after December 16, 2004", quote := "notify the Administrator or a state" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s195_507 : Coverage :=

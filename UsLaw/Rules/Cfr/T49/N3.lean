@@ -460,7 +460,7 @@ noncomputable def c_s1017_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Hearing official", what := "official responsible for conducting properly requested hearing", quote := "official responsible for conducting a hearing which" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Paying agency", what := "agency that employs debtor and authorizes current pay", quote := "agency that employs the individual who owes" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Administrative offset", what := "withholding monies payable to or held for employee", quote := "withholding of monies payable by the United" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Waiver", what := "cancellation forgiveness or non-recovery of alleged employee debt", quote := "cancellation, forgiveness, or non-recovery of a" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1017.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Waiver", what := "cancellation forgiveness or non-recovery of alleged employee debt", quote := "cancellation, forgiveness, or non-recovery of a" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1017_3 : Coverage :=

@@ -375,7 +375,7 @@ noncomputable def c_s235_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s235.6», "g/1", some 9⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $25,000 or imprisonment up to 5 years", cond := ["embezzled property value is >= $100"], amt := "<= $25000", quote := "fined not more than $25,000 or" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s235.6», "g/2", some 10⟩, rules := [{ kind := .penalty, who := "person", what := "fine up to $1,000 or imprisonment up to 1 year", cond := ["embezzled property value is < $100"], amt := "<= $1000", quote := "fined not more than $1,000 or" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s235.6», "h", some 11⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to penalties under paragraph (g)", refs := [⟨UsLaw.Cfr.T7.«s235.6», "g", some 8⟩], quote := "subject to the same penalties provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s235.6», "h/i", some 12⟩, rules := [{ kind := .duty, who := "States and State agencies", what := "support full use of Federal funds and exclude from restrictions", quote := "States and State agencies must support" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s235.6», "i", some 12⟩, rules := [{ kind := .duty, who := "States and State agencies", what := "support full use of Federal funds and exclude from restrictions", quote := "States and State agencies must support" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s235_7 : Coverage :=

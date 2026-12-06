@@ -1027,7 +1027,7 @@ noncomputable def c_s1306_08 : Coverage :=
         { kind := .duty, who := "transferring or receiving pharmacist", what := "ensure populated information is complete and accurate", quote := "must ensure that the populated information" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1306.08», "g", some 21⟩, rules := [{ kind := .effect, who := "transfer of electronic Schedule II-V prescription", what := "is permissible only if allowable under applicable law", quote := "permissible only if allowable under existing" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1306.08», "h", some 22⟩, rules := [{ kind := .duty, who := "transferring pharmacy and receiving pharmacy", what := "maintain electronic transfer records for two years", when := "two years from date of transfer", quote := "must be maintained for a period" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1306.08», "h/i", some 23⟩, rules := [{ kind := .permission, who := "pharmacy", what := "transfer electronic Schedule III-V prescription for refill dispensing", refs := [⟨UsLaw.Cfr.T21.«s1306.25», "", none⟩], quote := "may transfer electronic prescription information for" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s1306.08», "i", some 23⟩, rules := [{ kind := .permission, who := "pharmacy", what := "transfer electronic Schedule III-V prescription for refill dispensing", refs := [⟨UsLaw.Cfr.T21.«s1306.25», "", none⟩], quote := "may transfer electronic prescription information for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1306_09 : Coverage :=

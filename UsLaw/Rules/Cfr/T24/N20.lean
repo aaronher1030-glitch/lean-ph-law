@@ -509,7 +509,7 @@ noncomputable def c_s990_165 : Coverage :=
         { kind := .right, who := "Moving to Work PHAs", what := "request extensions of or modifications to MTW Agreements", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s990.165», "g", some 20⟩, rules := [{ kind := .right, who := "mixed-finance developments", what := "receive higher of former AEL or new computed PEL", cond := ["closed or filed prior to November 18, 2005"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s990.165», "h", some 21⟩, rules := [{ kind := .power, who := "HUD", what := "calculate PEL using alternative methodology if data inadequate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s990.165», "h/i", some 22⟩, rules := [{ kind := .duty, who := "HUD", what := "convene advisory committee meeting to review PEL methodology", when := "in 2009", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T24.«s990.165», "i", some 22⟩, rules := [{ kind := .duty, who := "HUD", what := "convene advisory committee meeting to review PEL methodology", when := "in 2009", quote := "" },
         { kind := .power, who := "HUD", what := "determine project funding levels effective FY 2011 via rulemaking", when := "effective in FY 2011", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
@@ -834,7 +834,7 @@ noncomputable def c_s990_290 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s990.290», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s990.290», "b/1", some 2⟩, rules := [{ kind := .duty, who := "HUD", what := "procure familiar professional to conduct compliance assessment", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s990.290», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "HUD", what := "forward review to Assistant Secretary for determination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s990.290», "c", some 4⟩, rules := [{ kind := .effect, who := "PHA", what := "funded based on information pursuant to § 990.165(i)", when := "upon determination of successful compliance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s990.290», "c", some 4⟩, rules := [{ kind := .effect, who := "PHA", what := "funded based on information pursuant to § 990.165(i)", when := "upon determination of successful compliance", refs := [⟨UsLaw.Cfr.T24.«s990.165», "i", some 22⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s990.290», "d", some 5⟩, rules := [{ kind := .duty, who := "PHA", what := "comply with project-based accounting and budgeting", when := "by FY 2007", quote := "" },
         { kind := .duty, who := "PHA", what := "comply with remainder of asset management components", when := "by FY 2011", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }

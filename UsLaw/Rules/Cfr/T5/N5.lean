@@ -305,7 +305,7 @@ noncomputable def c_s1631_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s1631.10», "f", some 7⟩, rules := [{ kind := .prohibition, who := "requestor", what := "personal appearance, oral argument, or hearing on appeal", quote := "No personal appearance, oral argument, or" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s1631.10», "g", some 8⟩, rules := [{ kind := .power, who := "Executive Director", what := "reduce previously assessed fees on appeal", quote := "Executive Director may reduce any fees" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s1631.10», "h", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "work with OGIS to resolve disputes if chosen", quote := "Board will work with OGIS to" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s1631.10», "h/i", some 10⟩, rules := [{ kind := .duty, who := "requestor", what := "submit timely administrative appeal before seeking judicial review", quote := "generally must first submit a timely" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s1631.10», "i", some 10⟩, rules := [{ kind := .duty, who := "requestor", what := "submit timely administrative appeal before seeking judicial review", quote := "generally must first submit a timely" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1631_11 : Coverage :=
@@ -1119,7 +1119,7 @@ noncomputable def c_s575_211 : Coverage :=
         { kind := .duty, who := "employee", what := "repay excess payments attributable to uncompleted service", exc := ["waived under h"], refs := [⟨UsLaw.Cfr.T5.«s575.211», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s575.211», "h", some 7⟩], quote := "he or she must repay the excess" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s575.211», "g", some 6⟩, rules := [{ kind := .duty, who := "an agency", what := "recover outstanding reimbursement from employee debt collection", refs := [⟨UsLaw.Cfr.T5.«s575.211», "f", some 5⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩], quote := "amount outstanding must be recovered from the" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s575.211», "h", some 7⟩, rules := [{ kind := .power, who := "authorized agency official", what := "waive excess repayment requirement against equity", refs := [⟨UsLaw.Cfr.T5.«s575.211», "f", some 5⟩], quote := "official may waive the requirement to repay" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.211», "h/i", some 8⟩, rules := [{ kind := .effect, who := "authorized relocation incentive", what := "prorated across service period to determine attributable amounts", quote := "full amount of the authorized relocation incentive" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s575.211», "i", some 8⟩, rules := [{ kind := .effect, who := "authorized relocation incentive", what := "prorated across service period to determine attributable amounts", quote := "full amount of the authorized relocation incentive" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s575_212 : Coverage :=
@@ -1288,7 +1288,7 @@ noncomputable def c_s575_309 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s575.309», "g/1", some 25⟩, rules := [{ kind := .prohibition, who := "agency", what := "commence retention incentive during recruitment/relocation service period", refs := [⟨UsLaw.Cfr.T5.«s575.310», "f", some 5⟩], quote := "agency may not commence a group" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s575.309», "g/2", some 26⟩, rules := [{ kind := .prohibition, who := "agency", what := "commence retention incentive during existing retention period", refs := [⟨UsLaw.Cfr.T5.«s575.310», "f", some 5⟩], quote := "agency may not commence a group" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s575.309», "h", some 27⟩, rules := [{ kind := .effect, who := "retention incentive", what := "excluded from employee rate of basic pay", quote := "retention incentive is not part of" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.309», "h/i", some 28⟩, rules := [{ kind := .duty, who := "agency", what := "subject retention incentive to aggregate pay limit", quote := "Payment of a retention incentive is" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s575.309», "i", some 28⟩, rules := [{ kind := .duty, who := "agency", what := "subject retention incentive to aggregate pay limit", quote := "Payment of a retention incentive is" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s575_310 : Coverage :=
@@ -1396,12 +1396,12 @@ noncomputable def c_s575_314 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s575.314», "g/4", some 43⟩, rules := [{ kind := .right, who := "employee", what := "retain previously paid payments attributable to completed service", cond := ["terminated under (g)(2) not covered by (g)(3)"], refs := [⟨UsLaw.Cfr.T5.«s575.314», "g/2", some 37⟩, ⟨UsLaw.Cfr.T5.«s575.314», "g/3", some 42⟩], quote := "entitled to retain retention incentive payments previously" },
         { kind := .exemption, who := "agency", what := "agency not obligated to pay unreceived completed service amount", cond := ["terminated under (g)(2) not covered by (g)(3)"], exc := ["agreed under terms of service agreement"], refs := [⟨UsLaw.Cfr.T5.«s575.314», "g/2", some 37⟩, ⟨UsLaw.Cfr.T5.«s575.314», "g/3", some 42⟩], quote := "agency is not obligated to pay the employee" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h", some 44⟩, rules := [{ kind := .effect, who := "retention incentive", what := "monitoring requirements in § 575.312 apply", refs := [⟨UsLaw.Cfr.T5.«s575.312», "", none⟩], quote := "monitoring requirements in § 575.312 apply" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i", some 45⟩, rules := [{ kind := .duty, who := "agency", what := "submit written annual report to OPM on retention incentives", when := "by March 31 of each year", refs := [⟨UsLaw.Cfr.T5.«s575.313», "", none⟩, ⟨UsLaw.Cfr.T5.«s575.314», "h/i/1", some 46⟩, ⟨UsLaw.Cfr.T5.«s575.314», "h/i/2", some 47⟩, ⟨UsLaw.Cfr.T5.«s575.314», "h/i/3", some 48⟩, ⟨UsLaw.Cfr.T5.«s575.314», "h/i/4", some 49⟩, ⟨UsLaw.Cfr.T5.«s575.314», "h/i/5", some 50⟩], quote := "each agency must submit a written report" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i/1", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i/2", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i/3", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i/4", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "h/i/5", some 50⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i", some 45⟩, rules := [{ kind := .duty, who := "agency", what := "submit written annual report to OPM on retention incentives", when := "by March 31 of each year", refs := [⟨UsLaw.Cfr.T5.«s575.313», "", none⟩, ⟨UsLaw.Cfr.T5.«s575.314», "i/1", some 46⟩, ⟨UsLaw.Cfr.T5.«s575.314», "i/2", some 47⟩, ⟨UsLaw.Cfr.T5.«s575.314», "i/3", some 48⟩, ⟨UsLaw.Cfr.T5.«s575.314», "i/4", some 49⟩, ⟨UsLaw.Cfr.T5.«s575.314», "i/5", some 50⟩], quote := "each agency must submit a written report" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i/1", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i/3", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i/4", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s575.314», "i/5", some 50⟩, rules := [] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
 
 noncomputable def c_s575_401 : Coverage :=

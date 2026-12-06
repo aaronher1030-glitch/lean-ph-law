@@ -13,6 +13,21 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Cfr.T22.N27
 open UsLaw
 
+noncomputable def c_s63_5 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s63.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "a", some 0⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive authorized accommodations or POV travel reimbursement", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "Accommodations, as authorized, on steamship" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "b", some 1⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive excess baggage deemed necessary by Agency", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "Excess baggage as deemed necessary by" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of State", what := "establish per diem allowance for specified travel", scope := "/us/cfr/t22/p63", quote := "shall be established by the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "d/1", some 4⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive maintenance allowance while present at educational institution", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "maintenance allowance while present and in" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "d/2", some 5⟩, rules := [{ kind := .power, who := "Secretary of State", what := "establish travel allowance in lieu of per diem", scope := "/us/cfr/t22/p63", quote := "travel allowance in lieu of per" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "e", some 6⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive tuition and fees for approved courses", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "Tuition and related fees for approved" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "f", some 7⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive reasonable allowance for books and educational materials", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "reasonable allowance for books and educational" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "g", some 8⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive special tutoring assistance for approved courses", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "Special tutoring assistance in connection with" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s63.5», "h", some 9⟩, rules := [{ kind := .right, who := "foreign participant", what := "receive advance of funds including per diem", cond := ["authorized by Agency"], scope := "/us/cfr/t22/p63", quote := "Advance of funds including per diem" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
+
 noncomputable def c_s63_6 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s63.6»,
     items := [
@@ -448,7 +463,7 @@ noncomputable def c_s67_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s67.4», "g/6", some 63⟩, rules := [{ kind := .duty, who := "grant applicant", what := "submit detailed budget including counterpart support explanation", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s67.4», "g/7", some 64⟩, rules := [{ kind := .duty, who := "grant applicant", what := "submit names and addresses of other funding organizations approached", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s67.4», "h", some 65⟩, rules := [{ kind := .duty, who := "NED", what := "enter into grant agreement consistent with policy, USIA agreement, Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s67.4», "h/i", some 66⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit letters of inquiry and proposals to Director of Program", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s67.4», "i", some 66⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit letters of inquiry and proposals to Director of Program", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
 
 noncomputable def c_s7_1 : Coverage :=
@@ -481,7 +496,7 @@ noncomputable def c_s7_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s7.3», "f", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene Security Review Committee", when := "within 60 days or 120 days", quote := "convenes a Security Review Committee within" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s7.3», "g", some 6⟩, rules := [{ kind := .duty, who := "Security Review Committee", what := "review report and evidence, make written report to Secretary", when := "within 60 or 120 days", quote := "reviews the Report of Investigation and any" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s7.3», "h", some 7⟩, rules := [{ kind := .duty, who := "Bureau of Legislative Affairs", what := "provide designated congressional committees required notifications and report copy", quote := "The Bureau of Legislative Affairs will" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s7.3», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "immediately direct formation of team or committee", quote := "Nothing in 22 CFR part 7" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s7.3», "i", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "immediately direct formation of team or committee", quote := "Nothing in 22 CFR part 7" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s705_101 : Coverage :=
@@ -759,7 +774,7 @@ noncomputable def c_s706_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s706.33», "g/2", some 24⟩, rules := [{ kind := .duty, who := "DFC", what := "include description or copy of information to be disclosed", refs := [⟨UsLaw.Cfr.T22.«s706.33», "g", some 22⟩], quote := "description of the information to be" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s706.33», "g/3", some 25⟩, rules := [{ kind := .duty, who := "DFC", what := "include specified disclosure date reasonably subsequent to notice", refs := [⟨UsLaw.Cfr.T22.«s706.33», "g", some 22⟩], quote := "specified disclosure date, which shall" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s706.33», "h", some 26⟩, rules := [{ kind := .duty, who := "DFC", what := "promptly notify submitter of FOIA lawsuit compelling disclosure", quote := "DFC will promptly notify the submitter." }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s706.33», "h/i", some 27⟩, rules := [{ kind := .duty, who := "DFC", what := "notify requester of submitter notice, disclosure intent, or lawsuit", quote := "DFC will notify a requester whenever" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s706.33», "i", some 27⟩, rules := [{ kind := .duty, who := "DFC", what := "notify requester of submitter notice, disclosure intent, or lawsuit", quote := "DFC will notify a requester whenever" }] }],
     worded := [some 0, some 2, some 3, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s706_34 : Coverage :=
@@ -1055,9 +1070,9 @@ noncomputable def c_s71_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s71.2», "", none⟩, rules := [{ kind := .prohibition, who := "diplomatic representatives and consular officers", what := "not request naval force in foreign port", exc := ["public emergency so necessitates"], quote := "" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_10, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s66_1, c_s66_2, c_s66_3, c_s66_4, c_s66_5, c_s66_6, c_s66_7, c_s66_8, c_s67_1, c_s67_2, c_s67_3, c_s67_4, c_s7_1, c_s7_2, c_s7_3, c_s705_101, c_s706_1, c_s706_10, c_s706_11, c_s706_2, c_s706_20, c_s706_21, c_s706_22, c_s706_23, c_s706_24, c_s706_3, c_s706_30, c_s706_31, c_s706_32, c_s706_33, c_s706_34, c_s706_4, c_s706_5, c_s707_11, c_s707_12, c_s707_13, c_s707_21, c_s707_22, c_s707_23, c_s707_24, c_s707_25, c_s707_26, c_s707_27, c_s707_31, c_s707_32, c_s707_33, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_2]
+noncomputable def all : List Coverage := [c_s63_5, c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_10, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s66_1, c_s66_2, c_s66_3, c_s66_4, c_s66_5, c_s66_6, c_s66_7, c_s66_8, c_s67_1, c_s67_2, c_s67_3, c_s67_4, c_s7_1, c_s7_2, c_s7_3, c_s705_101, c_s706_1, c_s706_10, c_s706_11, c_s706_2, c_s706_20, c_s706_21, c_s706_22, c_s706_23, c_s706_24, c_s706_3, c_s706_30, c_s706_31, c_s706_32, c_s706_33, c_s706_34, c_s706_4, c_s706_5, c_s707_11, c_s707_12, c_s707_13, c_s707_21, c_s707_22, c_s707_23, c_s707_24, c_s707_25, c_s707_26, c_s707_27, c_s707_31, c_s707_32, c_s707_33, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_2]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_10, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s66_1, c_s66_2, c_s66_3, c_s66_4, c_s66_5, c_s66_6, c_s66_7, c_s66_8, c_s67_1, c_s67_2, c_s67_3, c_s67_4, c_s7_1, c_s7_2, c_s7_3, c_s705_101, c_s706_1, c_s706_10, c_s706_11, c_s706_2, c_s706_20, c_s706_21, c_s706_22, c_s706_23, c_s706_24].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s706_3, c_s706_30, c_s706_31, c_s706_32, c_s706_33, c_s706_34, c_s706_4, c_s706_5, c_s707_11, c_s707_12, c_s707_13, c_s707_21, c_s707_22, c_s707_23, c_s707_24, c_s707_25, c_s707_26, c_s707_27, c_s707_31, c_s707_32, c_s707_33, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s63_5, c_s63_6, c_s63_7, c_s63_8, c_s63_9, c_s64_1, c_s64_10, c_s64_2, c_s64_3, c_s64_4, c_s64_5, c_s64_6, c_s64_7, c_s64_8, c_s64_9, c_s65_1, c_s65_2, c_s65_3, c_s65_4, c_s65_5, c_s66_1, c_s66_2, c_s66_3, c_s66_4, c_s66_5, c_s66_6, c_s66_7, c_s66_8, c_s67_1, c_s67_2, c_s67_3, c_s67_4, c_s7_1, c_s7_2, c_s7_3, c_s705_101, c_s706_1, c_s706_10, c_s706_11, c_s706_2, c_s706_20, c_s706_21, c_s706_22, c_s706_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s706_24, c_s706_3, c_s706_30, c_s706_31, c_s706_32, c_s706_33, c_s706_34, c_s706_4, c_s706_5, c_s707_11, c_s707_12, c_s707_13, c_s707_21, c_s707_22, c_s707_23, c_s707_24, c_s707_25, c_s707_26, c_s707_27, c_s707_31, c_s707_32, c_s707_33, c_s71_1, c_s71_10, c_s71_11, c_s71_12, c_s71_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N27

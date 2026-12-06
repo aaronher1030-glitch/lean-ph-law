@@ -143,8 +143,8 @@ noncomputable def c_s1128_425 : Coverage :=
 noncomputable def c_s1128_430 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s1128.430»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "contains guidance on recipient prior approval request procedures", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩], quote := "Guidance on procedures related to recipient" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "b", some 1⟩, rules := [{ kind := .effect, who := "DoD", what := "implements prior approval request guidance through award terms", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩], quote := "DoD implements the guidance in 2" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "a", some 0⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "contains guidance on recipient prior approval request procedures", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩, ⟨UsLaw.Cfr.T2.«s200.308», "i", some 24⟩], quote := "Guidance on procedures related to recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "b", some 1⟩, rules := [{ kind := .effect, who := "DoD", what := "implements prior approval request guidance through award terms", refs := [⟨UsLaw.Cfr.T2.«s200.308», "h", some 23⟩, ⟨UsLaw.Cfr.T2.«s200.308», "i", some 24⟩], quote := "DoD implements the guidance in 2" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/1", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "include appendix D wording for paragraph D.1", quote := "Include the wording appendix D to" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1128.430», "c/2", some 4⟩, rules := [] },

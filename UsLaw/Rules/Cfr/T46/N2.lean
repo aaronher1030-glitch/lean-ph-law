@@ -117,7 +117,7 @@ noncomputable def c_s108_447 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s108.447», "f", some 5⟩, rules := [{ kind := .duty, who := "unit owner", what := "securely support and protect CO2 piping, valves, and fittings", quote := "must be securely supported and protected" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s108.447», "g", some 6⟩, rules := [{ kind := .duty, who := "unit owner", what := "provide drains and dirt traps in CO2 system", quote := "must have drains and dirt traps" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s108.447», "h", some 7⟩, rules := [{ kind := .prohibition, who := "unit owner", what := "use CO2 discharge piping for non-fire-detection purpose", exc := ["used as part of fire detection system"], quote := "may not be used for any" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s108.447», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "unit owner", what := "install drains or openings in CO2 pipes through accommodations", scope := "accommodation spaces", quote := "must not have drains or other" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s108.447», "i", some 8⟩, rules := [{ kind := .prohibition, who := "unit owner", what := "install drains or openings in CO2 pipes through accommodations", scope := "accommodation spaces", quote := "must not have drains or other" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s108_449 : Coverage :=

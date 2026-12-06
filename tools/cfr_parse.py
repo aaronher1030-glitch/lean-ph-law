@@ -9,7 +9,8 @@ containers /us/cfr/t<N>/<kind><num>. Nothing here judges a reference; the checke
 
 Paragraphs are placed by their designations on a stack of levels, (a) (1) (i) (A) (<I>1</I>) (<I>i</I>) (<I>a</I>);
 where a designation fits more than one level ('(i)' after '(h)'), the reading under which more of the designations that
-follow fall into place wins. A designation printed twice in a row is placed twice (the checker reports it); a reserved
+follow fall into place wins; when nothing that follows decides, an '(i)' directly after '(h)' is the next letter, not a
+roman level of one item opened directly below the letters. A designation printed twice in a row is placed twice (the checker reports it); a reserved
 range ('(f)-(g) [Reserved]', '§§ 1777.16 through 1777.29 [Reserved]') stands for each designation or section in it.
 48 CFR and 41 CFR cite their own sections by bare number ('see 15.201'); those are read as references too.
 """
@@ -227,6 +228,10 @@ class Stack:
                 choice = ("cont", conts[0])
             elif first is not None:
                 choice = ("open", o_typ) if first[0] == succ(o_typ, tok) and o_typ in cands(*first) else ("cont", conts[0])
+            elif c_typ in ("L", "IL") and conts[0] == len(self.st) - 1:
+                # nothing that follows decides, and the letter is the deepest level open: '(i)' after '(h)' is the next
+                # letter (7 CFR 989.110 (a) to (i)), not a roman list of one item opened directly below the letters
+                choice = ("cont", conts[0])
             else:
                 choice = ("cont", conts[0]) if c_typ == "L" and tok != "i" else ("open", o_typ)
         elif conts:

@@ -1026,7 +1026,7 @@ noncomputable def c_s102_1 : Coverage :=
         { kind := .definition, who := "Hearing Officer", what := "agent conducting Section 9 or 10(k) hearing", quote := "Hearing Officer means the agent of" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.1», "g", some 6⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia, States, territories, and possessions", quote := "State includes the District of Columbia" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.1», "h", some 7⟩, rules := [{ kind := .definition, who := "party", what := "Regional Director and named or admitted persons", quote := "party means the Regional Director in" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "business day", what := "weekdays Agency offices open excluding Federal holidays", quote := "business day means days that Agency" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s102.1», "i", some 8⟩, rules := [{ kind := .definition, who := "business day", what := "weekdays Agency offices open excluding Federal holidays", quote := "business day means days that Agency" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s102_10 : Coverage :=

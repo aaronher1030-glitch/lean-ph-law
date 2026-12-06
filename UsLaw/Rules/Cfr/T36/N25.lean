@@ -243,7 +243,7 @@ noncomputable def c_s903_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s903.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "grouping of information about an individual maintained by agency", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s903.2», "g", some 6⟩, rules := [{ kind := .definition, who := "system of records", what := "records under agency control retrieved by individual identifier", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s903.2», "h", some 7⟩, rules := [{ kind := .definition, who := "statistical record", what := "record maintained for statistical research or reporting purposes only", exc := ["permitted by 13 U.S.C. 8"], refs := [⟨UsLaw.Usc.T13.«s8», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "routine use", what := "record disclosure compatible with purpose of collection", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s903.2», "i", some 8⟩, rules := [{ kind := .definition, who := "routine use", what := "record disclosure compatible with purpose of collection", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s903_3 : Coverage :=

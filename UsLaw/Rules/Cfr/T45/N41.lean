@@ -1243,7 +1243,7 @@ noncomputable def c_s2102_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2102.14», "g", some 6⟩, rules := [{ kind := .power, who := "Chairperson", what := "remove case from Consent Calendar to Meeting Agenda", cond := ["requested by any Commission member"], quote := "" },
         { kind := .procedure, who := "requesting person", what := "submit request to staff in advance of meeting", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2102.14», "h", some 7⟩, rules := [{ kind := .power, who := "Chairperson", what := "move case from Meeting Agenda to Consent Calendar", exc := ["applicant, member, or affected person objects"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2102.14», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Commission", what := "approve Consent Calendar and Appendices on voice vote", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2102.14», "i", some 8⟩, rules := [{ kind := .permission, who := "Commission", what := "approve Consent Calendar and Appendices on voice vote", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2102_2 : Coverage :=

@@ -1320,7 +1320,7 @@ noncomputable def c_s393_83 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s393.83», "g", some 8⟩, rules := [{ kind := .prohibition, who := "exhaust system", what := "not leak or discharge forward of or directly below driver/sleeper", quote := "No part of the exhaust system shall" },
         { kind := .permission, who := "exhaust outlet", what := "may discharge above cab or sleeper roofline", quote := "exhaust outlet may discharge above the cab/sleeper" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s393.83», "h", some 9⟩, rules := [{ kind := .duty, who := "exhaust system", what := "be securely fastened to vehicle", quote := "exhaust system must be securely fastened to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s393.83», "h/i", some 10⟩, rules := [{ kind := .permission, who := "exhaust system", what := "may use hangers permitting expansion, contraction, and chassis motion", quote := "Exhaust systems may use hangers which permit" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s393.83», "i", some 10⟩, rules := [{ kind := .permission, who := "exhaust system", what := "may use hangers permitting expansion, contraction, and chassis motion", quote := "Exhaust systems may use hangers which permit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s393_84 : Coverage :=

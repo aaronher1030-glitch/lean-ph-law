@@ -239,7 +239,7 @@ noncomputable def c_s498_209 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s498.209», "f", some 8⟩, rules := [{ kind := .duty, who := "subpoena", what := "specify time, place, and evidence to produce", quote := "The subpoena will specify the time" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s498.209», "g", some 9⟩, rules := [{ kind := .right, who := "subpoenaed individual", what := "file motion to quash within 10 days", when := "within 10 days after service", quote := "may file with the ALJ a" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s498.209», "h", some 10⟩, rules := [{ kind := .permission, who := "Office of the Inspector General", what := "designate any representative to appear and testify", cond := ["subpoena served on OIG individual or office"], quote := "the OIG may comply by designating" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s498.209», "h/i", some 11⟩, rules := [{ kind := .effect, who := "subpoena contumacy or refusal to obey", what := "remedies restricted exclusively to SSA section 205(e)", quote := "the exclusive remedy is specified in" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s498.209», "i", some 11⟩, rules := [{ kind := .effect, who := "subpoena contumacy or refusal to obey", what := "remedies restricted exclusively to SSA section 205(e)", quote := "the exclusive remedy is specified in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s498_210 : Coverage :=

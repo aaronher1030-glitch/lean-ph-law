@@ -71,7 +71,7 @@ noncomputable def c_s865_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s865.110», "f", some 7⟩, rules := [{ kind := .procedure, who := "DRB", what := "vote in closed session with majority of five members deciding", quote := "Voting shall be conducted in closed" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s865.110», "g", some 8⟩, rules := [{ kind := .prohibition, who := "DRB", what := "divulge details of closed session deliberations", quote := "privileged information and shall not be" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s865.110», "h", some 9⟩, rules := [{ kind := .permission, who := "board members", what := "submit formal minority opinion citing findings, conclusions, reasons", quote := "formal minority opinion may be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s865.110», "h/i", some 10⟩, rules := [{ kind := .permission, who := "DRB", what := "request advisory nonbinding opinions from Air Force staff offices", quote := "DRB may request advisory opinions from" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s865.110», "i", some 10⟩, rules := [{ kind := .permission, who := "DRB", what := "request advisory nonbinding opinions from Air Force staff offices", quote := "DRB may request advisory opinions from" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s865_111 : Coverage :=

@@ -289,7 +289,7 @@ noncomputable def c_s229_23 : Coverage :=
         { kind := .duty, who := "railroad mechanical officer", what := "retain secondary record until next year filed if removed illegible", quote := "secondary record shall be retained until" },
         { kind := .duty, who := "railroad", what := "retain removed Form FRA F 6180-49A until succeeding year filed", quote := "removed from a locomotive shall be" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.23», "h", some 9⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain and provide defect and repair list to inspecting employees", quote := "list of the defects and repairs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s229.23», "h/i", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "provide inspecting employees test document and inspection procedures", quote := "provide employees performing inspections under this" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s229.23», "i", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "provide inspecting employees test document and inspection procedures", quote := "provide employees performing inspections under this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s229_25 : Coverage :=
@@ -336,7 +336,7 @@ noncomputable def c_s229_27 : Coverage :=
 noncomputable def c_s229_29 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s229.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "calibrate, maintain, and test locomotive air brake system", refs := [⟨UsLaw.Cfr.T49.«s229.29», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s229.29», "d", some 6⟩, ⟨UsLaw.Cfr.T49.«s229.29», "e", some 7⟩, ⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "shall receive the calibration, maintenance, and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "calibrate, maintain, and test locomotive air brake system", refs := [⟨UsLaw.Cfr.T49.«s229.29», "c", some 5⟩, ⟨UsLaw.Cfr.T49.«s229.29», "d", some 6⟩, ⟨UsLaw.Cfr.T49.«s229.29», "e", some 7⟩, ⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "shall receive the calibration, maintenance, and" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.29», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.29», "b/1", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "clean, repair, or replace air brake filtering devices", exc := ["DMU or MU covered under § 238.309"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s238.309», "", none⟩], quote := "filtering devices or dirt collectors located" },
         { kind := .duty, who := "locomotive equipped with EAB control valves", what := "execute and pass brake system operational health self-test", exc := ["DMU or MU covered under § 238.309"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s238.309», "", none⟩], quote := "must execute and pass a self-test" }] },
@@ -356,12 +356,12 @@ noncomputable def c_s229_29 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s229.29», "f", some 14⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain moisture discharge or removal systems to function properly", quote := "maintained to function as intended" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.29», "g", some 15⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain air compressor to function as intended", cond := ["equipped"], quote := "maintained to function as intended with emphasis" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.29», "h", some 16⟩, rules := [{ kind := .duty, who := "carrier", what := "pass EAB operational health self-test during periodic mechanical inspection", cond := ["locomotive equipped with EAB system"], quote := "must be performed and successfully passed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "h/i/1", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "record date, place, and certify air brake work on Form", refs := [⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "recorded on Form FRA F 6180-49A" },
-        { kind := .duty, who := "carrier", what := "keep record of cleaned, repaired, tested parts in files/cab", refs := [⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "record of the parts of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "h/i/2", some 19⟩, rules := [{ kind := .permission, who := "railroad", what := "fragment air brake work required by section", refs := [⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "railroad may fragment the work required" },
-        { kind := .duty, who := "railroad", what := "maintain separate air record under transparent cover in cab", cond := ["railroad fragments the work"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "separate record shall be maintained under" },
-        { kind := .duty, who := "railroad", what := "maintain duplicate air record in railroad files", cond := ["railroad fragments the work"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "h/i", some 17⟩], quote := "duplicate record shall be maintained in" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "i/1", some 18⟩, rules := [{ kind := .duty, who := "carrier", what := "record date, place, and certify air brake work on Form", refs := [⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "recorded on Form FRA F 6180-49A" },
+        { kind := .duty, who := "carrier", what := "keep record of cleaned, repaired, tested parts in files/cab", refs := [⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "record of the parts of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s229.29», "i/2", some 19⟩, rules := [{ kind := .permission, who := "railroad", what := "fragment air brake work required by section", refs := [⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "railroad may fragment the work required" },
+        { kind := .duty, who := "railroad", what := "maintain separate air record under transparent cover in cab", cond := ["railroad fragments the work"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "separate record shall be maintained under" },
+        { kind := .duty, who := "railroad", what := "maintain duplicate air record in railroad files", cond := ["railroad fragments the work"], refs := [⟨UsLaw.Cfr.T49.«s229.29», "i", some 17⟩], quote := "duplicate record shall be maintained in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s229_3 : Coverage :=
@@ -1271,7 +1271,7 @@ noncomputable def c_s23_45 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s23.45», "f", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "include projection of ACDBE-neutral and conscious portions and basis", refs := [⟨UsLaw.Cfr.T49.«s23.51», "d/5", some 25⟩], quote := "Your submission must include your projection" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s23.45», "g", some 6⟩, rules := [{ kind := .power, who := "FAA", what := "approve or disapprove goal calculation method and split", exc := ["provided in paragraph (h)"], refs := [⟨UsLaw.Cfr.T49.«s23.45», "h", some 7⟩], quote := "FAA may approve or disapprove the" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s23.45», "h", some 7⟩, rules := [{ kind := .power, who := "FAA", what := "adjust recipient overall goal or split after consultation", cond := ["goals incorrectly calculated or justification inadequate"], quote := "the FAA may, after consulting with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s23.45», "h/i", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "submit appropriate overall goal adjustment to FAA for approval", cond := ["new concession gross revenues $200,000 or greater"], when := "no later than 90 days before solicitation", amt := "$200,000", quote := "you must submit an appropriate adjustment" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s23.45», "i", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "submit appropriate overall goal adjustment to FAA for approval", cond := ["new concession gross revenues $200,000 or greater"], when := "no later than 90 days before solicitation", amt := "$200,000", quote := "you must submit an appropriate adjustment" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s23_47 : Coverage :=

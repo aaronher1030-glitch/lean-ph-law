@@ -717,7 +717,7 @@ noncomputable def c_s204_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s204.42», "g", some 26⟩, rules := [{ kind := .duty, who := "entity", what := "complete temporary repair work within thirty days of incident period", when := "within thirty days of close", quote := "temporary repair work must be completed" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s204.42», "h", some 27⟩, rules := [{ kind := .effect, who := "mobilization and demobilization costs", what := "eligible for reimbursement", quote := "Costs for mobilization to, and demobilization" },
         { kind := .duty, who := "applicant", what := "claim mobilization and demobilization against first declared fire", cond := ["resources used on multiple declared fires"], quote := "mobilization and demobilization costs must be" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s204.42», "h/i", some 28⟩, rules := [{ kind := .effect, who := "co-mingled Federal and State land fire costs", what := "eligible where State has suppression responsibility on non-reimbursable basis", quote := "Reasonable costs for the mitigation, management," }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s204.42», "i", some 28⟩, rules := [{ kind := .effect, who := "co-mingled Federal and State land fire costs", what := "eligible where State has suppression responsibility on non-reimbursable basis", quote := "Reasonable costs for the mitigation, management," }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s204_43 : Coverage :=
@@ -728,7 +728,7 @@ noncomputable def c_s204_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s204.43», "b", some 1⟩, rules := [{ kind := .effect, who := "planning, pre-suppression, and recovery costs", what := "ineligible costs", scope := "/us/cfr/t44/s204.43", quote := "Costs related to planning, pre-suppression" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s204.43», "c", some 2⟩, rules := [{ kind := .effect, who := "regular time salaries and benefits of permanent personnel", what := "ineligible costs", scope := "/us/cfr/t44/s204.43", quote := "Costs for the straight or regular" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s204.43», "d", some 3⟩, rules := [{ kind := .effect, who := "co-mingled Federal land costs reimbursable under another statute", what := "ineligible costs", scope := "/us/cfr/t44/s204.43", quote := "Costs for mitigation, management, and control" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s204.43», "e", some 4⟩, rules := [{ kind := .effect, who := "costs incurred fighting fires on federally owned land", what := "ineligible except as noted in section 204.42(i)", refs := [⟨UsLaw.Cfr.T44.«s204.42», "h/i", some 28⟩], quote := "Costs incurred while fighting fires on" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s204.43», "e", some 4⟩, rules := [{ kind := .effect, who := "costs incurred fighting fires on federally owned land", what := "ineligible except as noted in section 204.42(i)", refs := [⟨UsLaw.Cfr.T44.«s204.42», "i", some 28⟩], quote := "Costs incurred while fighting fires on" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s204_51 : Coverage :=
@@ -1882,7 +1882,7 @@ noncomputable def c_s206_221 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s206.221», "f/2", some 17⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "nonrevenue producing entity organized or doing business under State nonprofit law", quote := "Satisfactory evidence from the State" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s206.221», "g", some 18⟩, rules := [{ kind := .definition, who := "public entity", what := "organization formed for public purpose directed and funded by political subdivisions", quote := "organization formed for a public purpose" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s206.221», "h", some 19⟩, rules := [{ kind := .definition, who := "public facility", what := "State or local government owned facility, park, or public building", quote := "facilities owned by a State or local government" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "h/i", some 20⟩, rules := [{ kind := .definition, who := "standards", what := "codes, specifications or standards required for facility construction", quote := "codes, specifications or standards required for the construction" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s206.221», "i", some 20⟩, rules := [{ kind := .definition, who := "standards", what := "codes, specifications or standards required for facility construction", quote := "codes, specifications or standards required for the construction" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s206_222 : Coverage :=

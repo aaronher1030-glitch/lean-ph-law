@@ -1337,8 +1337,8 @@ noncomputable def c_s1636_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s1636.8», "g/1", some 11⟩, rules := [{ kind := .effect, who := "registrant's behavior", what := "may be deemed inconsistent with nonviolence claim", quote := "may in proper circumstances be deemed" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s1636.8», "g/2", some 12⟩, rules := [{ kind := .procedure, who := "board", what := "avoid misconstruing nervous behavior as insincerity", quote := "Care should be exercised that nervous" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s1636.8», "h", some 13⟩, rules := [{ kind := .procedure, who := "registrant", what := "provide oral responses consistent with written statements", quote := "Oral response to questions posed by" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s1636.8», "h/i", some 14⟩, rules := [{ kind := .permission, who := "registrant", what := "submit reference letters to corroborate sincerity", quote := "registrant may submit letters of reference" },
-        { kind := .duty, who := "board", what := "explain insincerity finding based on reference letters", cond := ["insincerity based on letters"], refs := [⟨UsLaw.Cfr.T32.«s1636.8», "h/i", some 14⟩], quote := "must be carefully explained in the" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s1636.8», "i", some 14⟩, rules := [{ kind := .permission, who := "registrant", what := "submit reference letters to corroborate sincerity", quote := "registrant may submit letters of reference" },
+        { kind := .duty, who := "board", what := "explain insincerity finding based on reference letters", cond := ["insincerity based on letters"], refs := [⟨UsLaw.Cfr.T32.«s1636.8», "i", some 14⟩], quote := "must be carefully explained in the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s1636_9 : Coverage :=

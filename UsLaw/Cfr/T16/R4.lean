@@ -707,7 +707,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T16.«s1611.37», "f", some 21⟩, ⟨UsLaw.Cfr.T16.«s1611.37», "b", some 11⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s1611.37», "f", some 21⟩, ⟨UsLaw.Cfr.T16.«s1611.37», "c", some 18⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s1611.37», "g", some 22⟩, ⟨UsLaw.Cfr.T16.«s1611.37», "b", some 11⟩⟩,
-  ⟨⟨UsLaw.Cfr.T16.«s1611.37», "h/i", some 24⟩, ⟨UsLaw.Cfr.T16.«s1611.37», "a/2", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T16.«s1611.37», "i", some 24⟩, ⟨UsLaw.Cfr.T16.«s1611.37», "a/2", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s1611.38», "d", some 11⟩, ⟨UsLaw.Cfr.T16.«s1611.38», "c", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s1611.39», "c/2", some 4⟩, ⟨UsLaw.Cfr.T16.«s1610.39», "c/1", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s1611.39», "c/3", some 5⟩, ⟨UsLaw.Cfr.T16.«s1611.39», "c", some 2⟩⟩,

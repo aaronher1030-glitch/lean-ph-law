@@ -67,7 +67,7 @@ noncomputable def c_s250_413 : Coverage :=
         { kind := .duty, who := "applicant", what := "address maximum anticipated surface pressures and include drilling and completion calculations", refs := [⟨UsLaw.Cfr.T30.«s250.413», "", none⟩], quote := "Maximum anticipated surface pressures." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.413», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include single plot containing curves for pore pressures, fracture gradients, weights", refs := [⟨UsLaw.Cfr.T30.«s250.413», "", none⟩], quote := "A single plot containing curves for estimated" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.413», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include shallow hazards site survey summary report if not previously submitted", refs := [⟨UsLaw.Cfr.T30.«s250.413», "", none⟩], quote := "A summary report of the shallow hazards" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.413», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "address permafrost zones in well drilling design criteria", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T30.«s250.413», "", none⟩], quote := "Permafrost zones, if applicable." }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.413», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "address permafrost zones in well drilling design criteria", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T30.«s250.413», "", none⟩], quote := "Permafrost zones, if applicable." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s250_414 : Coverage :=
@@ -521,7 +521,7 @@ noncomputable def c_s250_471 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.471», "f", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "maintain SCCE testing, training, and deployment records for 3 years", amt := "3 years", quote := "You must maintain records pertaining to" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.471», "g", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "initiate transit of all SCCE to well upon loss of control", when := "upon loss of well control", refs := [⟨UsLaw.Cfr.T30.«s250.471», "a", some 0⟩], quote := "you must initiate transit of all" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.471», "h", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "deploy and use SCCE when directed by Regional Supervisor", when := "directed by the Regional Supervisor", quote := "You must deploy and use SCCE" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.471», "h/i", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "request approval of alternate SCCE procedures or equipment", refs := [⟨UsLaw.Cfr.T30.«s250.471», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.141», "", none⟩], quote := "Operators may request approval of alternate" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.471», "i", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "request approval of alternate SCCE procedures or equipment", refs := [⟨UsLaw.Cfr.T30.«s250.471», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.141», "", none⟩], quote := "Operators may request approval of alternate" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s250_472 : Coverage :=

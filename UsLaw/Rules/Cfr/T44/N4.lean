@@ -859,7 +859,7 @@ noncomputable def c_s351_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s351.22», "f", some 5⟩, rules := [{ kind := .duty, who := "EPA", what := "assist FEMA in emergency instrumentation guidance", refs := [⟨UsLaw.Cfr.T44.«s351.20», "k", some 10⟩], quote := "Assist FEMA in the development of guidance" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s351.22», "g", some 6⟩, rules := [{ kind := .duty, who := "EPA", what := "provide representation and support for FRPCC and RACs", refs := [⟨UsLaw.Cfr.T44.«s351.10», "", none⟩], quote := "Provide representation to and support for the" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s351.22», "h", some 7⟩, rules := [{ kind := .duty, who := "EPA", what := "assist FEMA in developing representative scenarios", refs := [⟨UsLaw.Cfr.T44.«s351.20», "j", some 9⟩], quote := "Assist FEMA in developing representative scenarios from" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s351.22», "h/i", some 8⟩, rules := [{ kind := .duty, who := "EPA", what := "assist FEMA in public education programs", refs := [⟨UsLaw.Cfr.T44.«s351.20», "h", some 7⟩], quote := "Assist FEMA in the development, implementation and" }] }],
+      { loc := ⟨UsLaw.Cfr.T44.«s351.22», "i", some 8⟩, rules := [{ kind := .duty, who := "EPA", what := "assist FEMA in public education programs", refs := [⟨UsLaw.Cfr.T44.«s351.20», "h", some 7⟩], quote := "Assist FEMA in the development, implementation and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s351_23 : Coverage :=

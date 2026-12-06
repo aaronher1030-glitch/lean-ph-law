@@ -1026,7 +1026,7 @@ noncomputable def c_s616_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s616.6», "f", some 5⟩, rules := [{ kind := .definition, who := "Transferring State", what := "State transferring base-period covered employment and wages to paying State", quote := "A State in which a Combined-Wage" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s616.6», "g", some 6⟩, rules := [{ kind := .definition, who := "Employment and wages", what := "covered services under State unemployment law and remuneration therefor", quote := "“Employment” refers to all services which" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s616.6», "h", some 7⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor of the United States", quote := "The Secretary of Labor of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s616.6», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Base period and benefit year", what := "base period and benefit year under paying State's law", quote := "The base period and benefit year" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s616.6», "i", some 8⟩, rules := [{ kind := .definition, who := "Base period and benefit year", what := "base period and benefit year under paying State's law", quote := "The base period and benefit year" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s616_7 : Coverage :=

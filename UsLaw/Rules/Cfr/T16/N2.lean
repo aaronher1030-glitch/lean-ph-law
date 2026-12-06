@@ -128,7 +128,7 @@ noncomputable def c_s1018_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Ad hoc advisory committee", what := "non-continuing, non-statutory committee established for particular problem", quote := "Ad hoc advisory committee means a non-continuing, non-statutory" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Non-Commission established advisory committee", what := "advisory committee established by other entity and utilized by Commission", quote := "Non-Commission established advisory committee means an advisory" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "h", some 7⟩, rules := [{ kind := .definition, who := "GSA Secretariat", what := "Committee Management Secretariat of General Services Administration", quote := "GSA Secretariat means the Committee Management Secretariat" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of Consumer Product Safety Commission", quote := "Chairman means the Chairman of the Consumer Product" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1018.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of Consumer Product Safety Commission", quote := "Chairman means the Chairman of the Consumer Product" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1018_21 : Coverage :=
@@ -996,7 +996,7 @@ noncomputable def c_s1025_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1025.31», "g", some 26⟩, rules := [{ kind := .procedure, who := "all discovery", what := "be completed practical within 150 days of complaint", exc := ["exceptional circumstances and good cause ordered"], amt := "150 days", quote := "completed as soon as practical but" },
         { kind := .procedure, who := "discovering party", what := "commence discovery allowing full response period", quote := "All discovery shall be commenced by" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1025.31», "h", some 27⟩, rules := [{ kind := .duty, who := "party", what := "file discovery requests, responses, and notices and serve on all", quote := "All discovery requests and written responses" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1025.31», "h/i", some 28⟩, rules := [{ kind := .power, who := "Presiding Officer", what := "issue just and appropriate orders to ensure timely discovery completion", quote := "Presiding Officer, who may issue any" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1025.31», "i", some 28⟩, rules := [{ kind := .power, who := "Presiding Officer", what := "issue just and appropriate orders to ensure timely discovery completion", quote := "Presiding Officer, who may issue any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s1025_32 : Coverage :=

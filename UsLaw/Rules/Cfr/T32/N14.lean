@@ -3757,7 +3757,7 @@ noncomputable def c_s200_2009 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s200.2009», "f", some 8⟩, rules := [{ kind := .permission, who := "party", what := "file opposition or response within 15 days of service", when := "within 15 days after motion served", quote := "any party may file an opposition" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s200.2009», "g", some 9⟩, rules := [{ kind := .duty, who := "party seeking subpoena", what := "serve granted subpoena by personal delivery or certified mail", quote := "party seeking the subpoena will serve" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s200.2009», "h", some 10⟩, rules := [{ kind := .permission, who := "individual subpoenaed", what := "file motion to quash within 10 days after service", when := "within 10 days after service", quote := "motion to quash the subpoena within" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s200.2009», "h/i", some 11⟩, rules := [{ kind := .effect, who := "contempt remedy", what := "exclusively specified in 42 U.S.C. 405(e) for subpoena refusal", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s200.2009», "i", some 11⟩, rules := [{ kind := .effect, who := "contempt remedy", what := "exclusively specified in 42 U.S.C. 405(e) for subpoena refusal", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s200_2010 : Coverage :=
@@ -4198,7 +4198,7 @@ noncomputable def c_s2001_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s2001.22», "f", some 20⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "mark overall classification conspicuously per section 2001.21(b)", refs := [⟨UsLaw.Cfr.T32.«s2001.21», "b", some 19⟩], quote := "shall conspicuously mark the classified document" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s2001.22», "g", some 21⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "mark portions immediately preceding portion per section 2001.21(c)", refs := [⟨UsLaw.Cfr.T32.«s2001.21», "c", some 23⟩], quote := "Each portion of a derivatively classified" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s2001.22», "h", some 22⟩, rules := [{ kind := .procedure, who := "derivative classifier", what := "apply supplemental dissemination control and handling markings per section 2001.24(j)", refs := [⟨UsLaw.Cfr.T32.«s2001.24», "j", some 21⟩], quote := "See § 2001.24(j) for specific guidance" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s2001.22», "h/i", some 23⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "indicate date of origin in immediately apparent manner", quote := "The date of origin of the document" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s2001.22», "i", some 23⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "indicate date of origin in immediately apparent manner", quote := "The date of origin of the document" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s2001_23 : Coverage :=
@@ -4450,7 +4450,7 @@ noncomputable def c_s2001_33 : Coverage :=
         { kind := .duty, who := "agency heads", what := "process FOIA and Privacy Act declassification requests under Acts", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "Agency heads shall process requests for" },
         { kind := .duty, who := "agencies", what := "redact documents subject to access demand", exc := ["overall meaning clearly distorted"], quote := "Agencies shall redact documents that are" },
         { kind := .duty, who := "agencies", what := "include specific reason and authority for each redaction", quote := "must be included for each redaction" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s2001.33», "h/i", some 15⟩, rules := [{ kind := .permission, who := "receiving Intelligence Community element", what := "deny mandatory declassification review request", cond := ["requestor not US citizen or lawful permanent resident"], quote := "may be denied by the receiving" },
+      { loc := ⟨UsLaw.Cfr.T32.«s2001.33», "i", some 15⟩, rules := [{ kind := .permission, who := "receiving Intelligence Community element", what := "deny mandatory declassification review request", cond := ["requestor not US citizen or lawful permanent resident"], quote := "may be denied by the receiving" },
         { kind := .exemption, who := "documents required for pre-publication review", what := "exempt from mandatory declassification review", quote := "are not subject to mandatory declassification" }] }],
     worded := [some 0, some 4, some 15] }
 

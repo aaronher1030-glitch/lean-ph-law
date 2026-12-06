@@ -158,7 +158,7 @@ noncomputable def c_s1_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s1.4», "f", some 5⟩, rules := [{ kind := .definition, who := "Maritime Administrator", what := "Administrator of the Maritime Administration", quote := "is synonymous with “Administrator of" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1.4», "g", some 6⟩, rules := [{ kind := .definition, who := "National Highway Traffic Safety Administrator", what := "Administrator of the National Highway Traffic Safety Administration", quote := "is synonymous with “Administrator of" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1.4», "h", some 7⟩, rules := [{ kind := .definition, who := "Pipeline and Hazardous Materials Safety Administrator", what := "Administrator of the Pipeline and Hazardous Materials Safety Administration", quote := "is synonymous with “Administrator of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1.4», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Saint Lawrence Seaway Development Corporation Administrator", what := "Administrator of the Saint Lawrence Seaway Development Corporation", quote := "is synonymous with “Administrator of" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1.4», "i", some 8⟩, rules := [{ kind := .definition, who := "Saint Lawrence Seaway Development Corporation Administrator", what := "Administrator of the Saint Lawrence Seaway Development Corporation", quote := "is synonymous with “Administrator of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_40 : Coverage :=
@@ -1726,7 +1726,7 @@ noncomputable def c_s1011_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "g/1", some 20⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "sign and transmit SBA certifications of no significant economic effect", refs := [⟨UsLaw.Usc.T5.«s601», "", none⟩], quote := "Sign and transmit to the Small" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "g/2", some 21⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "sign and transmit findings regarding waiver or delay of RFA analyses", refs := [⟨UsLaw.Usc.T5.«s601», "", none⟩], quote := "Sign and transmit findings regarding waiver" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "h", some 22⟩, rules := [{ kind := .power, who := "Chief Counsel", what := "issue certificates and decisions authorizing Conrail abandonment or discontinuance", refs := [⟨UsLaw.Usc.T45.«s748», "", none⟩], quote := "Issuance of certificates and decisions authorizing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "h/i", some 23⟩, rules := [{ kind := .power, who := "administrative law judges", what := "hold telephonic evidentiary hearing on market dominance issues", refs := [⟨UsLaw.Cfr.T49.«s1111.12», "d", some 10⟩], quote := "authority to hold a telephonic evidentiary" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1011.6», "i", some 23⟩, rules := [{ kind := .power, who := "administrative law judges", what := "hold telephonic evidentiary hearing on market dominance issues", refs := [⟨UsLaw.Cfr.T49.«s1111.12», "d", some 10⟩], quote := "authority to hold a telephonic evidentiary" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1011_7 : Coverage :=

@@ -606,7 +606,7 @@ noncomputable def c_s1401_26 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1401.26», "g/2", some 18⟩, rules := [{ kind := .duty, who := "FMCS", what := "provide written notice describing information or copies", cond := ["FMCS decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T29.«s1401.26», "g", some 16⟩], quote := "description of the information to be" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1401.26», "g/3", some 19⟩, rules := [{ kind := .duty, who := "FMCS", what := "provide written notice specifying disclosure date", cond := ["FMCS decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T29.«s1401.26», "g", some 16⟩], quote := "specified disclosure date, which must be" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1401.26», "h", some 20⟩, rules := [{ kind := .duty, who := "Agency", what := "promptly notify submitter", cond := ["requester files lawsuit to compel disclosure"], quote := "Agency must promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1401.26», "h/i", some 21⟩, rules := [{ kind := .duty, who := "Agency", what := "notify requester", cond := ["submitter given notice, intent, or sues"], quote := "Agency must notify the requester whenever" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1401.26», "i", some 21⟩, rules := [{ kind := .duty, who := "Agency", what := "notify requester", cond := ["submitter given notice, intent, or sues"], quote := "Agency must notify the requester whenever" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s1401_27 : Coverage :=

@@ -940,7 +940,7 @@ noncomputable def c_s0_314 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s0.314», "f", some 5⟩, rules := [{ kind := .power, who := "Regional Directors", what := "act on ISM temporary operation and report extensions", exc := ["in hearing status"], refs := [⟨UsLaw.Cfr.T47.«s18.115», "", none⟩, ⟨UsLaw.Cfr.T47.«s18.117», "", none⟩], quote := "Act on requests for permission to" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.314», "g", some 6⟩, rules := [{ kind := .power, who := "Regional Directors", what := "issue notices and orders to part 15 operators", exc := ["in hearing status"], refs := [⟨UsLaw.Cfr.T47.«s15.5», "", none⟩], quote := "Issue notices and orders to operators" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.314», "h", some 7⟩, rules := [{ kind := .power, who := "Regional Directors", what := "issue suspension notices and orders to MVPDs", exc := ["in hearing status"], refs := [⟨UsLaw.Cfr.T47.«s76.613», "", none⟩], quote := "Issue notices and orders to suspend" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s0.314», "h/i", some 8⟩, rules := [{ kind := .power, who := "Regional Directors", what := "issue suspension notices and orders to part 74 licensees", exc := ["in hearing status"], refs := [⟨UsLaw.Cfr.T47.«s74.23», "", none⟩], quote := "Issue notices and orders to suspend" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s0.314», "i", some 8⟩, rules := [{ kind := .power, who := "Regional Directors", what := "issue suspension notices and orders to part 74 licensees", exc := ["in hearing status"], refs := [⟨UsLaw.Cfr.T47.«s74.23», "", none⟩], quote := "Issue notices and orders to suspend" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s0_317 : Coverage :=
@@ -1069,7 +1069,7 @@ noncomputable def c_s0_371 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s0.371», "f", some 5⟩, rules := [{ kind := .power, who := "Director, Office of Communications Business Opportunities", what := "represent Commission before federal agencies, conferences, meetings, and hearings", quote := "Assume representational role on behalf of the Commission" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.371», "g", some 6⟩, rules := [{ kind := .power, who := "Director, Office of Communications Business Opportunities", what := "develop programs to increase competition, employment, and viewpoint diversity", quote := "Develop programs and strategies designed to increase" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.371», "h", some 7⟩, rules := [{ kind := .power, who := "Director, Office of Communications Business Opportunities", what := "manage efforts to increase awareness and accessibility of information", quote := "Manage the Commission's efforts to increase the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s0.371», "h/i", some 8⟩, rules := [{ kind := .power, who := "Director, Office of Communications Business Opportunities", what := "adopt exempt, non-novel changes to administered rules", cond := ["exempt under 5 U.S.C. 553(b)", "not new or novel"], refs := [⟨UsLaw.Usc.T5.«s553», "b", some 3⟩], quote := "delegated authority to adopt changes to rules" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s0.371», "i", some 8⟩, rules := [{ kind := .power, who := "Director, Office of Communications Business Opportunities", what := "adopt exempt, non-novel changes to administered rules", cond := ["exempt under 5 U.S.C. 553(b)", "not new or novel"], refs := [⟨UsLaw.Usc.T5.«s553», "b", some 3⟩], quote := "delegated authority to adopt changes to rules" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s0_381 : Coverage :=
@@ -1462,7 +1462,7 @@ noncomputable def c_s0_459 : Coverage :=
         { kind := .effect, who := "materials", what := "are accorded confidential treatment until Commission and court act", refs := [⟨UsLaw.Cfr.T47.«s0.459», "g", some 22⟩, ⟨UsLaw.Cfr.T47.«s0.461», "", none⟩], quote := "Materials will be accorded confidential treatment" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.459», "h", some 23⟩, rules := [{ kind := .effect, who := "materials", what := "have same status as materials listed in § 0.457", cond := ["request for confidentiality is granted"], refs := [⟨UsLaw.Cfr.T47.«s0.457», "", none⟩], quote := "status of the materials is the" },
         { kind := .permission, who := "any person", what := "submit request for inspection under § 0.461", refs := [⟨UsLaw.Cfr.T47.«s0.461», "", none⟩], quote := "may submit a request for inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s0.459», "h/i", some 24⟩, rules := [{ kind := .permission, who := "third party owner of materials", what := "participate in proceeding resolving confidentiality", quote := "may participate in the proceeding resolving" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s0.459», "i", some 24⟩, rules := [{ kind := .permission, who := "third party owner of materials", what := "participate in proceeding resolving confidentiality", quote := "may participate in the proceeding resolving" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s0_460 : Coverage :=

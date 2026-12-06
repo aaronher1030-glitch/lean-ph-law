@@ -66,7 +66,7 @@ noncomputable def c_s986_61 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s986.61», "g", some 6⟩, rules := [{ kind := .effect, who := "delinquent assessment", what := "increased by late payment and/or interest charge", cond := ["handler fails to pay within prescribed time"], quote := "assessment may be increased by a" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s986.61», "h", some 7⟩, rules := [{ kind := .effect, who := "handler warehousing inshell pecans on August 31", what := "identified as first handler and pays assessed rate", when := "on August 31 of each year", quote := "shall be identified as the first" },
         { kind := .power, who := "Council", what := "recommend revision of August 31 first handler terms", quote := "terms of this paragraph may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "h/i", some 8⟩, rules := [{ kind := .effect, who := "grower-warehoused inventories from current fiscal year", what := "ineligible for inter-handler transfer treatment", when := "on August 31 of each year", quote := "cease to be eligible for inter-handler" },
+      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "i", some 8⟩, rules := [{ kind := .effect, who := "grower-warehoused inventories from current fiscal year", what := "ineligible for inter-handler transfer treatment", when := "on August 31 of each year", quote := "cease to be eligible for inter-handler" },
         { kind := .duty, who := "first handler handling grower-warehoused inventory", what := "pay assessment in accordance with prevailing rates", quote := "will require the first handler that" },
         { kind := .power, who := "Council", what := "recommend revision of inventory transfer terms", quote := "terms of this paragraph may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -74,7 +74,7 @@ noncomputable def c_s986_61 : Coverage :=
 noncomputable def c_s986_62 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s986.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.62», "", none⟩, rules := [{ kind := .permission, who := "handler inside production area", what := "transfer inshell pecans to another handler for handling", exc := ["as provided in § 986.61(h) and (i)"], refs := [⟨UsLaw.Cfr.T7.«s986.61», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s986.61», "h/i", some 8⟩], quote := "may transfer inshell pecans to another" },
+      { loc := ⟨UsLaw.Cfr.T7.«s986.62», "", none⟩, rules := [{ kind := .permission, who := "handler inside production area", what := "transfer inshell pecans to another handler for handling", exc := ["as provided in § 986.61(h) and (i)"], refs := [⟨UsLaw.Cfr.T7.«s986.61», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s986.61», "i", some 8⟩], quote := "may transfer inshell pecans to another" },
         { kind := .effect, who := "receiving handler", what := "may assume assessments or marketing order requirements", quote := "may be assumed by the receiving" },
         { kind := .power, who := "Council", what := "establish methods and procedures to record transfers", quote := "Council, with the approval of the" },
         { kind := .duty, who := "handler transferring inshell pecans", what := "document transfers with approved forms or electronic receipts", quote := "inter-handler transfers will be documented" },

@@ -17,7 +17,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T44.«s60.3», "e/9/iii", some 66⟩, ⟨UsLaw.Cfr.T44.«s60.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s60.3», "f/5/iii", some 79⟩, ⟨UsLaw.Cfr.T44.«s60.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s65.5», "c", some 13⟩, ⟨UsLaw.Cfr.T44.«s65.5», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T44.«s204.43», "e", some 4⟩, ⟨UsLaw.Cfr.T44.«s204.42», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s209.10», "h/i/4", some 16⟩, ⟨UsLaw.Cfr.T44.«s209.10», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s329.2», "c", some 5⟩, ⟨UsLaw.Cfr.T44.«s329.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T44.«s333.17», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T44.«s333.12», "", none⟩⟩,

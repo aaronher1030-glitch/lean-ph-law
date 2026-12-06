@@ -978,7 +978,7 @@ noncomputable def c_s676_140 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s676.140», "f", some 20⟩, rules := [{ kind := .effect, who := "Combined State Plan partner program", what := "remains subject to applicable Federal law and regulations", quote := "Each Combined State Plan partner program" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s676.140», "g", some 21⟩, rules := [{ kind := .definition, who := "“appropriate Secretary”", what := "means head of Federal agency exercising approval or administrative authority", scope := "/us/cfr/t20/s676.140, /us/cfr/t20/s676.145", quote := "“appropriate Secretary” means the head of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s676.140», "h", some 22⟩, rules := [{ kind := .procedure, who := "State", what := "must submit other required CSBG elements directly to administering agency", quote := "submit all other required elements of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s676.140», "h/i", some 23⟩, rules := [{ kind := .procedure, who := "State", what := "must submit other required HUD planning documents directly to HUD", quote := "submit any other required planning documents" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s676.140», "i", some 23⟩, rules := [{ kind := .procedure, who := "State", what := "must submit other required HUD planning documents directly to HUD", quote := "submit any other required planning documents" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s676_143 : Coverage :=
@@ -1000,7 +1000,7 @@ noncomputable def c_s676_143 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s676.143», "f/3", some 13⟩, rules := [{ kind := .effect, who := "appropriate Secretaries", what := "may withhold approval if Plan is incomplete or insufficient", refs := [⟨UsLaw.Cfr.T20.«s676.143», "f", some 10⟩, ⟨UsLaw.Cfr.T20.«s676.140», "d", some 3⟩], quote := "Combined State Plan is incomplete, or" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s676.143», "g", some 14⟩, rules := [{ kind := .effect, who := "Combined State Plan portion", what := "is considered approved if Secretary fails to make timely written determination", refs := [⟨UsLaw.Cfr.T20.«s676.143», "f", some 10⟩], quote := "portion of the Combined State Plan" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s676.143», "h", some 15⟩, rules := [{ kind := .permission, who := "Secretaries of Labor and Education", what := "may issue separate written determination for core programs", refs := [⟨UsLaw.Cfr.T20.«s676.140», "d", some 3⟩], quote := "written determination of approval or disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s676.143», "h/i", some 16⟩, rules := [{ kind := .definition, who := "“criteria for approval of a plan or application”", what := "includes requirement for agreement regarding performance measures", scope := "f/1, f/3", quote := "“criteria for approval of a plan" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s676.143», "i", some 16⟩, rules := [{ kind := .definition, who := "“criteria for approval of a plan or application”", what := "includes requirement for agreement regarding performance measures", scope := "f/1, f/3", quote := "“criteria for approval of a plan" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s676_145 : Coverage :=

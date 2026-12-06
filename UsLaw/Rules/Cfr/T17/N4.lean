@@ -399,7 +399,7 @@ noncomputable def c_s17_00 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s17.00», "f", some 14⟩, rules := [{ kind := .effect, who := "omnibus account", what := "omnibus account with reportable position has special status", refs := [⟨UsLaw.Cfr.T17.«s17.00», "a", some 0⟩], quote := "omnibus account is in Special Account status" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s17.00», "g", some 15⟩, rules := [{ kind := .duty, who := "futures commission merchants, clearing members, foreign brokers", what := "include Appendix C data submitted in single file", exc := ["otherwise approved by Commission or designee"], refs := [⟨UsLaw.Cfr.T17.«s17.00», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s17.03», "", none⟩], quote := "all of the applicable data elements set" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s17.00», "h", some 16⟩, rules := [{ kind := .duty, who := "futures commission merchants, clearing members, foreign brokers", what := "submit corrections to errors and omissions under 17.03", exc := ["otherwise approved by Commission or designee"], refs := [⟨UsLaw.Cfr.T17.«s17.00», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s17.03», "", none⟩], quote := "corrections to errors and omissions in data" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s17.00», "h/i", some 17⟩, rules := [{ kind := .duty, who := "reporting market", what := "meet requirements for exclusively self-cleared contracts", exc := ["determined otherwise by the Commission"], refs := [⟨UsLaw.Cfr.T17.«s17.00», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s17.00», "b", some 3⟩, ⟨UsLaw.Cfr.T17.«s17.00», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s17.00», "e", some 9⟩, ⟨UsLaw.Cfr.T17.«s17.00», "f", some 14⟩, ⟨UsLaw.Cfr.T17.«s17.00», "g", some 15⟩, ⟨UsLaw.Cfr.T17.«s17.00», "h", some 16⟩], quote := "reporting markets that list exclusively self-cleared contracts" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s17.00», "i", some 17⟩, rules := [{ kind := .duty, who := "reporting market", what := "meet requirements for exclusively self-cleared contracts", exc := ["determined otherwise by the Commission"], refs := [⟨UsLaw.Cfr.T17.«s17.00», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s17.00», "b", some 3⟩, ⟨UsLaw.Cfr.T17.«s17.00», "d", some 8⟩, ⟨UsLaw.Cfr.T17.«s17.00», "e", some 9⟩, ⟨UsLaw.Cfr.T17.«s17.00», "f", some 14⟩, ⟨UsLaw.Cfr.T17.«s17.00», "g", some 15⟩, ⟨UsLaw.Cfr.T17.«s17.00», "h", some 16⟩], quote := "reporting markets that list exclusively self-cleared contracts" }] }],
     worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s17_01 : Coverage :=
@@ -452,7 +452,7 @@ noncomputable def c_s17_03 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s17.03», "f", some 5⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "request § 17.01 information from reporting entities", quote := "request information required to be filed by" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s17.03», "g", some 6⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "determine Form 102 update date for special accounts", refs := [⟨UsLaw.Cfr.T17.«s17.02», "b/4", some 7⟩], quote := "determine the date on which each futures" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s17.03», "h", some 7⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "determine Form 102 update date for volume threshold accounts", refs := [⟨UsLaw.Cfr.T17.«s17.02», "c/4", some 14⟩], quote := "determine the date on which each clearing" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s17.03», "h/i", some 8⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "instruct reporting entity to treat multiple accounts as separate", refs := [⟨UsLaw.Cfr.T17.«s150.4», "", none⟩], quote := "instruct a futures commission merchant, clearing member," }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s17.03», "i", some 8⟩, rules := [{ kind := .power, who := "Director of the Division of Data", what := "instruct reporting entity to treat multiple accounts as separate", refs := [⟨UsLaw.Cfr.T17.«s150.4», "", none⟩], quote := "instruct a futures commission merchant, clearing member," }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s17_04 : Coverage :=
@@ -904,7 +904,7 @@ noncomputable def c_s171_44 : Coverage :=
 noncomputable def c_s171_45 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s171.45»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s171.45», "", none⟩, rules := [{ kind := .effect, who := "specified procedural rules", what := "apply to review of member responsibility actions", refs := [⟨UsLaw.Cfr.T17.«s171.45», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s171.45», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s171.45», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s171.45», "d", some 3⟩, ⟨UsLaw.Cfr.T17.«s171.45», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s171.45», "f", some 5⟩, ⟨UsLaw.Cfr.T17.«s171.45», "g", some 6⟩, ⟨UsLaw.Cfr.T17.«s171.45», "h", some 7⟩, ⟨UsLaw.Cfr.T17.«s171.45», "h/i", some 8⟩], quote := "shall also apply to the review" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s171.45», "", none⟩, rules := [{ kind := .effect, who := "specified procedural rules", what := "apply to review of member responsibility actions", refs := [⟨UsLaw.Cfr.T17.«s171.45», "a", some 0⟩, ⟨UsLaw.Cfr.T17.«s171.45», "b", some 1⟩, ⟨UsLaw.Cfr.T17.«s171.45», "c", some 2⟩, ⟨UsLaw.Cfr.T17.«s171.45», "d", some 3⟩, ⟨UsLaw.Cfr.T17.«s171.45», "e", some 4⟩, ⟨UsLaw.Cfr.T17.«s171.45», "f", some 5⟩, ⟨UsLaw.Cfr.T17.«s171.45», "g", some 6⟩, ⟨UsLaw.Cfr.T17.«s171.45», "h", some 7⟩, ⟨UsLaw.Cfr.T17.«s171.45», "i", some 8⟩], quote := "shall also apply to the review" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "c", some 2⟩, rules := [] },
@@ -913,7 +913,7 @@ noncomputable def c_s171_45 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s171.45», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s171.45», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s171.45», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s171_46 : Coverage :=

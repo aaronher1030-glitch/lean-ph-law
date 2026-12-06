@@ -670,7 +670,7 @@ noncomputable def c_s3_1000 : Coverage :=
         { kind := .effect, who := "benefits unpaid at death of eligible spouse", what := "are payable only for sickness and burial expenses", refs := [⟨UsLaw.Cfr.T38.«s3.1000», "a/5", some 8⟩], quote := "payable only on the expenses of" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s3.1000», "g", some 27⟩, rules := [{ kind := .right, who := "eligible person under section 3.1000", what := "receive unpaid veterans educational assistance allowance", quote := "remaining due and unpaid at the" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s3.1000», "h", some 28⟩, rules := [{ kind := .right, who := "eligible person under section 3.1000", what := "receive unpaid clothing allowance under 38 U.S.C. 1162", refs := [⟨UsLaw.Usc.T38.«s1162», "", none⟩], quote := "Clothing allowance under 38 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s3.1000», "h/i", some 29⟩, rules := [{ kind := .effect, who := "benefits awarded under section 3.1000", what := "exclude compensation or pension for active service pay periods", quote := "do not include compensation or pension" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s3.1000», "i", some 29⟩, rules := [{ kind := .effect, who := "benefits awarded under section 3.1000", what := "exclude compensation or pension for active service pay periods", quote := "do not include compensation or pension" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s3_1001 : Coverage :=
@@ -1468,7 +1468,7 @@ noncomputable def c_s3_2 : Coverage :=
         { kind := .definition, who := "Vietnam era", what := "August 5, 1964, through May 7, 1975, inclusive", exc := ["veteran served in Republic of Vietnam during period"], quote := "beginning on August 5, 1964, and" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s3.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Future dates", what := "date of declaration of war through date prescribed by proclamation or resolution", quote := "period beginning on the date of" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s3.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Mexican border period", what := "May 9, 1916, through April 5, 1917", cond := ["veteran served in Mexico, border, or adjacent waters"], quote := "May 9, 1916, through April" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s3.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Persian Gulf War", what := "August 2, 1990, through date prescribed by Presidential proclamation or law", quote := "August 2, 1990, through date" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s3.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Persian Gulf War", what := "August 2, 1990, through date prescribed by Presidential proclamation or law", quote := "August 2, 1990, through date" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3_20 : Coverage :=

@@ -2,9 +2,29 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T39.S3
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T39.S0
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T39.N9
 open UsLaw
+
+noncomputable def c_s964_21 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s964.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s964.21», "", none⟩, rules := [{ kind := .definition, who := "official record", what := "transcript of testimony, pleadings, orders, exhibits, briefs, and filed documents", quote := "constitute the official record of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s964_22 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s964.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s964.22», "", none⟩, rules := [{ kind := .duty, who := "Librarian of Postal Service", what := "maintain decisions and orders for public inspection in Library", quote := "Librarian of the Postal Service maintains" },
+        { kind := .duty, who := "Recorder", what := "maintain complete official record of every proceeding", quote := "Recorder maintains the complete official record" }] }],
+    worded := [none] }
+
+noncomputable def c_s964_23 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s964.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s964.23», "", none⟩, rules := [{ kind := .effect, who := "5 U.S.C. 551(14), 556(d), and 557(d)", what := "apply ex parte communication prohibitions to part 964 proceedings", refs := [⟨UsLaw.Usc.T5.«s551», "14", some 31⟩, ⟨UsLaw.Usc.T5.«s556», "d", some 17⟩, ⟨UsLaw.Usc.T5.«s557», "d", some 10⟩], quote := "provisions of 5 U.S.C. 551(14)" }] }],
+    worded := [none] }
 
 noncomputable def c_s964_3 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s964.3»,
@@ -346,8 +366,8 @@ noncomputable def c_s966_9 : Coverage :=
         { kind := .power, who := "Hearing Official", what := "proceed with hearing without participation of absent party", cond := ["unexcused absence of party"], quote := "hearing may proceed without the participation" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s964_3, c_s964_4, c_s964_5, c_s964_6, c_s964_7, c_s964_8, c_s964_9, c_s965_1, c_s965_10, c_s965_11, c_s965_12, c_s965_13, c_s965_14, c_s965_2, c_s965_3, c_s965_4, c_s965_5, c_s965_6, c_s965_7, c_s965_8, c_s965_9, c_s966_1, c_s966_10, c_s966_11, c_s966_12, c_s966_13, c_s966_2, c_s966_3, c_s966_4, c_s966_5, c_s966_6, c_s966_7, c_s966_8, c_s966_9]
+noncomputable def all : List Coverage := [c_s964_21, c_s964_22, c_s964_23, c_s964_3, c_s964_4, c_s964_5, c_s964_6, c_s964_7, c_s964_8, c_s964_9, c_s965_1, c_s965_10, c_s965_11, c_s965_12, c_s965_13, c_s965_14, c_s965_2, c_s965_3, c_s965_4, c_s965_5, c_s965_6, c_s965_7, c_s965_8, c_s965_9, c_s966_1, c_s966_10, c_s966_11, c_s966_12, c_s966_13, c_s966_2, c_s966_3, c_s966_4, c_s966_5, c_s966_6, c_s966_7, c_s966_8, c_s966_9]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s964_3, c_s964_4, c_s964_5, c_s964_6, c_s964_7, c_s964_8, c_s964_9, c_s965_1, c_s965_10, c_s965_11, c_s965_12, c_s965_13, c_s965_14, c_s965_2, c_s965_3, c_s965_4, c_s965_5, c_s965_6, c_s965_7, c_s965_8, c_s965_9, c_s966_1, c_s966_10, c_s966_11, c_s966_12, c_s966_13, c_s966_2, c_s966_3, c_s966_4, c_s966_5, c_s966_6, c_s966_7, c_s966_8, c_s966_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s964_21, c_s964_22, c_s964_23, c_s964_3, c_s964_4, c_s964_5, c_s964_6, c_s964_7, c_s964_8, c_s964_9, c_s965_1, c_s965_10, c_s965_11, c_s965_12, c_s965_13, c_s965_14, c_s965_2, c_s965_3, c_s965_4, c_s965_5, c_s965_6, c_s965_7, c_s965_8, c_s965_9, c_s966_1, c_s966_10, c_s966_11, c_s966_12, c_s966_13, c_s966_2, c_s966_3, c_s966_4, c_s966_5, c_s966_6, c_s966_7, c_s966_8, c_s966_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T39.N9

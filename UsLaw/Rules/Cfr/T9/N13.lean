@@ -199,7 +199,7 @@ noncomputable def c_s51_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s51.9», "f", some 7⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if substantial evidence of unlawful indemnity attempt", quote := "If there is substantial evidence that" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s51.9», "g", some 8⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if animals sold, shipped, or delivered slaughter", quote := "If, at the time of test" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s51.9», "h", some 9⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity if known reactor remains in herd", exc := ["reasonable search failed to find reactor"], quote := "If any known brucellosis reactor animal" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "h/i", some 10⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for non-depopulated reactors lacking herd plan", refs := [⟨UsLaw.Cfr.T9.«s78.1», "", none⟩], quote := "If the animals are brucellosis reactor" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s51.9», "i", some 10⟩, rules := [{ kind := .prohibition, who := "APHIS", what := "allow indemnity for non-depopulated reactors lacking herd plan", refs := [⟨UsLaw.Cfr.T9.«s78.1», "", none⟩], quote := "If the animals are brucellosis reactor" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s52_1 : Coverage :=

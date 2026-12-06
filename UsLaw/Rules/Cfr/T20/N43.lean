@@ -26,7 +26,7 @@ noncomputable def c_s411_100 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s411.100», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s411.100», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s411.100», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s411.100», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s411.100», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s411_105 : Coverage :=

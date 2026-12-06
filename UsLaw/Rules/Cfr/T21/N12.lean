@@ -231,7 +231,7 @@ noncomputable def c_s507_65 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s507.65», "f", some 9⟩, rules := [{ kind := .duty, who := "FDA", what := "include text of FD&C Act section 418(l) and subpart", refs := [⟨UsLaw.Cfr.T21.«s507.65», "", none⟩], quote := "The text of section 418(l)" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s507.65», "g", some 10⟩, rules := [{ kind := .duty, who := "FDA", what := "state hearing on appeal is conducted under part 16", refs := [⟨UsLaw.Cfr.T21.«s507.73», "", none⟩, ⟨UsLaw.Cfr.T21.«s507.65», "", none⟩], quote := "A statement that any informal hearing" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s507.65», "h", some 11⟩, rules := [{ kind := .duty, who := "FDA", what := "include Division Director contact info in withdrawal order", refs := [⟨UsLaw.Cfr.T21.«s507.65», "", none⟩], quote := "The mailing address, telephone number, email" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s507.65», "h/i", some 12⟩, rules := [{ kind := .duty, who := "FDA", what := "include name and title of approving FDA representative", refs := [⟨UsLaw.Cfr.T21.«s507.65», "", none⟩], quote := "The name and the title of" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s507.65», "i", some 12⟩, rules := [{ kind := .duty, who := "FDA", what := "include name and title of approving FDA representative", refs := [⟨UsLaw.Cfr.T21.«s507.65», "", none⟩], quote := "The name and the title of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s507_67 : Coverage :=

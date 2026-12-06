@@ -246,11 +246,11 @@ noncomputable def c_s3141_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "f", some 5⟩, rules := [{ kind := .effect, who := "tar sand lease", what := "excludes rights to explore for or develop oil and gas", scope := "Special Tar Sand Area", quote := "does not include the rights to" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "g", some 6⟩, rules := [{ kind := .effect, who := "tar sand lease", what := "minimum acceptable bid is specified in § 3103.1", refs := [⟨UsLaw.Cfr.T43.«s3103.1», "", none⟩], quote := "minimum acceptable bid for a lease" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "h", some 7⟩, rules := [{ kind := .effect, who := "combined hydrocarbon or tar sand lease acreage", what := "not charged against oil and gas lease acreage limitations", scope := "Special Tar Sand Area", refs := [⟨UsLaw.Cfr.T43.«s3101.21», "", none⟩], quote := "will not be charged against acreage" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "h/i/1", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "noncompetitively lease additional lands needed for tar sand recovery operations", scope := "Special Tar Sand Area", quote := "may noncompetitively lease additional lands" },
+      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "i/1", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "noncompetitively lease additional lands needed for tar sand recovery operations", scope := "Special Tar Sand Area", quote := "may noncompetitively lease additional lands" },
         { kind := .procedure, who := "applicant", what := "file application for additional lands under part 2920", quote := "must be filed under the provisions" },
         { kind := .permission, who := "applicant", what := "file application for additional lands when plan of operations is filed", quote := "may be filed at the time" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "h/i/2", some 10⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "issue lease for additional lands when authorizable under part 2800", quote := "will not be issued under this" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "h/i/3", some 11⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "issue permits or leases for additional lands in National Park System", scope := "National Park System units", quote := "will be issued only by the" },
+      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "i/2", some 10⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "issue lease for additional lands when authorizable under part 2800", quote := "will not be issued under this" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3141.10», "i/3", some 11⟩, rules := [{ kind := .prohibition, who := "authorized officer", what := "issue permits or leases for additional lands in National Park System", scope := "National Park System units", quote := "will be issued only by the" },
         { kind := .procedure, who := "applicant", what := "file additional land applications with Park Service Regional Director", scope := "National Park System units", quote := "must be filed with the Regional" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11] }
 
@@ -1151,8 +1151,8 @@ noncomputable def c_s3162_7_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "f", some 5⟩, rules := [{ kind := .procedure, who := "authorized officer", what := "compute royalty on basis of actual producing well days", cond := ["no wells produced 15+ days"], refs := [⟨UsLaw.Cfr.T43.«s3162.7-4», "", none⟩], quote := "compute royalty on the basis of actual" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "g", some 6⟩, rules := [{ kind := .procedure, who := "authorized officer", what := "compute royalty at same percentage as last normal month", cond := ["no wells productive but oil was shipped"], refs := [⟨UsLaw.Cfr.T43.«s3162.7-4», "", none⟩], quote := "compute royalty at the same royalty" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "h", some 7⟩, rules := [{ kind := .power, who := "authorized officer", what := "make rules for special cases not subject to definition", quote := "shall be made by the authorized officer" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "h/i/2", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3162.7-4», "i/2", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
 
 noncomputable def c_s3163_1 : Coverage :=

@@ -156,7 +156,7 @@ noncomputable def c_s1209_51 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "h", some 22⟩, rules := [{ kind := .power, who := "Council", what := "contract with organizations to collect assessments with Secretary approval", quote := "Council, with the approval of the" },
         { kind := .duty, who := "collecting organization", what := "maintain confidentiality of collection information", quote := "required to maintain the confidentiality" },
         { kind := .duty, who := "Council", what := "base reimbursement for collection services on reasonable charges", quote := "Any reimbursement by the Council" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "h/i", some 23⟩, rules := [{ kind := .power, who := "Council", what := "accept advance payment of assessments", quote := "authorized to accept advance payment" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1209.51», "i", some 23⟩, rules := [{ kind := .power, who := "Council", what := "accept advance payment of assessments", quote := "authorized to accept advance payment" },
         { kind := .exemption, who := "Council", what := "not obligated to pay interest on advance payments", quote := "Council shall not be obligated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 19, some 20, some 21, some 22, some 23] }
 

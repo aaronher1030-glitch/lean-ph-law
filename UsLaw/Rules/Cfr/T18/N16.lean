@@ -1367,7 +1367,7 @@ noncomputable def c_s808_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s808.1», "g", some 19⟩, rules := [{ kind := .power, who := "presiding officer", what := "control conduct of public hearing and make a record", quote := "shall have full authority to control the" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s808.1», "h", some 20⟩, rules := [{ kind := .duty, who := "Commission", what := "make written transcript for diversion hearing or when deemed necessary", quote := "written transcript of the hearing shall be" },
         { kind := .right, who := "public", what := "inspect transcript during business hours at headquarters", quote := "shall be available for review during business" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s808.1», "h/i", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "conduct public hearings jointly with member jurisdiction agency", quote := "may conduct any public hearings in concert" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s808.1», "i", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "conduct public hearings jointly with member jurisdiction agency", quote := "may conduct any public hearings in concert" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s808_10 : Coverage :=

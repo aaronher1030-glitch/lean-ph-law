@@ -732,7 +732,7 @@ noncomputable def c_s1_6045_2 : Coverage :=
         { kind := .duty, who := "broker", what := "file Form 1096 returns after September 30 by deadline", when := "after September 30 and on or before February 28 or March 31", quote := "filed after September 30 of such year" },
         { kind := .effect, who := "rule", what := "section 6045(d) controls over section 6042 reporting", refs := [⟨UsLaw.Usc.T26.«s6042», "", none⟩, ⟨UsLaw.Usc.T26.«s6045», "d", some 13⟩], quote := "provisions of section 6045(d) control, and" },
         { kind := .duty, who := "broker", what := "report under section 6042 when section 6045(d) inapplicable", refs := [⟨UsLaw.Usc.T26.«s6042», "", none⟩, ⟨UsLaw.Usc.T26.«s6045», "d", some 13⟩, ⟨UsLaw.Cfr.T26.«s1.6045-2», "a/3/ii/A", some 6⟩, ⟨UsLaw.Cfr.T26.«s1.6045-2», "a/3/ii/B", some 7⟩, ⟨UsLaw.Cfr.T26.«s1.6045-2», "a/3/ii/C", some 8⟩, ⟨UsLaw.Cfr.T26.«s1.6045-2», "a/3/ii/D", some 9⟩], quote := "report under section 6042 must be" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6045-2», "h/i", some 61⟩, rules := [{ kind := .effect, who := "section", what := "applies to substitute payments received after December 31, 1984", when := "after December 31, 1984", refs := [⟨UsLaw.Cfr.T26.«s1.6045-2», "b/2/i/G", some 33⟩], quote := "section applies to substitute payments received by" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6045-2», "i", some 61⟩, rules := [{ kind := .effect, who := "section", what := "applies to substitute payments received after December 31, 1984", when := "after December 31, 1984", refs := [⟨UsLaw.Cfr.T26.«s1.6045-2», "b/2/i/G", some 33⟩], quote := "section applies to substitute payments received by" }] }],
     worded := [some 0, some 5, some 6, some 7, some 8, some 9, some 11, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 31, some 32, some 33, some 61] }
 
 noncomputable def c_s1_6045_3 : Coverage :=
@@ -2108,7 +2108,7 @@ noncomputable def c_s1_6050P_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.6050P-2», "f", some 12⟩, rules := [{ kind := .definition, who := "test year", what := "taxable year ending before July 1 of previous calendar year", quote := "test year is a taxable year of" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6050P-2», "g", some 13⟩, rules := [{ kind := .effect, who := "organization", what := "safe harbor eligibility determined taking into account predecessor attributes", cond := ["acquires substantially all trade or business property"], refs := [⟨UsLaw.Cfr.T26.«s1.6050P-2», "b", some 1⟩], quote := "taking into account the test years, reporting" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6050P-2», "h", some 14⟩, rules := [{ kind := .other, who := "IRS", what := "illustrates the rules of this section through examples", quote := "rules of this section are illustrated by" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6050P-2», "h/i", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "applies to discharges of indebtedness occurring on or after January 1, 2005", when := "on or after January 1, 2005", quote := "applies to discharges of indebtedness occurring on" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6050P-2», "i", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "applies to discharges of indebtedness occurring on or after January 1, 2005", when := "on or after January 1, 2005", quote := "applies to discharges of indebtedness occurring on" }] }],
     worded := [some 0, some 1, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s1_6050S_0 : Coverage :=

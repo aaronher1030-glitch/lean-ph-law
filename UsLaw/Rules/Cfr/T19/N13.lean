@@ -44,7 +44,7 @@ noncomputable def c_s142_42 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s142.42»,
     items := [
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "", none⟩, rules := [{ kind := .duty, who := "entry filer", what := "submit signed Line Release Data Loading Sheet application with invoice | to: port director", quote := "entry filer) must submit an application" },
-        { kind := .duty, who := "entry filer", what := "include specified information on separate lines on loading sheet", refs := [⟨UsLaw.Cfr.T19.«s142.42», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s142.42», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s142.42», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s142.42», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s142.42», "e", some 4⟩, ⟨UsLaw.Cfr.T19.«s142.42», "f", some 5⟩, ⟨UsLaw.Cfr.T19.«s142.42», "g", some 6⟩, ⟨UsLaw.Cfr.T19.«s142.42», "h", some 7⟩, ⟨UsLaw.Cfr.T19.«s142.42», "h/i", some 8⟩], quote := "Line Release Data Loading Sheet must" }] },
+        { kind := .duty, who := "entry filer", what := "include specified information on separate lines on loading sheet", refs := [⟨UsLaw.Cfr.T19.«s142.42», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s142.42», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s142.42», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s142.42», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s142.42», "e", some 4⟩, ⟨UsLaw.Cfr.T19.«s142.42», "f", some 5⟩, ⟨UsLaw.Cfr.T19.«s142.42», "g", some 6⟩, ⟨UsLaw.Cfr.T19.«s142.42», "h", some 7⟩, ⟨UsLaw.Cfr.T19.«s142.42», "i", some 8⟩], quote := "Line Release Data Loading Sheet must" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "c", some 2⟩, rules := [] },
@@ -53,7 +53,7 @@ noncomputable def c_s142_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T19.«s142.42», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T19.«s142.42», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s142.42», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s142_43 : Coverage :=

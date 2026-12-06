@@ -783,7 +783,7 @@ noncomputable def c_s151_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s151.101», "f", some 12⟩, rules := [{ kind := .definition, who := "Election", what := "primary, special, and general election", quote := "Election includes a primary, special, and" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s151.101», "g", some 13⟩, rules := [{ kind := .definition, who := "Nonpartisan election", what := "election where no candidate represents party receiving Presidential elector votes", quote := "Nonpartisan election means an election at" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s151.101», "h", some 14⟩, rules := [{ kind := .definition, who := "Partisan", what := "referring to a political party", quote := "Partisan when used as an adjective" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s151.101», "h/i", some 15⟩, rules := [{ kind := .definition, who := "Elective office", what := "office voted upon at election excluding political party office", refs := [⟨UsLaw.Cfr.T5.«s151.101», "f", some 12⟩], quote := "Elective office means any office which" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s151.101», "i", some 15⟩, rules := [{ kind := .definition, who := "Elective office", what := "office voted upon at election excluding political party office", refs := [⟨UsLaw.Cfr.T5.«s151.101», "f", some 12⟩], quote := "Elective office means any office which" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s151_111 : Coverage :=

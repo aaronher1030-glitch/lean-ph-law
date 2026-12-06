@@ -881,10 +881,10 @@ noncomputable def c_s13_209 : Coverage :=
         { kind := .permission, who := "COLEM", what := "require physician's certification before determining special procedures", quote := "" },
         { kind := .permission, who := "blind examinee", what := "have examination questions read aloud and answer orally", quote := "" },
         { kind := .duty, who := "blind examinee", what := "make arrangements with COLEM prior to desired examination date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "h/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "h/i/1", some 11⟩, rules := [{ kind := .power, who := "FCC", what := "administer any examination element itself", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "h/i/2", some 12⟩, rules := [{ kind := .power, who := "FCC", what := "readminister examination element itself or designate another COLEM", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "h/i/3", some 13⟩, rules := [{ kind := .power, who := "FCC", what := "cancel license of licensee failing to appear or failing re-administration", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "i/1", some 11⟩, rules := [{ kind := .power, who := "FCC", what := "administer any examination element itself", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "i/2", some 12⟩, rules := [{ kind := .power, who := "FCC", what := "readminister examination element itself or designate another COLEM", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s13.209», "i/3", some 13⟩, rules := [{ kind := .power, who := "FCC", what := "cancel license of licensee failing to appear or failing re-administration", quote := "" },
         { kind := .duty, who := "FCC", what := "issue license consistent with remaining valid completed elements", when := "license cancelled under this paragraph", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
@@ -1260,7 +1260,7 @@ noncomputable def c_s14_38 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s14.38», "f", some 5⟩, rules := [{ kind := .duty, who := "filing party", what := "provide copies of relied non-Commission authorities not routinely available", quote := "Copies must be provided of all" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s14.38», "g", some 6⟩, rules := [{ kind := .duty, who := "parties", what := "maintain accuracy and completeness of furnished information and authority", when := "before decision rendered on merits", quote := "Parties are responsible for the continuing" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s14.38», "h", some 7⟩, rules := [{ kind := .duty, who := "filing party", what := "cite Commission ruling in standard legal form", quote := "must cite, in standard legal form" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s14.38», "h/i", some 8⟩, rules := [{ kind := .duty, who := "filing party", what := "identify contact information for filing party or attorney", quote := "Pleadings shall identify the name, address" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s14.38», "i", some 8⟩, rules := [{ kind := .duty, who := "filing party", what := "identify contact information for filing party or attorney", quote := "Pleadings shall identify the name, address" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s14_5 : Coverage :=
@@ -1486,7 +1486,7 @@ noncomputable def c_s15_115 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s15.115», "g", some 27⟩, rules := [{ kind := .duty, who := "external device or accessory", what := "comply with operating rule technical and administrative requirements", quote := "comply with the technical and" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s15.115», "h", some 28⟩, rules := [{ kind := .duty, who := "stand-alone switch", what := "maintain specified isolation between antenna and cable inputs", amt := "80 dB, 60 dB, 55 dB", quote := "at least 80 dB from" },
         { kind := .duty, who := "powered stand-alone switch", what := "maintain required isolation when power is disconnected or interrupted", quote := "required isolation shall be maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s15.115», "h/i", some 29⟩, rules := [{ kind := .prohibition, who := "bypass switch or device", what := "attenuate input signal more than 6 dB or 8 dB", amt := "6 dB, 8 dB", quote := "shall not attenuate the input" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s15.115», "i", some 29⟩, rules := [{ kind := .prohibition, who := "bypass switch or device", what := "attenuate input signal more than 6 dB or 8 dB", amt := "6 dB, 8 dB", quote := "shall not attenuate the input" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s15_117 : Coverage :=

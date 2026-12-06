@@ -459,7 +459,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T42.«s3.518», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s3.518», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T42.«s3.518», "c", some 9⟩, ⟨UsLaw.Cfr.T42.«s3.518», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T42.«s3.520», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s3.520», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T42.«s3.520», "h/i", some 11⟩, ⟨UsLaw.Usc.T42.«s405», "e", some 100⟩⟩,
+  ⟨⟨UsLaw.Cfr.T42.«s3.520», "i", some 11⟩, ⟨UsLaw.Usc.T42.«s405», "e", some 100⟩⟩,
   ⟨⟨UsLaw.Cfr.T42.«s3.526», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s3.504», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T42.«s3.534», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s3.404», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T42.«s3.534», "b/1", some 2⟩, ⟨UsLaw.Cfr.T42.«s3.408», "", none⟩⟩,

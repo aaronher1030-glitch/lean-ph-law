@@ -1295,7 +1295,7 @@ noncomputable def c_s190_42 : Coverage :=
         { kind := .duty, who := "claimant", what := "transport merchandise in-bond to port of exportation or destruction", cond := ["examination completed at other port"], quote := "merchandise must be transported in-bond" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s190.42», "g", some 8⟩, rules := [{ kind := .power, who := "appropriate CBP office", what := "permit release without examination or examine to extent determined necessary", quote := "appropriate CBP office may permit release" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s190.42», "h", some 9⟩, rules := [{ kind := .duty, who := "drawback claimant", what := "correctly calculate amount of drawback due", refs := [⟨UsLaw.Cfr.T19.«s190.51», "b", some 25⟩, ⟨UsLaw.Cfr.T19.«s190.53», "", none⟩], quote := "drawback claimant must correctly calculate the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s190.42», "h/i", some 10⟩, rules := [{ kind := .duty, who := "claimants", what := "provide documentary evidence of exportation", refs := [⟨UsLaw.Cfr.T19.«s190.74», "", none⟩], quote := "Claimants must provide documentary evidence of" },
+      { loc := ⟨UsLaw.Cfr.T19.«s190.42», "i", some 10⟩, rules := [{ kind := .duty, who := "claimants", what := "provide documentary evidence of exportation", refs := [⟨UsLaw.Cfr.T19.«s190.74», "", none⟩], quote := "Claimants must provide documentary evidence of" },
         { kind := .permission, who := "claimant", what := "establish exportation by mail as set out in § 190.74", refs := [⟨UsLaw.Cfr.T19.«s190.74», "", none⟩], quote := "claimant may establish exportation by mail" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 

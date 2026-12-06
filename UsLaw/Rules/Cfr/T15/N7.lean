@@ -1394,7 +1394,7 @@ noncomputable def c_s4_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s4.9», "g/3", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T15.«s4.9», "g/4", some 21⟩, rules := [{ kind := .duty, who := "component", what := "give written notice of decision to disclose", cond := ["frivolous designation"], when := "seven working days after receipt", refs := [⟨UsLaw.Cfr.T15.«s4.9», "b", some 3⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s4.9», "h", some 22⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter of disclosure lawsuit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s4.9», "h/i", some 23⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of delay due to submitter", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T15.«s4.9», "i", some 23⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of delay due to submitter", quote := "" },
         { kind := .duty, who := "component", what := "notify requester if submitter files prevention lawsuit", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
@@ -1593,7 +1593,7 @@ noncomputable def c_s400_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s400.21», "g", some 48⟩, rules := [{ kind := .power, who := "Board or Executive Secretary", what := "allow amendment of application", quote := "may allow amendment of an application." },
         { kind := .duty, who := "Board or Executive Secretary", what := "provide minimum 30-day comment period for substantive expansion", cond := ["amendment substantively expands application scope"], quote := "with a minimum comment period of" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s400.21», "h", some 49⟩, rules := [{ kind := .duty, who := "applicant", what := "submit draft application complete except letter or resolution", cond := ["draft application submitted"], refs := [⟨UsLaw.Cfr.T15.«s400.21», "h", some 49⟩], quote := "A draft application must be complete" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s400.21», "h/i", some 50⟩, rules := [{ kind := .duty, who := "applicant", what := "submit complete application via email or prescribed method", refs := [⟨UsLaw.Cfr.T15.«s400.4», "m", some 12⟩], quote := "applicant shall submit the complete application" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s400.21», "i", some 50⟩, rules := [{ kind := .duty, who := "applicant", what := "submit complete application via email or prescribed method", refs := [⟨UsLaw.Cfr.T15.«s400.4», "m", some 12⟩], quote := "applicant shall submit the complete application" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
 
 noncomputable def c_s400_22 : Coverage :=

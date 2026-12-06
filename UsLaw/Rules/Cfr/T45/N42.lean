@@ -342,7 +342,7 @@ noncomputable def c_s2105_35 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2105.35», "f/2/iii", some 10⟩, rules := [{ kind := .effect, who := "noncompliance", what := "excused for length ordered by court", refs := [⟨UsLaw.Cfr.T45.«s2105.67», "", none⟩], quote := "noncompliance is excused for the length" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2105.35», "g", some 11⟩, rules := [{ kind := .exemption, who := "requester", what := "fees under $50 waived unless aggregated", amt := "$50", refs := [⟨UsLaw.Cfr.T45.«s2105.52», "", none⟩], quote := "fee for processing your request is" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2105.35», "h", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "suspend processing if fees unpaid after 30 days", when := "after 30 calendar days", amt := "30 calendar days", quote := "processing of any new or ongoing" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2105.35», "h/i", some 13⟩, rules := [{ kind := .permission, who := "requester", what := "seek assistance to reformulate request", refs := [⟨UsLaw.Cfr.T45.«s2105.63», "", none⟩], quote := "you may wish to seek assistance" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2105.35», "i", some 13⟩, rules := [{ kind := .permission, who := "requester", what := "seek assistance to reformulate request", refs := [⟨UsLaw.Cfr.T45.«s2105.63», "", none⟩], quote := "you may wish to seek assistance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s2105_36 : Coverage :=
@@ -667,7 +667,7 @@ noncomputable def c_s2105_62 : Coverage :=
 noncomputable def c_s2105_63 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s2105.63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s2105.63», "a", some 0⟩, rules := [{ kind := .establishment, who := "FOIA Officer or Public Liaison", what := "assists requesters with service concerns or assistance", refs := [⟨UsLaw.Cfr.T45.«s2105.3», "", none⟩], quote := "Agency has a FOIA Officer or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s2105.63», "a", some 0⟩, rules := [{ kind := .establishment, who := "FOIA Officer or Public Liaison", what := "assists requesters with service concerns or assistance", refs := [⟨UsLaw.Cfr.T45.«s2105.3», "", none⟩, ⟨UsLaw.Cfr.T45.«s2105.35», "i", some 13⟩], quote := "Agency has a FOIA Officer or" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2105.63», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA Public Liaisons", what := "report to Chief FOIA Officer", quote := "FOIA Public Liaisons report to" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2105.63», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA Public Liaisons", what := "assist in reducing delays, increasing transparency, resolving disputes", quote := "responsible for assisting in reducing delays" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2105.63», "d", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "provide list of FOIA Public Liaisons at cfa.gov/foia", quote := "list of the Agency's FOIA" }] }],

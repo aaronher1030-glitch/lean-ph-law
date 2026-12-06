@@ -927,7 +927,7 @@ noncomputable def c_s46_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s46.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Electrical equipment", what := "apparatus, device, or component necessary to electric energy processes", quote := "Electrical equipment means any apparatus, device," }] },
       { loc := ⟨UsLaw.Cfr.T18.«s46.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Produces or supplies", what := "transaction providing electrical equipment or fuel to public utility", quote := "Produces or supplies means any transaction" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s46.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Appointee", what := "person appointed to perform duties or functions described in § 46.4(a)", refs := [⟨UsLaw.Cfr.T18.«s46.4», "a", some 0⟩], quote := "Appointee means any person appointed on" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s46.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Representative", what := "person empowered to transact business or serving as policy advisor", exc := ["attorneys, accountants, architects rendering professional service for fee"], quote := "Representative means any person empowered, through" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s46.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Representative", what := "person empowered to transact business or serving as policy advisor", exc := ["attorneys, accountants, architects rendering professional service for fee"], quote := "Representative means any person empowered, through" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s46_3 : Coverage :=

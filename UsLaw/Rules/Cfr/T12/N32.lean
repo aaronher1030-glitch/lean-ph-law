@@ -939,7 +939,7 @@ noncomputable def c_s1204_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1204.10», "f", some 9⟩, rules := [{ kind := .duty, who := "authorized FHFA or FHFA-OIG employee", what := "make reasonable efforts to ensure record accuracy prior to dissemination", exc := ["disclosures made under FOIA", "otherwise permitted by law"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1204.10», "g", some 10⟩, rules := [{ kind := .duty, who := "authorized FHFA or FHFA-OIG employee", what := "maintain accounting of disclosures in specified form", cond := ["required by Privacy Act"], exc := ["otherwise permitted by law"], refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1204.10», "h", some 11⟩, rules := [{ kind := .duty, who := "authorized FHFA or FHFA-OIG employee", what := "maintain and use records to prevent unauthorized disclosure", exc := ["otherwise permitted by law"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1204.10», "h/i", some 12⟩, rules := [{ kind := .duty, who := "authorized FHFA or FHFA-OIG employee", what := "notify official of record containing impermissible information", exc := ["otherwise permitted by law"], refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1204.10», "i", some 12⟩, rules := [{ kind := .duty, who := "authorized FHFA or FHFA-OIG employee", what := "notify official of record containing impermissible information", exc := ["otherwise permitted by law"], refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1204_11 : Coverage :=

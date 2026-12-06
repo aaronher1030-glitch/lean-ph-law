@@ -465,7 +465,7 @@ noncomputable def c_s1_6109_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "f", some 9⟩, rules := [{ kind := .power, who := "IRS", what := "conduct Federal tax compliance check on PTIN applicant or renewer", quote := "conduct a Federal tax compliance check" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "g", some 10⟩, rules := [{ kind := .definition, who := "tax return preparer", what := "individual compensated for preparing all or substantially all of return", scope := "d, e, f", refs := [⟨UsLaw.Cfr.T26.«s301.7701-15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s301.7701-15», "f", some 24⟩], quote := "means any individual who is compensated" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "h", some 11⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "prescribe exceptions to section requirements and specify qualifying tax returns", quote := "prescribe exceptions to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "h/i", some 12⟩, rules := [{ kind := .effect, who := "§", what := "paragraph applicability and effective dates as specified", quote := "Paragraph (a)(1) of this section is applicable" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "i", some 12⟩, rules := [{ kind := .effect, who := "§", what := "paragraph applicability and effective dates as specified", quote := "Paragraph (a)(1) of this section is applicable" }] }],
     worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1_6109_2A : Coverage :=
@@ -1742,7 +1742,7 @@ noncomputable def c_s1_62_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-1», "c/1", some 3⟩, rules := [{ kind := .effect, who := "taxpayer", what := "include deductions set forth in § 1.62-1T(c)", refs := [⟨UsLaw.Cfr.T26.«s1.62-1T», "c", some 8⟩], quote := "Deductions set forth in § 1.62-1T(c)" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-1», "c/2", some 4⟩, rules := [{ kind := .effect, who := "taxpayer", what := "include reimbursed employee expenses under reimbursement arrangement", refs := [⟨UsLaw.Cfr.T26.«s1.62-2», "", none⟩], quote := "Deductions allowable under part VI" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-1», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.62-1», "h/i", some 10⟩, rules := [{ kind := .effect, who := "taxpayer", what := "paragraph (c) effective for taxable years beginning after 1988", when := "taxable years beginning on or after January 1, 1989", refs := [⟨UsLaw.Cfr.T26.«s1.62-1», "c", some 2⟩], quote := "Paragraph (c) of this section is effective" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.62-1», "i", some 10⟩, rules := [{ kind := .effect, who := "taxpayer", what := "paragraph (c) effective for taxable years beginning after 1988", when := "taxable years beginning on or after January 1, 1989", refs := [⟨UsLaw.Cfr.T26.«s1.62-1», "c", some 2⟩], quote := "Paragraph (c) of this section is effective" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 10] }
 
 noncomputable def c_s1_62_1T : Coverage :=

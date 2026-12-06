@@ -21,6 +21,17 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Cfr.T40.N29
 open UsLaw
 
+noncomputable def c_s22_25 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s22.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s22.25», "", none⟩, rules := [{ kind := .procedure, who := "hearing", what := "be transcribed verbatim", quote := "" },
+        { kind := .duty, who := "reporter", what := "transmit original, copies, and Presiding Officer copy of transcript", when := "promptly following taking of last evidence", quote := "" },
+        { kind := .duty, who := "reporter", what := "accompany each transcript copy with certificate of service", quote := "" },
+        { kind := .duty, who := "Regional Hearing Clerk", what := "notify parties of transcript availability and furnish copy upon reproduction payment", exc := ["party shows cost is unduly burdensome"], quote := "" },
+        { kind := .right, who := "non-party", what := "receive transcript copy upon payment of reproduction fee", exc := ["ordered kept confidential by Presiding Officer"], quote := "" },
+        { kind := .permission, who := "party", what := "file motion to conform transcript to actual testimony", when := "within 30 days after receipt, or 45 days after notification", quote := "" }] }],
+    worded := [none] }
+
 noncomputable def c_s22_26 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s22.26»,
     items := [
@@ -478,7 +489,7 @@ noncomputable def c_s220_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s220.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Sewage Treatment Works", what := "publicly owned or regulated municipal or domestic waste treatment facilities", quote := "Sewage Treatment Works means municipal or" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s220.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Criteria", what := "criteria set forth in part 227 of subchapter H", quote := "Criteria means the criteria set forth" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s220.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Dredged Material Permit", what := "permit issued or federal project reviewed under section 103", quote := "Dredged Material Permit means a permit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s220.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "other terms", what := "meanings assigned to them by the Act", quote := "all other terms shall have the" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s220.2», "i", some 8⟩, rules := [{ kind := .definition, who := "other terms", what := "meanings assigned to them by the Act", quote := "all other terms shall have the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_3 : Coverage :=
@@ -2358,25 +2369,11 @@ noncomputable def c_s230_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s230.11», "h/2", some 23⟩, rules := [{ kind := .other, who := "permitting authority", what := "consider secondary impacts of activities on fast lands within waters", quote := "Activities to be conducted on fast land" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23] }
 
-noncomputable def c_s230_12 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s230.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify proposed disposal site as complying with Guidelines", quote := "Specified as complying with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify site as complying with inclusion of appropriate discharge conditions", quote := "Specified as complying with the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify site as failing to comply", cond := ["practicable less adverse alternative exists without significant adverse consequences"], quote := "Specified as failing to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify site as failing to comply", cond := ["proposed discharge results in significant degradation under 230.10(b) or (c)"], refs := [⟨UsLaw.Cfr.T40.«s230.10», "b", some 8⟩, ⟨UsLaw.Cfr.T40.«s230.10», "c", some 13⟩], quote := "Specified as failing to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify site as failing to comply", cond := ["proposed discharge lacks all appropriate practicable minimization measures"], quote := "Specified as failing to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "permitting authority", what := "specify site as failing to comply", cond := ["insufficient information exists to make reasonable compliance judgment"], quote := "Specified as failing to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s230.12», "b", some 8⟩, rules := [{ kind := .duty, who := "permitting authority", what := "set forth findings in writing and make available to applicant", refs := [⟨UsLaw.Cfr.T40.«s230.11», "", none⟩], quote := "Findings under this section shall be set" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def all : List Coverage := [c_s22_26, c_s22_27, c_s22_28, c_s22_29, c_s22_3, c_s22_30, c_s22_31, c_s22_32, c_s22_34, c_s22_35, c_s22_37, c_s22_38, c_s22_39, c_s22_4, c_s22_41, c_s22_42, c_s22_43, c_s22_44, c_s22_45, c_s22_5, c_s22_50, c_s22_51, c_s22_52, c_s22_6, c_s22_7, c_s22_8, c_s22_9, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3, c_s223_4, c_s223_5, c_s224_1, c_s224_2, c_s225_1, c_s225_2, c_s225_3, c_s225_4, c_s227_1, c_s227_10, c_s227_11, c_s227_12, c_s227_13, c_s227_14, c_s227_15, c_s227_16, c_s227_17, c_s227_18, c_s227_19, c_s227_2, c_s227_20, c_s227_21, c_s227_22, c_s227_27, c_s227_28, c_s227_29, c_s227_3, c_s227_30, c_s227_31, c_s227_32, c_s227_4, c_s227_5, c_s227_6, c_s227_7, c_s227_8, c_s227_9, c_s228_1, c_s228_10, c_s228_11, c_s228_13, c_s228_15__part1, c_s228_15__part2, c_s228_15__part3, c_s228_2, c_s228_3, c_s228_4, c_s228_5, c_s228_6, c_s228_7, c_s228_8, c_s228_9, c_s229_1, c_s229_2, c_s229_3, c_s23_1, c_s23_10, c_s23_11, c_s23_12, c_s23_2, c_s23_3, c_s23_4, c_s23_5, c_s23_6, c_s23_7, c_s23_8, c_s23_9, c_s230_1, c_s230_10, c_s230_11, c_s230_12]
+noncomputable def all : List Coverage := [c_s22_25, c_s22_26, c_s22_27, c_s22_28, c_s22_29, c_s22_3, c_s22_30, c_s22_31, c_s22_32, c_s22_34, c_s22_35, c_s22_37, c_s22_38, c_s22_39, c_s22_4, c_s22_41, c_s22_42, c_s22_43, c_s22_44, c_s22_45, c_s22_5, c_s22_50, c_s22_51, c_s22_52, c_s22_6, c_s22_7, c_s22_8, c_s22_9, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3, c_s223_4, c_s223_5, c_s224_1, c_s224_2, c_s225_1, c_s225_2, c_s225_3, c_s225_4, c_s227_1, c_s227_10, c_s227_11, c_s227_12, c_s227_13, c_s227_14, c_s227_15, c_s227_16, c_s227_17, c_s227_18, c_s227_19, c_s227_2, c_s227_20, c_s227_21, c_s227_22, c_s227_27, c_s227_28, c_s227_29, c_s227_3, c_s227_30, c_s227_31, c_s227_32, c_s227_4, c_s227_5, c_s227_6, c_s227_7, c_s227_8, c_s227_9, c_s228_1, c_s228_10, c_s228_11, c_s228_13, c_s228_15__part1, c_s228_15__part2, c_s228_15__part3, c_s228_2, c_s228_3, c_s228_4, c_s228_5, c_s228_6, c_s228_7, c_s228_8, c_s228_9, c_s229_1, c_s229_2, c_s229_3, c_s23_1, c_s23_10, c_s23_11, c_s23_12, c_s23_2, c_s23_3, c_s23_4, c_s23_5, c_s23_6, c_s23_7, c_s23_8, c_s23_9, c_s230_1, c_s230_10, c_s230_11]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s22_26, c_s22_27, c_s22_28, c_s22_29, c_s22_3, c_s22_30, c_s22_31, c_s22_32, c_s22_34, c_s22_35, c_s22_37, c_s22_38, c_s22_39, c_s22_4, c_s22_41, c_s22_42, c_s22_43, c_s22_44, c_s22_45, c_s22_5, c_s22_50, c_s22_51, c_s22_52, c_s22_6, c_s22_7, c_s22_8, c_s22_9, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s22_25, c_s22_26, c_s22_27, c_s22_28, c_s22_29, c_s22_3, c_s22_30, c_s22_31, c_s22_32, c_s22_34, c_s22_35, c_s22_37, c_s22_38, c_s22_39, c_s22_4, c_s22_41, c_s22_42, c_s22_43, c_s22_44, c_s22_45, c_s22_5, c_s22_50, c_s22_51, c_s22_52, c_s22_6, c_s22_7, c_s22_8, c_s22_9, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s221_1, c_s221_2, c_s221_3, c_s221_4, c_s221_5, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_2, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s223_4, c_s223_5, c_s224_1, c_s224_2, c_s225_1, c_s225_2, c_s225_3, c_s225_4, c_s227_1, c_s227_10, c_s227_11, c_s227_12, c_s227_13, c_s227_14, c_s227_15, c_s227_16, c_s227_17, c_s227_18, c_s227_19, c_s227_2, c_s227_20, c_s227_21, c_s227_22, c_s227_27, c_s227_28, c_s227_29, c_s227_3, c_s227_30, c_s227_31, c_s227_32, c_s227_4, c_s227_5, c_s227_6, c_s227_7, c_s227_8, c_s227_9, c_s228_1, c_s228_10, c_s228_11, c_s228_13, c_s228_15__part1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s228_15__part2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s228_15__part3, c_s228_2, c_s228_3, c_s228_4, c_s228_5, c_s228_6, c_s228_7, c_s228_8, c_s228_9, c_s229_1, c_s229_2, c_s229_3, c_s23_1, c_s23_10, c_s23_11, c_s23_12, c_s23_2, c_s23_3, c_s23_4, c_s23_5, c_s23_6, c_s23_7, c_s23_8, c_s23_9, c_s230_1, c_s230_10, c_s230_11, c_s230_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s228_15__part3, c_s228_2, c_s228_3, c_s228_4, c_s228_5, c_s228_6, c_s228_7, c_s228_8, c_s228_9, c_s229_1, c_s229_2, c_s229_3, c_s23_1, c_s23_10, c_s23_11, c_s23_12, c_s23_2, c_s23_3, c_s23_4, c_s23_5, c_s23_6, c_s23_7, c_s23_8, c_s23_9, c_s230_1, c_s230_10, c_s230_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N29

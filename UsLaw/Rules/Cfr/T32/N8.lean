@@ -871,7 +871,7 @@ noncomputable def c_s811_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s811.5», "f", some 5⟩, rules := [{ kind := .exemption, who := "Armed Forces casualty members next of kin", what := "exempt from fees for related nonclassified materials", refs := [⟨UsLaw.Cfr.T32.«s811.5», "", none⟩], quote := "Armed Forces members with a casualty status," }] },
       { loc := ⟨UsLaw.Cfr.T32.«s811.5», "g", some 6⟩, rules := [{ kind := .exemption, who := "general public", what := "exempt from fees when SAF/PA promotes Air Force interest", refs := [⟨UsLaw.Cfr.T32.«s811.5», "", none⟩], quote := "when SAF/PA determines that VI materials" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s811.5», "h", some 7⟩, rules := [{ kind := .exemption, who := "incidental or occasional requesters", what := "exempt from fees when fees would be inappropriate", refs := [⟨UsLaw.Cfr.T32.«s811.5», "", none⟩], quote := "Incidental or occasional requests for VI" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s811.5», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "Legitimate news organizations", what := "exempt from fees for informative news productions", refs := [⟨UsLaw.Cfr.T32.«s811.5», "", none⟩], quote := "Legitimate news organizations working on news" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s811.5», "i", some 8⟩, rules := [{ kind := .exemption, who := "Legitimate news organizations", what := "exempt from fees for informative news productions", refs := [⟨UsLaw.Cfr.T32.«s811.5», "", none⟩], quote := "Legitimate news organizations working on news" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s811_6 : Coverage :=
@@ -968,7 +968,7 @@ noncomputable def c_s842_104 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s842.104», "f", some 7⟩, rules := [{ kind := .definition, who := "Third party", what := "entity indebted to US for injured party's care", quote := "Third party. An individual, partnership" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s842.104», "g", some 8⟩, rules := [{ kind := .definition, who := "Waiver", what := "voluntary relinquishment of US right to collect", quote := "Waiver. The voluntary relinquishment by the" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s842.104», "h", some 9⟩, rules := [{ kind := .definition, who := "Accrued pay", what := "total pay accrued to unable active duty member", quote := "Accrued pay. The total of all" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s842.104», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Future care", what := "medical care reasonably expected in future treatment", quote := "Future care. Medical care reasonably expected" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s842.104», "i", some 10⟩, rules := [{ kind := .definition, who := "Future care", what := "medical care reasonably expected in future treatment", quote := "Future care. Medical care reasonably expected" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s842_105 : Coverage :=
@@ -1167,7 +1167,7 @@ noncomputable def c_s842_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s842.12», "f", some 5⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for reimbursement for bad checks", quote := "Claims for reimbursement for bad checks" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s842.12», "g", some 6⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for larceny, forgery, deceit without riot", quote := "wrongful taking stemming from larceny, forgery or deceit" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s842.12», "h", some 7⟩, rules := [{ kind := .effect, who := "claim", what := "not payable against Air National Guard members", exc := ["performing duty under Title 10 U.S.C."], quote := "Claims against Air National Guard members unless" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s842.12», "h/i", some 8⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for indirect, consequential, or remote damages", quote := "Claims for indirect, consequential or remote damages" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s842.12», "i", some 8⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for indirect, consequential, or remote damages", quote := "Claims for indirect, consequential or remote damages" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s842_120 : Coverage :=

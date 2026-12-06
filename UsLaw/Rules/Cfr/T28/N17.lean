@@ -651,7 +651,7 @@ noncomputable def c_s541_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s541.7», "f", some 12⟩, rules := [{ kind := .power, who := "UDC", what := "impose available sanctions in Tables 1 and 2", exc := ["good time, FSA credits, segregation, fines"], refs := [⟨UsLaw.Cfr.T28.«s541.3», "", none⟩], quote := "UDC can impose any of the" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s541.7», "g", some 13⟩, rules := [{ kind := .duty, who := "UDC", what := "advise inmate of DHO hearing rights", cond := ["UDC refers incident report to DHO"], refs := [⟨UsLaw.Cfr.T28.«s541.8», "", none⟩], quote := "UDC will advise you of your" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s541.7», "h", some 14⟩, rules := [{ kind := .right, who := "inmate", what := "receive written copy of UDC decision", when := "following review of incident report", quote := "You will receive a written copy" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s541.7», "h/i", some 15⟩, rules := [{ kind := .right, who := "inmate", what := "appeal UDC actions through Administrative Remedy Program", quote := "You may appeal the UDC's action(s)" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s541.7», "i", some 15⟩, rules := [{ kind := .right, who := "inmate", what := "appeal UDC actions through Administrative Remedy Program", quote := "You may appeal the UDC's action(s)" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s541_8 : Coverage :=
@@ -1334,7 +1334,7 @@ noncomputable def c_s545_26 : Coverage :=
         { kind := .permission, who := "supervisor", what := "recommend special bonus for exceptional temporary job performance", quote := "supervisor may recommend that the inmate" },
         { kind := .duty, who := "supervisor", what := "forward written justification for special bonus to Department Head", quote := "Written justification for the special bonus" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s545.26», "h", some 10⟩, rules := [{ kind := .effect, who := "inmate", what := "performance pay becomes vested once earned", quote := "performance pay, once earned, becomes" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s545.26», "h/i", some 11⟩, rules := [{ kind := .duty, who := "Bureau", what := "notify each inmate in performance pay status of monthly earnings", quote := "Each inmate in performance pay status" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s545.26», "i", some 11⟩, rules := [{ kind := .duty, who := "Bureau", what := "notify each inmate in performance pay status of monthly earnings", quote := "Each inmate in performance pay status" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s545_27 : Coverage :=

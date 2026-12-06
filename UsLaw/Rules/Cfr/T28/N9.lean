@@ -661,7 +661,7 @@ noncomputable def c_s25_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s25.8», "g/2/ii", some 24⟩, rules := [{ kind := .duty, who := "NICS Representative", what := "provide only Pass, Pending, or Did Not Pass", scope := "FHC checks", quote := "only provide a response of “Pass,”" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s25.8», "g/3", some 25⟩, rules := [{ kind := .duty, who := "FBI", what := "periodically monitor telephone inquiries", quote := "FBI will periodically monitor telephone inquiries" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s25.8», "h", some 26⟩, rules := [{ kind := .duty, who := "NICS", what := "automatically log all electronic transactions in Audit Log", refs := [⟨UsLaw.Cfr.T28.«s25.9», "b", some 1⟩], quote := "automatically logged in the NICS Audit" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s25.8», "h/i", some 27⟩, rules := [{ kind := .duty, who := "FBI", what := "monitor and enforce NICS user security compliance", refs := [⟨UsLaw.Cfr.T28.«s25.8», "", none⟩], quote := "FBI will monitor and enforce compliance" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s25.8», "i", some 27⟩, rules := [{ kind := .duty, who := "FBI", what := "monitor and enforce NICS user security compliance", refs := [⟨UsLaw.Cfr.T28.«s25.8», "", none⟩], quote := "FBI will monitor and enforce compliance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s25_9 : Coverage :=

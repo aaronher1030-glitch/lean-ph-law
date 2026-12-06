@@ -1303,7 +1303,7 @@ noncomputable def c_s1301_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1301.25», "f/3", some 20⟩, rules := [{ kind := .prohibition, who := "registered pharmacy", what := "must not exceed dosage unit limits under 1307.11(a)(1)(iv) and (b)", refs := [⟨UsLaw.Cfr.T21.«s1301.25», "f", some 17⟩, ⟨UsLaw.Cfr.T21.«s1307.11», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T21.«s1307.11», "b", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1301.25», "g", some 21⟩, rules := [{ kind := .effect, who := "owners or operators", what := "not deemed to possess, dispense, import, or export controlled substances", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1301.25», "h", some 22⟩, rules := [{ kind := .duty, who := "Master of a vessel", what := "prepare annual accounting report and file or maintain and deliver", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1301.25», "h/i", some 23⟩, rules := [{ kind := .prohibition, who := "person acquiring or possessing", what := "distribute controlled substances only to persons under medical officer supervision", exc := ["in accordance with part 1317"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s1301.25», "i", some 23⟩, rules := [{ kind := .prohibition, who := "person acquiring or possessing", what := "distribute controlled substances only to persons under medical officer supervision", exc := ["in accordance with part 1317"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1301_26 : Coverage :=
@@ -1439,7 +1439,7 @@ noncomputable def c_s1301_36 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1301.36», "h", some 15⟩, rules := [{ kind := .effect, who := "suspension", what := "continues until conclusion of proceedings unless withdrawn or dissolved", quote := "Any suspension shall continue in effect until" },
         { kind := .permission, who := "registrant", what := "request hearing at earlier time than specified in show cause", refs := [⟨UsLaw.Cfr.T21.«s1301.37», "", none⟩, ⟨UsLaw.Cfr.T21.«s1301.36», "e", some 8⟩], quote := "may request a hearing on the revocation" },
         { kind := .duty, who := "Administrator", what := "grant request and fix date for hearing as early as possible", quote := "This request shall be granted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1301.36», "h/i", some 16⟩, rules := [{ kind := .effect, who := "existing registration", what := "automatically extended until Administrator issues order on reregistration", cond := ["application filed at least 45 days prior", "no order issued"], quote := "shall automatically be extended and continue in" },
+      { loc := ⟨UsLaw.Cfr.T21.«s1301.36», "i", some 16⟩, rules := [{ kind := .effect, who := "existing registration", what := "automatically extended until Administrator issues order on reregistration", cond := ["application filed at least 45 days prior", "no order issued"], quote := "shall automatically be extended and continue in" },
         { kind := .power, who := "Administrator", what := "extend other existing registration", cond := ["extension not inconsistent with public health and safety"], quote := "may extend any other existing registration under" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 

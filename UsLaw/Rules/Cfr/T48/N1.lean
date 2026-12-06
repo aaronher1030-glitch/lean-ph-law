@@ -374,7 +374,7 @@ noncomputable def c_s11_603 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s11.603», "f", some 5⟩, rules := [{ kind := .duty, who := "contracting officers", what := "follow agency procedural instructions on rated orders", quote := "Contracting officers shall follow agency procedural" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s11.603», "g", some 6⟩, rules := [{ kind := .duty, who := "contracting officers, contractors, or subcontractors", what := "seek special priorities assistance promptly when facing DPAS difficulties", refs := [⟨UsLaw.Cfr.T15.«s700.50», "", none⟩, ⟨UsLaw.Cfr.T15.«s700.80», "", none⟩], quote := "should promptly seek special priorities assistance" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s11.603», "h", some 7⟩, rules := [{ kind := .power, who := "Department of Commerce", what := "take official actions to enforce DPAS", refs := [⟨UsLaw.Cfr.T15.«s700.60», "", none⟩], quote := "Department of Commerce may take specific" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s11.603», "h/i", some 8⟩, rules := [{ kind := .duty, who := "contracting officers", what := "report DPAS violations promptly to Commerce Department", quote := "Contracting officers shall report promptly any" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s11.603», "i", some 8⟩, rules := [{ kind := .duty, who := "contracting officers", what := "report DPAS violations promptly to Commerce Department", quote := "Contracting officers shall report promptly any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s11_604 : Coverage :=

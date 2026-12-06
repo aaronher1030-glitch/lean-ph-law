@@ -3589,7 +3589,7 @@ noncomputable def c_s1926_300 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1926.300», "b/4/iv/f", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.300», "b/4/iv/g", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.300», "b/4/iv/h", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1926.300», "b/4/iv/h/i", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "guard blades of fan when periphery is under 7 feet high", cond := ["periphery of blades is under 7 feet"], quote := "blades shall be guarded" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1926.300», "b/4/iv/i", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "guard blades of fan when periphery is under 7 feet high", cond := ["periphery of blades is under 7 feet"], quote := "blades shall be guarded" }] }],
     worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1926_301 : Coverage :=

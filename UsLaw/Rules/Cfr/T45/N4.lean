@@ -186,7 +186,7 @@ noncomputable def c_s1177_16 : Coverage :=
 noncomputable def c_s1177_17 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s1177.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "a", some 0⟩, rules := [{ kind := .duty, who := "NEH", what := "charge interest, penalties, and administrative costs", exc := ["/us/cfr/t45/s1177.17/g", "/us/cfr/t45/s1177.17/h", "/us/cfr/t45/s1177.17/h/i"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "NEH will charge interest, penalties" },
+      { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "a", some 0⟩, rules := [{ kind := .duty, who := "NEH", what := "charge interest, penalties, and administrative costs", exc := ["/us/cfr/t45/s1177.17/g", "/us/cfr/t45/s1177.17/h", "/us/cfr/t45/s1177.17/i"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "NEH will charge interest, penalties" },
         { kind := .duty, who := "NEH", what := "send written notice explaining agency charges requirements", exc := ["included in contractual or repayment agreement"], quote := "NEH will mail or hand-deliver a written notice" },
         { kind := .effect, who := "charges", what := "continue to accrue until paid or resolved", quote := "These charges shall continue to accrue" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "b", some 1⟩, rules := [] },
@@ -212,7 +212,7 @@ noncomputable def c_s1177_17 : Coverage :=
         { kind := .power, who := "NEH", what := "extend thirty-day waiver period case-by-case", quote := "NEH may extend this thirty-day period" },
         { kind := .power, who := "NEH", what := "waive interest, penalties, and costs under standards", quote := "NEH may waive interest, penalties, and administrative" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "h", some 10⟩, rules := [{ kind := .prohibition, who := "NEH", what := "suspend assessment of charges during review", exc := ["suspended collection activity under 1177.29"], refs := [⟨UsLaw.Cfr.T45.«s1177.29», "", none⟩], quote := "NEH will not suspend the assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "h/i", some 11⟩, rules := [{ kind := .power, who := "NEH", what := "impose interest and charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "NEH is authorized to impose interest" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1177.17», "i", some 11⟩, rules := [{ kind := .power, who := "NEH", what := "impose interest and charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "NEH is authorized to impose interest" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1177_18 : Coverage :=

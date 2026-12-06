@@ -388,7 +388,7 @@ noncomputable def c_s1025_320 : Coverage :=
         { kind := .effect, who := "insurance company, director, officer, employee, or agent", what := "protected from liability for disclosures under 31 USC 5318(g)(3)", refs := [⟨UsLaw.Usc.T31.«s5318», "g/3", some 43⟩], quote := "shall be protected from liability to" },
         { kind := .power, who := "FinCEN or its delegatees", what := "examine insurance companies for compliance with this section", quote := "examined by FinCEN or its delegatees" },
         { kind := .effect, who := "insurance company registered as broker-dealer", what := "deemed compliant with section if complying with section 1023.320", refs := [⟨UsLaw.Cfr.T31.«s1023.320», "", none⟩], quote := "deemed to have satisfied the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s1025.320», "h/i", some 29⟩, rules := [{ kind := .effect, who := "section 1025.320", what := "applies to transactions occurring after May 2 2006", when := "after May 2, 2006", scope := "/us/cfr/t31/s1025.320", quote := "section applies to transactions occurring after" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s1025.320», "i", some 29⟩, rules := [{ kind := .effect, who := "section 1025.320", what := "applies to transactions occurring after May 2 2006", when := "after May 2, 2006", scope := "/us/cfr/t31/s1025.320", quote := "section applies to transactions occurring after" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 29] }
 
 noncomputable def c_s1025_330 : Coverage :=

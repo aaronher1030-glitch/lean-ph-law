@@ -1634,7 +1634,7 @@ noncomputable def c_s82_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s82.14», "f", some 13⟩, rules := [{ kind := .duty, who := "person cleaning and disinfecting vehicles", what := "clean and disinfect vehicles under official inspection and presence", refs := [⟨UsLaw.Cfr.T9.«s82.14», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s82.14», "g", some 14⟩, rules := [{ kind := .duty, who := "person handling equipment", what := "incinerate, or clean and disinfect equipment under official supervision", refs := [⟨UsLaw.Cfr.T9.«s82.14», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s82.14», "h", some 15⟩, rules := [{ kind := .duty, who := "person handling premises", what := "clean and disinfect premises under official inspection and presence", refs := [⟨UsLaw.Cfr.T9.«s82.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s82.14», "h/i", some 16⟩, rules := [{ kind := .effect, who := "quarantined area", what := "area not released from quarantine until satisfactory followup surveillance", refs := [⟨UsLaw.Cfr.T9.«s82.14», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s82.14», "i", some 16⟩, rules := [{ kind := .effect, who := "quarantined area", what := "area not released from quarantine until satisfactory followup surveillance", refs := [⟨UsLaw.Cfr.T9.«s82.14», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s82_15 : Coverage :=

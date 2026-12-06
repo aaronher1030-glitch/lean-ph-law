@@ -211,7 +211,7 @@ noncomputable def c_s1_306_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.306-3», "g/2", some 8⟩, rules := [{ kind := .effect, who := "stock", what := "ratable share of dividend determined by higher of times", cond := ["substantial change in terms and conditions"], quote := "ratable share of the amount which" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.306-3», "g/3", some 9⟩, rules := [{ kind := .effect, who := "stock", what := "section 306(c)(2) inapplicable if dividend at either time", cond := ["substantial change in terms and conditions"], refs := [⟨UsLaw.Usc.T26.«s306», "c/2", some 30⟩], quote := "Section 306(c)(2) shall be inapplicable" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.306-3», "h", some 10⟩, rules := [{ kind := .effect, who := "amount treated as ordinary income", what := "treated as from same source as cash dividend", refs := [⟨UsLaw.Usc.T26.«s306», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T26.«s871», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s881», "a", some 0⟩], quote := "derived from the same source as would" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.306-3», "h/i", some 11⟩, rules := [{ kind := .exemption, who := "stock", what := "section 306 inapplicable to stock received before June 22 1954", refs := [⟨UsLaw.Usc.T26.«s306», "", none⟩], quote := "Section 306 shall be inapplicable to" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.306-3», "i", some 11⟩, rules := [{ kind := .exemption, who := "stock", what := "section 306 inapplicable to stock received before June 22 1954", refs := [⟨UsLaw.Usc.T26.«s306», "", none⟩], quote := "Section 306 shall be inapplicable to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1_306_4 : Coverage :=

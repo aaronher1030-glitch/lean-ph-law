@@ -90,7 +90,7 @@ noncomputable def c_s3_88 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s3.88», "f", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "separate enclosure from predator animals so nonhuman primate cannot touch or see", quote := "placed far enough away from animals that" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s3.88», "g", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "position enclosures to allow quick and easy removal in emergency", quote := "positioned in the primary conveyance in a" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s3.88», "h", some 7⟩, rules := [{ kind := .duty, who := "carrier", what := "keep interior of animal cargo space clean", quote := "interior of the animal cargo space must" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s3.88», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "carrier", what := "transport nonhuman primates with materials or devices likely to cause harm", quote := "must not be transported with any material" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s3.88», "i", some 8⟩, rules := [{ kind := .prohibition, who := "carrier", what := "transport nonhuman primates with materials or devices likely to cause harm", quote := "must not be transported with any material" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3_89 : Coverage :=

@@ -442,7 +442,7 @@ noncomputable def c_s164_141_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s164.141-3», "g", some 17⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "perform production inspections at least annually", when := "at least annually", quote := "Production inspections must be performed" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s164.141-3», "h", some 18⟩, rules := [{ kind := .duty, who := "independent laboratory", what := "prepare procedures and fire test report", quote := "independent laboratory must prepare production" },
         { kind := .duty, who := "independent laboratory", what := "furnish manufacturer with three copies of each", when := "upon completion of required testing", amt := "3 copies", quote := "must furnish the manufacturer with three" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s164.141-3», "h/i", some 19⟩, rules := [{ kind := .duty, who := "shipper", what := "ship approved materials in packaging marked with required information", quote := "Materials approved under this subpart must" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s164.141-3», "i", some 19⟩, rules := [{ kind := .duty, who := "shipper", what := "ship approved materials in packaging marked with required information", quote := "Materials approved under this subpart must" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s164_141_4 : Coverage :=

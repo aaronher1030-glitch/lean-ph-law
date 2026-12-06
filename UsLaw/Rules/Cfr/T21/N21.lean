@@ -257,7 +257,7 @@ noncomputable def c_s58_90 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s58.90», "g", some 6⟩, rules := [{ kind := .duty, who := "testing facility", what := "periodically analyze animal feed and water for contaminants", quote := "Feed and water used for the animals" },
         { kind := .duty, who := "testing facility", what := "maintain feed and water analysis documentation as raw data", quote := "Documentation of such analyses shall be maintained" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s58.90», "h", some 7⟩, rules := [{ kind := .duty, who := "testing facility", what := "provide non-interfering bedding changed often to keep dry", quote := "Bedding used in animal cages or pens" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s58.90», "h/i", some 8⟩, rules := [{ kind := .duty, who := "testing facility", what := "document use of pest control materials", cond := ["pest control materials are used"], quote := "If any pest control materials are used" },
+      { loc := ⟨UsLaw.Cfr.T21.«s58.90», "i", some 8⟩, rules := [{ kind := .duty, who := "testing facility", what := "document use of pest control materials", cond := ["pest control materials are used"], quote := "If any pest control materials are used" },
         { kind := .prohibition, who := "testing facility", what := "use cleaning and pest control materials interfering with study", quote := "Cleaning and pest control materials that interfere" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 

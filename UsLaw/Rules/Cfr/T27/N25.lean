@@ -1,5 +1,6 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T19.S4
 import UsLaw.Cfr.T27.S11
 import UsLaw.Cfr.T27.S6
 import UsLaw.Cfr.T27.S7
@@ -961,7 +962,7 @@ noncomputable def c_s41_11 : Coverage :=
         { kind := .definition, who := "Processed tobacco", what := "tobacco that has undergone processing, excluding tobacco products", quote := "Processed tobacco. Processed tobacco is any tobacco" },
         { kind := .definition, who := "Records", what := "accounts, books, documents, and computer programs meeting specified criteria", refs := [⟨UsLaw.Cfr.T27.«s41.11», "3/i", some 5⟩, ⟨UsLaw.Cfr.T27.«s41.11», "3/ii", some 6⟩, ⟨UsLaw.Cfr.T27.«s41.11», "3/iii", some 7⟩, ⟨UsLaw.Cfr.T27.«s41.11», "3/iv", some 8⟩, ⟨UsLaw.Cfr.T27.«s41.11», "3/v", some 9⟩], quote := "Records. The accounts, books, correspondence, declarations," },
         { kind := .definition, who := "Relanding", what := "importing back tobacco products previously manufactured and exported", quote := "" },
-        { kind := .definition, who := "Removal or remove", what := "removal from factory, bond, customs custody, or smuggling", refs := [⟨UsLaw.Usc.T26.«s5704», "", none⟩], quote := "" },
+        { kind := .definition, who := "Removal or remove", what := "removal from factory, bond, customs custody, or smuggling", refs := [⟨UsLaw.Cfr.T19.«s141.0a», "i", some 11⟩, ⟨UsLaw.Usc.T26.«s5704», "", none⟩], quote := "" },
         { kind := .definition, who := "Roll-your-own tobacco", what := "tobacco suitable for making cigarettes or cigars", quote := "" },
         { kind := .definition, who := "Sale price", what := "price for which large cigars are sold by importer", refs := [⟨UsLaw.Cfr.T27.«s41.39», "", none⟩], quote := "" },
         { kind := .definition, who := "Small cigarettes", what := "cigarettes weighing not more than three pounds per thousand", amt := "3 lb / 1000", quote := "" },

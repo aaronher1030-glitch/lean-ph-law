@@ -943,7 +943,7 @@ noncomputable def c_s1005_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s1005.9», "f", some 8⟩, rules := [{ kind := .permission, who := "party", what := "file opposition or response within 15 days", when := "within 15 days after motion served", quote := "file an opposition or other response" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s1005.9», "g", some 9⟩, rules := [{ kind := .duty, who := "party seeking subpoena", what := "serve subpoena by personal delivery or certified mail", cond := ["motion requesting subpoena is granted"], quote := "serve it by delivery to the" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s1005.9», "h", some 10⟩, rules := [{ kind := .permission, who := "subpoenaed individual", what := "file motion to quash with ALJ", when := "within 10 days after service", quote := "file with the ALJ a motion" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s1005.9», "h/i", some 11⟩, rules := [{ kind := .effect, who := "remedy for contumacy", what := "specified exclusively in section 205(e) Social Security Act", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s1005.9», "i", some 11⟩, rules := [{ kind := .effect, who := "remedy for contumacy", what := "specified exclusively in section 205(e) Social Security Act", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1006_1 : Coverage :=

@@ -1023,7 +1023,7 @@ noncomputable def c_s370_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s370.3», "f/7", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T37.«s370.3», "g", some 26⟩, rules := [{ kind := .prohibition, who := "Copyright owners, agents, Collectives", what := "disseminate or misuse Report of Use information without express consent", quote := "shall not disseminate information in the Reports" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s370.3», "h", some 27⟩, rules := [{ kind := .duty, who := "compulsory licensees", what := "keep and retain copy of Report of Use for three years", amt := "3 years", quote := "keep and retain a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s370.3», "h/i", some 28⟩, rules := [{ kind := .effect, who := "Collective", what := "other services' reports may serve for non-reporting service royalty distributions", cond := ["service omitted pre-2019 reports of use"], refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "reports of use for the corresponding calendar" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s370.3», "i", some 28⟩, rules := [{ kind := .effect, who := "Collective", what := "other services' reports may serve for non-reporting service royalty distributions", cond := ["service omitted pre-2019 reports of use"], refs := [⟨UsLaw.Usc.T17.«s112», "e", some 17⟩, ⟨UsLaw.Usc.T17.«s114», "", none⟩], quote := "reports of use for the corresponding calendar" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s370_4 : Coverage :=
@@ -1436,7 +1436,7 @@ noncomputable def c_s380_46 : Coverage :=
         { kind := .prohibition, who := "Payor", what := "not seek to recoup, offset, or credit overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["parties agreed otherwise"], quote := "shall not seek by any means to" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s380.46», "h", some 7⟩, rules := [{ kind := .duty, who := "verifying entity", what := "pay cost of verification procedure", exc := ["net underpayment of 10% or more"], quote := "must pay the cost of the verification" },
         { kind := .duty, who := "Payor", what := "bear reasonable, documented costs of verification procedure", cond := ["net underpayment of 10% or more"], quote := "must bear the reasonable, documented costs" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s380.46», "h/i", some 8⟩, rules := [{ kind := .duty, who := "verifying entity", what := "retain audit report", when := "not less than 3 years from issuance", quote := "must retain the report of the audit" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s380.46», "i", some 8⟩, rules := [{ kind := .duty, who := "verifying entity", what := "retain audit report", when := "not less than 3 years from issuance", quote := "must retain the report of the audit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s380_5 : Coverage :=
@@ -1575,7 +1575,7 @@ noncomputable def c_s380_56 : Coverage :=
         { kind := .prohibition, who := "Payor", what := "recoup, offset, or take credit for overpayment", cond := ["auditor determines Payor overpaid royalties"], exc := ["Payor and verifying entity agreed otherwise"], quote := "not seek by any means to" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s380.56», "h", some 7⟩, rules := [{ kind := .duty, who := "verifying entity", what := "pay cost of verification procedure", exc := ["net underpayment is 10% or more"], quote := "pay the cost of the verification" },
         { kind := .duty, who := "Payor", what := "bear reasonable costs of verification procedure", cond := ["net underpayment is 10% or more"], amt := ">= 10%", quote := "bear the reasonable costs of the" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s380.56», "h/i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least 3 years from issuance", amt := ">= 3 years", quote := "retain the report of the audit" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s380.56», "i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least 3 years from issuance", amt := ">= 3 years", quote := "retain the report of the audit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s380_6 : Coverage :=
@@ -1594,7 +1594,7 @@ noncomputable def c_s380_6 : Coverage :=
         { kind := .prohibition, who := "payor or distributor", what := "must not recoup or offset overpaid royalties", exc := ["parties agreed otherwise"], quote := "shall not seek by any means" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s380.6», "h", some 7⟩, rules := [{ kind := .duty, who := "verifying entity", what := "pay cost of verification procedure", exc := ["net underpayment is 10% or more"], quote := "must pay the cost of the" },
         { kind := .duty, who := "payor or distributor", what := "bear reasonable costs of verification procedure", cond := ["net underpayment is 10% or more"], quote := "must bear the reasonable costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s380.6», "h/i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least three years", when := "not less than three years", quote := "must retain the report of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s380.6», "i", some 8⟩, rules := [{ kind := .duty, who := "verifying party", what := "retain audit report for at least three years", when := "not less than three years", quote := "must retain the report of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s380_7 : Coverage :=

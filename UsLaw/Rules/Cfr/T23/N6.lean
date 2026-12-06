@@ -764,7 +764,7 @@ noncomputable def c_s668_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s668.203», "f", some 5⟩, rules := [{ kind := .definition, who := "Finding", what := "correspondence issued by DFDE notifying whether Federal roads suffered serious damage", refs := [⟨UsLaw.Usc.T23.«s125», "", none⟩], quote := "letter or other official correspondence issued" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s668.203», "g", some 6⟩, rules := [{ kind := .definition, who := "Natural disaster", what := "unusual natural occurrence causing serious damage", quote := "unusual natural occurrence such as a" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s668.203», "h", some 7⟩, rules := [{ kind := .definition, who := "Permanent work", what := "repair or reconstruction to pre-disaster or allowed standards and related PE", quote := "Repair or reconstruction to pre-disaster or" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s668.203», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Direct Federal Division Engineer", what := "Director of Direct Federal field office in Vancouver, Denver, or Arlington", quote := "Director of one of the Direct" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s668.203», "i", some 8⟩, rules := [{ kind := .definition, who := "Direct Federal Division Engineer", what := "Director of Direct Federal field office in Vancouver, Denver, or Arlington", quote := "Director of one of the Direct" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s668_205 : Coverage :=
@@ -1492,7 +1492,7 @@ noncomputable def c_s710_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s710.601», "g", some 13⟩, rules := [{ kind := .duty, who := "eligible party", what := "prepare deed certified as legally sufficient by licensed attorney", refs := [⟨UsLaw.Cfr.T49.«s21.7», "a/2", some 2⟩], quote := "Deeds for conveyance of real property" },
         { kind := .duty, who := "eligible party", what := "submit proposed deed and certification to FHWA", quote := "submit the proposed deed with the" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s710.601», "h", some 14⟩, rules := [{ kind := .duty, who := "eligible party", what := "record deed and advise FHWA and land management agency", when := "following execution by FHWA", quote := "eligible party shall record the deed" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s710.601», "h/i", some 15⟩, rules := [{ kind := .duty, who := "transferee", what := "restore land and notify FHWA and agency of reversion", exc := ["separate release agreement authorized by law"], when := "need for acquired interest no longer exists", quote := "party that received the real property" },
+      { loc := ⟨UsLaw.Cfr.T23.«s710.601», "i", some 15⟩, rules := [{ kind := .duty, who := "transferee", what := "restore land and notify FHWA and agency of reversion", exc := ["separate release agreement authorized by law"], when := "need for acquired interest no longer exists", quote := "party that received the real property" },
         { kind := .permission, who := "transferee and agency", what := "enter agreement releasing reversion clause and arranging disposition", cond := ["authorized by Federal law"], quote := "agency and such party may enter" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 

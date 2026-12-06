@@ -60,11 +60,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s404.1575», "e/2", some 24⟩, ⟨UsLaw.Cfr.T20.«s404.1575», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.1576», "f/3", some 45⟩, ⟨UsLaw.Cfr.T20.«s404.1574», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.1593», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1512», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.1594», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.1594», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.1594», "f", some 40⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.1594», "h/i/1", some 62⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s404.1594», "h/i/3", some 64⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s404.1740», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1512», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s408.820», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.704», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s408.923», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s408.923», "", none⟩⟩,
@@ -77,8 +72,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s408.1101», "b/7", some 8⟩, ⟨UsLaw.Cfr.T20.«s408.1101», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s411.150», "c", some 9⟩, ⟨UsLaw.Cfr.T20.«s411.150», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s411.535», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T20.«s411.535», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s416.415», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s416.415», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.804», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.701», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.913», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s416.913», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.913a», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s416.913a», "", none⟩⟩,
@@ -91,9 +84,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s416.990», "c", some 24⟩, ⟨UsLaw.Cfr.T20.«s416.994», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.994», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T20.«s416.994», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.1147», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s416.1147», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s416.1148», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s416.1148», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.1165», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.1204», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s416.1204», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.1236», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s416.1236», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s416.1336», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.704», "", none⟩⟩,
@@ -142,10 +132,7 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s655.73», "14", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.73», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.103», "i/c", some 19⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.103», "i", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s655.103», "i/E", some 26⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩]
-theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
-
-noncomputable def c1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T20.«s655.103», "i/E", some 26⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.103», "i/F", some 27⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.103», "i/G", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.510», "i/1", some 53⟩, ⟨UsLaw.Cfr.T20.«s655.660», "", none⟩⟩,
@@ -155,7 +142,10 @@ noncomputable def c1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s655.715», "4/ii/C", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.731», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.810», "e/2", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.810», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s655.1114», "b/2/v", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.1114», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s655.1130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s655.1130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "", none⟩⟩]
+theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
+
+noncomputable def c1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s655.1135», "g", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.1135», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s656.2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s656.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s656.18», "d", some 10⟩, ⟨UsLaw.Cfr.T20.«s656.24», "", none⟩⟩,

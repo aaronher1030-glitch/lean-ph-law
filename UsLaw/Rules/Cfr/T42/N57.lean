@@ -255,7 +255,7 @@ noncomputable def c_s418_202 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s418.202», "g", some 6⟩, rules := [{ kind := .effect, who := "hospice aide and homemaker services", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s409.45», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s418.76», "", none⟩], quote := "Home health or hospice aide services" },
         { kind := .duty, who := "hospice aide services", what := "be provided under general supervision of registered nurse", quote := "Aide services must be provided under" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s418.202», "h", some 7⟩, rules := [{ kind := .effect, who := "therapy services", what := "is a covered hospice service", refs := [⟨UsLaw.Cfr.T42.«s409.33», "b", some 10⟩, ⟨UsLaw.Cfr.T42.«s409.33», "c", some 20⟩], quote := "Physical therapy, occupational therapy and speech-language" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "h/i", some 8⟩, rules := [{ kind := .effect, who := "other reasonable and necessary service", what := "is a covered hospice service", when := "effective April 1, 1998", quote := "any other service that is specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.202», "i", some 8⟩, rules := [{ kind := .effect, who := "other reasonable and necessary service", what := "is a covered hospice service", when := "effective April 1, 1998", quote := "any other service that is specified" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s418_204 : Coverage :=
@@ -392,10 +392,10 @@ noncomputable def c_s418_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2/ii", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s418.24», "g/2/iii", some 44⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h", some 45⟩, rules := [{ kind := .permission, who := "individual or representative", what := "file re-election for available election period", when := "election revoked under § 418.28", refs := [⟨UsLaw.Cfr.T42.«s418.28», "", none⟩], quote := "may at any time file an" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i", some 46⟩, rules := [{ kind := .duty, who := "individual or representative", what := "file signed statement with hospice to change designated attending physician", quote := "must file a signed statement with" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/1", some 47⟩, rules := [{ kind := .duty, who := "individual or representative", what := "identify new attending physician, effective date, and date signed", quote := "statement must identify the new attending" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/2", some 48⟩, rules := [{ kind := .duty, who := "individual or representative", what := "acknowledge that change in attending physician is due to choice", quote := "must acknowledge that the change in" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "h/i/3", some 49⟩, rules := [{ kind := .prohibition, who := "individual or representative", what := "designate attending physician change effective date before signing date", quote := "cannot be before the date the" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "i", some 46⟩, rules := [{ kind := .duty, who := "individual or representative", what := "file signed statement with hospice to change designated attending physician", quote := "must file a signed statement with" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "i/1", some 47⟩, rules := [{ kind := .duty, who := "individual or representative", what := "identify new attending physician, effective date, and date signed", quote := "statement must identify the new attending" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "i/2", some 48⟩, rules := [{ kind := .duty, who := "individual or representative", what := "acknowledge that change in attending physician is due to choice", quote := "must acknowledge that the change in" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s418.24», "i/3", some 49⟩, rules := [{ kind := .prohibition, who := "individual or representative", what := "designate attending physician change effective date before signing date", quote := "cannot be before the date the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
 
 noncomputable def c_s418_25 : Coverage :=
@@ -1451,8 +1451,8 @@ noncomputable def c_s419_70 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/4/ii", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/A", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s419.70», "d/7/i/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "h/i/1", some 45⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be considered adjustment under § 419.43(f)", refs := [⟨UsLaw.Cfr.T42.«s419.43», "f", some 33⟩], quote := "Are not considered an adjustment under" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "h/i/2", some 46⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be implemented in budget neutral manner", quote := "not implemented in a budget neutral" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "i/1", some 45⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be considered adjustment under § 419.43(f)", refs := [⟨UsLaw.Cfr.T42.«s419.43», "f", some 33⟩], quote := "Are not considered an adjustment under" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s419.70», "i/2", some 46⟩, rules := [{ kind := .effect, who := "additional payments", what := "not be implemented in budget neutral manner", quote := "not implemented in a budget neutral" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 23, some 24, some 31, some 32, some 45, some 46] }
 
 noncomputable def c_s419_71 : Coverage :=

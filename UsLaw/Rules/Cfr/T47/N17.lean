@@ -109,7 +109,7 @@ noncomputable def c_s90_250 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s90.250», "f", some 5⟩, rules := [{ kind := .effect, who := "maximum authorized bandwidth", what := "limited to 20 kHz", amt := "max 20 kHz", quote := "maximum authorized bandwidth is 20 kHz" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s90.250», "g", some 6⟩, rules := [{ kind := .effect, who := "station identification", what := "required only for base station", refs := [⟨UsLaw.Cfr.T47.«s90.425», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s90.425», "b", some 9⟩], quote := "Station identification in accordance with § 90.425(a)" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s90.250», "h", some 7⟩, rules := [{ kind := .duty, who := "stations", what := "comply with additional conditions specified in authorization", quote := "Stations may be required to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.250», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "stations", what := "cause interference to stations operating under allocation table", quote := "must not cause interference to other stations" },
+      { loc := ⟨UsLaw.Cfr.T47.«s90.250», "i", some 8⟩, rules := [{ kind := .prohibition, who := "stations", what := "cause interference to stations operating under allocation table", quote := "must not cause interference to other stations" },
         { kind := .effect, who := "new authorizations", what := "issued subject to experimental licensing rules", quote := "New authorizations will be issued subject to" },
         { kind := .procedure, who := "applicant", what := "file Form 601 for permanent authorization", when := "prior to expiration of experimental authorization", quote := "application Form 601 should be filed for" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -789,7 +789,7 @@ noncomputable def c_s90_353 : Coverage :=
         { kind := .effect, who := "Non-multilateration and multilateration systems", what := "share the 919.75-921.75 MHz band co-equally", amt := "919.75-921.75 MHz", quote := "share the 919.75-921.75 MHz band" },
         { kind := .prohibition, who := "Non-multilateration LMS systems", what := "provide non-vehicular location services", quote := "Non-multilateration LMS systems may not provide" },
         { kind := .effect, who := "non-multilateration LMS systems", what := "maximum antenna height above ground is 15 meters", amt := "15 meters", quote := "maximum antenna height above ground for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.353», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "Commission", what := "issue non-multilateration LMS licenses on site-by-site basis", exc := ["governmental entities file jointly for EA"], quote := "Non-multilateration LMS licenses will be" },
+      { loc := ⟨UsLaw.Cfr.T47.«s90.353», "i", some 8⟩, rules := [{ kind := .procedure, who := "Commission", what := "issue non-multilateration LMS licenses on site-by-site basis", exc := ["governmental entities file jointly for EA"], quote := "Non-multilateration LMS licenses will be" },
         { kind := .duty, who := "non-multilateration EA licensee", what := "notify Commission of deleted or added sites before operation", quote := "non-multilateration EA licensee must notify" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 

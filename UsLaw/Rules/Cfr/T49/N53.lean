@@ -367,7 +367,7 @@ noncomputable def c_s655_73 : Coverage :=
         { kind := .permission, who := "employer", what := "disclose records subsequently only as authorized by employee request", quote := "Subsequent disclosure by the employer is" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s655.73», "g", some 6⟩, rules := [{ kind := .permission, who := "employer", what := "disclose maintained employee information to employee or proceeding decisionmaker", cond := ["proceeding arises from drug or alcohol test"], quote := "may disclose information required to be" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s655.73», "h", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "release employee record as directed by employee's specific written consent", quote := "release information regarding a covered employee's" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s655.73», "h/i", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "disclose testing information to State oversight agency or certifying grantee", quote := "may disclose drug and alcohol testing" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s655.73», "i", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "disclose testing information to State oversight agency or certifying grantee", quote := "may disclose drug and alcohol testing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s655_81 : Coverage :=
@@ -1085,7 +1085,7 @@ noncomputable def c_s670_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s670.31», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s670.31», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s670.31», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s670.31», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s670.31», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s670_5 : Coverage :=

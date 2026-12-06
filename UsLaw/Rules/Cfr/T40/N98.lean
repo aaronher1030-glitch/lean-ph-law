@@ -17,6 +17,49 @@ import UsLaw.Usc.T42.S28
 namespace UsLaw.Rules.Cfr.T40.N98
 open UsLaw
 
+noncomputable def c_s60_101a : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s60.101a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s60.101a», "", none⟩, rules := [{ kind := .definition, who := "air preheat", what := "device heating process heater air using heat exchanger", quote := "" },
+        { kind := .definition, who := "ancillary equipment", what := "equipment used with or serving refinery process unit", quote := "" },
+        { kind := .definition, who := "cascaded flare system", what := "series of flares connected to one header system", quote := "" },
+        { kind := .definition, who := "co-fired process heater", what := "process heater using burners for gaseous and liquid fuels", quote := "" },
+        { kind := .definition, who := "coke burn-off", what := "coke removed from FCCU catalyst by combustion", refs := [⟨UsLaw.Cfr.T40.«s60.104a», "", none⟩], quote := "" },
+        { kind := .definition, who := "contact material", what := "substance formulated to remove contaminants from petroleum derivatives", quote := "" },
+        { kind := .definition, who := "corrective action", what := "changes consistent with good engineering practice to prevent recurrence", quote := "" },
+        { kind := .definition, who := "corrective action analysis", what := "description of available measures and explanation of selected action", quote := "" },
+        { kind := .definition, who := "delayed coking unit", what := "refinery unit cracking petroleum derivatives producing coke in batches", quote := "" },
+        { kind := .definition, who := "emergency flare", what := "flare combusting malfunction gas four or fewer times yearly", cond := ["maintains a water seal"], quote := "" },
+        { kind := .definition, who := "flare", what := "combustion device using uncontrolled air volume burning gases", quote := "" },
+        { kind := .definition, who := "flare gas header system", what := "piping and knockout pots collecting and transporting flare gas", quote := "" },
+        { kind := .definition, who := "flare gas recovery system", what := "compressor system diverting gas to fuel gas system", quote := "" },
+        { kind := .definition, who := "flexicoking unit", what := "refinery unit cracking petroleum derivatives producing coke then gasifying", quote := "" },
+        { kind := .definition, who := "fluid catalytic cracking unit", what := "refinery unit cracking petroleum derivatives using suspended catalyst bed", quote := "" },
+        { kind := .definition, who := "fluid coking unit", what := "refinery unit cracking petroleum derivatives continuously in fluidized bed", quote := "" },
+        { kind := .definition, who := "forced draft process heater", what := "process heater supplying combustion air under positive fan pressure", quote := "" },
+        { kind := .definition, who := "fuel gas", what := "any gas generated at refinery and combusted", quote := "" },
+        { kind := .definition, who := "fuel gas combustion device", what := "any equipment used to combust fuel gas", quote := "" },
+        { kind := .definition, who := "fuel gas system", what := "system collecting refinery fuel gas for treatment before combustion", quote := "" },
+        { kind := .definition, who := "natural draft process heater", what := "process heater supplying combustion air under ambient negative pressure", quote := "" },
+        { kind := .definition, who := "non-emergency flare", what := "any flare that is not an emergency flare", quote := "" },
+        { kind := .definition, who := "oxidation control system", what := "emission control system converting emissions to SO2 for recycling", quote := "" },
+        { kind := .definition, who := "petroleum", what := "crude oil and oils from tar sands, shale, coal", quote := "" },
+        { kind := .definition, who := "petroleum refinery", what := "facility producing specified fuels, lubricants, or asphalt through distillation", quote := "" },
+        { kind := .definition, who := "primary flare", what := "first flare in a cascaded flare system", quote := "" },
+        { kind := .definition, who := "process heater", what := "enclosed combustion device transferring heat indirectly to process stream", quote := "" },
+        { kind := .definition, who := "process upset gas", what := "gas generated from startup, shutdown, upset, or malfunction", quote := "" },
+        { kind := .definition, who := "purge gas", what := "gas introduced between water seal and flare tip", quote := "" },
+        { kind := .definition, who := "reduced sulfur compounds", what := "hydrogen sulfide, carbonyl sulfide, and carbon disulfide", quote := "" },
+        { kind := .definition, who := "reduction control system", what := "emission control system converting emissions to H2S for recycling", quote := "" },
+        { kind := .definition, who := "refinery process unit", what := "segment of refinery where specific processing operation occurs", quote := "" },
+        { kind := .definition, who := "root cause analysis", what := "investigation determining primary and contributing causes of excess discharge", quote := "" },
+        { kind := .definition, who := "secondary flare", what := "flare providing relief when flow exceeds primary flare capacity", cond := ["maintains a water seal"], quote := "" },
+        { kind := .definition, who := "sour water", what := "water containing sulfur compounds at 10 ppmw or more", amt := "10 ppmw", quote := "" },
+        { kind := .definition, who := "sulfur pit", what := "storage vessel initially accumulating sulfur condensed after catalytic reactor", quote := "" },
+        { kind := .definition, who := "sulfur recovery plant", what := "process units recovering sulfur from H2S or SO2", quote := "" },
+        { kind := .definition, who := "sweep gas", what := "gas introduced in flare header to prevent oxygen buildup", quote := "" }] }],
+    worded := [none] }
+
 noncomputable def c_s60_102 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s60.102»,
     items := [
@@ -1131,7 +1174,7 @@ noncomputable def c_s60_110c : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s60.110c», "f", some 19⟩, rules := [{ kind := .effect, who := "affected facilities not meeting thresholds", what := "subject to §§ 60.113c(d) and 60.115c(b)", refs := [⟨UsLaw.Cfr.T40.«s60.110c», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s60.110c», "c/1", some 11⟩, ⟨UsLaw.Cfr.T40.«s60.110c», "c/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s60.110c», "d/1", some 14⟩, ⟨UsLaw.Cfr.T40.«s60.110c», "d/2", some 15⟩, ⟨UsLaw.Cfr.T40.«s60.113c», "d", some 127⟩, ⟨UsLaw.Cfr.T40.«s60.115c», "b", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s60.110c», "g", some 20⟩, rules := [{ kind := .effect, who := "all standards and emission limits", what := "apply at all times including SSM", refs := [⟨UsLaw.Cfr.T40.«s60.11», "f", some 13⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s60.110c», "h", some 21⟩, rules := [{ kind := .permission, who := "owner or operator", what := "comply with this subpart to satisfy subparts K, Ka, Kb", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s60.110c», "h/i", some 22⟩, rules := [{ kind := .permission, who := "owner or operator", what := "comply with this subpart to satisfy part 63 subpart WW", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s60.110c», "i", some 22⟩, rules := [{ kind := .permission, who := "owner or operator", what := "comply with this subpart to satisfy part 63 subpart WW", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s60_111 : Coverage :=
@@ -2818,23 +2861,14 @@ noncomputable def c_s60_1315 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s60.1315», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "continuously monitor carbon feed rate", cond := ["activated carbon is used"], refs := [⟨UsLaw.Cfr.T40.«s60.1315», "", none⟩], quote := "Carbon feed rate if activated carbon is" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s60_132 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s60.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s60.132», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s60.132», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge gases containing PM exceeding 50 mg/dscm from reverberatory furnace", when := "on and after performance test", amt := "50 mg/dscm", refs := [⟨UsLaw.Cfr.T40.«s60.8», "", none⟩], quote := "Contain particulate matter in excess of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s60.132», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge gases exhibiting 20 percent opacity or greater from reverberatory furnace", when := "on and after performance test", amt := "20 percent", refs := [⟨UsLaw.Cfr.T40.«s60.8», "", none⟩], quote := "Exhibit 20 percent opacity or greater." }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s60.132», "b", some 3⟩, rules := [{ kind := .prohibition, who := "owner or operator", what := "discharge gases exhibiting 10 percent opacity or greater from blast/electric furnace", when := "on and after performance test", amt := "10 percent", refs := [⟨UsLaw.Cfr.T40.«s60.8», "", none⟩], quote := "no owner or operator subject to the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s60_102, c_s60_1020, c_s60_1025, c_s60_102a, c_s60_103, c_s60_1030, c_s60_1035, c_s60_103a, c_s60_104, c_s60_1040, c_s60_1045, c_s60_104a, c_s60_105, c_s60_1050, c_s60_1055, c_s60_105a, c_s60_106, c_s60_1060, c_s60_1065, c_s60_106a, c_s60_107, c_s60_1070, c_s60_1075, c_s60_107a, c_s60_108, c_s60_1080, c_s60_1085, c_s60_108a, c_s60_109, c_s60_1090, c_s60_1095, c_s60_109a, c_s60_11, c_s60_110, c_s60_1100, c_s60_1105, c_s60_110a, c_s60_110b, c_s60_110c, c_s60_111, c_s60_1110, c_s60_1115, c_s60_111a, c_s60_111b, c_s60_111c, c_s60_112, c_s60_1120, c_s60_1125, c_s60_112a, c_s60_112b, c_s60_112c, c_s60_113, c_s60_1130, c_s60_1135, c_s60_113a, c_s60_113b, c_s60_113c, c_s60_1140, c_s60_1145, c_s60_114a, c_s60_114b, c_s60_114c, c_s60_1150, c_s60_1155, c_s60_115a, c_s60_115b, c_s60_115c, c_s60_1160, c_s60_1165, c_s60_116b, c_s60_116c, c_s60_1170, c_s60_1175, c_s60_117b, c_s60_117c, c_s60_1180, c_s60_1185, c_s60_1190, c_s60_1195, c_s60_12, c_s60_120, c_s60_1200, c_s60_1205, c_s60_120a, c_s60_121, c_s60_1210, c_s60_1215, c_s60_121a, c_s60_122, c_s60_1220, c_s60_1225, c_s60_122a, c_s60_123, c_s60_1230, c_s60_1235, c_s60_123a, c_s60_124, c_s60_1240, c_s60_1245, c_s60_124a, c_s60_125, c_s60_1250, c_s60_1255, c_s60_125a, c_s60_1260, c_s60_1265, c_s60_1270, c_s60_1275, c_s60_1280, c_s60_1285, c_s60_1290, c_s60_1295, c_s60_13, c_s60_130, c_s60_1300, c_s60_1305, c_s60_131, c_s60_1310, c_s60_1315, c_s60_132]
+noncomputable def all : List Coverage := [c_s60_101a, c_s60_102, c_s60_1020, c_s60_1025, c_s60_102a, c_s60_103, c_s60_1030, c_s60_1035, c_s60_103a, c_s60_104, c_s60_1040, c_s60_1045, c_s60_104a, c_s60_105, c_s60_1050, c_s60_1055, c_s60_105a, c_s60_106, c_s60_1060, c_s60_1065, c_s60_106a, c_s60_107, c_s60_1070, c_s60_1075, c_s60_107a, c_s60_108, c_s60_1080, c_s60_1085, c_s60_108a, c_s60_109, c_s60_1090, c_s60_1095, c_s60_109a, c_s60_11, c_s60_110, c_s60_1100, c_s60_1105, c_s60_110a, c_s60_110b, c_s60_110c, c_s60_111, c_s60_1110, c_s60_1115, c_s60_111a, c_s60_111b, c_s60_111c, c_s60_112, c_s60_1120, c_s60_1125, c_s60_112a, c_s60_112b, c_s60_112c, c_s60_113, c_s60_1130, c_s60_1135, c_s60_113a, c_s60_113b, c_s60_113c, c_s60_1140, c_s60_1145, c_s60_114a, c_s60_114b, c_s60_114c, c_s60_1150, c_s60_1155, c_s60_115a, c_s60_115b, c_s60_115c, c_s60_1160, c_s60_1165, c_s60_116b, c_s60_116c, c_s60_1170, c_s60_1175, c_s60_117b, c_s60_117c, c_s60_1180, c_s60_1185, c_s60_1190, c_s60_1195, c_s60_12, c_s60_120, c_s60_1200, c_s60_1205, c_s60_120a, c_s60_121, c_s60_1210, c_s60_1215, c_s60_121a, c_s60_122, c_s60_1220, c_s60_1225, c_s60_122a, c_s60_123, c_s60_1230, c_s60_1235, c_s60_123a, c_s60_124, c_s60_1240, c_s60_1245, c_s60_124a, c_s60_125, c_s60_1250, c_s60_1255, c_s60_125a, c_s60_1260, c_s60_1265, c_s60_1270, c_s60_1275, c_s60_1280, c_s60_1285, c_s60_1290, c_s60_1295, c_s60_13, c_s60_130, c_s60_1300, c_s60_1305, c_s60_131, c_s60_1310, c_s60_1315]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s60_102, c_s60_1020, c_s60_1025, c_s60_102a, c_s60_103, c_s60_1030, c_s60_1035, c_s60_103a, c_s60_104, c_s60_1040, c_s60_1045, c_s60_104a, c_s60_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s60_101a, c_s60_102, c_s60_1020, c_s60_1025, c_s60_102a, c_s60_103, c_s60_1030, c_s60_1035, c_s60_103a, c_s60_104, c_s60_1040, c_s60_1045, c_s60_104a, c_s60_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s60_1050, c_s60_1055, c_s60_105a, c_s60_106, c_s60_1060, c_s60_1065, c_s60_106a, c_s60_107, c_s60_1070, c_s60_1075, c_s60_107a].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s60_108, c_s60_1080, c_s60_1085, c_s60_108a, c_s60_109, c_s60_1090, c_s60_1095, c_s60_109a, c_s60_11, c_s60_110, c_s60_1100, c_s60_1105, c_s60_110a, c_s60_110b, c_s60_110c, c_s60_111, c_s60_1110, c_s60_1115, c_s60_111a, c_s60_111b, c_s60_111c, c_s60_112, c_s60_1120, c_s60_1125, c_s60_112a, c_s60_112b, c_s60_112c].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s60_113, c_s60_1130, c_s60_1135, c_s60_113a, c_s60_113b, c_s60_113c, c_s60_1140, c_s60_1145, c_s60_114a, c_s60_114b, c_s60_114c, c_s60_1150, c_s60_1155, c_s60_115a, c_s60_115b].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s60_115c, c_s60_1160, c_s60_1165, c_s60_116b, c_s60_116c, c_s60_1170, c_s60_1175, c_s60_117b, c_s60_117c, c_s60_1180, c_s60_1185, c_s60_1190, c_s60_1195, c_s60_12, c_s60_120, c_s60_1200, c_s60_1205, c_s60_120a, c_s60_121].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s60_1210, c_s60_1215, c_s60_121a, c_s60_122, c_s60_1220, c_s60_1225, c_s60_122a, c_s60_123, c_s60_1230, c_s60_1235, c_s60_123a, c_s60_124, c_s60_1240, c_s60_1245, c_s60_124a, c_s60_125, c_s60_1250, c_s60_1255, c_s60_125a, c_s60_1260, c_s60_1265, c_s60_1270, c_s60_1275, c_s60_1280, c_s60_1285, c_s60_1290, c_s60_1295, c_s60_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s60_130, c_s60_1300, c_s60_1305, c_s60_131, c_s60_1310, c_s60_1315, c_s60_132].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s60_130, c_s60_1300, c_s60_1305, c_s60_131, c_s60_1310, c_s60_1315].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N98

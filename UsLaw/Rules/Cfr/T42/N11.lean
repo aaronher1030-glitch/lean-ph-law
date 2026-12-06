@@ -1676,7 +1676,7 @@ noncomputable def c_s433_316 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s433.316», "g/1", some 15⟩, rules := [{ kind := .effect, who := "1-year recovery period", what := "unchanged for outstanding balance upon downward adjustment after discovery", quote := "downward adjustment in the amount of" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s433.316», "g/2", some 16⟩, rules := [{ kind := .effect, who := "1-year recovery period", what := "unchanged for original amount; new 1-year period for upward increment", quote := "upward adjustment in the amount of" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s433.316», "h", some 17⟩, rules := [{ kind := .effect, who := "1-year recovery period", what := "unchanged for balance due CMS upon partial collection by State", quote := "partial collection of an overpayment amount" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s433.316», "h/i", some 18⟩, rules := [{ kind := .effect, who := "date of discovery", what := "not extended by appeal rights extended to provider", quote := "appeal rights extended to a provider" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s433.316», "i", some 18⟩, rules := [{ kind := .effect, who := "date of discovery", what := "not extended by appeal rights extended to provider", quote := "appeal rights extended to a provider" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s433_318 : Coverage :=

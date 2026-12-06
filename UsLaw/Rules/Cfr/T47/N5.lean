@@ -668,7 +668,7 @@ noncomputable def c_s69_112 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s69.112», "f/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s69.112», "g", some 12⟩, rules := [{ kind := .permission, who := "telephone companies", what := "offer term and volume discounts in study area", cond := ["density zone implemented without zone 1", "5 cross-connects taken"], refs := [⟨UsLaw.Cfr.T47.«s69.121», "a/1", some 1⟩], quote := "telephone companies may offer term and" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s69.112», "h", some 13⟩, rules := [{ kind := .permission, who := "telephone companies", what := "offer term and volume discounts", cond := ["density zone not implemented", "100 cross-connects taken"], refs := [⟨UsLaw.Cfr.T47.«s69.121», "a/1", some 1⟩], quote := "telephone companies may offer term and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s69.112», "h/i", some 14⟩, rules := [{ kind := .duty, who := "telephone companies", what := "provide direct-trunked transport service", exc := ["centralized equal access providers", "end offices lacking billing capabilities"], refs := [⟨UsLaw.Cfr.T47.«s32.11», "", none⟩], quote := "All other telephone companies shall provide" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s69.112», "i", some 14⟩, rules := [{ kind := .duty, who := "telephone companies", what := "provide direct-trunked transport service", exc := ["centralized equal access providers", "end offices lacking billing capabilities"], refs := [⟨UsLaw.Cfr.T47.«s32.11», "", none⟩], quote := "All other telephone companies shall provide" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s69_113 : Coverage :=

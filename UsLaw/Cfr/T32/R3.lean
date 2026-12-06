@@ -406,7 +406,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T32.«s200.2008», "c", some 7⟩, ⟨UsLaw.Cfr.T32.«s200.2008», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s200.2009», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s200.2007», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s200.2009», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s200.2009», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T32.«s200.2009», "h/i", some 11⟩, ⟨UsLaw.Usc.T42.«s405», "e", some 100⟩⟩,
+  ⟨⟨UsLaw.Cfr.T32.«s200.2009», "i", some 11⟩, ⟨UsLaw.Usc.T42.«s405», "e", some 100⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s200.2012», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s200.2002», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s200.2012», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s200.2012», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s200.2014», "b", some 8⟩, ⟨UsLaw.Cfr.T32.«s200.2014», "a", some 0⟩⟩,

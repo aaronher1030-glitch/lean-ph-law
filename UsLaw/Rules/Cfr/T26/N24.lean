@@ -928,7 +928,7 @@ noncomputable def c_s41_4483_3 : Coverage :=
         { kind := .effect, who := "highway motor vehicle", what := "used directly in agricultural production", cond := ["used as specified in paragraphs (B)-(D)"], quote := "considered to be used directly in agricultural" },
         { kind := .effect, who := "highway motor vehicle", what := "not counted toward 7,500 mile limit for farm driving", quote := "driven on a farm and not on" },
         { kind := .definition, who := "owner", what := "person described in section 4481(b)", refs := [⟨UsLaw.Usc.T26.«s4481», "b", some 1⟩], quote := "the person described in section 4481(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s41.4483-3», "h/i", some 26⟩, rules := [{ kind := .effect, who := "this section", what := "applies on and after July 1, 2015", when := "on and after July 1, 2015", quote := "This section applies on and after July" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s41.4483-3», "i", some 26⟩, rules := [{ kind := .effect, who := "this section", what := "applies on and after July 1, 2015", when := "on and after July 1, 2015", quote := "This section applies on and after July" }] }],
     worded := [some 0, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 14, some 15, some 16, some 26] }
 
 noncomputable def c_s41_4483_4 : Coverage :=

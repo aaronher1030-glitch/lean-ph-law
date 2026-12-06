@@ -516,7 +516,7 @@ noncomputable def c_s404_506 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s404.506», "g/13", some 27⟩, rules := [{ kind := .duty, who := "decisionmaker", what := "explain written decision notification", quote := "Explains that a decision will be made" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s404.506», "g/14", some 28⟩, rules := [{ kind := .duty, who := "decisionmaker", what := "explain repayment options and appeal rights upon adverse decision", quote := "Explains repayment options and further appeal rights" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s404.506», "h", some 29⟩, rules := [{ kind := .duty, who := "SSA", what := "issue written decision specifying findings, conclusions, and appeal rights", quote := "SSA issues a written decision to the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.506», "h/i", some 30⟩, rules := [{ kind := .effect, who := "SSA", what := "decide waiver on written record if conference declined or missed", refs := [⟨UsLaw.Cfr.T20.«s404.930», "a/7", some 7⟩], quote := "a decision regarding the waiver will be made" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.506», "i", some 30⟩, rules := [{ kind := .effect, who := "SSA", what := "decide waiver on written record if conference declined or missed", refs := [⟨UsLaw.Cfr.T20.«s404.930», "a/7", some 7⟩], quote := "a decision regarding the waiver will be made" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s404_507 : Coverage :=

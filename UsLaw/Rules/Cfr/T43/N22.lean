@@ -1245,7 +1245,7 @@ noncomputable def c_s7_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s7.3», "f/3", some 31⟩, rules := [{ kind := .definition, who := "Indian tribe", what := "Alaska Native entity or tribe recognized as eligible for BIA services", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s7.3», "g", some 32⟩, rules := [{ kind := .definition, who := "person", what := "individual, entity, or officer, employee, or agent of government", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s7.3», "h", some 33⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, Puerto Rico, Guam, and the Virgin Islands", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s7.3», "h/i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s7.3», "i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s7_31 : Coverage :=

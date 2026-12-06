@@ -1399,7 +1399,7 @@ noncomputable def c_s701_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s701.13», "f", some 8⟩, rules := [{ kind := .duty, who := "Congressional Affairs Unit", what := "conduct congressional liaison, monitor civil rights legislation, and prepare testimony", quote := "responsible for liaison with committees and members" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s701.13», "g", some 9⟩, rules := [{ kind := .duty, who := "Public Affairs Unit", what := "plan briefings, manage outreach and public announcements, prepare periodic updates", quote := "responsible for planning and managing briefings" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s701.13», "h", some 10⟩, rules := [{ kind := .duty, who := "Regional Programs Coordination Unit", what := "direct regional programs and 51 SACs, maintain liaison with headquarters", quote := "responsible for directing and coordinating the programs" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s701.13», "h/i", some 11⟩, rules := [{ kind := .duty, who := "Regional Offices", what := "coordinate SAC activities, report results, submit reports, assist with follow-up", quote := "coordinate studies and fact-finding activities on" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s701.13», "i", some 11⟩, rules := [{ kind := .duty, who := "Regional Offices", what := "coordinate SAC activities, report results, submit reports, assist with follow-up", quote := "coordinate studies and fact-finding activities on" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s701_2 : Coverage :=
@@ -1429,7 +1429,7 @@ noncomputable def c_s702_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s702.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Witnesses", what := "persons subpoenaed to attend and testify or produce matter", quote := "Witnesses are persons subpoenaed to attend and" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s702.1», "g", some 6⟩, rules := [{ kind := .definition, who := "The rules in this part", what := "the Rules on Hearings of the Commission", quote := "The rules in this part means the" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s702.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Report", what := "statutory reports or portions thereof under 42 U.S.C. 1975a(c)", refs := [⟨UsLaw.Usc.T42.«s1975a», "c", some 10⟩], quote := "Report means statutory reports or portions thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s702.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Verified answer", what := "answer substantiated by oath or affirmation attested by notary", quote := "Verified answer means an answer the truth" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s702.1», "i", some 8⟩, rules := [{ kind := .definition, who := "Verified answer", what := "answer substantiated by oath or affirmation attested by notary", quote := "Verified answer means an answer the truth" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s702_10 : Coverage :=

@@ -274,7 +274,7 @@ noncomputable def c_s1951_155 : Coverage :=
         { kind := .duty, who := "RD", what := "deliver satisfaction or release to borrower for recording", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1951.155», "g", some 8⟩, rules := [{ kind := .permission, who := "RD", what := "release mortgage interest in insurance policy", when := "loan paid in full and release executed", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1951.155», "h", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.155», "h/i", some 10⟩, rules := [{ kind := .duty, who := "RD", what := "attempt to collect balance resulting from RD error", refs := [⟨UsLaw.Cfr.T7.«s1951.155», "b", some 1⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.155», "i", some 10⟩, rules := [{ kind := .duty, who := "RD", what := "attempt to collect balance resulting from RD error", refs := [⟨UsLaw.Cfr.T7.«s1951.155», "b", some 1⟩], quote := "" },
         { kind := .duty, who := "RD", what := "settle debt or reclassify to collection only", cond := ["collection of balance cannot be made"], quote := "" },
         { kind := .permission, who := "RD", what := "consider deficiency judgment", cond := ["balance is at least $1000", "borrower has known assets"], amt := ">= $1000", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
@@ -479,12 +479,12 @@ noncomputable def c_s1951_220 : Coverage :=
         { kind := .duty, who := "servicing office", what := "file evidence of security in case file", quote := "Evidence of the security will be" },
         { kind := .duty, who := "servicing official", what := "note necessary servicing actions in MFIS", quote := "Necessary servicing actions will be noted" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "h", some 25⟩, rules := [{ kind := .power, who := "State Director", what := "release mortgage property included through mutual mistake", cond := ["determined property included due to mutual error"], quote := "may be released from the mortgage" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "h/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "h/i/1", some 27⟩, rules := [{ kind := .duty, who := "approval official", what := "determine real estate and chattels disposed reasonably", scope := "security representing small portion of total value", quote := "determine that the real estate and" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "i/1", some 27⟩, rules := [{ kind := .duty, who := "approval official", what := "determine real estate and chattels disposed reasonably", scope := "security representing small portion of total value", quote := "determine that the real estate and" },
         { kind := .permission, who := "approval official", what := "require current appraisal report", scope := "security representing small portion of total value", quote := "current appraisal report may be required" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "h/i/2", some 28⟩, rules := [{ kind := .duty, who := "approval official", what := "require current appraisal report", scope := "security representing large portion of total value", quote := "require a current appraisal report, and" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "i/2", some 28⟩, rules := [{ kind := .duty, who := "approval official", what := "require current appraisal report", scope := "security representing large portion of total value", quote := "require a current appraisal report, and" },
         { kind := .duty, who := "approval official", what := "ensure sale prices equal present market value", scope := "security representing large portion of total value", quote := "sale prices of the real estate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "h/i/3", some 29⟩, rules := [{ kind := .procedure, who := "appraiser", what := "complete appraisal report under referenced section", cond := ["appraisal report is required"], refs := [⟨UsLaw.Cfr.T7.«s1942.3», "", none⟩], quote := "report will be completed in accordance" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.220», "i/3", some 29⟩, rules := [{ kind := .procedure, who := "appraiser", what := "complete appraisal report under referenced section", cond := ["appraisal report is required"], refs := [⟨UsLaw.Cfr.T7.«s1942.3», "", none⟩], quote := "report will be completed in accordance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s1951_221 : Coverage :=
@@ -689,7 +689,7 @@ noncomputable def c_s1951_230 : Coverage :=
         { kind := .definition, who := "mergers", what := "combination where only one corporation remains in existence", quote := "Mergers occur when two or more corporations" },
         { kind := .definition, who := "consolidation", what := "combination forming a new corporation with original corporations ceasing", quote := "In a consolidation, two or more corporations" },
         { kind := .effect, who := "surviving or emerging corporation", what := "takes assets and assumes liabilities of corporations ceasing to exist", quote := "takes the assets and assumes the liabilities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1951.230», "a/11", some 11⟩, rules := [{ kind := .duty, who := "Rural Development", what := "complete current appraisal report in accordance with § 1951.220(i)", cond := ["full debt is not being assumed"], quote := "current appraisal report to establish the present" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1951.230», "a/11", some 11⟩, rules := [{ kind := .duty, who := "Rural Development", what := "complete current appraisal report in accordance with § 1951.220(i)", cond := ["full debt is not being assumed"], refs := [⟨UsLaw.Cfr.T7.«s1951.220», "i", some 26⟩], quote := "current appraisal report to establish the present" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1951.230», "a/12", some 12⟩, rules := [{ kind := .prohibition, who := "Rural Development", what := "permit liens, judgments, or claims against transferred security", exc := ["transferee accepts claims and official makes required determination"], quote := "There must be no lien, judgment, or" },
         { kind := .duty, who := "Rural Development", what := "obtain written consent of other lienholder where required", quote := "written consent of any other lienholder will" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1951.230», "b", some 13⟩, rules := [{ kind := .power, who := "State Director", what := "approve transfers and assumptions of Rural Development loans", refs := [⟨UsLaw.Cfr.T7.«s1951.230», "c", some 20⟩, ⟨UsLaw.Cfr.T7.«s1951.230», "d", some 26⟩], quote := "State Director is authorized to approve transfers" }] },

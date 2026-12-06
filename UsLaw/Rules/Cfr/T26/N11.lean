@@ -111,7 +111,7 @@ noncomputable def c_s1_988_1 : Coverage :=
         { kind := .definition, who := "base period", what := "thirty-six calendar month period ending on year's end", quote := "" },
         { kind := .exemption, who := "entity described in section 851 or 856", what := "change in base period does not apply", refs := [⟨UsLaw.Usc.T26.«s851», "", none⟩, ⟨UsLaw.Usc.T26.«s856», "", none⟩], quote := "" },
         { kind := .duty, who := "taxpayer", what := "reflect time value premium or discount in valuation", exc := ["\"financial instrument that matures within one year\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.988-1», "h/i", some 100⟩, rules := [{ kind := .effect, who := "§ 1.988-1", what := "applies to taxable years beginning after 1986", when := "\"taxable years beginning after December 31, 1986\"", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.988-1», "i", some 100⟩, rules := [{ kind := .effect, who := "§ 1.988-1", what := "applies to taxable years beginning after 1986", when := "\"taxable years beginning after December 31, 1986\"", quote := "" },
         { kind := .effect, who := "paragraph (a)(10)(ii)", what := "applies to taxable years beginning after 2024", when := "\"taxable years beginning after December 31, 2024\"", refs := [⟨UsLaw.Cfr.T26.«s1.987-15», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s1.988-1», "a/8/viii/B/2", some 66⟩], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 5, some 6, some 8, some 9, some 12, some 24, some 25, some 26, some 55, some 56, some 65, some 66, some 100] }
 

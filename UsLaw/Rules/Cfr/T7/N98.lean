@@ -583,7 +583,7 @@ noncomputable def c_s762_126 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s762.126», "f", some 16⟩, rules := [{ kind := .permission, who := "lender", what := "take best real estate lien without title clearance", cond := ["additional security or loan $10,000 or less"], exc := ["land is to be purchased"], amt := "<= $10,000", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s762.126», "g", some 17⟩, rules := [{ kind := .duty, who := "multiple owners of security", what := "execute security documents for loan", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s762.126», "h", some 18⟩, rules := [{ kind := .duty, who := "lender with delegated authority", what := "certify all security requirements of section and CMS met", refs := [⟨UsLaw.Cfr.T7.«s762.108», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s762.126», "h/i", some 19⟩, rules := [{ kind := .power, who := "Deputy Administrator for Farm Loan Programs", what := "grant exceptions to security requirements", cond := ["in Government's best interest and collection not impaired"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s762.126», "i", some 19⟩, rules := [{ kind := .power, who := "Deputy Administrator for Farm Loan Programs", what := "grant exceptions to security requirements", cond := ["in Government's best interest and collection not impaired"], quote := "" }] }],
     worded := [some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s762_127 : Coverage :=

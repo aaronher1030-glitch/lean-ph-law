@@ -2518,7 +2518,7 @@ noncomputable def c_p31_app_Appendix_A_to_Part_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«p31/app-Appendix-A-to-Part-31», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide troubleshooting information for probable malfunctions", quote := "Troubleshooting information describing probable malfunctions" }] },
       { loc := ⟨UsLaw.Cfr.T14.«p31/app-Appendix-A-to-Part-31», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide inspection details after a hard landing", quote := "Details of what, and how" }] },
       { loc := ⟨UsLaw.Cfr.T14.«p31/app-Appendix-A-to-Part-31», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "provide instructions for storage preparation and limits", quote := "Instructions for storage preparation including" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«p31/app-Appendix-A-to-Part-31», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include repair instructions and segregated Airworthiness Limitations section", refs := [⟨UsLaw.Cfr.T14.«s43.16», "", none⟩, ⟨UsLaw.Cfr.T14.«s91.403», "", none⟩], quote := "Instructions for repair on the balloon" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«p31/app-Appendix-A-to-Part-31», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include repair instructions and segregated Airworthiness Limitations section", refs := [⟨UsLaw.Cfr.T14.«s43.16», "", none⟩, ⟨UsLaw.Cfr.T14.«s91.403», "", none⟩], quote := "Instructions for repair on the balloon" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_p33_app_Appendix_A_to_Part_33 : Coverage :=

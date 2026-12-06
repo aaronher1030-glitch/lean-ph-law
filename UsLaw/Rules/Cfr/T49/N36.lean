@@ -476,7 +476,7 @@ noncomputable def c_s383_119 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s383.119», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s383.119», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s383.119», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s383.119», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s383.119», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s383_121 : Coverage :=
@@ -1991,7 +1991,7 @@ noncomputable def c_s385_111 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s385.111», "f", some 10⟩, rules := [{ kind := .effect, who := "suspension", what := "automatically reinstated upon committing specified violation", cond := ["carrier commits § 385.105(a) violation after removal"], refs := [⟨UsLaw.Cfr.T49.«s385.105», "a", some 0⟩], quote := "suspension will be automatically reinstated" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.111», "g", some 11⟩, rules := [{ kind := .duty, who := "FMCSA", what := "issue show cause order within 10 days of service", cond := ["credible evidence carrier operated in violation of suspension"], quote := "issue an Order requiring the carrier" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.111», "h", some 12⟩, rules := [{ kind := .penalty, who := "Mexico-domiciled motor carrier", what := "penalties under 49 U.S.C. 521(b) and part 386 appendix B", cond := ["operates commercial motor vehicle in violation of order"], refs := [⟨UsLaw.Usc.T49.«s521», "b", some 6⟩], quote := "subject to the penalty provisions in 49" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s385.111», "h/i", some 13⟩, rules := [{ kind := .effect, who := "carrier subject to this subpart", what := "subject to suspension and revocation under 49 U.S.C. 13905", cond := ["repeated violations of DOT regulations occur"], refs := [⟨UsLaw.Usc.T49.«s13905», "", none⟩], quote := "subject to the suspension and revocation" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s385.111», "i", some 13⟩, rules := [{ kind := .effect, who := "carrier subject to this subpart", what := "subject to suspension and revocation under 49 U.S.C. 13905", cond := ["repeated violations of DOT regulations occur"], refs := [⟨UsLaw.Usc.T49.«s13905», "", none⟩], quote := "subject to the suspension and revocation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s385_113 : Coverage :=

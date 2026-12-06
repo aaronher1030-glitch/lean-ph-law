@@ -403,7 +403,7 @@ noncomputable def c_s160_017_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s160.017-13», "g/3", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "position top attachment point >= 100 mm above step rungs", amt := ">= 100 mm", quote := "The top point of attachment must" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.017-13», "g/4", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include features preventing sheet metal spacer ears from bending/tearing", quote := "Each spacer ear made of sheet" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.017-13», "h", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide fasteners with means to prevent loosening", quote := "Each fastening device must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s160.017-13», "h/i", some 16⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not produce ladder with splinters, burrs, or injurious defects", quote := "A ladder must not have splinters" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s160.017-13», "i", some 16⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not produce ladder with splinters, burrs, or injurious defects", quote := "A ladder must not have splinters" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s160_017_15 : Coverage :=
@@ -1003,8 +1003,8 @@ noncomputable def c_s160_031_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "e", some 4⟩, rules := [{ kind := .duty, who := "equipment", what := "include one cleaning rod with brush", amt := "1 rod", quote := "One cleaning rod with brush." }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "f", some 5⟩, rules := [{ kind := .duty, who := "equipment", what := "include one can of cleaning and preserving oil", amt := "1 can", quote := "One can of oil suitable for" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "g", some 6⟩, rules := [{ kind := .duty, who := "equipment", what := "include twelve bore-cleaning wiping patches", amt := "12 patches", quote := "Twelve wiping patches of a size" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "h", some 7⟩, rules := [{ kind := .duty, who := "equipment", what := "include one plastic-engraved instruction set mounted in case", refs := [⟨UsLaw.Cfr.T46.«s160.031-4», "h/i", some 8⟩], quote := "One set of instructions including a" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow appliance and auxiliary equipment in compartmented case", scope := "on merchant vessels", quote := "A suitable case or box, properly" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "h", some 7⟩, rules := [{ kind := .duty, who := "equipment", what := "include one plastic-engraved instruction set mounted in case", refs := [⟨UsLaw.Cfr.T46.«s160.031-4», "i", some 8⟩], quote := "One set of instructions including a" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s160.031-4», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "stow appliance and auxiliary equipment in compartmented case", scope := "on merchant vessels", quote := "A suitable case or box, properly" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s160_031_5 : Coverage :=
@@ -1279,8 +1279,8 @@ noncomputable def c_s160_040_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "e", some 4⟩, rules := [{ kind := .duty, who := "appliance", what := "include one cleaning rod with wire brush", quote := "One cleaning rod with wire brush" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "f", some 5⟩, rules := [{ kind := .duty, who := "appliance", what := "include one can of oil", quote := "One can of oil suitable for" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "g", some 6⟩, rules := [{ kind := .duty, who := "appliance", what := "include twelve flannel wiping patches", quote := "Twelve flannel wiping patches of sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "h", some 7⟩, rules := [{ kind := .duty, who := "appliance", what := "include one set of instructions permanently engraved", refs := [⟨UsLaw.Cfr.T46.«s160.040-4», "h/i", some 8⟩], quote := "One set of instructions including a list" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "h/i", some 8⟩, rules := [{ kind := .duty, who := "merchant vessels", what := "have suitable case or box for stowage", quote := "A suitable case or box, properly compartmented" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "h", some 7⟩, rules := [{ kind := .duty, who := "appliance", what := "include one set of instructions permanently engraved", refs := [⟨UsLaw.Cfr.T46.«s160.040-4», "i", some 8⟩], quote := "One set of instructions including a list" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s160.040-4», "i", some 8⟩, rules := [{ kind := .duty, who := "merchant vessels", what := "have suitable case or box for stowage", quote := "A suitable case or box, properly compartmented" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s160_040_5 : Coverage :=

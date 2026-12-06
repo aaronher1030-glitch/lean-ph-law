@@ -383,7 +383,7 @@ noncomputable def c_s1_145 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.145», "g", some 6⟩, rules := [{ kind := .right, who := "appellant", what := "open and conclude oral argument", quote := "appellant is entitled to open and conclude the argument" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.145», "h", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "submit appeal for decision on briefs by agreement", quote := "appeal may be submitted for decision on the briefs" },
         { kind := .power, who := "Judicial Officer", what := "direct that appeal be argued orally despite agreement", quote := "Judicial Officer may direct that the appeal be argued orally" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.145», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Judicial Officer", what := "rule on appeal as soon as practicable", quote := "Judicial Officer, upon the basis of and after due" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1.145», "i", some 8⟩, rules := [{ kind := .duty, who := "Judicial Officer", what := "rule on appeal as soon as practicable", quote := "Judicial Officer, upon the basis of and after due" },
         { kind := .power, who := "Judicial Officer", what := "adopt Judge's decision as final order", cond := ["no change or modification warranted"], quote := "Judicial Officer may adopt the Judge's decision as the final" },
         { kind := .duty, who := "Judicial Officer", what := "file final order with Hearing Clerk", quote := "final order issued by the Judicial Officer shall be filed" },
         { kind := .right, who := "respondent", what := "treat Judicial Officer final order as final without reconsideration petition", quote := "order may be regarded by the respondent as final" }] }],
@@ -684,9 +684,9 @@ noncomputable def c_s1_170 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.170», "g", some 6⟩, rules := [{ kind := .right, who := "appellant", what := "open and conclude the oral argument", refs := [⟨UsLaw.Cfr.T7.«s1.170», "g", some 6⟩], quote := "appellant is entitled to open and" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.170», "h", some 7⟩, rules := [{ kind := .permission, who := "parties", what := "submit appeal for decision on briefs by agreement", refs := [⟨UsLaw.Cfr.T7.«s1.170», "h", some 7⟩], quote := "appeal may be submitted for decision" },
         { kind := .power, who := "Judicial Officer", what := "direct that appeal be argued orally", refs := [⟨UsLaw.Cfr.T7.«s1.170», "h", some 7⟩], quote := "Judicial Officer may direct that the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.170», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Judicial Officer", what := "rule on appeal after considering record and noticed matter", when := "as soon as practicable", refs := [⟨UsLaw.Cfr.T7.«s1.170», "h/i", some 8⟩], quote := "Judicial Officer, upon the basis of" },
-        { kind := .power, who := "Judicial Officer", what := "adopt Judge's decision as final order", cond := ["no change or modification warranted"], refs := [⟨UsLaw.Cfr.T7.«s1.170», "h/i", some 8⟩], quote := "adopt the Judge's decision as the" },
-        { kind := .duty, who := "Judicial Officer", what := "file final order with Hearing Clerk", refs := [⟨UsLaw.Cfr.T7.«s1.170», "h/i", some 8⟩], quote := "final order issued by the Judicial" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1.170», "i", some 8⟩, rules := [{ kind := .duty, who := "Judicial Officer", what := "rule on appeal after considering record and noticed matter", when := "as soon as practicable", refs := [⟨UsLaw.Cfr.T7.«s1.170», "i", some 8⟩], quote := "Judicial Officer, upon the basis of" },
+        { kind := .power, who := "Judicial Officer", what := "adopt Judge's decision as final order", cond := ["no change or modification warranted"], refs := [⟨UsLaw.Cfr.T7.«s1.170», "i", some 8⟩], quote := "adopt the Judge's decision as the" },
+        { kind := .duty, who := "Judicial Officer", what := "file final order with Hearing Clerk", refs := [⟨UsLaw.Cfr.T7.«s1.170», "i", some 8⟩], quote := "final order issued by the Judicial" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_171 : Coverage :=
@@ -1043,7 +1043,7 @@ noncomputable def c_s1_211 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.211», "f", some 5⟩, rules := [{ kind := .definition, who := "Office of the General Counsel", what := "Office of General Counsel of the Department", quote := "term “Office of the General Counsel”" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.211», "g", some 6⟩, rules := [{ kind := .definition, who := "official information", what := "information in custody or control of Department", quote := "term “official information” means all information" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.211», "h", some 7⟩, rules := [{ kind := .definition, who := "testimony", what := "written or oral statement by an employee", quote := "term “testimony” means any written or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.211», "h/i", some 8⟩, rules := [{ kind := .definition, who := "United States", what := "Federal Government, its departments, and its agencies", quote := "term “United States” means the Federal" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1.211», "i", some 8⟩, rules := [{ kind := .definition, who := "United States", what := "Federal Government, its departments, and its agencies", quote := "term “United States” means the Federal" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_212 : Coverage :=
@@ -1516,7 +1516,7 @@ noncomputable def c_s1_318 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1.318», "f", some 5⟩, rules := [{ kind := .right, who := "all parties", what := "present relevant evidence at hearing", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.318», "g", some 6⟩, rules := [{ kind := .right, who := "all parties", what := "cross examine witnesses", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1.318», "h", some 7⟩, rules := [{ kind := .right, who := "all parties", what := "present oral arguments at hearings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.318», "h/i", some 8⟩, rules := [{ kind := .right, who := "all parties", what := "submit post-hearing briefs and proposed findings and conclusions", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1.318», "i", some 8⟩, rules := [{ kind := .right, who := "all parties", what := "submit post-hearing briefs and proposed findings and conclusions", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_319 : Coverage :=

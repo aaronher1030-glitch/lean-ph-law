@@ -313,7 +313,7 @@ noncomputable def c_s724_603 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s724.603», "g/5", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s724.603», "g/6", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s724.603», "h", some 16⟩, rules := [{ kind := .duty, who := "NDRB", what := "protect privacy of individuals whose records are reviewed", quote := "Protect the privacy of individuals whose" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s724.603», "h/i", some 17⟩, rules := [{ kind := .duty, who := "NDRB", what := "maintain public reading file and index for reviews after 1975", when := "reviews after July 1, 1975", quote := "Maintain for public access a reading" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s724.603», "i", some 17⟩, rules := [{ kind := .duty, who := "NDRB", what := "maintain public reading file and index for reviews after 1975", when := "reviews after July 1, 1975", quote := "Maintain for public access a reading" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s724_701 : Coverage :=

@@ -636,9 +636,9 @@ noncomputable def c_s79_75 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s79.75», "g", some 28⟩, rules := [{ kind := .prohibition, who := "Radiation Exposure Compensation Program", what := "distribute rejected payments to other eligible surviving beneficiaries", quote := "Rejected compensation payments or shares of" },
         { kind := .duty, who := "Radiation Exposure Compensation Program", what := "return rejected payments to Trust Fund", quote := "returned to the Trust Fund for" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s79.75», "h", some 29⟩, rules := [{ kind := .duty, who := "Assistant Director or Torts Staff Director", what := "authorize check issuance upon receiving Acceptance Form", quote := "shall authorize the appropriate authorities to" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s79.75», "h/i/1", some 31⟩, rules := [{ kind := .prohibition, who := "claimant", what := "receive payment under multiple subparts for contracted illnesses", quote := "No claimant may receive payment under" },
+      { loc := ⟨UsLaw.Cfr.T28.«s79.75», "i/1", some 31⟩, rules := [{ kind := .prohibition, who := "claimant", what := "receive payment under multiple subparts for contracted illnesses", quote := "No claimant may receive payment under" },
         { kind := .permission, who := "claimant", what := "receive one payment per eligible deceased claimant", quote := "receive one payment for each claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s79.75», "h/i/2", some 32⟩, rules := [{ kind := .permission, who := "eligible surviving beneficiary", what := "receive one payment for each qualifying deceased claimant", quote := "receive one payment for each claimant" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s79.75», "i/2", some 32⟩, rules := [{ kind := .permission, who := "eligible surviving beneficiary", what := "receive one payment for each qualifying deceased claimant", quote := "receive one payment for each claimant" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32] }
 
 noncomputable def c_s8_1 : Coverage :=

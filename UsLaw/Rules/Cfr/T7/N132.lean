@@ -103,7 +103,7 @@ noncomputable def c_s1400_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1400.2», "f", some 7⟩, rules := [{ kind := .duty, who := "county FSA office", what := "make initial payment eligibility determinations within 60 days of receiving documentation", quote := "determinations will be made within 60 days" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1400.2», "g", some 8⟩, rules := [{ kind := .duty, who := "FSA State office or review team", what := "make initial determinations for farm operating plan of qualified pass-through entity with 6+ members", quote := "Initial determinations concerning the provisions of this" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1400.2», "h", some 9⟩, rules := [{ kind := .permission, who := "USDA", what := "may conduct compliance reviews of farming operations and documentation at any time", quote := "Reviews of farming operations and corresponding documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1400.2», "h/i", some 10⟩, rules := [{ kind := .duty, who := "Deputy Administrator", what := "periodically monitor status and ensure timely completion of assigned compliance reviews", quote := "periodically monitor the status of completion of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1400.2», "i", some 10⟩, rules := [{ kind := .duty, who := "Deputy Administrator", what := "periodically monitor status and ensure timely completion of assigned compliance reviews", quote := "periodically monitor the status of completion of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1400_201 : Coverage :=
@@ -624,7 +624,7 @@ noncomputable def c_s1401_4 : Coverage :=
         { kind := .effect, who := "non-generic certificate", what := "exchangeable for commodity specified on certificate", exc := ["determined and announced by CCC"], quote := "certificate may be exchanged for the commodity" },
         { kind := .power, who := "CCC", what := "require generic exchange or refuse unavailable commodity submission", cond := ["commodity specific certificate commodity not available"], quote := "CCC may: (i) Require such person" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1401.4», "h", some 25⟩, rules := [{ kind := .power, who := "CCC", what := "discount or refuse certificates violating this section", quote := "CCC, at its option, may discount" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1401.4», "h/i", some 26⟩, rules := [{ kind := .right, who := "producer", what := "receive 150-day interest upon cash exchange", cond := ["received under designated programs", "exchanged for cash"], refs := [⟨UsLaw.Cfr.T7.«s1401.4», "f/1", some 17⟩], quote := "producer to whom the certificate is issued" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1401.4», "i", some 26⟩, rules := [{ kind := .right, who := "producer", what := "receive 150-day interest upon cash exchange", cond := ["received under designated programs", "exchanged for cash"], refs := [⟨UsLaw.Cfr.T7.«s1401.4», "f/1", some 17⟩], quote := "producer to whom the certificate is issued" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 13, some 17, some 18, some 19, some 20, some 21, some 25, some 26] }
 
 noncomputable def c_s1401_5 : Coverage :=
@@ -992,7 +992,7 @@ noncomputable def c_s1409_107 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1409.107», "g", some 6⟩, rules := [{ kind := .effect, who := "recipient", what := "part 1400 direct attribution provisions apply to MFP", quote := "direct attribution provisions in part 1400" },
         { kind := .effect, who := "payee", what := "payment reduced commensurate with interested person's interest", cond := ["interested person exceeds payment limit or AGI levels"], quote := "payment to the actual payee will be" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1409.107», "h", some 7⟩, rules := [{ kind := .power, who := "CCC", what := "waive 28 U.S.C. 3201(e) receipt restriction", cond := ["beneficiary agrees to reduce judgment lien"], refs := [⟨UsLaw.Usc.T28.«s3201», "e", some 8⟩], quote := "CCC waives the restriction on receipt of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1409.107», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "7 CFR 718.304 does not apply to this part", refs := [⟨UsLaw.Cfr.T7.«s718.304», "", none⟩], quote := "provisions of 7 CFR 718.304, “Failure" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1409.107», "i", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "7 CFR 718.304 does not apply to this part", refs := [⟨UsLaw.Cfr.T7.«s718.304», "", none⟩], quote := "provisions of 7 CFR 718.304, “Failure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1409_2 : Coverage :=
@@ -1136,7 +1136,7 @@ noncomputable def c_s1409_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1409.7», "g", some 6⟩, rules := [{ kind := .effect, who := "recipient", what := "part 1400 direct attribution provisions apply to MFP", quote := "direct attribution provisions in part 1400" },
         { kind := .effect, who := "payee", what := "payment reduced commensurate with interested person's interest", cond := ["interested person exceeds payment limit or AGI levels"], quote := "payment to the actual payee will be" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1409.7», "h", some 7⟩, rules := [{ kind := .power, who := "CCC", what := "waive 28 U.S.C. 3201(e) receipt restriction", cond := ["beneficiary agrees to reduce judgment lien"], refs := [⟨UsLaw.Usc.T28.«s3201», "e", some 8⟩], quote := "CCC waives the restriction on receipt of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1409.7», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "7 CFR 718.304 does not apply to this part", refs := [⟨UsLaw.Cfr.T7.«s718.304», "", none⟩], quote := "provisions of § 718.304 of this" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1409.7», "i", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "7 CFR 718.304 does not apply to this part", refs := [⟨UsLaw.Cfr.T7.«s718.304», "", none⟩], quote := "provisions of § 718.304 of this" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1410_1 : Coverage :=

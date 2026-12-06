@@ -465,7 +465,7 @@ noncomputable def c_s36_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s36.43», "g", some 6⟩, rules := [{ kind := .duty, who := "fund-raising student activities", what := "establish activity bank account under 25 CFR 31.7", refs := [⟨UsLaw.Cfr.T25.«s31.7», "", none⟩], quote := "establish a school/student activity bank account following school/student" },
         { kind := .duty, who := "schools", what := "audit all student activity accounts annually", amt := "annually", quote := "All student activity accounts shall be audited annually." }] },
       { loc := ⟨UsLaw.Cfr.T25.«s36.43», "h", some 7⟩, rules := [{ kind := .duty, who := "school", what := "provide for safety and welfare of activity participants", quote := "school shall provide for the safety and welfare" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s36.43», "h/i", some 8⟩, rules := [{ kind := .duty, who := "school supervisor", what := "provide orientation and training to student activity sponsors", quote := "Each sponsor of a student activity will be" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s36.43», "i", some 8⟩, rules := [{ kind := .duty, who := "school supervisor", what := "provide orientation and training to student activity sponsors", quote := "Each sponsor of a student activity will be" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s36_50 : Coverage :=
@@ -960,7 +960,7 @@ noncomputable def c_s38_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s38.12», "f", some 29⟩, rules := [{ kind := .exemption, who := "educator working 20 hours or less weekly", what := "eligibility for any type of paid leave", quote := "are not eligible for any type" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s38.12», "g", some 30⟩, rules := [{ kind := .prohibition, who := "school term educator", what := "earn or use accumulated paid leave between school terms", quote := "no paid leave is earned nor" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s38.12», "h", some 31⟩, rules := [{ kind := .exemption, who := "intermittent contract employee", what := "eligibility for any type of paid leave", quote := "are not eligible for any type of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s38.12», "h/i", some 32⟩, rules := [{ kind := .effect, who := "employee", what := "carry over accrued annual leave upon contract conversion", quote := "will be carried over and made" },
+      { loc := ⟨UsLaw.Cfr.T25.«s38.12», "i", some 32⟩, rules := [{ kind := .effect, who := "employee", what := "carry over accrued annual leave upon contract conversion", quote := "will be carried over and made" },
         { kind := .effect, who := "employee", what := "carry over accrued sick leave upon contract conversion", refs := [⟨UsLaw.Cfr.T25.«s38.12», "a/2", some 4⟩, ⟨UsLaw.Cfr.T25.«s38.12», "b/2", some 10⟩], quote := "credited to the employee's sick leave" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 

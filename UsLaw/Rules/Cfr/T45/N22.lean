@@ -765,7 +765,7 @@ noncomputable def c_s84_68 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s84.68», "f", some 29⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not place surcharge on individual with disability for compliance costs", quote := "A recipient may not place a surcharge" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s84.68», "g", some 30⟩, rules := [{ kind := .prohibition, who := "recipient", what := "not discriminate based on association with individual with known disability", quote := "A recipient shall not exclude or otherwise" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s84.68», "h", some 31⟩, rules := [{ kind := .permission, who := "recipient", what := "impose legitimate safety requirements based on actual risks", quote := "A recipient may impose legitimate safety requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s84.68», "h/i", some 32⟩, rules := [{ kind := .prohibition, who := "individual without a disability", what := "no claim of discrimination based on lack of disability", quote := "Nothing in this part shall provide the" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s84.68», "i", some 32⟩, rules := [{ kind := .prohibition, who := "individual without a disability", what := "no claim of discrimination based on lack of disability", quote := "Nothing in this part shall provide the" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s84_69 : Coverage :=

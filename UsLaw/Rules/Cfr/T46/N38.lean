@@ -75,7 +75,7 @@ noncomputable def c_s503_57 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s503.57», "h", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "advise requester that additional time is needed", cond := ["declassification determination cannot be made within 45 days"], when := "within 45 days", quote := "requester shall be advised that additional" },
         { kind := .duty, who := "Commission", what := "make final determination within one year from receipt", when := "within one year from receipt", quote := "Final determination shall be made within" },
         { kind := .duty, who := "Commission", what := "inform requester in writing of determination, reasons, appeal rights", quote := "Commission shall inform the requester in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s503.57», "h/i", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "require requester to select one process or other", cond := ["submitted under both review and FOIA"], quote := "agency shall require the requester to" },
+      { loc := ⟨UsLaw.Cfr.T46.«s503.57», "i", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "require requester to select one process or other", cond := ["submitted under both review and FOIA"], quote := "agency shall require the requester to" },
         { kind := .effect, who := "request", what := "treated as FOIA request", cond := ["requester fails to select one process"], exc := ["requested materials subject only to declassification review"], quote := "request will be treated as a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
@@ -150,7 +150,7 @@ noncomputable def c_s503_60 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s503.60», "f", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "grouping of information about individual maintained by Commission", quote := "Record means any item, collection, or" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s503.60», "g", some 6⟩, rules := [{ kind := .definition, who := "Routine use", what := "use of records compatible with collection purpose", quote := "Routine use means [with respect to" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s503.60», "h", some 7⟩, rules := [{ kind := .definition, who := "Statistical record", what := "record maintained for statistical research/reporting not determining individual", quote := "Statistical record means a record in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s503.60», "h/i", some 8⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrieved by individual identifier", quote := "System of records means a group of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s503.60», "i", some 8⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrieved by individual identifier", quote := "System of records means a group of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s503_61 : Coverage :=
@@ -556,7 +556,7 @@ noncomputable def c_s504_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s504.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Environmental assessment", what := "concise document providing sufficient evidence and analysis", quote := "Environmental assessment means a concise document that" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s504.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Recyclable", what := "secondary material usable as raw industrial material", quote := "Recyclable means any secondary material that can" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s504.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Marine Terminal Operator", what := "person furnishing wharfage dock warehouse or terminal facilities", quote := "Marine Terminal Operator means a person engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s504.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Maritime Commission including delegated office or bureau", quote := "Commission means the Federal Maritime Commission, including" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s504.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Maritime Commission including delegated office or bureau", quote := "Commission means the Federal Maritime Commission, including" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s504_3 : Coverage :=

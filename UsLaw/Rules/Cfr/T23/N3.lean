@@ -1723,7 +1723,7 @@ noncomputable def c_s627_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s627.9», "f/2/ii", some 19⟩, rules := [{ kind := .duty, who := "STA", what := "base bridge VE on life-cycle costs and duration analysis", quote := "An analysis of life-cycle costs and" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s627.9», "g", some 20⟩, rules := [{ kind := .permission, who := "STA and local public agency", what := "employ qualified consultants to conduct VE analysis", exc := ["consultant has conflict of interest"], refs := [⟨UsLaw.Cfr.T23.«s1.33», "", none⟩, ⟨UsLaw.Cfr.T23.«s172.3», "", none⟩], quote := "may employ qualified consultants (as defined" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s627.9», "h", some 21⟩, rules := [{ kind := .permission, who := "STA and local public agency", what := "use VECP clause in applicable project contract", quote := "encouraged to use a VECP clause" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s627.9», "h/i", some 22⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "participate in Federal-aid funding for post-award acceleration proposals", quote := "Proposals to accelerate construction after the" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s627.9», "i", some 22⟩, rules := [{ kind := .prohibition, who := "FHWA", what := "participate in Federal-aid funding for post-award acceleration proposals", quote := "Proposals to accelerate construction after the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s630_1002 : Coverage :=

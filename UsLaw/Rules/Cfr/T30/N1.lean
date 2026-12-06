@@ -2060,7 +2060,7 @@ noncomputable def c_s1208_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s1208.7», "g", some 6⟩, rules := [{ kind := .prohibition, who := "applicant", what := "participate in sale", cond := ["refinery inactive during preceding 60-day period"], exc := ["self-certifies and demonstrates operations will begin by specified month"], quote := "shall not be entitled to participate" },
         { kind := .duty, who := "ONRR", what := "terminate contract", cond := ["operations do not begin by specified month"], quote := "ONRR will terminate the contract." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1208.7», "h", some 7⟩, rules := [{ kind := .prohibition, who := "applicant or purchaser", what := "participate in sale or reallocation", cond := ["applicant, purchaser, or affiliate has delinquent balance"], exc := ["billed amount appealed and surety posted"], quote := "will not be allowed to participate" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1208.7», "h/i", some 8⟩, rules := [{ kind := .duty, who := "purchaser", what := "meet eligibility criteria on date of contract issuance", quote := "purchaser must meet the eligibility criteria" },
+      { loc := ⟨UsLaw.Cfr.T30.«s1208.7», "i", some 8⟩, rules := [{ kind := .duty, who := "purchaser", what := "meet eligibility criteria on date of contract issuance", quote := "purchaser must meet the eligibility criteria" },
         { kind := .right, who := "purchaser", what := "continue contract until expiration despite eligibility status change", quote := "change in a purchaser's eligibility status" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 

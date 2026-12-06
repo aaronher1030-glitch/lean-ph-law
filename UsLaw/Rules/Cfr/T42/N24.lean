@@ -743,7 +743,7 @@ noncomputable def c_s486_303 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s486.303», "f", some 5⟩, rules := [{ kind := .duty, who := "organ procurement organization", what := "have procedures obtaining payment for non-renal organs provided", quote := "Have procedures to obtain payment for" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s486.303», "g", some 6⟩, rules := [{ kind := .duty, who := "organ procurement organization", what := "agree to enter agreement with any requesting hospital in area", quote := "Agree to enter into an agreement" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s486.303», "h", some 7⟩, rules := [{ kind := .duty, who := "organ procurement organization", what := "meet conditions for coverage including outcome and process measures", quote := "Meet the conditions for coverage for" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s486.303», "h/i", some 8⟩, rules := [{ kind := .duty, who := "organ procurement organization", what := "meet specified statutory and regulatory provisions", quote := "Meet the provisions of titles XI," }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s486.303», "i", some 8⟩, rules := [{ kind := .duty, who := "organ procurement organization", what := "meet specified statutory and regulatory provisions", quote := "Meet the provisions of titles XI," }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s486_304 : Coverage :=

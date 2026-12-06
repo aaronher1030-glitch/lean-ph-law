@@ -415,7 +415,7 @@ noncomputable def c_s1244_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T8.«s1244.20», "f/5", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T8.«s1244.20», "g", some 19⟩, rules := [{ kind := .duty, who := "adjudicating officer", what := "consider totality of information submitted", when := "before requiring additional info or rendering decision", quote := "adjudicating officer must consider the totality" }] },
       { loc := ⟨UsLaw.Cfr.T8.«s1244.20», "h", some 20⟩, rules := [{ kind := .effect, who := "all documents submitted", what := "subject to verification by the Service", quote := "subject to verification by the Service" }] },
-      { loc := ⟨UsLaw.Cfr.T8.«s1244.20», "h/i", some 21⟩, rules := [{ kind := .permission, who := "adjudicating officer", what := "accept other evidence", cond := ["applicant provides affidavit that direct evidence unavailable"], quote := "An adjudicating officer may accept other" }] }],
+      { loc := ⟨UsLaw.Cfr.T8.«s1244.20», "i", some 21⟩, rules := [{ kind := .permission, who := "adjudicating officer", what := "accept other evidence", cond := ["applicant provides affidavit that direct evidence unavailable"], quote := "An adjudicating officer may accept other" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s1244_3 : Coverage :=
@@ -613,7 +613,7 @@ noncomputable def c_s1245_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T8.«s1245.1», "e/2/i/E", some 81⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T8.«s1245.1», "e/2/iii/A/1", some 85⟩, rules := [{ kind := .procedure, who := "applicant for benefits of Public Law 101-238", what := "submit evidence of qualifying approved RN visa petition", refs := [⟨UsLaw.Cfr.T8.«s1245.1», "e/2/i/E", some 81⟩], quote := "Evidence that the applicant is the beneficiary" }] },
       { loc := ⟨UsLaw.Cfr.T8.«s1245.1», "e/2/iii/A/2", some 86⟩, rules := [{ kind := .procedure, who := "applicant for benefits of Public Law 101-238", what := "submit duplicate Form ETA 750 requesting RN determination", refs := [⟨UsLaw.Cfr.T8.«s1245.1», "e/2/i/E", some 81⟩], quote := "request, made on Form ETA 750" }] },
-      { loc := ⟨UsLaw.Cfr.T8.«s1245.1», "h/i", some 109⟩, rules := [{ kind := .permission, who := "K-3 nonimmigrant", what := "apply for adjustment after approval of Form I-130 petition", quote := "apply for adjustment of status to that of a permanent resident pursuant to section 245" },
+      { loc := ⟨UsLaw.Cfr.T8.«s1245.1», "i", some 109⟩, rules := [{ kind := .permission, who := "K-3 nonimmigrant", what := "apply for adjustment after approval of Form I-130 petition", quote := "apply for adjustment of status to that of a permanent resident pursuant to section 245" },
         { kind := .permission, who := "K-4 nonimmigrant", what := "apply for adjustment after approval of Form I-130 petition", quote := "apply for adjustment of status to that of permanent residence pursuant to section 245" },
         { kind := .duty, who := "director", what := "record lawful permanent resident admission subject to section 216 conditions", when := "application approved", quote := "director shall record his or her lawful admission" },
         { kind := .prohibition, who := "alien admitted as K-3 or K-4", what := "adjust status other than as spouse/child of original petitioner", quote := "may not adjust to that of permanent resident status in any way other" }] }],

@@ -180,7 +180,7 @@ noncomputable def c_s42_304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s42.304», "g/1", some 7⟩, rules := [{ kind := .duty, who := "recipient of LEAA assistance", what := "set forth specific nonconformities with DOJ guidelines and corrective steps", cond := ["using selection procedures not in conformity"], refs := [⟨UsLaw.Cfr.T28.«s42.303», "", none⟩], quote := "Recipients of LEAA assistance using selection" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s42.304», "g/2", some 8⟩, rules := [{ kind := .permission, who := "recipient", what := "refer to recruitment techniques in revised order No. 4", quote := "recipients may wish to refer to" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s42.304», "h", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include plan for dissemination of EEO Program", quote := "Plan for dissemination of the applicant's" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s42.304», "h/i", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "designate personnel to maintain adherence to EEO program and describe responsibilities", quote := "Designation of specified personnel to implement" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s42.304», "i", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "designate personnel to maintain adherence to EEO program and describe responsibilities", quote := "Designation of specified personnel to implement" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s42_305 : Coverage :=
@@ -1282,7 +1282,7 @@ noncomputable def c_s46_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s46.101», "g", some 24⟩, rules := [{ kind := .effect, who := "human subjects policy", what := "does not affect protective foreign laws", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.101», "h", some 25⟩, rules := [{ kind := .power, who := "department or agency head", what := "approve substitution of equivalent foreign procedures", cond := ["foreign procedures afford equivalent protections"], quote := "" },
         { kind := .duty, who := "department or agency head", what := "publish foreign procedure approval notices", exc := ["otherwise required by statute, EO, or head"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s46.101», "h/i", some 26⟩, rules := [{ kind := .power, who := "department or agency heads", what := "waive applicability of policy provisions to research", exc := ["otherwise required by law"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T28.«s46.101», "i", some 26⟩, rules := [{ kind := .power, who := "department or agency heads", what := "waive applicability of policy provisions to research", exc := ["otherwise required by law"], quote := "" },
         { kind := .duty, who := "department or agency head", what := "forward advance waiver notices to OHRP and publish", exc := ["otherwise required by statute or Executive Order"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
@@ -1310,7 +1310,7 @@ noncomputable def c_s46_103 : Coverage :=
         { kind := .duty, who := "department or agency head", what := "accept current HHS-approved assurance in lieu of submission", quote := "shall accept the existence of a current" },
         { kind := .duty, who := "institution", what := "submit required reports to OHRP when HHS-approved assurance accepted", quote := "reports (except certification) required by this" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b", some 1⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "conduct or support research only if assurance approved and certified", quote := "conduct or support research covered by" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "institution", what := "include statement of principles governing human subjects protection in assurance", refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩], quote := "A statement of principles governing" }] },
+      { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b/1", some 2⟩, rules := [{ kind := .duty, who := "institution", what := "include statement of principles governing human subjects protection in assurance", refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩, ⟨UsLaw.Cfr.T28.«s46.101», "i", some 26⟩], quote := "A statement of principles governing" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b/2", some 3⟩, rules := [{ kind := .duty, who := "institution", what := "designate one or more IRBs with meeting space and staff", quote := "Designation of one or more IRBs" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b/3", some 4⟩, rules := [{ kind := .duty, who := "institution", what := "include detailed list of IRB members and report membership changes", refs := [⟨UsLaw.Cfr.T28.«s46.103», "a", some 0⟩], quote := "A list of IRB members identified" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "b/4", some 5⟩, rules := [{ kind := .duty, who := "institution", what := "include written procedures for initial, continuing, and prompt change review", quote := "Written procedures which the IRB will" }] },
@@ -1318,7 +1318,7 @@ noncomputable def c_s46_103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "c", some 7⟩, rules := [{ kind := .duty, who := "institution", what := "execute assurance by authorized individual and file as prescribed", quote := "The assurance shall be executed" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "d", some 8⟩, rules := [{ kind := .duty, who := "department or agency head", what := "evaluate all assurances submitted taking specified factors into consideration", quote := "will evaluate all assurances submitted" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s46.103», "e", some 9⟩, rules := [{ kind := .power, who := "department or agency head", what := "approve, disapprove, negotiate, limit duration, or condition assurance approval", quote := "may approve or disapprove the assurance" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s46.103», "f", some 10⟩, rules := [{ kind := .duty, who := "institution", what := "certify application or proposal was reviewed and approved by IRB", refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩, ⟨UsLaw.Cfr.T28.«s46.103», "", none⟩], quote := "Certification is required when the research" },
+      { loc := ⟨UsLaw.Cfr.T28.«s46.103», "f", some 10⟩, rules := [{ kind := .duty, who := "institution", what := "certify application or proposal was reviewed and approved by IRB", refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩, ⟨UsLaw.Cfr.T28.«s46.101», "i", some 26⟩, ⟨UsLaw.Cfr.T28.«s46.103», "", none⟩], quote := "Certification is required when the research" },
         { kind := .prohibition, who := "federal department or agency", what := "support covered research prior to receipt of certification", refs := [⟨UsLaw.Cfr.T28.«s46.103», "", none⟩], quote := "Under no condition shall research covered" },
         { kind := .permission, who := "department or agency", what := "return application or proposal if certification is not timely submitted", quote := "application or proposal may be returned" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
@@ -1481,7 +1481,7 @@ noncomputable def c_s46_118 : Coverage :=
   { sec := UsLaw.Cfr.T28.«s46.118»,
     items := [
       { loc := ⟨UsLaw.Cfr.T28.«s46.118», "", none⟩, rules := [{ kind := .exemption, who := "grant or contract applications lacking definite plans", what := "not need IRB review before award may be made", quote := "" },
-        { kind := .prohibition, who := "institution", what := "involve human subjects before IRB review, approval, and certification submitted", exc := ["research exempted or waived under § 46.101(b) or (i)"], refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩], quote := "" }] }],
+        { kind := .prohibition, who := "institution", what := "involve human subjects before IRB review, approval, and certification submitted", exc := ["research exempted or waived under § 46.101(b) or (i)"], refs := [⟨UsLaw.Cfr.T28.«s46.101», "b", some 3⟩, ⟨UsLaw.Cfr.T28.«s46.101», "i", some 26⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s46_119 : Coverage :=

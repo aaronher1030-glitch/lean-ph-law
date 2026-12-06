@@ -366,12 +366,12 @@ noncomputable def c_s124_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T6.«s124.13», "f", some 15⟩, rules := [{ kind := .permission, who := "SLTT law enforcement or correctional agency", what := "submit single consolidated post-operation report", cond := ["multiple reportable events within 48 hours"], when := "within 48 hours of first event", refs := [⟨UsLaw.Cfr.T6.«s124.13», "c", some 5⟩, ⟨UsLaw.Cfr.T6.«s124.13», "e", some 14⟩], quote := "may submit a single consolidated post-operation" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s124.13», "g", some 16⟩, rules := [{ kind := .duty, who := "SLTT law enforcement or correctional agency", what := "report separately each discrete event for recurring venues", refs := [⟨UsLaw.Cfr.T6.«s124.8», "h", some 11⟩], quote := "each discrete event within the authorization" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h", some 17⟩, rules := [{ kind := .duty, who := "SLTT law enforcement or correctional agency", what := "submit semiannual operational summary through portal", quote := "must submit a semiannual operational summary" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "compile information to support biannual report and briefings", refs := [⟨UsLaw.Cfr.T6.«s124.13», "h", some 17⟩, ⟨UsLaw.Cfr.T6.«s124.13», "h/i/1", some 19⟩, ⟨UsLaw.Cfr.T6.«s124.13», "h/i/2", some 20⟩, ⟨UsLaw.Cfr.T6.«s124.13», "h/i/3", some 21⟩, ⟨UsLaw.Cfr.T6.«s124.13», "h/i/4", some 22⟩, ⟨UsLaw.Cfr.T6.«s124.13», "h/i/5", some 23⟩, ⟨UsLaw.Usc.T6.«s124n», "d/2/D", some 32⟩, ⟨UsLaw.Usc.T6.«s124n», "g", some 54⟩], quote := "will compile information from post-operation reports" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "h/i/5", some 23⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i", some 18⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "compile information to support biannual report and briefings", refs := [⟨UsLaw.Cfr.T6.«s124.13», "h", some 17⟩, ⟨UsLaw.Cfr.T6.«s124.13», "i/1", some 19⟩, ⟨UsLaw.Cfr.T6.«s124.13», "i/2", some 20⟩, ⟨UsLaw.Cfr.T6.«s124.13», "i/3", some 21⟩, ⟨UsLaw.Cfr.T6.«s124.13», "i/4", some 22⟩, ⟨UsLaw.Cfr.T6.«s124.13», "i/5", some 23⟩, ⟨UsLaw.Usc.T6.«s124n», "d/2/D", some 32⟩, ⟨UsLaw.Usc.T6.«s124n», "g", some 54⟩], quote := "will compile information from post-operation reports" }] },
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T6.«s124.13», "i/5", some 23⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s124_14 : Coverage :=
@@ -801,7 +801,7 @@ noncomputable def c_s124_9 : Coverage :=
         { kind := .duty, who := "SLTT law enforcement or correctional agency", what := "document emergency exception invocation with explanation in post-operation report", quote := "Each invocation of this exception must" },
         { kind := .prohibition, who := "SLTT law enforcement or correctional agency", what := "invoke emergency exception as routine alternative to advance coordination", quote := "exception may not be invoked as" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s124.9», "h", some 10⟩, rules := [{ kind := .duty, who := "SLTT law enforcement or correctional agency", what := "coordinate with federal entity overseeing security or protection mission", when := "before conducting operation", refs := [⟨UsLaw.Cfr.T6.«s124.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T6.«s124.8», "", none⟩, ⟨UsLaw.Cfr.T6.«s124.11», "", none⟩], quote := "agency must coordinate with that Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s124.9», "h/i", some 11⟩, rules := [{ kind := .exemption, who := "passive detection and warning operations", what := "advance coordination requirements do not apply", cond := ["do not transmit radio energy", "do not affect aviation safety"], quote := "are not subject to the advance" }] }],
+      { loc := ⟨UsLaw.Cfr.T6.«s124.9», "i", some 11⟩, rules := [{ kind := .exemption, who := "passive detection and warning operations", what := "advance coordination requirements do not apply", cond := ["do not transmit radio energy", "do not affect aviation safety"], quote := "are not subject to the advance" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s126_1 : Coverage :=

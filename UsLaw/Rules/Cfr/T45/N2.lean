@@ -1385,7 +1385,7 @@ noncomputable def c_s1169_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1169.5», "g", some 10⟩, rules := [{ kind := .power, who := "parent or legal guardian", what := "act on behalf of minor or incompetent individual to gain access", refs := [⟨UsLaw.Usc.T5.«s552a», "h", some 111⟩], quote := "parent of a minor, upon presenting suitable" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1169.5», "h", some 11⟩, rules := [{ kind := .right, who := "individual", what := "be accompanied by person of choice during in-person inspection", quote := "individual to which the record pertains may be" },
         { kind := .power, who := "NEH", what := "require written authorization for discussion before accompanying person", quote := "NEH may require that the individual who is" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1169.5», "h/i", some 12⟩, rules := [{ kind := .duty, who := "NEH", what := "disclose medical or psychological records directly to individual", exc := ["disclosure adverse to individual"], quote := "NEH will disclose medical or psychological records" },
+      { loc := ⟨UsLaw.Cfr.T45.«s1169.5», "i", some 12⟩, rules := [{ kind := .duty, who := "NEH", what := "disclose medical or psychological records directly to individual", exc := ["disclosure adverse to individual"], quote := "NEH will disclose medical or psychological records" },
         { kind := .duty, who := "NEH", what := "disclose medical or psychological records to individual's designated licensed physician", cond := ["direct disclosure adverse to individual"], quote := "NEH will disclose this information to a licensed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 

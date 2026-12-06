@@ -158,7 +158,7 @@ noncomputable def c_s36_4805 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s36.4805», "f/2", some 20⟩, rules := [{ kind := .duty, who := "servicer", what := "include all title interest holders in security instrument", quote := "must include all persons (borrowers, as" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s36.4805», "g", some 21⟩, rules := [{ kind := .duty, who := "servicer", what := "ensure all loan documents are fully executed within 90 days", when := "within 90 days after exiting forbearance", refs := [⟨UsLaw.Cfr.T38.«s36.4805», "a", some 0⟩], quote := "all loan documents must be fully" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s36.4805», "h", some 22⟩, rules := [{ kind := .duty, who := "servicer", what := "record security instrument timely as prescribed in § 36.4807", refs := [⟨UsLaw.Cfr.T38.«s36.4807», "", none⟩], quote := "must record the security instrument timely," }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s36.4805», "h/i", some 23⟩, rules := [{ kind := .prohibition, who := "servicer", what := "charge fee to veteran in connection with program", quote := "must not charge, or allow to" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s36.4805», "i", some 23⟩, rules := [{ kind := .prohibition, who := "servicer", what := "charge fee to veteran in connection with program", quote := "must not charge, or allow to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s36_4806 : Coverage :=

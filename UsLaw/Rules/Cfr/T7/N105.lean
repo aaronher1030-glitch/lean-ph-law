@@ -1073,7 +1073,7 @@ noncomputable def c_s1216_51 : Coverage :=
         { kind := .power, who := "Secretary", what := "prescribe rate of interest in regulations", quote := "rate of interest shall be prescribed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1216.51», "g", some 6⟩, rules := [{ kind := .effect, who := "delinquent remitter", what := "subject to federal debt collection procedures", quote := "subject to actions under federal debt" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1216.51», "h", some 7⟩, rules := [{ kind := .power, who := "Board", what := "authorize other organizations to collect assessments", cond := ["approved by Secretary"], quote := "authorize other organizations to collect assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1216.51», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "Board", what := "increase assessment rate without referendum approval", quote := "assessment rate may not be increased" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1216.51», "i", some 8⟩, rules := [{ kind := .prohibition, who := "Board", what := "increase assessment rate without referendum approval", quote := "assessment rate may not be increased" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1216_52 : Coverage :=

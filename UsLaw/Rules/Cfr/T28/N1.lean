@@ -153,7 +153,7 @@ noncomputable def c_s0_171 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s0.171», "f/3/ii", some 14⟩, rules := [{ kind := .power, who := "United States Attorney", what := "enter written agreement to extend twenty-year fine obligation period", when := "fine exceeds $500; offense between 1985-01-01 and 1987-10-31", amt := "> $500", quote := "enter into a written agreement with" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.171», "g", some 15⟩, rules := [{ kind := .power, who := "United States Attorney", what := "determine if convict property retention is reasonably necessary for support", when := "offense prior to 1987-11-01", quote := "make a finding as to whether" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.171», "h", some 16⟩, rules := [{ kind := .duty, who := "Director of the Bureau of Prisons", what := "assure appropriate US Attorney is notified when prisoner released before paying fine", quote := "take such steps as may be" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s0.171», "h/i", some 17⟩, rules := [{ kind := .duty, who := "Pardon Attorney", what := "notify appropriate US Attorney of presidential pardon, fine remission, or commutation", quote := "Pardon Attorney shall notify the appropriate" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s0.171», "i", some 17⟩, rules := [{ kind := .duty, who := "Pardon Attorney", what := "notify appropriate US Attorney of presidential pardon, fine remission, or commutation", quote := "Pardon Attorney shall notify the appropriate" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s0_172 : Coverage :=
@@ -261,7 +261,7 @@ noncomputable def c_s0_18a : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s0.18a», "f", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "develop and implement outreach programs for minority businesses", quote := "Develop and implement appropriate outreach programs" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.18a», "g", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "cooperate and consult regularly with Small Business Administration", refs := [⟨UsLaw.Cfr.T28.«s0.18a», "a", some 0⟩], quote := "Cooperate and consult regularly with the" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.18a», "h", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "review and report to Deputy Attorney General", quote := "Review, evaluate and report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s0.18a», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "prepare Department's annual report to Small Business Administration", quote := "Prepare the Department's annual report to" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s0.18a», "i", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "prepare Department's annual report to Small Business Administration", quote := "Prepare the Department's annual report to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s0_19 : Coverage :=
@@ -382,7 +382,7 @@ noncomputable def c_s0_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s0.24», "f", some 13⟩, rules := [{ kind := .power, who := "Director, Office of Information Policy", what := "act on FOIA and Privacy Act administrative appeals", exc := ["denial of request by Attorney General"], quote := "Acting on behalf of the Attorney" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.24», "g", some 14⟩, rules := [{ kind := .power, who := "Director, Office of Information Policy", what := "represent government agencies in FOIA civil litigation claims", quote := "Representing government agencies in civil litigation" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s0.24», "h", some 15⟩, rules := [{ kind := .duty, who := "Director, Office of Information Policy", what := "provide staff support to Department Review Committee", refs := [⟨UsLaw.Cfr.T28.«s17.14», "", none⟩], quote := "Providing staff support to the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s0.24», "h/i", some 16⟩, rules := [{ kind := .duty, who := "Director, Office of Information Policy", what := "encourage agencies denying novel FOIA requests to consult", quote := "Encouraging all Federal agencies that intend" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s0.24», "i", some 16⟩, rules := [{ kind := .duty, who := "Director, Office of Information Policy", what := "encourage agencies denying novel FOIA requests to consult", quote := "Encouraging all Federal agencies that intend" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s0_25 : Coverage :=

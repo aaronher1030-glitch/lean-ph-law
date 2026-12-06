@@ -12,6 +12,20 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T14.N27
 open UsLaw
 
+noncomputable def c_s5_23 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "define accountability for safety in safety policy", refs := [⟨UsLaw.Cfr.T14.«s5.25», "", none⟩], quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "b", some 8⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "identify management levels authorized for safety risk acceptance", quote := "The person must identify the levels" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
 noncomputable def c_s5_25 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s5.25»,
     items := [
@@ -203,10 +217,10 @@ noncomputable def c_s6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s6», "f", some 8⟩, rules := [{ kind := .procedure, who := "air carrier", what := "charge items in account 1300 to expense accounts as issued", quote := "Items in this account shall be charged" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s6», "g", some 9⟩, rules := [{ kind := .permission, who := "air carrier", what := "charge small supply materials and supplies to expense when purchased", quote := "Materials and supplies held in small supply" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s6», "h", some 10⟩, rules := [{ kind := .prohibition, who := "air carrier", what := "establish allowance for inventory adjustment applicable to materials and supplies", quote := "An allowance for inventory adjustment applicable to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/i", some 11⟩, rules := [{ kind := .duty, who := "air carrier", what := "establish subaccounts within account 1300 for each class of supplies", quote := "Subaccounts shall be established within this account" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/c", some 12⟩, rules := [{ kind := .duty, who := "air carrier", what := "apply accrual rate adjustments to current and subsequent accounting periods", quote := "Where changing conditions necessitate a revision or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/d", some 13⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record ground property and equipment costs in specified balance sheet accounts", quote := "Nonairborne equipment of all types and classes" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "i", some 11⟩, rules := [{ kind := .duty, who := "air carrier", what := "establish subaccounts within account 1300 for each class of supplies", quote := "Subaccounts shall be established within this account" },
+        { kind := .duty, who := "air carrier", what := "apply accrual rate adjustments to current and subsequent accounting periods", quote := "Where changing conditions necessitate a revision or" },
+        { kind := .procedure, who := "air carrier", what := "record ground property and equipment costs in specified balance sheet accounts", quote := "Nonairborne equipment of all types and classes" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s60_1 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s60.1»,
@@ -281,7 +295,7 @@ noncomputable def c_s60_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/6", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/7", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩, rules := [{ kind := .duty, who := "sponsor", what := "update QTG with FAA-witnessed and QPS objective test results", when := "after Flight Standards office completes evaluation", quote := "the sponsor must update the Qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "h/i", some 34⟩, rules := [{ kind := .effect, who := "updated QTG", what := "becomes Master Qualification Test Guide", when := "upon issuance of Statement of Qualification", quote := "becomes the Master Qualification Test Guide" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "i", some 34⟩, rules := [{ kind := .effect, who := "updated QTG", what := "becomes Master Qualification Test Guide", when := "upon issuance of Statement of Qualification", quote := "becomes the Master Qualification Test Guide" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s60_16 : Coverage :=
@@ -379,7 +393,7 @@ noncomputable def c_s60_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1/iv", some 9⟩, rules := [{ kind := .effect, who := "condition allowing modified FSTD use", what := "sponsor successfully completes required Flight Standards office evaluation", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "sponsor has successfully completed any evaluation" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/2", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "submit notification in specified content, form, and manner", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "notification is submitted with the content" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s60.23», "d", some 11⟩, rules := [{ kind := .duty, who := "sponsor", what := "post addendum to Statement of Qualification", cond := ["modification affects Statement of Qualification"], when := "until permanent updated statement is posted", quote := "sponsor must post an addendum to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "e", some 12⟩, rules := [{ kind := .duty, who := "sponsor", what := "update MQTG with test results and objective data", cond := ["modification affects objective test or MQTG section"], refs := [⟨UsLaw.Cfr.T14.«s60.13», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩, ⟨UsLaw.Cfr.T14.«s60.15», "h/i", some 34⟩], quote := "MQTG must be updated with current" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "e", some 12⟩, rules := [{ kind := .duty, who := "sponsor", what := "update MQTG with test results and objective data", cond := ["modification affects objective test or MQTG section"], refs := [⟨UsLaw.Cfr.T14.«s60.13», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩, ⟨UsLaw.Cfr.T14.«s60.15», "i", some 34⟩], quote := "MQTG must be updated with current" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s60_25 : Coverage :=
@@ -1000,7 +1014,7 @@ noncomputable def c_s61_123 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s61.123», "f", some 9⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "meet applicable aeronautical experience requirements before practical test", when := "before applying for practical test", quote := "Meet the aeronautical experience requirements of" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s61.123», "g", some 10⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "pass required practical test on areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b", some 1⟩], quote := "Pass the required practical test on" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s61.123», "h", some 11⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "hold at least private pilot certificate or meet 61.73", refs := [⟨UsLaw.Cfr.T14.«s61.73», "", none⟩], quote := "Hold at least a private pilot" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "h/i", some 12⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "comply with applicable sections of this part", quote := "Comply with the sections of this" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "i", some 12⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "comply with applicable sections of this part", quote := "Comply with the sections of this" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s61_125 : Coverage :=
@@ -1382,7 +1396,7 @@ noncomputable def c_s61_153 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s61.153», "f", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of this subpart", when := "before applying for practical test", quote := "Meet the aeronautical experience requirements" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s61.153», "g", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "pass knowledge test on aeronautical knowledge areas of § 61.155(c)", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a knowledge test on the" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s61.153», "h", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on areas of operation in § 61.157(e)", refs := [⟨UsLaw.Cfr.T14.«s61.157», "e", some 16⟩], quote := "Pass the practical test on the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "h/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with applicable sections of this subpart", quote := "Comply with the sections of this" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with applicable sections of this subpart", quote := "Comply with the sections of this" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s61_155 : Coverage :=
@@ -2599,31 +2613,14 @@ noncomputable def c_s61_35 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s61.35», "b", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "specify minimum passing grade for knowledge test", quote := "Administrator shall specify the minimum passing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s61_37 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s61.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "copy or intentionally remove any knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Copy or intentionally remove any knowledge" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "give or receive test part or copy", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Give to another applicant or receive" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "give or receive assistance during test period", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Give assistance on, or receive assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "take any part of test for another person", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Take any part of a knowledge" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "be represented by or represent another person", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Be represented by, or represent, another" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "use unauthorized material or aid during test", exc := ["specifically authorized by Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Use any material or aid during" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "intentionally cause, assist, or participate in prohibited act", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Intentionally cause, assist, or participate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b/1", some 9⟩, rules := [{ kind := .prohibition, who := "applicant found committing prohibited act", what := "apply for certificate, rating, or authorization for 1 year", when := "1 year after committing act", amt := "1 year", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩], quote := "Applying for any certificate, rating, or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "applicant found committing prohibited act", what := "apply for and take any test for 1 year", when := "1 year after committing act", amt := "1 year", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩], quote := "Applying for and taking any test" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "c", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "suspend or revoke applicant's certificate or rating", cond := ["person committed act prohibited by paragraph (a)"], refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Any certificate or rating held by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def all : List Coverage := [c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7, c_s60_9, c_s61_1, c_s61_100, c_s61_101, c_s61_102, c_s61_103, c_s61_105, c_s61_107, c_s61_109, c_s61_11, c_s61_110, c_s61_111, c_s61_113, c_s61_115, c_s61_117, c_s61_121, c_s61_123, c_s61_125, c_s61_127, c_s61_129, c_s61_13, c_s61_131, c_s61_133, c_s61_14, c_s61_15, c_s61_151, c_s61_153, c_s61_155, c_s61_156, c_s61_157, c_s61_159, c_s61_16, c_s61_160, c_s61_161, c_s61_163, c_s61_165, c_s61_167, c_s61_169, c_s61_17, c_s61_181, c_s61_183, c_s61_185, c_s61_187, c_s61_189, c_s61_19, c_s61_191, c_s61_193, c_s61_195, c_s61_197, c_s61_199, c_s61_2, c_s61_21, c_s61_211, c_s61_213, c_s61_215, c_s61_217, c_s61_23, c_s61_25, c_s61_27, c_s61_29, c_s61_3, c_s61_301, c_s61_303, c_s61_305, c_s61_307, c_s61_309, c_s61_31, c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35, c_s61_37]
+noncomputable def all : List Coverage := [c_s5_23, c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7, c_s60_9, c_s61_1, c_s61_100, c_s61_101, c_s61_102, c_s61_103, c_s61_105, c_s61_107, c_s61_109, c_s61_11, c_s61_110, c_s61_111, c_s61_113, c_s61_115, c_s61_117, c_s61_121, c_s61_123, c_s61_125, c_s61_127, c_s61_129, c_s61_13, c_s61_131, c_s61_133, c_s61_14, c_s61_15, c_s61_151, c_s61_153, c_s61_155, c_s61_156, c_s61_157, c_s61_159, c_s61_16, c_s61_160, c_s61_161, c_s61_163, c_s61_165, c_s61_167, c_s61_169, c_s61_17, c_s61_181, c_s61_183, c_s61_185, c_s61_187, c_s61_189, c_s61_19, c_s61_191, c_s61_193, c_s61_195, c_s61_197, c_s61_199, c_s61_2, c_s61_21, c_s61_211, c_s61_213, c_s61_215, c_s61_217, c_s61_23, c_s61_25, c_s61_27, c_s61_29, c_s61_3, c_s61_301, c_s61_303, c_s61_305, c_s61_307, c_s61_309, c_s61_31, c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5_23, c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s60_9, c_s61_1, c_s61_100, c_s61_101, c_s61_102, c_s61_103, c_s61_105, c_s61_107, c_s61_109].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s61_11, c_s61_110, c_s61_111, c_s61_113, c_s61_115, c_s61_117, c_s61_121, c_s61_123, c_s61_125, c_s61_127, c_s61_129, c_s61_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s61_131, c_s61_133, c_s61_14, c_s61_15, c_s61_151, c_s61_153, c_s61_155, c_s61_156, c_s61_157, c_s61_159, c_s61_16, c_s61_160, c_s61_161, c_s61_163, c_s61_165, c_s61_167, c_s61_169, c_s61_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s61_181, c_s61_183, c_s61_185, c_s61_187, c_s61_189, c_s61_19, c_s61_191, c_s61_193, c_s61_195, c_s61_197, c_s61_199, c_s61_2, c_s61_21, c_s61_211, c_s61_213].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s61_215, c_s61_217, c_s61_23, c_s61_25, c_s61_27, c_s61_29, c_s61_3, c_s61_301, c_s61_303, c_s61_305, c_s61_307, c_s61_309, c_s61_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35, c_s61_37].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N27

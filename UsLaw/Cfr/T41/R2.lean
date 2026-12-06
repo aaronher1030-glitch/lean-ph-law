@@ -1,5 +1,6 @@
 import UsLaw.Cfr.T41.S7
 import UsLaw.Cfr.T41.S8
+import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T37.S0
 import UsLaw.Usc.T5.S0
@@ -10,6 +11,9 @@ namespace UsLaw.Cfr.T41.Refs2
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T41.«s304-2.1», "", none⟩, ⟨UsLaw.Usc.T18.«s202», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T41.«s304-2.1», "", none⟩, ⟨UsLaw.Usc.T5.«s3109», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T41.«s304-3.1», "", none⟩, ⟨UsLaw.Cfr.T41.«s304-3.11», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s304-3.2», "", none⟩, ⟨UsLaw.Cfr.T41.«s304-3.17», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s304-3.7», "", none⟩, ⟨UsLaw.Cfr.T41.«s304-5.5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s304-3.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s304-3.11», "", none⟩⟩,

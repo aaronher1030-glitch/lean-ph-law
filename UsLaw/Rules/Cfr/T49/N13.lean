@@ -136,7 +136,7 @@ noncomputable def c_s225_21 : Coverage :=
         { kind := .right, who := "employee", what := "submit statement to FRA on Form FRA F 6180.78 part II", quote := "employee has the right to submit" },
         { kind := .procedure, who := "employee", what := "submit original Form FRA F 6180.78 to FRA and copy to railroad", cond := ["employee elects to make statement"], quote := "employee shall complete the Employee Supplement" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s225.21», "h", some 7⟩, rules := [{ kind := .duty, who := "railroads", what := "record injuries and illnesses on Form FRA F 6180.98 or equivalent", refs := [⟨UsLaw.Cfr.T49.«s225.25», "", none⟩], quote := "Form FRA F 6180.98 or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s225.21», "h/i", some 8⟩, rules := [{ kind := .duty, who := "railroads", what := "record equipment accidents on Form FRA F 6180.97 or equivalent", refs := [⟨UsLaw.Cfr.T49.«s225.25», "", none⟩], quote := "Form FRA F 6180.97 or" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s225.21», "i", some 8⟩, rules := [{ kind := .duty, who := "railroads", what := "record equipment accidents on Form FRA F 6180.97 or equivalent", refs := [⟨UsLaw.Cfr.T49.«s225.25», "", none⟩], quote := "Form FRA F 6180.97 or" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s225_23 : Coverage :=
@@ -1949,7 +1949,7 @@ noncomputable def c_s229_119 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s229.119», "f", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "provide containers for fusees and closed metal container for torpedoes", quote := "Containers shall be provided for carrying" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.119», "g", some 6⟩, rules := [{ kind := .duty, who := "locomotive", what := "be equipped with cab air conditioning unit", when := "first in service on/after June 8, 2012", quote := "Each locomotive or remanufactured locomotive placed" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s229.119», "h", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "inspect and maintain cab air conditioning during periodic inspection", refs := [⟨UsLaw.Cfr.T49.«s229.119», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s229.23», "", none⟩], quote := "Each air conditioning unit in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s229.119», "h/i", some 8⟩, rules := [{ kind := .duty, who := "locomotive", what := "have cab door securement device lockable from inside", when := "ordered on/after June 8, 2012", quote := "Each locomotive or remanufactured locomotive ordered" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s229.119», "i", some 8⟩, rules := [{ kind := .duty, who := "locomotive", what := "have cab door securement device lockable from inside", when := "ordered on/after June 8, 2012", quote := "Each locomotive or remanufactured locomotive ordered" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s229_121 : Coverage :=

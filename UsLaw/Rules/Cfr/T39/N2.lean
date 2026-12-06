@@ -519,7 +519,7 @@ noncomputable def c_s3010_325 : Coverage :=
         { kind := .effect, who := "omitted objection", what := "deemed waived", cond := ["not stated before deposition officer"], quote := "Objections not stated before the officer" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3010.325», "h", some 15⟩, rules := [{ kind := .prohibition, who := "party", what := "consider deposition part of record", exc := ["received in evidence by presiding officer"], quote := "No portion of a deposition shall" },
         { kind := .right, who := "any party", what := "require introduction of relevant parts or offer other portions", cond := ["portion offered in evidence by a party"], quote := "any other party may require the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3010.325», "h/i", some 16⟩, rules := [{ kind := .right, who := "witnesses and deposition officers", what := "same fees as paid for like services in US District Courts", quote := "Witnesses whose depositions are taken and" },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.325», "i", some 16⟩, rules := [{ kind := .right, who := "witnesses and deposition officers", what := "same fees as paid for like services in US District Courts", quote := "Witnesses whose depositions are taken and" },
         { kind := .duty, who := "applying party", what := "pay deposition witness and officer fees directly", quote := "to be paid directly by the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 

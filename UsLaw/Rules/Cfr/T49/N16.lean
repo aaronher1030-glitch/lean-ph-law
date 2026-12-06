@@ -954,7 +954,7 @@ noncomputable def c_s232_405 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s232.405», "f", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "design locomotive to automatically activate two-way device for emergency braking", cond := ["ordered on/after Aug 1, 2001, or placed in service on/after Aug 1, 2003"], quote := "automatically activate the two-way end-of-train" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s232.405», "g", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design device to check front-to-rear communications link automatically every 10 minutes", amt := "10 minutes", quote := "checked automatically at least every 10" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s232.405», "h", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide means to confirm availability and functioning of emergency valve", quote := "confirm the availability and proper functioning" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s232.405», "h/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide means to arm units so rear responds only to associated front", quote := "arm the front and rear units" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s232.405», "i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide means to arm units so rear responds only to associated front", quote := "arm the front and rear units" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s232_407 : Coverage :=

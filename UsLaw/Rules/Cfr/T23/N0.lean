@@ -1446,7 +1446,7 @@ noncomputable def c_s1225_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s1225.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Has enacted and is enforcing", what := "State law is in effect and implementation has begun", quote := "law is in effect and the" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s1225.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Operating a motor vehicle", what := "driving or being in actual physical control of vehicle", quote := "driving or being in actual physical" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s1225.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Standard driving while intoxicated offense", what := "non-BAC per se driving while intoxicated offense in State", quote := "non-BAC per se driving while" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s1225.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "State", what := "any of the 50 States, DC, or Puerto Rico", quote := "any one of the 50 States" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1225.3», "i", some 8⟩, rules := [{ kind := .definition, who := "State", what := "any of the 50 States, DC, or Puerto Rico", quote := "any one of the 50 States" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1225_4 : Coverage :=

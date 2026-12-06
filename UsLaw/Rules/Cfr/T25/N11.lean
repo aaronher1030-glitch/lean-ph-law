@@ -369,7 +369,7 @@ noncomputable def c_s513_37 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/3", some 12⟩, rules := [{ kind := .permission, who := "Commission", what := "deduct over 15 percent from final salary check", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "deduction exceeding the 15 percent of" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s513.37», "g/4", some 13⟩, rules := [{ kind := .permission, who := "Commission", what := "offset later payments against remaining debt balance", refs := [⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Cfr.T25.«s513.37», "g", some 9⟩], quote := "Commission may offset later payments of" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s513.37», "h", some 14⟩, rules := [{ kind := .power, who := "Commission payroll office", what := "determine whether debts should be offset simultaneously", cond := ["multiple creditor agencies seek offsets"], refs := [⟨UsLaw.Cfr.T25.«s513.37», "g/2", some 11⟩], quote := "Commission's payroll office may, in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "h/i", some 15⟩, rules := [{ kind := .prohibition, who := "Commission", what := "review merits of certified debt validity or amount", refs := [⟨UsLaw.Cfr.T25.«s513.37», "a", some 0⟩], quote := "Commission is not authorized to review" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s513.37», "i", some 15⟩, rules := [{ kind := .prohibition, who := "Commission", what := "review merits of certified debt validity or amount", refs := [⟨UsLaw.Cfr.T25.«s513.37», "a", some 0⟩], quote := "Commission is not authorized to review" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s513_4 : Coverage :=

@@ -343,7 +343,7 @@ noncomputable def c_s75_825 : Coverage :=
         { kind := .duty, who := "interlock switches", what := "automatically de-energize incoming circuit upon barrier removal", exc := ["auxiliary switch is on test position"], quote := "cause the interlock switches to automatically" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s75.825», "g", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "equip power center with externally accessible emergency stop switch", quote := "power center must be equipped with an externally" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s75.825», "h", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "equip power center with dry-stored grounding stick and location label", quote := "power center must be equipped with a grounding stick" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "h/i", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "display caution label on all energized high-voltage access compartments", quote := "compartments providing access to energized high-voltage" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s75.825», "i", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "display caution label on all energized high-voltage access compartments", quote := "compartments providing access to energized high-voltage" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s75_826 : Coverage :=

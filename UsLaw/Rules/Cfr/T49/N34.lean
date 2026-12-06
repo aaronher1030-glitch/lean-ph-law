@@ -250,7 +250,7 @@ noncomputable def c_s375_401 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s375.401», "g", some 11⟩, rules := [{ kind := .duty, who := "motor carrier", what := "include liability election notice from STB order in estimate", quote := "You must include as a part" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s375.401», "h", some 12⟩, rules := [{ kind := .duty, who := "motor carrier and shipper", what := "sign estimate of charges", quote := "You and the individual shipper must" },
         { kind := .duty, who := "motor carrier", what := "provide dated copy of signed estimate to shipper", when := "at time carrier signs estimate", quote := "You must provide a dated copy" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s375.401», "h/i", some 13⟩, rules := [{ kind := .permission, who := "motor carrier and shipper", what := "amend estimate of charges upon mutual agreement", when := "before loading shipment", quote := "you may amend an estimate of" },
+      { loc := ⟨UsLaw.Cfr.T49.«s375.401», "i", some 13⟩, rules := [{ kind := .permission, who := "motor carrier and shipper", what := "amend estimate of charges upon mutual agreement", when := "before loading shipment", quote := "you may amend an estimate of" },
         { kind := .prohibition, who := "motor carrier and shipper", what := "amend estimate of charges", when := "after loading shipment", quote := "You may not amend the estimate" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 

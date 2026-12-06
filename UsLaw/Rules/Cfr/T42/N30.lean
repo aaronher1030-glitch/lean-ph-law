@@ -370,7 +370,7 @@ noncomputable def c_s137_431 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s137.431», "f", some 5⟩, rules := [{ kind := .right, who := "Indian Tribe and Secretary", what := "receive hearing transcript and documentary evidence copies", quote := "Receive a copy of the transcript" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s137.431», "g", some 6⟩, rules := [{ kind := .right, who := "Indian Tribe and Secretary", what := "compel witness presence or document production", quote := "Compel the presence of witnesses" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s137.431», "h", some 7⟩, rules := [{ kind := .right, who := "Indian Tribe and Secretary", what := "take depositions, request production, serve interrogatories, admissions", quote := "Take depositions, to request the production" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s137.431», "h/i", some 8⟩, rules := [{ kind := .right, who := "Indian Tribe and Secretary", what := "procedural rights under Administrative Procedure Act", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Any other procedural rights under" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s137.431», "i", some 8⟩, rules := [{ kind := .right, who := "Indian Tribe and Secretary", what := "procedural rights under Administrative Procedure Act", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Any other procedural rights under" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s137_432 : Coverage :=

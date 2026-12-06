@@ -353,7 +353,7 @@ noncomputable def c_s1219_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1219.101», "f/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1219.101», "g", some 12⟩, rules := [{ kind := .definition, who := "Referendum agent", what := "individual designated by Administrator to conduct referendum", quote := "Referendum agent or agent means the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1219.101», "h", some 13⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by the Administrator", quote := "Representative period means the period designated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1219.101», "h/i", some 14⟩, rules := [{ kind := .definition, who := "United States", what := "50 States, DC, Puerto Rico, Northern Marianas, territories, Freely Associated States", quote := "The term “United States” means collectively" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1219.101», "i", some 14⟩, rules := [{ kind := .definition, who := "United States", what := "50 States, DC, Puerto Rico, Northern Marianas, territories, Freely Associated States", quote := "The term “United States” means collectively" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s1219_102 : Coverage :=
@@ -463,7 +463,7 @@ noncomputable def c_s9_309 : Coverage :=
         { kind := .exemption, who := "payments under subpart", what := "exempt from 7 CFR part 3 offset regulations", quote := "regulations governing offsets in part 3 of this title" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s9.309», "g", some 6⟩, rules := [{ kind := .power, who := "USDA", what := "waives 28 U.S.C. 3201(e) judgment lien fund restriction", cond := ["beneficiary agrees to reduce judgment lien with PARP payments"], refs := [⟨UsLaw.Usc.T28.«s3201», "e", some 8⟩], quote := "USDA waives the restriction on receipt" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s9.309», "h", some 7⟩, rules := [{ kind := .effect, who := "7 CFR 718.3 through 718.6 and 718.8 through 718.11", what := "apply to PARP", refs := [⟨UsLaw.Cfr.T7.«s718.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.4», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.5», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.6», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.8», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.9», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.10», "", none⟩, ⟨UsLaw.Cfr.T7.«s718.11», "", none⟩], quote := "are applicable to multiple programs and apply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s9.309», "h/i", some 8⟩, rules := [{ kind := .effect, who := "specified Federal laws", what := "apply to PARP", refs := [⟨UsLaw.Usc.T15.«s714», "", none⟩, ⟨UsLaw.Usc.T18.«s286», "", none⟩, ⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s371», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "In addition to any other Federal laws" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s9.309», "i", some 8⟩, rules := [{ kind := .effect, who := "specified Federal laws", what := "apply to PARP", refs := [⟨UsLaw.Usc.T15.«s714», "", none⟩, ⟨UsLaw.Usc.T18.«s286», "", none⟩, ⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s371», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "In addition to any other Federal laws" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s9_310 : Coverage :=
@@ -519,7 +519,7 @@ noncomputable def c_s9_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s9.7», "f", some 16⟩, rules := [{ kind := .power, who := "USDA", what := "waive judgment lien restriction if payment reduces lien", refs := [⟨UsLaw.Usc.T28.«s3201», "e", some 8⟩], quote := "USDA waives the restriction on receipt" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s9.7», "g", some 17⟩, rules := [{ kind := .effect, who := "CFAP", what := "specified federal statutory provisions apply", refs := [⟨UsLaw.Usc.T15.«s714», "", none⟩, ⟨UsLaw.Usc.T18.«s286», "", none⟩, ⟨UsLaw.Usc.T18.«s287», "", none⟩, ⟨UsLaw.Usc.T18.«s371», "", none⟩, ⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "In addition to any other Federal" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s9.7», "h", some 18⟩, rules := [{ kind := .other, who := "USDA", what := "subparts A through C apply through application date", refs := [⟨UsLaw.Cfr.T7.«s9.4», "a", some 0⟩], quote := "Subparts A through C of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s9.7», "h/i", some 19⟩, rules := [{ kind := .duty, who := "person", what := "provide name, address, and TIN to USDA", refs := [⟨UsLaw.Cfr.T7.«s9.7», "d", some 5⟩, ⟨UsLaw.Cfr.T7.«s9.7», "e/1", some 7⟩], quote := "person or legal entity must provide" },
+      { loc := ⟨UsLaw.Cfr.T7.«s9.7», "i", some 19⟩, rules := [{ kind := .duty, who := "person", what := "provide name, address, and TIN to USDA", refs := [⟨UsLaw.Cfr.T7.«s9.7», "d", some 5⟩, ⟨UsLaw.Cfr.T7.«s9.7», "e/1", some 7⟩], quote := "person or legal entity must provide" },
         { kind := .duty, who := "legal entity", what := "provide name, TIN, address, share of owners", quote := "legal entity must provide the name" },
         { kind := .effect, who := "legal entity", what := "payment reduced in proportion to missing minority TIN", cond := ["TIN not provided for owner under 10%"], quote := "reduced in proportion to a member's" },
         { kind := .effect, who := "legal entity", what := "entity ineligible for CFAP payments", cond := ["valid TIN missing for 10% or greater owner"], quote := "legal entity will not be eligible" }] }],
@@ -687,7 +687,7 @@ noncomputable def c_s900_115 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s900.115», "f", some 5⟩, rules := [{ kind := .power, who := "arbitrator", what := "make final determination of what is considered confidential information", quote := "Final determination as to what will" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.115», "g", some 6⟩, rules := [{ kind := .power, who := "arbitrator", what := "request opinions of experts", quote := "may request the opinions of economists" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.115», "h", some 7⟩, rules := [{ kind := .effect, who := "award", what := "decided by majority when more than two arbitrators; otherwise none", quote := "award of the majority shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s900.115», "h/i", some 8⟩, rules := [{ kind := .duty, who := "arbitrator and parties", what := "make stenographic record of all proceedings", quote := "stenographic record of all the proceedings" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s900.115», "i", some 8⟩, rules := [{ kind := .duty, who := "arbitrator and parties", what := "make stenographic record of all proceedings", quote := "stenographic record of all the proceedings" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s900_116 : Coverage :=
@@ -1190,7 +1190,7 @@ noncomputable def c_s900_38 : Coverage :=
 noncomputable def c_s900_39 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s900.39»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s900.39», "", none⟩, rules := [{ kind := .duty, who := "proposer", what := "address specified matters in proposal to amend agreement or order", cond := ["person other than Secretary makes amendment proposal"], refs := [⟨UsLaw.Cfr.T7.«s900.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s900.39», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s900.39», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s900.39», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s900.39», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s900.39», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s900.39», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s900.39», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s900.39», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s900.39», "h/i", some 8⟩], quote := "proposal shall address the following, to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s900.39», "", none⟩, rules := [{ kind := .duty, who := "proposer", what := "address specified matters in proposal to amend agreement or order", cond := ["person other than Secretary makes amendment proposal"], refs := [⟨UsLaw.Cfr.T7.«s900.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s900.39», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s900.39», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s900.39», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s900.39», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s900.39», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s900.39», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s900.39», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s900.39», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s900.39», "i", some 8⟩], quote := "proposal shall address the following, to" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "c", some 2⟩, rules := [] },
@@ -1199,7 +1199,7 @@ noncomputable def c_s900_39 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s900.39», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s900.39», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s900.39», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s900_4 : Coverage :=

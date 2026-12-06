@@ -22,7 +22,7 @@ noncomputable def c_s800_185 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s800.185», "f", some 5⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "permit financially interested persons to observe inspection and weighing", quote := "shall permit any person (or the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s800.185», "g", some 6⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "promptly report information showing violations or contrary instructions", quote := "promptly report (1) information which shows" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s800.185», "h", some 7⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "assist in training other employees desiring licensing when practicable", quote := "assist in training other employees who" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "h/i", some 8⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "carry out instructions and inform Service regarding services performed", quote := "carry out all written instructions or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s800.185», "i", some 8⟩, rules := [{ kind := .duty, who := "official personnel and warehouse samplers", what := "carry out instructions and inform Service regarding services performed", quote := "carry out all written instructions or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s800_186 : Coverage :=

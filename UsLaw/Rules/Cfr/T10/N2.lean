@@ -1628,7 +1628,7 @@ noncomputable def c_s1009_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s1009.2», "f/10", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s1009.2», "g", some 19⟩, rules := [{ kind := .definition, who := "Prices", what := "monetary amounts generally established for recurring sales", quote := "monetary amounts generally established and published" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s1009.2», "h", some 20⟩, rules := [{ kind := .definition, who := "Source material", what := "uranium or thorium", quote := "Source material means uranium or thorium." }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1009.2», "h/i", some 21⟩, rules := [{ kind := .definition, who := "Special nuclear material", what := "plutonium or uranium enriched in 233 or 235", quote := "plutonium, uranium enriched in the isotope" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1009.2», "i", some 21⟩, rules := [{ kind := .definition, who := "Special nuclear material", what := "plutonium or uranium enriched in 233 or 235", quote := "plutonium, uranium enriched in the isotope" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s1009_3 : Coverage :=

@@ -36,7 +36,7 @@ noncomputable def c_s291_39 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s291.39», "f", some 5⟩, rules := [{ kind := .effect, who := "response, restoration, and repair cost", what := "includes examination and analysis costs of resource", refs := [⟨UsLaw.Cfr.T36.«s291.39», "", none⟩], quote := "Examination and analysis of the paleontological resource" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s291.39», "g", some 6⟩, rules := [{ kind := .effect, who := "response, restoration, and repair cost", what := "includes storage, preparation, and curation costs", refs := [⟨UsLaw.Cfr.T36.«s291.39», "", none⟩], quote := "Storage, preparation, and curation;" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s291.39», "h", some 7⟩, rules := [{ kind := .effect, who := "response, restoration, and repair cost", what := "includes site monitoring costs", refs := [⟨UsLaw.Cfr.T36.«s291.39», "", none⟩], quote := "Site monitoring; and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s291.39», "h/i", some 8⟩, rules := [{ kind := .effect, who := "response, restoration, and repair cost", what := "includes preparation of reports on specified activities", refs := [⟨UsLaw.Cfr.T36.«s291.39», "", none⟩], quote := "Preparation of reports relating to any of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s291.39», "i", some 8⟩, rules := [{ kind := .effect, who := "response, restoration, and repair cost", what := "includes preparation of reports on specified activities", refs := [⟨UsLaw.Cfr.T36.«s291.39», "", none⟩], quote := "Preparation of reports relating to any of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s291_4 : Coverage :=
@@ -1158,7 +1158,7 @@ noncomputable def c_s294_28 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s294.28», "f", some 5⟩, rules := [{ kind := .exemption, who := "Forest Plan Special Areas", what := "this subpart", scope := "Forest Plan Special Areas", quote := "This subpart shall not apply to" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s294.28», "g", some 6⟩, rules := [{ kind := .effect, who := "this subpart", what := "not waive environmental, public, tribal, or legal compliance requirements", quote := "Nothing in this subpart waives any applicable" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s294.28», "h", some 7⟩, rules := [{ kind := .effect, who := "this subpart", what := "not modify government-to-government tribal relationship or existing tribal rights", quote := "This subpart does not modify the unique" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s294.28», "h/i", some 8⟩, rules := [{ kind := .effect, who := "this subpart", what := "remain in force if any provision or application held invalid", quote := "remainder of the regulations in this subpart" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s294.28», "i", some 8⟩, rules := [{ kind := .effect, who := "this subpart", what := "remain in force if any provision or application held invalid", quote := "remainder of the regulations in this subpart" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s294_29 : Coverage :=
@@ -1542,7 +1542,7 @@ noncomputable def c_s296_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s296.3», "f/3", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s296.3», "g", some 32⟩, rules := [{ kind := .definition, who := "Person", what := "individual, entity, or officer/agent of government or Indian tribe", quote := "Person means an individual, corporation, partnership" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s296.3», "h", some 33⟩, rules := [{ kind := .definition, who := "State", what := "any fifty states, DC, Puerto Rico, Guam, Virgin Islands", quote := "State means any of the fifty states" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s296.3», "h/i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "Act means the Archaeological Resources Protection Act" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s296.3», "i", some 34⟩, rules := [{ kind := .definition, who := "Act", what := "Archaeological Resources Protection Act of 1979", quote := "Act means the Archaeological Resources Protection Act" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s296_4 : Coverage :=

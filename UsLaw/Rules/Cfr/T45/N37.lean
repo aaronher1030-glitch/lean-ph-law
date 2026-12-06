@@ -1257,7 +1257,7 @@ noncomputable def c_s1624_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1624.6», "g", some 20⟩, rules := [{ kind := .prohibition, who := "legal services program", what := "conduct pre-employment medical examinations or disability inquiries", exc := ["under circumstances described in 45 CFR 84.14"], quote := "conduct a pre-employment medical examination" },
         { kind := .right, who := "Corporation", what := "access relevant information obtained to investigate alleged violations", quote := "have access to relevant information obtained" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1624.6», "h", some 21⟩, rules := [{ kind := .duty, who := "legal services program", what := "post nondiscrimination notices in prominent office places", quote := "post in prominent places in each" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1624.6», "h/i", some 22⟩, rules := [{ kind := .duty, who := "legal services program", what := "include nondiscrimination statement in recruitment materials", quote := "Any recruitment materials published or used" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1624.6», "i", some 22⟩, rules := [{ kind := .duty, who := "legal services program", what := "include nondiscrimination statement in recruitment materials", quote := "Any recruitment materials published or used" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s1624_7 : Coverage :=

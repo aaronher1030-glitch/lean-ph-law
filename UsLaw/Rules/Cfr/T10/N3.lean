@@ -875,7 +875,7 @@ noncomputable def c_s1015_211 : Coverage :=
 noncomputable def c_s1015_212 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s1015.212»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "charge interest, penalties and administrative costs on debts", exc := ["/us/cfr/t10/s1015.212/g", "/us/cfr/t10/s1015.212/h", "/us/cfr/t10/s1015.212/h/i"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "DOE shall charge interest, penalties and" },
+      { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "charge interest, penalties and administrative costs on debts", exc := ["/us/cfr/t10/s1015.212/g", "/us/cfr/t10/s1015.212/h", "/us/cfr/t10/s1015.212/i"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "DOE shall charge interest, penalties and" },
         { kind := .duty, who := "DOE", what := "mail or hand-deliver written notice explaining charges", exc := ["included in contractual or repayment agreement"], quote := "DOE shall mail or hand-deliver" },
         { kind := .effect, who := "debtor", what := "charges accrue until paid in full or resolved", quote := "These charges shall continue to accrue" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "b", some 1⟩, rules := [] },
@@ -902,7 +902,7 @@ noncomputable def c_s1015_212 : Coverage :=
         { kind := .power, who := "DOE", what := "waive interest, penalties, and costs under compromise standards", quote := "DOE may waive interest, penalties, and" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "h", some 10⟩, rules := [{ kind := .effect, who := "debtor", what := "interest, penalties, and costs accrue during suspension", quote := "DOE will continue to accrue interest," },
         { kind := .duty, who := "DOE", what := "waive charges related to debt without merit", when := "upon completion of DOE review", quote := "costs related to the portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "h/i", some 11⟩, rules := [{ kind := .power, who := "DOE", what := "impose interest and charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "DOE is authorized to impose interest" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s1015.212», "i", some 11⟩, rules := [{ kind := .power, who := "DOE", what := "impose interest and charges under common law", cond := ["debts not subject to 31 USC 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "DOE is authorized to impose interest" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1015_213 : Coverage :=

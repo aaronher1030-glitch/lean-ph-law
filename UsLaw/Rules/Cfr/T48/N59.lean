@@ -363,7 +363,7 @@ noncomputable def c_s733_103_73 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s733.103-73», "f", some 5⟩, rules := [{ kind := .prohibition, who := "USAID", what := "consider subcontractor protests", quote := "Subcontractor protests will not be considered" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s733.103-73», "g", some 6⟩, rules := [{ kind := .prohibition, who := "USAID", what := "consider protests involving court litigation or decision", quote := "Protests will not be considered when the" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s733.103-73», "h", some 7⟩, rules := [{ kind := .prohibition, who := "M/OAA Director", what := "review contracting officer responsibility determinations", quote := "will not be reviewed by the M/OAA" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s733.103-73», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "M/OAA Director", what := "review SBA referrals or certificate of competency decisions", quote := "will not be reviewed by the M/OAA" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s733.103-73», "i", some 8⟩, rules := [{ kind := .prohibition, who := "M/OAA Director", what := "review SBA referrals or certificate of competency decisions", quote := "will not be reviewed by the M/OAA" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s733_270 : Coverage :=

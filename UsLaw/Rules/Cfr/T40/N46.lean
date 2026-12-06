@@ -27,6 +27,34 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N46
 open UsLaw
 
+noncomputable def c_s282_55 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s282.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "a", some 0⟩, rules := [{ kind := .effect, who := "State of Colorado", what := "approved to administer underground storage tank program", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩, ⟨UsLaw.Usc.T42.«s6991c», "", none⟩], quote := "approved to administer and enforce an underground" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "b", some 1⟩, rules := [{ kind := .effect, who := "Colorado", what := "has primary responsibility for administering and enforcing program", quote := "Colorado has primary responsibility for administering" },
+        { kind := .power, who := "EPA", what := "retains corrective action, inspection, and enforcement authorities", refs := [⟨UsLaw.Usc.T42.«s6991b», "h", some 37⟩, ⟨UsLaw.Usc.T42.«s6991d», "", none⟩, ⟨UsLaw.Usc.T42.«s6991e», "", none⟩], quote := "EPA retains the authority to exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "c", some 2⟩, rules := [{ kind := .duty, who := "Colorado", what := "revise approved program to adopt more stringent Federal changes", refs := [⟨UsLaw.Usc.T42.«s6991c», "", none⟩], quote := "Colorado must revise its approved program" },
+        { kind := .effect, who := "newly approved statutory and regulatory provisions", what := "added to this subpart upon approval", cond := ["Colorado obtains approval for revised requirements"], refs := [⟨UsLaw.Usc.T42.«s6991c», "", none⟩], quote := "newly approved statutory and regulatory provisions will" },
+        { kind := .procedure, who := "EPA", what := "publish notice of change in Federal Register", cond := ["Colorado obtains approval for revised requirements"], refs := [⟨UsLaw.Usc.T42.«s6991c», "", none⟩], quote := "notice of any change will be published" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1", some 4⟩, rules := [{ kind := .effect, who := "material cited in paragraph (d)(1)", what := "incorporated by reference under RCRA Subtitle I", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩, ⟨UsLaw.Cfr.T40.«s282.2», "", none⟩, ⟨UsLaw.Cfr.T40.«s282.55», "d/1/i/A", some 6⟩], quote := "is incorporated by reference as part" },
+        { kind := .permission, who := "any person", what := "obtain copies of incorporated Colorado regulations and statutes", quote := "You may obtain copies of the Colorado" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/i/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/i/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii", some 8⟩, rules := [{ kind := .effect, who := "evaluated statutes and regulations", what := "not incorporated by reference and do not replace Federal authorities", refs := [⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/A", some 9⟩, ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/B", some 13⟩], quote := "not being incorporated by reference and do" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/A/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/A/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/A/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/B/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.55», "d/1/ii/B/2", some 15⟩, rules := [{ kind := .effect, who := "specified statutes and rules", what := "not part of approved program and not incorporated", quote := "are not part of the approved program" },
+        { kind := .effect, who := "Attorney General's Statement", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "referenced as part of the approved underground storage tank program" },
+        { kind := .effect, who := "Demonstration of Procedures for Adequate Enforcement", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "though not incorporated by reference, is referenced" },
+        { kind := .effect, who := "program description and submitted material", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "are referenced as part of the approved" },
+        { kind := .effect, who := "Memorandum of Agreement", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "Memorandum of Agreement between EPA Region 8" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
 noncomputable def c_s282_56 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s282.56»,
     items := [
@@ -1654,10 +1682,10 @@ noncomputable def c_s300_130 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s300.130», "g", some 8⟩, rules := [{ kind := .procedure, who := "response personnel", what := "conduct nuclear weapon removals per DoD/DOE/FEMA 1981 Agreement", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s300.130», "h", some 9⟩, rules := [{ kind := .power, who := "President", what := "declare major disaster or emergency and appoint FCO", cond := ["situation exceeds state, local, and federal agency authority"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "h", some 9⟩], quote := "" },
         { kind := .duty, who := "OSC or RPM", what := "coordinate NCP responsibilities with appointed FCO", cond := ["President declares major disaster or emergency"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "h", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.130», "h/i", some 10⟩, rules := [{ kind := .power, who := "FEMA", what := "activate Federal Response Plan upon major disaster declaration", cond := ["declaration of major disaster by President"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "h/i", some 10⟩], quote := "" },
-        { kind := .power, who := "FCO", what := "implement FRP and coordinate emergency assistance", refs := [⟨UsLaw.Cfr.T40.«s300.130», "h/i", some 10⟩], quote := "" },
-        { kind := .duty, who := "EPA", what := "coordinate activities under ESF 10 Hazardous Materials", refs := [⟨UsLaw.Cfr.T40.«s300.130», "h/i", some 10⟩], quote := "" },
-        { kind := .duty, who := "OSC or RPM", what := "coordinate response activities with FCO through ESF 10 Chair", cond := ["major disaster declaration activating FRP"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "h/i", some 10⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s300.130», "i", some 10⟩, rules := [{ kind := .power, who := "FEMA", what := "activate Federal Response Plan upon major disaster declaration", cond := ["declaration of major disaster by President"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "i", some 10⟩], quote := "" },
+        { kind := .power, who := "FCO", what := "implement FRP and coordinate emergency assistance", refs := [⟨UsLaw.Cfr.T40.«s300.130», "i", some 10⟩], quote := "" },
+        { kind := .duty, who := "EPA", what := "coordinate activities under ESF 10 Hazardous Materials", refs := [⟨UsLaw.Cfr.T40.«s300.130», "i", some 10⟩], quote := "" },
+        { kind := .duty, who := "OSC or RPM", what := "coordinate response activities with FCO through ESF 10 Chair", cond := ["major disaster declaration activating FRP"], refs := [⟨UsLaw.Cfr.T40.«s300.130», "i", some 10⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s300_135 : Coverage :=
@@ -2255,9 +2283,9 @@ noncomputable def c_s300_400 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s300.400», "g/5", some 54⟩, rules := [{ kind := .duty, who := "lead agency and support agency", what := "identify specific ARARs, cite statute, and notify each other", refs := [⟨UsLaw.Cfr.T40.«s300.515», "d", some 12⟩], quote := "notify each other, in a timely" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s300.400», "g/6", some 55⟩, rules := [{ kind := .procedure, who := "lead agency and support agency", what := "notify ARARs under procedures and timeframes specified", refs := [⟨UsLaw.Cfr.T40.«s300.515», "d/2", some 14⟩, ⟨UsLaw.Cfr.T40.«s300.515», "h/2", some 34⟩], quote := "Notification of ARARs shall be according" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s300.400», "h", some 56⟩, rules := [{ kind := .permission, who := "lead agency", what := "provide oversight for PRP actions and monitor third parties", quote := "lead agency may provide oversight for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "h/i/1", some 58⟩, rules := [{ kind := .effect, who := "subpart", what := "establishes no preconditions to enforcement action", quote := "does not establish any preconditions to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "h/i/2", some 59⟩, rules := [{ kind := .right, who := "person", what := "recover response costs from responsible parties under section 107", refs := [⟨UsLaw.Usc.T42.«s9607», "", none⟩], quote := "nothing in this part is intended" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "h/i/3", some 60⟩, rules := [{ kind := .effect, who := "government implementation", what := "activities are discretionary governmental functions creating no duties", quote := "Activities by the federal and state" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "i/1", some 58⟩, rules := [{ kind := .effect, who := "subpart", what := "establishes no preconditions to enforcement action", quote := "does not establish any preconditions to" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "i/2", some 59⟩, rules := [{ kind := .right, who := "person", what := "recover response costs from responsible parties under section 107", refs := [⟨UsLaw.Usc.T42.«s9607», "", none⟩], quote := "nothing in this part is intended" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s300.400», "i/3", some 60⟩, rules := [{ kind := .effect, who := "government implementation", what := "activities are discretionary governmental functions creating no duties", quote := "Activities by the federal and state" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 58, some 59, some 60] }
 
 noncomputable def c_s300_405 : Coverage :=
@@ -2307,7 +2335,7 @@ noncomputable def c_s300_410 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s300.410», "f/7", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s300.410», "g", some 22⟩, rules := [{ kind := .duty, who := "lead agency", what := "document results of removal site evaluation", quote := "results of the removal site evaluation" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s300.410», "h", some 23⟩, rules := [{ kind := .duty, who := "OSC or lead agency", what := "notify natural resource trustees promptly and coordinate responses", quote := "ensure that natural resource trustees are" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.410», "h/i", some 24⟩, rules := [{ kind := .duty, who := "lead agency", what := "initiate remedial site evaluation if removal is not required", refs := [⟨UsLaw.Cfr.T40.«s300.415», "", none⟩, ⟨UsLaw.Cfr.T40.«s300.420», "", none⟩, ⟨UsLaw.Cfr.T40.«s300.430», "", none⟩], quote := "lead agency shall, as appropriate, initiate" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s300.410», "i", some 24⟩, rules := [{ kind := .duty, who := "lead agency", what := "initiate remedial site evaluation if removal is not required", refs := [⟨UsLaw.Cfr.T40.«s300.415», "", none⟩, ⟨UsLaw.Cfr.T40.«s300.420», "", none⟩, ⟨UsLaw.Cfr.T40.«s300.430», "", none⟩], quote := "lead agency shall, as appropriate, initiate" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s300_411 : Coverage :=
@@ -3043,44 +3071,14 @@ noncomputable def c_s300_612 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s300.612», "", none⟩, rules := [{ kind := .duty, who := "foreign trustees", what := "act on behalf of head of foreign government", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s300_615 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s300.615»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "a", some 0⟩, rules := [{ kind := .other, who := "multiple trustees", what := "coordinate and cooperate in carrying out responsibilities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "b", some 1⟩, rules := [{ kind := .duty, who := "Trustees", what := "designate contacts to RRTs and Area Committees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "trustees", what := "conduct preliminary survey of area affected by release", refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/1", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "trustees", what := "cooperate with OSC/RPM in coordinating assessments and planning", refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/1", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/1/iii", some 6⟩, rules := [{ kind := .permission, who := "trustees", what := "carry out damage assessments", refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/1", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/1/iv", some 7⟩, rules := [{ kind := .permission, who := "trustees", what := "devise and carry out restoration or replacement plan", refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/1", some 3⟩], quote := "" },
-        { kind := .permission, who := "federal, state, and Indian tribe trustees", what := "follow procedures for damage assessments at 43 CFR 11", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "trustees", what := "determine need for assessment, collect data, and assess damages", cond := ["oil discharge occurring after August 18, 1990"], refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "trustees", what := "develop and implement plan for restoration or replacement", cond := ["oil discharge occurring after August 18, 1990"], refs := [⟨UsLaw.Cfr.T40.«s300.615», "c/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/3/i", some 12⟩, rules := [{ kind := .duty, who := "trustees", what := "provide timely advice on recommended actions concerning resources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/3/ii", some 13⟩, rules := [{ kind := .duty, who := "trustees", what := "assure OSC is informed of damage assessment activities", quote := "" },
-        { kind := .duty, who := "trustees", what := "assure assessment data supporting operational decisions provided to OSC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "c/3/iii", some 14⟩, rules := [{ kind := .duty, who := "OSC", what := "share use of federal response resources with trustees", cond := ["circumstances permit", "trustee activities do not interfere"], quote := "" },
-        { kind := .duty, who := "lead administrative trustee", what := "apply to OSC for non-monetary federal response resources", quote := "" },
-        { kind := .duty, who := "lead administrative trustee", what := "apply to NPFC for funding damage assessment initiation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "d/1", some 16⟩, rules := [{ kind := .power, who := "federal trustees", what := "request Attorney General seek compensation from responsible parties", refs := [⟨UsLaw.Cfr.T40.«s300.615», "d", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "d/2", some 17⟩, rules := [{ kind := .power, who := "federal trustees", what := "participate in negotiations to obtain assessments, restorations, covenants", refs := [⟨UsLaw.Cfr.T40.«s300.615», "d", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "d/3", some 18⟩, rules := [{ kind := .power, who := "federal trustees", what := "require any person to comply with CERCLA 104(e)", refs := [⟨UsLaw.Cfr.T40.«s300.615», "d", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "d/4", some 19⟩, rules := [{ kind := .power, who := "federal trustees", what := "initiate damage assessments under OPA section 6002", refs := [⟨UsLaw.Cfr.T40.«s300.615», "d", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "e", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "e/1", some 21⟩, rules := [{ kind := .power, who := "any trustee", what := "request authorized agency issue order or seek injunctive relief", refs := [⟨UsLaw.Cfr.T40.«s300.615», "e", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s300.615», "e/2", some 22⟩, rules := [{ kind := .power, who := "any trustee", what := "request lead agency remove or remediate oil or substances", refs := [⟨UsLaw.Cfr.T40.«s300.615», "e", some 20⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def all : List Coverage := [c_s282_56, c_s282_57, c_s282_58, c_s282_60, c_s282_61, c_s282_62, c_s282_65, c_s282_66, c_s282_67, c_s282_68, c_s282_69, c_s282_70, c_s282_71, c_s282_73, c_s282_74, c_s282_75, c_s282_76, c_s282_77, c_s282_78, c_s282_79, c_s282_81, c_s282_83, c_s282_84, c_s282_86, c_s282_87, c_s282_88, c_s282_89, c_s282_90, c_s282_91, c_s282_92, c_s282_93, c_s282_94, c_s282_95, c_s282_96, c_s282_97, c_s282_98, c_s29_1, c_s29_10, c_s29_11, c_s29_12, c_s29_13, c_s29_2, c_s29_3, c_s29_4, c_s29_5, c_s29_6, c_s29_7, c_s29_8, c_s29_9, c_s3_1, c_s3_10, c_s3_1000, c_s3_2, c_s3_20, c_s3_2000, c_s3_3, c_s3_4, c_s300_1, c_s300_100, c_s300_105, c_s300_110, c_s300_1105, c_s300_115, c_s300_120, c_s300_125, c_s300_130, c_s300_135, c_s300_140, c_s300_145, c_s300_150, c_s300_155, c_s300_160, c_s300_165, c_s300_170, c_s300_175, c_s300_180, c_s300_185, c_s300_2, c_s300_200, c_s300_205, c_s300_210, c_s300_211, c_s300_212, c_s300_215, c_s300_220, c_s300_3, c_s300_300, c_s300_305, c_s300_310, c_s300_315, c_s300_317, c_s300_320, c_s300_322, c_s300_323, c_s300_324, c_s300_335, c_s300_4, c_s300_400, c_s300_405, c_s300_410, c_s300_411, c_s300_415, c_s300_420, c_s300_425, c_s300_430, c_s300_435, c_s300_440, c_s300_5, c_s300_500, c_s300_505, c_s300_510, c_s300_515, c_s300_520, c_s300_525, c_s300_6, c_s300_600, c_s300_605, c_s300_610, c_s300_612, c_s300_615]
+noncomputable def all : List Coverage := [c_s282_55, c_s282_56, c_s282_57, c_s282_58, c_s282_60, c_s282_61, c_s282_62, c_s282_65, c_s282_66, c_s282_67, c_s282_68, c_s282_69, c_s282_70, c_s282_71, c_s282_73, c_s282_74, c_s282_75, c_s282_76, c_s282_77, c_s282_78, c_s282_79, c_s282_81, c_s282_83, c_s282_84, c_s282_86, c_s282_87, c_s282_88, c_s282_89, c_s282_90, c_s282_91, c_s282_92, c_s282_93, c_s282_94, c_s282_95, c_s282_96, c_s282_97, c_s282_98, c_s29_1, c_s29_10, c_s29_11, c_s29_12, c_s29_13, c_s29_2, c_s29_3, c_s29_4, c_s29_5, c_s29_6, c_s29_7, c_s29_8, c_s29_9, c_s3_1, c_s3_10, c_s3_1000, c_s3_2, c_s3_20, c_s3_2000, c_s3_3, c_s3_4, c_s300_1, c_s300_100, c_s300_105, c_s300_110, c_s300_1105, c_s300_115, c_s300_120, c_s300_125, c_s300_130, c_s300_135, c_s300_140, c_s300_145, c_s300_150, c_s300_155, c_s300_160, c_s300_165, c_s300_170, c_s300_175, c_s300_180, c_s300_185, c_s300_2, c_s300_200, c_s300_205, c_s300_210, c_s300_211, c_s300_212, c_s300_215, c_s300_220, c_s300_3, c_s300_300, c_s300_305, c_s300_310, c_s300_315, c_s300_317, c_s300_320, c_s300_322, c_s300_323, c_s300_324, c_s300_335, c_s300_4, c_s300_400, c_s300_405, c_s300_410, c_s300_411, c_s300_415, c_s300_420, c_s300_425, c_s300_430, c_s300_435, c_s300_440, c_s300_5, c_s300_500, c_s300_505, c_s300_510, c_s300_515, c_s300_520, c_s300_525, c_s300_6, c_s300_600, c_s300_605, c_s300_610, c_s300_612]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s282_56, c_s282_57, c_s282_58, c_s282_60, c_s282_61, c_s282_62, c_s282_65, c_s282_66, c_s282_67, c_s282_68, c_s282_69, c_s282_70, c_s282_71, c_s282_73].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s282_55, c_s282_56, c_s282_57, c_s282_58, c_s282_60, c_s282_61, c_s282_62, c_s282_65, c_s282_66, c_s282_67, c_s282_68, c_s282_69, c_s282_70, c_s282_71, c_s282_73].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s282_74, c_s282_75, c_s282_76, c_s282_77, c_s282_78, c_s282_79, c_s282_81, c_s282_83, c_s282_84, c_s282_86, c_s282_87, c_s282_88, c_s282_89].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s282_90, c_s282_91, c_s282_92, c_s282_93, c_s282_94, c_s282_95, c_s282_96, c_s282_97, c_s282_98, c_s29_1, c_s29_10, c_s29_11, c_s29_12, c_s29_13, c_s29_2, c_s29_3, c_s29_4, c_s29_5, c_s29_6, c_s29_7, c_s29_8, c_s29_9, c_s3_1, c_s3_10, c_s3_1000, c_s3_2, c_s3_20, c_s3_2000].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s3_3, c_s3_4, c_s300_1, c_s300_100, c_s300_105, c_s300_110, c_s300_1105, c_s300_115, c_s300_120, c_s300_125, c_s300_130, c_s300_135, c_s300_140, c_s300_145, c_s300_150, c_s300_155, c_s300_160, c_s300_165, c_s300_170, c_s300_175, c_s300_180, c_s300_185, c_s300_2, c_s300_200, c_s300_205, c_s300_210].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s300_211, c_s300_212, c_s300_215, c_s300_220, c_s300_3, c_s300_300, c_s300_305, c_s300_310, c_s300_315, c_s300_317, c_s300_320, c_s300_322, c_s300_323, c_s300_324, c_s300_335, c_s300_4, c_s300_400, c_s300_405, c_s300_410, c_s300_411, c_s300_415, c_s300_420].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s300_425, c_s300_430, c_s300_435, c_s300_440, c_s300_5, c_s300_500, c_s300_505, c_s300_510, c_s300_515].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok6 : [c_s300_520, c_s300_525, c_s300_6, c_s300_600, c_s300_605, c_s300_610, c_s300_612, c_s300_615].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s300_520, c_s300_525, c_s300_6, c_s300_600, c_s300_605, c_s300_610, c_s300_612].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N46

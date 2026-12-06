@@ -1426,7 +1426,7 @@ noncomputable def c_s1120_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1120.7», "g/2", some 20⟩, rules := [{ kind := .other, who := "written notice of intent to disclose", what := "description of information to be disclosed", refs := [⟨UsLaw.Cfr.T36.«s1120.7», "g", some 18⟩], quote := "description of the information to be disclosed" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1120.7», "g/3", some 21⟩, rules := [{ kind := .other, who := "written notice of intent to disclose", what := "specified disclosure date a reasonable time after notice", refs := [⟨UsLaw.Cfr.T36.«s1120.7», "g", some 18⟩], quote := "specified disclosure date, which shall be" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1120.7», "h", some 22⟩, rules := [{ kind := .duty, who := "agency", what := "promptly notify submitter of FOIA lawsuit", cond := ["requester files lawsuit compelling disclosure of commercial info"], quote := "will promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1120.7», "h/i", some 23⟩, rules := [{ kind := .duty, who := "agency", what := "notify requester of submitter notice, intent, or lawsuit", quote := "notify a requester whenever it provides the" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s1120.7», "i", some 23⟩, rules := [{ kind := .duty, who := "agency", what := "notify requester of submitter notice, intent, or lawsuit", quote := "notify a requester whenever it provides the" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1120_8 : Coverage :=

@@ -112,7 +112,7 @@ noncomputable def c_s80_155 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s80.155», "f", some 5⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Coecles Harbor Entrance Light to Sungic Point", scope := "Watch Hill RI to Montauk Point", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from 41°04′12.000″ N." }] },
       { loc := ⟨UsLaw.Cfr.T33.«s80.155», "g", some 6⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn Nicholl Point to Cedar Island Light 3CI", scope := "Watch Hill RI to Montauk Point", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from Nicholl Point to" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s80.155», "h", some 7⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn between Threemile Harbor Breakwater Lights", scope := "Watch Hill RI to Montauk Point", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from 41°02′06.060″ N." }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s80.155», "h/i", some 8⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn between Montauk Jetty Lights", scope := "Watch Hill RI to Montauk Point", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from 41°04′44.210″ N." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s80.155», "i", some 8⟩, rules := [{ kind := .effect, who := "demarcation line", what := "drawn between Montauk Jetty Lights", scope := "Watch Hill RI to Montauk Point", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "A line drawn from 41°04′44.210″ N." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s80_160 : Coverage :=

@@ -910,10 +910,10 @@ noncomputable def c_s162_338 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s162.338», "f", some 5⟩, rules := [{ kind := .duty, who := "lessee or Indian landowners", what := "submit preliminary site plan", exc := ["lease is for public purpose housing"], quote := "preliminary site plan identifying the proposed" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.338», "g", some 6⟩, rules := [{ kind := .duty, who := "lessee or Indian landowners", what := "submit legal description of land under § 162.317", refs := [⟨UsLaw.Cfr.T25.«s162.317», "", none⟩], quote := "legal description of the land under" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.338», "h", some 7⟩, rules := [{ kind := .duty, who := "lessee or Indian landowners", what := "submit information evaluating 25 U.S.C. 415(a) factors", cond := ["approved under 25 U.S.C. 415"], refs := [⟨UsLaw.Usc.T25.«s415», "", none⟩, ⟨UsLaw.Usc.T25.«s415», "a", some 0⟩], quote := "information to assist us in our" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "h/i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "submit organizational documents and legal standing information", cond := ["lessee is legal entity other than tribe"], refs := [⟨UsLaw.Cfr.T25.«s162.338», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.338», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.338», "h/i/3", some 11⟩], quote := "information such as organizational documents, certificates," }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "h/i/3", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "submit organizational documents and legal standing information", cond := ["lessee is legal entity other than tribe"], refs := [⟨UsLaw.Cfr.T25.«s162.338», "i/1", some 9⟩, ⟨UsLaw.Cfr.T25.«s162.338», "i/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s162.338», "i/3", some 11⟩], quote := "information such as organizational documents, certificates," }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.338», "i/3", some 11⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s162_339 : Coverage :=

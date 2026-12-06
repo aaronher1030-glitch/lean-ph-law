@@ -479,7 +479,7 @@ noncomputable def c_s287_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s287.5», "f", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T15.«s287.5», "g", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T15.«s287.5», "h", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T15.«s287.5», "h/i", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s287.5», "i", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s290_1 : Coverage :=
@@ -499,7 +499,7 @@ noncomputable def c_s290_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s290.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Program", what := "NIST program for establishment and support of Regional Centers", quote := "Program or Centers Program means the NIST" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s290.2», "g", some 6⟩, rules := [{ kind := .definition, who := "qualified proposal", what := "proposal by nonprofit organization meeting basic requirements", refs := [⟨UsLaw.Cfr.T15.«s290.5», "", none⟩], quote := "qualified proposal means a proposal submitted by" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s290.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commerce", quote := "Secretary means the Secretary of Commerce." }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s290.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "target firm", what := "firms best able to absorb advanced manufacturing technologies", quote := "target firm means those firms best able" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s290.2», "i", some 8⟩, rules := [{ kind := .definition, who := "target firm", what := "firms best able to absorb advanced manufacturing technologies", quote := "target firm means those firms best able" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s290_3 : Coverage :=

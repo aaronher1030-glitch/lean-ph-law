@@ -503,7 +503,7 @@ noncomputable def c_s21_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s21.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Investment in a substantial improvement", what := "basic expenditure of moneys or property in kind", quote := "Investment in a substantial improvement refers" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s21.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Amortization", what := "process of deriving sufficient benefit to reasonably compensate investment", quote := "Amortization is the process whereby" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s21.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Trespasser", what := "person occupying public area without a valid permit", quote := "Trespasser means any person who" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s21.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Authorized Officer", what := "person designated by bureau head to make determinations under part", quote := "Authorized Officer means any person" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s21.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Authorized Officer", what := "person designated by bureau head to make determinations under part", quote := "Authorized Officer means any person" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s21_4 : Coverage :=
@@ -1093,7 +1093,7 @@ noncomputable def c_s23_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s23.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Operation", what := "premises, facilities, roads, equipment used for mineral deposit", quote := "Operation means all of the premises, facilities" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s23.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Method of operation", what := "method or manner of cut, pit, or handling", quote := "Method of operation means the method or" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s23.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Holder or Operator", what := "permittee, leasee, or contractor designated in instrument", quote := "Holder or Operator means the permittee, leasee" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s23.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Reclamation", what := "measures to recondition or restore affected land or water", quote := "Reclamation means measures undertaken to bring" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s23.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Reclamation", what := "measures to recondition or restore affected land or water", quote := "Reclamation means measures undertaken to bring" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s23_4 : Coverage :=

@@ -922,7 +922,7 @@ noncomputable def c_s841_402 : Coverage :=
 noncomputable def c_s841_403 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s841.403»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s841.403», "", none⟩, rules := [{ kind := .duty, who := "OPM", what := "determine separate normal cost percentages for FERS, FERS-RAE, and FERS-FRAE", refs := [⟨UsLaw.Cfr.T5.«s841.403», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s841.403», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s841.403», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s841.403», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s841.403», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s841.403», "f", some 5⟩, ⟨UsLaw.Cfr.T5.«s841.403», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s841.403», "h", some 7⟩, ⟨UsLaw.Cfr.T5.«s841.403», "h/i", some 8⟩], quote := "Separate normal cost percentages for FERS" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s841.403», "", none⟩, rules := [{ kind := .duty, who := "OPM", what := "determine separate normal cost percentages for FERS, FERS-RAE, and FERS-FRAE", refs := [⟨UsLaw.Cfr.T5.«s841.403», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s841.403», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s841.403», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s841.403», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s841.403», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s841.403», "f", some 5⟩, ⟨UsLaw.Cfr.T5.«s841.403», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s841.403», "h", some 7⟩, ⟨UsLaw.Cfr.T5.«s841.403», "i", some 8⟩], quote := "Separate normal cost percentages for FERS" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "c", some 2⟩, rules := [] },
@@ -931,7 +931,7 @@ noncomputable def c_s841_403 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s841.403», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s841.403», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s841.403», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s841_404 : Coverage :=

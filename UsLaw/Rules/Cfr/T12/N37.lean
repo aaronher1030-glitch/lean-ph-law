@@ -158,7 +158,7 @@ noncomputable def c_s7_5007 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s7.5007», "f", some 5⟩, rules := [{ kind := .permission, who := "national bank", what := "provide document control and record keeping via imaging", quote := "Document control and record keeping through" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s7.5007», "g", some 6⟩, rules := [{ kind := .permission, who := "national bank", what := "provide Internet merchant hosting services for resale", quote := "The provision of Internet merchant hosting" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s7.5007», "h", some 7⟩, rules := [{ kind := .permission, who := "national bank", what := "provide communication support services through electronic means", quote := "The provision of communication support services" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s7.5007», "h/i", some 8⟩, rules := [{ kind := .permission, who := "national bank", what := "provide digital certification authority services as correspondent service", quote := "Digital certification authority services." }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s7.5007», "i", some 8⟩, rules := [{ kind := .permission, who := "national bank", what := "provide digital certification authority services as correspondent service", quote := "Digital certification authority services." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s7_5008 : Coverage :=

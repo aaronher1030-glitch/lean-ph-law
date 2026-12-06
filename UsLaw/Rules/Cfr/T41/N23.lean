@@ -263,7 +263,7 @@ noncomputable def c_s51_8_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s51-8.7», "g/1/iv", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s51-8.7», "g/2", some 24⟩, rules := [{ kind := .duty, who := "Committee", what := "provide written notice of disclosure to submitter failing to respond", refs := [⟨UsLaw.Cfr.T41.«s51-8.7», "g/1", some 19⟩], quote := "Committee will provide the submitter written" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s51-8.7», "h", some 25⟩, rules := [{ kind := .duty, who := "Committee", what := "promptly notify submitter when requester files FOIA lawsuit", quote := "Committee will promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s51-8.7», "h/i", some 26⟩, rules := [{ kind := .duty, who := "Committee", what := "notify requester of submitter notice, disclosure intent, or submitter lawsuit", quote := "Committee will notify the requester whenever" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s51-8.7», "i", some 26⟩, rules := [{ kind := .duty, who := "Committee", what := "notify requester of submitter notice, disclosure intent, or submitter lawsuit", quote := "Committee will notify the requester whenever" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s51_8_8 : Coverage :=

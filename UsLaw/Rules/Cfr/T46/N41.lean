@@ -27,7 +27,7 @@ noncomputable def c_s550_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s550.601», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "request customs collector refuse clearance to contributing foreign vessel", refs := [⟨UsLaw.Usc.T46.«s60105», "", none⟩], quote := "Request the collector of customs at" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s550.601», "g", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "request customs collector collect fees imposed under paragraph (e)", refs := [⟨UsLaw.Cfr.T46.«s550.601», "e", some 4⟩], quote := "collect any fees imposed by the" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s550.601», "h", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "request Coast Guard deny entry to or detain contributing foreign vessel", quote := "Request the Secretary of the department" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s550.601», "h/i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "take any other action necessary to adjust or meet condition", quote := "Take any other action the Commission" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s550.601», "i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "take any other action necessary to adjust or meet condition", quote := "Take any other action the Commission" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s550_602 : Coverage :=
@@ -1205,7 +1205,7 @@ noncomputable def c_s56_50_80 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s56.50-80», "f", some 5⟩, rules := [{ kind := .duty, who := "dry-sump diesel engine lubrication systems", what := "prevent sump tank vapor discharge back into crank case", quote := "Diesel engine lubrication systems must be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s56.50-80», "g", some 6⟩, rules := [{ kind := .duty, who := "steam turbine propulsion and auxiliary generating machinery", what := "shut down automatically upon lubricating system failure", when := "depending on forced lubrication", quote := "must be arranged to shut down" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s56.50-80», "h", some 7⟩, rules := [{ kind := .permission, who := "vessel operator", what := "use sight-flow glasses able to withstand 1,700 °F for 1 hour", amt := "927 °C (1,700 °F) for one hour", quote := "Sight-flow glasses may be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s56.50-80», "h/i", some 8⟩, rules := [{ kind := .duty, who := "steam driven propulsion machinery", what := "be provided with automatic emergency lubricating oil supply", quote := "Steam driven propulsion machinery must be" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s56.50-80», "i", some 8⟩, rules := [{ kind := .duty, who := "steam driven propulsion machinery", what := "be provided with automatic emergency lubricating oil supply", quote := "Steam driven propulsion machinery must be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s56_50_85 : Coverage :=
@@ -1310,7 +1310,7 @@ noncomputable def c_s56_50_95 : Coverage :=
         { kind := .power, who := "Commandant", what := "consider corrosion-resistant material of lesser thickness in cargo tanks", scope := "tank vessels", quote := "except that the Commandant will consider" },
         { kind := .duty, who := "tank vessel owner", what := "weld all pipe joints within cargo tanks", scope := "tank vessels", quote := "All pipe joints within the tanks" },
         { kind := .duty, who := "tank vessel owner", what := "provide soil lines and sanitary drains in cargo tanks with nonreturn valves", scope := "tank vessels", quote := "Soil lines and sanitary drains which" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s56.50-95», "h/i", some 19⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "hold sea valves open or closed with locks", quote := "Sea valves must not be held" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s56.50-95», "i", some 19⟩, rules := [{ kind := .prohibition, who := "vessel owner", what := "hold sea valves open or closed with locks", quote := "Sea valves must not be held" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s56_50_96 : Coverage :=

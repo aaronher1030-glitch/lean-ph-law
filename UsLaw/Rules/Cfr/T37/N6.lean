@@ -374,13 +374,13 @@ noncomputable def c_s210_24 : Coverage :=
         { kind := .prohibition, who := "mechanical licensing collective", what := "act under 115(d)(4)(E) before conclusion of review proceedings", refs := [⟨UsLaw.Usc.T17.«s115», "d/4/E", some 279⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A/iv", some 76⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A/v", some 77⟩], quote := "not take any action pursuant to 17" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h", some 41⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "seek additional voluntary information not required by section", quote := "seeking additional information from a digital music" },
         { kind := .prohibition, who := "mechanical licensing collective", what := "represent that additional voluntary information is required", quote := "not represent that such information is required" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i", some 42⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain current free searchable public online list of blanket licenses", quote := "maintain a current, free, and publicly" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/1", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/3", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/4", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/5", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "h/i/6", some 48⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i", some 42⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain current free searchable public online list of blanket licenses", quote := "maintain a current, free, and publicly" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/2", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/3", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/4", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/5", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.24», "i/6", some 48⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
 
 noncomputable def c_s210_25 : Coverage :=
@@ -422,11 +422,11 @@ noncomputable def c_s210_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s210.25», "g", some 31⟩, rules := [{ kind := .effect, who := "digital music provider", what := "deemed not to have operated under statutory blanket license", cond := ["qualifies as nonblanket licensee", "submits notice within 45 days"], refs := [⟨UsLaw.Usc.T17.«s115», "d/9/A", some 375⟩, ⟨UsLaw.Usc.T17.«s115», "d/6/A/i", some 317⟩, ⟨UsLaw.Usc.T17.«s115», "d/2/A", some 70⟩], quote := "such licensee shall not be considered" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h", some 32⟩, rules := [{ kind := .permission, who := "mechanical licensing collective", what := "seek additional unrequired information from licensee", quote := "Nothing in this section shall be" },
         { kind := .prohibition, who := "mechanical licensing collective", what := "represent that additional voluntary information is required", quote := "collective may not represent that such" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/1", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include all notice information in public online list", quote := "All information contained in each notice" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/2", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include contact information for all significant nonblanket licensees", quote := "Contact information for all significant nonblanket" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/3", some 36⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include date of receipt in public online list", quote := "The date of receipt of each" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "h/i/4", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "indicate amended status and relationship to other notices", quote := "For any amended notice, a clear" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "i/1", some 34⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include all notice information in public online list", quote := "All information contained in each notice" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "i/2", some 35⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include contact information for all significant nonblanket licensees", quote := "Contact information for all significant nonblanket" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "i/3", some 36⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include date of receipt in public online list", quote := "The date of receipt of each" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s210.25», "i/4", some 37⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "indicate amended status and relationship to other notices", quote := "For any amended notice, a clear" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
 
 noncomputable def c_s210_26 : Coverage :=
@@ -935,7 +935,7 @@ noncomputable def c_s210_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s210.31», "f", some 51⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "maintain historical database records and determine appropriate archiving method", scope := "musical works database", quote := "maintain at regular intervals historical records" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s210.31», "g", some 52⟩, rules := [{ kind := .prohibition, who := "mechanical licensing collective", what := "include certain sensitive PII in public database and make good-faith exclusion efforts", exc := ["required by law", "required copyright owner contact info"], scope := "musical works database", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E/ii/III", some 174⟩], quote := "shall not include in the public" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s210.31», "h", some 53⟩, rules := [{ kind := .duty, who := "mechanical licensing collective", what := "include conspicuous disclaimer regarding authority and labeling of sound recording data", scope := "public musical works database", quote := "include in the public-facing version" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "h/i", some 54⟩, rules := [{ kind := .effect, who := "public musical works database data", what := "is public data not owned by collective or its contractors", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩], quote := "public data not owned by the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s210.31», "i", some 54⟩, rules := [{ kind := .effect, who := "public musical works database data", what := "is public data not owned by collective or its contractors", refs := [⟨UsLaw.Usc.T17.«s115», "d/3/E", some 169⟩], quote := "public data not owned by the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
 
 noncomputable def c_s210_32 : Coverage :=
@@ -1362,7 +1362,7 @@ noncomputable def c_s220_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s220.1», "f", some 5⟩, rules := [{ kind := .definition, who := "initial notice", what := "notice described in 17 U.S.C. 1506(g) served on respondent with claim", refs := [⟨UsLaw.Usc.T17.«s1506», "g", some 26⟩], quote := "Initial notice means the notice described in 17 U.S.C. 1506(g)" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s220.1», "g", some 6⟩, rules := [{ kind := .definition, who := "second notice", what := "notice of proceeding sent by Board under 17 U.S.C. 1506(h)", refs := [⟨UsLaw.Usc.T17.«s1506», "h", some 50⟩], quote := "Second notice means the notice of a proceeding sent" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s220.1», "h", some 7⟩, rules := [{ kind := .definition, who := "standard interrogatories", what := "written questions provided by Board that party must answer in discovery", quote := "Standard interrogatories are written questions provided by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "standard requests for the production of documents", what := "written requests provided by Board requiring production of documents or evidence", quote := "Standard requests for the production of documents are written requests" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s220.1», "i", some 8⟩, rules := [{ kind := .definition, who := "standard requests for the production of documents", what := "written requests provided by Board requiring production of documents or evidence", quote := "Standard requests for the production of documents are written requests" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_2 : Coverage :=

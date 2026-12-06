@@ -1740,7 +1740,7 @@ noncomputable def c_s550_1203 : Coverage :=
         { kind := .permission, who := "employee", what := "elect restoration of leave in separate account upon return from missing status", refs := [⟨UsLaw.Usc.T5.«s6304», "d/2", some 20⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s550.1203», "h", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "make lump-sum payment to employee under specified transfer or dual-employment conditions", refs := [⟨UsLaw.Usc.T5.«s6308», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s3392», "c", some 4⟩], quote := "" },
         { kind := .duty, who := "former employing agency", what := "transfer or credit accumulated leave to current position", cond := ["employee separates from one concurrent part-time position"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s550.1203», "h/i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "establish policy determining lump-sum payment for mixed tour employee", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T5.«s550.1203», "i", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "establish policy determining lump-sum payment for mixed tour employee", quote := "" },
         { kind := .permission, who := "agency", what := "pay lump-sum upon intermittent duty assignment or hold leave in abeyance", quote := "" },
         { kind := .duty, who := "agency", what := "hold fractional pay period credit in abeyance and recredit pro rata", cond := ["agency decides to hold leave in abeyance"], refs := [⟨UsLaw.Cfr.T5.«s630.204», "", none⟩], quote := "" },
         { kind := .duty, who := "agency", what := "consider likelihood of return, mission requirements, staffing, and equitable treatment", quote := "" }] }],

@@ -9,6 +9,14 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Rules.Cfr.T22.N23
 open UsLaw
 
+noncomputable def c_s40_66 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s40.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s40.66», "a", some 0⟩, rules := [{ kind := .effect, who := "alien subject to final civil penalty under INA 274C", what := "ineligible for visa under INA 212(a)(6)(F)", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/F", some 181⟩, ⟨UsLaw.Usc.T8.«s1324c», "", none⟩], quote := "shall be ineligible for a visa under" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.66», "b", some 1⟩, rules := [{ kind := .duty, who := "consular officer", what := "inform applicant of DHS relief procedure", cond := ["applicant appears to meet INA 212(d)(12) prerequisites"], refs := [⟨UsLaw.Cfr.T22.«s40.66», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "d/12", some 276⟩], quote := "the consular officer shall inform the alien" },
+        { kind := .prohibition, who := "consular officer", what := "issue visa to alien ineligible under paragraph (a)", exc := ["received notification of INA 212(d)(12) approval from DHS"], refs := [⟨UsLaw.Cfr.T22.«s40.66», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "d/12", some 276⟩], quote := "A visa may not be issued to" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s40_67 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.67»,
     items := [
@@ -88,7 +96,7 @@ noncomputable def c_s401_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s401.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Reference", what := "document referring matter to Commission under Treaty Article IX", quote := "Reference means the document" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s401.1», "g", some 6⟩, rules := [{ kind := .definition, who := "The Treaty", what := "Treaty between United States and Great Britain dated January 11, 1909", quote := "The Treaty means the Treaty" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s401.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Canadian section", what := "commissioners appointed by Her Majesty on recommendation of Governor in Council", quote := "Canadian section consists of the" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s401.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "United States section", what := "Commissioners appointed by the President of the United States", quote := "United States section consists of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s401.1», "i", some 8⟩, rules := [{ kind := .definition, who := "United States section", what := "Commissioners appointed by the President of the United States", quote := "United States section consists of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s401_10 : Coverage :=
@@ -260,7 +268,7 @@ noncomputable def c_s401_29 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s401.29», "g", some 6⟩, rules := [{ kind := .permission, who := "Commissioners and counsel for Governments and Commission", what := "examine and cross-examine witnesses", scope := "at a hearing", quote := "Witnesses may be examined and cross-examined" },
         { kind := .permission, who := "counsel for any interested person", what := "examine or cross-examine witnesses", cond := ["presiding chairman consents"], scope := "at a hearing", quote := "With the consent of presiding chairman" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s401.29», "h", some 7⟩, rules := [{ kind := .power, who := "International Joint Commission", what := "require further evidence or printed briefs", quote := "Commission may require further evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s401.29», "h/i", some 8⟩, rules := [{ kind := .duty, who := "International Joint Commission", what := "prepare verbatim transcript of proceedings at hearing", quote := "verbatim transcript of the proceedings at" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s401.29», "i", some 8⟩, rules := [{ kind := .duty, who := "International Joint Commission", what := "prepare verbatim transcript of proceedings at hearing", quote := "verbatim transcript of the proceedings at" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s401_3 : Coverage :=
@@ -570,7 +578,7 @@ noncomputable def c_s41_113 : Coverage :=
         { kind := .permission, who := "consular officer", what := "retain relevant evidence furnished by alien", refs := [⟨UsLaw.Cfr.T22.«s41.103», "b", some 4⟩], quote := "relevant evidence furnished by the alien" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s41.113», "h", some 24⟩, rules := [{ kind := .procedure, who := "consular officer", what := "return original supporting documents to alien for presentation at entry", quote := "Original supporting documents furnished by the" },
         { kind := .permission, who := "consular officer", what := "retain duplicate copies of supporting documents in consular system", quote := "Duplicate copies may be retained in" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s41.113», "h/i", some 25⟩, rules := [{ kind := .duty, who := "consular supervisor", what := "review nonimmigrant visa issuances under Secretary of State guidance", quote := "Nonimmigrant visa issuances must be reviewed" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s41.113», "i", some 25⟩, rules := [{ kind := .duty, who := "consular supervisor", what := "review nonimmigrant visa issuances under Secretary of State guidance", quote := "Nonimmigrant visa issuances must be reviewed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s41_12 : Coverage :=
@@ -1661,31 +1669,10 @@ noncomputable def c_s42_74 : Coverage :=
         { kind := .duty, who := "alien", what := "pay anew application processing fees", when := "applying for duplicate visa", refs := [⟨UsLaw.Cfr.T22.«s22.1», "", none⟩], quote := "alien must pay anew the application" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s42_81 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s42.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s42.81», "a", some 0⟩, rules := [{ kind := .duty, who := "consular officer", what := "issue, refuse, or discontinue visa", when := "visa application properly completed and executed", quote := "consular officer must issue the visa" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s42.81», "b", some 1⟩, rules := [{ kind := .prohibition, who := "consular officer", what := "refuse immigrant visa before Form DS-230 or DS-260 executed", quote := "consular officer may not refuse an" },
-        { kind := .duty, who := "consular officer", what := "record refusal in duplicate, sign, and date form", when := "immigrant visa is refused", quote := "appropriate record shall be made in" },
-        { kind := .duty, who := "consular officer", what := "inform applicant of legal basis of refusal and relief", when := "immigrant visa is refused", quote := "consular officer shall inform the applicant" },
-        { kind := .duty, who := "consular officer", what := "attach documents to DS-230 or electronically to DS-260", when := "immigrant visa is refused", quote := "Each document related to the refusal" },
-        { kind := .duty, who := "consular officer", what := "return documents not related to refusal and scanned originals", when := "immigrant visa is refused", quote := "Any documents not related to the" },
-        { kind := .permission, who := "consular officer", what := "retain documents in files up to one year", cond := ["ineligibility may be overcome and alien consents"], quote := "all documents may, with the consent" },
-        { kind := .duty, who := "consular officer", what := "return non-refusal documents to alien after one year", cond := ["refusal has not been overcome within year"], quote := "documents not relating to the refusal" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s42.81», "c", some 2⟩, rules := [{ kind := .duty, who := "principal consular officer", what := "review case without delay, record, sign, and date", cond := ["ineligibility grounds cannot be overcome by evidence"], quote := "principal consular officer at a post" },
-        { kind := .permission, who := "principal consular officer", what := "defer review of refusal", cond := ["ineligibility may be overcome and applicant intends"], quote := "review of the refusal may be" },
-        { kind := .duty, who := "principal consular officer", what := "refer case to Department or assume final responsibility", cond := ["principal consular officer does not concur"], quote := "that officer shall either (1) refer" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s42.81», "d", some 3⟩, rules := [{ kind := .power, who := "Department", what := "request consular officer to submit report on visa refusal", quote := "Department may request a consular officer" },
-        { kind := .duty, who := "Department", what := "review report and optionally furnish advisory opinion", quote := "Department will review each report and" },
-        { kind := .duty, who := "consular officer", what := "resubmit case to Department with explanation", cond := ["officer believes action contrary to opinion needed"], quote := "case shall be resubmitted to the" },
-        { kind := .effect, who := "legal interpretations by Department", what := "are binding upon consular officers", quote := "Rulings of the Department concerning an" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s42.81», "e", some 4⟩, rules := [{ kind := .duty, who := "consular officer", what := "reconsider visa refusal without additional fee", cond := ["applicant adduces evidence within one year"], quote := "case shall be reconsidered. In such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s40_67, c_s40_68, c_s40_71, c_s40_72, c_s40_81, c_s40_82, c_s40_9, c_s40_91, c_s40_92, c_s40_93, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2, c_s401_20, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s41_0, c_s41_1, c_s41_101, c_s41_102, c_s41_103, c_s41_104, c_s41_105, c_s41_106, c_s41_107, c_s41_108, c_s41_11, c_s41_111, c_s41_112, c_s41_113, c_s41_12, c_s41_121, c_s41_122, c_s41_123, c_s41_2, c_s41_21, c_s41_22, c_s41_23, c_s41_24, c_s41_25, c_s41_26, c_s41_27, c_s41_3, c_s41_31, c_s41_32, c_s41_33, c_s41_41, c_s41_51, c_s41_52, c_s41_53, c_s41_54, c_s41_55, c_s41_56, c_s41_57, c_s41_58, c_s41_59, c_s41_61, c_s41_62, c_s41_63, c_s41_71, c_s41_81, c_s41_83, c_s41_84, c_s41_86, c_s42_1, c_s42_11, c_s42_12, c_s42_2, c_s42_21, c_s42_22, c_s42_23, c_s42_24, c_s42_31, c_s42_32, c_s42_33, c_s42_34, c_s42_41, c_s42_42, c_s42_43, c_s42_51, c_s42_52, c_s42_53, c_s42_54, c_s42_55, c_s42_61, c_s42_62, c_s42_63, c_s42_64, c_s42_65, c_s42_66, c_s42_67, c_s42_71, c_s42_72, c_s42_73, c_s42_74, c_s42_81]
+noncomputable def all : List Coverage := [c_s40_66, c_s40_67, c_s40_68, c_s40_71, c_s40_72, c_s40_81, c_s40_82, c_s40_9, c_s40_91, c_s40_92, c_s40_93, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2, c_s401_20, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s41_0, c_s41_1, c_s41_101, c_s41_102, c_s41_103, c_s41_104, c_s41_105, c_s41_106, c_s41_107, c_s41_108, c_s41_11, c_s41_111, c_s41_112, c_s41_113, c_s41_12, c_s41_121, c_s41_122, c_s41_123, c_s41_2, c_s41_21, c_s41_22, c_s41_23, c_s41_24, c_s41_25, c_s41_26, c_s41_27, c_s41_3, c_s41_31, c_s41_32, c_s41_33, c_s41_41, c_s41_51, c_s41_52, c_s41_53, c_s41_54, c_s41_55, c_s41_56, c_s41_57, c_s41_58, c_s41_59, c_s41_61, c_s41_62, c_s41_63, c_s41_71, c_s41_81, c_s41_83, c_s41_84, c_s41_86, c_s42_1, c_s42_11, c_s42_12, c_s42_2, c_s42_21, c_s42_22, c_s42_23, c_s42_24, c_s42_31, c_s42_32, c_s42_33, c_s42_34, c_s42_41, c_s42_42, c_s42_43, c_s42_51, c_s42_52, c_s42_53, c_s42_54, c_s42_55, c_s42_61, c_s42_62, c_s42_63, c_s42_64, c_s42_65, c_s42_66, c_s42_67, c_s42_71, c_s42_72, c_s42_73, c_s42_74]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s40_67, c_s40_68, c_s40_71, c_s40_72, c_s40_81, c_s40_82, c_s40_9, c_s40_91, c_s40_92, c_s40_93, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2, c_s401_20, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s41_0, c_s41_1, c_s41_101, c_s41_102, c_s41_103, c_s41_104, c_s41_105, c_s41_106, c_s41_107, c_s41_108, c_s41_11, c_s41_111, c_s41_112, c_s41_113, c_s41_12, c_s41_121, c_s41_122, c_s41_123, c_s41_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s40_66, c_s40_67, c_s40_68, c_s40_71, c_s40_72, c_s40_81, c_s40_82, c_s40_9, c_s40_91, c_s40_92, c_s40_93, c_s401_1, c_s401_10, c_s401_11, c_s401_12, c_s401_13, c_s401_14, c_s401_15, c_s401_16, c_s401_17, c_s401_18, c_s401_19, c_s401_2, c_s401_20, c_s401_21, c_s401_22, c_s401_23, c_s401_24, c_s401_25, c_s401_26, c_s401_27, c_s401_28, c_s401_29, c_s401_3, c_s401_30, c_s401_4, c_s401_5, c_s401_6, c_s401_7, c_s401_8, c_s401_9, c_s41_0, c_s41_1, c_s41_101, c_s41_102, c_s41_103, c_s41_104, c_s41_105, c_s41_106, c_s41_107, c_s41_108, c_s41_11, c_s41_111, c_s41_112, c_s41_113, c_s41_12, c_s41_121, c_s41_122, c_s41_123, c_s41_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s41_21, c_s41_22, c_s41_23, c_s41_24, c_s41_25, c_s41_26, c_s41_27, c_s41_3, c_s41_31, c_s41_32, c_s41_33, c_s41_41, c_s41_51, c_s41_52, c_s41_53, c_s41_54, c_s41_55, c_s41_56, c_s41_57, c_s41_58, c_s41_59, c_s41_61, c_s41_62, c_s41_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s41_71, c_s41_81, c_s41_83, c_s41_84, c_s41_86, c_s42_1, c_s42_11, c_s42_12, c_s42_2, c_s42_21, c_s42_22, c_s42_23, c_s42_24, c_s42_31, c_s42_32, c_s42_33, c_s42_34, c_s42_41, c_s42_42, c_s42_43, c_s42_51, c_s42_52, c_s42_53, c_s42_54, c_s42_55, c_s42_61, c_s42_62, c_s42_63, c_s42_64, c_s42_65, c_s42_66, c_s42_67, c_s42_71, c_s42_72, c_s42_73, c_s42_74, c_s42_81].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s41_71, c_s41_81, c_s41_83, c_s41_84, c_s41_86, c_s42_1, c_s42_11, c_s42_12, c_s42_2, c_s42_21, c_s42_22, c_s42_23, c_s42_24, c_s42_31, c_s42_32, c_s42_33, c_s42_34, c_s42_41, c_s42_42, c_s42_43, c_s42_51, c_s42_52, c_s42_53, c_s42_54, c_s42_55, c_s42_61, c_s42_62, c_s42_63, c_s42_64, c_s42_65, c_s42_66, c_s42_67, c_s42_71, c_s42_72, c_s42_73, c_s42_74].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N23

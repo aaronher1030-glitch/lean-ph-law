@@ -195,7 +195,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T25.«s900.160», "b", some 3⟩, ⟨UsLaw.Cfr.T43.«s4.336», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s900.161», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s3105», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s900.162», "d", some 3⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T25.«s900.164», "h/i", some 8⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T25.«s900.164», "i", some 8⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s900.165», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s900.166», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s900.165», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s900.166», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s900.170», "b", some 3⟩, ⟨UsLaw.Cfr.T25.«s900.170», "a/1", some 1⟩⟩,

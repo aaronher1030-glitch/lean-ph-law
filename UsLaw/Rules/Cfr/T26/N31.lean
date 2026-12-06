@@ -127,7 +127,7 @@ noncomputable def c_s1_164_2 : Coverage :=
         { kind := .permission, who := "taxpayer", what := "deduct duties and excise taxes under section 162 or 212", cond := ["ordinary and necessary business or income production expense"], refs := [⟨UsLaw.Usc.T26.«s162», "", none⟩, ⟨UsLaw.Usc.T26.«s212», "", none⟩], quote := "does not prevent (1) its deduction" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.164-2», "g", some 6⟩, rules := [{ kind := .prohibition, who := "taxpayer", what := "no deduction for taxes assessed against local benefits increasing property value", exc := ["provided in § 1.164-4"], refs := [⟨UsLaw.Cfr.T26.«s1.164-4», "", none⟩], quote := "taxes assessed against local benefits of a" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.164-2», "h", some 7⟩, rules := [{ kind := .prohibition, who := "taxpayer", what := "no deduction for section 4981 excise tax on REITs", refs := [⟨UsLaw.Usc.T26.«s4981», "", none⟩], quote := "The excise tax imposed on certain real" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.164-2», "h/i", some 8⟩, rules := [{ kind := .effect, who := "taxpayer", what := "paragraph (d) applies to foreign taxes paid in years starting post-2021", when := "taxable years beginning on or after December 28, 2021", refs := [⟨UsLaw.Cfr.T26.«s1.164-2», "d", some 3⟩], quote := "Paragraph (d) of this section applies to" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.164-2», "i", some 8⟩, rules := [{ kind := .effect, who := "taxpayer", what := "paragraph (d) applies to foreign taxes paid in years starting post-2021", when := "taxable years beginning on or after December 28, 2021", refs := [⟨UsLaw.Cfr.T26.«s1.164-2», "d", some 3⟩], quote := "Paragraph (d) of this section applies to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_164_3 : Coverage :=
@@ -1747,7 +1747,7 @@ noncomputable def c_s54_9815_2708 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s54.9815-2708», "g/1", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s54.9815-2708», "g/2", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s54.9815-2708», "h", some 15⟩, rules := [{ kind := .other, who := "compliance with this section", what := "not determinative of compliance with other law", refs := [⟨UsLaw.Cfr.T26.«s54.9802-1», "", none⟩, ⟨UsLaw.Usc.T26.«s4980H», "", none⟩], quote := "not determinative of compliance with any other" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s54.9815-2708», "h/i", some 16⟩, rules := [{ kind := .effect, who := "this section", what := "applicable for plan years beginning on or after January 1, 2015", when := "on or after January 1, 2015", quote := "apply for plan years beginning on or" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s54.9815-2708», "i", some 16⟩, rules := [{ kind := .effect, who := "this section", what := "applicable for plan years beginning on or after January 1, 2015", when := "on or after January 1, 2015", quote := "apply for plan years beginning on or" }] }],
     worded := [some 0, some 1, some 2, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s54_9815_2711 : Coverage :=

@@ -1078,7 +1078,7 @@ noncomputable def c_s214_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s214.14», "g/1", some 23⟩, rules := [{ kind := .duty, who := "parties to an appeal", what := "serve copies of filings on all parties with service certificate", quote := "shall send a copy of all documents" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s214.14», "g/2", some 24⟩, rules := [{ kind := .duty, who := "Appeal Deciding Officer and Discretionary Reviewing Officer", what := "issue written decisions and orders and send to all parties", quote := "shall be in writing and shall be" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s214.14», "h", some 25⟩, rules := [{ kind := .duty, who := "Forest Service", what := "post availability of final decision on appropriate website", quote := "its availability shall be posted on the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s214.14», "h/i", some 26⟩, rules := [{ kind := .duty, who := "each party to an appeal", what := "bear its own expenses", quote := "Each party to an appeal shall bear" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s214.14», "i", some 26⟩, rules := [{ kind := .duty, who := "each party to an appeal", what := "bear its own expenses", quote := "Each party to an appeal shall bear" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 11, some 12, some 13, some 17, some 19, some 20, some 21, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s214_15 : Coverage :=

@@ -1162,7 +1162,7 @@ noncomputable def c_s240_0_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.0-13», "f", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "prepare, submit, and mark amendments showing changes", quote := "Amendments to the application should be prepared" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.0-13», "g", some 6⟩, rules := [{ kind := .procedure, who := "Commission staff", what := "review complete application, recommend to Commission, and issue response", quote := "staff will review the application" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.0-13», "h", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "publish notice of complete application in Federal Register", quote := "Commission shall publish in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.0-13», "h/i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "schedule hearing on matter addressed by application", quote := "Commission may, in its sole discretion, schedule" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.0-13», "i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "schedule hearing on matter addressed by application", quote := "Commission may, in its sole discretion, schedule" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s240_0_2 : Coverage :=

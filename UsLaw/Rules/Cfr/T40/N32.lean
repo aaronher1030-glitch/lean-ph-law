@@ -12,6 +12,16 @@ import UsLaw.Usc.T42.S29
 namespace UsLaw.Rules.Cfr.T40.N32
 open UsLaw
 
+noncomputable def c_s25_8 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s25.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s25.8», "", none⟩, rules := [{ kind := .duty, who := "agency conducting activities under this part", what := "prepare a Responsiveness Summary at specific decision points", refs := [⟨UsLaw.Cfr.T40.«s25.10», "", none⟩], quote := "Each agency which conducts any activities" },
+        { kind := .duty, who := "agency receiving EPA financial assistance", what := "include evaluations of public participation program in summary", quote := "" },
+        { kind := .duty, who := "assisted agency", what := "request program evaluations from advisory group and public", quote := "Assisted agencies shall request such evaluations" },
+        { kind := .duty, who := "agency preparing responsiveness summary", what := "forward summary to decision-making official and public", quote := "summaries shall be forwarded to the" },
+        { kind := .duty, who := "agency", what := "use Responsiveness Summaries as part of required evaluations", quote := "Responsiveness Summaries shall be used as" }] }],
+    worded := [none] }
+
 noncomputable def c_s25_9 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s25.9»,
     items := [
@@ -1761,7 +1771,7 @@ noncomputable def c_s257_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s257.50», "f", some 5⟩, rules := [{ kind := .exemption, who := "subpart", what := "exempts wastes not from electric utility or independent power producer", quote := "does not apply to wastes, including" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s257.50», "g", some 6⟩, rules := [{ kind := .exemption, who := "beneficial use practices", what := "exempt from this subpart", quote := "does not apply to practices that" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s257.50», "h", some 7⟩, rules := [{ kind := .exemption, who := "CCR mine placement", what := "exempt from this subpart", quote := "does not apply to CCR placement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s257.50», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "municipal solid waste landfills", what := "exempt from this subpart", quote := "does not apply to municipal solid" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s257.50», "i", some 8⟩, rules := [{ kind := .exemption, who := "municipal solid waste landfills", what := "exempt from this subpart", quote := "does not apply to municipal solid" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s257_52 : Coverage :=
@@ -2755,20 +2765,13 @@ noncomputable def c_s258_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s258.21», "d/3", some 6⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s258_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s258.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s258.22», "a", some 0⟩, rules := [{ kind := .duty, who := "owners or operators", what := "prevent or control on-site disease vector populations", quote := "must prevent or control on-site populations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s258.22», "b", some 1⟩, rules := [{ kind := .definition, who := "disease vectors", what := "animals or insects capable of transmitting disease to humans", quote := "disease vectors means any rodents, flies," }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s25_9, c_s254_1, c_s254_2, c_s254_3, c_s255_1, c_s255_10, c_s255_11, c_s255_2, c_s255_20, c_s255_21, c_s255_22, c_s255_23, c_s255_24, c_s255_25, c_s255_30, c_s255_31, c_s255_32, c_s255_33, c_s255_40, c_s255_41, c_s256_01, c_s256_02, c_s256_03, c_s256_04, c_s256_05, c_s256_06, c_s256_10, c_s256_11, c_s256_20, c_s256_21, c_s256_22, c_s256_23, c_s256_24, c_s256_25, c_s256_26, c_s256_27, c_s256_30, c_s256_31, c_s256_40, c_s256_41, c_s256_42, c_s256_50, c_s256_60, c_s256_61, c_s256_62, c_s256_63, c_s256_64, c_s256_65, c_s257_1, c_s257_100, c_s257_101, c_s257_102, c_s257_103, c_s257_104, c_s257_105, c_s257_106, c_s257_107, c_s257_13, c_s257_2, c_s257_21, c_s257_22, c_s257_23, c_s257_24, c_s257_25, c_s257_26, c_s257_27, c_s257_28, c_s257_3, c_s257_3_1, c_s257_3_2, c_s257_3_3, c_s257_3_4, c_s257_3_5, c_s257_3_6, c_s257_3_7, c_s257_3_8, c_s257_30, c_s257_4, c_s257_5, c_s257_50, c_s257_52, c_s257_53, c_s257_60, c_s257_61, c_s257_62, c_s257_63, c_s257_64, c_s257_70, c_s257_71, c_s257_72, c_s257_73, c_s257_74, c_s257_75, c_s257_8, c_s257_80, c_s257_81, c_s257_82, c_s257_83, c_s257_84, c_s257_9, c_s257_90, c_s257_91, c_s257_93, c_s257_94, c_s257_95, c_s257_96, c_s257_97, c_s257_98, c_s258_1, c_s258_10, c_s258_11, c_s258_12, c_s258_13, c_s258_14, c_s258_15, c_s258_16, c_s258_2, c_s258_20, c_s258_21, c_s258_22]
+noncomputable def all : List Coverage := [c_s25_8, c_s25_9, c_s254_1, c_s254_2, c_s254_3, c_s255_1, c_s255_10, c_s255_11, c_s255_2, c_s255_20, c_s255_21, c_s255_22, c_s255_23, c_s255_24, c_s255_25, c_s255_30, c_s255_31, c_s255_32, c_s255_33, c_s255_40, c_s255_41, c_s256_01, c_s256_02, c_s256_03, c_s256_04, c_s256_05, c_s256_06, c_s256_10, c_s256_11, c_s256_20, c_s256_21, c_s256_22, c_s256_23, c_s256_24, c_s256_25, c_s256_26, c_s256_27, c_s256_30, c_s256_31, c_s256_40, c_s256_41, c_s256_42, c_s256_50, c_s256_60, c_s256_61, c_s256_62, c_s256_63, c_s256_64, c_s256_65, c_s257_1, c_s257_100, c_s257_101, c_s257_102, c_s257_103, c_s257_104, c_s257_105, c_s257_106, c_s257_107, c_s257_13, c_s257_2, c_s257_21, c_s257_22, c_s257_23, c_s257_24, c_s257_25, c_s257_26, c_s257_27, c_s257_28, c_s257_3, c_s257_3_1, c_s257_3_2, c_s257_3_3, c_s257_3_4, c_s257_3_5, c_s257_3_6, c_s257_3_7, c_s257_3_8, c_s257_30, c_s257_4, c_s257_5, c_s257_50, c_s257_52, c_s257_53, c_s257_60, c_s257_61, c_s257_62, c_s257_63, c_s257_64, c_s257_70, c_s257_71, c_s257_72, c_s257_73, c_s257_74, c_s257_75, c_s257_8, c_s257_80, c_s257_81, c_s257_82, c_s257_83, c_s257_84, c_s257_9, c_s257_90, c_s257_91, c_s257_93, c_s257_94, c_s257_95, c_s257_96, c_s257_97, c_s257_98, c_s258_1, c_s258_10, c_s258_11, c_s258_12, c_s258_13, c_s258_14, c_s258_15, c_s258_16, c_s258_2, c_s258_20, c_s258_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s25_9, c_s254_1, c_s254_2, c_s254_3, c_s255_1, c_s255_10, c_s255_11, c_s255_2, c_s255_20, c_s255_21, c_s255_22, c_s255_23, c_s255_24, c_s255_25, c_s255_30, c_s255_31, c_s255_32, c_s255_33, c_s255_40, c_s255_41, c_s256_01, c_s256_02, c_s256_03, c_s256_04, c_s256_05, c_s256_06, c_s256_10, c_s256_11, c_s256_20, c_s256_21, c_s256_22, c_s256_23, c_s256_24, c_s256_25, c_s256_26, c_s256_27, c_s256_30, c_s256_31, c_s256_40, c_s256_41, c_s256_42, c_s256_50, c_s256_60, c_s256_61, c_s256_62, c_s256_63, c_s256_64, c_s256_65, c_s257_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s25_8, c_s25_9, c_s254_1, c_s254_2, c_s254_3, c_s255_1, c_s255_10, c_s255_11, c_s255_2, c_s255_20, c_s255_21, c_s255_22, c_s255_23, c_s255_24, c_s255_25, c_s255_30, c_s255_31, c_s255_32, c_s255_33, c_s255_40, c_s255_41, c_s256_01, c_s256_02, c_s256_03, c_s256_04, c_s256_05, c_s256_06, c_s256_10, c_s256_11, c_s256_20, c_s256_21, c_s256_22, c_s256_23, c_s256_24, c_s256_25, c_s256_26, c_s256_27, c_s256_30, c_s256_31, c_s256_40, c_s256_41, c_s256_42, c_s256_50, c_s256_60, c_s256_61, c_s256_62, c_s256_63, c_s256_64, c_s256_65, c_s257_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s257_100, c_s257_101, c_s257_102, c_s257_103].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s257_104, c_s257_105, c_s257_106, c_s257_107, c_s257_13, c_s257_2, c_s257_21, c_s257_22, c_s257_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s257_24, c_s257_25, c_s257_26, c_s257_27, c_s257_28, c_s257_3, c_s257_3_1, c_s257_3_2, c_s257_3_3, c_s257_3_4, c_s257_3_5, c_s257_3_6, c_s257_3_7, c_s257_3_8, c_s257_30, c_s257_4, c_s257_5, c_s257_50, c_s257_52, c_s257_53, c_s257_60, c_s257_61, c_s257_62, c_s257_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s257_64, c_s257_70, c_s257_71, c_s257_72, c_s257_73, c_s257_74, c_s257_75, c_s257_8, c_s257_80, c_s257_81, c_s257_82, c_s257_83, c_s257_84, c_s257_9, c_s257_90].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s257_91, c_s257_93, c_s257_94, c_s257_95, c_s257_96, c_s257_97, c_s257_98, c_s258_1, c_s258_10, c_s258_11, c_s258_12, c_s258_13, c_s258_14, c_s258_15, c_s258_16, c_s258_2, c_s258_20, c_s258_21, c_s258_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s257_91, c_s257_93, c_s257_94, c_s257_95, c_s257_96, c_s257_97, c_s257_98, c_s258_1, c_s258_10, c_s258_11, c_s258_12, c_s258_13, c_s258_14, c_s258_15, c_s258_16, c_s258_2, c_s258_20, c_s258_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N32

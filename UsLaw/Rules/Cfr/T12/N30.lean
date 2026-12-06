@@ -401,7 +401,7 @@ noncomputable def c_s614_4150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s614.4150», "g/2", some 8⟩, rules := [{ kind := .duty, who := "written policies and procedures", what := "include measurable underwriting standards appropriate for loan program and risk-bearing", quote := "That are appropriate for each loan" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s614.4150», "g/3", some 9⟩, rules := [{ kind := .duty, who := "written policies and procedures", what := "include measurable underwriting standards considering credit risk, amount, and enterprises", quote := "That consider the nature and type" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s614.4150», "h", some 10⟩, rules := [{ kind := .duty, who := "written policies and procedures", what := "prescribe requirements that loan terms and conditions are appropriate", quote := "Requirements that loan terms and conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s614.4150», "h/i", some 11⟩, rules := [{ kind := .duty, who := "written policies and procedures", what := "prescribe documentation of compliance with standards or compensating factors", quote := "Such other requirements as are necessary" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s614.4150», "i", some 11⟩, rules := [{ kind := .duty, who := "written policies and procedures", what := "prescribe documentation of compliance with standards or compensating factors", quote := "Such other requirements as are necessary" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s614_4155 : Coverage :=

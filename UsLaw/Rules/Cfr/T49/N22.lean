@@ -2272,7 +2272,7 @@ noncomputable def c_s245_207 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s245.207», "g/2", some 27⟩, rules := [{ kind := .exemption, who := "certified dispatcher", what := "possession and display requirements under paragraph (e)", cond := ["certificate lost, stolen, or mutilated, awaiting replacement"], refs := [⟨UsLaw.Cfr.T49.«s245.207», "e", some 17⟩], quote := "The dispatcher's certificate was lost, stolen" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s245.207», "h", some 28⟩, rules := [{ kind := .duty, who := "dispatcher", what := "notify railroad immediately when called service exceeds certificate limitations", quote := "shall immediately notify the railroad that" },
         { kind := .prohibition, who := "railroad", what := "require dispatcher service exceeding certificate limitations", quote := "it shall be unlawful for the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s245.207», "h/i", some 29⟩, rules := [{ kind := .other, who := "certified dispatcher", what := "duty to comply with railroad safety provisions is unaltered", quote := "Nothing in this section shall be" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s245.207», "i", some 29⟩, rules := [{ kind := .other, who := "certified dispatcher", what := "duty to comply with railroad safety provisions is unaltered", quote := "Nothing in this section shall be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s245_213 : Coverage :=

@@ -894,7 +894,7 @@ noncomputable def c_s9212_0_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s9212.0-5», "f", some 7⟩, rules := [{ kind := .definition, who := "Permit", what := "authorization in writing by authorized officer", refs := [⟨UsLaw.Cfr.T43.«s9212.0-5», "b", some 1⟩], quote := "Permit means authorization in writing by the" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s9212.0-5», "g", some 8⟩, rules := [{ kind := .definition, who := "Closed area", what := "public lands closed by BLM fire prevention order", quote := "Closed area means public lands closed to" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s9212.0-5», "h", some 9⟩, rules := [{ kind := .definition, who := "Wildlife", what := "any wildland fire that requires suppression response", quote := "Wildlife means any wildland fire that requires" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s9212.0-5», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Restricted area", what := "public lands restricted by BLM fire prevention order", quote := "Restricted area means public lands restricted as" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s9212.0-5», "i", some 10⟩, rules := [{ kind := .definition, who := "Restricted area", what := "public lands restricted by BLM fire prevention order", quote := "Restricted area means public lands restricted as" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s9212_0_6 : Coverage :=

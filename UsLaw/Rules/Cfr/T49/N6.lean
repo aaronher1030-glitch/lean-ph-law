@@ -1478,7 +1478,7 @@ noncomputable def c_s195_440 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s195.440», "g", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "conduct program in English and common non-English languages", quote := "conducted in English and in other" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s195.440», "h", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "complete written programs", cond := ["in existence on June 20, 2005"], when := "no later than June 20, 2006", quote := "must have completed their written programs" },
         { kind := .duty, who := "operator", what := "submit completed programs upon request to PHMSA or State agency", quote := "submit their completed programs to PHMSA" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s195.440», "h/i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "make program documentation and evaluation results available for periodic review", quote := "program documentation and evaluation results must" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s195.440», "i", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "make program documentation and evaluation results available for periodic review", quote := "program documentation and evaluation results must" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s195_442 : Coverage :=

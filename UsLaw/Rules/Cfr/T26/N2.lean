@@ -1959,7 +1959,7 @@ noncomputable def c_s1_1291_10 : Coverage :=
         { kind := .effect, who := "adjusted basis of stock deemed sold", what := "includes section 1293(a) inclusion through day before qualification date", when := "election made after March 31, 1995 and before January 27, 1997", refs := [⟨UsLaw.Usc.T26.«s1293», "a", some 0⟩], quote := "adjusted basis of the stock deemed sold includes" },
         { kind := .effect, who := "shareholder", what := "holding period of PFIC stock begins on qualification date", scope := "for sections 1291 through 1297", refs := [⟨UsLaw.Usc.T26.«s1291», "", none⟩, ⟨UsLaw.Usc.T26.«s1297», "", none⟩], quote := "holding period of the stock of the PFIC" },
         { kind := .prohibition, who := "shareholder", what := "make section 1295 and deemed sale elections", cond := ["foreign corporation is former PFIC"], refs := [⟨UsLaw.Usc.T26.«s1295», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.1291-9», "j/2/iv", some 33⟩], quote := "may not make the section 1295 and" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.1291-10», "h/i", some 14⟩, rules := [{ kind := .effect, who := "rules of this section", what := "applicable as of April 1, 1995", quote := "applicable as of April 1, 1995" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.1291-10», "i", some 14⟩, rules := [{ kind := .effect, who := "rules of this section", what := "applicable as of April 1, 1995", quote := "applicable as of April 1, 1995" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 14] }
 
 noncomputable def c_s1_1291_9 : Coverage :=

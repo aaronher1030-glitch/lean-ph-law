@@ -513,7 +513,7 @@ noncomputable def c_s1206_1_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1206.1-3», "f", some 5⟩, rules := [{ kind := .definition, who := "agency", what := "entity contracted with recipient to assist carrying project", quote := "agency means a public or private" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1206.1-3», "g", some 6⟩, rules := [{ kind := .definition, who := "party", what := "Corporation recipient and participating permitted agency", refs := [⟨UsLaw.Cfr.T45.«s1206.1-5», "e", some 4⟩], quote := "party in the case of a" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1206.1-3», "h", some 7⟩, rules := [{ kind := .definition, who := "termination", what := "action permanently ending assistance prior to grant conclusion", exc := ["refusal to provide new or additional assistance"], quote := "termination means any action permanently terminating" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1206.1-3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "suspension", what := "action temporarily suspending assistance prior to grant conclusion", exc := ["refusal to provide new or additional assistance"], quote := "suspension means any action temporarily suspending" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1206.1-3», "i", some 8⟩, rules := [{ kind := .definition, who := "suspension", what := "action temporarily suspending assistance prior to grant conclusion", exc := ["refusal to provide new or additional assistance"], quote := "suspension means any action temporarily suspending" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1206_1_4 : Coverage :=

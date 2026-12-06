@@ -1626,7 +1626,7 @@ noncomputable def c_s17_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s17.33», "h", some 47⟩, rules := [{ kind := .duty, who := "Department of Veterans Affairs medical care system", what := "inform patient of rights give statement post notice", when := "upon admission of patient", quote := "patient or his/her representative shall be" },
         { kind := .duty, who := "Department of Veterans Affairs medical care system", what := "give statement of rights to staff", quote := "All staff members assigned to work with" },
         { kind := .duty, who := "immediate supervisor", what := "discuss statement of rights with assigned staff", quote := "these rights will be discussed with them" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s17.33», "h/i", some 48⟩, rules := [{ kind := .effect, who := "patients' rights under section", what := "supplemental to statutory constitutional and legal rights", quote := "rights described in this section are in" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s17.33», "i", some 48⟩, rules := [{ kind := .effect, who := "patients' rights under section", what := "supplemental to statutory constitutional and legal rights", quote := "rights described in this section are in" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
 
 noncomputable def c_s17_34 : Coverage :=

@@ -20,6 +20,12 @@ import UsLaw.Usc.T5.S2
 namespace UsLaw.Rules.Cfr.T22.N21
 open UsLaw
 
+noncomputable def c_s3_1 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s3.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s3.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of State", what := "provide basic standards for accepting gifts and decorations", quote := "provide basic standards for employees of" }] }],
+    worded := [none] }
+
 noncomputable def c_s3_10 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s3.10»,
     items := [
@@ -987,7 +993,7 @@ noncomputable def c_s306_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s306.8», "g", some 6⟩, rules := [{ kind := .procedure, who := "OCRD", what := "complete pre-complaint process within 30 days", quote := "" },
         { kind := .power, who := "OCRD Director", what := "extend pre-complaint period for good cause shown", cond := ["requested by aggrieved party or agency"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s306.8», "h", some 7⟩, rules := [{ kind := .duty, who := "Counselor", what := "notify aggrieved party in writing of right to file complaint", cond := ["informal resolution is not reached"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s306.8», "h/i", some 8⟩, rules := [{ kind := .permission, who := "aggrieved party", what := "ask for Alternative Dispute Resolution under Peace Corps policy", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T22.«s306.8», "i", some 8⟩, rules := [{ kind := .permission, who := "aggrieved party", what := "ask for Alternative Dispute Resolution under Peace Corps policy", quote := "" },
         { kind := .procedure, who := "parties", what := "attempt in good faith to reach informal resolution within 90 days", when := "ADR requested", quote := "" },
         { kind := .permission, who := "aggrieved party or Responsible Management Official", what := "terminate Alternative Dispute Resolution proceedings", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -1171,8 +1177,8 @@ noncomputable def c_s308_16 : Coverage :=
         { kind := .power, who := "the agency", what := "limit length of statement to be filed", refs := [⟨UsLaw.Cfr.T22.«s308.16», "g", some 15⟩], quote := "authority to limit the length" },
         { kind := .duty, who := "the agency", what := "inform individual regarding prior recipients and judicial review", refs := [⟨UsLaw.Cfr.T22.«s308.16», "g", some 15⟩], quote := "The agency shall also inform such" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s308.16», "h", some 16⟩, rules := [{ kind := .duty, who := "the agency", what := "proceed as provided for granted initial request", cond := ["official determines record should be amended"], refs := [⟨UsLaw.Cfr.T22.«s308.16», "d", some 6⟩], quote := "agency shall proceed as provided above" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s308.16», "h/i", some 17⟩, rules := [{ kind := .duty, who := "the agency", what := "conclude final determination within 30 working days", exc := ["fair review cannot be made in time"], when := "within 30 working days from receipt", refs := [⟨UsLaw.Cfr.T22.«s308.16», "h/i", some 17⟩], quote := "shall be concluded with 30 working" },
-        { kind := .duty, who := "the agency", what := "notify individual of additional time and expected completion date", cond := ["fair review cannot be made in time"], refs := [⟨UsLaw.Cfr.T22.«s308.16», "h/i", some 17⟩], quote := "individual shall be notified in writing" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s308.16», "i", some 17⟩, rules := [{ kind := .duty, who := "the agency", what := "conclude final determination within 30 working days", exc := ["fair review cannot be made in time"], when := "within 30 working days from receipt", refs := [⟨UsLaw.Cfr.T22.«s308.16», "i", some 17⟩], quote := "shall be concluded with 30 working" },
+        { kind := .duty, who := "the agency", what := "notify individual of additional time and expected completion date", cond := ["fair review cannot be made in time"], refs := [⟨UsLaw.Cfr.T22.«s308.16», "i", some 17⟩], quote := "individual shall be notified in writing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s308_17 : Coverage :=
@@ -1725,16 +1731,10 @@ noncomputable def c_s312_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s312.110», "", none⟩, rules := [{ kind := .exemption, who := "award inconsistent with international obligations or foreign law", what := "exempt from part 312", quote := "This part does not apply to any award" }] }],
     worded := [none] }
 
-noncomputable def c_s312_115 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s312.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s312.115», "", none⟩, rules := [{ kind := .effect, who := "procurement contract", what := "not directly covered by part 312", refs := [⟨UsLaw.Cfr.T22.«s312.510», "c", some 2⟩], quote := "does not apply directly to procurement contracts" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s3_10, c_s3_11, c_s3_12, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s301_1, c_s301_2, c_s301_3, c_s303_1, c_s303_10, c_s303_11, c_s303_12, c_s303_13, c_s303_14, c_s303_15, c_s303_16, c_s303_17, c_s303_18, c_s303_2, c_s303_3, c_s303_4, c_s303_5, c_s303_6, c_s303_7, c_s303_8, c_s303_9, c_s304_1, c_s304_10, c_s304_11, c_s304_12, c_s304_2, c_s304_3, c_s304_4, c_s304_5, c_s304_6, c_s304_7, c_s304_8, c_s304_9, c_s305_1, c_s305_2, c_s305_3, c_s305_4, c_s305_5, c_s305_6, c_s305_7, c_s305_8, c_s306_1, c_s306_10, c_s306_2, c_s306_3, c_s306_4, c_s306_5, c_s306_6, c_s306_7, c_s306_8, c_s306_9, c_s308_1, c_s308_10, c_s308_11, c_s308_12, c_s308_13, c_s308_14, c_s308_15, c_s308_16, c_s308_17, c_s308_18, c_s308_2, c_s308_3, c_s308_4, c_s308_5, c_s308_6, c_s308_8, c_s308_9, c_s309_1, c_s309_10, c_s309_11, c_s309_12, c_s309_13, c_s309_14, c_s309_15, c_s309_16, c_s309_17, c_s309_18, c_s309_19, c_s309_2, c_s309_20, c_s309_21, c_s309_22, c_s309_23, c_s309_24, c_s309_3, c_s309_4, c_s309_5, c_s309_6, c_s309_7, c_s309_8, c_s309_9, c_s311_100, c_s311_105, c_s311_110, c_s311_200, c_s311_205, c_s311_210, c_s311_300, c_s311_400, c_s311_405, c_s311_410, c_s311_500, c_s311_600, c_s311_605, c_s312_100, c_s312_105, c_s312_110, c_s312_115]
+noncomputable def all : List Coverage := [c_s3_1, c_s3_10, c_s3_11, c_s3_12, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s301_1, c_s301_2, c_s301_3, c_s303_1, c_s303_10, c_s303_11, c_s303_12, c_s303_13, c_s303_14, c_s303_15, c_s303_16, c_s303_17, c_s303_18, c_s303_2, c_s303_3, c_s303_4, c_s303_5, c_s303_6, c_s303_7, c_s303_8, c_s303_9, c_s304_1, c_s304_10, c_s304_11, c_s304_12, c_s304_2, c_s304_3, c_s304_4, c_s304_5, c_s304_6, c_s304_7, c_s304_8, c_s304_9, c_s305_1, c_s305_2, c_s305_3, c_s305_4, c_s305_5, c_s305_6, c_s305_7, c_s305_8, c_s306_1, c_s306_10, c_s306_2, c_s306_3, c_s306_4, c_s306_5, c_s306_6, c_s306_7, c_s306_8, c_s306_9, c_s308_1, c_s308_10, c_s308_11, c_s308_12, c_s308_13, c_s308_14, c_s308_15, c_s308_16, c_s308_17, c_s308_18, c_s308_2, c_s308_3, c_s308_4, c_s308_5, c_s308_6, c_s308_8, c_s308_9, c_s309_1, c_s309_10, c_s309_11, c_s309_12, c_s309_13, c_s309_14, c_s309_15, c_s309_16, c_s309_17, c_s309_18, c_s309_19, c_s309_2, c_s309_20, c_s309_21, c_s309_22, c_s309_23, c_s309_24, c_s309_3, c_s309_4, c_s309_5, c_s309_6, c_s309_7, c_s309_8, c_s309_9, c_s311_100, c_s311_105, c_s311_110, c_s311_200, c_s311_205, c_s311_210, c_s311_300, c_s311_400, c_s311_405, c_s311_410, c_s311_500, c_s311_600, c_s311_605, c_s312_100, c_s312_105, c_s312_110]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s3_10, c_s3_11, c_s3_12, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s301_1, c_s301_2, c_s301_3, c_s303_1, c_s303_10, c_s303_11, c_s303_12, c_s303_13, c_s303_14, c_s303_15, c_s303_16, c_s303_17, c_s303_18, c_s303_2, c_s303_3, c_s303_4, c_s303_5, c_s303_6, c_s303_7, c_s303_8, c_s303_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3_1, c_s3_10, c_s3_11, c_s3_12, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s301_1, c_s301_2, c_s301_3, c_s303_1, c_s303_10, c_s303_11, c_s303_12, c_s303_13, c_s303_14, c_s303_15, c_s303_16, c_s303_17, c_s303_18, c_s303_2, c_s303_3, c_s303_4, c_s303_5, c_s303_6, c_s303_7, c_s303_8, c_s303_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s304_1, c_s304_10, c_s304_11, c_s304_12, c_s304_2, c_s304_3, c_s304_4, c_s304_5, c_s304_6, c_s304_7, c_s304_8, c_s304_9, c_s305_1, c_s305_2, c_s305_3, c_s305_4, c_s305_5, c_s305_6, c_s305_7, c_s305_8, c_s306_1, c_s306_10, c_s306_2, c_s306_3, c_s306_4, c_s306_5, c_s306_6, c_s306_7, c_s306_8, c_s306_9, c_s308_1, c_s308_10, c_s308_11, c_s308_12, c_s308_13, c_s308_14, c_s308_15, c_s308_16, c_s308_17, c_s308_18, c_s308_2, c_s308_3, c_s308_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s308_5, c_s308_6, c_s308_8, c_s308_9, c_s309_1, c_s309_10, c_s309_11, c_s309_12, c_s309_13, c_s309_14, c_s309_15, c_s309_16, c_s309_17, c_s309_18, c_s309_19, c_s309_2, c_s309_20, c_s309_21, c_s309_22, c_s309_23, c_s309_24, c_s309_3, c_s309_4, c_s309_5, c_s309_6, c_s309_7, c_s309_8, c_s309_9, c_s311_100, c_s311_105, c_s311_110, c_s311_200, c_s311_205, c_s311_210, c_s311_300, c_s311_400, c_s311_405, c_s311_410, c_s311_500, c_s311_600, c_s311_605, c_s312_100, c_s312_105, c_s312_110, c_s312_115].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s308_5, c_s308_6, c_s308_8, c_s308_9, c_s309_1, c_s309_10, c_s309_11, c_s309_12, c_s309_13, c_s309_14, c_s309_15, c_s309_16, c_s309_17, c_s309_18, c_s309_19, c_s309_2, c_s309_20, c_s309_21, c_s309_22, c_s309_23, c_s309_24, c_s309_3, c_s309_4, c_s309_5, c_s309_6, c_s309_7, c_s309_8, c_s309_9, c_s311_100, c_s311_105, c_s311_110, c_s311_200, c_s311_205, c_s311_210, c_s311_300, c_s311_400, c_s311_405, c_s311_410, c_s311_500, c_s311_600, c_s311_605, c_s312_100, c_s312_105, c_s312_110].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N21

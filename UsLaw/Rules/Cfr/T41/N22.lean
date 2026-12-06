@@ -813,7 +813,7 @@ noncomputable def c_s51_2_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s51-2.2», "g/1", some 7⟩, rules := [{ kind := .duty, who := "Committee", what := "study problems relating to employment of individuals", refs := [⟨UsLaw.Cfr.T41.«s51-2.2», "g", some 6⟩], quote := "The employment of the blind or" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s51-2.2», "g/2", some 8⟩, rules := [{ kind := .duty, who := "Committee", what := "study production methods enabling greater utilization", refs := [⟨UsLaw.Cfr.T41.«s51-2.2», "g", some 6⟩], quote := "The development and adaptation of production" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s51-2.2», "h", some 9⟩, rules := [{ kind := .duty, who := "Committee", what := "provide technical assistance to central and nonprofit agencies", refs := [⟨UsLaw.Cfr.T41.«s51-2.2», "", none⟩], quote := "Provide technical assistance to the central" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s51-2.2», "h/i", some 10⟩, rules := [{ kind := .duty, who := "Committee", what := "assure blind nonprofit agencies have priority for commodities", refs := [⟨UsLaw.Cfr.T41.«s51-2.2», "", none⟩], quote := "Assure that nonprofit agencies employing persons" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s51-2.2», "i", some 10⟩, rules := [{ kind := .duty, who := "Committee", what := "assure blind nonprofit agencies have priority for commodities", refs := [⟨UsLaw.Cfr.T41.«s51-2.2», "", none⟩], quote := "Assure that nonprofit agencies employing persons" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s51_2_3 : Coverage :=

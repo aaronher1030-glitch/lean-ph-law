@@ -293,7 +293,7 @@ noncomputable def c_s38_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s38.5», "g/3", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide certified certificate of incorporation establishing nonprofit status", quote := "certified copy of the applicant's certificate of" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s38.5», "g/4", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide parent organization proof and affiliate statement", refs := [⟨UsLaw.Cfr.T28.«s38.5», "g/1", some 7⟩, ⟨UsLaw.Cfr.T28.«s38.5», "g/2", some 8⟩, ⟨UsLaw.Cfr.T28.«s38.5», "g/3", some 11⟩], quote := "Any item described in paragraphs (g)(1)" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s38.5», "h", some 13⟩, rules := [{ kind := .other, who := "grantees", what := "consult Department program office on foreign or sovereign applicability", quote := "Grantees should consult with the appropriate Department" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s38.5», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "Department, State or local government, pass-through entity", what := "advantage or disadvantage organizations affiliated with historic religions", quote := "Neither the Department nor any State or" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s38.5», "i", some 14⟩, rules := [{ kind := .prohibition, who := "Department, State or local government, pass-through entity", what := "advantage or disadvantage organizations affiliated with historic religions", quote := "Neither the Department nor any State or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s38_6 : Coverage :=

@@ -13,6 +13,14 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T10.N25
 open UsLaw
 
+noncomputable def c_s110_3 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s110.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s110.3», "", none⟩, rules := [{ kind := .effect, who := "interpretation", what := "is not binding upon the Commission", exc := ["authorized by the Commission in writing", "written interpretation by General Counsel"], quote := "no interpretation of the meaning of" },
+        { kind := .effect, who := "§", what := "shall cease to have effect", exc := ["cessation deadline extended by NRC"], when := "on January 8, 2027", quote := "cease to have effect on January" },
+        { kind := .duty, who := "NRC", what := "will publish document announcing determination and revising section", quote := "The NRC will publish a document" }] }],
+    worded := [none] }
+
 noncomputable def c_s110_30 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s110.30»,
     items := [
@@ -473,7 +481,7 @@ noncomputable def c_s110_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s110.8», "f", some 5⟩, rules := [{ kind := .other, who := "uranium and plutonium conversion plants and components", what := "are under NRC export licensing authority", quote := "Plants for the conversion of uranium" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s110.8», "g", some 6⟩, rules := [{ kind := .other, who := "heavy water production and purification plants", what := "are under NRC export licensing authority", quote := "Plants for the production, separation, or" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s110.8», "h", some 7⟩, rules := [{ kind := .other, who := "accelerator-driven subcritical assembly special nuclear material plants", what := "are under NRC export licensing authority", quote := "Plants for the production of special" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s110.8», "h/i", some 8⟩, rules := [{ kind := .other, who := "other nuclear-related commodities", what := "are under export licensing authority of Department of Commerce", quote := "Other nuclear-related commodities are under" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s110.8», "i", some 8⟩, rules := [{ kind := .other, who := "other nuclear-related commodities", what := "are under export licensing authority of Department of Commerce", quote := "Other nuclear-related commodities are under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s110_80 : Coverage :=
@@ -1518,29 +1526,10 @@ noncomputable def c_s1303_101 : Coverage :=
         { kind := .effect, who := "FOIA", what := "FOIA takes precedence over Board regulations in conflict", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Act shall take precedence over any" }] }],
     worded := [none] }
 
-noncomputable def c_s1303_102 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s1303.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "", none⟩, rules := [{ kind := .effect, who := "word", what := "singular includes plural, present includes future, gender includes others", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "", none⟩], quote := "singular includes the plural, plural includes" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Agency records", what := "board-controlled materials associated with business", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s1303.102», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s1303.102», "a/1/iii", some 4⟩], quote := "Agency records—include materials that are" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "a/2", some 5⟩, rules := [{ kind := .effect, who := "records", what := "all references to records include entire or partial record", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "a/2", some 5⟩], quote := "records, include both the entire record" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "b", some 6⟩, rules := [{ kind := .definition, who := "Board", what := "U.S. Nuclear Waste Technical Review Board", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "b", some 6⟩], quote := "Board—The U.S. Nuclear Waste Technical" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "c", some 7⟩, rules := [{ kind := .definition, who := "Chairman", what := "Chairman of Board designated by President", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "c", some 7⟩], quote := "Chairman—The Chairman of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "d", some 8⟩, rules := [{ kind := .definition, who := "Designated FOIA Officer", what := "person named by Board to administer part activities", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "d/1", some 9⟩, ⟨UsLaw.Cfr.T10.«s1303.102», "d/2", some 10⟩], quote := "Designated FOIA Officer—The person named" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "e", some 11⟩, rules := [{ kind := .definition, who := "Executive Director", what := "chief operating officer of the Board", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "e", some 11⟩], quote := "Executive Director—The chief operating officer" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "f", some 12⟩, rules := [{ kind := .definition, who := "Member", what := "individual appointed to Board by President", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "f", some 12⟩], quote := "Member—An individual appointed to serve" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s1303.102», "g", some 13⟩, rules := [{ kind := .definition, who := "Days", what := "standard working days excluding weekends and federal holidays", refs := [⟨UsLaw.Cfr.T10.«s1303.102», "g", some 13⟩], quote := "Days—Standard working days, excluding weekends" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def all : List Coverage := [c_s110_30, c_s110_31, c_s110_32, c_s110_4, c_s110_40, c_s110_41, c_s110_42, c_s110_43, c_s110_44, c_s110_45, c_s110_46, c_s110_5, c_s110_50, c_s110_51, c_s110_52, c_s110_53, c_s110_54, c_s110_6, c_s110_60, c_s110_61, c_s110_62, c_s110_63, c_s110_64, c_s110_65, c_s110_66, c_s110_67, c_s110_7, c_s110_70, c_s110_71, c_s110_72, c_s110_73, c_s110_7a, c_s110_7b, c_s110_8, c_s110_80, c_s110_81, c_s110_82, c_s110_83, c_s110_84, c_s110_85, c_s110_86, c_s110_87, c_s110_88, c_s110_89, c_s110_9, c_s110_90, c_s110_91, c_s110_9a, c_s12_101, c_s12_102, c_s12_103, c_s12_104, c_s12_105, c_s12_106, c_s12_107, c_s12_108, c_s12_109, c_s12_201, c_s12_202, c_s12_203, c_s12_204, c_s12_301, c_s12_302, c_s12_303, c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_310, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27, c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_41, c_s13_42, c_s13_43, c_s13_44, c_s13_45, c_s13_46, c_s13_47, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s1303_101, c_s1303_102]
+noncomputable def all : List Coverage := [c_s110_3, c_s110_30, c_s110_31, c_s110_32, c_s110_4, c_s110_40, c_s110_41, c_s110_42, c_s110_43, c_s110_44, c_s110_45, c_s110_46, c_s110_5, c_s110_50, c_s110_51, c_s110_52, c_s110_53, c_s110_54, c_s110_6, c_s110_60, c_s110_61, c_s110_62, c_s110_63, c_s110_64, c_s110_65, c_s110_66, c_s110_67, c_s110_7, c_s110_70, c_s110_71, c_s110_72, c_s110_73, c_s110_7a, c_s110_7b, c_s110_8, c_s110_80, c_s110_81, c_s110_82, c_s110_83, c_s110_84, c_s110_85, c_s110_86, c_s110_87, c_s110_88, c_s110_89, c_s110_9, c_s110_90, c_s110_91, c_s110_9a, c_s12_101, c_s12_102, c_s12_103, c_s12_104, c_s12_105, c_s12_106, c_s12_107, c_s12_108, c_s12_109, c_s12_201, c_s12_202, c_s12_203, c_s12_204, c_s12_301, c_s12_302, c_s12_303, c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_310, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27, c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_41, c_s13_42, c_s13_43, c_s13_44, c_s13_45, c_s13_46, c_s13_47, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s1303_101]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s110_30, c_s110_31, c_s110_32, c_s110_4, c_s110_40, c_s110_41, c_s110_42, c_s110_43, c_s110_44, c_s110_45, c_s110_46, c_s110_5, c_s110_50, c_s110_51, c_s110_52, c_s110_53, c_s110_54, c_s110_6, c_s110_60, c_s110_61, c_s110_62, c_s110_63, c_s110_64, c_s110_65, c_s110_66, c_s110_67, c_s110_7, c_s110_70, c_s110_71, c_s110_72, c_s110_73, c_s110_7a, c_s110_7b, c_s110_8, c_s110_80, c_s110_81, c_s110_82].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s110_3, c_s110_30, c_s110_31, c_s110_32, c_s110_4, c_s110_40, c_s110_41, c_s110_42, c_s110_43, c_s110_44, c_s110_45, c_s110_46, c_s110_5, c_s110_50, c_s110_51, c_s110_52, c_s110_53, c_s110_54, c_s110_6, c_s110_60, c_s110_61, c_s110_62, c_s110_63, c_s110_64, c_s110_65, c_s110_66, c_s110_67, c_s110_7, c_s110_70, c_s110_71, c_s110_72, c_s110_73, c_s110_7a, c_s110_7b, c_s110_8, c_s110_80, c_s110_81, c_s110_82].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s110_83, c_s110_84, c_s110_85, c_s110_86, c_s110_87, c_s110_88, c_s110_89, c_s110_9, c_s110_90, c_s110_91, c_s110_9a, c_s12_101, c_s12_102, c_s12_103, c_s12_104, c_s12_105, c_s12_106, c_s12_107, c_s12_108, c_s12_109, c_s12_201, c_s12_202, c_s12_203, c_s12_204, c_s12_301, c_s12_302, c_s12_303, c_s12_304, c_s12_305, c_s12_306, c_s12_307, c_s12_308, c_s12_309, c_s12_310, c_s13_1, c_s13_10, c_s13_11, c_s13_12, c_s13_13, c_s13_14, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_21, c_s13_22, c_s13_23, c_s13_24, c_s13_25, c_s13_26, c_s13_27].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_41, c_s13_42, c_s13_43, c_s13_44, c_s13_45, c_s13_46, c_s13_47, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s1303_101, c_s1303_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s13_28, c_s13_29, c_s13_3, c_s13_30, c_s13_31, c_s13_32, c_s13_33, c_s13_34, c_s13_35, c_s13_36, c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_41, c_s13_42, c_s13_43, c_s13_44, c_s13_45, c_s13_46, c_s13_47, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s1303_101].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N25

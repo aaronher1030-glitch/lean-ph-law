@@ -593,7 +593,7 @@ noncomputable def c_s136_130 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s136.130», "g", some 16⟩, rules := [{ kind := .prohibition, who := "Agency", what := "administer licensing or certification in discriminatory manner", quote := "may not administer a licensing" },
         { kind := .exemption, who := "licensee programs", what := "part does not cover licensed entities' programs", quote := "are not, themselves, covered by" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s136.130», "h", some 17⟩, rules := [{ kind := .exemption, who := "program limitation", what := "federal law limiting program to handicaps permitted", quote := "is not prohibited by this" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s136.130», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Agency", what := "administer programs in most integrated setting appropriate", quote := "administer programs and activities in" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s136.130», "i", some 18⟩, rules := [{ kind := .duty, who := "Agency", what := "administer programs in most integrated setting appropriate", quote := "administer programs and activities in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s136_140 : Coverage :=

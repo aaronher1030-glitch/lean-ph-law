@@ -16,6 +16,14 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N92
 open UsLaw
 
+noncomputable def c_s52_2322 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s52.2322»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s52.2322», "a", some 0⟩, rules := [{ kind := .effect, who := "Administrator", what := "extends Salt Lake County PM10 attainment date to December 31, 1995", amt := "1 year", scope := "Salt Lake County PM10 area", quote := "extends for one year (until December" },
+        { kind := .effect, who := "Administrator", what := "extends Utah County PM10 attainment date to December 31, 1996", amt := "2 years", scope := "Utah County PM10 area", quote := "extends for two years (until December" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.2322», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s52_2323 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s52.2323»,
     items := [
@@ -1046,9 +1054,9 @@ noncomputable def c_s52_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s52.24», "g/1", some 9⟩, rules := [{ kind := .prohibition, who := "permitting authority", what := "must not revise permit to relax limitation", cond := ["relaxation makes source major solely by relaxation", "construction moratorium still in effect"], refs := [⟨UsLaw.Cfr.T40.«s52.24», "g", some 8⟩], quote := "permit may not be so revised" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.24», "g/2", some 10⟩, rules := [{ kind := .effect, who := "requirements of § 51.165 of this chapter", what := "apply to source or modification as if construction not yet commenced", cond := ["relaxation makes source major solely by relaxation", "construction moratorium no longer in effect"], refs := [⟨UsLaw.Cfr.T40.«s51.165», "", none⟩, ⟨UsLaw.Cfr.T40.«s52.24», "g", some 8⟩], quote := "requirements of § 51.165 of this chapter shall apply" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.24», "h", some 11⟩, rules := [{ kind := .exemption, who := "major stationary source or major modification", what := "section does not apply", cond := ["located in defined part of area where compliant plan is implemented"], refs := [⟨UsLaw.Usc.T42.«s7501», "", none⟩], quote := "This section does not apply to major stationary sources" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.24», "h/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.24», "k", some 13⟩, rules := [{ kind := .effect, who := "Emission Offset Interpretative Ruling", what := "governs construction and operating permits applied for before NSR approval", quote := "Emission Offset Interpretative Ruling, 40 CFR part 51" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T40.«s52.24», "i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.24», "k", some 14⟩, rules := [{ kind := .effect, who := "Emission Offset Interpretative Ruling", what := "governs construction and operating permits applied for before NSR approval", quote := "Emission Offset Interpretative Ruling, 40 CFR part 51" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14] }
 
 noncomputable def c_s52_240 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s52.240»,
@@ -1536,12 +1544,12 @@ noncomputable def c_s52_248 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s52.248», "d/2", some 15⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["State fails to meet commitment by January 31, 2019"], quote := "conditional approval is treated as a disapproval" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.248», "e", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.248», "h", some 19⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "South Coast", quote := "conditional approval is treated as a disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "h/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "h/l", some 21⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Nevada County (Western part)", quote := "conditional approval is treated as a disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "h/m", some 22⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Eastern Kern", quote := "conditional approval is treated as a disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "n", some 23⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Mojave Desert", quote := "conditional approval is treated as a disapproval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "o", some 24⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "San Joaquin Valley", quote := "conditional approval is treated as a disapproval" }] }],
-    worded := [none, some 0, some 1, some 4, some 5, some 12, some 13, some 15, some 16, some 19, some 20, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "l", some 23⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Nevada County (Western part)", quote := "conditional approval is treated as a disapproval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "m", some 24⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Eastern Kern", quote := "conditional approval is treated as a disapproval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "n", some 25⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "Mojave Desert", quote := "conditional approval is treated as a disapproval" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s52.248», "o", some 26⟩, rules := [{ kind := .effect, who := "conditional approval", what := "conditional approval is treated as disapproval", cond := ["District or CARB fail to meet commitments within one year"], scope := "San Joaquin Valley", quote := "conditional approval is treated as a disapproval" }] }],
+    worded := [none, some 0, some 1, some 4, some 5, some 12, some 13, some 15, some 16, some 19, some 20, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s52_249 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s52.249»,
@@ -8436,7 +8444,7 @@ noncomputable def c_s52_2531 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s52.2531», "f", some 5⟩, rules := [{ kind := .effect, who := "EPA", what := "Wheeling PM2.5 emissions inventory approved", scope := "Wheeling, WV-OH", quote := "EPA approves as a revision to the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.2531», "g", some 6⟩, rules := [{ kind := .effect, who := "EPA", what := "Charleston PM2.5 emissions inventory approved", scope := "Charleston area", quote := "EPA approves as a revision to the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.2531», "h", some 7⟩, rules := [{ kind := .effect, who := "EPA", what := "Martinsburg-Hagerstown PM2.5 emissions inventory approved", scope := "Martinsburg WV-Hagerstown, MD", quote := "EPA approves as a revision to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.2531», "h/i", some 8⟩, rules := [{ kind := .effect, who := "EPA", what := "2011 Marshall SO2 base year emissions inventory approved", scope := "Marshall, West Virginia", quote := "EPA approves as a revision to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s52.2531», "i", some 8⟩, rules := [{ kind := .effect, who := "EPA", what := "2011 Marshall SO2 base year emissions inventory approved", scope := "Marshall, West Virginia", quote := "EPA approves as a revision to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s52_2532 : Coverage :=
@@ -9250,15 +9258,9 @@ noncomputable def c_s52_2623 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s52.2623», "b", some 1⟩, rules := [] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s52_2624 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s52.2624»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s52.2624», "", none⟩, rules := [{ kind := .effect, who := "EPA", what := "accept Wyoming PM10 redesignation request and maintenance plan", refs := [⟨UsLaw.Cfr.T40.«s52.2624», "", none⟩], quote := "redesignation request and maintenance plan satisfy" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s52_2323, c_s52_2324, c_s52_233, c_s52_2331, c_s52_2332, c_s52_2333, c_s52_234, c_s52_2346, c_s52_2347, c_s52_2348, c_s52_235, c_s52_2350, c_s52_2351, c_s52_2352, c_s52_2353, c_s52_2354, c_s52_2355, c_s52_2356, c_s52_236, c_s52_237, c_s52_2370, c_s52_2371, c_s52_2372, c_s52_2374, c_s52_2375, c_s52_2376, c_s52_2377, c_s52_2378, c_s52_238, c_s52_2380, c_s52_2381, c_s52_2382, c_s52_2383, c_s52_2384, c_s52_2385, c_s52_2386, c_s52_239, c_s52_24, c_s52_240, c_s52_241, c_s52_242, c_s52_2420, c_s52_2421, c_s52_2423, c_s52_2424, c_s52_2425, c_s52_2426, c_s52_2428, c_s52_2429, c_s52_243, c_s52_2430, c_s52_244, c_s52_2440, c_s52_2441, c_s52_245, c_s52_2451, c_s52_2452, c_s52_2454, c_s52_246, c_s52_2460, c_s52_2465, c_s52_247, c_s52_2470, c_s52_2471, c_s52_2473, c_s52_2476, c_s52_2477, c_s52_248, c_s52_249, c_s52_2495, c_s52_2497, c_s52_2498, c_s52_250__part1, c_s52_250__part2, c_s52_250__part3, c_s52_250__part4, c_s52_250__part5, c_s52_250__part6, c_s52_250__part7, c_s52_250__part8, c_s52_250__part9, c_s52_250__part10, c_s52_250__part11, c_s52_250__part12, c_s52_250__part13, c_s52_250__part14, c_s52_250__part15, c_s52_250__part16, c_s52_250__part17, c_s52_2501, c_s52_252, c_s52_2520, c_s52_2521, c_s52_2522, c_s52_2525, c_s52_2526, c_s52_2527, c_s52_2528, c_s52_253, c_s52_2531, c_s52_2532, c_s52_2533, c_s52_2534, c_s52_254, c_s52_2540, c_s52_2541, c_s52_255, c_s52_256, c_s52_2560, c_s52_2565, c_s52_2569, c_s52_2570, c_s52_2571, c_s52_2572, c_s52_2573, c_s52_2574, c_s52_2575, c_s52_2577, c_s52_2578, c_s52_2581, c_s52_2584, c_s52_2585, c_s52_2586, c_s52_2587, c_s52_2588, c_s52_2589, c_s52_2590, c_s52_2591, c_s52_2592, c_s52_2593, c_s52_2594, c_s52_2620, c_s52_2621, c_s52_2622, c_s52_2623, c_s52_2624]
+noncomputable def all : List Coverage := [c_s52_2322, c_s52_2323, c_s52_2324, c_s52_233, c_s52_2331, c_s52_2332, c_s52_2333, c_s52_234, c_s52_2346, c_s52_2347, c_s52_2348, c_s52_235, c_s52_2350, c_s52_2351, c_s52_2352, c_s52_2353, c_s52_2354, c_s52_2355, c_s52_2356, c_s52_236, c_s52_237, c_s52_2370, c_s52_2371, c_s52_2372, c_s52_2374, c_s52_2375, c_s52_2376, c_s52_2377, c_s52_2378, c_s52_238, c_s52_2380, c_s52_2381, c_s52_2382, c_s52_2383, c_s52_2384, c_s52_2385, c_s52_2386, c_s52_239, c_s52_24, c_s52_240, c_s52_241, c_s52_242, c_s52_2420, c_s52_2421, c_s52_2423, c_s52_2424, c_s52_2425, c_s52_2426, c_s52_2428, c_s52_2429, c_s52_243, c_s52_2430, c_s52_244, c_s52_2440, c_s52_2441, c_s52_245, c_s52_2451, c_s52_2452, c_s52_2454, c_s52_246, c_s52_2460, c_s52_2465, c_s52_247, c_s52_2470, c_s52_2471, c_s52_2473, c_s52_2476, c_s52_2477, c_s52_248, c_s52_249, c_s52_2495, c_s52_2497, c_s52_2498, c_s52_250__part1, c_s52_250__part2, c_s52_250__part3, c_s52_250__part4, c_s52_250__part5, c_s52_250__part6, c_s52_250__part7, c_s52_250__part8, c_s52_250__part9, c_s52_250__part10, c_s52_250__part11, c_s52_250__part12, c_s52_250__part13, c_s52_250__part14, c_s52_250__part15, c_s52_250__part16, c_s52_250__part17, c_s52_2501, c_s52_252, c_s52_2520, c_s52_2521, c_s52_2522, c_s52_2525, c_s52_2526, c_s52_2527, c_s52_2528, c_s52_253, c_s52_2531, c_s52_2532, c_s52_2533, c_s52_2534, c_s52_254, c_s52_2540, c_s52_2541, c_s52_255, c_s52_256, c_s52_2560, c_s52_2565, c_s52_2569, c_s52_2570, c_s52_2571, c_s52_2572, c_s52_2573, c_s52_2574, c_s52_2575, c_s52_2577, c_s52_2578, c_s52_2581, c_s52_2584, c_s52_2585, c_s52_2586, c_s52_2587, c_s52_2588, c_s52_2589, c_s52_2590, c_s52_2591, c_s52_2592, c_s52_2593, c_s52_2594, c_s52_2620, c_s52_2621, c_s52_2622, c_s52_2623]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s52_2323, c_s52_2324].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s52_2322, c_s52_2323, c_s52_2324].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s52_233, c_s52_2331, c_s52_2332, c_s52_2333, c_s52_234, c_s52_2346, c_s52_2347, c_s52_2348, c_s52_235, c_s52_2350, c_s52_2351, c_s52_2352, c_s52_2353, c_s52_2354, c_s52_2355, c_s52_2356, c_s52_236, c_s52_237].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s52_2370, c_s52_2371, c_s52_2372, c_s52_2374, c_s52_2375, c_s52_2376, c_s52_2377, c_s52_2378, c_s52_238, c_s52_2380, c_s52_2381, c_s52_2382, c_s52_2383, c_s52_2384, c_s52_2385, c_s52_2386, c_s52_239, c_s52_24, c_s52_240, c_s52_241, c_s52_242, c_s52_2420, c_s52_2421, c_s52_2423, c_s52_2424, c_s52_2425, c_s52_2426, c_s52_2428, c_s52_2429, c_s52_243, c_s52_2430, c_s52_244, c_s52_2440, c_s52_2441, c_s52_245].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s52_2451, c_s52_2452, c_s52_2454, c_s52_246, c_s52_2460, c_s52_2465, c_s52_247, c_s52_2470, c_s52_2471, c_s52_2473, c_s52_2476, c_s52_2477, c_s52_248, c_s52_249, c_s52_2495, c_s52_2497, c_s52_2498, c_s52_250__part1].all (fun c => c.ok && c.complete) = true := by decide +kernel
@@ -9280,6 +9282,6 @@ theorem ok18 : [c_s52_250__part16].all (fun c => c.ok && c.complete) = true := b
 theorem ok19 : [c_s52_250__part17, c_s52_2501, c_s52_252, c_s52_2520, c_s52_2521, c_s52_2522, c_s52_2525, c_s52_2526, c_s52_2527, c_s52_2528, c_s52_253].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok20 : [c_s52_2531, c_s52_2532, c_s52_2533, c_s52_2534, c_s52_254, c_s52_2540, c_s52_2541, c_s52_255, c_s52_256, c_s52_2560, c_s52_2565, c_s52_2569, c_s52_2570, c_s52_2571, c_s52_2572, c_s52_2573, c_s52_2574, c_s52_2575, c_s52_2577, c_s52_2578, c_s52_2581, c_s52_2584, c_s52_2585].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok21 : [c_s52_2586, c_s52_2587, c_s52_2588, c_s52_2589, c_s52_2590, c_s52_2591, c_s52_2592, c_s52_2593, c_s52_2594, c_s52_2620].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok22 : [c_s52_2621, c_s52_2622, c_s52_2623, c_s52_2624].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok22 : [c_s52_2621, c_s52_2622, c_s52_2623].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N92

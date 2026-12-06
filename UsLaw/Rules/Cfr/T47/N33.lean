@@ -231,7 +231,7 @@ noncomputable def c_s5_205 : Coverage :=
 noncomputable def c_s5_207 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s5.207»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s5.207», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "file supplemental report with license renewal application covering listed items", refs := [⟨UsLaw.Cfr.T47.«s5.207», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s5.207», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s5.207», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s5.207», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s5.207», "e", some 4⟩, ⟨UsLaw.Cfr.T47.«s5.207», "f", some 5⟩, ⟨UsLaw.Cfr.T47.«s5.207», "g", some 6⟩, ⟨UsLaw.Cfr.T47.«s5.207», "h", some 7⟩, ⟨UsLaw.Cfr.T47.«s5.207», "h/i", some 8⟩], quote := "report shall be filed with each application" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s5.207», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "file supplemental report with license renewal application covering listed items", refs := [⟨UsLaw.Cfr.T47.«s5.207», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s5.207», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s5.207», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s5.207», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s5.207», "e", some 4⟩, ⟨UsLaw.Cfr.T47.«s5.207», "f", some 5⟩, ⟨UsLaw.Cfr.T47.«s5.207», "g", some 6⟩, ⟨UsLaw.Cfr.T47.«s5.207», "h", some 7⟩, ⟨UsLaw.Cfr.T47.«s5.207», "i", some 8⟩], quote := "report shall be filed with each application" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "c", some 2⟩, rules := [] },
@@ -240,7 +240,7 @@ noncomputable def c_s5_207 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s5.207», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s5.207», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s5.207», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s5_211 : Coverage :=
@@ -1301,7 +1301,7 @@ noncomputable def c_s51_321 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s51.321», "g", some 8⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide expanded interconnection service pursuant to interstate tariff", cond := ["Class A company", "not NECA tariff participant"], refs := [⟨UsLaw.Cfr.T47.«s32.11», "", none⟩, ⟨UsLaw.Cfr.T47.«s64.1401», "", none⟩, ⟨UsLaw.Cfr.T47.«s64.1402», "", none⟩, ⟨UsLaw.Cfr.T47.«s69.121», "", none⟩], quote := "shall continue to provide expanded interconnection service" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s51.321», "h", some 9⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "submit space availability report to requesting carrier", when := "within ten days of request", quote := "must submit to the requesting carrier within" },
         { kind := .duty, who := "incumbent LEC", what := "maintain and update public document of full premises on website", when := "update within ten days of running out", quote := "must maintain a publicly available document" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "h/i", some 10⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "remove obsolete unused equipment to increase space for collocation", cond := ["upon request"], quote := "remove obsolete unused equipment from their premises" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "i", some 10⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "remove obsolete unused equipment to increase space for collocation", cond := ["upon request"], quote := "remove obsolete unused equipment from their premises" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s51_323 : Coverage :=

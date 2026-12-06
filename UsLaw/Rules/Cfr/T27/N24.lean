@@ -586,7 +586,7 @@ noncomputable def c_s40_182 : Coverage :=
 noncomputable def c_s40_183 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s40.183»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "record date and quantities by kind of tobacco products", refs := [⟨UsLaw.Cfr.T27.«s40.183», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s40.183», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s40.183», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s40.183», "d", some 7⟩, ⟨UsLaw.Cfr.T27.«s40.183», "e", some 8⟩, ⟨UsLaw.Cfr.T27.«s40.183», "f", some 9⟩, ⟨UsLaw.Cfr.T27.«s40.183», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s40.183», "h", some 23⟩, ⟨UsLaw.Cfr.T27.«s40.183», "h/i", some 24⟩], quote := "record of a manufacturer of tobacco products" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "record date and quantities by kind of tobacco products", refs := [⟨UsLaw.Cfr.T27.«s40.183», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s40.183», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s40.183», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s40.183», "d", some 7⟩, ⟨UsLaw.Cfr.T27.«s40.183», "e", some 8⟩, ⟨UsLaw.Cfr.T27.«s40.183», "f", some 9⟩, ⟨UsLaw.Cfr.T27.«s40.183», "g", some 16⟩, ⟨UsLaw.Cfr.T27.«s40.183», "h", some 23⟩, ⟨UsLaw.Cfr.T27.«s40.183», "i", some 24⟩], quote := "record of a manufacturer of tobacco products" }] },
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "b/1", some 2⟩, rules := [] },
@@ -611,9 +611,9 @@ noncomputable def c_s40_183 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "g/5", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "g/6", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T27.«s40.183», "h", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "h/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "h/i/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "h/i/2", some 26⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "i/1", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s40.183», "i/2", some 26⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s40_184 : Coverage :=

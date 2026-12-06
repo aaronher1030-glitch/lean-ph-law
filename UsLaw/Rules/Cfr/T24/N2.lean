@@ -69,7 +69,7 @@ noncomputable def c_s1000_526 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s1000.526», "f", some 5⟩, rules := [{ kind := .permission, who := "HUD", what := "consider grant funds drawdown records", quote := "HUD may consider the following" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s1000.526», "g", some 6⟩, rules := [{ kind := .permission, who := "HUD", what := "consider records of comments and complaints within Indian area", quote := "HUD may consider the following" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s1000.526», "h", some 7⟩, rules := [{ kind := .permission, who := "HUD", what := "consider litigation", quote := "HUD may consider the following" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s1000.526», "h/i", some 8⟩, rules := [{ kind := .permission, who := "HUD", what := "consider other reliable relevant information relating to § 1000.524 performance measures", refs := [⟨UsLaw.Cfr.T24.«s1000.524», "", none⟩], quote := "HUD may consider the following" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s1000.526», "i", some 8⟩, rules := [{ kind := .permission, who := "HUD", what := "consider other reliable relevant information relating to § 1000.524 performance measures", refs := [⟨UsLaw.Cfr.T24.«s1000.524», "", none⟩], quote := "HUD may consider the following" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1000_528 : Coverage :=

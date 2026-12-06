@@ -534,7 +534,7 @@ noncomputable def c_s211_47 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s211.47», "f", some 5⟩, rules := [{ kind := .prohibition, who := "lessee", what := "construct well pad within 200 feet of structures", exc := ["Indian surface owner gives written consent"], quote := "Not construct any well pad location within" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s211.47», "g", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "carry out reasonable orders of authorized officer at lessee expense", quote := "Carry out, at the lessee's expense" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s211.47», "h", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "bury pipelines crossing tillable lands below plow depth", exc := ["other arrangements made with Indian surface owner"], quote := "Bury all pipelines crossing tillable lands below" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s211.47», "h/i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "pay Indian surface owner all damages determined by superintendent", quote := "Pay the Indian surface owner all damages" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s211.47», "i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "pay Indian surface owner all damages determined by superintendent", quote := "Pay the Indian surface owner all damages" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s211_48 : Coverage :=

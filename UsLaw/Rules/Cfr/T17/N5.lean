@@ -45,7 +45,7 @@ noncomputable def c_s200_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s200.1», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s200.1», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s200.1», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s200.1», "h/i", some 8⟩, rules := [{ kind := .right, who := "investors", what := "private rights of action for violations of Acts", quote := "private rights of action for investors" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s200.1», "i", some 8⟩, rules := [{ kind := .right, who := "investors", what := "private rights of action for violations of Acts", quote := "private rights of action for investors" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s200_10 : Coverage :=

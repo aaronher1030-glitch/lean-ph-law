@@ -113,7 +113,7 @@ noncomputable def c_s275_0_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s275.0-4», "f", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "state name and address of applicants and contact person", quote := "Every application shall contain the name" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s275.0-4», "g", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s275.0-4», "h", some 13⟩, rules := [{ kind := .definition, who := "application", what := "any application for order under Act other than adviser registration", quote := "“application” means any application for an" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s275.0-4», "h/i", some 14⟩, rules := [{ kind := .duty, who := "filer", what := "number manually signed original sequentially and state total pages", quote := "shall be numbered sequentially" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s275.0-4», "i", some 14⟩, rules := [{ kind := .duty, who := "filer", what := "number manually signed original sequentially and state total pages", quote := "shall be numbered sequentially" }] }],
     worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s275_0_5 : Coverage :=
@@ -1181,10 +1181,10 @@ noncomputable def c_s289_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s289.101», "f", some 7⟩, rules := [{ kind := .procedure, who := "IFC", what := "describe nature and extent of prior-ranking obligations", quote := "rank prior to the obligations" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s289.101», "g", some 8⟩, rules := [{ kind := .procedure, who := "IFC", what := "outline provisions for amending obligation terms", quote := "terms of the obligations to" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s289.101», "h", some 9⟩, rules := [{ kind := .procedure, who := "IFC", what := "outline other material governing instrument provisions", quote := "any other material provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s289.101», "h/i", some 10⟩, rules := [{ kind := .procedure, who := "IFC", what := "furnish fiscal or paying agent details and distribution plan", quote := "fiscal or paying agent of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s289.101», "h/c", some 11⟩, rules := [{ kind := .procedure, who := "IFC", what := "describe underwriting withholding arrangements, distribution spread, and exhibits", quote := "arrangements for withholding commissions," }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s289.101», "h/d", some 12⟩, rules := [{ kind := .procedure, who := "IFC", what := "furnish each prospectus or sales literature", quote := "prospectus or other sales literature" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T17.«s289.101», "i", some 10⟩, rules := [{ kind := .procedure, who := "IFC", what := "furnish fiscal or paying agent details and distribution plan", quote := "fiscal or paying agent of" },
+        { kind := .procedure, who := "IFC", what := "describe underwriting withholding arrangements, distribution spread, and exhibits", quote := "arrangements for withholding commissions," },
+        { kind := .procedure, who := "IFC", what := "furnish each prospectus or sales literature", quote := "prospectus or other sales literature" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s289_2 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s289.2»,
@@ -1231,10 +1231,10 @@ noncomputable def c_s290_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s290.101», "f", some 7⟩, rules := [{ kind := .procedure, who := "EBRD", what := "describe nature and extent of prior-ranking obligations", quote := "rank prior to the obligations" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s290.101», "g", some 8⟩, rules := [{ kind := .procedure, who := "EBRD", what := "outline provisions for amending obligation terms", quote := "terms of the obligations to" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s290.101», "h", some 9⟩, rules := [{ kind := .procedure, who := "EBRD", what := "outline other material governing instrument provisions", quote := "any other material provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s290.101», "h/i", some 10⟩, rules := [{ kind := .procedure, who := "EBRD", what := "furnish fiscal or paying agent details and distribution plan", quote := "fiscal or paying agent of" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s290.101», "h/c", some 11⟩, rules := [{ kind := .procedure, who := "EBRD", what := "describe underwriting withholding arrangements, distribution spread, and exhibits", quote := "arrangements for withholding commissions," }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s290.101», "h/d", some 12⟩, rules := [{ kind := .procedure, who := "EBRD", what := "furnish any prospectus or sales literature", quote := "prospectus or other sales literature" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T17.«s290.101», "i", some 10⟩, rules := [{ kind := .procedure, who := "EBRD", what := "furnish fiscal or paying agent details and distribution plan", quote := "fiscal or paying agent of" },
+        { kind := .procedure, who := "EBRD", what := "describe underwriting withholding arrangements, distribution spread, and exhibits", quote := "arrangements for withholding commissions," },
+        { kind := .procedure, who := "EBRD", what := "furnish any prospectus or sales literature", quote := "prospectus or other sales literature" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s290_2 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s290.2»,
@@ -1789,7 +1789,7 @@ noncomputable def c_s3_56 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s3.56», "f", some 19⟩, rules := [{ kind := .effect, who := "order of suspension or modification", what := "remains in effect until charge disposed or terminated", refs := [⟨UsLaw.Cfr.T17.«s3.56», "e/1", some 17⟩], quote := "shall remain in effect until such information" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s3.56», "g", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "serve notice under § 3.55 or § 3.60", when := "on disposition of information, indictment, or complaint", refs := [⟨UsLaw.Cfr.T17.«s3.55», "", none⟩, ⟨UsLaw.Cfr.T17.«s3.60», "", none⟩], quote := "Commission may issue and serve on such" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s3.56», "h", some 21⟩, rules := [{ kind := .effect, who := "Commission", what := "finding of not guilty does not preclude further proceedings", refs := [⟨UsLaw.Cfr.T17.«s3.56», "h", some 21⟩], quote := "shall not preclude the Commission from thereafter" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s3.56», "h/i", some 22⟩, rules := [{ kind := .right, who := "person aggrieved", what := "obtain review of order pursuant to section 6(c)", refs := [⟨UsLaw.Cfr.T17.«s3.56», "e/1", some 17⟩], quote := "may obtain review of such order in" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s3.56», "i", some 22⟩, rules := [{ kind := .right, who := "person aggrieved", what := "obtain review of order pursuant to section 6(c)", refs := [⟨UsLaw.Cfr.T17.«s3.56», "e/1", some 17⟩], quote := "may obtain review of such order in" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s3_57 : Coverage :=

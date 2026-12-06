@@ -212,7 +212,7 @@ noncomputable def c_s511_26 : Coverage :=
         { kind := .effect, who := "accepted settlement order", what := "becomes effective upon issuance by Administrator", quote := "order shall become effective upon issuance" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s511.26», "h", some 13⟩, rules := [{ kind := .duty, who := "Administrator", what := "give written notice of rejection and reasons to parties and Presiding Officer", when := "offer of settlement rejected", quote := "Administrator shall give written notice of" },
         { kind := .duty, who := "Presiding Officer", what := "issue order notifying parties of resumption of proceedings promptly", when := "offer rejected by Administrator", quote := "issue an order notifying the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s511.26», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "tribunal", what := "not admit rejected offers of settlement or fact of proposal in evidence", exc := ["no objection by any signatory"], quote := "Rejected offers of settlement shall not" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s511.26», "i", some 14⟩, rules := [{ kind := .prohibition, who := "tribunal", what := "not admit rejected offers of settlement or fact of proposal in evidence", exc := ["no objection by any signatory"], quote := "Rejected offers of settlement shall not" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s511_3 : Coverage :=
@@ -253,7 +253,7 @@ noncomputable def c_s511_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s511.31», "g", some 9⟩, rules := [{ kind := .duty, who := "party", what := "complete all discovery within 150 days after complaint issuance", exc := ["ordered otherwise by Presiding Officer"], amt := "150 days", quote := "completed as soon as practical but" },
         { kind := .duty, who := "party", what := "serve all discovery affording full response period", quote := "All discovery shall be served by" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s511.31», "h", some 10⟩, rules := [{ kind := .duty, who := "party", what := "file discovery requests, responses, and notices with Docket Section and serve", quote := "filed with the Docket Section and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s511.31», "h/i", some 11⟩, rules := [{ kind := .power, who := "Presiding Officer", what := "issue just and appropriate order ensuring timely discovery completion", quote := "control of discovery. The use of" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s511.31», "i", some 11⟩, rules := [{ kind := .power, who := "Presiding Officer", what := "issue just and appropriate order ensuring timely discovery completion", quote := "control of discovery. The use of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s511_32 : Coverage :=

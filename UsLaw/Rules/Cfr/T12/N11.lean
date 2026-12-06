@@ -2606,7 +2606,7 @@ noncomputable def c_s261a_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s261a.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Routine use", what := "use of record compatible with collection purpose | with respect to: disclosure of a record", quote := "use of such record for" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s261a.2», "g", some 6⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrieved by individual identifier", quote := "group of any records under" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s261a.2», "h", some 7⟩, rules := [{ kind := .definition, who := "You", what := "individual making Privacy Act request", quote := "individual making a request under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s261a.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "We", what := "the Board", quote := "We means the Board" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s261a.2», "i", some 8⟩, rules := [{ kind := .definition, who := "We", what := "the Board", quote := "We means the Board" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s261a_3 : Coverage :=

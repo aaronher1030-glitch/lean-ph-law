@@ -1046,7 +1046,7 @@ noncomputable def c_s700_311 : Coverage :=
         { kind := .duty, who := "party", what := "serve document upon recognized attorney or representative", cond := ["party represented by attorney or representative"], quote := "service of any document relating to the proceeding" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s700.311», "h", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "record hearings verbatim and produce transcripts upon request", cond := ["transcript requested by party"], refs := [⟨UsLaw.Cfr.T25.«s700.313», "a/5", some 5⟩], quote := "Hearings will be recorded verbatim and transcripts" },
         { kind := .duty, who := "requesting party", what := "bear transcript costs", exc := ["waived according to § 700.313(a)(5)"], refs := [⟨UsLaw.Cfr.T25.«s700.313», "a/5", some 5⟩], quote := "costs of transcripts shall be borne by" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s700.311», "h/i", some 8⟩, rules := [{ kind := .right, who := "applicant", what := "be represented by licensed attorney or licensed tribal court advocate", quote := "Applicants may be represented by a licensed attorney" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s700.311», "i", some 8⟩, rules := [{ kind := .right, who := "applicant", what := "be represented by licensed attorney or licensed tribal court advocate", quote := "Applicants may be represented by a licensed attorney" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s700_313 : Coverage :=

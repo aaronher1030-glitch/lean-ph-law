@@ -1132,7 +1132,7 @@ noncomputable def c_s9_8 : Coverage :=
         { kind := .duty, who := "petitioner", what := "surrender reimbursement upon payment from secondary source", quote := "petitioner shall surrender the reimbursement upon" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s9.8», "h", some 22⟩, rules := [{ kind := .power, who := "ruling official", what := "decline victim petition due to regulatory claims", scope := "property forfeitable under 18 U.S.C. 981(a)(1)(C) or (D)", refs := [⟨UsLaw.Usc.T18.«s981», "a/1/C", some 7⟩, ⟨UsLaw.Usc.T18.«s981», "a/1/D", some 8⟩, ⟨UsLaw.Usc.T18.«s981», "e/3", some 53⟩, ⟨UsLaw.Usc.T18.«s981», "e/7", some 59⟩], quote := "ruling official may decline to grant" },
         { kind := .effect, who := "financial institution regulatory agency claims", what := "take priority over victim claims", refs := [⟨UsLaw.Usc.T18.«s981», "e/3", some 53⟩, ⟨UsLaw.Usc.T18.«s981», "e/7", some 59⟩], quote := "shall take priority over claims of" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s9.8», "h/i", some 23⟩, rules := [{ kind := .effect, who := "amount of victim remission", what := "shall not exceed share of net forfeiture proceeds", refs := [⟨UsLaw.Usc.T28.«s524», "c", some 4⟩], quote := "amount of remission shall not exceed" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s9.8», "i", some 23⟩, rules := [{ kind := .effect, who := "amount of victim remission", what := "shall not exceed share of net forfeiture proceeds", refs := [⟨UsLaw.Usc.T28.«s524», "c", some 4⟩], quote := "amount of remission shall not exceed" }] }],
     worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s9_9 : Coverage :=
@@ -1509,7 +1509,7 @@ noncomputable def c_s90_36 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s90.36», "f", some 5⟩, rules := [{ kind := .effect, who := "court expenses", what := "eligible based on actual costs attributed to STCJ", quote := "Requests for reimbursement must be based" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s90.36», "g", some 6⟩, rules := [{ kind := .effect, who := "community supervision and reentry expenses", what := "eligible based on actual costs attributed to STCJ", quote := "Requests for reimbursement must be based" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s90.36», "h", some 7⟩, rules := [{ kind := .effect, who := "indirect costs", what := "eligible based on federally approved rate agreement", quote := "Indirect costs based on a current" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s90.36», "h/i", some 8⟩, rules := [{ kind := .effect, who := "other costs", what := "eligible if demonstrated as incurred in exercising STCJ", quote := "Other costs incurred in, relating to" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s90.36», "i", some 8⟩, rules := [{ kind := .effect, who := "other costs", what := "eligible if demonstrated as incurred in exercising STCJ", quote := "Other costs incurred in, relating to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s90_37 : Coverage :=

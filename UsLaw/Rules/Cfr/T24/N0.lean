@@ -858,7 +858,7 @@ noncomputable def c_s100_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s100.205», "g/1", some 27⟩, rules := [{ kind := .purpose, who := "HUD", what := "encourage States and localities to review accessibility of new construction", refs := [⟨UsLaw.Cfr.T24.«s100.205», "a", some 0⟩, ⟨UsLaw.Cfr.T24.«s100.205», "c", some 2⟩], quote := "policy of HUD to encourage States" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s100.205», "g/2", some 28⟩, rules := [{ kind := .permission, who := "State or local government", what := "review and approve dwellings for accessibility compliance", refs := [⟨UsLaw.Cfr.T24.«s100.205», "a", some 0⟩, ⟨UsLaw.Cfr.T24.«s100.205», "c", some 2⟩], quote := "may review and approve newly constructed" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s100.205», "h", some 29⟩, rules := [{ kind := .effect, who := "State or local determination", what := "determinations of compliance are not conclusive in enforcement proceedings", refs := [⟨UsLaw.Cfr.T24.«s100.205», "f", some 25⟩, ⟨UsLaw.Cfr.T24.«s100.205», "g/1", some 27⟩, ⟨UsLaw.Cfr.T24.«s100.205», "g/2", some 28⟩], quote := "are not conclusive in enforcement proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s100.205», "h/i", some 30⟩, rules := [{ kind := .exemption, who := "State or local law", what := "subpart does not limit laws requiring greater accessibility", quote := "does not invalidate or limit any" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s100.205», "i", some 30⟩, rules := [{ kind := .exemption, who := "State or local law", what := "subpart does not limit laws requiring greater accessibility", quote := "does not invalidate or limit any" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s100_300 : Coverage :=
@@ -970,7 +970,7 @@ noncomputable def c_s100_307 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s100.307», "g/2", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s100.307», "g/3", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s100.307», "h", some 17⟩, rules := [{ kind := .effect, who := "qualifying surveys and procedures", what := "admissible in administrative and judicial proceedings to verify occupancy", quote := "shall be admissible in administrative and judicial proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s100.307», "h/i", some 18⟩, rules := [{ kind := .duty, who := "housing facility or community", what := "make summary of occupancy surveys available for inspection upon reasonable request", quote := "summary of occupancy surveys shall be available" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s100.307», "i", some 18⟩, rules := [{ kind := .duty, who := "housing facility or community", what := "make summary of occupancy surveys available for inspection upon reasonable request", quote := "summary of occupancy surveys shall be available" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s100_308 : Coverage :=

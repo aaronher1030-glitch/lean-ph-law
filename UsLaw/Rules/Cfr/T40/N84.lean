@@ -15,6 +15,14 @@ import UsLaw.Usc.T42.S30
 namespace UsLaw.Rules.Cfr.T40.N84
 open UsLaw
 
+noncomputable def c_s503_44 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s503.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s503.44», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "correct exit gas total hydrocarbons concentration for zero percent moisture", quote := "total hydrocarbons concentration in the exit gas" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s503.44», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "correct exit gas total hydrocarbons concentration to seven percent oxygen", quote := "total hydrocarbons concentration in the exit gas" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s503.44», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "monthly average corrected total hydrocarbons concentration must not exceed 100 ppm", refs := [⟨UsLaw.Cfr.T40.«s503.45», "a", some 0⟩], quote := "shall not exceed 100 parts per" }] }],
+    worded := [some 0, some 1, some 2] }
+
 noncomputable def c_s503_45 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s503.45»,
     items := [
@@ -2544,24 +2552,13 @@ noncomputable def c_s51_281 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s51.281», "", none⟩, rules := [{ kind := .duty, who := "State", what := "adopt enforceable emission limitations and submit copies with plan", quote := "adopted as rules and regulations enforceable" }] }],
     worded := [none] }
 
-noncomputable def c_s51_285 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s51.285»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "submit plan revision for regularly notifying public of exceedances", when := "by March 1, 1980", quote := "Notifying the public on a regular" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "submit plan revision for advising public of exceedance hazards", when := "by March 1, 1980", quote := "Advising the public of the health" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State", what := "submit plan revision for public awareness of prevention measures", when := "by March 1, 1980", quote := "Measures which can be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s51.285», "c/2", some 4⟩, rules := [{ kind := .duty, who := "State", what := "submit plan revision for public participation in improvement efforts", when := "by March 1, 1980", quote := "Ways in which the public can" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s503_45, c_s503_46, c_s503_47, c_s503_48, c_s503_5, c_s503_6, c_s503_7, c_s503_8, c_s503_9, c_s51_1, c_s51_100, c_s51_1000, c_s51_1001, c_s51_1002, c_s51_1003, c_s51_1004, c_s51_1005, c_s51_1006, c_s51_1008, c_s51_1009, c_s51_101, c_s51_1010, c_s51_1011, c_s51_1012, c_s51_1013, c_s51_1014, c_s51_1015, c_s51_1016, c_s51_102, c_s51_103, c_s51_104, c_s51_105, c_s51_110, c_s51_1100, c_s51_1101, c_s51_1102, c_s51_1103, c_s51_1105, c_s51_1106, c_s51_1107, c_s51_1108, c_s51_111, c_s51_1110, c_s51_1112, c_s51_1113, c_s51_1114, c_s51_1115, c_s51_1116, c_s51_1117, c_s51_1118, c_s51_1119, c_s51_112, c_s51_114, c_s51_115, c_s51_116, c_s51_117, c_s51_118, c_s51_119, c_s51_120, c_s51_1200, c_s51_1201, c_s51_1202, c_s51_1203, c_s51_1204, c_s51_1205, c_s51_121, c_s51_122, c_s51_123, c_s51_124, c_s51_126, c_s51_1300, c_s51_1301, c_s51_1302, c_s51_1303, c_s51_1306, c_s51_1307, c_s51_1308, c_s51_1310, c_s51_1312, c_s51_1313, c_s51_1314, c_s51_1315, c_s51_1316, c_s51_1317, c_s51_1318, c_s51_1400, c_s51_1401, c_s51_1402, c_s51_1403, c_s51_15, c_s51_150, c_s51_151, c_s51_152, c_s51_153, c_s51_160, c_s51_161, c_s51_162, c_s51_163, c_s51_164, c_s51_165, c_s51_166, c_s51_190, c_s51_20, c_s51_210, c_s51_211, c_s51_212, c_s51_213, c_s51_214, c_s51_230, c_s51_231, c_s51_232, c_s51_240, c_s51_241, c_s51_25, c_s51_260, c_s51_261, c_s51_262, c_s51_280, c_s51_281, c_s51_285]
+noncomputable def all : List Coverage := [c_s503_44, c_s503_45, c_s503_46, c_s503_47, c_s503_48, c_s503_5, c_s503_6, c_s503_7, c_s503_8, c_s503_9, c_s51_1, c_s51_100, c_s51_1000, c_s51_1001, c_s51_1002, c_s51_1003, c_s51_1004, c_s51_1005, c_s51_1006, c_s51_1008, c_s51_1009, c_s51_101, c_s51_1010, c_s51_1011, c_s51_1012, c_s51_1013, c_s51_1014, c_s51_1015, c_s51_1016, c_s51_102, c_s51_103, c_s51_104, c_s51_105, c_s51_110, c_s51_1100, c_s51_1101, c_s51_1102, c_s51_1103, c_s51_1105, c_s51_1106, c_s51_1107, c_s51_1108, c_s51_111, c_s51_1110, c_s51_1112, c_s51_1113, c_s51_1114, c_s51_1115, c_s51_1116, c_s51_1117, c_s51_1118, c_s51_1119, c_s51_112, c_s51_114, c_s51_115, c_s51_116, c_s51_117, c_s51_118, c_s51_119, c_s51_120, c_s51_1200, c_s51_1201, c_s51_1202, c_s51_1203, c_s51_1204, c_s51_1205, c_s51_121, c_s51_122, c_s51_123, c_s51_124, c_s51_126, c_s51_1300, c_s51_1301, c_s51_1302, c_s51_1303, c_s51_1306, c_s51_1307, c_s51_1308, c_s51_1310, c_s51_1312, c_s51_1313, c_s51_1314, c_s51_1315, c_s51_1316, c_s51_1317, c_s51_1318, c_s51_1400, c_s51_1401, c_s51_1402, c_s51_1403, c_s51_15, c_s51_150, c_s51_151, c_s51_152, c_s51_153, c_s51_160, c_s51_161, c_s51_162, c_s51_163, c_s51_164, c_s51_165, c_s51_166, c_s51_190, c_s51_20, c_s51_210, c_s51_211, c_s51_212, c_s51_213, c_s51_214, c_s51_230, c_s51_231, c_s51_232, c_s51_240, c_s51_241, c_s51_25, c_s51_260, c_s51_261, c_s51_262, c_s51_280, c_s51_281]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s503_45, c_s503_46, c_s503_47, c_s503_48, c_s503_5, c_s503_6, c_s503_7, c_s503_8, c_s503_9, c_s51_1, c_s51_100, c_s51_1000, c_s51_1001, c_s51_1002, c_s51_1003, c_s51_1004, c_s51_1005, c_s51_1006, c_s51_1008, c_s51_1009].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s503_44, c_s503_45, c_s503_46, c_s503_47, c_s503_48, c_s503_5, c_s503_6, c_s503_7, c_s503_8, c_s503_9, c_s51_1, c_s51_100, c_s51_1000, c_s51_1001, c_s51_1002, c_s51_1003, c_s51_1004, c_s51_1005, c_s51_1006, c_s51_1008, c_s51_1009].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s51_101, c_s51_1010, c_s51_1011, c_s51_1012, c_s51_1013, c_s51_1014, c_s51_1015, c_s51_1016, c_s51_102, c_s51_103, c_s51_104, c_s51_105, c_s51_110, c_s51_1100, c_s51_1101, c_s51_1102, c_s51_1103, c_s51_1105, c_s51_1106, c_s51_1107, c_s51_1108, c_s51_111, c_s51_1110, c_s51_1112, c_s51_1113, c_s51_1114, c_s51_1115, c_s51_1116, c_s51_1117, c_s51_1118, c_s51_1119, c_s51_112, c_s51_114, c_s51_115, c_s51_116, c_s51_117, c_s51_118, c_s51_119].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s51_120, c_s51_1200, c_s51_1201, c_s51_1202, c_s51_1203, c_s51_1204, c_s51_1205, c_s51_121, c_s51_122, c_s51_123, c_s51_124, c_s51_126, c_s51_1300, c_s51_1301, c_s51_1302, c_s51_1303, c_s51_1306, c_s51_1307, c_s51_1308, c_s51_1310, c_s51_1312].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s51_1313, c_s51_1314, c_s51_1315, c_s51_1316, c_s51_1317, c_s51_1318, c_s51_1400, c_s51_1401, c_s51_1402, c_s51_1403, c_s51_15, c_s51_150, c_s51_151, c_s51_152, c_s51_153, c_s51_160, c_s51_161, c_s51_162, c_s51_163, c_s51_164, c_s51_165].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s51_166].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s51_190, c_s51_20, c_s51_210, c_s51_211, c_s51_212, c_s51_213, c_s51_214, c_s51_230, c_s51_231, c_s51_232, c_s51_240, c_s51_241, c_s51_25, c_s51_260, c_s51_261, c_s51_262, c_s51_280, c_s51_281, c_s51_285].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s51_190, c_s51_20, c_s51_210, c_s51_211, c_s51_212, c_s51_213, c_s51_214, c_s51_230, c_s51_231, c_s51_232, c_s51_240, c_s51_241, c_s51_25, c_s51_260, c_s51_261, c_s51_262, c_s51_280, c_s51_281].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N84

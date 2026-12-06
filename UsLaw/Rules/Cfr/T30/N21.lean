@@ -788,7 +788,7 @@ noncomputable def c_s816_97 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s816.97», "g/3", some 13⟩, rules := [{ kind := .other, who := "operator", what := "consider ability to support habitat after bond release", refs := [⟨UsLaw.Cfr.T30.«s816.97», "g", some 10⟩], quote := "ability to support and enhance fish" },
         { kind := .duty, who := "operator", what := "group and distribute selected plants optimizing edge effect and cover", refs := [⟨UsLaw.Cfr.T30.«s816.97», "g", some 10⟩], quote := "selected plants shall be grouped and" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s816.97», "h", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse harvested cropland fields with trees hedges or fence rows", cond := ["cropland postmining use and appropriate for management"], quote := "operator shall intersperse the fields with" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s816.97», "h/i", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse reclaimed developed lands with greenbelts useful to wildlife", cond := ["residential public service industrial postmining use"], quote := "operator shall intersperse reclaimed lands with" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s816.97», "i", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse reclaimed developed lands with greenbelts useful to wildlife", cond := ["residential public service industrial postmining use"], quote := "operator shall intersperse reclaimed lands with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s816_99 : Coverage :=
@@ -1621,7 +1621,7 @@ noncomputable def c_s817_97 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s817.97», "g/2", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "select plant species based on wildlife cover use", cond := ["fish and wildlife habitat is postmining use"], refs := [⟨UsLaw.Cfr.T30.«s817.97», "g", some 10⟩], quote := "Their use as cover for fish or" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s817.97», "g/3", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "select plant species supporting habitat after bond release", cond := ["fish and wildlife habitat is postmining use"], refs := [⟨UsLaw.Cfr.T30.«s817.97», "g", some 10⟩], quote := "ability to support and enhance fish or" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s817.97», "h", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse harvested cropland fields with trees, hedges, rows", cond := ["cropland is approved postmining land use"], quote := "Where cropland is to be the postmining" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s817.97», "h/i", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse reclaimed developed lands with greenbelts for wildlife", cond := ["residential, public service, or industrial postmining use"], quote := "Where residential, public service, or industrial" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s817.97», "i", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "intersperse reclaimed developed lands with greenbelts for wildlife", cond := ["residential, public service, or industrial postmining use"], quote := "Where residential, public service, or industrial" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s817_99 : Coverage :=

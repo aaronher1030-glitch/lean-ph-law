@@ -2461,7 +2461,7 @@ noncomputable def c_s351_401 : Coverage :=
         { kind := .duty, who := "reporting party", what := "demonstrate allocation feasibility and explain methodology", quote := "must demonstrate to the Secretary's satisfaction" },
         { kind := .duty, who := "Secretary", what := "consider business records and accounting practices", quote := "will take into account the records" },
         { kind := .prohibition, who := "Secretary", what := "reject allocation method solely for non-subject merchandise", quote := "will not reject an allocation method" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s351.401», "h/i", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "use invoice date as date of sale", quote := "normally will use the date of" },
+      { loc := ⟨UsLaw.Cfr.T19.«s351.401», "i", some 26⟩, rules := [{ kind := .duty, who := "Secretary", what := "use invoice date as date of sale", quote := "normally will use the date of" },
         { kind := .permission, who := "Secretary", what := "use non-invoice date of sale", cond := ["date reflects material terms of sale"], quote := "may use a date other than" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9, some 12, some 13, some 14, some 17, some 18, some 26] }
 

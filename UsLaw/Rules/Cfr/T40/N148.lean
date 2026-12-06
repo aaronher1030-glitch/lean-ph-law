@@ -17,6 +17,15 @@ import UsLaw.Usc.T42.S30
 namespace UsLaw.Rules.Cfr.T40.N148
 open UsLaw
 
+noncomputable def c_s65_115 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s65.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s65.115», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with this section", when := "no later than implementation date", refs := [⟨UsLaw.Cfr.T40.«s65.1», "f", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s65.115», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "design and operate closed vent/nonflare control device", amt := "95% reduction or 20 ppmv or 0.50 s at 760 C", refs := [⟨UsLaw.Cfr.T40.«s65.142», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s65.102», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s65.6», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s65.115», "b/2", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "design and operate flare per § 65.142(d)", exc := ["provided in § 65.102(b)"], refs := [⟨UsLaw.Cfr.T40.«s65.142», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s65.102», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s65.6», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s65.115», "b/3", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "comply with § 65.142(d) for fuel/process emissions", exc := ["provided in § 65.102(b)"], refs := [⟨UsLaw.Cfr.T40.«s65.142», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s65.102», "b", some 1⟩], quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
 noncomputable def c_s65_116 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s65.116»,
     items := [
@@ -2404,18 +2413,12 @@ noncomputable def c_s67_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s67.43», "e", some 4⟩, rules := [{ kind := .duty, who := "source owner or operator", what := "pay noncompliance penalties to State or local agent", exc := ["otherwise provided in Administrator notice"], quote := "noncompliance penalties owed by the source" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s68_1 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s68.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s68.1», "", none⟩, rules := [{ kind := .purpose, who := "part 68", what := "set forth chemical accident prevention requirements", quote := "This part sets forth the list" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s65_116, c_s65_117, c_s65_118, c_s65_119, c_s65_12, c_s65_120, c_s65_13, c_s65_14, c_s65_140, c_s65_141, c_s65_142, c_s65_143, c_s65_144, c_s65_145, c_s65_146, c_s65_147, c_s65_148, c_s65_149, c_s65_150, c_s65_151, c_s65_152, c_s65_153, c_s65_154, c_s65_155, c_s65_156, c_s65_157, c_s65_158, c_s65_159, c_s65_160, c_s65_161, c_s65_162, c_s65_163, c_s65_164, c_s65_165, c_s65_166, c_s65_167, c_s65_2, c_s65_3, c_s65_4, c_s65_40, c_s65_41, c_s65_42, c_s65_43, c_s65_44, c_s65_45, c_s65_46, c_s65_47, c_s65_48, c_s65_5, c_s65_6, c_s65_60, c_s65_61, c_s65_62, c_s65_63, c_s65_64, c_s65_65, c_s65_66, c_s65_67, c_s65_7, c_s65_8, c_s65_80, c_s65_81, c_s65_82, c_s65_83, c_s65_84, c_s65_85, c_s65_86, c_s65_87, c_s65_9, c_s66_1, c_s66_11, c_s66_12, c_s66_13, c_s66_2, c_s66_21, c_s66_22, c_s66_23, c_s66_3, c_s66_31, c_s66_32, c_s66_33, c_s66_34, c_s66_35, c_s66_4, c_s66_41, c_s66_42, c_s66_43, c_s66_5, c_s66_51, c_s66_52, c_s66_53, c_s66_54, c_s66_6, c_s66_61, c_s66_62, c_s66_63, c_s66_71, c_s66_72, c_s66_73, c_s66_74, c_s66_81, c_s66_91, c_s66_92, c_s66_93, c_s66_94, c_s66_95, c_s67_1, c_s67_11, c_s67_12, c_s67_13, c_s67_14, c_s67_15, c_s67_21, c_s67_31, c_s67_32, c_s67_33, c_s67_41, c_s67_42, c_s67_43, c_s68_1]
+noncomputable def all : List Coverage := [c_s65_115, c_s65_116, c_s65_117, c_s65_118, c_s65_119, c_s65_12, c_s65_120, c_s65_13, c_s65_14, c_s65_140, c_s65_141, c_s65_142, c_s65_143, c_s65_144, c_s65_145, c_s65_146, c_s65_147, c_s65_148, c_s65_149, c_s65_150, c_s65_151, c_s65_152, c_s65_153, c_s65_154, c_s65_155, c_s65_156, c_s65_157, c_s65_158, c_s65_159, c_s65_160, c_s65_161, c_s65_162, c_s65_163, c_s65_164, c_s65_165, c_s65_166, c_s65_167, c_s65_2, c_s65_3, c_s65_4, c_s65_40, c_s65_41, c_s65_42, c_s65_43, c_s65_44, c_s65_45, c_s65_46, c_s65_47, c_s65_48, c_s65_5, c_s65_6, c_s65_60, c_s65_61, c_s65_62, c_s65_63, c_s65_64, c_s65_65, c_s65_66, c_s65_67, c_s65_7, c_s65_8, c_s65_80, c_s65_81, c_s65_82, c_s65_83, c_s65_84, c_s65_85, c_s65_86, c_s65_87, c_s65_9, c_s66_1, c_s66_11, c_s66_12, c_s66_13, c_s66_2, c_s66_21, c_s66_22, c_s66_23, c_s66_3, c_s66_31, c_s66_32, c_s66_33, c_s66_34, c_s66_35, c_s66_4, c_s66_41, c_s66_42, c_s66_43, c_s66_5, c_s66_51, c_s66_52, c_s66_53, c_s66_54, c_s66_6, c_s66_61, c_s66_62, c_s66_63, c_s66_71, c_s66_72, c_s66_73, c_s66_74, c_s66_81, c_s66_91, c_s66_92, c_s66_93, c_s66_94, c_s66_95, c_s67_1, c_s67_11, c_s67_12, c_s67_13, c_s67_14, c_s67_15, c_s67_21, c_s67_31, c_s67_32, c_s67_33, c_s67_41, c_s67_42, c_s67_43]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s65_116, c_s65_117, c_s65_118, c_s65_119, c_s65_12, c_s65_120, c_s65_13, c_s65_14, c_s65_140, c_s65_141, c_s65_142, c_s65_143].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s65_115, c_s65_116, c_s65_117, c_s65_118, c_s65_119, c_s65_12, c_s65_120, c_s65_13, c_s65_14, c_s65_140, c_s65_141, c_s65_142, c_s65_143].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s65_144, c_s65_145, c_s65_146, c_s65_147, c_s65_148, c_s65_149, c_s65_150, c_s65_151, c_s65_152, c_s65_153, c_s65_154, c_s65_155, c_s65_156, c_s65_157, c_s65_158, c_s65_159, c_s65_160, c_s65_161].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s65_162, c_s65_163, c_s65_164, c_s65_165, c_s65_166, c_s65_167, c_s65_2, c_s65_3, c_s65_4, c_s65_40, c_s65_41, c_s65_42, c_s65_43, c_s65_44, c_s65_45, c_s65_46, c_s65_47, c_s65_48].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s65_5, c_s65_6, c_s65_60, c_s65_61, c_s65_62, c_s65_63, c_s65_64, c_s65_65, c_s65_66, c_s65_67, c_s65_7, c_s65_8, c_s65_80, c_s65_81, c_s65_82, c_s65_83, c_s65_84, c_s65_85, c_s65_86, c_s65_87, c_s65_9, c_s66_1, c_s66_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s66_12, c_s66_13, c_s66_2, c_s66_21, c_s66_22, c_s66_23, c_s66_3, c_s66_31, c_s66_32, c_s66_33, c_s66_34, c_s66_35, c_s66_4, c_s66_41, c_s66_42, c_s66_43, c_s66_5, c_s66_51, c_s66_52, c_s66_53, c_s66_54, c_s66_6, c_s66_61, c_s66_62, c_s66_63, c_s66_71, c_s66_72, c_s66_73, c_s66_74, c_s66_81, c_s66_91, c_s66_92, c_s66_93, c_s66_94, c_s66_95, c_s67_1, c_s67_11, c_s67_12, c_s67_13, c_s67_14, c_s67_15, c_s67_21, c_s67_31, c_s67_32, c_s67_33, c_s67_41, c_s67_42, c_s67_43, c_s68_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s66_12, c_s66_13, c_s66_2, c_s66_21, c_s66_22, c_s66_23, c_s66_3, c_s66_31, c_s66_32, c_s66_33, c_s66_34, c_s66_35, c_s66_4, c_s66_41, c_s66_42, c_s66_43, c_s66_5, c_s66_51, c_s66_52, c_s66_53, c_s66_54, c_s66_6, c_s66_61, c_s66_62, c_s66_63, c_s66_71, c_s66_72, c_s66_73, c_s66_74, c_s66_81, c_s66_91, c_s66_92, c_s66_93, c_s66_94, c_s66_95, c_s67_1, c_s67_11, c_s67_12, c_s67_13, c_s67_14, c_s67_15, c_s67_21, c_s67_31, c_s67_32, c_s67_33, c_s67_41, c_s67_42, c_s67_43].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N148

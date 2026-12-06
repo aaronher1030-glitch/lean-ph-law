@@ -1051,7 +1051,7 @@ noncomputable def c_s2700_55 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s2700.55», "g", some 6⟩, rules := [{ kind := .power, who := "ALJ", what := "dispose of procedural requests or similar matters", quote := "Dispose of procedural requests or similar" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2700.55», "h", some 7⟩, rules := [{ kind := .power, who := "ALJ", what := "make decisions in proceedings", quote := "Make decisions in the proceedings" },
         { kind := .prohibition, who := "Commission", what := "assign ALJ to make recommended decision", quote := "ALJ shall not be assigned to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2700.55», "h/i", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "take other action authorized by rules, 5 U.S.C. 556, or Act", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Take other action authorized by these" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2700.55», "i", some 8⟩, rules := [{ kind := .power, who := "ALJ", what := "take other action authorized by rules, 5 U.S.C. 556, or Act", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Take other action authorized by these" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2700_56 : Coverage :=

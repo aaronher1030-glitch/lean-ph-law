@@ -296,7 +296,7 @@ noncomputable def c_s960_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s960.8», "f", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "request and receive license modification approval before changing material fact", quote := "Request and receive approval for a license" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s960.8», "g", some 10⟩, rules := [{ kind := .duty, who := "licensee", what := "certify accuracy of all license material facts", when := "no later than October 15th annually", refs := [⟨UsLaw.Cfr.T15.«s960.14», "", none⟩], quote := "Certify that all material facts in the" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s960.8», "h", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "cooperate with authorities and permit Secretary access upon 48-hour notice", quote := "Cooperate with compliance, monitoring, and enforcement" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s960.8», "h/i", some 12⟩, rules := [{ kind := .prohibition, who := "licensee", what := "disseminate Israel data finer than resolution specified in Federal Register", quote := "Refrain from disseminating unenhanced data, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s960.8», "i", some 12⟩, rules := [{ kind := .prohibition, who := "licensee", what := "disseminate Israel data finer than resolution specified in Federal Register", quote := "Refrain from disseminating unenhanced data, or" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s960_9 : Coverage :=

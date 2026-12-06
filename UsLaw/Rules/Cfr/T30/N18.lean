@@ -34,7 +34,7 @@ noncomputable def c_s77_1910 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s77.1910», "f", some 5⟩, rules := [{ kind := .permission, who := "operator", what := "prepare primers on surface and carry in insulated containers", cond := ["impracticable to prepare in blasting area"], quote := "primers may be prepared on the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.1910», "g", some 6⟩, rules := [{ kind := .prohibition, who := "operator", what := "conduct other development operation during charging until shots fired", quote := "No other development operation shall be" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.1910», "h", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "examine sides and remove loose material after blast", quote := "The sides of the slope or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1910», "h/i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "remove loose rock from timbers and platforms before lowering men", quote := "Loose rock and other material shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s77.1910», "i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "remove loose rock from timbers and platforms before lowering men", quote := "Loose rock and other material shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s77_1911 : Coverage :=
@@ -658,7 +658,7 @@ noncomputable def c_s77_403_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s77.403-1», "e/3", some 25⟩, rules := [{ kind := .effect, who := "mobile equipment", what := "satisfies paragraph (e) ROPS compliance through Bureau of Reclamation regulations", refs := [⟨UsLaw.Cfr.T30.«s77.403-1», "e", some 22⟩], quote := "Bureau of Reclamation, U.S. Department of" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.403-1», "e/4", some 26⟩, rules := [{ kind := .effect, who := "mobile equipment", what := "satisfies paragraph (e) ROPS compliance through OSHA construction regulations", refs := [⟨UsLaw.Cfr.T30.«s77.403-1», "e", some 22⟩], quote := "Occupational Safety and Health Administration, U.S." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.403-1», "f", some 27⟩, rules := [{ kind := .duty, who := "coal mine operator", what := "ensure field welding on ROPS is performed by certified welders", quote := "Field welding on ROPS shall be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.403-1», "g", some 28⟩, rules := [{ kind := .duty, who := "operator of mobile equipment", what := "wear seat belts required by § 77.1710(i)", quote := "Seat belts required by § 77.1710(i) shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s77.403-1», "g", some 28⟩, rules := [{ kind := .duty, who := "operator of mobile equipment", what := "wear seat belts required by § 77.1710(i)", refs := [⟨UsLaw.Cfr.T30.«s77.1710», "i", some 8⟩], quote := "Seat belts required by § 77.1710(i) shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s77_403_2 : Coverage :=

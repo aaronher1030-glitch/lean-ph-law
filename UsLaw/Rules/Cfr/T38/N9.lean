@@ -657,7 +657,7 @@ noncomputable def c_s21_294 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s21.294», "f/3", some 31⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.294», "g", some 32⟩, rules := [{ kind := .permission, who := "VA", what := "use foreign facilities meeting specified approval requirements", refs := [⟨UsLaw.Cfr.T38.«s21.4250», "c", some 21⟩, ⟨UsLaw.Cfr.T38.«s21.4260», "", none⟩, ⟨UsLaw.Cfr.T38.«s21.130», "", none⟩], quote := "VA may only use those facilities" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.294», "h", some 33⟩, rules := [{ kind := .prohibition, who := "VA", what := "provide flight training in non-degree educational institutions", refs := [⟨UsLaw.Cfr.T38.«s21.134», "", none⟩], quote := "Flight training may only be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.294», "h/i", some 34⟩, rules := [{ kind := .duty, who := "case manager", what := "consider veteran preference for facility", quote := "case manager will consider the veteran's" },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.294», "i", some 34⟩, rules := [{ kind := .duty, who := "case manager", what := "consider veteran preference for facility", quote := "case manager will consider the veteran's" },
         { kind := .power, who := "VA", what := "make final selection of facility", quote := "VA has final responsibility for selection" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 

@@ -600,7 +600,7 @@ noncomputable def c_s4_80 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s4.80», "f", some 12⟩, rules := [{ kind := .prohibition, who := "foreign-built vessel", what := "not engage in coastwise trade or American fisheries", exc := ["owned and documented on February 1 1920"], refs := [⟨UsLaw.Usc.T46.«s56101», "", none⟩, ⟨UsLaw.Usc.T46.«s57109», "", none⟩], quote := "shall engage in the coastwise trade" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s4.80», "g", some 13⟩, rules := [{ kind := .prohibition, who := "vessel documented under 50 U.S.C. 198", what := "not engage in coastwise trade without valid unexpired permit", refs := [⟨UsLaw.Usc.T50.«s198», "", none⟩], quote := "shall not engage in the coastwise trade" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s4.80», "h", some 14⟩, rules := [{ kind := .permission, who := "oil spill response vessel", what := "be documented with limited coastwise endorsement", cond := ["at least 50 percent owned by citizen"], refs := [⟨UsLaw.Usc.T46.«s12117», "", none⟩, ⟨UsLaw.Usc.T46.«s55102», "", none⟩], quote := "may be documented with a limited coastwise" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "h/i", some 15⟩, rules := [{ kind := .penalty, who := "undocumented vessel employed in trade", what := "civil penalty of $500 or $1,659 per arrival port", amt := "$500; $1659", refs := [⟨UsLaw.Cfr.T19.«s4.0», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1706a», "", none⟩], quote := "liable to a civil penalty of" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s4.80», "i", some 15⟩, rules := [{ kind := .penalty, who := "undocumented vessel employed in trade", what := "civil penalty of $500 or $1,659 per arrival port", amt := "$500; $1659", refs := [⟨UsLaw.Cfr.T19.«s4.0», "c", some 2⟩, ⟨UsLaw.Usc.T19.«s1706a», "", none⟩], quote := "liable to a civil penalty of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s4_80a : Coverage :=
@@ -1161,7 +1161,7 @@ noncomputable def c_s103_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s103.21», "f", some 7⟩, rules := [{ kind := .permission, who := "CBP", what := "disclose information requested by CIT or federal attorneys", quote := "Nothing in this subpart is intended" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s103.21», "g", some 8⟩, rules := [{ kind := .permission, who := "CBP employee", what := "disclose non-CBP information in personal capacity proceedings", quote := "Nothing in the subpart is intended" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s103.21», "h", some 9⟩, rules := [{ kind := .effect, who := "failure to follow procedures", what := "creates no rights, privileges, or benefits", quote := "neither creates nor confers any rights" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s103.21», "h/i", some 10⟩, rules := [{ kind := .prohibition, who := "CBP personnel", what := "withhold records from federal court for in camera inspection", quote := "Nothing in this subpart authorizes CBP" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s103.21», "i", some 10⟩, rules := [{ kind := .prohibition, who := "CBP personnel", what := "withhold records from federal court for in camera inspection", quote := "Nothing in this subpart authorizes CBP" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s103_22 : Coverage :=

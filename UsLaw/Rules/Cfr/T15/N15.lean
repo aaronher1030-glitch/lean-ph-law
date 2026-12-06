@@ -249,7 +249,7 @@ noncomputable def c_s922_234 : Coverage :=
         { kind := .duty, who := "Director", what := "forward amendment, suspension, or revocation in writing with reasons", refs := [⟨UsLaw.Cfr.T15.«s922.234», "f", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s922.234», "g", some 9⟩, rules := [{ kind := .right, who := "certification holder", what := "appeal certification conditions, amendment, suspension, or revocation", refs := [⟨UsLaw.Cfr.T15.«s922.37», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s922.234», "h", some 10⟩, rules := [{ kind := .power, who := "Director", what := "extend any time limit for good cause", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s922.234», "h/i", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "violate terms and conditions in certification", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s922.234», "i", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "violate terms and conditions in certification", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s922_235 : Coverage :=
@@ -642,7 +642,7 @@ noncomputable def c_s922_61 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T15.«s922.61», "f", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "drill or core the seabed", exc := ["permitted by Director"], scope := "Sanctuary", quote := "Drilling or coring the seabed" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s922.61», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "lower, lay, position, or raise seabed cable", exc := ["permitted by Director"], scope := "Sanctuary", quote := "Lowering, laying, positioning or raising" }] },
       { loc := ⟨UsLaw.Cfr.T15.«s922.61», "h", some 7⟩, rules := [{ kind := .prohibition, who := "any person", what := "trawl", exc := ["permitted by Director"], scope := "Sanctuary", quote := "Trawling; or" }] },
-      { loc := ⟨UsLaw.Cfr.T15.«s922.61», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge waste material in violation of law", exc := ["permitted by Director"], scope := "Sanctuary", quote := "Discharging waster material into the" }] }],
+      { loc := ⟨UsLaw.Cfr.T15.«s922.61», "i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "discharge waste material in violation of law", exc := ["permitted by Director"], scope := "Sanctuary", quote := "Discharging waster material into the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s922_62 : Coverage :=

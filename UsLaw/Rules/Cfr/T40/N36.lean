@@ -11,6 +11,21 @@ import UsLaw.Usc.T42.S28
 namespace UsLaw.Rules.Cfr.T40.N36
 open UsLaw
 
+noncomputable def c_s264_149 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s264.149»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s264.149», "a", some 0⟩, rules := [{ kind := .permission, who := "owner or operator", what := "use State-required financial mechanisms", cond := ["Regional Administrator determines mechanisms are equivalent"], refs := [⟨UsLaw.Cfr.T40.«s264.143», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.145», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.147», "", none⟩], quote := "may use State-required financial mechanisms to" },
+        { kind := .duty, who := "Regional Administrator", what := "evaluate equivalency of State-required mechanisms", quote := "will evaluate the equivalency of the" },
+        { kind := .power, who := "Regional Administrator", what := "consider other factors deemed appropriate", quote := "may also consider other factors as" },
+        { kind := .duty, who := "owner or operator", what := "submit evidence of mechanism and request letter", quote := "must submit to the Regional Administrator" },
+        { kind := .duty, who := "owner or operator", what := "include specified facility and fund information in submission", quote := "The submission must include the following" },
+        { kind := .duty, who := "Regional Administrator", what := "notify owner or operator of acceptability determination", quote := "will notify the owner or operator" },
+        { kind := .power, who := "Regional Administrator", what := "require submission of additional information", quote := "may require the owner or operator" },
+        { kind := .effect, who := "owner or operator", what := "deemed in compliance pending determination", refs := [⟨UsLaw.Cfr.T40.«s264.143», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.145», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.147», "", none⟩], quote := "deemed to be in compliance with" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s264.149», "b", some 1⟩, rules := [{ kind := .permission, who := "owner or operator", what := "satisfy requirements by increasing funds or adding mechanisms", cond := ["mechanism acceptable except for fund amount"], refs := [⟨UsLaw.Cfr.T40.«s264.149», "a", some 0⟩], quote := "may satisfy the requirements of this" },
+        { kind := .duty, who := "owner or operator", what := "ensure State and Federal mechanism funds meet required amount", quote := "must at least equal the amount" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s264_15 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s264.15»,
     items := [
@@ -511,7 +526,7 @@ noncomputable def c_s264_221 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s264.221», "f/2", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s264.221», "g", some 37⟩, rules := [{ kind := .duty, who := "owner or operator", what := "design, construct, maintain, operate impoundment to prevent overtopping", quote := "must be designed, constructed, maintained, and" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s264.221», "h", some 38⟩, rules := [{ kind := .duty, who := "owner or operator", what := "design, construct, maintain dikes with structural integrity preventing failure", quote := "must have dikes that are designed, constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s264.221», "h/i", some 39⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "specify required design and operating practices in permit", quote := "will specify in the permit all design" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s264.221», "i", some 39⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "specify required design and operating practices in permit", quote := "will specify in the permit all design" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
 noncomputable def c_s264_222 : Coverage :=
@@ -2005,21 +2020,12 @@ noncomputable def c_s264_76 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s264.76», "b/7", some 15⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s264_77 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s264.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s264.77», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s264.77», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report releases, fires, and explosions to Regional Administrator", refs := [⟨UsLaw.Cfr.T40.«s264.77», "", none⟩], quote := "Releases, fires, and explosions as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s264.77», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report facility closures to Regional Administrator", refs := [⟨UsLaw.Cfr.T40.«s264.77», "", none⟩, ⟨UsLaw.Cfr.T40.«s264.115», "", none⟩], quote := "Facility closures specified in § 264.115" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s264.77», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report to Regional Administrator as required by specified subparts", refs := [⟨UsLaw.Cfr.T40.«s264.77», "", none⟩], quote := "As otherwise required by subparts F" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s264_15, c_s264_150, c_s264_151, c_s264_16, c_s264_17, c_s264_170, c_s264_171, c_s264_172, c_s264_173, c_s264_174, c_s264_175, c_s264_176, c_s264_177, c_s264_178, c_s264_179, c_s264_18, c_s264_19, c_s264_190, c_s264_191, c_s264_192, c_s264_193, c_s264_194, c_s264_195, c_s264_196, c_s264_197, c_s264_198, c_s264_199, c_s264_200, c_s264_220, c_s264_221, c_s264_222, c_s264_223, c_s264_226, c_s264_227, c_s264_228, c_s264_229, c_s264_230, c_s264_231, c_s264_232, c_s264_250, c_s264_251, c_s264_252, c_s264_253, c_s264_254, c_s264_256, c_s264_257, c_s264_258, c_s264_259, c_s264_270, c_s264_271, c_s264_272, c_s264_273, c_s264_276, c_s264_278, c_s264_279, c_s264_280, c_s264_281, c_s264_282, c_s264_283, c_s264_3, c_s264_30, c_s264_300, c_s264_301, c_s264_302, c_s264_303, c_s264_304, c_s264_309, c_s264_31, c_s264_310, c_s264_312, c_s264_313, c_s264_314, c_s264_315, c_s264_316, c_s264_317, c_s264_32, c_s264_33, c_s264_34, c_s264_340, c_s264_341, c_s264_342, c_s264_343, c_s264_344, c_s264_345, c_s264_347, c_s264_35, c_s264_351, c_s264_37, c_s264_4, c_s264_50, c_s264_51, c_s264_52, c_s264_53, c_s264_54, c_s264_55, c_s264_550, c_s264_551, c_s264_552, c_s264_553, c_s264_554, c_s264_555, c_s264_56, c_s264_570, c_s264_571, c_s264_572, c_s264_573, c_s264_574, c_s264_575, c_s264_600, c_s264_601, c_s264_602, c_s264_603, c_s264_70, c_s264_71, c_s264_72, c_s264_73, c_s264_74, c_s264_75, c_s264_76, c_s264_77]
+noncomputable def all : List Coverage := [c_s264_149, c_s264_15, c_s264_150, c_s264_151, c_s264_16, c_s264_17, c_s264_170, c_s264_171, c_s264_172, c_s264_173, c_s264_174, c_s264_175, c_s264_176, c_s264_177, c_s264_178, c_s264_179, c_s264_18, c_s264_19, c_s264_190, c_s264_191, c_s264_192, c_s264_193, c_s264_194, c_s264_195, c_s264_196, c_s264_197, c_s264_198, c_s264_199, c_s264_200, c_s264_220, c_s264_221, c_s264_222, c_s264_223, c_s264_226, c_s264_227, c_s264_228, c_s264_229, c_s264_230, c_s264_231, c_s264_232, c_s264_250, c_s264_251, c_s264_252, c_s264_253, c_s264_254, c_s264_256, c_s264_257, c_s264_258, c_s264_259, c_s264_270, c_s264_271, c_s264_272, c_s264_273, c_s264_276, c_s264_278, c_s264_279, c_s264_280, c_s264_281, c_s264_282, c_s264_283, c_s264_3, c_s264_30, c_s264_300, c_s264_301, c_s264_302, c_s264_303, c_s264_304, c_s264_309, c_s264_31, c_s264_310, c_s264_312, c_s264_313, c_s264_314, c_s264_315, c_s264_316, c_s264_317, c_s264_32, c_s264_33, c_s264_34, c_s264_340, c_s264_341, c_s264_342, c_s264_343, c_s264_344, c_s264_345, c_s264_347, c_s264_35, c_s264_351, c_s264_37, c_s264_4, c_s264_50, c_s264_51, c_s264_52, c_s264_53, c_s264_54, c_s264_55, c_s264_550, c_s264_551, c_s264_552, c_s264_553, c_s264_554, c_s264_555, c_s264_56, c_s264_570, c_s264_571, c_s264_572, c_s264_573, c_s264_574, c_s264_575, c_s264_600, c_s264_601, c_s264_602, c_s264_603, c_s264_70, c_s264_71, c_s264_72, c_s264_73, c_s264_74, c_s264_75, c_s264_76]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s264_15, c_s264_150, c_s264_151, c_s264_16, c_s264_17, c_s264_170, c_s264_171, c_s264_172, c_s264_173, c_s264_174, c_s264_175, c_s264_176, c_s264_177, c_s264_178, c_s264_179, c_s264_18, c_s264_19, c_s264_190, c_s264_191, c_s264_192, c_s264_193, c_s264_194, c_s264_195, c_s264_196, c_s264_197, c_s264_198].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s264_149, c_s264_15, c_s264_150, c_s264_151, c_s264_16, c_s264_17, c_s264_170, c_s264_171, c_s264_172, c_s264_173, c_s264_174, c_s264_175, c_s264_176, c_s264_177, c_s264_178, c_s264_179, c_s264_18, c_s264_19, c_s264_190, c_s264_191, c_s264_192, c_s264_193, c_s264_194, c_s264_195, c_s264_196, c_s264_197, c_s264_198].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s264_199, c_s264_200, c_s264_220, c_s264_221, c_s264_222, c_s264_223, c_s264_226, c_s264_227, c_s264_228, c_s264_229, c_s264_230, c_s264_231, c_s264_232, c_s264_250, c_s264_251, c_s264_252, c_s264_253, c_s264_254, c_s264_256, c_s264_257, c_s264_258, c_s264_259, c_s264_270, c_s264_271, c_s264_272, c_s264_273, c_s264_276, c_s264_278, c_s264_279].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s264_280, c_s264_281, c_s264_282, c_s264_283, c_s264_3, c_s264_30, c_s264_300, c_s264_301, c_s264_302, c_s264_303, c_s264_304, c_s264_309, c_s264_31, c_s264_310, c_s264_312, c_s264_313, c_s264_314, c_s264_315, c_s264_316, c_s264_317, c_s264_32, c_s264_33, c_s264_34, c_s264_340, c_s264_341, c_s264_342, c_s264_343, c_s264_344, c_s264_345, c_s264_347, c_s264_35, c_s264_351, c_s264_37, c_s264_4, c_s264_50, c_s264_51, c_s264_52, c_s264_53, c_s264_54, c_s264_55, c_s264_550, c_s264_551].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s264_552, c_s264_553, c_s264_554, c_s264_555, c_s264_56, c_s264_570, c_s264_571, c_s264_572, c_s264_573, c_s264_574, c_s264_575, c_s264_600, c_s264_601].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s264_602, c_s264_603, c_s264_70, c_s264_71, c_s264_72, c_s264_73, c_s264_74, c_s264_75, c_s264_76, c_s264_77].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s264_602, c_s264_603, c_s264_70, c_s264_71, c_s264_72, c_s264_73, c_s264_74, c_s264_75, c_s264_76].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N36

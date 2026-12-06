@@ -1866,7 +1866,7 @@ noncomputable def c_s173_27 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s173.27», "g/1", some 42⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s173.27», "g/2", some 43⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s173.27», "h", some 44⟩, rules := [{ kind := .prohibition, who := "person", what := "transport tank car or cargo tank containing hazardous material by aircraft", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s173.27», "h/i", some 45⟩, rules := [{ kind := .duty, who := "person offering hazardous material for aircraft transport", what := "include certification statement specified in s172.204(c)(3)", scope := "air transportation", refs := [⟨UsLaw.Cfr.T49.«s172.204», "c/3", some 14⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s173.27», "i", some 45⟩, rules := [{ kind := .duty, who := "person offering hazardous material for aircraft transport", what := "include certification statement specified in s172.204(c)(3)", scope := "air transportation", refs := [⟨UsLaw.Cfr.T49.«s172.204», "c/3", some 14⟩], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
 
 noncomputable def c_s173_28 : Coverage :=

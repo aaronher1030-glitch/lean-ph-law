@@ -750,7 +750,7 @@ noncomputable def c_s1010_115 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1010.115», "g/1", some 12⟩, rules := [{ kind := .duty, who := "developer", what := "describe unusual safety hazards or state none", quote := "Are there any unusual safety factors which affect" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1010.115», "g/2", some 13⟩, rules := [{ kind := .duty, who := "developer", what := "disclose natural hazards and fire hazard rating", quote := "Is the area subject to natural hazards" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1010.115», "h", some 14⟩, rules := [{ kind := .duty, who := "developer", what := "state average temperature ranges, rainfall, and snowfall", quote := "What are the average temperature ranges, summer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1010.115», "h/i", some 15⟩, rules := [{ kind := .duty, who := "developer", what := "state number of homes occupied full- or part-time", quote := "How many homes are occupied on a full-" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1010.115», "i", some 15⟩, rules := [{ kind := .duty, who := "developer", what := "state number of homes occupied full- or part-time", quote := "How many homes are occupied on a full-" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s1010_116 : Coverage :=

@@ -1188,7 +1188,7 @@ noncomputable def c_s76_15_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s76.15-10», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "display operating instructions at pull boxes, stop controls, and CO2 room", quote := "Complete but simple instructions for the operation" },
         { kind := .duty, who := "vessel operator", what := "include schematic diagram and alternate discharge methods in instructions", cond := ["cylinders not within protected space"], quote := "instructions must also include a schematic diagram" },
         { kind := .duty, who := "vessel operator", what := "mark each branch line control valve with related space served", quote := "Each control valve to branch lines must" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s76.15-10», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "place key in break-glass box adjacent to locked CO2 space", cond := ["space containing CO2 supply or controls is locked"], quote := "key to the space or enclosure shall" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s76.15-10», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "place key in break-glass box adjacent to locked CO2 space", cond := ["space containing CO2 supply or controls is locked"], quote := "key to the space or enclosure shall" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s76_15_15 : Coverage :=
@@ -1223,7 +1223,7 @@ noncomputable def c_s76_15_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s76.15-20», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "mount cylinders upright or inclined not more than 30 degrees", exc := ["fitted with flexible or bent siphon tubes"], amt := "<= 30 deg", quote := "upright position or inclined not more than" },
         { kind := .duty, who := "vessel operator", what := "limit inclination of cylinders with flexible or bent tubes to 80 degrees", amt := "<= 80 deg", quote := "may be inclined not more than 80" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s76.15-20», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "provide plugs or caps for closing outlets when cylinders removed", exc := ["check valves fitted on independent cylinder discharge"], quote := "plugs or caps shall be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s76.15-20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure CO2 storage cylinders are fabricated, tested, marked per listed sections", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s76.15-20», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "ensure CO2 storage cylinders are fabricated, tested, marked per listed sections", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s76_15_25 : Coverage :=

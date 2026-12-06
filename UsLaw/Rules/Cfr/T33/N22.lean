@@ -977,9 +977,9 @@ noncomputable def c_s127_1315 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "f", some 9⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure display of warning signs under § 127.1113", refs := [⟨UsLaw.Cfr.T33.«s127.1113», "", none⟩], quote := "display of the warning signs required" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "g", some 10⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure smoking and fire protection requirements met", quote := "requirements of this part concerning smoking" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h", some 11⟩, rules := [{ kind := .duty, who := "PIC", what := "ensure qualified personnel on duty per manual and rules", refs := [⟨UsLaw.Cfr.T33.«s127.1301», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1302», "", none⟩], quote := "Ensure that qualified personnel are on" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i", some 12⟩, rules := [{ kind := .duty, who := "PIC", what := "test communication system and gas detectors before transfer", refs := [⟨UsLaw.Cfr.T33.«s127.1111», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1203», "", none⟩], quote := "Test the following to determine that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "h/i/2", some 14⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "i", some 12⟩, rules := [{ kind := .duty, who := "PIC", what := "test communication system and gas detectors before transfer", refs := [⟨UsLaw.Cfr.T33.«s127.1111», "", none⟩, ⟨UsLaw.Cfr.T33.«s127.1203», "", none⟩], quote := "Test the following to determine that" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.1315», "i/2", some 14⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s127_1317 : Coverage :=
@@ -1289,7 +1289,7 @@ noncomputable def c_s127_313 : Coverage :=
 noncomputable def c_s127_315 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s127.315»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "", none⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "perform pre-transfer inspection and testing requirements before transfer", when := "before transferring LNG", refs := [⟨UsLaw.Cfr.T33.«s127.315», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.315», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.315», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.315», "d", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.315», "e", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.315», "f", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.315», "g", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.315», "h", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.315», "h/i", some 12⟩], quote := "person in charge of shoreside transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "", none⟩, rules := [{ kind := .duty, who := "person in charge of shoreside transfer", what := "perform pre-transfer inspection and testing requirements before transfer", when := "before transferring LNG", refs := [⟨UsLaw.Cfr.T33.«s127.315», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s127.315», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s127.315», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s127.315», "d", some 7⟩, ⟨UsLaw.Cfr.T33.«s127.315», "e", some 8⟩, ⟨UsLaw.Cfr.T33.«s127.315», "f", some 9⟩, ⟨UsLaw.Cfr.T33.«s127.315», "g", some 10⟩, ⟨UsLaw.Cfr.T33.«s127.315», "h", some 11⟩, ⟨UsLaw.Cfr.T33.«s127.315», "i", some 12⟩], quote := "person in charge of shoreside transfer" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "c", some 2⟩, rules := [] },
@@ -1302,10 +1302,10 @@ noncomputable def c_s127_315 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "f", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "g", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "h/i/3", some 15⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "i/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "i/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s127.315», "i/3", some 15⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s127_317 : Coverage :=

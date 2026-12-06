@@ -113,7 +113,7 @@ noncomputable def c_s12_122 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s12.122», "b/2", some 5⟩, rules := [{ kind := .duty, who := "director of the port of entry", what := "detain shipments of covered commodity", cond := ["port director believes shipment noncompliant with TSCA"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s12.122», "b/3", some 6⟩, rules := [{ kind := .duty, who := "director of the port of entry", what := "detain shipments of covered commodity", cond := ["importer fails to certify compliance"], refs := [⟨UsLaw.Cfr.T19.«s12.121», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s12.122», "c", some 7⟩, rules := [{ kind := .duty, who := "port director", what := "give prompt notice of detention with reasons", when := "upon detention of shipment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s12.122», "d", some 8⟩, rules := [{ kind := .prohibition, who := "port director", what := "hold detained shipment custody more than 48 hours", exc := ["previously released to importer under bond"], when := "after date of detention", refs := [⟨UsLaw.Cfr.T19.«s12.123», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s12.127», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s12.122», "d", some 8⟩, rules := [{ kind := .prohibition, who := "port director", what := "hold detained shipment custody more than 48 hours", exc := ["previously released to importer under bond"], when := "after date of detention", refs := [⟨UsLaw.Cfr.T19.«s12.123», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s12.127», "", none⟩, ⟨UsLaw.Cfr.T19.«s127.28», "i", some 8⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s12_123 : Coverage :=
@@ -157,7 +157,7 @@ noncomputable def c_s12_126 : Coverage :=
 noncomputable def c_s12_127 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s12.127»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T19.«s12.127», "", none⟩, rules := [{ kind := .effect, who := "shipment detained under § 12.122", what := "deemed unclaimed or abandoned and turned over", cond := ["not compliant and not exported timely"], refs := [⟨UsLaw.Cfr.T19.«s12.122», "", none⟩, ⟨UsLaw.Cfr.T19.«s12.124», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s12.127», "", none⟩, rules := [{ kind := .effect, who := "shipment detained under § 12.122", what := "deemed unclaimed or abandoned and turned over", cond := ["not compliant and not exported timely"], refs := [⟨UsLaw.Cfr.T19.«s12.122», "", none⟩, ⟨UsLaw.Cfr.T19.«s12.124», "", none⟩, ⟨UsLaw.Cfr.T19.«s127.28», "i", some 8⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s12_13 : Coverage :=
@@ -839,7 +839,7 @@ noncomputable def c_s12_80 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s12.80», "f", some 22⟩, rules := [{ kind := .power, who := "port director", what := "waive declaration requirement for land border arrivals", refs := [⟨UsLaw.Cfr.T19.«s12.80», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T19.«s12.80», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T19.«s12.80», "b/1/v", some 7⟩], quote := "may be waived by the port director" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s12.80», "g", some 23⟩, rules := [{ kind := .penalty, who := "person", what := "incur liabilities under 19 U.S.C. 1592", cond := ["introducing vehicle by fraudulent or false declaration"], refs := [⟨UsLaw.Usc.T19.«s1592», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s12.80», "h", some 24⟩, rules := [{ kind := .duty, who := "port director", what := "refuse release and issue notice of refusal", cond := ["vehicle denied entry under paragraph (b)"], refs := [⟨UsLaw.Cfr.T19.«s12.80», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s12.80», "h/i", some 25⟩, rules := [{ kind := .duty, who := "Customs", what := "dispose of denied or redelivered item", cond := ["not exported within 90 days"], amt := "90 days", refs := [⟨UsLaw.Cfr.T19.«s12.80», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s12.80», "e/1", some 20⟩, ⟨UsLaw.Cfr.T19.«s12.80», "e/2", some 21⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s12.80», "i", some 25⟩, rules := [{ kind := .duty, who := "Customs", what := "dispose of denied or redelivered item", cond := ["not exported within 90 days"], amt := "90 days", refs := [⟨UsLaw.Cfr.T19.«s12.80», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s12.80», "e/1", some 20⟩, ⟨UsLaw.Cfr.T19.«s12.80», "e/2", some 21⟩], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s12_85 : Coverage :=

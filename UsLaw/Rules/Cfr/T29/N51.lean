@@ -801,7 +801,7 @@ noncomputable def c_s1917_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1917.13», "f", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "guide continuously guided loads with tag lines long enough to control load", quote := "Loads requiring continuous manual guidance during" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1917.13», "g", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "handle intermodal containers in accordance with section 1917.71(f)", refs := [⟨UsLaw.Cfr.T29.«s1917.71», "f", some 25⟩], quote := "Intermodal containers shall be handled in" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1917.13», "h", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "require employees to stay clear of overhead drafts or descending lifting gear", quote := "employer shall require employees to stay" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1917.13», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "employee", what := "ride the hook or the load", quote := "Employees shall not be permitted to" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1917.13», "i", some 8⟩, rules := [{ kind := .prohibition, who := "employee", what := "ride the hook or the load", quote := "Employees shall not be permitted to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1917_14 : Coverage :=

@@ -505,7 +505,7 @@ noncomputable def c_s705_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s705.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Statistical record", what := "record maintained solely for statistical research or reporting", refs := [⟨UsLaw.Usc.T13.«s8», "", none⟩], quote := "Statistical record means a record in" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s705.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Routine use", what := "record disclosure compatible with collection purpose", quote := "Routine use means, with respect to" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s705.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Confidential source", what := "source furnishing information under confidentiality promise", quote := "Confidential source means a source who" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s705.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Act", what := "Privacy Act of 1974, Public Law 93-579", quote := "Act means the Privacy Act of" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s705.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Act", what := "Privacy Act of 1974, Public Law 93-579", quote := "Act means the Privacy Act of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s705_3 : Coverage :=

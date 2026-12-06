@@ -141,7 +141,7 @@ noncomputable def c_s945_570_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s945.570-1», "g/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s945.570-1», "g/3", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s945.570-1», "h", some 13⟩, rules := [{ kind := .permission, who := "contracting officer", what := "submit purchase requisitions directly to GSA", cond := ["approved by the contracting officer"], quote := "Purchase requisitions for other motor vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s945.570-1», "h/i", some 14⟩, rules := [{ kind := .duty, who := "contractors", what := "examine motor vehicles acquired under GSA contract", quote := "Contractors shall thoroughly examine motor vehicles" },
+      { loc := ⟨UsLaw.Cfr.T48.«s945.570-1», "i", some 14⟩, rules := [{ kind := .duty, who := "contractors", what := "examine motor vehicles acquired under GSA contract", quote := "Contractors shall thoroughly examine motor vehicles" },
         { kind := .duty, who := "contractors", what := "promptly report defects to GSA", quote := "Any defect shall be reported promptly" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
@@ -678,7 +678,7 @@ noncomputable def c_s952_223_71 : Coverage :=
         { kind := .power, who := "Contracting Officer", what := "issue order authorizing resumption of work", quote := "resumption of the work may be" },
         { kind := .prohibition, who := "Contractor", what := "claim extension of time or additional fee for stoppage", quote := "shall not be entitled to an" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s952.223-71», "h", some 19⟩, rules := [{ kind := .duty, who := "Contractor", what := "flow down ES&H requirements to all subcontracts", quote := "responsible for flowing down the ES&H" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s952.223-71», "h/i", some 20⟩, rules := [{ kind := .duty, who := "Contractor", what := "include substantially same clause in complex/hazardous subcontracts", refs := [⟨UsLaw.Cfr.T48.«s952.223-71», "g", some 18⟩], quote := "include a clause substantially the same" },
+      { loc := ⟨UsLaw.Cfr.T48.«s952.223-71», "i", some 20⟩, rules := [{ kind := .duty, who := "Contractor", what := "include substantially same clause in complex/hazardous subcontracts", refs := [⟨UsLaw.Cfr.T48.«s952.223-71», "g", some 18⟩], quote := "include a clause substantially the same" },
         { kind := .permission, who := "Contractor", what := "choose not to require subcontractor Safety Management System", quote := "Contractor may choose not to require" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 

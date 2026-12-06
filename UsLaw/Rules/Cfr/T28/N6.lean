@@ -185,7 +185,7 @@ noncomputable def c_s16_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s16.7», "g/2", some 20⟩, rules := [{ kind := .duty, who := "component", what := "provide written notice including description of information to be disclosed", when := "deciding to disclose over submitter objection", refs := [⟨UsLaw.Cfr.T28.«s16.7», "g", some 18⟩], quote := "component shall provide the submitter written" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s16.7», "g/3", some 21⟩, rules := [{ kind := .duty, who := "component", what := "provide written notice specifying disclosure date subsequent to notice", when := "deciding to disclose over submitter objection", refs := [⟨UsLaw.Cfr.T28.«s16.7», "g", some 18⟩], quote := "component shall provide the submitter written" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s16.7», "h", some 22⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter", when := "requester files lawsuit seeking disclosure", quote := "component shall promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s16.7», "h/i", some 23⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of submitter notices, disclosure intent, and submitter lawsuits", quote := "component shall notify a requester whenever" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s16.7», "i", some 23⟩, rules := [{ kind := .duty, who := "component", what := "notify requester of submitter notices, disclosure intent, and submitter lawsuits", quote := "component shall notify a requester whenever" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s16_70 : Coverage :=
@@ -478,7 +478,7 @@ noncomputable def c_s16_81 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s16.81», "f/1", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T28.«s16.81», "f/2", some 41⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T28.«s16.81», "g", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T28.«s16.81», "h/i", some 44⟩, rules := [{ kind := .duty, who := "Executive Office for United States Attorneys", what := "grant access to nonexempt material in U.S. Attorneys records", quote := "will grant access to nonexempt material in" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s16.81», "i", some 44⟩, rules := [{ kind := .duty, who := "Executive Office for United States Attorneys", what := "grant access to nonexempt material in U.S. Attorneys records", quote := "will grant access to nonexempt material in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44] }
 
 noncomputable def c_s16_82 : Coverage :=
@@ -1599,8 +1599,8 @@ noncomputable def c_s17_47 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s17.47», "g", some 9⟩, rules := [{ kind := .right, who := "Department Security Officer", what := "present relevant information in writing or in person", refs := [⟨UsLaw.Cfr.T28.«s17.47», "g", some 9⟩], quote := "Department Security Officer shall have an" },
         { kind := .duty, who := "Department", what := "include DSO submissions in record and provide to individual", refs := [⟨UsLaw.Cfr.T28.«s17.47», "g", some 9⟩], quote := "Any such written submissions shall be" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s17.47», "h", some 10⟩, rules := [{ kind := .duty, who := "Department", what := "withhold procedure certified by AG as damaging national security", refs := [⟨UsLaw.Cfr.T28.«s17.47», "h", some 10⟩], quote := "particular procedure shall not be made" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s17.47», "h/i", some 11⟩, rules := [{ kind := .effect, who := "section", what := "does not limit AG authority to terminate access", refs := [⟨UsLaw.Cfr.T28.«s17.47», "h/i", some 11⟩], quote := "This section does not limit the" },
-        { kind := .prohibition, who := "Department", what := "use suitability determinations to deny review proceedings", refs := [⟨UsLaw.Cfr.T28.«s17.47», "h/i", some 11⟩], quote := "Suitability determinations shall not be used" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s17.47», "i", some 11⟩, rules := [{ kind := .effect, who := "section", what := "does not limit AG authority to terminate access", refs := [⟨UsLaw.Cfr.T28.«s17.47», "i", some 11⟩], quote := "This section does not limit the" },
+        { kind := .prohibition, who := "Department", what := "use suitability determinations to deny review proceedings", refs := [⟨UsLaw.Cfr.T28.«s17.47», "i", some 11⟩], quote := "Suitability determinations shall not be used" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s18_1 : Coverage :=
@@ -1706,7 +1706,7 @@ noncomputable def c_s18_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s18.6», "f", some 22⟩, rules := [{ kind := .procedure, who := "hearing officer", what := "conduct hearing in conformity with 5 U.S.C. 554-557", refs := [⟨UsLaw.Usc.T5.«s554», "", none⟩, ⟨UsLaw.Usc.T5.«s555», "", none⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "conducted in conformity with sections 5-8" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s18.6», "g", some 23⟩, rules := [{ kind := .duty, who := "responsible agency", what := "go forward with evidence and present first", quote := "burden of going forward with the" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s18.6», "h", some 24⟩, rules := [{ kind := .effect, who := "hearing officer", what := "exclude technical evidence rules and admit credible evidence", quote := "Technical rules of evidence shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s18.6», "h/i", some 25⟩, rules := [{ kind := .duty, who := "parties", what := "address all motions to hearing officer", when := "proceeding is before hearing officer", quote := "all motions shall be addressed to" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s18.6», "i", some 25⟩, rules := [{ kind := .duty, who := "parties", what := "address all motions to hearing officer", when := "proceeding is before hearing officer", quote := "all motions shall be addressed to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s18_7 : Coverage :=
@@ -1766,7 +1766,7 @@ noncomputable def c_s19_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s19.3», "g/1", some 12⟩, rules := [{ kind := .duty, who := "Department of Justice", what := "prioritize penalty mail addressed to public in US", refs := [⟨UsLaw.Cfr.T28.«s19.3», "g", some 11⟩], quote := "give priority to penalty mail that" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s19.3», "g/2", some 13⟩, rules := [{ kind := .duty, who := "Department of Justice", what := "prioritize penalty mail widely disseminated to DOJ employees", refs := [⟨UsLaw.Cfr.T28.«s19.3», "g", some 11⟩], quote := "give priority to penalty mail that" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s19.3», "h", some 14⟩, rules := [{ kind := .duty, who := "DOJ Mail Managers", what := "hold biannual meetings to discuss program implementation", quote := "DOJ Mail Managers shall hold biannual" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s19.3», "h/i", some 15⟩, rules := [{ kind := .effect, who := "this regulation", what := "sole DOJ regulation implementing this program", quote := "This shall be the sole DOJ" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s19.3», "i", some 15⟩, rules := [{ kind := .effect, who := "this regulation", what := "sole DOJ regulation implementing this program", quote := "This shall be the sole DOJ" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s19_4 : Coverage :=
@@ -1830,7 +1830,7 @@ noncomputable def c_s2_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s2.1», "g", some 6⟩, rules := [{ kind := .definition, who := "parolee", what := "Federal prisoner released on parole under 18 U.S.C. 4164 or 4205(f)", refs := [⟨UsLaw.Usc.T18.«s4164», "", none⟩], quote := "parolee refers to any Federal prisoner" },
         { kind := .definition, who := "mandatory release", what := "release pursuant to 18 U.S.C. 4163 and 4164", refs := [⟨UsLaw.Usc.T18.«s4163», "", none⟩, ⟨UsLaw.Usc.T18.«s4164», "", none⟩], quote := "mandatory release refers to release pursuant" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s2.1», "h", some 7⟩, rules := [{ kind := .definition, who := "effective date of parole", what := "approved parole date following nine-month hearing or pre-release record review", quote := "effective date of parole refers to" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s2.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "undefined terms", what := "meanings under 18 U.S.C. chapter 311 or 28 CFR part 0, subpart V", quote := "All other terms used in this" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s2.1», "i", some 8⟩, rules := [{ kind := .definition, who := "undefined terms", what := "meanings under 18 U.S.C. chapter 311 or 28 CFR part 0, subpart V", quote := "All other terms used in this" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2_10 : Coverage :=

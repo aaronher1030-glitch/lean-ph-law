@@ -2019,7 +2019,7 @@ noncomputable def c_s207_610 : Coverage :=
         { kind := .duty, who := "vessels with tow", what := "take in or dispose of towlines to permit vessel departures", cond := ["necessary to moor alongside vessels"], quote := "towlines shall be taken in or" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s207.610», "g", some 6⟩, rules := [{ kind := .duty, who := "vessels mooring to breakwater", what := "place suitable fenders between vessel and breakwater", quote := "place suitable fenders between themselves and" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s207.610», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "unload freight upon breakwater without special permission", exc := ["special permission from District Engineer"], quote := "unloading of freight of any class" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel moored in harbor", what := "have at least one experienced person upon it", quote := "must have at least one experienced person" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s207.610», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel moored in harbor", what := "have at least one experienced person upon it", quote := "must have at least one experienced person" }] }],
     worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s207_640 : Coverage :=

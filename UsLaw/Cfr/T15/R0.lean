@@ -131,7 +131,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T15.«s4.9», "g", some 17⟩, ⟨UsLaw.Cfr.T15.«s4.9», "c", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s4.9», "g", some 17⟩, ⟨UsLaw.Cfr.T15.«s4.9», "f", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s4.9», "g/4", some 21⟩, ⟨UsLaw.Cfr.T15.«s4.9», "b", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T15.«s4.9», "h/i", some 23⟩, ⟨UsLaw.Cfr.T15.«s4.9», "c", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T15.«s4.9», "i", some 23⟩, ⟨UsLaw.Cfr.T15.«s4.9», "c", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s4.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s4.7», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s4.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s4.6», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s4.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T15.«s4.10», "b/1", some 4⟩⟩,

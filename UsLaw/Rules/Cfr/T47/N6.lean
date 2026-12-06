@@ -679,7 +679,7 @@ noncomputable def c_s73_1350 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s73.1350», "f/6", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s73.1350», "g", some 16⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain and inspect transmission system", refs := [⟨UsLaw.Cfr.T47.«s73.1580», "", none⟩], quote := "The transmission system must be maintained" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s73.1350», "h", some 17⟩, rules := [{ kind := .duty, who := "licensee", what := "notify FCC of control point via LMS", cond := ["control point established other than studio/transmitter"], exc := ["personnel contactable at transmitter or studio"], when := "within 3 days of initial use", amt := "3 days", quote := "a letter of notification of that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s73.1350», "h/i", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "ensure station operates in compliance with Part 11", quote := "The licensee must ensure that the" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s73.1350», "i", some 18⟩, rules := [{ kind := .duty, who := "licensee", what := "ensure station operates in compliance with Part 11", quote := "The licensee must ensure that the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s73_14 : Coverage :=

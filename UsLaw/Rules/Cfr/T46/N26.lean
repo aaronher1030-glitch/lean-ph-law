@@ -1081,7 +1081,7 @@ noncomputable def c_s34_15_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s34.15-10», "h", some 7⟩, rules := [{ kind := .duty, who := "regulated party", what := "locate complete instructions conspicuously near controls and storage room", quote := "Complete but simple instructions for the" },
         { kind := .duty, who := "regulated party", what := "include schematic diagram and alternate discharge methods in instructions", cond := ["cylinders not within protected space"], quote := "instructions must also include a schematic" },
         { kind := .duty, who := "regulated party", what := "mark each control valve to indicate related space served", quote := "Each control valve to branch lines" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s34.15-10», "h/i", some 8⟩, rules := [{ kind := .duty, who := "regulated party", what := "place key in break-glass box adjacent to locked opening", cond := ["space or enclosure containing supply/controls is locked"], quote := "key to the space or enclosure" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.15-10», "i", some 8⟩, rules := [{ kind := .duty, who := "regulated party", what := "place key in break-glass box adjacent to locked opening", cond := ["space or enclosure containing supply/controls is locked"], quote := "key to the space or enclosure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s34_15_15 : Coverage :=
@@ -1118,7 +1118,7 @@ noncomputable def c_s34_15_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s34.15-20», "g", some 6⟩, rules := [{ kind := .duty, who := "cylinders", what := "be mounted upright or inclined not more than 30 degrees", exc := ["fitted with flexible or bent siphon tubes"], amt := "<= 30 degrees", quote := "mounted in an upright position or" },
         { kind := .duty, who := "cylinders with flexible or bent siphon tubes", what := "be inclined not more than 80 degrees from vertical", amt := "<= 80 degrees", quote := "inclined not more than 80 degrees" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s34.15-20», "h", some 7⟩, rules := [{ kind := .duty, who := "regulated party", what := "provide plugs or caps for closing outlets when cylinders removed", cond := ["check valves not fitted on discharges"], quote := "plugs or caps shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s34.15-20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "carbon dioxide cylinders", what := "be fabricated tested and marked per §§ 147.60 and 147.65", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s34.15-20», "i", some 8⟩, rules := [{ kind := .duty, who := "carbon dioxide cylinders", what := "be fabricated tested and marked per §§ 147.60 and 147.65", refs := [⟨UsLaw.Cfr.T46.«s147.60», "", none⟩, ⟨UsLaw.Cfr.T46.«s147.65», "", none⟩], quote := "fabricated, tested, and marked in accordance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s34_15_25 : Coverage :=

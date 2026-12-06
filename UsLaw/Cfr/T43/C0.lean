@@ -44,7 +44,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T43.«s30.132», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s4.27», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T43.«s34.8», "c/2/ii/A/2", some 21⟩, ⟨UsLaw.Cfr.T43.«s34.8», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T43.«s36.6», "c", some 8⟩, ⟨UsLaw.Cfr.T43.«s36.6», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T43.«s46.215», "", none⟩, ⟨UsLaw.Cfr.T43.«s46.215», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T43.«s47.55», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s47.55», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T43.«s48.10», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s48.35», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T43.«s48.20», "a/6", some 6⟩, ⟨UsLaw.Cfr.T43.«s48.20», "", none⟩⟩,

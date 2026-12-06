@@ -1779,7 +1779,7 @@ noncomputable def c_s220_119 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s220.119», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s220.119», "g", some 6⟩, rules := [{ kind := .effect, who := "credit to retire corporation securities", what := "not for purpose of purchasing securities", quote := "not be for the purpose of" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s220.119», "h", some 7⟩, rules := [{ kind := .effect, who := "stock transfer to issuing corporation for retirement", what := "not subject to margin requirements under part 220", quote := "not of the kind which the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s220.119», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s220.119», "i", some 8⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_12 : Coverage :=
@@ -1836,7 +1836,7 @@ noncomputable def c_s220_123 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s220.123», "f", some 5⟩, rules := [{ kind := .prohibition, who := "creditor", what := "must not arrange credit violating payment timing rules", exc := ["specific exception applies"], refs := [⟨UsLaw.Cfr.T12.«s220.4», "c/1", some 20⟩, ⟨UsLaw.Cfr.T12.«s220.4», "c/2", some 21⟩, ⟨UsLaw.Cfr.T12.«s220.7», "a", some 0⟩], quote := "forbidden to arrange for the credit" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s220.123», "g", some 6⟩, rules := [{ kind := .effect, who := "unissued security", what := "payment period runs 7 days after availability for delivery", refs := [⟨UsLaw.Cfr.T12.«s220.4», "c/2", some 21⟩, ⟨UsLaw.Cfr.T12.«s220.4», "c/3", some 22⟩], quote := "period applicable to the transaction under" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s220.123», "h", some 7⟩, rules := [{ kind := .other, who := "Board of Governors", what := "interpret unissued security rule and distinguish mutual fund shares", refs := [⟨UsLaw.Cfr.T12.«s220.4», "c/3", some 22⟩, ⟨UsLaw.Cfr.T12.«s220.118», "", none⟩], quote := "purpose of the provision: * * *" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s220.123», "h/i", some 8⟩, rules := [{ kind := .effect, who := "nonconvertible debt and preferred stock", what := "not regarded as issued until delivered to institutional purchaser", quote := "should not be regarded as having" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s220.123», "i", some 8⟩, rules := [{ kind := .effect, who := "nonconvertible debt and preferred stock", what := "not regarded as issued until delivered to institutional purchaser", quote := "should not be regarded as having" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_124 : Coverage :=

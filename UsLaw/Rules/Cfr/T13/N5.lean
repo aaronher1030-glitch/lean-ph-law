@@ -576,7 +576,7 @@ noncomputable def c_s120_465 : Coverage :=
         { kind := .duty, who := "SBA Supervised Lender", what := "pay civil penalty within 30 days of written decision or direction", cond := ["penalty remains due on reconsideration"], when := "within 30 days of decision", refs := [⟨UsLaw.Cfr.T13.«s120.465», "g", some 17⟩], quote := "pay to SBA the civil penalty" },
         { kind := .effect, who := "civil penalties", what := "continue to accrue while reconsideration request is pending", refs := [⟨UsLaw.Cfr.T13.«s120.465», "g", some 17⟩], quote := "continue to accrue while the reconsideration" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s120.465», "h", some 18⟩, rules := [{ kind := .power, who := "SBA", what := "seek additional legal remedies for failure to timely file reports", quote := "SBA may seek additional remedies for" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.465», "h/i", some 19⟩, rules := [{ kind := .exemption, who := "affiliate of SBLC procuring >= 10% purchases from small manufacturers", what := "civil penalties under section do not apply", amt := ">= 10%", refs := [⟨UsLaw.Cfr.T13.«s120.465», "", none⟩], quote := "Civil penalties under this section do" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s120.465», "i", some 19⟩, rules := [{ kind := .exemption, who := "affiliate of SBLC procuring >= 10% purchases from small manufacturers", what := "civil penalties under section do not apply", amt := ">= 10%", refs := [⟨UsLaw.Cfr.T13.«s120.465», "", none⟩], quote := "Civil penalties under this section do" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s120_466 : Coverage :=

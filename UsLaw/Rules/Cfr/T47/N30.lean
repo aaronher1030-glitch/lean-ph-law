@@ -915,7 +915,7 @@ noncomputable def c_s32_1220 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s32.1220», "g", some 10⟩, rules := [{ kind := .duty, who := "carrier", what := "charge delayed material bill interest to Account 7500", refs := [⟨UsLaw.Cfr.T47.«s32.7500», "", none⟩], quote := "Interest paid on material bills, the" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.1220», "h", some 11⟩, rules := [{ kind := .duty, who := "carrier", what := "take material and supplies inventories periodically under GAAP", quote := "Inventories of material and supplies shall" },
         { kind := .effect, who := "Account 6512", what := "charged or credited for material inventory adjustments", refs := [⟨UsLaw.Cfr.T47.«s32.6512», "", none⟩], quote := "The adjustments to this account shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.1220», "h/i", some 12⟩, rules := [{ kind := .effect, who := "Subaccount 1220.2", what := "includes cost of items purchased for resale or lease", quote := "This subaccount shall include the cost" },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.1220», "i", some 12⟩, rules := [{ kind := .effect, who := "Subaccount 1220.2", what := "includes cost of items purchased for resale or lease", quote := "This subaccount shall include the cost" },
         { kind := .effect, who := "Account 5280", what := "charged and credited for inventory shortages and overages", refs := [⟨UsLaw.Cfr.T47.«s32.5280», "", none⟩], quote := "Inventory shortage and overage shall be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 

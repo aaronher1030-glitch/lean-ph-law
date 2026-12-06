@@ -1160,9 +1160,9 @@ noncomputable def c_s780_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s780.9», "g/2", some 17⟩, rules := [{ kind := .duty, who := "State Executive Director", what := "select qualified mediator and provide written notice of fees", cond := ["resources are available for mediation"], refs := [⟨UsLaw.Cfr.T7.«s780.9», "g", some 15⟩], quote := "State Executive Director will select" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s780.9», "g/3", some 18⟩, rules := [{ kind := .permission, who := "FSA", what := "give notice of mediation to interested and third parties", cond := ["participant accepts mediation"], refs := [⟨UsLaw.Cfr.T7.«s780.9», "g", some 15⟩], quote := "FSA may give notice of the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s780.9», "h", some 19⟩, rules := [{ kind := .effect, who := "mediation", what := "ends on mediator date or written notice of impasse", quote := "Mediation will be considered to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "h/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "h/i/1", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "be designated mediator if previously served as party advocate", refs := [⟨UsLaw.Cfr.T7.«s780.9», "h/i", some 20⟩], quote := "No person shall be designated as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "h/i/2", some 22⟩, rules := [{ kind := .duty, who := "mediator", what := "agree not to serve thereafter as advocate for participant", refs := [⟨UsLaw.Cfr.T7.«s780.9», "h/i", some 20⟩], quote := "mediator shall agree not to serve" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "i/1", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "be designated mediator if previously served as party advocate", refs := [⟨UsLaw.Cfr.T7.«s780.9», "i", some 20⟩], quote := "No person shall be designated as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s780.9», "i/2", some 22⟩, rules := [{ kind := .duty, who := "mediator", what := "agree not to serve thereafter as advocate for participant", refs := [⟨UsLaw.Cfr.T7.«s780.9», "i", some 20⟩], quote := "mediator shall agree not to serve" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s781_1 : Coverage :=

@@ -84,7 +84,7 @@ noncomputable def c_s681_490 : Coverage :=
 noncomputable def c_s681_500 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s681.500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s681.500», "", none⟩, rules := [{ kind := .definition, who := "financial literacy education", what := "program element that may include specified financial education activities", refs := [⟨UsLaw.Cfr.T20.«s681.500», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s681.500», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s681.500», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s681.500», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s681.500», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s681.500», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s681.500», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s681.500», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s681.500», "h/i", some 8⟩], quote := "financial literacy education program element may" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s681.500», "", none⟩, rules := [{ kind := .definition, who := "financial literacy education", what := "program element that may include specified financial education activities", refs := [⟨UsLaw.Cfr.T20.«s681.500», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s681.500», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s681.500», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s681.500», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s681.500», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s681.500», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s681.500», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s681.500», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s681.500», "i", some 8⟩], quote := "financial literacy education program element may" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "c", some 2⟩, rules := [] },
@@ -93,7 +93,7 @@ noncomputable def c_s681_500 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.500», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s681.500», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s681.500», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s681_510 : Coverage :=
@@ -1504,7 +1504,7 @@ noncomputable def c_s684_310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s684.310», "g/4", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s684.310», "g/5", some 29⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s684.310», "h", some 30⟩, rules := [{ kind := .permission, who := "participant", what := "be enrolled in multiple activities simultaneously or sequentially", quote := "Participants may be enrolled in more than" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s684.310», "h/i", some 31⟩, rules := [{ kind := .permission, who := "INA program grantee", what := "provide services to participant in any sequence", quote := "Services may be provided to a participant" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s684.310», "i", some 31⟩, rules := [{ kind := .permission, who := "INA program grantee", what := "provide services to participant in any sequence", quote := "Services may be provided to a participant" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s684_320 : Coverage :=

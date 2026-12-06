@@ -231,7 +231,7 @@ noncomputable def c_s801_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s801.2», "f", some 7⟩, rules := [{ kind := .definition, who := "manufacture, dispense, distribute, and deliver", what := "meanings set forth in Controlled Substances Act 21 USC 812", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "meanings set forth in the Controlled" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s801.2», "g", some 8⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Labor or authorized representative", quote := "Secretary means the Secretary of Labor" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s801.2», "h", some 9⟩, rules := [{ kind := .definition, who := "Wage and Hour Division", what := "DOL organizational unit assigned EPPA enforcement and administration", quote := "Wage and Hour Division means the organizational" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division or representative", quote := "Administrator means the Administrator of the Wage" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s801.2», "i", some 10⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Wage and Hour Division or representative", quote := "Administrator means the Administrator of the Wage" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s801_20 : Coverage :=

@@ -318,7 +318,7 @@ noncomputable def c_s327_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s327.1», "g", some 6⟩, rules := [{ kind := .effect, who := "violation of part 327", what := "constitutes separate violation for each calendar day", quote := "constitute a separate violation for each" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s327.1», "h", some 7⟩, rules := [{ kind := .effect, who := "operator", what := "presumed responsible for vehicle, vessel, or aircraft use", quote := "presumed to be responsible for its" },
         { kind := .effect, who := "owner", what := "presumed responsible if operator cannot be determined", cond := ["operator cannot be determined"], refs := [⟨UsLaw.Cfr.T36.«s327.25», "", none⟩], quote := "will be presumed responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s327.1», "h/i", some 8⟩, rules := [{ kind := .effect, who := "registered user", what := "presumed responsible for use of facility", refs := [⟨UsLaw.Cfr.T36.«s327.25», "", none⟩], quote := "presumed to be responsible for its" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s327.1», "i", some 8⟩, rules := [{ kind := .effect, who := "registered user", what := "presumed responsible for use of facility", refs := [⟨UsLaw.Cfr.T36.«s327.25», "", none⟩], quote := "presumed to be responsible for its" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s327_10 : Coverage :=
@@ -874,7 +874,7 @@ noncomputable def c_s330_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s330.8», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s330.8», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s330.8», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s330.8», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s330.8», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s331_1 : Coverage :=

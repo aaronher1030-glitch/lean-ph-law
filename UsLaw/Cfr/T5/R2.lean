@@ -1194,7 +1194,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T5.«s550.1203», "g", some 6⟩, ⟨UsLaw.Usc.T5.«s6304», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1203», "h", some 7⟩, ⟨UsLaw.Usc.T5.«s6308», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1203», "h", some 7⟩, ⟨UsLaw.Usc.T5.«s3392», "c", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T5.«s550.1203», "h/i", some 8⟩, ⟨UsLaw.Cfr.T5.«s630.204», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T5.«s550.1203», "i", some 8⟩, ⟨UsLaw.Cfr.T5.«s630.204», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1204», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s550.1203», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1204», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s550.114», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1204», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s551.531», "d", some 3⟩⟩,

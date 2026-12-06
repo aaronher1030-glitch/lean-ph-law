@@ -38,7 +38,7 @@ noncomputable def c_s441_303 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s441.303», "f/10", some 19⟩, rules := [{ kind := .duty, who := "State", what := "separately compute component service costs and utilization", refs := [⟨UsLaw.Cfr.T42.«s441.303», "f/10", some 19⟩], quote := "State must continue to compute separately the" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s441.303», "g", some 20⟩, rules := [{ kind := .permission, who := "State", what := "provide independent assessment of quality, access, and cost-neutrality", refs := [⟨UsLaw.Cfr.T42.«s441.303», "g", some 20⟩], quote := "State, at its option, may provide for" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s441.303», "h", some 21⟩, rules := [{ kind := .duty, who := "State", what := "explain why habilitation services unavailable under cited federal laws", refs := [⟨UsLaw.Cfr.T42.«s441.303», "h", some 21⟩, ⟨UsLaw.Cfr.T42.«s440.180», "c", some 14⟩], quote := "explanation of why these services are not" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s441.303», "h/i", some 22⟩, rules := [{ kind := .duty, who := "State", what := "explain non-IMD placement and provide age group", refs := [⟨UsLaw.Cfr.T42.«s441.303», "h/i", some 22⟩], quote := "explanation of why these individuals would not" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s441.303», "i", some 22⟩, rules := [{ kind := .duty, who := "State", what := "explain non-IMD placement and provide age group", refs := [⟨UsLaw.Cfr.T42.«s441.303», "i", some 22⟩], quote := "explanation of why these individuals would not" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s441_304 : Coverage :=
@@ -238,7 +238,7 @@ noncomputable def c_s441_351 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s441.351», "g", some 9⟩, rules := [{ kind := .duty, who := "State", what := "assure review of valid statistical sample monthly", quote := "assure that the State agency maintain" },
         { kind := .duty, who := "Medicaid agency", what := "implement immediate corrective action procedures", when := "services do not comport with needs", quote := "agency must implement immediate corrective action" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s441.351», "h", some 10⟩, rules := [{ kind := .duty, who := "State", what := "describe group or groups offered services", quote := "describe the group or groups of individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s441.351», "h/i", some 11⟩, rules := [{ kind := .duty, who := "State", what := "assure expenditures do not exceed APEL", refs := [⟨UsLaw.Cfr.T42.«s440.180», "", none⟩, ⟨UsLaw.Cfr.T42.«s440.181», "", none⟩, ⟨UsLaw.Cfr.T42.«s441.354», "", none⟩], quote := "assure that the total amount expended" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s441.351», "i", some 11⟩, rules := [{ kind := .duty, who := "State", what := "assure expenditures do not exceed APEL", refs := [⟨UsLaw.Cfr.T42.«s440.180», "", none⟩, ⟨UsLaw.Cfr.T42.«s440.181», "", none⟩, ⟨UsLaw.Cfr.T42.«s441.354», "", none⟩], quote := "assure that the total amount expended" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s441_352 : Coverage :=
@@ -1713,7 +1713,7 @@ noncomputable def c_s447_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s447.10», "g/2", some 14⟩, rules := [{ kind := .permission, who := "Medicaid agency", what := "make payment to facility where service provided under contract", cond := ["practitioner contracted facility to submit claims"], quote := "The facility in which the service" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.10», "g/3", some 15⟩, rules := [{ kind := .permission, who := "Medicaid agency", what := "make payment to organized health care delivery system under contract", cond := ["practitioner contracted system to submit claims"], quote := "A foundation, plan, or similar organization" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.10», "h", some 16⟩, rules := [{ kind := .prohibition, who := "Medicaid agency", what := "must not make payment to or through a factor", quote := "Payment for any service furnished to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s447.10», "h/i", some 17⟩, rules := [{ kind := .exemption, who := "Medicaid agency", what := "payment prohibition does not apply to third-party practitioner benefit payments", cond := ["practitioner voluntarily consents"], refs := [⟨UsLaw.Cfr.T42.«s447.10», "d", some 3⟩], quote := "The payment prohibition in section 1902(a)(32)" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s447.10», "i", some 17⟩, rules := [{ kind := .exemption, who := "Medicaid agency", what := "payment prohibition does not apply to third-party practitioner benefit payments", cond := ["practitioner voluntarily consents"], refs := [⟨UsLaw.Cfr.T42.«s447.10», "d", some 3⟩], quote := "The payment prohibition in section 1902(a)(32)" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s447_15 : Coverage :=

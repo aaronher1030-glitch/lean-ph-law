@@ -1008,7 +1008,7 @@ noncomputable def c_s1221_108 : Coverage :=
         { kind := .duty, who := "Board", what := "confirm telephone votes in writing promptly and record in minutes", quote := "All telephone votes shall be confirmed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1221.108», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "vote by proxy", quote := "There shall be no voting by" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1221.108», "h", some 7⟩, rules := [{ kind := .effect, who := "chairperson", what := "chairperson is a voting representative", quote := "The chairperson shall be a voting" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.108», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct organization and meeting procedures in accordance with bylaws", quote := "shall be in accordance with its" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1221.108», "i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct organization and meeting procedures in accordance with bylaws", quote := "shall be in accordance with its" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1221_109 : Coverage :=

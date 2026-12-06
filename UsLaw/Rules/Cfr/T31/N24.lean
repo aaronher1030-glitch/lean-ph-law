@@ -482,7 +482,7 @@ noncomputable def c_s901_8 : Coverage :=
 noncomputable def c_s901_9 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s901.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s901.9», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies", what := "charge interest, penalties, and administrative costs", exc := ["provided in paragraphs (g), (h), (i)"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Cfr.T31.«s901.9», "g", some 9⟩, ⟨UsLaw.Cfr.T31.«s901.9», "h", some 10⟩, ⟨UsLaw.Cfr.T31.«s901.9», "h/i", some 11⟩], quote := "agencies shall charge interest, penalties, and" },
+      { loc := ⟨UsLaw.Cfr.T31.«s901.9», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies", what := "charge interest, penalties, and administrative costs", exc := ["provided in paragraphs (g), (h), (i)"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Cfr.T31.«s901.9», "g", some 9⟩, ⟨UsLaw.Cfr.T31.«s901.9», "h", some 10⟩, ⟨UsLaw.Cfr.T31.«s901.9», "i", some 11⟩], quote := "agencies shall charge interest, penalties, and" },
         { kind := .duty, who := "agency", what := "mail or hand-deliver written notice to debtor", exc := ["requirements included in agreement"], quote := "An agency shall mail or hand-deliver" },
         { kind := .effect, who := "charges", what := "accrue until debt paid in full or resolved", quote := "These charges shall continue to accrue until" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s901.9», "b", some 1⟩, rules := [] },
@@ -506,7 +506,7 @@ noncomputable def c_s901_9 : Coverage :=
         { kind := .permission, who := "agencies", what := "extend 30-day period on case-by-case basis", quote := "Agencies may extend this 30-day period" },
         { kind := .permission, who := "agencies", what := "waive interest, penalties, and costs in whole/part", cond := ["under compromise standards, inequitable, or not best interest"], quote := "agencies may waive interest, penalties, and" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s901.9», "h", some 10⟩, rules := [{ kind := .duty, who := "agencies", what := "set forth regulations on non-imposition during suspension", quote := "Agencies shall set forth in their regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s901.9», "h/i", some 11⟩, rules := [{ kind := .power, who := "agencies", what := "impose interest and charges under common law", cond := ["debts not subject to 31 U.S.C. 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Agencies are authorized to impose interest" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s901.9», "i", some 11⟩, rules := [{ kind := .power, who := "agencies", what := "impose interest and charges under common law", cond := ["debts not subject to 31 U.S.C. 3717"], refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Agencies are authorized to impose interest" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s902_1 : Coverage :=
@@ -805,9 +805,9 @@ noncomputable def c_s92_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s92.12», "f", some 10⟩, rules := [{ kind := .definition, who := "Days", what := "means calendar days unless otherwise stated", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s92.12», "g", some 11⟩, rules := [{ kind := .definition, who := "Person", what := "means an individual or any other entity or institution", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s92.12», "h", some 12⟩, rules := [{ kind := .definition, who := "Respondent", what := "means a person named in an Initial Notice of Assessment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "h/i", some 13⟩, rules := [{ kind := .definition, who := "Symbol", what := "means design or graphic used by Mint or Treasury Department", refs := [⟨UsLaw.Cfr.T31.«s92.12», "h/i/1", some 14⟩, ⟨UsLaw.Cfr.T31.«s92.12», "h/i/2", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "h/i/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "h/i/2", some 15⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "i", some 13⟩, rules := [{ kind := .definition, who := "Symbol", what := "means design or graphic used by Mint or Treasury Department", refs := [⟨UsLaw.Cfr.T31.«s92.12», "i/1", some 14⟩, ⟨UsLaw.Cfr.T31.«s92.12», "i/2", some 15⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "i/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s92.12», "i/2", some 15⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s92_13 : Coverage :=

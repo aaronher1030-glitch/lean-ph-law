@@ -31,6 +31,15 @@ import UsLaw.Usc.T7.S0
 namespace UsLaw.Rules.Cfr.T40.N89
 open UsLaw
 
+noncomputable def c_s1090_275 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s1090.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s1090.275», "a", some 0⟩, rules := [{ kind := .duty, who := "ethanol denaturant for DFE", what := "be composed solely of C, H, N, O, and S", quote := "must be composed solely of carbon, hydrogen" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1090.275», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1090.275», "b/1", some 2⟩, rules := [{ kind := .duty, who := "certified ethanol denaturant", what := "contain maximum 330 ppm sulfur or stated lower value", amt := "330 ppm", refs := [⟨UsLaw.Cfr.T40.«s1090.275», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s1090.275», "b", some 1⟩], quote := "Maximum 330 ppm." }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1090.275», "b/2", some 3⟩, rules := [{ kind := .duty, who := "certified ethanol denaturant", what := "be produced using only PCG, blendstocks, or NGLs", refs := [⟨UsLaw.Cfr.T40.«s1090.275», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s1090.275», "b", some 1⟩], quote := "Only PCG, gasoline blendstocks, or NGLs" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s1090_285 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s1090.285»,
     items := [
@@ -2093,7 +2102,7 @@ noncomputable def c_s113_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s113.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Onshore Oil Storage Facility", what := "non-submerged land facility excluding motor vehicles and rolling stock", quote := "Onshore Oil Storage Facility means any" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s113.3», "g", some 6⟩, rules := [{ kind := .definition, who := "On-Scene Coordinator", what := "single Federal representative designated pursuant to National Contingency Plan", quote := "On-Scene Coordinator is the single Federal" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s113.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Oil", what := "oil of any kind or in any form", quote := "Oil means oil of any kind" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s113.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Remove or removal", what := "removal of oil from water/shorelines or mitigating damage", quote := "Remove or removal means the removal" },
+      { loc := ⟨UsLaw.Cfr.T40.«s113.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Remove or removal", what := "removal of oil from water/shorelines or mitigating damage", quote := "Remove or removal means the removal" },
         { kind := .definition, who := "undefined terms", what := "meanings assigned them by section 311(a) of the Act", quote := "terms not otherwise defined herein shall" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -2646,37 +2655,12 @@ noncomputable def c_s12_111 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s12.111», "", none⟩, rules := [{ kind := .duty, who := "EPA", what := "make available information regarding protections against discrimination under section 504", quote := "agency shall make available to employees," }] }],
     worded := [none] }
 
-noncomputable def c_s12_130 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s12.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "a", some 0⟩, rules := [{ kind := .prohibition, who := "EPA", what := "exclude, deny benefits to, or discriminate against qualified handicapped individuals", quote := "No qualified individual with handicaps shall," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "EPA", what := "discriminate against qualified handicapped individuals regarding aids, benefits, or services", quote := "agency, in providing any aid, benefit," }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/1/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "EPA", what := "deny qualified individual with handicaps opportunity to participate in nonseparate programs", quote := "agency may not deny a qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/3", some 10⟩, rules := [{ kind := .prohibition, who := "EPA", what := "utilize discriminatory criteria or methods of administration", quote := "agency may not, directly or through" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/3/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/3/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/4", some 13⟩, rules := [{ kind := .prohibition, who := "EPA", what := "select facility sites having discriminatory purpose or effect", quote := "agency may not, in determining the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/5", some 16⟩, rules := [{ kind := .prohibition, who := "EPA", what := "use discriminatory criteria in selecting procurement contractors", quote := "agency, in the selection of procurement" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "b/6", some 17⟩, rules := [{ kind := .prohibition, who := "EPA", what := "administer licensing or certification programs in a discriminatory manner", quote := "agency may not administer a licensing" },
-        { kind := .exemption, who := "licensed or certified entities", what := "programs or activities of licensees or certified entities from this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "c", some 18⟩, rules := [{ kind := .exemption, who := "EPA", what := "statutory or executive exclusions for specific classes of handicapped persons", quote := "exclusion of nonhandicapped persons from the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s12.130», "d", some 19⟩, rules := [{ kind := .duty, who := "EPA", what := "administer programs in most integrated setting appropriate", quote := "agency shall administer programs and activities" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def all : List Coverage := [c_s1090_285, c_s1090_290, c_s1090_295, c_s1090_297, c_s1090_300, c_s1090_305, c_s1090_310, c_s1090_315, c_s1090_320, c_s1090_325, c_s1090_5, c_s1090_50, c_s1090_500, c_s1090_505, c_s1090_510, c_s1090_515, c_s1090_520, c_s1090_55, c_s1090_600, c_s1090_605, c_s1090_610, c_s1090_615, c_s1090_620, c_s1090_625, c_s1090_630, c_s1090_635, c_s1090_640, c_s1090_645, c_s1090_650, c_s1090_700, c_s1090_705, c_s1090_710, c_s1090_715, c_s1090_720, c_s1090_725, c_s1090_730, c_s1090_735, c_s1090_740, c_s1090_745, c_s1090_80, c_s1090_800, c_s1090_805, c_s1090_810, c_s1090_815, c_s1090_820, c_s1090_85, c_s1090_90, c_s1090_900, c_s1090_905, c_s1090_910, c_s1090_915, c_s1090_920, c_s1090_925, c_s1090_930, c_s1090_935, c_s1090_95, c_s11_1, c_s11_2, c_s11_3, c_s11_4, c_s11_5, c_s11_6, c_s110_1, c_s110_2, c_s110_3, c_s110_4, c_s110_5, c_s110_6, c_s112_1, c_s112_10, c_s112_11, c_s112_12, c_s112_2, c_s112_20, c_s112_21, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_2, c_s113_3, c_s113_4, c_s113_5, c_s113_6, c_s116_1, c_s116_2, c_s116_3, c_s116_4, c_s117_1, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_2, c_s117_21, c_s117_23, c_s117_3, c_s118_1, c_s118_10, c_s118_11, c_s118_12, c_s118_13, c_s118_2, c_s118_3, c_s118_4, c_s118_5, c_s118_6, c_s118_7, c_s118_8, c_s118_9, c_s12_101, c_s12_102, c_s12_103, c_s12_110, c_s12_111, c_s12_130]
+noncomputable def all : List Coverage := [c_s1090_275, c_s1090_285, c_s1090_290, c_s1090_295, c_s1090_297, c_s1090_300, c_s1090_305, c_s1090_310, c_s1090_315, c_s1090_320, c_s1090_325, c_s1090_5, c_s1090_50, c_s1090_500, c_s1090_505, c_s1090_510, c_s1090_515, c_s1090_520, c_s1090_55, c_s1090_600, c_s1090_605, c_s1090_610, c_s1090_615, c_s1090_620, c_s1090_625, c_s1090_630, c_s1090_635, c_s1090_640, c_s1090_645, c_s1090_650, c_s1090_700, c_s1090_705, c_s1090_710, c_s1090_715, c_s1090_720, c_s1090_725, c_s1090_730, c_s1090_735, c_s1090_740, c_s1090_745, c_s1090_80, c_s1090_800, c_s1090_805, c_s1090_810, c_s1090_815, c_s1090_820, c_s1090_85, c_s1090_90, c_s1090_900, c_s1090_905, c_s1090_910, c_s1090_915, c_s1090_920, c_s1090_925, c_s1090_930, c_s1090_935, c_s1090_95, c_s11_1, c_s11_2, c_s11_3, c_s11_4, c_s11_5, c_s11_6, c_s110_1, c_s110_2, c_s110_3, c_s110_4, c_s110_5, c_s110_6, c_s112_1, c_s112_10, c_s112_11, c_s112_12, c_s112_2, c_s112_20, c_s112_21, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1, c_s113_2, c_s113_3, c_s113_4, c_s113_5, c_s113_6, c_s116_1, c_s116_2, c_s116_3, c_s116_4, c_s117_1, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_2, c_s117_21, c_s117_23, c_s117_3, c_s118_1, c_s118_10, c_s118_11, c_s118_12, c_s118_13, c_s118_2, c_s118_3, c_s118_4, c_s118_5, c_s118_6, c_s118_7, c_s118_8, c_s118_9, c_s12_101, c_s12_102, c_s12_103, c_s12_110, c_s12_111]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1090_285, c_s1090_290, c_s1090_295, c_s1090_297, c_s1090_300, c_s1090_305, c_s1090_310, c_s1090_315, c_s1090_320, c_s1090_325, c_s1090_5, c_s1090_50, c_s1090_500, c_s1090_505, c_s1090_510, c_s1090_515, c_s1090_520, c_s1090_55, c_s1090_600, c_s1090_605, c_s1090_610, c_s1090_615, c_s1090_620, c_s1090_625, c_s1090_630, c_s1090_635, c_s1090_640, c_s1090_645].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1090_650, c_s1090_700, c_s1090_705, c_s1090_710, c_s1090_715, c_s1090_720, c_s1090_725, c_s1090_730, c_s1090_735, c_s1090_740, c_s1090_745, c_s1090_80, c_s1090_800, c_s1090_805, c_s1090_810, c_s1090_815, c_s1090_820, c_s1090_85, c_s1090_90, c_s1090_900, c_s1090_905].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1090_275, c_s1090_285, c_s1090_290, c_s1090_295, c_s1090_297, c_s1090_300, c_s1090_305, c_s1090_310, c_s1090_315, c_s1090_320, c_s1090_325, c_s1090_5, c_s1090_50, c_s1090_500, c_s1090_505, c_s1090_510, c_s1090_515, c_s1090_520, c_s1090_55, c_s1090_600, c_s1090_605, c_s1090_610, c_s1090_615, c_s1090_620, c_s1090_625, c_s1090_630, c_s1090_635, c_s1090_640].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1090_645, c_s1090_650, c_s1090_700, c_s1090_705, c_s1090_710, c_s1090_715, c_s1090_720, c_s1090_725, c_s1090_730, c_s1090_735, c_s1090_740, c_s1090_745, c_s1090_80, c_s1090_800, c_s1090_805, c_s1090_810, c_s1090_815, c_s1090_820, c_s1090_85, c_s1090_90, c_s1090_900, c_s1090_905].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1090_910, c_s1090_915, c_s1090_920, c_s1090_925, c_s1090_930, c_s1090_935, c_s1090_95, c_s11_1, c_s11_2, c_s11_3, c_s11_4, c_s11_5, c_s11_6, c_s110_1, c_s110_2, c_s110_3, c_s110_4, c_s110_5, c_s110_6, c_s112_1, c_s112_10, c_s112_11, c_s112_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s112_2, c_s112_20, c_s112_21, c_s112_3, c_s112_4, c_s112_5, c_s112_6, c_s112_7, c_s112_8, c_s112_9, c_s113_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s113_2, c_s113_3, c_s113_4, c_s113_5, c_s113_6, c_s116_1, c_s116_2, c_s116_3, c_s116_4, c_s117_1, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_2, c_s117_21, c_s117_23, c_s117_3, c_s118_1, c_s118_10, c_s118_11, c_s118_12, c_s118_13, c_s118_2, c_s118_3, c_s118_4, c_s118_5, c_s118_6, c_s118_7, c_s118_8, c_s118_9, c_s12_101, c_s12_102, c_s12_103, c_s12_110, c_s12_111, c_s12_130].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s113_2, c_s113_3, c_s113_4, c_s113_5, c_s113_6, c_s116_1, c_s116_2, c_s116_3, c_s116_4, c_s117_1, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_2, c_s117_21, c_s117_23, c_s117_3, c_s118_1, c_s118_10, c_s118_11, c_s118_12, c_s118_13, c_s118_2, c_s118_3, c_s118_4, c_s118_5, c_s118_6, c_s118_7, c_s118_8, c_s118_9, c_s12_101, c_s12_102, c_s12_103, c_s12_110, c_s12_111].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N89

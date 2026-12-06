@@ -343,7 +343,7 @@ noncomputable def c_s982_39 : Coverage :=
         { kind := .duty, who := "Board", what := "file reports of all audits with Secretary", refs := [⟨UsLaw.Cfr.T7.«s982.39», "f", some 5⟩], quote := "file with the Secretary reports of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s982.39», "g", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "investigate hazelnut conditions and assemble data", quote := "investigate the growing, shipping and marketing" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s982.39», "h", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "give Secretary same notice of meetings as members", quote := "give the Secretary the same notice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s982.39», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "furnish report of marketing policy recommendation meetings", refs := [⟨UsLaw.Cfr.T7.«s982.39», "h/i", some 8⟩], quote := "furnish to the Secretary a report" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s982.39», "i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "furnish report of marketing policy recommendation meetings", refs := [⟨UsLaw.Cfr.T7.«s982.39», "i", some 8⟩], quote := "furnish to the Secretary a report" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s982_4 : Coverage :=
@@ -961,7 +961,7 @@ noncomputable def c_s983_164 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s983.164», "f", some 5⟩, rules := [{ kind := .duty, who := "handler of pistachios", what := "file monthly inventory and shipment report with committee", when := "by 10th day of each month", quote := "Each handler of pistachios shall file this" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s983.164», "g", some 6⟩, rules := [{ kind := .duty, who := "handler of pistachios", what := "file producer delivery report with committee", when := "by December 15 of each production year", quote := "Each handler of pistachios shall file this" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s983.164», "h", some 7⟩, rules := [{ kind := .exemption, who := "handlers handling under 5000 lbs", what := "exempt from filing all forms except ACP-4", quote := "Handlers who handle less than 5,000 pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s983.164», "h/i", some 8⟩, rules := [{ kind := .duty, who := "each handler", what := "maintain all pistachio records", when := "for at least 3 years following crop year", quote := "Each handler shall maintain all records" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s983.164», "i", some 8⟩, rules := [{ kind := .duty, who := "each handler", what := "maintain all pistachio records", when := "for at least 3 years following crop year", quote := "Each handler shall maintain all records" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s983_17 : Coverage :=

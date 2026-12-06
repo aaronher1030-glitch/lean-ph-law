@@ -63,7 +63,7 @@ noncomputable def c_s102_37_345 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s102-37.345», "f", some 7⟩, rules := [{ kind := .duty, who := "donee", what := "use property for authorized purpose during restriction period", when := "during the period of restriction", quote := "use the property for an authorized purpose" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-37.345», "g", some 8⟩, rules := [{ kind := .duty, who := "donee", what := "obtain SASP permission before disposing/removing restricted property", when := "during the period of restriction", quote := "obtain permission from the SASP before selling" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s102-37.345», "h", some 9⟩, rules := [{ kind := .duty, who := "donee", what := "report on property use, condition, and location", when := "as required by SASP", quote := "report to the SASP on the use" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-37.345», "h/i", some 10⟩, rules := [{ kind := .right, who := "GSA or SASP", what := "reimbursement from insurance proceeds for damaged restricted property", cond := ["insured loss occurs during restriction period"], quote := "will be entitled to reimbursement out of" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.345», "i", some 10⟩, rules := [{ kind := .right, who := "GSA or SASP", what := "reimbursement from insurance proceeds for damaged restricted property", cond := ["insured loss occurs during restriction period"], quote := "will be entitled to reimbursement out of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s102_37_35 : Coverage :=

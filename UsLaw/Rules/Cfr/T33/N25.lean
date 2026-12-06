@@ -956,8 +956,8 @@ noncomputable def c_s148_252 : Coverage :=
         { kind := .duty, who := "person requesting a subpoena", what := "pay witness fees", refs := [⟨UsLaw.Cfr.T33.«s148.252», "f", some 11⟩], quote := "person requesting the subpoena must pay" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s148.252», "g", some 12⟩, rules := [{ kind := .duty, who := "party serving a subpoena", what := "include one-day check plus mileage or form SF-1157", when := "serving a subpoena", quote := "party must include witness fees in the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s148.252», "h", some 13⟩, rules := [{ kind := .right, who := "person served with a subpoena", what := "move to quash within 10 days of service", when := "within 10 days from service", quote := "has 10 days from the time" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s148.252», "h/i", some 14⟩, rules := [{ kind := .power, who := "ALJ", what := "decide whether judicial enforcement of subpoena is necessary", cond := ["person does not comply with subpoena"], quote := "ALJ decides whether judicial enforcement" },
-        { kind := .power, who := "Commandant (CG-5P)", what := "review ALJ decision on judicial enforcement", cond := ["ALJ decides judicial enforcement is necessary"], refs := [⟨UsLaw.Cfr.T33.«s148.252», "h/i", some 14⟩], quote := "Commandant (CG-5P) reviews this decision" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s148.252», "i", some 14⟩, rules := [{ kind := .power, who := "ALJ", what := "decide whether judicial enforcement of subpoena is necessary", cond := ["person does not comply with subpoena"], quote := "ALJ decides whether judicial enforcement" },
+        { kind := .power, who := "Commandant (CG-5P)", what := "review ALJ decision on judicial enforcement", cond := ["ALJ decides judicial enforcement is necessary"], refs := [⟨UsLaw.Cfr.T33.«s148.252», "i", some 14⟩], quote := "Commandant (CG-5P) reviews this decision" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s148_254 : Coverage :=

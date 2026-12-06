@@ -1047,9 +1047,9 @@ noncomputable def c_s249_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s249.33», "g/2", some 37⟩, rules := [{ kind := .effect, who := "segregated account inflow amount", what := "difference between calculation date and 30-day fair value", cond := ["30-day required balance is less than calculation date"], refs := [⟨UsLaw.Cfr.T12.«s249.33», "g", some 35⟩, ⟨UsLaw.Cfr.T12.«s249.32», "", none⟩, ⟨UsLaw.Cfr.T12.«s249.33», "", none⟩], quote := "the difference is the segregated account inflow" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s249.33», "g/3", some 38⟩, rules := [{ kind := .effect, who := "segregated account inflow amount", what := "zero", cond := ["30-day required balance is more than calculation date"], amt := "0", refs := [⟨UsLaw.Cfr.T12.«s249.33», "g", some 35⟩, ⟨UsLaw.Cfr.T12.«s249.32», "", none⟩, ⟨UsLaw.Cfr.T12.«s249.33», "", none⟩], quote := "the segregated account inflow amount is zero" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s249.33», "h", some 39⟩, rules := [{ kind := .effect, who := "Board-regulated institution inflow amount", what := "includes zero percent of other cash inflow amounts", amt := "0%", refs := [⟨UsLaw.Cfr.T12.«s249.33», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s249.33», "c", some 10⟩, ⟨UsLaw.Cfr.T12.«s249.33», "d", some 11⟩, ⟨UsLaw.Cfr.T12.«s249.33», "e", some 14⟩, ⟨UsLaw.Cfr.T12.«s249.33», "f/1", some 16⟩, ⟨UsLaw.Cfr.T12.«s249.33», "f/2", some 24⟩, ⟨UsLaw.Cfr.T12.«s249.33», "g", some 35⟩], quote := "includes zero percent of other cash inflow" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "h/i", some 40⟩, rules := [{ kind := .effect, who := "intragroup transaction inflows", what := "excluded from inflow amounts set forth in section", refs := [⟨UsLaw.Cfr.T12.«s249.33», "h/i/1", some 41⟩, ⟨UsLaw.Cfr.T12.«s249.33», "h/i/2", some 42⟩], quote := "The inflow amounts set forth in this" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "h/i/1", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "h/i/2", some 42⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "i", some 40⟩, rules := [{ kind := .effect, who := "intragroup transaction inflows", what := "excluded from inflow amounts set forth in section", refs := [⟨UsLaw.Cfr.T12.«s249.33», "i/1", some 41⟩, ⟨UsLaw.Cfr.T12.«s249.33», "i/2", some 42⟩], quote := "The inflow amounts set forth in this" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "i/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s249.33», "i/2", some 42⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
 
 noncomputable def c_s249_34 : Coverage :=
@@ -1975,7 +1975,7 @@ noncomputable def c_s25_62 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s25.62», "f", some 21⟩, rules := [{ kind := .definition, who := "Host state loan-to-deposit ratio", what := "ratio of total host state loans to deposits for home-state banks", refs := [⟨UsLaw.Usc.T12.«s1813», "a/1", some 1⟩], quote := "Host state loan-to-deposit ratio generally means" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s25.62», "g", some 22⟩, rules := [{ kind := .definition, who := "Out-of-State bank or savings association holding company", what := "holding company whose home State is another State", quote := "Out-of-State bank or savings association holding" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s25.62», "h", some 23⟩, rules := [{ kind := .definition, who := "State", what := "state as defined in 12 U.S.C. 1813(a)(3)", refs := [⟨UsLaw.Usc.T12.«s1813», "a/3", some 7⟩], quote := "State means state as that term" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s25.62», "h/i", some 24⟩, rules := [{ kind := .definition, who := "Statewide loan-to-deposit ratio", what := "ratio of loans to deposits in state with covered interstate branch", quote := "Statewide loan-to-deposit ratio means" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s25.62», "i", some 24⟩, rules := [{ kind := .definition, who := "Statewide loan-to-deposit ratio", what := "ratio of loans to deposits in state with covered interstate branch", quote := "Statewide loan-to-deposit ratio means" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s25_63 : Coverage :=
@@ -2178,7 +2178,7 @@ noncomputable def c_s250_220 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s250.220», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s250.220», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s250.220», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s250.220», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "member bank acting as trustee", what := "not violate section 20 of the Banking Act of 1933", cond := ["trustee does not vote fund shares", "trustee does not control fund elections"], refs := [⟨UsLaw.Usc.T12.«s377», "", none⟩], quote := "would not involve a violation of the statute" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s250.220», "i", some 8⟩, rules := [{ kind := .exemption, who := "member bank acting as trustee", what := "not violate section 20 of the Banking Act of 1933", cond := ["trustee does not vote fund shares", "trustee does not control fund elections"], refs := [⟨UsLaw.Usc.T12.«s377», "", none⟩], quote := "would not involve a violation of the statute" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s250_221 : Coverage :=

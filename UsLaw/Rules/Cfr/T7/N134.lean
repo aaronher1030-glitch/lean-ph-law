@@ -1360,7 +1360,7 @@ noncomputable def c_s1421_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1421.203», "f/2", some 14⟩, rules := [{ kind := .duty, who := "county committee", what := "notify producer in writing that administrative action will be taken", cond := ["producer committed a violation"], refs := [⟨UsLaw.Cfr.T7.«s1421.203», "f", some 12⟩], quote := "Administrative action will be taken under this" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1421.203», "g", some 15⟩, rules := [{ kind := .effect, who := "producer", what := "liable for repayment of excess LDP, liquidated damages, and interest", cond := ["amount disbursed exceeds authorized amount"], quote := "producer is liable for repayment of such" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1421.203», "h", some 16⟩, rules := [{ kind := .effect, who := "producer", what := "personal liability for joint LDPs is joint and several", refs := [⟨UsLaw.Cfr.T7.«s1421.203», "h", some 16⟩], quote := "personal liability for the amounts specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.203», "h/i", some 17⟩, rules := [{ kind := .power, who := "CCC", what := "waive any or all liquidated damages assessed under paragraph (b)", refs := [⟨UsLaw.Cfr.T7.«s1421.203», "b", some 3⟩], quote := "Any or all of the liquidated damages" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.203», "i", some 17⟩, rules := [{ kind := .power, who := "CCC", what := "waive any or all liquidated damages assessed under paragraph (b)", refs := [⟨UsLaw.Cfr.T7.«s1421.203», "b", some 3⟩], quote := "Any or all of the liquidated damages" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s1421_3 : Coverage :=

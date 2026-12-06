@@ -96,7 +96,7 @@ noncomputable def c_s0_552 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s0.552», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.552», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s0.552», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s0.552», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s0.552», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s0_553 : Coverage :=
@@ -1182,7 +1182,7 @@ noncomputable def c_s1_1162 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s1.1162», "g/2", some 9⟩, rules := [{ kind := .exemption, who := "NCE translator or low power TV party", what := "exempt from regulatory fees or entitled to refund", cond := ["provides proof of NTIA construction funding"], refs := [⟨UsLaw.Cfr.T47.«s1.1162», "g", some 7⟩], quote := "provides proof that it has received funding" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.1162», "g/3", some 10⟩, rules := [{ kind := .exemption, who := "NCE station refunded under section 1.1160", what := "exempt from fees for auxiliary, wireless, common carrier, international stations", cond := ["used in conjunction with NCE translator or station"], refs := [⟨UsLaw.Cfr.T47.«s1.1160», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.1162», "g", some 7⟩], quote := "is exempt from fees for broadcast auxiliary" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.1162», "h", some 11⟩, rules := [{ kind := .exemption, who := "Educational Broadband Service licensee", what := "exempt from regulatory fees for authorizations used with EBS", refs := [⟨UsLaw.Cfr.T47.«s27.1200», "", none⟩, ⟨UsLaw.Cfr.T47.«s74.832», "b", some 9⟩], quote := "exempt from regulatory fees where the authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.1162», "h/i", some 12⟩, rules := [{ kind := .exemption, who := "wireless radio service applicant", what := "exempt from regulatory fee for modifying existing authorization", cond := ["sole purpose of modifying existing authorization"], exc := ["applicant also requests renewal or reinstatement"], quote := "Applications filed in the wireless radio service" },
+      { loc := ⟨UsLaw.Cfr.T47.«s1.1162», "i", some 12⟩, rules := [{ kind := .exemption, who := "wireless radio service applicant", what := "exempt from regulatory fee for modifying existing authorization", cond := ["sole purpose of modifying existing authorization"], exc := ["applicant also requests renewal or reinstatement"], quote := "Applications filed in the wireless radio service" },
         { kind := .duty, who := "wireless radio modification applicant", what := "submit appropriate regulatory fee for renewal or reinstatement request", cond := ["applicant also requests renewal or reinstatement"], quote := "appropriate regulatory fee for such additional request" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 

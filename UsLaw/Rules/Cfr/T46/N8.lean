@@ -1154,11 +1154,11 @@ noncomputable def c_s169_313 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s169.313», "f/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s169.313», "g", some 12⟩, rules := [{ kind := .prohibition, who := "vessel owner or builder", what := "dead end corridors longer than 40 feet", amt := "> 40 feet", quote := "Dead end corridors or the equivalent, more" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "provide escape size adequate for rapid evacuation", quote := "Each means of escape must be of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h/i", some 14⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "configure vertical ladder rungs according to specifications", refs := [⟨UsLaw.Cfr.T46.«s169.313», "h/i/1", some 15⟩, ⟨UsLaw.Cfr.T46.«s169.313», "h/i/2", some 16⟩, ⟨UsLaw.Cfr.T46.«s169.313», "h/i/3", some 17⟩, ⟨UsLaw.Cfr.T46.«s169.313», "h/i/4", some 18⟩], quote := "vertical ladder must have rungs that are" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h/i/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h/i/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h/i/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "h/i/4", some 18⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "i", some 14⟩, rules := [{ kind := .duty, who := "vessel owner or builder", what := "configure vertical ladder rungs according to specifications", refs := [⟨UsLaw.Cfr.T46.«s169.313», "i/1", some 15⟩, ⟨UsLaw.Cfr.T46.«s169.313», "i/2", some 16⟩, ⟨UsLaw.Cfr.T46.«s169.313», "i/3", some 17⟩, ⟨UsLaw.Cfr.T46.«s169.313», "i/4", some 18⟩], quote := "vertical ladder must have rungs that are" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "i/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "i/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "i/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T46.«s169.313», "i/4", some 18⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s169_315 : Coverage :=

@@ -99,7 +99,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T15.«s923.57», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s923.57», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s923.126», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T15.«s923.94», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s930.51», "e", some 7⟩, ⟨UsLaw.Cfr.T15.«s930.51», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T15.«s930.127», "c/3", some 5⟩, ⟨UsLaw.Cfr.T15.«s930.127», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s970.511», "b", some 5⟩, ⟨UsLaw.Cfr.T15.«s970.511», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s971.417», "b", some 5⟩, ⟨UsLaw.Cfr.T15.«s971.417», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T15.«s1500.40», "a", some 0⟩, ⟨UsLaw.Cfr.T15.«s1500.40», "", none⟩⟩,

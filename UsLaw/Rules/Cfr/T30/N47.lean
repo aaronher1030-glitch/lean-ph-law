@@ -543,7 +543,7 @@ noncomputable def c_s57_3203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s57.3203», "g", some 14⟩, rules := [{ kind := .duty, who := "mine operator", what := "torque-test first grouted fixture to 150 foot-pounds", cond := ["grouted fixtures testable by torque"], amt := "150 foot-pounds", quote := "first fixture installed in each work" },
         { kind := .duty, who := "mine operator", what := "test second fixture if first rotates and correct if fails", cond := ["first fixture rotates in hole"], quote := "second fixture shall be tested" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s57.3203», "h", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "establish and use test methods for other fixtures", cond := ["other tensioned and nontensioned fixtures used"], quote := "test methods shall be established and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s57.3203», "h/i", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "certify tests conducted and make available to Secretary", quote := "certify that tests were conducted and" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s57.3203», "i", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "certify tests conducted and make available to Secretary", quote := "certify that tests were conducted and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s57_3360 : Coverage :=

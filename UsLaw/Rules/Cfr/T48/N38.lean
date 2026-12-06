@@ -969,7 +969,7 @@ noncomputable def c_s42_1502 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s42.1502», "g/2/ii/D", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s42.1502», "g/2/ii/E", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s42.1502», "h", some 16⟩, rules := [{ kind := .prohibition, who := "agencies", what := "evaluate performance for contracts awarded under Subpart 8.7", quote := "Agencies shall not evaluate performance for" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s42.1502», "h/i", some 17⟩, rules := [{ kind := .duty, who := "agencies", what := "promptly report contractor information under 42.1503(h)", refs := [⟨UsLaw.Cfr.T48.«s42.1503», "h", some 25⟩], quote := "Agencies shall promptly report other contractor" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s42.1502», "i", some 17⟩, rules := [{ kind := .duty, who := "agencies", what := "promptly report contractor information under 42.1503(h)", refs := [⟨UsLaw.Cfr.T48.«s42.1503», "h", some 25⟩], quote := "Agencies shall promptly report other contractor" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s42_1503 : Coverage :=

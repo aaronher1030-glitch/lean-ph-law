@@ -307,7 +307,7 @@ noncomputable def c_s1_75 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s1.75», "g", some 11⟩, rules := [{ kind := .other, who := "applicant", what := "least restrictive claim should be claim 1 and dependent claims grouped", quote := "least restrictive claim should be presented" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s1.75», "h", some 12⟩, rules := [{ kind := .duty, who := "claim or claims", what := "commence on separate physical sheet or electronic page", quote := "claim or claims must commence on" },
         { kind := .prohibition, who := "sheet including claim or portion", what := "contain other parts of application or other material", quote := "Any sheet including a claim or" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s1.75», "h/i", some 13⟩, rules := [{ kind := .other, who := "claim setting forth plural elements", what := "separate each element or step by line indentation", quote := "each element or step of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s1.75», "i", some 13⟩, rules := [{ kind := .other, who := "claim setting forth plural elements", what := "separate each element or step by line indentation", quote := "each element or step of the" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s1_750 : Coverage :=
@@ -757,7 +757,7 @@ noncomputable def c_s1_805 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s1.805», "f", some 15⟩, rules := [{ kind := .permission, who := "applicant", what := "make replacement or supplement deposit for any reason", when := "during pendency of patent application", quote := "may be made for any reason" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s1.805», "g", some 16⟩, rules := [{ kind := .exemption, who := "depositor", what := "exempt from replacing or supplementing biological material", cond := ["material need not be deposited under § 1.802(b)"], refs := [⟨UsLaw.Cfr.T37.«s1.802», "b", some 1⟩], quote := "In no case is a replacement or" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s1.805», "h", some 17⟩, rules := [{ kind := .exemption, who := "depositor", what := "exempt from replacing deposit if unavailable only for security", quote := "No replacement deposit of a biological material" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s1.805», "h/i", some 18⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "recognize patent owner replacement deposit where depository could furnish", quote := "Office will not recognize in any Office" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s1.805», "i", some 18⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "recognize patent owner replacement deposit where depository could furnish", quote := "Office will not recognize in any Office" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1_806 : Coverage :=
@@ -1586,7 +1586,7 @@ noncomputable def c_s1_97 : Coverage :=
         { kind := .permission, who := "Office", what := "give additional time to enable full compliance", cond := ["bona fide attempt made with omission"], refs := [⟨UsLaw.Cfr.T37.«s1.98», "", none⟩], quote := "additional time may be given to enable" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s1.97», "g", some 17⟩, rules := [{ kind := .effect, who := "information disclosure statement", what := "not construed as representation that search made", refs := [⟨UsLaw.Cfr.T37.«s1.97», "g", some 17⟩], quote := "shall not be construed as a representation" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s1.97», "h", some 18⟩, rules := [{ kind := .effect, who := "filing of information disclosure statement", what := "not admission cited information is material", refs := [⟨UsLaw.Cfr.T37.«s1.56», "b", some 3⟩], quote := "shall not be construed to be an" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s1.97», "h/i", some 19⟩, rules := [{ kind := .effect, who := "noncompliant information disclosure statement", what := "placed in file but not considered", refs := [⟨UsLaw.Cfr.T37.«s1.98», "", none⟩], quote := "will be placed in the file but" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s1.97», "i", some 19⟩, rules := [{ kind := .effect, who := "noncompliant information disclosure statement", what := "placed in file but not considered", refs := [⟨UsLaw.Cfr.T37.«s1.98», "", none⟩], quote := "will be placed in the file but" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s1_979 : Coverage :=

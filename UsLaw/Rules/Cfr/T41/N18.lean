@@ -641,7 +641,7 @@ noncomputable def c_s301_52_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-52.7», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s301_52_8 : Coverage :=
@@ -753,7 +753,7 @@ noncomputable def c_s301_70_200 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "f", some 5⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who decides reduced per diem rate instances", quote := "Who will determine in what instances" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "g", some 6⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies determining who and when to issue disaster authorization", refs := [⟨UsLaw.Cfr.T41.«s301-70.201», "", none⟩], quote := "Who will determine, and in what" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "h", some 7⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing circumstances necessitating blanket actual expense extension", refs := [⟨UsLaw.Cfr.T41.«s301-70.201», "", none⟩], quote := "What circumstances necessitate the extension of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing who may submit per diem review requests", quote := "Who may submit requests for per" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.200», "i", some 8⟩, rules := [{ kind := .duty, who := "Agencies", what := "establish policies governing who may submit per diem review requests", quote := "Who may submit requests for per" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s301_70_201 : Coverage :=
@@ -769,7 +769,7 @@ noncomputable def c_s301_70_201 : Coverage :=
 noncomputable def c_s301_70_202 : Coverage :=
   { sec := UsLaw.Cfr.T41.«s301-70.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s301-70.202», "", none⟩, rules := [{ kind := .permission, who := "agency senior travel official or authorized employee", what := "submit per diem rate review request containing cost data", cond := ["travelers frequent location with insufficient per diem"], quote := "may submit a request, containing pertinent" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s301-70.202», "", none⟩, rules := [{ kind := .permission, who := "agency senior travel official or authorized employee", what := "submit per diem rate review request containing cost data", cond := ["travelers frequent location with insufficient per diem"], refs := [⟨UsLaw.Cfr.T41.«s301-70.200», "i", some 8⟩], quote := "may submit a request, containing pertinent" }] }],
     worded := [none] }
 
 noncomputable def c_s301_70_300 : Coverage :=

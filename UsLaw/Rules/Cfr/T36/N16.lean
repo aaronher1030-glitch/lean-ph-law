@@ -35,13 +35,13 @@ noncomputable def c_s261_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s261.12», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicle under influence in violation of State law", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.12», "g", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicle in violation of other State law", refs := [⟨UsLaw.Cfr.T36.«s261.12», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s261.12», "f", some 5⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.12», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle carelessly, recklessly, or endangering person or property", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s261.12», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicle in violation of sign or traffic device", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s261.12», "i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicle in violation of sign or traffic device", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s261_13 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s261.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s261.13», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or operate motor vehicle contrary to designations", exc := ["exempted under paragraphs (a) through (i)"], when := "roads, trails, areas designated on map", scope := "National Forest System lands", refs := [⟨UsLaw.Cfr.T36.«s212.51», "", none⟩, ⟨UsLaw.Cfr.T36.«s261.13», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s261.13», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s261.13», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s261.13», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s261.13», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s261.13», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s261.13», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s261.13», "h", some 7⟩, ⟨UsLaw.Cfr.T36.«s261.13», "h/i", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s261.13», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "possess or operate motor vehicle contrary to designations", exc := ["exempted under paragraphs (a) through (i)"], when := "roads, trails, areas designated on map", scope := "National Forest System lands", refs := [⟨UsLaw.Cfr.T36.«s212.51», "", none⟩, ⟨UsLaw.Cfr.T36.«s261.13», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s261.13», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s261.13», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s261.13», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s261.13», "e", some 4⟩, ⟨UsLaw.Cfr.T36.«s261.13», "f", some 5⟩, ⟨UsLaw.Cfr.T36.«s261.13», "g", some 6⟩, ⟨UsLaw.Cfr.T36.«s261.13», "h", some 7⟩, ⟨UsLaw.Cfr.T36.«s261.13», "i", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "a", some 0⟩, rules := [{ kind := .exemption, who := "aircraft", what := "possess or operate aircraft", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "b", some 1⟩, rules := [{ kind := .exemption, who := "watercraft", what := "possess or operate watercraft", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "c", some 2⟩, rules := [{ kind := .exemption, who := "over-snow vehicle", what := "possess or operate over-snow vehicle", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
@@ -50,7 +50,7 @@ noncomputable def c_s261_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "f", some 5⟩, rules := [{ kind := .exemption, who := "combat vehicle", what := "authorized use of combat vehicle for defense", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "g", some 6⟩, rules := [{ kind := .exemption, who := "law enforcement", what := "law enforcement response to violations including pursuit", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.13», "h", some 7⟩, rules := [{ kind := .exemption, who := "authorized user", what := "motor vehicle use specifically authorized under Federal law", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s261.13», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "public road authority", what := "use authorized by documented right-of-way", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s261.13», "i", some 8⟩, rules := [{ kind := .exemption, who := "public road authority", what := "use authorized by documented right-of-way", refs := [⟨UsLaw.Cfr.T36.«s261.13», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s261_14 : Coverage :=
@@ -77,7 +77,7 @@ noncomputable def c_s261_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s261.15», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle off roads creating excessive or unusual smoke", scope := "off National Forest, State, or County roads", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.15», "g", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle off roads carelessly, recklessly, or dangerously", scope := "off National Forest, State, or County roads", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.15», "h", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle off roads damaging land, wildlife, or vegetation", scope := "off National Forest, State, or County roads", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s261.15», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle off roads in violation of off-road State law", scope := "off National Forest, State, or County roads", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s261.15», "i", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "operate vehicle off roads in violation of off-road State law", scope := "off National Forest, State, or County roads", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s261_16 : Coverage :=
@@ -409,7 +409,7 @@ noncomputable def c_s261_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s261.6», "f", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "selling or exchanging timber product obtained under free use", refs := [⟨UsLaw.Cfr.T36.«s223.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.11», "", none⟩], quote := "Selling or exchanging any timber or" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.6», "g", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "violating timber export or substitution restrictions", refs := [⟨UsLaw.Cfr.T36.«s223.160», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.164», "", none⟩], quote := "Violating any timber export or substitution" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s261.6», "h", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "removing timber, tree, or forest product", exc := ["authorized by authorization, contract, or law"], refs := [⟨UsLaw.Cfr.T36.«s261.2», "", none⟩], quote := "Removing any timber, tree or other" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s261.6», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "violating 16 U.S.C. 620 et seq. or regulations", refs := [⟨UsLaw.Usc.T16.«s620», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.185», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.203», "", none⟩], quote := "Violating the Forest Resources Conservation and" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s261.6», "i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "violating 16 U.S.C. 620 et seq. or regulations", refs := [⟨UsLaw.Usc.T16.«s620», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.185», "", none⟩, ⟨UsLaw.Cfr.T36.«s223.203», "", none⟩], quote := "Violating the Forest Resources Conservation and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s261_7 : Coverage :=
@@ -1357,7 +1357,7 @@ noncomputable def c_s291_30 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s291.30», "g/2", some 31⟩, rules := [{ kind := .effect, who := "notice of assessment", what := "constitutes final administrative decision if no hearing requested", when := "after 45 days from mailing", refs := [⟨UsLaw.Cfr.T36.«s291.30», "f/2", some 27⟩], quote := "notice of assessment shall constitute the final administrative decision;" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s291.30», "g/3", some 32⟩, rules := [{ kind := .effect, who := "hearing decision", what := "constitutes final administrative decision if timely hearing requested", refs := [⟨UsLaw.Cfr.T36.«s291.30», "f/1", some 26⟩], quote := "decision resulting from the hearing shall constitute the final" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s291.30», "h", some 33⟩, rules := [{ kind := .duty, who := "person assessed", what := "pay penalty in full within 45 days of decision", exc := ["timely request for appeal filed in District Court"], when := "within 45 days from decision", refs := [⟨UsLaw.Cfr.T36.«s291.32», "", none⟩], quote := "have 45 calendar days from the date of issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s291.30», "h/i", some 34⟩, rules := [{ kind := .effect, who := "Authorized Officer", what := "penalty assessment does not waive other legal or administrative remedies", quote := "Assessment of a penalty under this section shall not" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s291.30», "i", some 34⟩, rules := [{ kind := .effect, who := "Authorized Officer", what := "penalty assessment does not waive other legal or administrative remedies", quote := "Assessment of a penalty under this section shall not" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s291_31 : Coverage :=

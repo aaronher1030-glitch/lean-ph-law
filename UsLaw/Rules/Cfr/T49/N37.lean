@@ -864,7 +864,7 @@ noncomputable def c_s385_709 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s385.709», "g", some 10⟩, rules := [{ kind := .duty, who := "FMCSA", what := "issue Order requiring carrier show cause within 10 days", cond := ["credible evidence carrier operated in violation of suspension order"], amt := "10 days", quote := "it will issue an Order requiring" },
         { kind := .duty, who := "FMCSA", what := "revoke new entrant registration", cond := ["carrier fails to make necessary show-cause showing"], quote := "FMCSA will revoke its registration" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.709», "h", some 11⟩, rules := [{ kind := .penalty, who := "non-North America-domiciled motor carrier", what := "subject to statutory civil penalties for operating during suspension", cond := ["operating commercial vehicle in violation of suspension or OOS order"], refs := [⟨UsLaw.Usc.T49.«s521», "b/2/A", some 11⟩], quote := "is subject to the penalty provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s385.709», "h/i", some 12⟩, rules := [{ kind := .effect, who := "carrier", what := "subject to statutory suspension and revocation provisions for repeated violations", refs := [⟨UsLaw.Usc.T49.«s13905», "", none⟩], quote := "is also subject to the suspension" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s385.709», "i", some 12⟩, rules := [{ kind := .effect, who := "carrier", what := "subject to statutory suspension and revocation provisions for repeated violations", refs := [⟨UsLaw.Usc.T49.«s13905», "", none⟩], quote := "is also subject to the suspension" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s385_711 : Coverage :=

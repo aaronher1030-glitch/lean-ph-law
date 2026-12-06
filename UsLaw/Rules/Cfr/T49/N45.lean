@@ -349,7 +349,7 @@ noncomputable def c_s535_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s535.3», "g", some 32⟩, rules := [{ kind := .other, who := "fuel consumption standards", what := "apply differently by engine type, fuel type, and service class", scope := "/us/cfr/t49/pt535", refs := [⟨UsLaw.Cfr.T40.«s1036.140», "", none⟩], quote := "fuel consumption standards in some cases apply" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s535.3», "h", some 33⟩, rules := [{ kind := .power, who := "NHTSA", what := "exclude or exempt vehicles and engines under EPA special conditions", quote := "NHTSA may exclude or exempt vehicles and" },
         { kind := .power, who := "NHTSA", what := "suspend or revoke exemption upon EPA fraud notification", quote := "NHTSA reserves that right to suspend or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s535.3», "h/i", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify differing regulated vehicles in final report", refs := [⟨UsLaw.Cfr.T49.«s535.8», "", none⟩], quote := "Manufacturers are required to identify these vehicles" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s535.3», "i", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify differing regulated vehicles in final report", refs := [⟨UsLaw.Cfr.T49.«s535.8», "", none⟩], quote := "Manufacturers are required to identify these vehicles" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s535_4 : Coverage :=
@@ -1503,7 +1503,7 @@ noncomputable def c_s538_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s538.7», "g/7", some 36⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider driveability on petition", quote := "Driveability; and" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s538.7», "g/8", some 37⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider performance on petition", quote := "Performance." }] },
       { loc := ⟨UsLaw.Cfr.T49.«s538.7», "h", some 38⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify petitioner and publish notice in Federal Register upon grant", when := "if Administrator grants petition", quote := "petitioner is notified in writing, specifying the reduced" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s538.7», "h/i", some 39⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify petitioner and publish notice in Federal Register upon denial", when := "if Administrator denies petition", quote := "petitioner is notified in writing. The Administrator also" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s538.7», "i", some 39⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify petitioner and publish notice in Federal Register upon denial", when := "if Administrator denies petition", quote := "petitioner is notified in writing. The Administrator also" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
 noncomputable def c_s538_8 : Coverage :=

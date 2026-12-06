@@ -5,6 +5,14 @@ import UsLaw.Cfr.T10.S9
 namespace UsLaw.Rules.Cfr.T10.N44
 open UsLaw
 
+noncomputable def c_s501_6 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s501.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s501.6», "a", some 0⟩, rules := [{ kind := .duty, who := "DOE", what := "serve required documents personally or by mail", quote := "DOE will serve all orders, notices" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s501.6», "b", some 1⟩, rules := [{ kind := .effect, who := "service upon petitioner's authorized representative", what := "constitutes service upon petitioner", quote := "DOE will consider service upon a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s501.6», "c", some 2⟩, rules := [{ kind := .effect, who := "service by mail", what := "effective upon mailing", quote := "Service by mail is effective upon" }] }],
+    worded := [some 0, some 1, some 2] }
+
 noncomputable def c_s501_60 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s501.60»,
     items := [
@@ -57,7 +65,7 @@ noncomputable def c_s501_62 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s501.62», "f/2", some 20⟩, rules := [{ kind := .procedure, who := "petitioner", what := "identify statements based on significant innovations or departures from principles", quote := "Identify at the end of each" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s501.62», "g", some 21⟩, rules := [{ kind := .procedure, who := "petitioner", what := "include substantiating analyses and submitted forms in appendices", quote := "Include in the appendices material which" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s501.62», "h", some 22⟩, rules := [{ kind := .procedure, who := "petitioner", what := "list names, credentials, and responsibilities of principal contributors", quote := "List the names with the qualifications" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s501.62», "h/i", some 23⟩, rules := [{ kind := .permission, who := "petitioner", what := "incorporate pertinent information into petition by reference", exc := ["based on proprietary data not available"], quote := "Pertinent information may be incorporated into" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s501.62», "i", some 23⟩, rules := [{ kind := .permission, who := "petitioner", what := "incorporate pertinent information into petition by reference", exc := ["based on proprietary data not available"], quote := "Pertinent information may be incorporated into" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s501_63 : Coverage :=
@@ -322,8 +330,8 @@ noncomputable def c_s503_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s503.25», "d", some 10⟩, rules := [{ kind := .prohibition, who := "OFE", what := "grant temporary exemption exceeding 5 years", amt := "5 years", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def all : List Coverage := [c_s501_60, c_s501_61, c_s501_62, c_s501_63, c_s501_64, c_s501_65, c_s501_66, c_s501_67, c_s501_68, c_s501_69, c_s501_7, c_s501_9, c_s503_1, c_s503_10, c_s503_11, c_s503_12, c_s503_13, c_s503_14, c_s503_2, c_s503_20, c_s503_21, c_s503_22, c_s503_23, c_s503_24, c_s503_25]
+noncomputable def all : List Coverage := [c_s501_6, c_s501_60, c_s501_61, c_s501_62, c_s501_63, c_s501_64, c_s501_65, c_s501_66, c_s501_67, c_s501_68, c_s501_69, c_s501_7, c_s501_9, c_s503_1, c_s503_10, c_s503_11, c_s503_12, c_s503_13, c_s503_14, c_s503_2, c_s503_20, c_s503_21, c_s503_22, c_s503_23, c_s503_24, c_s503_25]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s501_60, c_s501_61, c_s501_62, c_s501_63, c_s501_64, c_s501_65, c_s501_66, c_s501_67, c_s501_68, c_s501_69, c_s501_7, c_s501_9, c_s503_1, c_s503_10, c_s503_11, c_s503_12, c_s503_13, c_s503_14, c_s503_2, c_s503_20, c_s503_21, c_s503_22, c_s503_23, c_s503_24, c_s503_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s501_6, c_s501_60, c_s501_61, c_s501_62, c_s501_63, c_s501_64, c_s501_65, c_s501_66, c_s501_67, c_s501_68, c_s501_69, c_s501_7, c_s501_9, c_s503_1, c_s503_10, c_s503_11, c_s503_12, c_s503_13, c_s503_14, c_s503_2, c_s503_20, c_s503_21, c_s503_22, c_s503_23, c_s503_24, c_s503_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N44

@@ -981,12 +981,12 @@ noncomputable def c_s2568_91 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land containing third-party or government development", quote := "Land containing any development owned or controlled" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "g", some 6⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on national defense withdrawals or reservations", exc := ["National Petroleum Reserve-Alaska"], quote := "Land withdrawn or reserved for national defense" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on National Forest land", quote := "National Forest land; or" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/1", some 9⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land within recorded mining claim", quote := "Land within a recorded mining claim" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/2", some 10⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on home sites claimed under public land law", quote := "Home sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/3", some 11⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on trade and manufacturing sites", quote := "Trade and manufacturing sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/4", some 12⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on reindeer and headquarters sites", quote := "Reindeer sites and headquarters sites;" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "h/i/5", some 13⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on cemetery sites", quote := "Cemetery sites." }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i/1", some 9⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on land within recorded mining claim", quote := "Land within a recorded mining claim" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i/2", some 10⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on home sites claimed under public land law", quote := "Home sites;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i/3", some 11⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on trade and manufacturing sites", quote := "Trade and manufacturing sites;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i/4", some 12⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on reindeer and headquarters sites", quote := "Reindeer sites and headquarters sites;" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2568.91», "i/5", some 13⟩, rules := [{ kind := .prohibition, who := "Bureau of Land Management", what := "convey allotment on cemetery sites", quote := "Cemetery sites." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s2568_93 : Coverage :=

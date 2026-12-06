@@ -1389,7 +1389,7 @@ noncomputable def c_s78_105 : Coverage :=
 noncomputable def c_s78_110 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s78.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFO on grants.gov", when := "when funds are available", refs := [⟨UsLaw.Cfr.T38.«s78.110», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.110», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.110», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.110», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.110», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.110», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.110», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s78.110», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s78.110», "h/i", some 8⟩], quote := "VA will publish a NOFO on" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFO on grants.gov", when := "when funds are available", refs := [⟨UsLaw.Cfr.T38.«s78.110», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s78.110», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s78.110», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s78.110», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s78.110», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s78.110», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s78.110», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s78.110», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s78.110», "i", some 8⟩], quote := "VA will publish a NOFO on" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "c", some 2⟩, rules := [] },
@@ -1398,7 +1398,7 @@ noncomputable def c_s78_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s78.110», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s78.110», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s78_115 : Coverage :=

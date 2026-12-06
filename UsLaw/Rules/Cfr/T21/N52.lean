@@ -428,7 +428,7 @@ noncomputable def c_s900_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s900.22», "f", some 7⟩, rules := [{ kind := .duty, who := "certification agency", what := "establish process to request additional mammography review", quote := "process for the certification agency to" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s900.22», "g", some 8⟩, rules := [{ kind := .duty, who := "certification agency", what := "establish processes to conduct or require patient notifications", quote := "processes for the certification agency to" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s900.22», "h", some 9⟩, rules := [{ kind := .duty, who := "certification agency", what := "establish processes ensuring timely accurate electronic transmission", quote := "processes to ensure the timeliness and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s900.22», "h/i", some 10⟩, rules := [{ kind := .duty, who := "certification agency", what := "obtain FDA authorization before requiring compliance with changed standards", refs := [⟨UsLaw.Cfr.T21.«s900.21», "", none⟩], quote := "obtain FDA authorization for any changes" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s900.22», "i", some 10⟩, rules := [{ kind := .duty, who := "certification agency", what := "obtain FDA authorization before requiring compliance with changed standards", refs := [⟨UsLaw.Cfr.T21.«s900.21», "", none⟩], quote := "obtain FDA authorization for any changes" }] }],
     worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s900_23 : Coverage :=
@@ -1660,7 +1660,7 @@ noncomputable def c_s1210_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s1210.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Evaporated milk", what := "food conforming to 21 CFR 131.130 standard", refs := [⟨UsLaw.Cfr.T21.«s131.130», "", none⟩], quote := "Evaporated milk conforms to the definition" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1210.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Cream", what := "fat-rich portion rising or separated by force", refs := [⟨UsLaw.Cfr.T21.«s131.150», "", none⟩], quote := "Cream is that portion of the" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s1210.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Pasteurization", what := "heating milk/cream to 143°F (30m) or 161°F (15s)", quote := "Pasteurization is the process of heating" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s1210.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Shipper", what := "non-carrier who ships owned milk into US", quote := "shipper is anyone, other than a" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s1210.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Shipper", what := "non-carrier who ships owned milk into US", quote := "shipper is anyone, other than a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1210_30 : Coverage :=

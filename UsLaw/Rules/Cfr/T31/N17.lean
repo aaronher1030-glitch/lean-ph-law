@@ -415,7 +415,7 @@ noncomputable def c_s589_413 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s589.413», "f", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T31.«s589.413», "g", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T31.«s589.413», "h", some 12⟩, rules := [{ kind := .effect, who := "transaction involving persons solely on SSI or NS-MBS List", what := "must involve deceptive practices to be considered significant", refs := [⟨UsLaw.Cfr.T31.«s589.201», "a/6/vii", some 41⟩, ⟨UsLaw.Cfr.T31.«s589.209», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s589.413», "h/i", some 13⟩, rules := [{ kind := .effect, who := "transaction not requiring specific license for US persons", what := "is not significant under this part", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s589.413», "i", some 13⟩, rules := [{ kind := .effect, who := "transaction not requiring specific license for US persons", what := "is not significant under this part", quote := "" }] }],
     worded := [none, some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s589_414 : Coverage :=

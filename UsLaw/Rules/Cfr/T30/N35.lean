@@ -1038,7 +1038,7 @@ noncomputable def c_s33_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s33.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Combination unit", what := "rock drill or mining equipment with integral dust system", quote := "Combination unit means a rock-drilling device" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s33.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Dust-collecting system", what := "dust collection apparatus dependent on attachment to equipment", quote := "Dust-collecting system means an assembly" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s33.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Applicant", what := "entity designing, manufacturing, or assembling dust equipment", quote := "Applicant means an individual, partnership, company" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "MSHA", what := "Mine Safety and Health Administration", quote := "MSHA means the United States Department" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s33.2», "i", some 8⟩, rules := [{ kind := .definition, who := "MSHA", what := "Mine Safety and Health Administration", quote := "MSHA means the United States Department" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s33_20 : Coverage :=
@@ -1216,7 +1216,7 @@ noncomputable def c_s33_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s33.6», "f", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "state unit is completely developed and of suitable design and materials", quote := "The application shall state that the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s33.6», "g", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish complete unit or system, spare parts, and special tools", quote := "The applicant shall furnish a complete" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s33.6», "h", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "inspect unit, record on factory-inspection form, and furnish copy to MSHA", quote := "Each unit or system shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "h/i", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish complete operating and servicing instructions and required power information", quote := "With the application the applicant shall" },
+      { loc := ⟨UsLaw.Cfr.T30.«s33.6», "i", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish complete operating and servicing instructions and required power information", quote := "With the application the applicant shall" },
         { kind := .duty, who := "applicant", what := "submit revised copy of instructions to MSHA after investigation", cond := ["revision of instructions is required"], quote := "a revised copy thereof shall be" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s33.6», "", none⟩, rules := [{ kind := .effect, who := "date of acceptance", what := "determines order of precedence for testing when multiple applications pending", quote := "" },
         { kind := .duty, who := "MSHA", what := "notify applicant of date on which tests will begin", quote := "" },

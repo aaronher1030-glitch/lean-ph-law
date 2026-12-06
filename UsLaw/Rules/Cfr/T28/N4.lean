@@ -84,7 +84,7 @@ noncomputable def c_s115_41 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s115.41», "f", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "reassess risk based on additional relevant information", when := "within 30 days from arrival", amt := "30 days", quote := "facility will reassess the inmate's risk" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s115.41», "g", some 16⟩, rules := [{ kind := .duty, who := "facility", what := "reassess risk level when warranted by specified triggers", quote := "inmate's risk level shall be reassessed" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s115.41», "h", some 17⟩, rules := [{ kind := .prohibition, who := "facility", what := "discipline inmates for refusing or omitting sensitive answers", refs := [⟨UsLaw.Cfr.T28.«s115.41», "d/1", some 4⟩, ⟨UsLaw.Cfr.T28.«s115.41», "d/7", some 10⟩, ⟨UsLaw.Cfr.T28.«s115.41», "d/8", some 11⟩, ⟨UsLaw.Cfr.T28.«s115.41», "d/9", some 12⟩], quote := "Inmates may not be disciplined for" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s115.41», "h/i", some 18⟩, rules := [{ kind := .duty, who := "agency", what := "implement controls on dissemination of screening responses", quote := "agency shall implement appropriate controls on" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s115.41», "i", some 18⟩, rules := [{ kind := .duty, who := "agency", what := "implement controls on dissemination of screening responses", quote := "agency shall implement appropriate controls on" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s115_42 : Coverage :=
@@ -657,12 +657,12 @@ noncomputable def c_s124_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s124.13», "f", some 15⟩, rules := [{ kind := .permission, who := "SLTT law enforcement or correctional agency", what := "submit consolidated post-operation report within 48 hours of first event", cond := ["multiple reportable events occur within 48-hour period"], when := "within 48 hours of first event", refs := [⟨UsLaw.Cfr.T28.«s124.13», "c", some 5⟩, ⟨UsLaw.Cfr.T28.«s124.13», "e", some 14⟩], quote := "may submit a single consolidated post-operation" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s124.13», "g", some 16⟩, rules := [{ kind := .duty, who := "SLTT law enforcement or correctional agency", what := "report separately each discrete event at recurring venue", refs := [⟨UsLaw.Cfr.T28.«s124.8», "h", some 11⟩], quote := "each discrete event within the authorization" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h", some 17⟩, rules := [{ kind := .duty, who := "SLTT law enforcement or correctional agency", what := "submit semiannual operational summary through portal", quote := "must submit a semiannual operational summary" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "compile post-operation report and summary data for reports and briefings", refs := [⟨UsLaw.Cfr.T28.«s124.13», "h/i/1", some 19⟩, ⟨UsLaw.Cfr.T28.«s124.13», "h/i/2", some 20⟩, ⟨UsLaw.Cfr.T28.«s124.13», "h/i/3", some 21⟩, ⟨UsLaw.Cfr.T28.«s124.13», "h/i/4", some 22⟩, ⟨UsLaw.Cfr.T28.«s124.13», "h/i/5", some 23⟩, ⟨UsLaw.Usc.T6.«s124n», "d/2/D", some 32⟩, ⟨UsLaw.Usc.T6.«s124n», "g", some 54⟩], quote := "will compile information from post-operation reports" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "h/i/5", some 23⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i", some 18⟩, rules := [{ kind := .duty, who := "Federal Bureau of Investigation", what := "compile post-operation report and summary data for reports and briefings", refs := [⟨UsLaw.Cfr.T28.«s124.13», "i/1", some 19⟩, ⟨UsLaw.Cfr.T28.«s124.13», "i/2", some 20⟩, ⟨UsLaw.Cfr.T28.«s124.13», "i/3", some 21⟩, ⟨UsLaw.Cfr.T28.«s124.13», "i/4", some 22⟩, ⟨UsLaw.Cfr.T28.«s124.13», "i/5", some 23⟩, ⟨UsLaw.Usc.T6.«s124n», "d/2/D", some 32⟩, ⟨UsLaw.Usc.T6.«s124n», "g", some 54⟩], quote := "will compile information from post-operation reports" }] },
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i/3", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T28.«s124.13», "i/5", some 23⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s124_14 : Coverage :=
@@ -1077,7 +1077,7 @@ noncomputable def c_s124_9 : Coverage :=
         { kind := .duty, who := "SLTT law enforcement or correctional agency", what := "document exception invocation with explanation in report", quote := "Each invocation of this exception must" },
         { kind := .prohibition, who := "SLTT law enforcement or correctional agency", what := "invoke emergency exception as routine alternative", refs := [⟨UsLaw.Cfr.T28.«s124.16», "", none⟩], quote := "may not be invoked as a" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s124.9», "h", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "coordinate with Federal Government entity before operation", when := "before conducting operation under this part", refs := [⟨UsLaw.Cfr.T28.«s124.9», "", none⟩], quote := "must coordinate with that Federal Government" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s124.9», "h/i", some 11⟩, rules := [{ kind := .exemption, who := "detection and warning operations", what := "exempt from advance coordination requirements", cond := ["not actively transmitting RF", "not affecting aviation safety"], quote := "are not subject to the advance" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s124.9», "i", some 11⟩, rules := [{ kind := .exemption, who := "detection and warning operations", what := "exempt from advance coordination requirements", cond := ["not actively transmitting RF", "not affecting aviation safety"], quote := "are not subject to the advance" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s13_1 : Coverage :=

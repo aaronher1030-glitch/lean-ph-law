@@ -156,7 +156,7 @@ noncomputable def c_s900_70 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s900.70», "f", some 29⟩, rules := [{ kind := .permission, who := "Secretary and Indian tribe or tribal organization", what := "include building and equipment repairs in lease compensation", exc := ["element is duplicative"], quote := "Repairs to buildings and equipment;" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s900.70», "g", some 30⟩, rules := [{ kind := .permission, who := "Secretary and Indian tribe or tribal organization", what := "include alterations needed for contract requirements in lease compensation", exc := ["element is duplicative"], quote := "Alterations needed to meet contract requirements;" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s900.70», "h", some 31⟩, rules := [{ kind := .permission, who := "Secretary and Indian tribe or tribal organization", what := "include other reasonable expenses in lease compensation", exc := ["element is duplicative"], quote := "Other reasonable expenses; and" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s900.70», "h/i", some 32⟩, rules := [{ kind := .permission, who := "Secretary and Indian tribe or tribal organization", what := "include fair market rental for buildings and land in lease compensation", exc := ["element is duplicative"], refs := [⟨UsLaw.Cfr.T25.«s900.70», "h/i", some 32⟩], quote := "The fair market rental for buildings" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s900.70», "i", some 32⟩, rules := [{ kind := .permission, who := "Secretary and Indian tribe or tribal organization", what := "include fair market rental for buildings and land in lease compensation", exc := ["element is duplicative"], refs := [⟨UsLaw.Cfr.T25.«s900.70», "i", some 32⟩], quote := "The fair market rental for buildings" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s900_71 : Coverage :=
@@ -175,7 +175,7 @@ noncomputable def c_s900_72 : Coverage :=
 noncomputable def c_s900_73 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s900.73»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s900.73», "", none⟩, rules := [{ kind := .permission, who := "Indian tribe or tribal organization", what := "recover costs under section 106(a) as direct or indirect charges", exc := ["costs described in paragraph (i)"], refs := [⟨UsLaw.Cfr.T25.«s900.70», "", none⟩, ⟨UsLaw.Cfr.T25.«s900.70», "h/i", some 32⟩], quote := "the same types of costs may" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s900.73», "", none⟩, rules := [{ kind := .permission, who := "Indian tribe or tribal organization", what := "recover costs under section 106(a) as direct or indirect charges", exc := ["costs described in paragraph (i)"], refs := [⟨UsLaw.Cfr.T25.«s900.70», "", none⟩, ⟨UsLaw.Cfr.T25.«s900.70», "i", some 32⟩], quote := "the same types of costs may" }] }],
     worded := [none] }
 
 noncomputable def c_s900_74 : Coverage :=

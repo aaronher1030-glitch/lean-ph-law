@@ -167,7 +167,7 @@ noncomputable def c_s13_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s13.2», "f", some 5⟩, rules := [{ kind := .definition, who := "metropolitan area", what := "city in United States other than DC and contiguous areas", quote := "city in the United States (other" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s13.2», "g", some 6⟩, rules := [{ kind := .definition, who := "observer mission", what := "mission invited to participate in work of international organization", quote := "mission invited to participate in the" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s13.2», "h", some 7⟩, rules := [{ kind := .definition, who := "permanent mission", what := "fixed continuing mission staffed by full-time officers maintained by member", quote := "fixed continuing mission staffed by full" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s13.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "temporary domicile", what := "domicile of limited duration of visiting foreign dignitary or officer", quote := "domicile of limited duration of a" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s13.2», "i", some 8⟩, rules := [{ kind := .definition, who := "temporary domicile", what := "domicile of limited duration of visiting foreign dignitary or officer", quote := "domicile of limited duration of a" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s13_3 : Coverage :=

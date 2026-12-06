@@ -519,7 +519,7 @@ noncomputable def c_s124_515 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s124.515», "f/2", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.515», "g", some 22⟩, rules := [{ kind := .duty, who := "concern performing 8(a) contract", what := "notify SBA in writing immediately upon entering ownership/asset transfer agreement", when := "immediately upon entering agreement", refs := [⟨UsLaw.Cfr.T13.«s124.515», "g", some 22⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s124.515», "h", some 23⟩, rules := [{ kind := .power, who := "Administrator", what := "decline request for waiver even if legal authority exists", refs := [⟨UsLaw.Cfr.T13.«s124.515», "h", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s124.515», "h/i", some 24⟩, rules := [{ kind := .right, who := "8(a) contractor", what := "appeal waiver denial to OHA within 45 days", amt := "45 days", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s124.515», "i", some 24⟩, rules := [{ kind := .right, who := "8(a) contractor", what := "appeal waiver denial to OHA within 45 days", amt := "45 days", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s124_517 : Coverage :=
@@ -2200,7 +2200,7 @@ noncomputable def c_s127_304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s127.304», "g/2", some 12⟩, rules := [{ kind := .duty, who := "SBA", what := "update business's status in SAM within two days of failure", cond := ["business fails to update SAM status"], refs := [⟨UsLaw.Cfr.T13.«s127.304», "g/1", some 11⟩], quote := "SBA will make such update within" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s127.304», "h", some 13⟩, rules := [{ kind := .duty, who := "SBA", what := "send decision letter copy to email address provided with application", quote := "SBA will send a copy of" },
         { kind := .effect, who := "decision letter", what := "considered received by applicant concern", when := "sent to email address provided", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s127.304», "h/i", some 14⟩, rules := [{ kind := .effect, who := "D/GC decision", what := "final agency decision declining certification", quote := "decision of the D/GC to decline" },
+      { loc := ⟨UsLaw.Cfr.T13.«s127.304», "i", some 14⟩, rules := [{ kind := .effect, who := "D/GC decision", what := "final agency decision declining certification", quote := "decision of the D/GC to decline" },
         { kind := .permission, who := "concern", what := "reapply for certification after 90 days", refs := [⟨UsLaw.Cfr.T13.«s127.305», "", none⟩], quote := "concern can reapply for certification after" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 

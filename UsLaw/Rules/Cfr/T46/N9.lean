@@ -700,7 +700,7 @@ noncomputable def c_s169_675 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s169.675», "f", some 15⟩, rules := [{ kind := .duty, who := "vessel owner", what := "design machinery space generator/motor for 50°C ambient temperature", exc := ["provided in paragraphs (g) and (h)"], refs := [⟨UsLaw.Cfr.T46.«s169.675», "g", some 16⟩, ⟨UsLaw.Cfr.T46.«s169.675», "h", some 17⟩], quote := "each generator and motor for" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s169.675», "g", some 16⟩, rules := [{ kind := .permission, who := "vessel owner", what := "design generator or motor for 40°C ambient temperature", cond := ["machinery space normal operating ambient <=40°C"], quote := "A generator or motor may" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s169.675», "h", some 17⟩, rules := [{ kind := .permission, who := "vessel owner", what := "use 40°C generator or motor in 50°C location", cond := ["derated to 80% full load", "overcurrent reduced", "derating nameplate provided"], quote := "A generator or motor designed" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "h/i", some 18⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide voltmeter, ammeter, frequency meter, and control instruments for generators", quote := "A voltmeter and an ammeter" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s169.675», "i", some 18⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide voltmeter, ammeter, frequency meter, and control instruments for generators", quote := "A voltmeter and an ammeter" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s169_676 : Coverage :=

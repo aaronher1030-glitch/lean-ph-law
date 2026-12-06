@@ -163,7 +163,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T13.«s127.203», "c/4", some 11⟩, ⟨UsLaw.Cfr.T13.«s127.203», "b/3", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s127.303», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T13.«s127.203», "b/3", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s127.303», "e", some 10⟩, ⟨UsLaw.Cfr.T13.«s127.401», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T13.«s127.304», "h/i", some 14⟩, ⟨UsLaw.Cfr.T13.«s127.305», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T13.«s127.304», "i", some 14⟩, ⟨UsLaw.Cfr.T13.«s127.305», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s127.305», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s127.300», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s127.354», "c/3/i", some 6⟩, ⟨UsLaw.Cfr.T13.«s121.107», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s127.400», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s127.400», "a", some 0⟩⟩,

@@ -1069,7 +1069,7 @@ noncomputable def c_s80_3 : Coverage :=
 noncomputable def c_s80_4 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s80.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s80.4», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFO at Grants.gov identifying required grant information", when := "funds are available for VSTAGP grants", refs := [⟨UsLaw.Cfr.T38.«s80.4», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s80.4», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s80.4», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s80.4», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s80.4», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s80.4», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s80.4», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s80.4», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s80.4», "h/i", some 8⟩], quote := "VA will publish a NOFO at" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s80.4», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish NOFO at Grants.gov identifying required grant information", when := "funds are available for VSTAGP grants", refs := [⟨UsLaw.Cfr.T38.«s80.4», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s80.4», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s80.4», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s80.4», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s80.4», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s80.4», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s80.4», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s80.4», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s80.4», "i", some 8⟩], quote := "VA will publish a NOFO at" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "c", some 2⟩, rules := [] },
@@ -1078,7 +1078,7 @@ noncomputable def c_s80_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s80.4», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s80.4», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s80.4», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s80_5 : Coverage :=
@@ -1264,8 +1264,8 @@ noncomputable def c_s9_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s9.14», "g/1", some 22⟩, rules := [{ kind := .duty, who := "Office of Servicemembers' Group Life Insurance", what := "approve Accelerated Benefit application meeting requirements", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s9.14», "g/2", some 23⟩, rules := [{ kind := .procedure, who := "Office of Servicemembers' Group Life Insurance", what := "request missing information and suspend application action", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s9.14», "h", some 24⟩, rules := [{ kind := .effect, who := "Office of Servicemembers' Group Life Insurance", what := "Accelerated Benefit paid in lump sum", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s9.14», "h/i/1", some 26⟩, rules := [{ kind := .right, who := "member", what := "cancel Accelerated Benefit request before cashing or deposit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s9.14», "h/i/2", some 27⟩, rules := [{ kind := .duty, who := "member", what := "return Accelerated Benefit payment upon death before deposit", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s9.14», "i/1", some 26⟩, rules := [{ kind := .right, who := "member", what := "cancel Accelerated Benefit request before cashing or deposit", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s9.14», "i/2", some 27⟩, rules := [{ kind := .duty, who := "member", what := "return Accelerated Benefit payment upon death before deposit", quote := "" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27] }
 
 noncomputable def c_s9_2 : Coverage :=

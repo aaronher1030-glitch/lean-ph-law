@@ -529,7 +529,7 @@ noncomputable def c_s151_2050 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s151.2050», "g/6", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s151.2050», "g/7", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s151.2050», "h", some 21⟩, rules := [{ kind := .duty, who := "master, owner, operator, agent, or person in charge", what := "train master, operator, person in charge, and crew", scope := "waters of the United States", refs := [⟨UsLaw.Cfr.T33.«s151.2050», "", none⟩], quote := "Train the master, operator, person in charge," }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s151.2050», "h/i", some 22⟩, rules := [{ kind := .duty, who := "master, owner, operator, agent, or person in charge", what := "discharge only to reception facilities with NPDES permit", cond := ["discharging ballast water to U.S. reception facility"], scope := "United States", refs := [⟨UsLaw.Cfr.T33.«s151.2050», "", none⟩], quote := "discharge only to reception facilities that have" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s151.2050», "i", some 22⟩, rules := [{ kind := .duty, who := "master, owner, operator, agent, or person in charge", what := "discharge only to reception facilities with NPDES permit", cond := ["discharging ballast water to U.S. reception facility"], scope := "United States", refs := [⟨UsLaw.Cfr.T33.«s151.2050», "", none⟩], quote := "discharge only to reception facilities that have" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s151_2055 : Coverage :=

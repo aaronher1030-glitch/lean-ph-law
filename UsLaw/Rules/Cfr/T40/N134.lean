@@ -11,10 +11,34 @@ import UsLaw.Cfr.T40.S59
 import UsLaw.Cfr.T40.S60
 import UsLaw.Cfr.T40.S61
 import UsLaw.Cfr.T40.S62
-import UsLaw.Usc.T42.S30
 
 namespace UsLaw.Rules.Cfr.T40.N134
 open UsLaw
+
+noncomputable def c_s63_3166 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s63.3166»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "", none⟩, rules := [{ kind := .duty, who := "you", what := "use section procedures and methods for add-on efficiency", refs := [⟨UsLaw.Cfr.T40.«s63.3160», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3163», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3171», "", none⟩], quote := "You must use the procedures" },
+        { kind := .duty, who := "you", what := "conduct three test runs lasting at least 1 hour each", refs := [⟨UsLaw.Cfr.T40.«s63.7», "e/3", some 70⟩], quote := "You must conduct three test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a/1", some 1⟩, rules := [{ kind := .duty, who := "you", what := "use EPA Method 1 or 1A to select sites and points", quote := "Use EPA Method 1 or" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a/2", some 2⟩, rules := [{ kind := .duty, who := "you", what := "use EPA Method 2, 2A, 2C, 2D, 2F, or 2G", quote := "Use EPA Method 2, 2A," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a/3", some 3⟩, rules := [{ kind := .duty, who := "you", what := "use EPA Method 3, 3A, or 3B for dry molecular weight", quote := "Use EPA Method 3, 3A," },
+        { kind := .permission, who := "you", what := "use ANSI/ASME PTC 19.10-1981 as alternative to Method 3B", refs := [⟨UsLaw.Cfr.T40.«s63.14», "", none⟩], quote := "may be used as an alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a/4", some 4⟩, rules := [{ kind := .duty, who := "you", what := "use EPA Method 4 to determine stack gas moisture", quote := "Use EPA Method 4 of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "a/5", some 5⟩, rules := [{ kind := .duty, who := "you", what := "perform volumetric, molecular weight, moisture methods each run", when := "during each test run", quote := "must be performed, as applicable," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "b", some 6⟩, rules := [{ kind := .duty, who := "you", what := "measure gaseous organic emissions at inlet and outlet simultaneously", quote := "Measure total gaseous organic mass emissions" },
+        { kind := .duty, who := "you", what := "use same method for inlet and outlet measurements", quote := "You must use the same method" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "b/1", some 7⟩, rules := [{ kind := .duty, who := "you", what := "use Method 25 if oxidizer and outlet expected over 50 ppmv", cond := ["device is oxidizer", "outlet concentration expected over 50 ppmv"], quote := "Use Method 25 if the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "b/2", some 8⟩, rules := [{ kind := .duty, who := "you", what := "use Method 25A if oxidizer and outlet expected 50 ppmv or less", cond := ["device is oxidizer", "outlet concentration expected 50 ppmv or less"], quote := "Use Method 25A if the" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "b/3", some 9⟩, rules := [{ kind := .duty, who := "you", what := "use Method 25A if add-control device is not an oxidizer", cond := ["add-control device not an oxidizer"], quote := "Use Method 25A if the add-control" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "b/4", some 10⟩, rules := [{ kind := .permission, who := "you", what := "use EPA Method 18 to subtract methane emissions", quote := "You may use EPA Method 18" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "c", some 11⟩, rules := [{ kind := .duty, who := "you", what := "measure emissions at outlet of each add-on control device", cond := ["multiple devices used for same emission stream"], quote := "you must measure emissions at" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "d", some 12⟩, rules := [{ kind := .duty, who := "you", what := "determine gaseous organic mass flow rates using Equation 1", quote := "determine the total gaseous organic emissions" },
+        { kind := .duty, who := "you", what := "calculate Equation 1 per inlet and outlet and total each", cond := ["multiple inlets or outlets exist"], quote := "calculate the total gaseous organic mass" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "e", some 13⟩, rules := [{ kind := .duty, who := "you", what := "determine organic emissions destruction or removal efficiency using Equation 2", quote := "determine the add-on control device" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3166», "f", some 14⟩, rules := [{ kind := .duty, who := "you", what := "determine efficiency as average of three test runs", quote := "Determine the emission destruction or removal" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s63_3167 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s63.3167»,
@@ -1795,15 +1819,15 @@ noncomputable def c_s63_3531 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.3531», "f", some 12⟩, rules := [{ kind := .effect, who := "total volume of coating solids used", what := "Vst = sum(Volc,i * Vs,i)", refs := [⟨UsLaw.Cfr.T40.«s63.3521», "b", some 8⟩], quote := "Determine the total volume of coating solids" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3531», "g", some 13⟩, rules := [{ kind := .effect, who := "organic HAP emission rate", what := "Hyr = sum(He) / sum(Vst)", refs := [⟨UsLaw.Cfr.T40.«s63.3531», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "f", some 12⟩], quote := "Calculate the organic HAP emission rate" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3531», "h", some 14⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep organic HAP rate at or below limit", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3510», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "The organic HAP emission rate for the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3531», "h/i", some 15⟩, rules := [{ kind := .permission, who := "owner or operator", what := "calculate and comply with overall subcategory emission limit", cond := ["source applies coatings in multiple segments"], refs := [⟨UsLaw.Cfr.T40.«s63.3510», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "Alternatively, if your affected source applies coatings" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩, rules := [{ kind := .permission, who := "owner or operator", what := "calculate and comply with overall subcategory emission limit", cond := ["source applies coatings in multiple segments"], refs := [⟨UsLaw.Cfr.T40.«s63.3510», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "Alternatively, if your affected source applies coatings" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s63_3532 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s63.3532»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep monthly rolling 12-month emission rate within limit", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3530», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "g", some 13⟩], quote := "To demonstrate continuous compliance, the organic HAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance of emission limit as deviation", cond := ["12-month rate exceeded limit or OSEL"], refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3510», "c/6", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.3511», "a/6", some 20⟩], quote := "this is a deviation from the emission" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit compliance status and identifications semiannually", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3511», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "g", some 13⟩], quote := "As part of each semiannual compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "keep monthly rolling 12-month emission rate within limit", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3530», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "g", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩], quote := "To demonstrate continuous compliance, the organic HAP" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance of emission limit as deviation", cond := ["12-month rate exceeded limit or OSEL"], refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3510», "c/6", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.3511», "a/6", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩], quote := "this is a deviation from the emission" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "submit compliance status and identifications semiannually", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3511», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "g", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩], quote := "As part of each semiannual compliance" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3532», "d", some 3⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records", refs := [⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "You must maintain records as specified in" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
@@ -1868,7 +1892,7 @@ noncomputable def c_s63_3541 : Coverage :=
 noncomputable def c_s63_3542 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s63.3542»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain organic HAP emission rate <= applicable emission limit or OSEL", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3541», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3540», "", none⟩], quote := "must be equal to or less" },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain organic HAP emission rate <= applicable emission limit or OSEL", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3541», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩, ⟨UsLaw.Cfr.T40.«s63.3540», "", none⟩], quote := "must be equal to or less" },
         { kind := .duty, who := "owner or operator", what := "perform calculations in § 63.3541 monthly using 12-month data", refs := [⟨UsLaw.Cfr.T40.«s63.3541», "", none⟩], quote := "You must perform the calculations in" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "b", some 1⟩, rules := [{ kind := .duty, who := "owner or operator", what := "report exceedance of emission limit as a deviation", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3511», "a/7", some 25⟩], quote := "that is a deviation from the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "c", some 2⟩, rules := [{ kind := .duty, who := "owner or operator", what := "demonstrate continuous compliance with operating limits in Table 4", refs := [⟨UsLaw.Cfr.T40.«s63.3492», "", none⟩], quote := "You must demonstrate continuous compliance with" }] },
@@ -1882,7 +1906,7 @@ noncomputable def c_s63_3542 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "g", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "h", some 9⟩, rules := [{ kind := .duty, who := "owner or operator", what := "operate in accordance with § 63.3500(b) during malfunction deviations", refs := [⟨UsLaw.Cfr.T40.«s63.3500», "b", some 6⟩], quote := "required to operate in accordance with" },
         { kind := .power, who := "Administrator", what := "determine whether malfunction deviations are violations under § 63.3500(b)", refs := [⟨UsLaw.Cfr.T40.«s63.3500», "b", some 6⟩], quote := "Administrator will determine whether the deviations" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "h/i", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records specified in §§ 63.3512 and 63.3513", refs := [⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "You must maintain records as specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.3542», "i", some 10⟩, rules := [{ kind := .duty, who := "owner or operator", what := "maintain records specified in §§ 63.3512 and 63.3513", refs := [⟨UsLaw.Cfr.T40.«s63.3512», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.3513», "", none⟩], quote := "You must maintain records as specified" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s63_3543 : Coverage :=
@@ -3676,41 +3700,15 @@ noncomputable def c_s63_400 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.400», "b", some 1⟩, rules := [{ kind := .effect, who := "Table 1 of this subpart", what := "specifies applicable subpart A provisions", refs := [⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-Q-of-Part-63», "", none⟩], quote := "Table 1 of this subpart specifies" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s63_401 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "", none⟩, rules := [{ kind := .definition, who := "Chromium-based water treatment chemicals", what := "chemical substances containing chromium used to treat water", quote := "Chromium-based water treatment chemicals means" },
-        { kind := .definition, who := "Commenced", what := "continuous construction program or contractual obligation undertaken", quote := "Commenced means, with respect to construction" },
-        { kind := .definition, who := "Compliance date", what := "date by which affected IPCT must comply", quote := "Compliance date means the date" },
-        { kind := .definition, who := "Construction", what := "on-site fabrication, erection, or installation of IPCT", quote := "Construction means the on-site fabrication" },
-        { kind := .definition, who := "Cooling tower", what := "open water recirculating direct contact air device", quote := "Cooling tower means an open water" },
-        { kind := .definition, who := "Effective date", what := "September 8, 1994, for this subpart", quote := "Effective date means September 8, 1994" },
-        { kind := .definition, who := "Existing IPCT", what := "any affected IPCT not a new IPCT", quote := "Existing IPCT means any affected IPCT" },
-        { kind := .definition, who := "Industrial process cooling tower", what := "cooling tower used to remove process heat", quote := "Industrial process cooling tower, also written" },
-        { kind := .definition, who := "Initial startup", what := "initiation of recirculation water flow within tower", quote := "Initial startup means the initiation of" },
-        { kind := .definition, who := "Major source", what := "stationary source emitting specified tons HAP per year", amt := "10 tons per year; 25 tons per year", quote := "Major source means any stationary source" },
-        { kind := .definition, who := "New IPCT", what := "affected IPCT commenced construction after August 12, 1993", quote := "New IPCT means any affected IPCT" },
-        { kind := .definition, who := "Owner or operator", what := "person owning, leasing, operating, controlling, or supervising IPCT", quote := "Owner or operator means any person" },
-        { kind := .definition, who := "Potential to emit", what := "maximum capacity of stationary source to emit", quote := "Potential to emit means the maximum capacity" },
-        { kind := .definition, who := "Reconstruction", what := "component replacement exceeding 50 percent comparable new IPCT", amt := "50 percent", quote := "Reconstruction means the replacement of components" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "1", some 0⟩, rules := [{ kind := .definition, who := "Responsible official", what := "designated corporate officers or authorized representative", cond := ["1/i", "1/ii"], refs := [⟨UsLaw.Cfr.T40.«s63.401», "1/i", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.401», "1/ii", some 2⟩], quote := "For a corporation: a president, secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "2", some 3⟩, rules := [{ kind := .definition, who := "Responsible official", what := "general partner or proprietor", quote := "For a partnership or sole proprietorship" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "3", some 4⟩, rules := [{ kind := .definition, who := "Responsible official", what := "principal executive officer or ranking elected official", quote := "For a municipality, State, Federal, or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.401», "4", some 5⟩, rules := [{ kind := .definition, who := "Responsible official", what := "meaning defined in part 70 or Title V", refs := [⟨UsLaw.Usc.T42.«s7661», "", none⟩], quote := "“responsible official” shall have the same" },
-        { kind := .definition, who := "Water treatment chemicals", what := "chemical substances used to treat cooling tower water", quote := "Water treatment chemicals means any combination" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s63_3167, c_s63_3168, c_s63_3169, c_s63_3170, c_s63_3171, c_s63_3173, c_s63_3174, c_s63_3175, c_s63_3176, c_s63_320, c_s63_321, c_s63_322, c_s63_323, c_s63_324, c_s63_325, c_s63_326, c_s63_3280, c_s63_3290, c_s63_3300, c_s63_3310, c_s63_3320, c_s63_3321, c_s63_3330, c_s63_3340, c_s63_3350, c_s63_3360, c_s63_3370, c_s63_340, c_s63_3400, c_s63_341, c_s63_3410, c_s63_342, c_s63_3420, c_s63_343, c_s63_344, c_s63_345, c_s63_346, c_s63_347, c_s63_348, c_s63_3480, c_s63_3481, c_s63_3482, c_s63_3483, c_s63_3490, c_s63_3491, c_s63_3492, c_s63_3493, c_s63_3500, c_s63_3501, c_s63_3510, c_s63_3511, c_s63_3512, c_s63_3513, c_s63_3520, c_s63_3521, c_s63_3522, c_s63_3530, c_s63_3531, c_s63_3532, c_s63_3540, c_s63_3541, c_s63_3542, c_s63_3543, c_s63_3544, c_s63_3545, c_s63_3546, c_s63_3547, c_s63_3550, c_s63_3551, c_s63_3552, c_s63_3553, c_s63_3554, c_s63_3555, c_s63_3556, c_s63_3557, c_s63_3560, c_s63_3561, c_s63_360, c_s63_361, c_s63_362, c_s63_363, c_s63_364, c_s63_365, c_s63_366, c_s63_367, c_s63_368, c_s63_3880, c_s63_3881, c_s63_3882, c_s63_3883, c_s63_3890, c_s63_3891, c_s63_3892, c_s63_3893, c_s63_3900, c_s63_3901, c_s63_3910, c_s63_3920, c_s63_3930, c_s63_3931, c_s63_3940, c_s63_3941, c_s63_3942, c_s63_3950, c_s63_3951, c_s63_3952, c_s63_3960, c_s63_3961, c_s63_3963, c_s63_3964, c_s63_3965, c_s63_3966, c_s63_3967, c_s63_3968, c_s63_3980, c_s63_3981, c_s63_4, c_s63_40, c_s63_400, c_s63_401]
+noncomputable def all : List Coverage := [c_s63_3166, c_s63_3167, c_s63_3168, c_s63_3169, c_s63_3170, c_s63_3171, c_s63_3173, c_s63_3174, c_s63_3175, c_s63_3176, c_s63_320, c_s63_321, c_s63_322, c_s63_323, c_s63_324, c_s63_325, c_s63_326, c_s63_3280, c_s63_3290, c_s63_3300, c_s63_3310, c_s63_3320, c_s63_3321, c_s63_3330, c_s63_3340, c_s63_3350, c_s63_3360, c_s63_3370, c_s63_340, c_s63_3400, c_s63_341, c_s63_3410, c_s63_342, c_s63_3420, c_s63_343, c_s63_344, c_s63_345, c_s63_346, c_s63_347, c_s63_348, c_s63_3480, c_s63_3481, c_s63_3482, c_s63_3483, c_s63_3490, c_s63_3491, c_s63_3492, c_s63_3493, c_s63_3500, c_s63_3501, c_s63_3510, c_s63_3511, c_s63_3512, c_s63_3513, c_s63_3520, c_s63_3521, c_s63_3522, c_s63_3530, c_s63_3531, c_s63_3532, c_s63_3540, c_s63_3541, c_s63_3542, c_s63_3543, c_s63_3544, c_s63_3545, c_s63_3546, c_s63_3547, c_s63_3550, c_s63_3551, c_s63_3552, c_s63_3553, c_s63_3554, c_s63_3555, c_s63_3556, c_s63_3557, c_s63_3560, c_s63_3561, c_s63_360, c_s63_361, c_s63_362, c_s63_363, c_s63_364, c_s63_365, c_s63_366, c_s63_367, c_s63_368, c_s63_3880, c_s63_3881, c_s63_3882, c_s63_3883, c_s63_3890, c_s63_3891, c_s63_3892, c_s63_3893, c_s63_3900, c_s63_3901, c_s63_3910, c_s63_3920, c_s63_3930, c_s63_3931, c_s63_3940, c_s63_3941, c_s63_3942, c_s63_3950, c_s63_3951, c_s63_3952, c_s63_3960, c_s63_3961, c_s63_3963, c_s63_3964, c_s63_3965, c_s63_3966, c_s63_3967, c_s63_3968, c_s63_3980, c_s63_3981, c_s63_4, c_s63_40, c_s63_400]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s63_3167, c_s63_3168, c_s63_3169, c_s63_3170, c_s63_3171, c_s63_3173, c_s63_3174, c_s63_3175, c_s63_3176, c_s63_320, c_s63_321, c_s63_322, c_s63_323, c_s63_324, c_s63_325, c_s63_326, c_s63_3280, c_s63_3290, c_s63_3300, c_s63_3310, c_s63_3320, c_s63_3321, c_s63_3330, c_s63_3340, c_s63_3350].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s63_3360, c_s63_3370, c_s63_340, c_s63_3400, c_s63_341, c_s63_3410].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s63_342, c_s63_3420, c_s63_343, c_s63_344, c_s63_345, c_s63_346, c_s63_347].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s63_3166, c_s63_3167, c_s63_3168, c_s63_3169, c_s63_3170, c_s63_3171, c_s63_3173, c_s63_3174, c_s63_3175, c_s63_3176, c_s63_320, c_s63_321, c_s63_322, c_s63_323, c_s63_324, c_s63_325, c_s63_326, c_s63_3280, c_s63_3290, c_s63_3300, c_s63_3310, c_s63_3320, c_s63_3321, c_s63_3330].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s63_3340, c_s63_3350, c_s63_3360, c_s63_3370, c_s63_340, c_s63_3400].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s63_341, c_s63_3410, c_s63_342, c_s63_3420, c_s63_343, c_s63_344, c_s63_345, c_s63_346, c_s63_347].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s63_348, c_s63_3480, c_s63_3481, c_s63_3482, c_s63_3483, c_s63_3490, c_s63_3491, c_s63_3492, c_s63_3493, c_s63_3500, c_s63_3501, c_s63_3510, c_s63_3511, c_s63_3512, c_s63_3513, c_s63_3520, c_s63_3521, c_s63_3522, c_s63_3530, c_s63_3531, c_s63_3532, c_s63_3540, c_s63_3541, c_s63_3542].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s63_3543, c_s63_3544, c_s63_3545, c_s63_3546, c_s63_3547, c_s63_3550, c_s63_3551, c_s63_3552, c_s63_3553, c_s63_3554, c_s63_3555, c_s63_3556, c_s63_3557, c_s63_3560, c_s63_3561, c_s63_360, c_s63_361, c_s63_362, c_s63_363].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s63_364, c_s63_365, c_s63_366, c_s63_367, c_s63_368, c_s63_3880, c_s63_3881].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok6 : [c_s63_3882, c_s63_3883, c_s63_3890, c_s63_3891, c_s63_3892, c_s63_3893, c_s63_3900, c_s63_3901, c_s63_3910, c_s63_3920, c_s63_3930, c_s63_3931, c_s63_3940, c_s63_3941, c_s63_3942, c_s63_3950, c_s63_3951, c_s63_3952, c_s63_3960, c_s63_3961, c_s63_3963, c_s63_3964, c_s63_3965].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok7 : [c_s63_3966, c_s63_3967, c_s63_3968, c_s63_3980, c_s63_3981, c_s63_4, c_s63_40, c_s63_400, c_s63_401].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok7 : [c_s63_3966, c_s63_3967, c_s63_3968, c_s63_3980, c_s63_3981, c_s63_4, c_s63_40, c_s63_400].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N134

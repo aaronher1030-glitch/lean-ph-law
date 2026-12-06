@@ -657,7 +657,7 @@ noncomputable def c_s917_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s917.12», "f", some 7⟩, rules := [{ kind := .effect, who := "Director", what := "not approve changes removing civil penalty prepayment requirement", scope := "Kentucky", quote := "changes to Kentucky's Notice of Assessment" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s917.12», "g", some 8⟩, rules := [{ kind := .effect, who := "Director", what := "defer decision on KRS 350.509 actuarial review provision", scope := "Kentucky", quote := "deferring our decision on the bi-annual" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s917.12», "h", some 9⟩, rules := [{ kind := .effect, who := "Director", what := "not approve 405 KAR 10:015 8(7)", scope := "Kentucky", quote := "not approving 405 KAR 10:015 8(7)" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s917.12», "h/i", some 10⟩, rules := [{ kind := .effect, who := "Director", what := "not approve revisions to KRS 350.0301 by 2018 Ky. Acts", scope := "Kentucky", quote := "not approving revisions to KRS 350.0301" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s917.12», "i", some 10⟩, rules := [{ kind := .effect, who := "Director", what := "not approve revisions to KRS 350.0301 by 2018 Ky. Acts", scope := "Kentucky", quote := "not approving revisions to KRS 350.0301" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s917_13 : Coverage :=

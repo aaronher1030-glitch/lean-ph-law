@@ -21,6 +21,37 @@ import UsLaw.Usc.T7.S4
 namespace UsLaw.Rules.Cfr.T10.N11
 open UsLaw
 
+noncomputable def c_s60_131 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s60.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a", some 0⟩, rules := [{ kind := .duty, who := "repository designer", what := "design operations area within part 20 air limits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/1", some 1⟩, rules := [{ kind := .duty, who := "repository designer", what := "include means to limit air radioactive material concentrations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/2", some 2⟩, rules := [{ kind := .duty, who := "repository designer", what := "include means to limit work time near radioactive materials", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/3", some 3⟩, rules := [{ kind := .duty, who := "repository designer", what := "include suitable shielding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/4", some 4⟩, rules := [{ kind := .duty, who := "repository designer", what := "include means to monitor and control radioactive dispersal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/5", some 5⟩, rules := [{ kind := .duty, who := "repository designer", what := "include means to control access to high radiation areas", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "a/6", some 6⟩, rules := [{ kind := .duty, who := "repository designer", what := "include calibrated testable radiation alarm system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "b", some 7⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety items to perform functions during design basis events", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "c", some 8⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety items to withstand equipment failure dynamic effects", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "d/1", some 10⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety items to perform functions during credible fires", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "d/2", some 11⟩, rules := [{ kind := .duty, who := "repository designer", what := "design operations area with noncombustible heat resistant materials", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "d/3", some 12⟩, rules := [{ kind := .duty, who := "repository designer", what := "design operations area to include fire detection and suppression", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "d/4", some 13⟩, rules := [{ kind := .duty, who := "repository designer", what := "design operations area to protect safety items against suppression effects", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "e/1", some 15⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety items for emergency effluent control and prompt evacuation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "e/2", some 16⟩, rules := [{ kind := .duty, who := "repository designer", what := "design operations area to include onsite emergency facilities and services", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "f/1", some 18⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety utility systems to perform essential safety functions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "f/2", some 19⟩, rules := [{ kind := .duty, who := "repository designer", what := "include redundant systems in utility services important to safety", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "f/3", some 20⟩, rules := [{ kind := .duty, who := "repository designer", what := "make provisions for reliable timely emergency power to safety systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "g", some 21⟩, rules := [{ kind := .duty, who := "repository designer", what := "design safety items to permit periodic inspection, testing, maintenance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "h", some 22⟩, rules := [{ kind := .duty, who := "repository designer", what := "design radioactive waste systems to prevent criticality with 5% margin", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "i", some 23⟩, rules := [{ kind := .duty, who := "repository designer", what := "include instrumentation and control systems for systems important to safety", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "j", some 24⟩, rules := [{ kind := .duty, who := "repository designer", what := "design worker protection provisions when mining act does not apply", cond := ["DOE is not subject to FMSHA"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "k/1", some 26⟩, rules := [{ kind := .duty, who := "repository designer", what := "design hoists important to safety to preclude cage free fall", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "k/2", some 27⟩, rules := [{ kind := .duty, who := "repository designer", what := "design hoists important to safety with reliable cage location system", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "k/3", some 28⟩, rules := [{ kind := .duty, who := "repository designer", what := "design hoist loading systems with reliable fail-safe interlocks", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s60.131», "k/4", some 29⟩, rules := [{ kind := .duty, who := "repository designer", what := "design hoists important to safety with two independent transfer indicators", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29] }
+
 noncomputable def c_s60_132 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s60.132»,
     items := [
@@ -47,7 +78,7 @@ noncomputable def c_s60_133 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s60.133», "g/2", some 12⟩, rules := [{ kind := .duty, who := "repository designer", what := "design ventilation to assure essential safety functions during design events", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s60.133», "g/3", some 13⟩, rules := [{ kind := .duty, who := "repository designer", what := "separate ventilation of excavation and waste emplacement areas", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s60.133», "h", some 14⟩, rules := [{ kind := .duty, who := "repository designer", what := "design engineered barriers to assist geologic setting after closure", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s60.133», "h/i", some 15⟩, rules := [{ kind := .duty, who := "repository designer", what := "design underground facility considering thermal and thermomechanical rock response", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s60.133», "i", some 15⟩, rules := [{ kind := .duty, who := "repository designer", what := "design underground facility considering thermal and thermomechanical rock response", quote := "" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s60_134 : Coverage :=
@@ -1073,7 +1104,7 @@ noncomputable def c_s602_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s602.8», "g", some 13⟩, rules := [{ kind := .duty, who := "applicant for renewal", what := "submit application no later than 6 months before expiration", quote := "submitted no later than 6 months" },
         { kind := .duty, who := "applicant for renewal", what := "outline budget, describe scope changes, and explain differences", quote := "renewal application must outline and justify" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s602.8», "h", some 14⟩, rules := [{ kind := .right, who := "DOE", what := "not required to return application to applicant", quote := "DOE is not required to return" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s602.8», "h/i", some 15⟩, rules := [{ kind := .duty, who := "applicant for renewal", what := "include section describing accomplished results and future relations", quote := "Renewal applications must include a separate" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s602.8», "i", some 15⟩, rules := [{ kind := .duty, who := "applicant for renewal", what := "include section describing accomplished results and future relations", quote := "Renewal applications must include a separate" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s602_9 : Coverage :=
@@ -1546,50 +1577,10 @@ noncomputable def c_s609_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s609.2», "2/v", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s609_3 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s609.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "DOE", what := "provide loan Guarantees under Title XVII categories", refs := [⟨UsLaw.Cfr.T10.«s609.3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iv", some 5⟩, ⟨UsLaw.Usc.T42.«s16513», "", none⟩, ⟨UsLaw.Usc.T42.«s16516», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "a/2", some 6⟩, rules := [{ kind := .effect, who := "Project", what := "constitutes an Eligible Project under Title XVII", cond := ["meets applicable eligibility requirements set forth herein"], refs := [⟨UsLaw.Cfr.T10.«s609.3», "b", some 7⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c", some 13⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d", some 23⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b", some 7⟩, rules := [{ kind := .definition, who := "Innovative Energy Project", what := "project under 1703(b), US located, single technology, avoids emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "b/1", some 8⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/2", some 9⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/3", some 10⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/4", some 11⟩, ⟨UsLaw.Cfr.T10.«s609.3», "b/5", some 12⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "b/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c", some 13⟩, rules := [{ kind := .definition, who := "Innovative Supply Chain Project", what := "project manufacturing 1703(b) product using/representing new technology, reducing emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "c/1", some 14⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/2", some 15⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/3", some 16⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/4", some 17⟩, ⟨UsLaw.Cfr.T10.«s609.3», "c/5", some 20⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/3", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/4/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5/i", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "c/5/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d", some 23⟩, rules := [{ kind := .definition, who := "State Energy Financing Institution Project", what := "1703(b) project receiving State Energy Financing Institution support reducing emissions", refs := [⟨UsLaw.Cfr.T10.«s609.3», "d/1", some 24⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/2", some 25⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/3", some 26⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/4", some 27⟩, ⟨UsLaw.Cfr.T10.«s609.3», "d/5", some 28⟩, ⟨UsLaw.Usc.T42.«s16513», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/1", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/2", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/3", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/4", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "d/5", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e", some 29⟩, rules := [{ kind := .definition, who := "Energy Dominance Financing Project", what := "US project retooling, increasing capacity, or supporting grid reliability", refs := [⟨UsLaw.Cfr.T10.«s609.3», "e/1", some 30⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e/2", some 31⟩, ⟨UsLaw.Cfr.T10.«s609.3», "e/3", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/i", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/ii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/2/iii", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s609.3», "e/3", some 35⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def all : List Coverage := [c_s60_132, c_s60_133, c_s60_134, c_s60_135, c_s60_136, c_s60_137, c_s60_140, c_s60_141, c_s60_142, c_s60_143, c_s60_15, c_s60_150, c_s60_151, c_s60_152, c_s60_16, c_s60_160, c_s60_161, c_s60_162, c_s60_17, c_s60_18, c_s60_181, c_s60_183, c_s60_2, c_s60_21, c_s60_22, c_s60_23, c_s60_24, c_s60_3, c_s60_31, c_s60_32, c_s60_33, c_s60_4, c_s60_41, c_s60_42, c_s60_43, c_s60_44, c_s60_45, c_s60_46, c_s60_47, c_s60_5, c_s60_51, c_s60_52, c_s60_6, c_s60_61, c_s60_62, c_s60_63, c_s60_64, c_s60_65, c_s60_7, c_s60_71, c_s60_72, c_s60_73, c_s60_74, c_s60_75, c_s60_78, c_s60_8, c_s60_9, c_s601_100, c_s601_105, c_s601_110, c_s601_200, c_s601_205, c_s601_210, c_s601_300, c_s601_400, c_s601_405, c_s601_410, c_s601_500, c_s601_600, c_s601_605, c_s602_1, c_s602_10, c_s602_11, c_s602_12, c_s602_13, c_s602_14, c_s602_15, c_s602_16, c_s602_17, c_s602_18, c_s602_19, c_s602_2, c_s602_3, c_s602_4, c_s602_5, c_s602_6, c_s602_7, c_s602_8, c_s602_9, c_s605_1, c_s605_10, c_s605_11, c_s605_12, c_s605_13, c_s605_14, c_s605_15, c_s605_16, c_s605_18, c_s605_19, c_s605_2, c_s605_20, c_s605_3, c_s605_4, c_s605_5, c_s605_6, c_s605_8, c_s605_9, c_s609_1, c_s609_10, c_s609_11, c_s609_12, c_s609_13, c_s609_14, c_s609_15, c_s609_16, c_s609_17, c_s609_18, c_s609_19, c_s609_2, c_s609_3]
+noncomputable def all : List Coverage := [c_s60_131, c_s60_132, c_s60_133, c_s60_134, c_s60_135, c_s60_136, c_s60_137, c_s60_140, c_s60_141, c_s60_142, c_s60_143, c_s60_15, c_s60_150, c_s60_151, c_s60_152, c_s60_16, c_s60_160, c_s60_161, c_s60_162, c_s60_17, c_s60_18, c_s60_181, c_s60_183, c_s60_2, c_s60_21, c_s60_22, c_s60_23, c_s60_24, c_s60_3, c_s60_31, c_s60_32, c_s60_33, c_s60_4, c_s60_41, c_s60_42, c_s60_43, c_s60_44, c_s60_45, c_s60_46, c_s60_47, c_s60_5, c_s60_51, c_s60_52, c_s60_6, c_s60_61, c_s60_62, c_s60_63, c_s60_64, c_s60_65, c_s60_7, c_s60_71, c_s60_72, c_s60_73, c_s60_74, c_s60_75, c_s60_78, c_s60_8, c_s60_9, c_s601_100, c_s601_105, c_s601_110, c_s601_200, c_s601_205, c_s601_210, c_s601_300, c_s601_400, c_s601_405, c_s601_410, c_s601_500, c_s601_600, c_s601_605, c_s602_1, c_s602_10, c_s602_11, c_s602_12, c_s602_13, c_s602_14, c_s602_15, c_s602_16, c_s602_17, c_s602_18, c_s602_19, c_s602_2, c_s602_3, c_s602_4, c_s602_5, c_s602_6, c_s602_7, c_s602_8, c_s602_9, c_s605_1, c_s605_10, c_s605_11, c_s605_12, c_s605_13, c_s605_14, c_s605_15, c_s605_16, c_s605_18, c_s605_19, c_s605_2, c_s605_20, c_s605_3, c_s605_4, c_s605_5, c_s605_6, c_s605_8, c_s605_9, c_s609_1, c_s609_10, c_s609_11, c_s609_12, c_s609_13, c_s609_14, c_s609_15, c_s609_16, c_s609_17, c_s609_18, c_s609_19, c_s609_2]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s60_132, c_s60_133, c_s60_134, c_s60_135, c_s60_136, c_s60_137, c_s60_140, c_s60_141, c_s60_142, c_s60_143, c_s60_15, c_s60_150, c_s60_151, c_s60_152, c_s60_16, c_s60_160, c_s60_161, c_s60_162, c_s60_17, c_s60_18, c_s60_181, c_s60_183, c_s60_2, c_s60_21, c_s60_22, c_s60_23, c_s60_24, c_s60_3, c_s60_31, c_s60_32, c_s60_33, c_s60_4, c_s60_41, c_s60_42, c_s60_43, c_s60_44, c_s60_45, c_s60_46, c_s60_47, c_s60_5, c_s60_51, c_s60_52, c_s60_6, c_s60_61, c_s60_62, c_s60_63, c_s60_64, c_s60_65, c_s60_7, c_s60_71, c_s60_72, c_s60_73, c_s60_74].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s60_75, c_s60_78, c_s60_8, c_s60_9, c_s601_100, c_s601_105, c_s601_110, c_s601_200, c_s601_205, c_s601_210, c_s601_300, c_s601_400, c_s601_405, c_s601_410, c_s601_500, c_s601_600, c_s601_605, c_s602_1, c_s602_10, c_s602_11, c_s602_12, c_s602_13, c_s602_14, c_s602_15, c_s602_16, c_s602_17, c_s602_18, c_s602_19, c_s602_2, c_s602_3, c_s602_4, c_s602_5, c_s602_6, c_s602_7, c_s602_8, c_s602_9, c_s605_1, c_s605_10, c_s605_11, c_s605_12, c_s605_13, c_s605_14, c_s605_15, c_s605_16, c_s605_18, c_s605_19, c_s605_2, c_s605_20, c_s605_3, c_s605_4, c_s605_5, c_s605_6, c_s605_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s605_9, c_s609_1, c_s609_10, c_s609_11, c_s609_12, c_s609_13, c_s609_14, c_s609_15, c_s609_16, c_s609_17, c_s609_18, c_s609_19, c_s609_2, c_s609_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s60_131, c_s60_132, c_s60_133, c_s60_134, c_s60_135, c_s60_136, c_s60_137, c_s60_140, c_s60_141, c_s60_142, c_s60_143, c_s60_15, c_s60_150, c_s60_151, c_s60_152, c_s60_16, c_s60_160, c_s60_161, c_s60_162, c_s60_17, c_s60_18, c_s60_181, c_s60_183, c_s60_2, c_s60_21, c_s60_22, c_s60_23, c_s60_24, c_s60_3, c_s60_31, c_s60_32, c_s60_33, c_s60_4, c_s60_41, c_s60_42, c_s60_43, c_s60_44, c_s60_45, c_s60_46, c_s60_47, c_s60_5, c_s60_51, c_s60_52, c_s60_6, c_s60_61, c_s60_62, c_s60_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s60_64, c_s60_65, c_s60_7, c_s60_71, c_s60_72, c_s60_73, c_s60_74, c_s60_75, c_s60_78, c_s60_8, c_s60_9, c_s601_100, c_s601_105, c_s601_110, c_s601_200, c_s601_205, c_s601_210, c_s601_300, c_s601_400, c_s601_405, c_s601_410, c_s601_500, c_s601_600, c_s601_605, c_s602_1, c_s602_10, c_s602_11, c_s602_12, c_s602_13, c_s602_14, c_s602_15, c_s602_16, c_s602_17, c_s602_18, c_s602_19, c_s602_2, c_s602_3, c_s602_4, c_s602_5, c_s602_6, c_s602_7, c_s602_8, c_s602_9, c_s605_1, c_s605_10, c_s605_11, c_s605_12, c_s605_13, c_s605_14, c_s605_15, c_s605_16, c_s605_18, c_s605_19].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s605_2, c_s605_20, c_s605_3, c_s605_4, c_s605_5, c_s605_6, c_s605_8, c_s605_9, c_s609_1, c_s609_10, c_s609_11, c_s609_12, c_s609_13, c_s609_14, c_s609_15, c_s609_16, c_s609_17, c_s609_18, c_s609_19, c_s609_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N11

@@ -486,7 +486,7 @@ noncomputable def c_s31_3406_h__2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s31.3406(h)-2», "f/6", some 27⟩, rules := [{ kind := .definition, who := "employer", what := "payor required to withhold under section 3406", refs := [⟨UsLaw.Usc.T26.«s3406», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3406(a)-2», "", none⟩], quote := "Employer includes a payor who is required to withhold" },
         { kind := .penalty, who := "payor", what := "subject to civil and criminal employment tax penalties", cond := ["fails to impose section 3406 withholding"], refs := [⟨UsLaw.Usc.T26.«s3406», "", none⟩], quote := "payor is subject to the same civil and criminal penalties" },
         { kind := .effect, who := "payor", what := "liable only to United States for withheld amounts", refs := [⟨UsLaw.Usc.T26.«s3406», "", none⟩, ⟨UsLaw.Cfr.T26.«s31.3403-1», "", none⟩], quote := "payor is not liable to any person for any amount withheld" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s31.3406(h)-2», "h/i", some 30⟩, rules := [{ kind := .effect, who := "this section", what := "applies to payments made on or after January 6, 2017", when := "on or after January 6, 2017", quote := "This section applies to payments made on or after January 6, 2017" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s31.3406(h)-2», "i", some 30⟩, rules := [{ kind := .effect, who := "this section", what := "applies to payments made on or after January 6, 2017", when := "on or after January 6, 2017", quote := "This section applies to payments made on or after January 6, 2017" }] }],
     worded := [some 0, some 5, some 11, some 12, some 22, some 23, some 24, some 25, some 26, some 27, some 30] }
 
 noncomputable def c_s31_3406_h__3 : Coverage :=

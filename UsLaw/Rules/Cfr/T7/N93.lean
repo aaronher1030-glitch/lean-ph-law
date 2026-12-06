@@ -408,7 +408,7 @@ noncomputable def c_s65_300 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s65.300», "g", some 8⟩, rules := [{ kind := .duty, who := "retailers", what := "indicate countries of origin in declaration for commingled covered commodities", quote := "the declaration shall indicate the countries of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s65.300», "h", some 9⟩, rules := [{ kind := .duty, who := "retailers", what := "list all countries of origin contained or reasonably contained in ground meat", quote := "declaration for ground lamb, ground goat, and" },
         { kind := .duty, who := "retailers", what := "remove country from possible origin list after 60 days absent from inventory", when := "raw material not in processor's inventory >60 days", quote := "that country shall no longer be included" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s65.300», "h/i", some 10⟩, rules := [{ kind := .permission, who := "retailers", what := "provide country of origin notification on sales vehicle or at delivery", cond := ["customer purchases prior to observing package"], quote := "retailer may provide the country of origin" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s65.300», "i", some 10⟩, rules := [{ kind := .permission, who := "retailers", what := "provide country of origin notification on sales vehicle or at delivery", cond := ["customer purchases prior to observing package"], quote := "retailer may provide the country of origin" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s65_400 : Coverage :=

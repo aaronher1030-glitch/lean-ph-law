@@ -1237,7 +1237,7 @@ noncomputable def c_s1926_51 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1926.51», "f/4/v", some 36⟩, rules := [{ kind := .duty, who := "employer", what := "provide individual clean towels to employees who use showers", quote := "Employees who use showers shall be provided" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.51», "g", some 37⟩, rules := [{ kind := .prohibition, who := "employee", what := "consuming food or beverages in toilet room or toxic area", quote := "No employee shall be allowed to consume" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.51», "h", some 38⟩, rules := [{ kind := .duty, who := "employer", what := "prevent entrance or harborage of vermin and institute extermination program", scope := "every enclosed workplace", quote := "Every enclosed workplace shall be so constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1926.51», "h/i", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "provide change rooms with separate storage for street and protective clothes", cond := ["standard requires protective clothing for toxic materials"], quote := "change rooms equipped with storage facilities for" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1926.51», "i", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "provide change rooms with separate storage for street and protective clothes", cond := ["standard requires protective clothing for toxic materials"], quote := "change rooms equipped with storage facilities for" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 24, some 25, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
 noncomputable def c_s1926_52 : Coverage :=
@@ -2958,7 +2958,7 @@ noncomputable def c_s1926_758 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1926.758», "f/3", some 8⟩, rules := [{ kind := .duty, who := "anyone", what := "fully bolt or weld joist ends before allowing construction loads", quote := "Allowing any construction loads on the" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.758», "g", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use purlins and girts as fall arrest anchorage points", exc := ["written approval obtained from qualified person"], quote := "shall not be used as an" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.758», "h", some 10⟩, rules := [{ kind := .permission, who := "anyone", what := "use purlins as walking/working surface when installing safety systems", cond := ["permanent bridging installed and fall protection provided"], quote := "Purlins may only be used as" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1926.758», "h/i", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "place construction loads outside 8 feet of primary member centerline", amt := "8 feet", quote := "placed only within a zone that" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1926.758», "i", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "place construction loads outside 8 feet of primary member centerline", amt := "8 feet", quote := "placed only within a zone that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1926_759 : Coverage :=
@@ -3283,7 +3283,7 @@ noncomputable def c_s1926_854 : Coverage :=
         { kind := .duty, who := "employer", what := "clear steel supports of loose material during downward masonry demolition", cond := ["steel framing left in place during demolition"], quote := "shall be cleared of all loose material" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.854», "g", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "provide walkways or ladders to reach or leave scaffolds or walls", quote := "Walkways or ladders shall be provided" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1926.854», "h", some 7⟩, rules := [{ kind := .prohibition, who := "employer", what := "not demolish retaining walls before bracing earth or underpinning adjoining structures", quote := "shall not be demolished until such earth" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1926.854», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "employer", what := "not use walls as debris retaining walls unless safely supporting load", quote := "shall not be so used unless" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1926.854», "i", some 8⟩, rules := [{ kind := .prohibition, who := "employer", what := "not use walls as debris retaining walls unless safely supporting load", quote := "shall not be so used unless" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1926_855 : Coverage :=

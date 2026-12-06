@@ -825,7 +825,7 @@ noncomputable def c_s56_3203 : Coverage :=
         { kind := .duty, who := "mine operator", what := "test second fixture if first fixture rotates in hole", cond := ["first fixture rotates in hole"], amt := "150 foot-pounds", quote := "a second fixture shall be" },
         { kind := .duty, who := "mine operator", what := "take corrective action if second fixture turns", cond := ["second fixture also turns"], quote := "corrective action shall be taken." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s56.3203», "h", some 15⟩, rules := [{ kind := .duty, who := "mine operator", what := "establish test methods to verify effectiveness of other fixtures", cond := ["other tensioned and nontensioned fixtures used"], quote := "test methods shall be established" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s56.3203», "h/i", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "certify tests conducted and make certification available to Secretary", quote := "mine operator shall certify that" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s56.3203», "i", some 16⟩, rules := [{ kind := .duty, who := "mine operator", what := "certify tests conducted and make certification available to Secretary", quote := "mine operator shall certify that" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s56_3400 : Coverage :=

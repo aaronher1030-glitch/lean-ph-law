@@ -993,7 +993,7 @@ noncomputable def c_s31_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s31.203», "g/1", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "follow 48 CFR 9904.406 for indirect cost periods", refs := [⟨UsLaw.Cfr.T48.«s9904.406», "", none⟩], quote := "contractor shall follow the criteria and" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s31.203», "g/2", some 8⟩, rules := [{ kind := .effect, who := "indirect cost base period", what := "contractor fiscal year used for financial reporting", exc := ["covered by paragraph (g)(1)"], refs := [⟨UsLaw.Cfr.T48.«s31.203», "g/1", some 7⟩], quote := "base period for allocating indirect costs" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s31.203», "h", some 9⟩, rules := [{ kind := .procedure, who := "contractor", what := "exercise special care in allocations to GOCO plants", refs := [⟨UsLaw.Cfr.T48.«s31.203», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s31.203», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s31.203», "e", some 4⟩], quote := "Special care should be exercised in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s31.203», "h/i", some 10⟩, rules := [{ kind := .effect, who := "indirect costs", what := "excessive pass-through charges are unallowable", refs := [⟨UsLaw.Cfr.T48.«s52.215-23», "", none⟩], quote := "excessive pass-through charge” in 52.215-23, are" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s31.203», "i", some 10⟩, rules := [{ kind := .effect, who := "indirect costs", what := "excessive pass-through charges are unallowable", refs := [⟨UsLaw.Cfr.T48.«s52.215-23», "", none⟩], quote := "excessive pass-through charge” in 52.215-23, are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s31_204 : Coverage :=
@@ -1152,7 +1152,7 @@ noncomputable def c_s31_205_16 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s31.205-16», "f/2", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s31.205-16», "g", some 16⟩, rules := [{ kind := .effect, who := "gains and losses from mass or extraordinary dispositions", what := "considered on case-by-case basis", exc := ["disposition through business combinations"], refs := [⟨UsLaw.Cfr.T48.«s31.205-52», "", none⟩], quote := "considered on a case-by-case basis" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s31.205-16», "h", some 17⟩, rules := [{ kind := .effect, who := "gains and losses from nondepreciable capital assets", what := "excluded in computing contract costs", quote := "excluded in computing contract costs" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s31.205-16», "h/i", some 18⟩, rules := [{ kind := .effect, who := "loss from write-down to fair value due to impairments", what := "unallowable for assets held for use", quote := "no loss shall be allowed" },
+      { loc := ⟨UsLaw.Cfr.T48.«s31.205-16», "i", some 18⟩, rules := [{ kind := .effect, who := "loss from write-down to fair value due to impairments", what := "unallowable for assets held for use", quote := "no loss shall be allowed" },
         { kind := .effect, who := "gains or losses upon disposition of impaired assets", what := "amounts allowable had assets not been written down", quote := "gains or losses upon disposition" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 

@@ -3,13 +3,30 @@ import UsLaw.Cfr.T10.A0
 import UsLaw.Cfr.T10.S0
 import UsLaw.Cfr.T10.S7
 import UsLaw.Cfr.T10.S8
-import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T21.S1
 import UsLaw.Usc.T42.S27
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T10.N39
 open UsLaw
+
+noncomputable def c_s429_68 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s429.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/1", some 1⟩, rules := [{ kind := .effect, who := "air cleaners", what := "requirements of § 429.11 apply", refs := [⟨UsLaw.Cfr.T10.«s429.11», "", none⟩], quote := "requirements of § 429.11 are applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test sample ensuring represented consumption >= max(mean, UCL/1.10)", refs := [⟨UsLaw.Cfr.T10.«s429.68», "a/2/i/A", some 4⟩, ⟨UsLaw.Cfr.T10.«s429.68», "a/2/i/B", some 5⟩], quote := "shall be greater than or equal" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/i/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/i/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "select and test sample ensuring represented value <= min(mean, LCL/0.90)", refs := [⟨UsLaw.Cfr.T10.«s429.68», "a/2/ii/A", some 7⟩, ⟨UsLaw.Cfr.T10.«s429.68», "a/2/ii/B", some 8⟩], quote := "shall be less than or equal" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/ii/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/2/ii/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "set CADR to mean CADR of tested units rounded to nearest integer", quote := "must be the mean of the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/4", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "calculate effective room size as 1.55 times smoke CADR rounded to integer", refs := [⟨UsLaw.Cfr.T10.«s429.68», "a/3", some 9⟩], quote := "calculated as the product of 1.55" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/5", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "round annual energy consumption in kWh/year to nearest whole number", quote := "Round the value of the annual" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "a/6", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "round integrated energy factor to nearest 0.1 CADR/W", quote := "to the nearest 0.1 CADR/W" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s429.68», "b", some 13⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s429_69 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s429.69»,
@@ -2534,39 +2551,12 @@ noncomputable def c_s431_35 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s431.35», "", none⟩, rules := [{ kind := .purpose, who := "DOE", what := "set forth procedures for electric motor compliance certification", refs := [⟨UsLaw.Cfr.T10.«s431.36», "", none⟩], quote := "Section 431.36 sets forth the" }] }],
     worded := [none] }
 
-noncomputable def c_s431_36 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s431.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer or private labeler", what := "distribute basic model unless compliance certification submitted to Department", refs := [⟨UsLaw.Cfr.T10.«s431.36», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s431.36», "a/2", some 2⟩], quote := "A manufacturer or private labeler shall" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "base representations on use of a certification organization", quote := "The representations as to the basic" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "conduct basic model testing at an accredited laboratory", quote := "Any testing of the basic model" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "certify nominal full load efficiency is not below required minimum", refs := [⟨UsLaw.Cfr.T10.«s431.25», "", none⟩], quote := "The nominal full load efficiency for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "certify required determinations complied with subpart", quote := "All required determinations on which the" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b/1/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "certify all reported information is true, accurate, and complete", quote := "All information reported in the Compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b/1/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "certify awareness of statutory and regulatory penalties", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩], quote := "The manufacturer or private labeler is" },
-        { kind := .duty, who := "manufacturer or private labeler", what := "report nominal full load efficiency of least efficient basic model", refs := [⟨UsLaw.Cfr.T10.«s431.16», "", none⟩, ⟨UsLaw.Cfr.T10.«s431.17», "", none⟩], quote := "For each rating of electric motor" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer or private labeler", what := "identify basic models tested under section 431.17", refs := [⟨UsLaw.Cfr.T10.«s431.17», "", none⟩], quote := "The Compliance Certification must identify the" },
-        { kind := .permission, who := "manufacturer or private labeler", what := "request unique CC number for brand name or label name", quote := "a manufacturer or private labeler may" },
-        { kind := .duty, who := "manufacturer or private labeler", what := "submit Compliance Certification signed by corporate official or authorized representative", quote := "A manufacturer or private labeler must" },
-        { kind := .duty, who := "manufacturer or private labeler", what := "submit Compliance Certification electronically or by certified mail", quote := "The Compliance Certification must be submitted" },
-        { kind := .duty, who := "manufacturer or private labeler", what := "submit certification for new model if no prior model had same rating and lower efficiency", quote := "a Compliance Certification must be submitted" },
-        { kind := .duty, who := "Department", what := "promptly determine whether Compliance Certification contains required elements and advise submitter", quote := "Promptly upon receipt of a Compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "f/2/i/A", some 20⟩, rules := [{ kind := .duty, who := "DOE", what := "provide single unique CC number applicable to all distributed motors", exc := ["multiple CC numbers required by paragraph (f)(3)"], when := "advising initial certification acceptable", refs := [⟨UsLaw.Cfr.T10.«s431.36», "f/2/i/B", some 21⟩], quote := "DOE will provide a single unique" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s431.36», "f/2/i/B", some 21⟩, rules := [{ kind := .duty, who := "DOE", what := "provide multiple CC numbers", when := "required by paragraph (f)(3)", quote := "When required by paragraph (f)(3) of" },
-        { kind := .duty, who := "DOE", what := "provide unique CC number for brand name under subsequent certification", when := "required by paragraph (f)(3)", quote := "When DOE advises that any other" },
-        { kind := .duty, who := "DOE", what := "advise requester of reasons for refusing CC number", when := "declining to provide requested CC number", refs := [⟨UsLaw.Cfr.T10.«s431.36», "b/2/ii", some 11⟩], quote := "When DOE declines to provide a" },
-        { kind := .duty, who := "DOE", what := "provide unique CC number for requested brand name", exc := ["number previously provided", "name duplicates or overlaps other names"], refs := [⟨UsLaw.Cfr.T10.«s431.36», "b/2/ii", some 11⟩], quote := "DOE will provide a unique CC" },
-        { kind := .effect, who := "CC number", what := "only applicable CC number for motors distributed under that name", quote := "that shall be the only CC" },
-        { kind := .duty, who := "DOE", what := "provide unique CC number applicable to other distributed motors", cond := ["initial certification", "other motors not covered by requested numbers"], quote := "DOE will also provide a unique" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 11, some 20, some 21] }
-
-noncomputable def all : List Coverage := [c_s429_69, c_s429_7, c_s429_70, c_s429_71, c_s429_72, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_8, c_s430_1, c_s430_2, c_s430_21, c_s430_23, c_s430_25, c_s430_27, c_s430_3, c_s430_31, c_s430_32, c_s430_33, c_s430_34, c_s430_35, c_s430_4, c_s430_40, c_s430_41, c_s430_42, c_s430_43, c_s430_44, c_s430_45, c_s430_46, c_s430_47, c_s430_48, c_s430_49, c_s430_5, c_s430_50, c_s430_51, c_s430_52, c_s430_53, c_s430_54, c_s430_55, c_s430_56, c_s430_57, c_s431_1, c_s431_101, c_s431_102, c_s431_105, c_s431_106, c_s431_11, c_s431_110, c_s431_12, c_s431_131, c_s431_132, c_s431_133, c_s431_134, c_s431_136, c_s431_15, c_s431_151, c_s431_152, c_s431_154, c_s431_156, c_s431_16, c_s431_171, c_s431_172, c_s431_173, c_s431_174, c_s431_18, c_s431_191, c_s431_192, c_s431_193, c_s431_196, c_s431_2, c_s431_201, c_s431_202, c_s431_203, c_s431_204, c_s431_206, c_s431_221, c_s431_222, c_s431_223, c_s431_224, c_s431_226, c_s431_241, c_s431_242, c_s431_246, c_s431_25, c_s431_26, c_s431_261, c_s431_262, c_s431_263, c_s431_264, c_s431_266, c_s431_281, c_s431_282, c_s431_286, c_s431_291, c_s431_292, c_s431_293, c_s431_294, c_s431_296, c_s431_3, c_s431_301, c_s431_302, c_s431_303, c_s431_304, c_s431_305, c_s431_306, c_s431_31, c_s431_32, c_s431_321, c_s431_322, c_s431_323, c_s431_324, c_s431_326, c_s431_341, c_s431_342, c_s431_343, c_s431_344, c_s431_345, c_s431_35, c_s431_36]
+noncomputable def all : List Coverage := [c_s429_68, c_s429_69, c_s429_7, c_s429_70, c_s429_71, c_s429_72, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_8, c_s430_1, c_s430_2, c_s430_21, c_s430_23, c_s430_25, c_s430_27, c_s430_3, c_s430_31, c_s430_32, c_s430_33, c_s430_34, c_s430_35, c_s430_4, c_s430_40, c_s430_41, c_s430_42, c_s430_43, c_s430_44, c_s430_45, c_s430_46, c_s430_47, c_s430_48, c_s430_49, c_s430_5, c_s430_50, c_s430_51, c_s430_52, c_s430_53, c_s430_54, c_s430_55, c_s430_56, c_s430_57, c_s431_1, c_s431_101, c_s431_102, c_s431_105, c_s431_106, c_s431_11, c_s431_110, c_s431_12, c_s431_131, c_s431_132, c_s431_133, c_s431_134, c_s431_136, c_s431_15, c_s431_151, c_s431_152, c_s431_154, c_s431_156, c_s431_16, c_s431_171, c_s431_172, c_s431_173, c_s431_174, c_s431_18, c_s431_191, c_s431_192, c_s431_193, c_s431_196, c_s431_2, c_s431_201, c_s431_202, c_s431_203, c_s431_204, c_s431_206, c_s431_221, c_s431_222, c_s431_223, c_s431_224, c_s431_226, c_s431_241, c_s431_242, c_s431_246, c_s431_25, c_s431_26, c_s431_261, c_s431_262, c_s431_263, c_s431_264, c_s431_266, c_s431_281, c_s431_282, c_s431_286, c_s431_291, c_s431_292, c_s431_293, c_s431_294, c_s431_296, c_s431_3, c_s431_301, c_s431_302, c_s431_303, c_s431_304, c_s431_305, c_s431_306, c_s431_31, c_s431_32, c_s431_321, c_s431_322, c_s431_323, c_s431_324, c_s431_326, c_s431_341, c_s431_342, c_s431_343, c_s431_344, c_s431_345, c_s431_35]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s429_69, c_s429_7, c_s429_70, c_s429_71, c_s429_72, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_8, c_s430_1, c_s430_2, c_s430_21, c_s430_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s429_68, c_s429_69, c_s429_7, c_s429_70, c_s429_71, c_s429_72, c_s429_73, c_s429_74, c_s429_75, c_s429_76, c_s429_8, c_s430_1, c_s430_2, c_s430_21, c_s430_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s430_25, c_s430_27, c_s430_3, c_s430_31, c_s430_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s430_33, c_s430_34, c_s430_35, c_s430_4, c_s430_40, c_s430_41, c_s430_42, c_s430_43, c_s430_44, c_s430_45, c_s430_46, c_s430_47, c_s430_48, c_s430_49, c_s430_5, c_s430_50, c_s430_51, c_s430_52, c_s430_53, c_s430_54, c_s430_55, c_s430_56, c_s430_57, c_s431_1, c_s431_101, c_s431_102, c_s431_105, c_s431_106, c_s431_11, c_s431_110, c_s431_12, c_s431_131, c_s431_132, c_s431_133, c_s431_134, c_s431_136, c_s431_15, c_s431_151, c_s431_152, c_s431_154, c_s431_156, c_s431_16, c_s431_171, c_s431_172, c_s431_173, c_s431_174, c_s431_18, c_s431_191, c_s431_192].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s431_193, c_s431_196, c_s431_2, c_s431_201, c_s431_202, c_s431_203, c_s431_204, c_s431_206, c_s431_221, c_s431_222, c_s431_223, c_s431_224, c_s431_226, c_s431_241, c_s431_242, c_s431_246, c_s431_25, c_s431_26, c_s431_261, c_s431_262, c_s431_263, c_s431_264, c_s431_266, c_s431_281, c_s431_282, c_s431_286, c_s431_291, c_s431_292, c_s431_293, c_s431_294, c_s431_296, c_s431_3, c_s431_301, c_s431_302, c_s431_303, c_s431_304, c_s431_305, c_s431_306, c_s431_31, c_s431_32, c_s431_321, c_s431_322, c_s431_323, c_s431_324, c_s431_326, c_s431_341, c_s431_342, c_s431_343].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s431_344, c_s431_345, c_s431_35, c_s431_36].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s431_344, c_s431_345, c_s431_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N39

@@ -1412,7 +1412,7 @@ noncomputable def c_s460_122 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s460.122», "g/2/ii/A", some 38⟩, rules := [{ kind := .duty, who := "PACE organization", what := "notify CMS at time of adverse appeal decision", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s460.122», "g/2/ii/B", some 39⟩, rules := [{ kind := .duty, who := "PACE organization", what := "notify State agency at time of adverse decision", quote := "The State administering agency" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s460.122», "h", some 40⟩, rules := [{ kind := .duty, who := "PACE organization", what := "furnish disputed service expeditiously after favorable appeal", quote := "must furnish the disputed service as expeditiously" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s460.122», "h/i", some 41⟩, rules := [{ kind := .duty, who := "PACE organization", what := "maintain and analyze appeal data for quality improvement", quote := "must maintain, aggregate, and analyze information on" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s460.122», "i", some 41⟩, rules := [{ kind := .duty, who := "PACE organization", what := "maintain and analyze appeal data for quality improvement", quote := "must maintain, aggregate, and analyze information on" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
 
 noncomputable def c_s460_124 : Coverage :=

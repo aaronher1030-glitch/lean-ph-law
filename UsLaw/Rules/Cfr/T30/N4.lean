@@ -689,11 +689,11 @@ noncomputable def c_s18_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s18.32», "f", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "use enclosure joint fastenings for nonessential parts or electricals", quote := "Fastenings used for joints on explosion-proof" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s18.32», "g", some 6⟩, rules := [{ kind := .effect, who := "fastening sizes and spacings", what := "determined by enclosure size per § 18.31", refs := [⟨UsLaw.Cfr.T30.«s18.31», "", none⟩], quote := "sizes for and spacings of fastenings" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h", some 7⟩, rules := [{ kind := .power, who := "MSHA", what := "test enclosures using standard fasteners substituted for high-tensile", quote := "conduct explosion tests with standard bolts" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "use coil-thread inserts with internal screw threads", quote := "inserts shall have internal screw threads" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "drill and tap holes consistent with manufacturer specifications", quote := "drilled and tapped consistent with the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "install inserts consistent with insert manufacturer specifications", quote := "installed consistent with the insert manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "h/i/4", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide insert of length ensuring minimum thread engagement", refs := [⟨UsLaw.Cfr.T30.«s18.31», "a/6", some 6⟩], quote := "sufficient length to ensure the minimum" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "i/1", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "use coil-thread inserts with internal screw threads", quote := "inserts shall have internal screw threads" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "i/2", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "drill and tap holes consistent with manufacturer specifications", quote := "drilled and tapped consistent with the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "i/3", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "install inserts consistent with insert manufacturer specifications", quote := "installed consistent with the insert manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s18.32», "i/4", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide insert of length ensuring minimum thread engagement", refs := [⟨UsLaw.Cfr.T30.«s18.31», "a/6", some 6⟩], quote := "sufficient length to ensure the minimum" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s18_33 : Coverage :=

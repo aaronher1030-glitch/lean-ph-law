@@ -608,7 +608,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T25.«s38.10», "c", some 5⟩, ⟨UsLaw.Cfr.T25.«s38.7», "k", some 26⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s38.10», "d", some 6⟩, ⟨UsLaw.Usc.T5.«s5533», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s38.12», "b/2", some 10⟩, ⟨UsLaw.Cfr.T25.«s38.12», "a/2", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T25.«s38.12», "h/i", some 32⟩, ⟨UsLaw.Cfr.T25.«s38.12», "a/2", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T25.«s38.12», "i", some 32⟩, ⟨UsLaw.Cfr.T25.«s38.12», "a/2", some 4⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s39.2», "3/ii", some 4⟩, ⟨UsLaw.Cfr.T25.«s39.213», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s39.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s39.410», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s39.3», "", none⟩, ⟨UsLaw.Cfr.T25.«s39.502», "", none⟩⟩,

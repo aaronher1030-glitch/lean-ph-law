@@ -401,7 +401,7 @@ noncomputable def c_s310_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s310.2», "f", some 5⟩, rules := [{ kind := .definition, who := "designated system of records", what := "system listed and summarized under 5 U.S.C. 552a(e)", scope := "/us/cfr/t12/pt310", refs := [⟨UsLaw.Usc.T5.«s552a», "e", some 63⟩], quote := "designated system of records means a system" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s310.2», "g", some 6⟩, rules := [{ kind := .definition, who := "routine use", what := "record use compatible with creation purpose", scope := "/us/cfr/t12/pt310", quote := "routine use means, with respect to" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s310.2», "h", some 7⟩, rules := [{ kind := .definition, who := "amend or amendment", what := "any correction, addition to or deletion from record", scope := "/us/cfr/t12/pt310", quote := "amend or amendment mean any correction" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s310.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "system manager", what := "official responsible for designated system of records", scope := "/us/cfr/t12/pt310", quote := "system manager means the agency official" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s310.2», "i", some 8⟩, rules := [{ kind := .definition, who := "system manager", what := "official responsible for designated system of records", scope := "/us/cfr/t12/pt310", quote := "system manager means the agency official" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s310_3 : Coverage :=

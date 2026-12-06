@@ -954,7 +954,7 @@ noncomputable def c_s1_1017_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.1017-1», "g/2/ii", some 26⟩, rules := [{ kind := .permission, who := "taxpayer", what := "request partnership reduce inside basis of depreciable property", quote := "a taxpayer may choose whether or not" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.1017-1», "g/2/iii/A/1", some 32⟩, rules := [{ kind := .duty, who := "consenting partnership", what := "provide and include statement containing name address and TIN", refs := [⟨UsLaw.Cfr.T26.«s1.1017-1», "g/2/iii/A/2", some 33⟩], quote := "Contains the name, address, and taxpayer" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.1017-1», "g/2/iii/A/2", some 33⟩, rules := [{ kind := .duty, who := "consenting partnership", what := "state amount of partner's proportionate interest basis reduction", refs := [⟨UsLaw.Cfr.T26.«s1.1017-1», "g/2/iii/A/1", some 32⟩], quote := "States the amount of the reduction of" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.1017-1», "h/i", some 47⟩, rules := [{ kind := .effect, who := "§", what := "applies to discharges of indebtedness on or after October 22, 1998", when := "on or after October 22, 1998", quote := "This section applies to discharges of indebtedness" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.1017-1», "i", some 47⟩, rules := [{ kind := .effect, who := "§", what := "applies to discharges of indebtedness on or after October 22, 1998", when := "on or after October 22, 1998", quote := "This section applies to discharges of indebtedness" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 10, some 11, some 13, some 17, some 18, some 19, some 22, some 26, some 32, some 33, some 47] }
 
 noncomputable def c_s1_1019_1 : Coverage :=

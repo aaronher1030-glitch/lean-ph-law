@@ -22,6 +22,28 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N141
 open UsLaw
 
+noncomputable def c_s136_7 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s136.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "", none⟩, rules := [{ kind := .duty, who := "permittee or laboratory", what := "follow QA/QC procedures when conducting compliance analyses with part 136 method", quote := "permittee/laboratory shall follow these QA/QC procedures," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee or laboratory", what := "follow QA/QC in equivalent EPA method having QA/QC procedures", cond := ["method lacks QA/QC procedures"], quote := "Refer to and follow the QA/QC published" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "b", some 1⟩, rules := [{ kind := .permission, who := "permittee or laboratory", what := "follow QA/QC of approved part 136 consensus compendium method", cond := ["method lacks QA/QC procedures"], quote := "Refer to the appropriate QA/QC section(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1", some 3⟩, rules := [{ kind := .permission, who := "permittee or laboratory", what := "incorporate twelve QC elements into SOP, omitting inapplicable with written rationale", cond := ["method lacks QA/QC procedures"], refs := [⟨UsLaw.Cfr.T40.«s136.7», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/v", some 8⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/vi", some 9⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/vii", some 10⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/viii", some 11⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/ix", some 12⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/x", some 13⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/xi", some 14⟩, ⟨UsLaw.Cfr.T40.«s136.7», "c/1/xii", some 15⟩], quote := "Incorporate the following twelve quality control elements," }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/vii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/viii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/ix", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/x", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/xi", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/1/xii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s136.7», "c/2", some 16⟩, rules := [{ kind := .duty, who := "permittee or laboratory", what := "document applicable twelve QC elements in written SOP for each method lacking QA/QC", quote := "twelve quality control elements must be clearly" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
 noncomputable def c_s139_1 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s139.1»,
     items := [
@@ -197,7 +219,7 @@ noncomputable def c_s139_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s139.15», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "minimize discharges from deck washdowns in port", scope := "in port", quote := "Discharges from deck washdowns must be" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s139.15», "g", some 6⟩, rules := [{ kind := .duty, who := "person", what := "use minimally-toxic phosphate-free biodegradable soap cleaner detergent", quote := "Any soap, cleaner, or detergent used" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s139.15», "h", some 7⟩, rules := [{ kind := .duty, who := "barge operator", what := "minimize contact of below deck condensation with pollutants", quote := "Barges that discharge water pumped from below" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s139.15», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s139.15», "i", some 8⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s139_16 : Coverage :=
@@ -2459,30 +2481,12 @@ noncomputable def c_s141_404 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s141.404», "d", some 7⟩, rules := [{ kind := .duty, who := "ground water system", what := "give public notification under § 141.203 for violations", refs := [⟨UsLaw.Cfr.T40.«s141.203», "", none⟩, ⟨UsLaw.Cfr.T40.«s141.404», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.404», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s141.404», "c", some 6⟩], quote := "must give public notification under § 141.203" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s141_405 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s141.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ground water system", what := "notify State by next business day of unmet criteria", refs := [⟨UsLaw.Cfr.T40.«s141.403», "b", some 22⟩], quote := "must notify the State as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ground water system", what := "notify State within 30 days of completing corrective action", when := "within 30 days of completion", refs := [⟨UsLaw.Cfr.T40.«s141.403», "a", some 0⟩], quote := "must notify the State within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "a/3", some 3⟩, rules := [{ kind := .duty, who := "ground water system", what := "provide documentation to State within 30 days", when := "within 30 days of sample", refs := [⟨UsLaw.Cfr.T40.«s141.402», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s141.402», "a/5/ii", some 18⟩], quote := "must provide documentation to the State" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/1", some 5⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep corrective action documentation for at least ten years", quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/2", some 6⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep public notice documentation for at least three years", refs := [⟨UsLaw.Cfr.T40.«s141.403», "a/7", some 15⟩], quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/3", some 7⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep records of decisions and sample invalidations for five years", refs := [⟨UsLaw.Cfr.T40.«s141.402», "a/5/ii", some 18⟩, ⟨UsLaw.Cfr.T40.«s141.402», "d", some 29⟩], quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/4", some 8⟩, rules := [{ kind := .duty, who := "consecutive system", what := "keep wholesale system notification records for at least five years", refs := [⟨UsLaw.Cfr.T40.«s141.21», "c", some 21⟩, ⟨UsLaw.Cfr.T40.«s141.853», "", none⟩], quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/5/i", some 10⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep minimum disinfectant residual records for at least ten years", refs := [⟨UsLaw.Cfr.T40.«s141.403», "b", some 22⟩], quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/5/ii", some 11⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep residual disinfectant concentration records for at least five years", refs := [⟨UsLaw.Cfr.T40.«s141.403», "b", some 22⟩], quote := "Documentation shall be kept for a" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s141.405», "b/5/iii", some 12⟩, rules := [{ kind := .duty, who := "ground water system", what := "keep membrane filtration and alternative treatment records for five years", refs := [⟨UsLaw.Cfr.T40.«s141.403», "b", some 22⟩], quote := "Documentation shall be kept for a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def all : List Coverage := [c_s139_1, c_s139_10, c_s139_11, c_s139_12, c_s139_13, c_s139_14, c_s139_15, c_s139_16, c_s139_17, c_s139_18, c_s139_19, c_s139_2, c_s139_20, c_s139_21, c_s139_22, c_s139_23, c_s139_24, c_s139_25, c_s139_26, c_s139_27, c_s139_28, c_s139_29, c_s139_3, c_s139_4, c_s139_40, c_s139_5, c_s139_50, c_s139_51, c_s139_52, c_s139_6, c_s14_1, c_s14_10, c_s14_11, c_s14_12, c_s14_13, c_s14_14, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s1400_1, c_s1400_10, c_s1400_11, c_s1400_12, c_s1400_13, c_s1400_2, c_s1400_3, c_s1400_4, c_s1400_5, c_s1400_6, c_s1400_7, c_s1400_8, c_s1400_9, c_s141_1, c_s141_100, c_s141_101, c_s141_11, c_s141_110, c_s141_111, c_s141_13, c_s141_130, c_s141_131, c_s141_132, c_s141_133, c_s141_134, c_s141_135, c_s141_151, c_s141_152, c_s141_153, c_s141_154, c_s141_155, c_s141_156, c_s141_170, c_s141_171, c_s141_172, c_s141_173, c_s141_174, c_s141_175, c_s141_2, c_s141_201, c_s141_202, c_s141_203, c_s141_204, c_s141_205, c_s141_206, c_s141_207, c_s141_208, c_s141_209, c_s141_21, c_s141_210, c_s141_211, c_s141_22, c_s141_23, c_s141_24, c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_31, c_s141_33, c_s141_35, c_s141_4, c_s141_40, c_s141_400, c_s141_401, c_s141_402, c_s141_403, c_s141_404, c_s141_405]
+noncomputable def all : List Coverage := [c_s136_7, c_s139_1, c_s139_10, c_s139_11, c_s139_12, c_s139_13, c_s139_14, c_s139_15, c_s139_16, c_s139_17, c_s139_18, c_s139_19, c_s139_2, c_s139_20, c_s139_21, c_s139_22, c_s139_23, c_s139_24, c_s139_25, c_s139_26, c_s139_27, c_s139_28, c_s139_29, c_s139_3, c_s139_4, c_s139_40, c_s139_5, c_s139_50, c_s139_51, c_s139_52, c_s139_6, c_s14_1, c_s14_10, c_s14_11, c_s14_12, c_s14_13, c_s14_14, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s1400_1, c_s1400_10, c_s1400_11, c_s1400_12, c_s1400_13, c_s1400_2, c_s1400_3, c_s1400_4, c_s1400_5, c_s1400_6, c_s1400_7, c_s1400_8, c_s1400_9, c_s141_1, c_s141_100, c_s141_101, c_s141_11, c_s141_110, c_s141_111, c_s141_13, c_s141_130, c_s141_131, c_s141_132, c_s141_133, c_s141_134, c_s141_135, c_s141_151, c_s141_152, c_s141_153, c_s141_154, c_s141_155, c_s141_156, c_s141_170, c_s141_171, c_s141_172, c_s141_173, c_s141_174, c_s141_175, c_s141_2, c_s141_201, c_s141_202, c_s141_203, c_s141_204, c_s141_205, c_s141_206, c_s141_207, c_s141_208, c_s141_209, c_s141_21, c_s141_210, c_s141_211, c_s141_22, c_s141_23, c_s141_24, c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_31, c_s141_33, c_s141_35, c_s141_4, c_s141_40, c_s141_400, c_s141_401, c_s141_402, c_s141_403, c_s141_404]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s139_1, c_s139_10, c_s139_11, c_s139_12, c_s139_13, c_s139_14, c_s139_15, c_s139_16, c_s139_17, c_s139_18, c_s139_19, c_s139_2, c_s139_20, c_s139_21, c_s139_22, c_s139_23, c_s139_24, c_s139_25, c_s139_26, c_s139_27, c_s139_28, c_s139_29, c_s139_3, c_s139_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s139_40, c_s139_5, c_s139_50, c_s139_51, c_s139_52, c_s139_6, c_s14_1, c_s14_10, c_s14_11, c_s14_12, c_s14_13, c_s14_14, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s1400_1, c_s1400_10, c_s1400_11, c_s1400_12, c_s1400_13, c_s1400_2, c_s1400_3, c_s1400_4, c_s1400_5, c_s1400_6, c_s1400_7, c_s1400_8, c_s1400_9, c_s141_1, c_s141_100, c_s141_101, c_s141_11, c_s141_110, c_s141_111, c_s141_13, c_s141_130, c_s141_131].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s141_132, c_s141_133, c_s141_134, c_s141_135, c_s141_151, c_s141_152, c_s141_153, c_s141_154, c_s141_155, c_s141_156, c_s141_170, c_s141_171, c_s141_172].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s136_7, c_s139_1, c_s139_10, c_s139_11, c_s139_12, c_s139_13, c_s139_14, c_s139_15, c_s139_16, c_s139_17, c_s139_18, c_s139_19, c_s139_2, c_s139_20, c_s139_21, c_s139_22, c_s139_23, c_s139_24, c_s139_25, c_s139_26, c_s139_27, c_s139_28, c_s139_29, c_s139_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s139_4, c_s139_40, c_s139_5, c_s139_50, c_s139_51, c_s139_52, c_s139_6, c_s14_1, c_s14_10, c_s14_11, c_s14_12, c_s14_13, c_s14_14, c_s14_2, c_s14_3, c_s14_4, c_s14_5, c_s14_6, c_s14_7, c_s14_8, c_s14_9, c_s140_1, c_s140_2, c_s140_3, c_s140_4, c_s140_5, c_s1400_1, c_s1400_10, c_s1400_11, c_s1400_12, c_s1400_13, c_s1400_2, c_s1400_3, c_s1400_4, c_s1400_5, c_s1400_6, c_s1400_7, c_s1400_8, c_s1400_9, c_s141_1, c_s141_100, c_s141_101, c_s141_11, c_s141_110, c_s141_111, c_s141_13, c_s141_130].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s141_131, c_s141_132, c_s141_133, c_s141_134, c_s141_135, c_s141_151, c_s141_152, c_s141_153, c_s141_154, c_s141_155, c_s141_156, c_s141_170, c_s141_171, c_s141_172].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s141_173, c_s141_174, c_s141_175, c_s141_2, c_s141_201, c_s141_202, c_s141_203, c_s141_204, c_s141_205, c_s141_206, c_s141_207, c_s141_208, c_s141_209, c_s141_21, c_s141_210, c_s141_211, c_s141_22, c_s141_23, c_s141_24].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_31, c_s141_33, c_s141_35, c_s141_4, c_s141_40, c_s141_400, c_s141_401, c_s141_402, c_s141_403, c_s141_404, c_s141_405].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s141_25, c_s141_26, c_s141_27, c_s141_28, c_s141_29, c_s141_3, c_s141_31, c_s141_33, c_s141_35, c_s141_4, c_s141_40, c_s141_400, c_s141_401, c_s141_402, c_s141_403, c_s141_404].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N141

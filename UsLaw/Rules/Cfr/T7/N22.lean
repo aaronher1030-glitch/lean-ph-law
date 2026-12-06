@@ -102,7 +102,7 @@ noncomputable def c_s1778_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1778.14», "f", some 5⟩, rules := [{ kind := .effect, who := "all projects funded under this part", what := "subject to Executive Order 12372 intergovernmental consultation", quote := "All projects funded under this part are" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1778.14», "g", some 6⟩, rules := [{ kind := .effect, who := "all projects funded under this part", what := "subject to 2 CFR parts 200, 400, 415", quote := "All projects funded under this part are" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1778.14», "h", some 7⟩, rules := [{ kind := .effect, who := "all projects funded under this part", what := "subject to 2 CFR part 418", quote := "All projects funded under this part are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1778.14», "h/i", some 8⟩, rules := [{ kind := .effect, who := "program", what := "subject to 2 CFR part 421", quote := "This program is subject to 2 CFR" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1778.14», "i", some 8⟩, rules := [{ kind := .effect, who := "program", what := "subject to 2 CFR part 421", quote := "This program is subject to 2 CFR" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1778_21 : Coverage :=
@@ -613,7 +613,7 @@ noncomputable def c_s1780_39 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1780.39», "g/6", some 39⟩, rules := [{ kind := .duty, who := "applicant", what := "maintain flood insurance for facilities in flood-and mudslide-prone areas", quote := "Flood insurance required for facilities located" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1780.39», "g/7", some 40⟩, rules := [{ kind := .duty, who := "borrower", what := "carry worker's compensation insurance in accordance with State laws", quote := "The borrower will carry worker's compensation" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1780.39», "h", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1780.39», "h/i", some 42⟩, rules := [{ kind := .duty, who := "processing office", what := "assure appropriate forms in RUS Bulletin 1780-6 are complete", quote := "The processing office will assure that" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1780.39», "i", some 42⟩, rules := [{ kind := .duty, who := "processing office", what := "assure appropriate forms in RUS Bulletin 1780-6 are complete", quote := "The processing office will assure that" },
         { kind := .prohibition, who := "processing office", what := "issue letters of conditions", exc := ["funds are available"], quote := "Letters of conditions will not be" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
 
@@ -1570,7 +1570,7 @@ noncomputable def c_s1781_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1781.9», "g/1", some 7⟩, rules := [{ kind := .duty, who := "sponsoring local organization", what := "furnish title evidence in accordance with NRCS policies and procedures", quote := "Title evidence for land, easements, and rights-of-way" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1781.9», "g/2", some 8⟩, rules := [{ kind := .power, who := "RUS", what := "specify and approve form and content of real estate conveyance instruments", refs := [⟨UsLaw.Cfr.T7.«s1780.14», "", none⟩, ⟨UsLaw.Cfr.T7.«s1781.6», "a/9", some 16⟩], quote := "RUS will specify and approve the form" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1781.9», "h", some 9⟩, rules := [{ kind := .effect, who := "purchase price of lands", what := "not exceed reasonable and fair market value based on appraisal", quote := "will be not more than that determined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1781.9», "h/i", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with State and local laws governing water rights", quote := "comply with applicable State and local laws" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1781.9», "i", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with State and local laws governing water rights", quote := "comply with applicable State and local laws" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1782_1 : Coverage :=

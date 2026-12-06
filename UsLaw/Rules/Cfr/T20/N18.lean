@@ -162,7 +162,7 @@ noncomputable def c_s679_320 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s679.320», "g/2", some 24⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s679.320», "g/3", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s679.320», "h", some 26⟩, rules := [{ kind := .permission, who := "chief elected official", what := "appoint individual as representative of more than one entity", cond := ["individual meets representation criteria for each entity"], refs := [⟨UsLaw.Cfr.T20.«s679.320», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s679.320», "d", some 9⟩, ⟨UsLaw.Cfr.T20.«s679.320», "e", some 16⟩, ⟨UsLaw.Cfr.T20.«s679.320», "f", some 21⟩, ⟨UsLaw.Cfr.T20.«s679.320», "g", some 22⟩], quote := "An individual may be appointed as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s679.320», "h/i", some 27⟩, rules := [{ kind := .right, who := "required Local WDB member", what := "vote on Local WDB", quote := "All required WDB members must have" },
+      { loc := ⟨UsLaw.Cfr.T20.«s679.320», "i", some 27⟩, rules := [{ kind := .right, who := "required Local WDB member", what := "vote on Local WDB", quote := "All required WDB members must have" },
         { kind := .power, who := "chief elected official", what := "convey voting privileges to non-required Local WDB members", quote := "chief elected official may convey voting" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
@@ -1507,7 +1507,7 @@ noncomputable def c_s681_420 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s681.420», "f/2", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.420», "g", some 21⟩, rules := [{ kind := .duty, who := "Local WDBs", what := "ensure parents, participants, and community members are involved in programs", quote := "Local WDBs must ensure that parents" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s681.420», "h", some 22⟩, rules := [{ kind := .exemption, who := "local youth programs", what := "assessment or strategy not required if recent external assessment usable", refs := [⟨UsLaw.Cfr.T20.«s681.420», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s681.420», "a/2", some 2⟩], quote := "assessment required under paragraph (a)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s681.420», "h/i", some 23⟩, rules := [{ kind := .power, who := "Local WDBs", what := "implement Pay-for-Performance contract strategy reserving up to 10 percent funds", amt := "10 percent", refs := [⟨UsLaw.Cfr.T20.«s681.460», "", none⟩, ⟨UsLaw.Cfr.T20.«s683.500», "", none⟩], quote := "may implement a WIOA Pay-for-Performance" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s681.420», "i", some 23⟩, rules := [{ kind := .power, who := "Local WDBs", what := "implement Pay-for-Performance contract strategy reserving up to 10 percent funds", amt := "10 percent", refs := [⟨UsLaw.Cfr.T20.«s681.460», "", none⟩, ⟨UsLaw.Cfr.T20.«s683.500», "", none⟩], quote := "may implement a WIOA Pay-for-Performance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s681_430 : Coverage :=

@@ -1439,10 +1439,10 @@ noncomputable def c_p32_app_Appendix_A_to_Part_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "f", some 8⟩, rules := [{ kind := .permission, who := "recipient", what := "provide readers, interpreters, and similar assistance as needed", quote := "Provide readers, interpreters, and similar assistance" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "g", some 9⟩, rules := [{ kind := .permission, who := "recipient", what := "decrease reliance solely on one form of communication", quote := "Decrease reliance solely on one form" }] },
       { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h", some 10⟩, rules := [{ kind := .duty, who := "recipient", what := "provide human relations-sensitivity training to all recipient employees", quote := "Provide human relations-sensitivity training on issues" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/i", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "explain program and job announcements to mentally handicapped persons", quote := "Recipients shall undertake to explain, as" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/c", some 12⟩, rules := [{ kind := .duty, who := "recipient", what := "appropriately adjust examinations so results accurately reflect applicant's skills", exc := ["skills are factors test purports measuring"], quote := "Appropriately adjust or modify examinations so" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "h/d", some 13⟩, rules := [{ kind := .permission, who := "recipient", what := "waive traditional tests and permit alternate demonstration techniques", cond := ["necessary"], quote := "If necessary waive traditional tests and" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T29.«p32/app-Appendix-A-to-Part-32», "i", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "explain program and job announcements to mentally handicapped persons", quote := "Recipients shall undertake to explain, as" },
+        { kind := .duty, who := "recipient", what := "appropriately adjust examinations so results accurately reflect applicant's skills", exc := ["skills are factors test purports measuring"], quote := "Appropriately adjust or modify examinations so" },
+        { kind := .permission, who := "recipient", what := "waive traditional tests and permit alternate demonstration techniques", cond := ["necessary"], quote := "If necessary waive traditional tests and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_p35_app_Appendix_A_to_Part_35 : Coverage :=
   { sec := UsLaw.Cfr.T29.«p35/app-Appendix-A-to-Part-35»,

@@ -907,7 +907,7 @@ noncomputable def c_s51_31 : Coverage :=
         { kind := .duty, who := "P&A system", what := "carry out systemic advocacy", quote := "P&A system shall carry out systemic" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s51.31», "g", some 10⟩, rules := [{ kind := .effect, who := "determination of probable cause", what := "result from monitoring, observation, or reviews of reports", quote := "Determination of “probable cause” may result" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s51.31», "h", some 11⟩, rules := [{ kind := .right, who := "public P&A system", what := "remain free from state hiring freezes, reductions in force, or travel bans", cond := ["policies impact federally funded staff and prevent carrying out mandates"], quote := "shall be free from hiring freezes" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s51.31», "h/i", some 12⟩, rules := [{ kind := .permission, who := "P&A system", what := "exercise authority under State law exceeding Act's requirements", quote := "may exercise its authority under State" },
+      { loc := ⟨UsLaw.Cfr.T42.«s51.31», "i", some 12⟩, rules := [{ kind := .permission, who := "P&A system", what := "exercise authority under State law exceeding Act's requirements", quote := "may exercise its authority under State" },
         { kind := .prohibition, who := "State", what := "diminish required authority of the Act by State law", quote := "State law must not diminish the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 

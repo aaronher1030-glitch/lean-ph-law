@@ -445,7 +445,7 @@ noncomputable def c_s4_120 : Coverage :=
         { kind := .effect, who := "remote testimony", what := "subject to no geographic limits", quote := "No geographic limit applies to testimony" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.120», "h", some 18⟩, rules := [{ kind := .permission, who := "party or subpoenaed person", what := "file written motion to quash or modify subpoena", when := "within 10 days of service", quote := "may file a written motion to" },
         { kind := .effect, who := "motion to quash or modify", what := "stays effect of subpoena pending ALJ decision", quote := "stay the effect of the subpoena" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s4.120», "h/i", some 19⟩, rules := [{ kind := .power, who := "ALJ", what := "seek DOJ enforcement or authorize party enforcement", cond := ["person fails or refuses to comply"], quote := "ALJ may apply to the U.S." }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s4.120», "i", some 19⟩, rules := [{ kind := .power, who := "ALJ", what := "seek DOJ enforcement or authorize party enforcement", cond := ["person fails or refuses to comply"], quote := "ALJ may apply to the U.S." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s4_1200 : Coverage :=
@@ -536,7 +536,7 @@ noncomputable def c_s4_122 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s4.122», "g/3", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.122», "g/4", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s4.122», "h", some 20⟩, rules := [{ kind := .duty, who := "Appeals Board", what := "grant or deny permission to appeal", refs := [⟨UsLaw.Cfr.T43.«s4.28», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.414», "", none⟩], quote := "Appeals Board will grant or deny" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s4.122», "h/i", some 21⟩, rules := [{ kind := .effect, who := "certification or interlocutory appeal", what := "does not suspend proceeding", exc := ["ordered by ALJ or Appeals Board"], quote := "Neither the certification of an order" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s4.122», "i", some 21⟩, rules := [{ kind := .effect, who := "certification or interlocutory appeal", what := "does not suspend proceeding", exc := ["ordered by ALJ or Appeals Board"], quote := "Neither the certification of an order" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s4_123 : Coverage :=

@@ -16,6 +16,21 @@ import UsLaw.Cfr.T40.S62
 namespace UsLaw.Rules.Cfr.T40.N136
 open UsLaw
 
+noncomputable def c_s63_4564 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s63.4564»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s63.4564», "a", some 0⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct performance test under § 63.7(e)(1) and section conditions", exc := ["obtaining waiver under § 63.7(h)"], when := "before January 5, 2021", refs := [⟨UsLaw.Cfr.T40.«s63.4560», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "e/1", some 64⟩, ⟨UsLaw.Cfr.T40.«s63.7», "h", some 96⟩], quote := "must conduct each performance test required" },
+        { kind := .duty, who := "regulated entity", what := "conduct performance test according to requirements in this section", exc := ["obtaining waiver under § 63.7(h)"], when := "on and after January 5, 2021", refs := [⟨UsLaw.Cfr.T40.«s63.4560», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.7», "h", some 96⟩], quote := "must conduct each performance test required" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.4564», "a/1", some 1⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct performance test under representative coating operating conditions", quote := "must conduct the performance test under" },
+        { kind := .prohibition, who := "owner or operator", what := "conduct performance tests during periods of malfunction", quote := "may not conduct performance tests during" },
+        { kind := .duty, who := "regulated entity", what := "record process information documenting representative operating conditions", quote := "must record the process information that" },
+        { kind := .duty, who := "regulated entity", what := "make operating condition records available to Administrator upon request", quote := "must make available to the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.4564», "a/2", some 2⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct performance test at representative flow and inlet concentration", quote := "must conduct the performance test when" },
+        { kind := .duty, who := "regulated entity", what := "record information documenting capture and control device operating conditions", quote := "must record information that is necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.4564», "b", some 3⟩, rules := [{ kind := .duty, who := "regulated entity", what := "conduct emission capture system performance test under § 63.4565", refs := [⟨UsLaw.Cfr.T40.«s63.4565», "", none⟩], quote := "must conduct each performance test of" },
+        { kind := .duty, who := "regulated entity", what := "conduct add-on control device performance test under § 63.4566", refs := [⟨UsLaw.Cfr.T40.«s63.4566», "", none⟩], quote := "must conduct each performance test of" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s63_4565 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s63.4565»,
     items := [
@@ -463,9 +478,9 @@ noncomputable def c_s63_460 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.460», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.460», "g", some 6⟩, rules := [{ kind := .duty, who := "continuous web cleaning machine", what := "achieve compliance no later than December 2, 1999", exc := ["for § 63.471"], refs := [⟨UsLaw.Cfr.T40.«s63.460», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s63.471», "", none⟩], quote := "achieve compliance with the provisions of this subpart, except for § 63.471, no later than December 2, 1999" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.460», "h", some 7⟩, rules := [{ kind := .exemption, who := "owner or operator of an area source", what := "obtain a permit under 40 CFR part 70 or 71", cond := ["not required to obtain permit for other reasons"], refs := [⟨UsLaw.Cfr.T40.«s70.3», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s71.3», "a", some 0⟩], quote := "exempt from the obligation to obtain a permit" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "h/i", some 8⟩, rules := [{ kind := .definition, who := "affected facility", what := "solvent cleaning machines subject to table 1 of § 63.471(b)(2) with exceptions", refs := [⟨UsLaw.Cfr.T40.«s63.471», "b/2", some 3⟩], quote := "affected facility means all solvent cleaning machines" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "affected facility", what := "comply with provisions of this subpart no later than May 3, 2010", cond := ["constructed or reconstructed on or before August 17, 2006"], quote := "in compliance with the provisions of this subpart no later than May 3, 2010" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "affected facility", what := "comply on May 3, 2007 or immediately upon startup", cond := ["constructed or reconstructed on or after August 17, 2006"], quote := "in compliance with the provisions of this subpart on May 3, 2007" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "i", some 8⟩, rules := [{ kind := .definition, who := "affected facility", what := "solvent cleaning machines subject to table 1 of § 63.471(b)(2) with exceptions", refs := [⟨UsLaw.Cfr.T40.«s63.471», "b/2", some 3⟩], quote := "affected facility means all solvent cleaning machines" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "i/1", some 9⟩, rules := [{ kind := .duty, who := "affected facility", what := "comply with provisions of this subpart no later than May 3, 2010", cond := ["constructed or reconstructed on or before August 17, 2006"], quote := "in compliance with the provisions of this subpart no later than May 3, 2010" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s63.460», "i/2", some 10⟩, rules := [{ kind := .duty, who := "affected facility", what := "comply on May 3, 2007 or immediately upon startup", cond := ["constructed or reconstructed on or after August 17, 2006"], quote := "in compliance with the provisions of this subpart on May 3, 2007" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s63_461 : Coverage :=
@@ -3299,7 +3314,7 @@ noncomputable def c_s63_4962 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.4962», "f", some 8⟩, rules := [{ kind := .duty, who := "you", what := "identify coating operations using emission rate with add-on controls", refs := [⟨UsLaw.Cfr.T40.«s63.4920», "", none⟩], quote := "you must identify the coating operation" },
         { kind := .duty, who := "you", what := "submit affirmative statement of compliance in semiannual report", cond := ["no deviations from emission limitations"], refs := [⟨UsLaw.Cfr.T40.«s63.4890», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.4892», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.4893», "", none⟩], quote := "submit an affirmative statement that you were" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s63.4962», "g", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.4962», "h/i", some 11⟩, rules := [{ kind := .duty, who := "you", what := "maintain records per §§ 63.4930 and 63.4931", refs := [⟨UsLaw.Cfr.T40.«s63.4930», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.4931», "", none⟩], quote := "You must maintain records as specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s63.4962», "i", some 11⟩, rules := [{ kind := .duty, who := "you", what := "maintain records per §§ 63.4930 and 63.4931", refs := [⟨UsLaw.Cfr.T40.«s63.4930», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.4931», "", none⟩], quote := "You must maintain records as specified" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11] }
 
 noncomputable def c_s63_4963 : Coverage :=
@@ -4661,53 +4676,18 @@ noncomputable def c_s63_5100 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s63.5100», "", none⟩, rules := [{ kind := .definition, who := "affected source", what := "collection of all coil coating lines at your facility", quote := "affected source subject to this subpart is" }] }],
     worded := [none] }
 
-noncomputable def c_s63_5110 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s63.5110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s63.5110», "", none⟩, rules := [{ kind := .definition, who := "always-controlled work station", what := "work station delivering oven exhaust without bypass", quote := "" },
-        { kind := .definition, who := "capture efficiency", what := "fraction of organic HAP delivered to control", quote := "" },
-        { kind := .definition, who := "capture system", what := "means of collecting HAP and conveying it", quote := "" },
-        { kind := .definition, who := "car-seal", what := "seal preventing change of valve position", quote := "" },
-        { kind := .definition, who := "coating", what := "material applied onto or impregnated into substrate", quote := "" },
-        { kind := .definition, who := "coating material", what := "coating and other products combined into material", quote := "" },
-        { kind := .definition, who := "coil coating line", what := "process and equipment applying organic coating to coil", quote := "" },
-        { kind := .definition, who := "control device", what := "device reducing organic HAP in exhaust gas", quote := "" },
-        { kind := .definition, who := "control device efficiency", what := "ratio of HAP recovered/destroyed to total introduced", quote := "" },
-        { kind := .definition, who := "curing oven", what := "device using heat/radiation to dry/cure coating", quote := "" },
-        { kind := .definition, who := "day", what := "24-consecutive-hour period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.5110», "1", some 0⟩, rules := [{ kind := .definition, who := "deviation", what := "instance of failing any requirement or obligation", when := "before August 24, 2020", refs := [⟨UsLaw.Cfr.T40.«s63.5110», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.5110», "2", some 1⟩, rules := [{ kind := .definition, who := "deviation", what := "instance of failing permit term adopting requirement", when := "before August 24, 2020", refs := [⟨UsLaw.Cfr.T40.«s63.5110», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s63.5110», "3", some 2⟩, rules := [{ kind := .definition, who := "deviation", what := "instance of failing standard during SSM", when := "before August 24, 2020", refs := [⟨UsLaw.Cfr.T40.«s63.5110», "", none⟩], quote := "" },
-        { kind := .definition, who := "deviation", what := "instance of failing requirement or permit term", when := "on and after August 24, 2020", refs := [⟨UsLaw.Cfr.T40.«s63.5110», "", none⟩], quote := "" },
-        { kind := .definition, who := "existing affected source", what := "source commenced on or before July 18, 2000", refs := [⟨UsLaw.Cfr.T40.«s63.2», "", none⟩], quote := "" },
-        { kind := .definition, who := "facility", what := "contiguous/adjoining property under common ownership/control", quote := "" },
-        { kind := .definition, who := "flexible packaging", what := "package whose shape can be readily changed", quote := "" },
-        { kind := .definition, who := "HAP applied", what := "organic HAP content of applied coating materials", quote := "" },
-        { kind := .definition, who := "intermittently-controllable work station", what := "work station with bypass provisions for exhaust", quote := "" },
-        { kind := .definition, who := "metal coil", what := "continuous metal strip at least 0.15mm thick", quote := "" },
-        { kind := .definition, who := "month", what := "calendar month or pre-specified 28-35 days period", quote := "" },
-        { kind := .definition, who := "never-controlled work station", what := "work station not equipped to deliver emissions", quote := "" },
-        { kind := .definition, who := "new affected source", what := "source commenced or reconstructed after July 18, 2000", quote := "" },
-        { kind := .definition, who := "overall organic HAP control efficiency", what := "total efficiency determined by specified product or balance", refs := [⟨UsLaw.Cfr.T40.«s63.5160», "e", some 43⟩, ⟨UsLaw.Cfr.T40.«s63.5160», "d", some 13⟩, ⟨UsLaw.Cfr.T40.«s63.5170», "e/1", some 19⟩], quote := "" },
-        { kind := .definition, who := "permanent total enclosure (PTE)", what := "permanent enclosure meeting Method 204 criteria", quote := "" },
-        { kind := .definition, who := "protective oil", what := "organic material providing lubrication/protection without solid film", quote := "" },
-        { kind := .definition, who := "research or laboratory equipment", what := "equipment primarily to conduct R&D into processes/products", quote := "" },
-        { kind := .definition, who := "temporary total enclosure (TTE)", what := "enclosure constructed to measure capture efficiency", quote := "" },
-        { kind := .definition, who := "work station", what := "unit on line where coating is deposited", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s63_4565, c_s63_4566, c_s63_4567, c_s63_4568, c_s63_457, c_s63_458, c_s63_4580, c_s63_4581, c_s63_459, c_s63_460, c_s63_461, c_s63_462, c_s63_463, c_s63_464, c_s63_465, c_s63_466, c_s63_467, c_s63_468, c_s63_4680, c_s63_4681, c_s63_4682, c_s63_4683, c_s63_469, c_s63_4690, c_s63_4691, c_s63_4692, c_s63_4693, c_s63_470, c_s63_4700, c_s63_4701, c_s63_471, c_s63_4710, c_s63_4720, c_s63_4730, c_s63_4731, c_s63_4740, c_s63_4741, c_s63_4742, c_s63_4750, c_s63_4751, c_s63_4752, c_s63_4760, c_s63_4761, c_s63_4763, c_s63_4764, c_s63_4765, c_s63_4766, c_s63_4767, c_s63_4768, c_s63_4780, c_s63_4781, c_s63_480, c_s63_481, c_s63_482, c_s63_483, c_s63_484, c_s63_485, c_s63_486, c_s63_487, c_s63_488, c_s63_4880, c_s63_4881, c_s63_4882, c_s63_4883, c_s63_489, c_s63_4890, c_s63_4891, c_s63_4892, c_s63_4893, c_s63_490, c_s63_4900, c_s63_4901, c_s63_491, c_s63_4910, c_s63_492, c_s63_4920, c_s63_4921, c_s63_493, c_s63_4930, c_s63_4931, c_s63_494, c_s63_4940, c_s63_4941, c_s63_4942, c_s63_495, c_s63_4950, c_s63_4951, c_s63_4952, c_s63_496, c_s63_4960, c_s63_4961, c_s63_4962, c_s63_4963, c_s63_4964, c_s63_4965, c_s63_4966, c_s63_4967, c_s63_497, c_s63_498, c_s63_4980, c_s63_4981, c_s63_499, c_s63_5, c_s63_50, c_s63_500, c_s63_501, c_s63_502, c_s63_503, c_s63_504, c_s63_505, c_s63_506, c_s63_507, c_s63_508, c_s63_5080, c_s63_509, c_s63_5090, c_s63_51, c_s63_510, c_s63_5100, c_s63_5110]
+noncomputable def all : List Coverage := [c_s63_4564, c_s63_4565, c_s63_4566, c_s63_4567, c_s63_4568, c_s63_457, c_s63_458, c_s63_4580, c_s63_4581, c_s63_459, c_s63_460, c_s63_461, c_s63_462, c_s63_463, c_s63_464, c_s63_465, c_s63_466, c_s63_467, c_s63_468, c_s63_4680, c_s63_4681, c_s63_4682, c_s63_4683, c_s63_469, c_s63_4690, c_s63_4691, c_s63_4692, c_s63_4693, c_s63_470, c_s63_4700, c_s63_4701, c_s63_471, c_s63_4710, c_s63_4720, c_s63_4730, c_s63_4731, c_s63_4740, c_s63_4741, c_s63_4742, c_s63_4750, c_s63_4751, c_s63_4752, c_s63_4760, c_s63_4761, c_s63_4763, c_s63_4764, c_s63_4765, c_s63_4766, c_s63_4767, c_s63_4768, c_s63_4780, c_s63_4781, c_s63_480, c_s63_481, c_s63_482, c_s63_483, c_s63_484, c_s63_485, c_s63_486, c_s63_487, c_s63_488, c_s63_4880, c_s63_4881, c_s63_4882, c_s63_4883, c_s63_489, c_s63_4890, c_s63_4891, c_s63_4892, c_s63_4893, c_s63_490, c_s63_4900, c_s63_4901, c_s63_491, c_s63_4910, c_s63_492, c_s63_4920, c_s63_4921, c_s63_493, c_s63_4930, c_s63_4931, c_s63_494, c_s63_4940, c_s63_4941, c_s63_4942, c_s63_495, c_s63_4950, c_s63_4951, c_s63_4952, c_s63_496, c_s63_4960, c_s63_4961, c_s63_4962, c_s63_4963, c_s63_4964, c_s63_4965, c_s63_4966, c_s63_4967, c_s63_497, c_s63_498, c_s63_4980, c_s63_4981, c_s63_499, c_s63_5, c_s63_50, c_s63_500, c_s63_501, c_s63_502, c_s63_503, c_s63_504, c_s63_505, c_s63_506, c_s63_507, c_s63_508, c_s63_5080, c_s63_509, c_s63_5090, c_s63_51, c_s63_510, c_s63_5100]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s63_4565, c_s63_4566, c_s63_4567, c_s63_4568, c_s63_457, c_s63_458, c_s63_4580, c_s63_4581, c_s63_459, c_s63_460, c_s63_461, c_s63_462].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s63_463, c_s63_464, c_s63_465, c_s63_466, c_s63_467, c_s63_468, c_s63_4680, c_s63_4681].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s63_4682, c_s63_4683, c_s63_469, c_s63_4690, c_s63_4691, c_s63_4692, c_s63_4693, c_s63_470, c_s63_4700, c_s63_4701, c_s63_471, c_s63_4710, c_s63_4720, c_s63_4730, c_s63_4731, c_s63_4740, c_s63_4741, c_s63_4742, c_s63_4750, c_s63_4751].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s63_4752, c_s63_4760, c_s63_4761, c_s63_4763, c_s63_4764, c_s63_4765, c_s63_4766, c_s63_4767, c_s63_4768, c_s63_4780, c_s63_4781, c_s63_480].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s63_4564, c_s63_4565, c_s63_4566, c_s63_4567, c_s63_4568, c_s63_457, c_s63_458, c_s63_4580, c_s63_4581, c_s63_459, c_s63_460, c_s63_461].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s63_462, c_s63_463, c_s63_464, c_s63_465, c_s63_466, c_s63_467, c_s63_468].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s63_4680, c_s63_4681, c_s63_4682, c_s63_4683, c_s63_469, c_s63_4690, c_s63_4691, c_s63_4692, c_s63_4693, c_s63_470, c_s63_4700, c_s63_4701, c_s63_471, c_s63_4710, c_s63_4720, c_s63_4730, c_s63_4731, c_s63_4740, c_s63_4741].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s63_4742, c_s63_4750, c_s63_4751, c_s63_4752, c_s63_4760, c_s63_4761, c_s63_4763, c_s63_4764, c_s63_4765, c_s63_4766, c_s63_4767, c_s63_4768, c_s63_4780, c_s63_4781, c_s63_480].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s63_481, c_s63_482, c_s63_483, c_s63_484, c_s63_485, c_s63_486, c_s63_487].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok5 : [c_s63_488, c_s63_4880, c_s63_4881, c_s63_4882, c_s63_4883, c_s63_489, c_s63_4890, c_s63_4891, c_s63_4892, c_s63_4893, c_s63_490, c_s63_4900, c_s63_4901, c_s63_491].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok6 : [c_s63_4910, c_s63_492, c_s63_4920, c_s63_4921, c_s63_493, c_s63_4930, c_s63_4931, c_s63_494, c_s63_4940, c_s63_4941, c_s63_4942, c_s63_495, c_s63_4950, c_s63_4951].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok7 : [c_s63_4952, c_s63_496, c_s63_4960, c_s63_4961, c_s63_4962, c_s63_4963, c_s63_4964, c_s63_4965, c_s63_4966, c_s63_4967, c_s63_497, c_s63_498].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok8 : [c_s63_4980, c_s63_4981, c_s63_499, c_s63_5, c_s63_50, c_s63_500, c_s63_501, c_s63_502, c_s63_503].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok9 : [c_s63_504, c_s63_505, c_s63_506].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok10 : [c_s63_507, c_s63_508, c_s63_5080, c_s63_509, c_s63_5090, c_s63_51, c_s63_510, c_s63_5100, c_s63_5110].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok10 : [c_s63_507, c_s63_508, c_s63_5080, c_s63_509, c_s63_5090, c_s63_51, c_s63_510, c_s63_5100].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N136

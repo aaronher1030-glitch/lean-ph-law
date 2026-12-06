@@ -271,7 +271,7 @@ noncomputable def c_s529_778 : Coverage :=
 noncomputable def c_s530_1 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s530.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s530.1», "", none⟩, rules := [{ kind := .effect, who := "approved drug", what := "part applies to extralabel use in animals under valid VCPR", refs := [⟨UsLaw.Cfr.T21.«s530.3», "h/i", some 8⟩], quote := "This part applies to the extralabel" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s530.1», "", none⟩, rules := [{ kind := .effect, who := "approved drug", what := "part applies to extralabel use in animals under valid VCPR", refs := [⟨UsLaw.Cfr.T21.«s530.3», "i", some 8⟩], quote := "This part applies to the extralabel" }] }],
     worded := [none] }
 
 noncomputable def c_s530_10 : Coverage :=
@@ -407,10 +407,10 @@ noncomputable def c_s530_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s530.3», "f", some 5⟩, rules := [{ kind := .definition, who := "residue", what := "any compound present in edible tissues resulting from drug use", quote := "A residue means any compound present" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s530.3», "g", some 6⟩, rules := [{ kind := .definition, who := "safe level", what := "conservative estimate of drug residue level raising no human safety concerns", quote := "A safe level is a conservative" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s530.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Veterinarian", what := "person licensed by State or Territory to practice veterinary medicine", quote := "Veterinarian means a person licensed by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "h/i/1", some 9⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian assumes medical responsibility and client agrees to follow instructions", quote := "A valid veterinarian-client-patient relationship is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "h/i/2", some 10⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian has sufficient knowledge of animal to initiate diagnosis", quote := "There is sufficient knowledge of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "h/i/3", some 11⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian is readily available for followup and personally acquainted with care", quote := "practicing veterinarian is readily available for" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "i/1", some 9⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian assumes medical responsibility and client agrees to follow instructions", quote := "A valid veterinarian-client-patient relationship is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "i/2", some 10⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian has sufficient knowledge of animal to initiate diagnosis", quote := "There is sufficient knowledge of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s530.3», "i/3", some 11⟩, rules := [{ kind := .definition, who := "valid veterinarian-client-patient relationship", what := "veterinarian is readily available for followup and personally acquainted with care", quote := "practicing veterinarian is readily available for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s530_30 : Coverage :=

@@ -2037,7 +2037,7 @@ noncomputable def c_s114_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s114.13», "g/3", some 17⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct stability study", cond := ["change in stability criteria requested"], quote := "change in one or more of the stability" },
         { kind := .duty, who := "licensee", what := "submit stability study data to APHIS for approval", when := "at completion of real-time stability study", quote := "data shall be submitted to Animal and" },
         { kind := .duty, who := "licensee", what := "specify approved-for-filing date in section VI Outline of Production", when := "at next revision", quote := "approved for filing date shall be specified" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s114.13», "h/i", some 19⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "submit plan to monitor product stability and dating suitability", cond := ["product licensed subsequent to April 13, 2018"], quote := "shall submit a plan to monitor" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s114.13», "i", some 19⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "submit plan to monitor product stability and dating suitability", cond := ["product licensed subsequent to April 13, 2018"], quote := "shall submit a plan to monitor" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 11, some 15, some 16, some 17, some 19] }
 
 noncomputable def c_s114_14 : Coverage :=

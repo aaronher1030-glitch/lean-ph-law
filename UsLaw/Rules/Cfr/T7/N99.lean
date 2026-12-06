@@ -172,7 +172,7 @@ noncomputable def c_s765_202 : Coverage :=
 noncomputable def c_s765_203 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s765.203»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "charge security protection costs to borrower account", cond := ["necessary to protect Agency security interest"], refs := [⟨UsLaw.Cfr.T7.«s765.203», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.203», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.203», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.203», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.203», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.203», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.203», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.203», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.203», "h/i", some 8⟩], quote := "costs incurred for the following actions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "charge security protection costs to borrower account", cond := ["necessary to protect Agency security interest"], refs := [⟨UsLaw.Cfr.T7.«s765.203», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.203», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.203», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.203», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.203», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.203», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.203», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.203», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.203», "i", some 8⟩], quote := "costs incurred for the following actions" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "c", some 2⟩, rules := [] },
@@ -181,7 +181,7 @@ noncomputable def c_s765_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s765.203», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s765_204 : Coverage :=

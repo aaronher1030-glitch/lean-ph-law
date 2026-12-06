@@ -1798,7 +1798,7 @@ noncomputable def c_s179_102_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "f", some 13⟩, rules := [{ kind := .permission, who := "tank car builder", what := "install pressure gage", quote := "A pressure gage may be installed." }] },
       { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "g", some 14⟩, rules := [{ kind := .prohibition, who := "tank car builder", what := "use aluminum, copper, silver, zinc, or alloys thereof", quote := "Aluminum, copper, silver, zinc, or" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "h", some 15⟩, rules := [{ kind := .duty, who := "tank car builder", what := "stencil jacket with minimum operating temperature", quote := "The jacket must be stenciled, adjacent" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "h/i", some 16⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design car and insulation to prevent pressure limit within 30 days", amt := "30 days, 90 °F", quote := "The tank car and insulation must" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s179.102-4», "i", some 16⟩, rules := [{ kind := .duty, who := "tank car builder", what := "design car and insulation to prevent pressure limit within 30 days", amt := "30 days, 90 °F", quote := "The tank car and insulation must" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s179_103 : Coverage :=

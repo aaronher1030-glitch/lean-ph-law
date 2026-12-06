@@ -1259,10 +1259,10 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s220.181», "f", some 7⟩, ⟨UsLaw.Cfr.T20.«s220.179», "b/3", some 14⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s220.181», "g", some 8⟩, ⟨UsLaw.Cfr.T20.«s220.179», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s220.181», "g", some 8⟩, ⟨UsLaw.Cfr.T20.«s220.179», "b/4", some 15⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s220.181», "h/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.177», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s220.181», "h/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.180», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s220.181», "h/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.21», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s220.181», "h/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.105», "", none⟩⟩]
+  ⟨⟨UsLaw.Cfr.T20.«s220.181», "i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.177», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s220.181», "i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.180», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s220.181», "i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.21», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s220.181», "i", some 10⟩, ⟨UsLaw.Cfr.T20.«s220.105», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Cfr.T20.Refs0

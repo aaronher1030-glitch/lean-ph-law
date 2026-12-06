@@ -651,7 +651,7 @@ noncomputable def c_s12a_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s12a.7», "f/13", some 22⟩, rules := [{ kind := .effect, who := "terms and conditions", what := "extend for initial lease and renewal periods", exc := ["specifically excluded in writing by HHS"], scope := "surplus property transferred by lease", quote := "extend for the entire initial lease" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s12a.7», "g", some 23⟩, rules := [{ kind := .permission, who := "HHS", what := "transfer or lease related personal property with realty", quote := "Related personal property may be transferred" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s12a.7», "h", some 24⟩, rules := [{ kind := .duty, who := "transferee", what := "protect and maintain property and remove improvements if directed", quote := "Transferees will be responsible for the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s12a.7», "h/i", some 25⟩, rules := [{ kind := .permission, who := "transferee", what := "abrogate restrictions in paragraph f with HHS consent", refs := [⟨UsLaw.Cfr.T45.«s12a.7», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s12a.12», "", none⟩], quote := "may abrogate the restrictions set forth" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s12a.7», "i", some 25⟩, rules := [{ kind := .permission, who := "transferee", what := "abrogate restrictions in paragraph f with HHS consent", refs := [⟨UsLaw.Cfr.T45.«s12a.7», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s12a.12», "", none⟩], quote := "may abrogate the restrictions set forth" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s12a_8 : Coverage :=

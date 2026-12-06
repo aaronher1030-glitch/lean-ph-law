@@ -66,7 +66,7 @@ noncomputable def c_s447_252 : Coverage :=
 noncomputable def c_s447_253 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s447.253»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s447.253», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "make satisfactory assurances, submit information, and comply with subpart", when := "seeking approval of payment method changes", refs := [⟨UsLaw.Cfr.T42.«s447.253», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s447.253», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s447.253», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s447.253», "e", some 19⟩, ⟨UsLaw.Cfr.T42.«s447.253», "f", some 20⟩, ⟨UsLaw.Cfr.T42.«s447.253», "g", some 21⟩, ⟨UsLaw.Cfr.T42.«s447.253», "h", some 22⟩, ⟨UsLaw.Cfr.T42.«s447.253», "h/i", some 23⟩, ⟨UsLaw.Cfr.T42.«s447.255», "", none⟩], quote := "make assurances satisfactory to CMS" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s447.253», "a", some 0⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "make satisfactory assurances, submit information, and comply with subpart", when := "seeking approval of payment method changes", refs := [⟨UsLaw.Cfr.T42.«s447.253», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s447.253», "c", some 13⟩, ⟨UsLaw.Cfr.T42.«s447.253», "d", some 14⟩, ⟨UsLaw.Cfr.T42.«s447.253», "e", some 19⟩, ⟨UsLaw.Cfr.T42.«s447.253», "f", some 20⟩, ⟨UsLaw.Cfr.T42.«s447.253», "g", some 21⟩, ⟨UsLaw.Cfr.T42.«s447.253», "h", some 22⟩, ⟨UsLaw.Cfr.T42.«s447.253», "i", some 23⟩, ⟨UsLaw.Cfr.T42.«s447.255», "", none⟩], quote := "make assurances satisfactory to CMS" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "find rates are reasonable and adequate for efficiently operated providers", when := "changing methods or annually", quote := "rates that are reasonable and adequate" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "b/1/ii", some 4⟩, rules := [] },
@@ -88,7 +88,7 @@ noncomputable def c_s447_253 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "f", some 20⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "provide for filing of uniform cost reports by providers", quote := "filing of uniform cost reports by" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "g", some 21⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "provide for periodic audits of provider records", quote := "periodic audits of the financial and" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s447.253», "h", some 22⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "comply with public notice requirements under § 447.205 for rate changes", refs := [⟨UsLaw.Cfr.T42.«s447.205», "", none⟩], quote := "complied with the public notice requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s447.253», "h/i", some 23⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "pay for inpatient hospital and LTC services under approved plan", quote := "pay for inpatient hospital and long" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s447.253», "i", some 23⟩, rules := [{ kind := .duty, who := "Medicaid agency", what := "pay for inpatient hospital and LTC services under approved plan", quote := "pay for inpatient hospital and long" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s447_255 : Coverage :=
@@ -1899,7 +1899,7 @@ noncomputable def c_s455_508 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s455.508», "f", some 9⟩, rules := [{ kind := .prohibition, who := "entity", what := "review claims older than 3 years from claim date", exc := ["receives approval from State"], quote := "must not review claims that are older" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s455.508», "g", some 10⟩, rules := [{ kind := .duty, who := "entity", what := "avoid auditing claims already audited or currently audited", quote := "should not audit claims that have already" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s455.508», "h", some 11⟩, rules := [{ kind := .duty, who := "entity", what := "refer suspected fraud and/or abuse cases to State", when := "in timely manner", quote := "must refer suspected cases of fraud" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s455.508», "h/i", some 12⟩, rules := [{ kind := .duty, who := "entity", what := "meet other requirements required by State", quote := "meets other requirements as the State may" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s455.508», "i", some 12⟩, rules := [{ kind := .duty, who := "entity", what := "meet other requirements required by State", quote := "meets other requirements as the State may" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s455_510 : Coverage :=

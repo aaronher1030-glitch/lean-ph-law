@@ -888,7 +888,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T5.«s846.202», "f", some 18⟩, ⟨UsLaw.Cfr.T5.«s846.202», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s846.202», "f", some 18⟩, ⟨UsLaw.Cfr.T5.«s846.202», "c", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s846.202», "f", some 18⟩, ⟨UsLaw.Cfr.T5.«s846.202», "d", some 7⟩⟩,
-  ⟨⟨UsLaw.Cfr.T5.«s846.202», "h/i", some 21⟩, ⟨UsLaw.Cfr.T5.«s846.202», "a", some 0⟩⟩]
+  ⟨⟨UsLaw.Cfr.T5.«s846.202», "i", some 21⟩, ⟨UsLaw.Cfr.T5.«s846.202», "a", some 0⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [

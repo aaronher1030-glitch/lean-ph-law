@@ -54,7 +54,7 @@ noncomputable def c_s641_100 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s641.100», "f", some 5⟩, rules := [{ kind := .purpose, who := "Subpart F", what := "provides rules for pilot demonstration evaluation projects", quote := "Subpart F of this part provides" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s641.100», "g", some 6⟩, rules := [{ kind := .purpose, who := "Subpart G", what := "outlines performance accountability requirements", quote := "Subpart G of this part outlines" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s641.100», "h", some 7⟩, rules := [{ kind := .purpose, who := "Subpart H", what := "sets forth administrative requirements for funds", quote := "Subpart H of this part sets" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s641.100», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "Subpart I", what := "describes grievance and appeals processes", quote := "Subpart I of this part describes" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s641.100», "i", some 8⟩, rules := [{ kind := .purpose, who := "Subpart I", what := "describes grievance and appeals processes", quote := "Subpart I of this part describes" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s641_110 : Coverage :=
@@ -676,7 +676,7 @@ noncomputable def c_s641_580 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s641.580», "f", some 5⟩, rules := [{ kind := .permission, who := "grantee or sub-recipient", what := "refer individual to other assistance sources upon unfavorable determination/termination", refs := [⟨UsLaw.Cfr.T20.«s641.580», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s641.580», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s641.580», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s641.580», "e", some 4⟩], quote := "may refer the individual to" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s641.580», "g", some 6⟩, rules := [{ kind := .duty, who := "Grantees and sub-recipients", what := "provide written termination policies and verbally review with participant", when := "at the time of enrollment", quote := "Grantees and sub-recipients must provide" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s641.580», "h", some 7⟩, rules := [{ kind := .duty, who := "grantee or sub-recipient", what := "ensure terminations follow guidelines, include grievance notice, and allow grievance", refs := [⟨UsLaw.Cfr.T20.«s641.580», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s641.580», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s641.580», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s641.580», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s641.580», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s641.910», "", none⟩], quote := "Any termination, as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s641.580», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "Grantees and sub-recipients", what := "terminate participants solely on age or impose upper age limit", quote := "Participants may not be terminated" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s641.580», "i", some 8⟩, rules := [{ kind := .prohibition, who := "Grantees and sub-recipients", what := "terminate participants solely on age or impose upper age limit", quote := "Participants may not be terminated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s641_585 : Coverage :=

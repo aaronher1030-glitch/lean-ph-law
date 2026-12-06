@@ -477,10 +477,10 @@ noncomputable def c_s2700_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "f", some 5⟩, rules := [{ kind := .duty, who := "Review and Evaluation Division", what := "review and evaluate Department IRM programs for conformance", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "g", some 6⟩, rules := [{ kind := .duty, who := "Agency Technical Services Division", what := "advise, consult with, and assist agencies on automated information systems", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "h", some 7⟩, rules := [{ kind := .duty, who := "Operations and Telecommunications Division", what := "coordinate ADP and telecommunications resource planning and acquisition", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Departmental Computer Centers", what := "provide ADP facilities and services to USDA agencies and offices", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "h/i/3", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "i", some 8⟩, rules := [{ kind := .duty, who := "Departmental Computer Centers", what := "provide ADP facilities and services to USDA agencies and offices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s2700.3», "i/3", some 11⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s271_1 : Coverage :=
@@ -1633,7 +1633,7 @@ noncomputable def c_s272_7 : Coverage :=
         { kind := .effect, who := "household obligation to report change", what := "met if submitted to fee agent within 10 days", when := "within 10 days", quote := "" },
         { kind := .effect, who := "change report", what := "considered reported when received by State agency office", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s272.7», "h", some 20⟩, rules := [{ kind := .duty, who := "The State agency", what := "conduct fair hearings, fraud hearings, and agency conferences efficiently", refs := [⟨UsLaw.Cfr.T7.«s273.15», "", none⟩, ⟨UsLaw.Cfr.T7.«s273.16», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s272.7», "h/i", some 21⟩, rules := [{ kind := .permission, who := "State agency", what := "mail coupons quarterly or semiannually to certain rural areas", cond := ["approved by FNS", "provisions not available monthly"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T7.«s272.7», "i", some 21⟩, rules := [{ kind := .permission, who := "State agency", what := "mail coupons quarterly or semiannually to certain rural areas", cond := ["approved by FNS", "provisions not available monthly"], quote := "" },
         { kind := .duty, who := "The State agency", what := "advise households and process claim determinations or restore benefits", quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 

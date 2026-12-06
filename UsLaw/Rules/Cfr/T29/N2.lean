@@ -982,12 +982,12 @@ noncomputable def c_s102_46 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s102.46», "f", some 18⟩, rules := [{ kind := .prohibition, who := "any person", what := "urge matters not included in exceptions or cross-exceptions", quote := "Matters not included in exceptions or" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.46», "g", some 19⟩, rules := [{ kind := .duty, who := "party desiring oral argument", what := "request permission in writing simultaneously with exceptions", amt := "30 minutes", quote := "A party desiring oral argument before" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h", some 20⟩, rules := [{ kind := .duty, who := "filing party", what := "file with Board and serve copies on parties", amt := "50 pages", refs := [⟨UsLaw.Cfr.T29.«s102.46», "e", some 17⟩], quote := "Documents filed pursuant to this section" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i", some 21⟩, rules := [{ kind := .permission, who := "Board", what := "accept amicus curiae briefs", quote := "Amicus curiae briefs will be accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i/1", some 22⟩, rules := [{ kind := .power, who := "Board", what := "consider motions to file amicus brief", quote := "The Board will consider motions to" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i/2", some 23⟩, rules := [{ kind := .procedure, who := "movant", what := "file amicus motion within specified deadlines", amt := "42 days, 21 days", refs := [⟨UsLaw.Cfr.T29.«s102.46», "h/i/1", some 22⟩], quote := "the motion must be filed with" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i/3", some 24⟩, rules := [{ kind := .duty, who := "movant", what := "accompany motion with proposed brief under 25 pages", amt := "25 pages", refs := [⟨UsLaw.Cfr.T29.«s102.5», "", none⟩], quote := "The motion must be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i/4", some 25⟩, rules := [{ kind := .permission, who := "party", what := "file reply to motion or answering brief", amt := "7 days, 14 days", refs := [⟨UsLaw.Cfr.T29.«s102.46», "h/i/2", some 23⟩, ⟨UsLaw.Cfr.T29.«s102.46», "h/i/3", some 24⟩], quote := "A party may file a reply" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "h/i/5", some 26⟩, rules := [{ kind := .power, who := "Board", what := "direct Executive Secretary to solicit amicus briefs", quote := "The Board may direct the Executive" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i", some 21⟩, rules := [{ kind := .permission, who := "Board", what := "accept amicus curiae briefs", quote := "Amicus curiae briefs will be accepted" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i/1", some 22⟩, rules := [{ kind := .power, who := "Board", what := "consider motions to file amicus brief", quote := "The Board will consider motions to" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i/2", some 23⟩, rules := [{ kind := .procedure, who := "movant", what := "file amicus motion within specified deadlines", amt := "42 days, 21 days", refs := [⟨UsLaw.Cfr.T29.«s102.46», "i/1", some 22⟩], quote := "the motion must be filed with" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i/3", some 24⟩, rules := [{ kind := .duty, who := "movant", what := "accompany motion with proposed brief under 25 pages", amt := "25 pages", refs := [⟨UsLaw.Cfr.T29.«s102.5», "", none⟩], quote := "The motion must be accompanied by" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i/4", some 25⟩, rules := [{ kind := .permission, who := "party", what := "file reply to motion or answering brief", amt := "7 days, 14 days", refs := [⟨UsLaw.Cfr.T29.«s102.46», "i/2", some 23⟩, ⟨UsLaw.Cfr.T29.«s102.46», "i/3", some 24⟩], quote := "A party may file a reply" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.46», "i/5", some 26⟩, rules := [{ kind := .power, who := "Board", what := "direct Executive Secretary to solicit amicus briefs", quote := "The Board may direct the Executive" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s102_47 : Coverage :=
@@ -1025,9 +1025,9 @@ noncomputable def c_s102_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s102.5», "f", some 5⟩, rules := [{ kind := .duty, who := "filing party", what := "simultaneously serve filed documents on other parties", exc := ["otherwise specified"], quote := "documents filed with the Agency must" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.5», "g", some 6⟩, rules := [{ kind := .effect, who := "proof of service", what := "established by postal return receipt, delivery receipt, or sufficient proof", quote := "return post office receipt will be" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s102.5», "h", some 7⟩, rules := [{ kind := .duty, who := "filing party", what := "file statement of service simultaneously with filed document", quote := "must simultaneously file a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "h/i/1", some 9⟩, rules := [{ kind := .power, who := "Agency", what := "reject document for untimely service", quote := "Rejecting the document" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "h/i/2", some 10⟩, rules := [{ kind := .power, who := "Agency", what := "withhold or reconsider ruling for untimely service", quote := "Withholding or reconsidering any ruling" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "i/1", some 9⟩, rules := [{ kind := .power, who := "Agency", what := "reject document for untimely service", quote := "Rejecting the document" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s102.5», "i/2", some 10⟩, rules := [{ kind := .power, who := "Agency", what := "withhold or reconsider ruling for untimely service", quote := "Withholding or reconsidering any ruling" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s102_50 : Coverage :=

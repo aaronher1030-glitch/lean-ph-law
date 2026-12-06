@@ -853,7 +853,7 @@ noncomputable def c_s850_151 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s850.151», "f/3", some 13⟩, rules := [{ kind := .other, who := "owner", what := "consult 24 CFR 812.9 and 812.10 for assistance termination rules", quote := "For provisions related to termination of assistance" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s850.151», "g", some 14⟩, rules := [{ kind := .duty, who := "owner", what := "perform marketing under approved Plan and fair housing requirements", quote := "Marketing must be done in accordance" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s850.151», "h", some 15⟩, rules := [{ kind := .duty, who := "owner", what := "perform management and maintenance functions complying with equal opportunity", quote := "owner must perform all management and" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s850.151», "h/i", some 16⟩, rules := [{ kind := .prohibition, who := "owner", what := "establish local residency requirements", quote := "Local residency requirements are prohibited." },
+      { loc := ⟨UsLaw.Cfr.T24.«s850.151», "i", some 16⟩, rules := [{ kind := .prohibition, who := "owner", what := "establish local residency requirements", quote := "Local residency requirements are prohibited." },
         { kind := .permission, who := "owner", what := "apply local residency preferences", cond := ["consistent with AFHM Plan objectives"], quote := "residency preferences may be applied in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16] }
 
@@ -1114,7 +1114,7 @@ noncomputable def c_s880_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s880.205», "g", some 8⟩, rules := [{ kind := .effect, who := "provisions of section", what := "apply instead of mortgage insurance program provisions", scope := "HUD-insured projects", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s880.205», "h", some 9⟩, rules := [{ kind := .power, who := "HUD", what := "permit increased distributions of surplus cash to owners", cond := ["participating in approved preservation initiative"], quote := "" },
         { kind := .effect, who := "section 236(g)(2) retained funds", what := "are not considered distributions to owner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s880.205», "h/i", some 10⟩, rules := [{ kind := .effect, who := "State or local laws restricting distributions lower", what := "preempted to extent provided by section 524(f)", refs := [⟨UsLaw.Cfr.T24.«s880.205», "h/i", some 10⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s880.205», "i", some 10⟩, rules := [{ kind := .effect, who := "State or local laws restricting distributions lower", what := "preempted to extent provided by section 524(f)", refs := [⟨UsLaw.Cfr.T24.«s880.205», "i", some 10⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s880_207 : Coverage :=
@@ -1595,7 +1595,7 @@ noncomputable def c_s881_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s881.205», "g", some 8⟩, rules := [{ kind := .effect, who := "HUD-insured projects", what := "section provisions apply instead of mortgage insurance program provisions", quote := "section will apply instead of the otherwise" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s881.205», "h", some 9⟩, rules := [{ kind := .power, who := "HUD", what := "permit increased distributions of surplus cash for below-market housing preservation", quote := "HUD may permit increased distributions of surplus cash" },
         { kind := .effect, who := "owner funds", what := "retained under section 236(g)(2) of NHA are not distributions", quote := "are not considered distributions to the owner." }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s881.205», "h/i", some 10⟩, rules := [{ kind := .effect, who := "State or local law", what := "preempted if restricting distributions below permitted amount", quote := "is preempted to the extent provided" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s881.205», "i", some 10⟩, rules := [{ kind := .effect, who := "State or local law", what := "preempted if restricting distributions below permitted amount", quote := "is preempted to the extent provided" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s881_207 : Coverage :=

@@ -99,7 +99,7 @@ noncomputable def c_s3_540 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s3.540», "f", some 5⟩, rules := [{ kind := .effect, who := "compromise or settlement offers", what := "inadmissible under Federal Rule of Evidence 408", quote := "inadmissible to the extent provided in" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s3.540», "g", some 6⟩, rules := [{ kind := .effect, who := "other crimes, wrongs, or acts", what := "admissible to show motive, intent, plan, or scheme", refs := [⟨UsLaw.Cfr.T42.«s3.420», "", none⟩], quote := "Evidence of crimes, wrongs, or acts" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s3.540», "h", some 7⟩, rules := [{ kind := .duty, who := "ALJ", what := "permit parties to introduce rebuttal witnesses and evidence", quote := "ALJ must permit the parties to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s3.540», "h/i", some 8⟩, rules := [{ kind := .duty, who := "ALJ", what := "keep record evidence open to examination by parties", exc := ["ordered otherwise for good cause shown"], quote := "open to examination by both parties" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s3.540», "i", some 8⟩, rules := [{ kind := .duty, who := "ALJ", what := "keep record evidence open to examination by parties", exc := ["ordered otherwise for good cause shown"], quote := "open to examination by both parties" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3_542 : Coverage :=

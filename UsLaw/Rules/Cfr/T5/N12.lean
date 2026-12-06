@@ -906,7 +906,7 @@ noncomputable def c_s831_682 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s831.682», "f/2", some 24⟩, rules := [{ kind := .procedure, who := "retiree", what := "modification must be in writing and received before September 8, 1987", refs := [⟨UsLaw.Cfr.T5.«s831.682», "b/4", some 5⟩, ⟨UsLaw.Cfr.T5.«s831.682», "f/1", some 23⟩], quote := "modification under paragraph (f)(1) of this" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s831.682», "g", some 25⟩, rules := [{ kind := .effect, who := "annuity reduction", what := "terminates first day of month after former spouse remarries or dies", cond := ["former spouse remarries before age 55 or dies"], quote := "annuity reduction resulting in a fully reduced" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s831.682», "h", some 26⟩, rules := [{ kind := .right, who := "former spouse", what := "eligible to receive only one survivor annuity per employee or Member", quote := "eligible to receive only one survivor annuity" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s831.682», "h/i", some 27⟩, rules := [{ kind := .effect, who := "former spouse annuity", what := "equals 55 percent of retiree's annuity if otherwise entitled under § 831.683", refs := [⟨UsLaw.Cfr.T5.«s831.683», "", none⟩], quote := "amount of the former spouse annuity payable" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s831.682», "i", some 27⟩, rules := [{ kind := .effect, who := "former spouse annuity", what := "equals 55 percent of retiree's annuity if otherwise entitled under § 831.683", refs := [⟨UsLaw.Cfr.T5.«s831.683», "", none⟩], quote := "amount of the former spouse annuity payable" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s831_683 : Coverage :=
@@ -1274,7 +1274,7 @@ noncomputable def c_s835_601 : Coverage :=
 noncomputable def c_s835_602 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s835.602»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s835.602», "", none⟩, rules := [{ kind := .definition, who := "past-due legally enforceable debt", what := "debt satisfying listed criteria for referral to IRS", refs := [⟨UsLaw.Cfr.T5.«s835.602», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s835.602», "b", some 4⟩, ⟨UsLaw.Cfr.T5.«s835.602», "c", some 5⟩, ⟨UsLaw.Cfr.T5.«s835.602», "d", some 6⟩, ⟨UsLaw.Cfr.T5.«s835.602», "e", some 7⟩, ⟨UsLaw.Cfr.T5.«s835.602», "f", some 8⟩, ⟨UsLaw.Cfr.T5.«s835.602», "g", some 11⟩, ⟨UsLaw.Cfr.T5.«s835.602», "h", some 12⟩, ⟨UsLaw.Cfr.T5.«s835.602», "h/i", some 13⟩], quote := "A past-due legally enforceable debt for" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s835.602», "", none⟩, rules := [{ kind := .definition, who := "past-due legally enforceable debt", what := "debt satisfying listed criteria for referral to IRS", refs := [⟨UsLaw.Cfr.T5.«s835.602», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s835.602», "b", some 4⟩, ⟨UsLaw.Cfr.T5.«s835.602», "c", some 5⟩, ⟨UsLaw.Cfr.T5.«s835.602», "d", some 6⟩, ⟨UsLaw.Cfr.T5.«s835.602», "e", some 7⟩, ⟨UsLaw.Cfr.T5.«s835.602», "f", some 8⟩, ⟨UsLaw.Cfr.T5.«s835.602», "g", some 11⟩, ⟨UsLaw.Cfr.T5.«s835.602», "h", some 12⟩, ⟨UsLaw.Cfr.T5.«s835.602», "i", some 13⟩], quote := "A past-due legally enforceable debt for" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "a/2", some 2⟩, rules := [] },
@@ -1288,7 +1288,7 @@ noncomputable def c_s835_602 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "f/2", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "g", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s835.602», "h", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s835.602», "h/i", some 13⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s835.602», "i", some 13⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s835_603 : Coverage :=

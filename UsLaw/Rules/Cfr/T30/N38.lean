@@ -696,7 +696,7 @@ noncomputable def c_s550_160 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s550.160», "h", some 12⟩, rules := [{ kind := .permission, who := "RUE holder", what := "make rental payments annually, for 5 years, or multiples thereof", refs := [⟨UsLaw.Cfr.T30.«s550.160», "g", some 11⟩], quote := "make the rental payments required by" },
         { kind := .duty, who := "RUE applicant", what := "make first rental payment electronically via Pay.gov and include confirmation", quote := "make the first payment electronically through" },
         { kind := .duty, who := "RUE holder", what := "make all subsequent rental payments before respective time periods begin", quote := "make all subsequent payments before the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "h/i", some 13⟩, rules := [{ kind := .penalty, who := "RUE holder", what := "pay interest on unpaid and underpaid amounts from due date", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "interest charge will be assessed on" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "i", some 13⟩, rules := [{ kind := .penalty, who := "RUE holder", what := "pay interest on unpaid and underpaid amounts from due date", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "interest charge will be assessed on" },
         { kind := .power, who := "BOEM", what := "initiate cancellation of right-of-use grant and easement", cond := ["failure to make late payment after written notice"], quote := "initiate cancellation of the right-of-use" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
@@ -1411,7 +1411,7 @@ noncomputable def c_s550_243 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s550.243», "f/3", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "attest financial capability to drill relief well and emergency control", quote := "You have or will have the financial" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.243», "g", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany DPP or DOCD with discussion of anticipated production suspensions", quote := "A brief discussion of any suspensions of" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.243», "h", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany DPP or DOCD with blowout scenario for highest-volume well", quote := "A scenario for a potential blowout of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.243», "h/i", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany DPP or DOCD with designated contact information", quote := "The name, mailing address, (e-mail address" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s550.243», "i", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany DPP or DOCD with designated contact information", quote := "The name, mailing address, (e-mail address" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s550_244 : Coverage :=

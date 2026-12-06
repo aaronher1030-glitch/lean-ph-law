@@ -716,7 +716,7 @@ noncomputable def c_s2_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s2.20», "g/1", some 18⟩, rules := [{ kind := .duty, who := "bureau", what := "inform requester of expedited processing denial basis", quote := "Inform you of the basis for" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2.20», "g/2", some 19⟩, rules := [{ kind := .duty, who := "bureau", what := "notify requester of right to appeal expedited processing denial", quote := "Notify you of the right to" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2.20», "h", some 20⟩, rules := [{ kind := .procedure, who := "bureau", what := "process expedited processing portion of appeal before other appeals", cond := ["properly formatted under § 2.59"], refs := [⟨UsLaw.Cfr.T43.«s2.59», "", none⟩], quote := "processed before appeals that do not" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2.20», "h/i", some 21⟩, rules := [{ kind := .right, who := "requester", what := "appeal nonresponse if no decision within 10 calendar days", refs := [⟨UsLaw.Cfr.T43.«s2.57», "a/8", some 8⟩], quote := "file an appeal (for nonresponse in" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2.20», "i", some 21⟩, rules := [{ kind := .right, who := "requester", what := "appeal nonresponse if no decision within 10 calendar days", refs := [⟨UsLaw.Cfr.T43.«s2.57», "a/8", some 8⟩], quote := "file an appeal (for nonresponse in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s2_200 : Coverage :=

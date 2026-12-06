@@ -64,7 +64,7 @@ noncomputable def c_s1_1314 : Coverage :=
         { kind := .procedure, who := "filer", what := "file all documents and comments electronically", quote := "All documents and comments shall be filed" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.1314», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "provide community notice of environmental documents and scheduled hearings", cond := ["EISs are to be prepared"], quote := "applicant must provide the community with" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s1.1314», "h", some 7⟩, rules := [{ kind := .prohibition, who := "Commission", what := "make decision before 90-day DEIS and 30-day FEIS notice periods", amt := "90 days, 30 days", refs := [⟨UsLaw.Cfr.T47.«s1.1315», "b", some 3⟩, ⟨UsLaw.Cfr.T47.«s1.1317», "b", some 1⟩], quote := "No decision shall be made until ninety" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s1.1314», "h/i", some 8⟩, rules := [{ kind := .other, who := "person preparing EISs", what := "reference 40 CFR part 1502 for guidance", quote := "Guidance concerning preparation of the Draft" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s1.1314», "i", some 8⟩, rules := [{ kind := .other, who := "person preparing EISs", what := "reference 40 CFR part 1502 for guidance", quote := "Guidance concerning preparation of the Draft" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_1315 : Coverage :=

@@ -314,7 +314,7 @@ noncomputable def c_s51_2089 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s51.2089», "f", some 5⟩, rules := [{ kind := .definition, who := "damage", what := "gum film affecting area over one-quarter inch circle", refs := [⟨UsLaw.Cfr.T7.«s51.2089», "", none⟩], quote := "Gum, when a film of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s51.2089», "g", some 6⟩, rules := [{ kind := .definition, who := "damage", what := "skin discoloration affecting over one-half kernel surface", refs := [⟨UsLaw.Cfr.T7.«s51.2089», "", none⟩], quote := "Skin discoloration when more than" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s51.2089», "h", some 7⟩, rules := [{ kind := .definition, who := "damage", what := "kernel excessively thin, withered, shrunken, leathery, or tough", refs := [⟨UsLaw.Cfr.T7.«s51.2089», "", none⟩], quote := "Shriveling when the kernel is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s51.2089», "h/i", some 8⟩, rules := [{ kind := .definition, who := "damage", what := "brown spot affecting area greater than one-eighth inch circle", refs := [⟨UsLaw.Cfr.T7.«s51.2089», "", none⟩], quote := "Brown spot which affects an" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.2089», "i", some 8⟩, rules := [{ kind := .definition, who := "damage", what := "brown spot affecting area greater than one-eighth inch circle", refs := [⟨UsLaw.Cfr.T7.«s51.2089», "", none⟩], quote := "Brown spot which affects an" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s51_2090 : Coverage :=
@@ -1190,7 +1190,7 @@ noncomputable def c_s51_2646 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s51.2646», "f/5", some 10⟩, rules := [{ kind := .definition, who := "U.S. No. 1", what := "sweet cherries being free from sunscald", quote := "Sunscald." }] },
       { loc := ⟨UsLaw.Cfr.T7.«s51.2646», "g", some 11⟩, rules := [{ kind := .definition, who := "U.S. No. 1", what := "sweet cherries being free from damage by any other cause", refs := [⟨UsLaw.Cfr.T7.«s51.2655», "", none⟩], quote := "Free from damage by any other" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s51.2646», "h", some 12⟩, rules := [{ kind := .effect, who := "cherry diameter", what := "minimum diameter is not less than three-fourths inch", exc := ["otherwise specified"], quote := "diameter of each cherry shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s51.2646», "h/i", some 13⟩, rules := [{ kind := .other, who := "anyone", what := "see § 51.2648 for tolerances", refs := [⟨UsLaw.Cfr.T7.«s51.2648», "", none⟩], quote := "For tolerances see § 51.2648." }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.2646», "i", some 13⟩, rules := [{ kind := .other, who := "anyone", what := "see § 51.2648 for tolerances", refs := [⟨UsLaw.Cfr.T7.«s51.2648», "", none⟩], quote := "For tolerances see § 51.2648." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s51_2647 : Coverage :=

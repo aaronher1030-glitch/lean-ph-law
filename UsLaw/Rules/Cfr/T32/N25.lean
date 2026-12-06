@@ -603,7 +603,7 @@ noncomputable def c_s536_46 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s536.46», "f", some 5⟩, rules := [{ kind := .exemption, who := "United States", what := "vaccine administration claim not payable", exc := ["National Vaccine Injury Compensation Program conditions met"], refs := [⟨UsLaw.Usc.T42.«s300aa–1», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s536.46», "g", some 6⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if arising from inaccurate DMA charting", refs := [⟨UsLaw.Usc.T10.«s456», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s536.46», "h", some 7⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if falling under Quiet Title Act", scope := "United States", refs := [⟨UsLaw.Usc.T28.«s2409a», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "United States", what := "claim arising outside U.S. not payable if covered by DBA", scope := "outside United States", refs := [⟨UsLaw.Usc.T42.«s1651», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "i", some 8⟩, rules := [{ kind := .exemption, who := "United States", what := "claim arising outside U.S. not payable if covered by DBA", scope := "outside United States", refs := [⟨UsLaw.Usc.T42.«s1651», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s536_47 : Coverage :=

@@ -6,6 +6,9 @@ namespace UsLaw.Cfr.T48.Refs18
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s9904.413-40», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s9904.413-50», "b/2", some 11⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/2", some 3⟩, ⟨UsLaw.Cfr.T48.«s9904.413-50», "b/3", some 12⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/3", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.412-40», "b/2", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/3", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.412», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.413-60», "b/3", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.413-50», "b/6/ii", some 17⟩⟩,
@@ -122,13 +125,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/1/v", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "d", some 3⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/1/iv/D", some 9⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/1", some 1⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/1/v/C", some 13⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/2", some 15⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/2/i", some 16⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "b/1", some 29⟩⟩]
+  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "e", some 4⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/1/v/C", some 13⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "f", some 5⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/2", some 15⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "g", some 6⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "a/2/i", some 16⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s9904.416-60», "h", some 7⟩, ⟨UsLaw.Cfr.T48.«s9904.416-50», "b/1", some 29⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.417-30», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s9904.417-30», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.417-50», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s9904.417-50», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s9904.417-60», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s9904.414», "", none⟩⟩,

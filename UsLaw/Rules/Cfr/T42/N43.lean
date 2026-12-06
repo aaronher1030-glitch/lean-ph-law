@@ -100,7 +100,7 @@ noncomputable def c_s93_300 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s93.300», "f", some 5⟩, rules := [{ kind := .duty, who := "institutions", what := "ensure cooperation of members with misconduct proceedings", quote := "ensure the cooperation of respondents" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s93.300», "g", some 6⟩, rules := [{ kind := .duty, who := "institutions", what := "cooperate with HHS during proceedings or reviews", quote := "Cooperate with HHS during any research" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s93.300», "h", some 7⟩, rules := [{ kind := .duty, who := "institutions", what := "assist in administering and enforcing HHS administrative actions", quote := "Assist in administering and enforcing any" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s93.300», "h/i", some 8⟩, rules := [{ kind := .duty, who := "institutions", what := "have an active research integrity assurance", quote := "Have an active research integrity assurance" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s93.300», "i", some 8⟩, rules := [{ kind := .duty, who := "institutions", what := "have an active research integrity assurance", quote := "Have an active research integrity assurance" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s93_301 : Coverage :=

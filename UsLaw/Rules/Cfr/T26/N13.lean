@@ -940,7 +940,7 @@ noncomputable def c_s20_6166_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s20.6166-1», "g", some 17⟩, rules := [{ kind := .prohibition, who := "executor", what := "make election under section 6166", cond := ["election under section 6166A applies to estate"], refs := [⟨UsLaw.Usc.T26.«s6166», "", none⟩, ⟨UsLaw.Usc.T26.«s6166A», "", none⟩], quote := "No election may be made under section 6166" },
         { kind := .effect, who := "original election", what := "deemed never to have applied to estate", cond := ["protective election made and timely finalized with payment"], quote := "deemed never to have applied to the estate" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s20.6166-1», "h", some 18⟩, rules := [{ kind := .permission, who := "executor", what := "revoke election made on or before August 30, 1980", when := "on or before January 31, 1981", refs := [⟨UsLaw.Usc.T26.«s6166», "", none⟩], quote := "may be revoked" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s20.6166-1», "h/i", some 19⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s20.6166-1», "i", some 19⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 12, some 13, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s20_6166A_1 : Coverage :=

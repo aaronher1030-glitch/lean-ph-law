@@ -1543,7 +1543,7 @@ noncomputable def c_s240_109 : Coverage :=
         { kind := .duty, who := "railroad", what := "retain responsive comment in accordance with § 240.215", refs := [⟨UsLaw.Cfr.T49.«s240.215», "", none⟩], quote := "responsive comment furnished shall be retained by" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s240.109», "h", some 10⟩, rules := [{ kind := .duty, who := "railroad's program", what := "include method for person to advise lack of railroad/driving history", quote := "program shall include a method for a" },
         { kind := .other, who := "person", what := "not required to have prior railroad experience or driver's license", quote := "Nothing in this section shall be construed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.109», "h/i", some 11⟩, rules := [{ kind := .permission, who := "persons subject to part", what := "agree on alternative manner for obtaining compliance information", refs := [⟨UsLaw.Cfr.T49.«s240.111», "", none⟩, ⟨UsLaw.Cfr.T49.«s240.113», "", none⟩], quote := "prevent persons subject to this part from" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s240.109», "i", some 11⟩, rules := [{ kind := .permission, who := "persons subject to part", what := "agree on alternative manner for obtaining compliance information", refs := [⟨UsLaw.Cfr.T49.«s240.111», "", none⟩, ⟨UsLaw.Cfr.T49.«s240.113», "", none⟩], quote := "prevent persons subject to this part from" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s240_11 : Coverage :=
@@ -1650,12 +1650,12 @@ noncomputable def c_s240_117 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s240.117», "g/3/iv", some 27⟩, rules := [{ kind := .duty, who := "railroad", what := "revoke certificate for three years", cond := ["four separate incidents within 36 months"], refs := [⟨UsLaw.Cfr.T49.«s240.117», "e/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s240.117», "e/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s240.117», "e/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s240.117», "e/4", some 11⟩, ⟨UsLaw.Cfr.T49.«s240.117», "e/5", some 12⟩, ⟨UsLaw.Cfr.T49.«s240.117», "e/6", some 13⟩], quote := "certificate revoked for a period of three years" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s240.117», "g/3/v", some 28⟩, rules := [{ kind := .effect, who := "period of ineligibility", what := "longest period of revocation controls", cond := ["different periods result under section and section 240.119"], refs := [⟨UsLaw.Cfr.T49.«s240.117», "e/6", some 13⟩, ⟨UsLaw.Cfr.T49.«s240.119», "", none⟩], quote := "longest period of revocation shall control" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h", some 29⟩, rules := [{ kind := .permission, who := "railroad", what := "make periods of revocation consist of training", quote := "periods of revocation provided in this section may consist" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i", some 30⟩, rules := [{ kind := .right, who := "person whose certification was denied or revoked", what := "eligible for grant or reinstatement before period expires", cond := ["conditions in paragraphs (i)(1) through (5) met"], refs := [⟨UsLaw.Cfr.T49.«s240.117», "h/i/1", some 31⟩, ⟨UsLaw.Cfr.T49.«s240.117», "h/i/2", some 32⟩, ⟨UsLaw.Cfr.T49.«s240.117», "h/i/3", some 33⟩, ⟨UsLaw.Cfr.T49.«s240.117», "h/i/4", some 34⟩, ⟨UsLaw.Cfr.T49.«s240.117», "h/i/5", some 35⟩], quote := "shall be eligible for grant or reinstatement" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i/3", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i/4", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "h/i/5", some 35⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i", some 30⟩, rules := [{ kind := .right, who := "person whose certification was denied or revoked", what := "eligible for grant or reinstatement before period expires", cond := ["conditions in paragraphs (i)(1) through (5) met"], refs := [⟨UsLaw.Cfr.T49.«s240.117», "i/1", some 31⟩, ⟨UsLaw.Cfr.T49.«s240.117», "i/2", some 32⟩, ⟨UsLaw.Cfr.T49.«s240.117», "i/3", some 33⟩, ⟨UsLaw.Cfr.T49.«s240.117», "i/4", some 34⟩, ⟨UsLaw.Cfr.T49.«s240.117», "i/5", some 35⟩], quote := "shall be eligible for grant or reinstatement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i/2", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i/4", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s240.117», "i/5", some 35⟩, rules := [] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
 noncomputable def c_s240_119 : Coverage :=

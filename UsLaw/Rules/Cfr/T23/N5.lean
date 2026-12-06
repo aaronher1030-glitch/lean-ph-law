@@ -1531,7 +1531,7 @@ noncomputable def c_s650_807 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s650.807», "f", some 5⟩, rules := [{ kind := .duty, who := "HA", what := "consider pier protection and warning systems for significant ship collision risk", quote := "HA's shall consider, in addition" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s650.807», "g", some 6⟩, rules := [{ kind := .effect, who := "floating construction equipment", what := "special navigational clearances normally not provided for unrequired floating construction equipment", quote := "Special navigational clearances shall normally not" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s650.807», "h", some 7⟩, rules := [{ kind := .duty, who := "HA", what := "obtain FHWA approval of preliminary bridge plans before permit application", cond := ["project requires FHWA approval of plans, specifications, estimates"], quote := "preliminary bridge plans shall be approved" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s650.807», "h/i", some 8⟩, rules := [{ kind := .duty, who := "HA", what := "prepare alternative design details and notify USCG within 30 days of award", when := "within 30 days after contract award", quote := "permit application shall be prepared in sufficient detail" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s650.807», "i", some 8⟩, rules := [{ kind := .duty, who := "HA", what := "prepare alternative design details and notify USCG within 30 days of award", when := "within 30 days after contract award", quote := "permit application shall be prepared in sufficient detail" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s650_809 : Coverage :=

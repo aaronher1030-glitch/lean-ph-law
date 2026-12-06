@@ -1681,7 +1681,7 @@ noncomputable def c_s1610_4_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "f", some 5⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider opportunities to resolve public issues and concerns", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Opportunities to resolve public issues and" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "g", some 6⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider degree of local dependence on public land resources", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Degree of local dependence on resources" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "h", some 7⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider extent of coal lands under section 3420.2-3(a)", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "extent of coal lands which may" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider critical threshold levels in formulating alternatives", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Critical threshold levels which should be" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s1610.4-4», "i", some 8⟩, rules := [{ kind := .permission, who := "Field Manager", what := "consider critical threshold levels in formulating alternatives", refs := [⟨UsLaw.Cfr.T43.«s1610.4-4», "", none⟩], quote := "Critical threshold levels which should be" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1610_4_5 : Coverage :=

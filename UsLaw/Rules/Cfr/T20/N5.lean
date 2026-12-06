@@ -1366,8 +1366,8 @@ noncomputable def c_s416_414 : Coverage :=
 noncomputable def c_s416_415 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s416.415»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s416.415», "a", some 0⟩, rules := [{ kind := .effect, who := "disabled child under age 18", what := "parents' income not deemed and benefit rate is $30 monthly", cond := ["meets conditions in § 416.1165(i)"], amt := "$30 monthly", quote := "benefit rate will be $30 a month" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s416.415», "b", some 1⟩, rules := [{ kind := .effect, who := "disabled child under age 18", what := "benefit equals amount payable if child under § 416.1165(i)", cond := ["conditions missed solely because parents' income not high enough"], quote := "benefit will be the amount payable" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s416.415», "a", some 0⟩, rules := [{ kind := .effect, who := "disabled child under age 18", what := "parents' income not deemed and benefit rate is $30 monthly", cond := ["meets conditions in § 416.1165(i)"], amt := "$30 monthly", refs := [⟨UsLaw.Cfr.T20.«s416.1165», "i", some 23⟩], quote := "benefit rate will be $30 a month" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s416.415», "b", some 1⟩, rules := [{ kind := .effect, who := "disabled child under age 18", what := "benefit equals amount payable if child under § 416.1165(i)", cond := ["conditions missed solely because parents' income not high enough"], refs := [⟨UsLaw.Cfr.T20.«s416.1165», "i", some 23⟩], quote := "benefit will be the amount payable" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s416_420 : Coverage :=

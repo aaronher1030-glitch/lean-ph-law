@@ -13,6 +13,16 @@ import UsLaw.Usc.T5.S0
 namespace UsLaw.Rules.Cfr.T14.N38
 open UsLaw
 
+noncomputable def c_s125_26 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s125.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s125.26», "a", some 0⟩, rules := [{ kind := .prohibition, who := "certificate holder", what := "not knowingly employ or contract with certain former inspectors", exc := ["c"], quote := "no certificate holder may knowingly employ or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s125.26», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s125.26», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s125.26», "b", some 3⟩, rules := [{ kind := .definition, who := "acting as agent or representative", what := "making written or oral communication to agency for certificate holder", refs := [⟨UsLaw.Cfr.T14.«s125.26», "a", some 0⟩], quote := "an individual shall be considered to be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s125.26», "c", some 4⟩, rules := [{ kind := .exemption, who := "certificate holder", what := "section does not prohibit employing individual employed before October 21, 2011", when := "employed before October 21, 2011", refs := [⟨UsLaw.Cfr.T14.«s125.26», "a", some 0⟩], quote := "do not prohibit a certificate holder from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
 noncomputable def c_s125_261 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s125.261»,
     items := [
@@ -135,7 +145,7 @@ noncomputable def c_s125_287 : Coverage :=
 noncomputable def c_s125_289 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s125.289»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s125.289», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "serve or use person as flight attendant", exc := ["determined knowledgeable and competent by test within 12 months"], when := "within preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s125.289», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s125.289», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s125.289», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s125.289», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s125.289», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s125.289», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s125.289», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s125.289», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s125.289», "h/i", some 8⟩], quote := "No certificate holder may use any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s125.289», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "serve or use person as flight attendant", exc := ["determined knowledgeable and competent by test within 12 months"], when := "within preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s125.289», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s125.289», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s125.289», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s125.289», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s125.289», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s125.289», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s125.289», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s125.289», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s125.289», "i", some 8⟩], quote := "No certificate holder may use any" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "c", some 2⟩, rules := [] },
@@ -144,7 +154,7 @@ noncomputable def c_s125_289 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s125.289», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s125.289», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s125.289», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s125_29 : Coverage :=
@@ -1368,16 +1378,10 @@ noncomputable def c_s1251_501 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s1251.501», "", none⟩, rules := [{ kind := .purpose, who := "this regulation", what := "effectuate 1978 Rehabilitation Act amendments prohibiting discrimination in federal programs", quote := "The purpose of this regulation is" }] }],
     worded := [none] }
 
-noncomputable def c_s1251_502 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1251.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1251.502», "", none⟩, rules := [{ kind := .effect, who := "this regulation", what := "applies to agency programs except certain foreign activities not involving US disabled", scope := "all programs or activities conducted by agency", refs := [⟨UsLaw.Cfr.T14.«s1251.501», "", none⟩, ⟨UsLaw.Cfr.T14.«s1251.570», "", none⟩], quote := "This regulation (§§ 1251.501-1251.570) applies to all" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s125_261, c_s125_263, c_s125_265, c_s125_267, c_s125_269, c_s125_27, c_s125_271, c_s125_281, c_s125_283, c_s125_285, c_s125_287, c_s125_289, c_s125_29, c_s125_291, c_s125_293, c_s125_295, c_s125_296, c_s125_297, c_s125_3, c_s125_31, c_s125_311, c_s125_313, c_s125_315, c_s125_317, c_s125_319, c_s125_321, c_s125_323, c_s125_325, c_s125_327, c_s125_328, c_s125_329, c_s125_33, c_s125_331, c_s125_333, c_s125_35, c_s125_351, c_s125_353, c_s125_355, c_s125_357, c_s125_359, c_s125_361, c_s125_363, c_s125_365, c_s125_367, c_s125_369, c_s125_37, c_s125_371, c_s125_373, c_s125_375, c_s125_377, c_s125_379, c_s125_381, c_s125_383, c_s125_39, c_s125_401, c_s125_403, c_s125_405, c_s125_407, c_s125_409, c_s125_41, c_s125_411, c_s125_43, c_s125_45, c_s125_47, c_s125_49, c_s125_5, c_s125_501, c_s125_505, c_s125_507, c_s125_509, c_s125_51, c_s125_53, c_s125_7, c_s125_71, c_s125_73, c_s125_75, c_s125_9, c_s125_91, c_s125_93, c_s1250_100, c_s1250_101, c_s1250_102, c_s1250_103_1, c_s1250_103_2, c_s1250_103_3, c_s1250_103_4, c_s1250_103_5, c_s1250_103_6, c_s1250_104, c_s1250_105, c_s1250_106, c_s1250_107, c_s1250_108, c_s1250_109, c_s1250_110, c_s1250_111, c_s1251_100, c_s1251_101, c_s1251_102, c_s1251_103, c_s1251_104, c_s1251_105, c_s1251_106, c_s1251_107, c_s1251_108, c_s1251_109, c_s1251_110, c_s1251_111, c_s1251_112, c_s1251_113, c_s1251_200, c_s1251_201, c_s1251_202, c_s1251_203, c_s1251_300, c_s1251_301, c_s1251_302, c_s1251_400, c_s1251_501, c_s1251_502]
+noncomputable def all : List Coverage := [c_s125_26, c_s125_261, c_s125_263, c_s125_265, c_s125_267, c_s125_269, c_s125_27, c_s125_271, c_s125_281, c_s125_283, c_s125_285, c_s125_287, c_s125_289, c_s125_29, c_s125_291, c_s125_293, c_s125_295, c_s125_296, c_s125_297, c_s125_3, c_s125_31, c_s125_311, c_s125_313, c_s125_315, c_s125_317, c_s125_319, c_s125_321, c_s125_323, c_s125_325, c_s125_327, c_s125_328, c_s125_329, c_s125_33, c_s125_331, c_s125_333, c_s125_35, c_s125_351, c_s125_353, c_s125_355, c_s125_357, c_s125_359, c_s125_361, c_s125_363, c_s125_365, c_s125_367, c_s125_369, c_s125_37, c_s125_371, c_s125_373, c_s125_375, c_s125_377, c_s125_379, c_s125_381, c_s125_383, c_s125_39, c_s125_401, c_s125_403, c_s125_405, c_s125_407, c_s125_409, c_s125_41, c_s125_411, c_s125_43, c_s125_45, c_s125_47, c_s125_49, c_s125_5, c_s125_501, c_s125_505, c_s125_507, c_s125_509, c_s125_51, c_s125_53, c_s125_7, c_s125_71, c_s125_73, c_s125_75, c_s125_9, c_s125_91, c_s125_93, c_s1250_100, c_s1250_101, c_s1250_102, c_s1250_103_1, c_s1250_103_2, c_s1250_103_3, c_s1250_103_4, c_s1250_103_5, c_s1250_103_6, c_s1250_104, c_s1250_105, c_s1250_106, c_s1250_107, c_s1250_108, c_s1250_109, c_s1250_110, c_s1250_111, c_s1251_100, c_s1251_101, c_s1251_102, c_s1251_103, c_s1251_104, c_s1251_105, c_s1251_106, c_s1251_107, c_s1251_108, c_s1251_109, c_s1251_110, c_s1251_111, c_s1251_112, c_s1251_113, c_s1251_200, c_s1251_201, c_s1251_202, c_s1251_203, c_s1251_300, c_s1251_301, c_s1251_302, c_s1251_400, c_s1251_501]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s125_261, c_s125_263, c_s125_265, c_s125_267, c_s125_269, c_s125_27, c_s125_271, c_s125_281, c_s125_283, c_s125_285, c_s125_287, c_s125_289, c_s125_29, c_s125_291, c_s125_293, c_s125_295, c_s125_296, c_s125_297, c_s125_3, c_s125_31, c_s125_311, c_s125_313, c_s125_315, c_s125_317, c_s125_319, c_s125_321, c_s125_323, c_s125_325, c_s125_327, c_s125_328, c_s125_329, c_s125_33, c_s125_331, c_s125_333, c_s125_35, c_s125_351, c_s125_353, c_s125_355, c_s125_357, c_s125_359, c_s125_361, c_s125_363, c_s125_365, c_s125_367, c_s125_369, c_s125_37, c_s125_371, c_s125_373, c_s125_375, c_s125_377, c_s125_379, c_s125_381, c_s125_383, c_s125_39, c_s125_401, c_s125_403, c_s125_405].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s125_26, c_s125_261, c_s125_263, c_s125_265, c_s125_267, c_s125_269, c_s125_27, c_s125_271, c_s125_281, c_s125_283, c_s125_285, c_s125_287, c_s125_289, c_s125_29, c_s125_291, c_s125_293, c_s125_295, c_s125_296, c_s125_297, c_s125_3, c_s125_31, c_s125_311, c_s125_313, c_s125_315, c_s125_317, c_s125_319, c_s125_321, c_s125_323, c_s125_325, c_s125_327, c_s125_328, c_s125_329, c_s125_33, c_s125_331, c_s125_333, c_s125_35, c_s125_351, c_s125_353, c_s125_355, c_s125_357, c_s125_359, c_s125_361, c_s125_363, c_s125_365, c_s125_367, c_s125_369, c_s125_37, c_s125_371, c_s125_373, c_s125_375, c_s125_377, c_s125_379, c_s125_381, c_s125_383, c_s125_39, c_s125_401, c_s125_403, c_s125_405].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s125_407, c_s125_409, c_s125_41, c_s125_411, c_s125_43, c_s125_45, c_s125_47, c_s125_49, c_s125_5, c_s125_501, c_s125_505, c_s125_507, c_s125_509, c_s125_51, c_s125_53, c_s125_7, c_s125_71, c_s125_73, c_s125_75, c_s125_9, c_s125_91, c_s125_93, c_s1250_100, c_s1250_101, c_s1250_102, c_s1250_103_1, c_s1250_103_2, c_s1250_103_3, c_s1250_103_4, c_s1250_103_5, c_s1250_103_6, c_s1250_104, c_s1250_105, c_s1250_106, c_s1250_107, c_s1250_108, c_s1250_109, c_s1250_110, c_s1250_111, c_s1251_100, c_s1251_101, c_s1251_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1251_103, c_s1251_104, c_s1251_105, c_s1251_106, c_s1251_107, c_s1251_108, c_s1251_109, c_s1251_110, c_s1251_111, c_s1251_112, c_s1251_113, c_s1251_200, c_s1251_201, c_s1251_202, c_s1251_203, c_s1251_300, c_s1251_301, c_s1251_302, c_s1251_400, c_s1251_501, c_s1251_502].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1251_103, c_s1251_104, c_s1251_105, c_s1251_106, c_s1251_107, c_s1251_108, c_s1251_109, c_s1251_110, c_s1251_111, c_s1251_112, c_s1251_113, c_s1251_200, c_s1251_201, c_s1251_202, c_s1251_203, c_s1251_300, c_s1251_301, c_s1251_302, c_s1251_400, c_s1251_501].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N38

@@ -1197,7 +1197,7 @@ noncomputable def c_s2635_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2635.203», "g", some 28⟩, rules := [{ kind := .definition, who := "free attendance", what := "event fee waiver or furnished food and materials", quote := "Free attendance includes waiver of all" },
         { kind := .effect, who := "free attendance market value with guest", what := "includes market value of attendance by employee and guest", cond := ["offer extended to accompanying guest"], quote := "market value of the gift of" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.203», "h", some 29⟩, rules := [{ kind := .definition, who := "legal expense fund", what := "meaning set forth in § 2635.1003", refs := [⟨UsLaw.Cfr.T5.«s2635.1003», "", none⟩], quote := "Legal expense fund has the meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2635.203», "h/i", some 30⟩, rules := [{ kind := .definition, who := "pro bono legal services", what := "meaning set forth in § 2635.1003", refs := [⟨UsLaw.Cfr.T5.«s2635.1003», "", none⟩], quote := "Pro bono legal services has the" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2635.203», "i", some 30⟩, rules := [{ kind := .definition, who := "pro bono legal services", what := "meaning set forth in § 2635.1003", refs := [⟨UsLaw.Cfr.T5.«s2635.1003», "", none⟩], quote := "Pro bono legal services has the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s2635_204 : Coverage :=

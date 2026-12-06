@@ -2,6 +2,7 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T40.A3
 import UsLaw.Cfr.T40.S55
 import UsLaw.Cfr.T40.S59
+import UsLaw.Cfr.T40.S62
 import UsLaw.Cfr.T40.S63
 import UsLaw.Cfr.T40.S73
 import UsLaw.Cfr.T40.S80
@@ -10,6 +11,43 @@ import UsLaw.Cfr.T40.S82
 
 namespace UsLaw.Rules.Cfr.T40.N199
 open UsLaw
+
+noncomputable def c_s97_906 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s97.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "a", some 0⟩, rules := [{ kind := .duty, who := "owners and operators", what := "comply with requirement to have designated representative", refs := [⟨UsLaw.Cfr.T40.«s97.913», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.918», "", none⟩], quote := "" },
+        { kind := .permission, who := "owners and operators", what := "have alternate designated representative", refs := [⟨UsLaw.Cfr.T40.«s97.913», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.918», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "b/1", some 2⟩, rules := [{ kind := .duty, who := "owners, operators, and designated representative", what := "comply with monitoring, reporting, and recordkeeping requirements", refs := [⟨UsLaw.Cfr.T40.«s97.930», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.935», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Administrator", what := "calculate allocations and determine compliance using emissions data", refs := [⟨UsLaw.Cfr.T40.«s97.912», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.930», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.935», "", none⟩, ⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩, rules := [{ kind := .duty, who := "owners and operators", what := "hold Texas SO2 allowances in compliance account covering total emissions", when := "allowance transfer deadline", refs := [⟨UsLaw.Cfr.T40.«s97.924», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "c/A", some 5⟩, rules := [{ kind := .duty, who := "owners and operators", what := "hold allowances required for deduction under § 97.924(d)", cond := ["total emissions exceed emissions limitation"], refs := [⟨UsLaw.Cfr.T40.«s97.924», "d", some 9⟩, ⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "c/B", some 6⟩, rules := [{ kind := .duty, who := "owners and operators", what := "pay fine, penalty, assessment or comply with remedies", cond := ["total emissions exceed emissions limitation"], refs := [⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" },
+        { kind := .penalty, who := "owners and operators", what := "each ton of excess emissions and each day is separate violation", cond := ["total emissions exceed emissions limitation"], refs := [⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" },
+        { kind := .duty, who := "owners and operators", what := "hold allowances in assurance account equal to two times excess formula", cond := ["emissions exceed State assurance level and representative share exceeds level"], refs := [⟨UsLaw.Cfr.T40.«s97.925», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s97.925», "b", some 3⟩], quote := "" },
+        { kind := .duty, who := "owners and operators", what := "hold required assurance allowances by midnight November 1 or next business day", when := "immediately after year of control period", quote := "" },
+        { kind := .effect, who := "total SO2 emissions", what := "exceed State assurance level if exceeding budget plus variability limit", refs := [⟨UsLaw.Cfr.T40.«s97.910», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s97.910», "b", some 3⟩], quote := "" },
+        { kind := .effect, who := "source emissions exceeding levels", what := "exceeding State assurance level or representative assurance level is not violation", quote := "" },
+        { kind := .penalty, who := "owners and operators", what := "pay fine, penalty, assessment or remedy for failure to hold", cond := ["fail to hold assurance allowances"], quote := "" },
+        { kind := .penalty, who := "owners and operators", what := "each allowance not held and each day constitutes separate violation", cond := ["fail to hold assurance allowances"], quote := "" },
+        { kind := .effect, who := "Texas SO2 Trading Program unit", what := "subject to emissions limitation requirements for 2019 and thereafter", when := "starting January 1, 2019", refs := [⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" },
+        { kind := .effect, who := "Texas SO2 Trading Program unit", what := "subject to assurance provisions for 2021 and thereafter", when := "starting January 1, 2021", quote := "" },
+        { kind := .effect, who := "allowance held for emissions limitation", what := "must be allocated for same or prior control period", refs := [⟨UsLaw.Cfr.T40.«s97.906», "c", some 4⟩], quote := "" },
+        { kind := .effect, who := "allowance held for excess or assurance deductions", what := "must be allocated for prior, current, or immediately following year", refs := [⟨UsLaw.Cfr.T40.«s97.906», "c/A", some 5⟩, ⟨UsLaw.Cfr.T40.«s97.906», "c/B", some 6⟩], quote := "" },
+        { kind := .procedure, who := "allowance holder", what := "hold, deduct, or transfer allowances in Allowance Management System accounts", quote := "" },
+        { kind := .definition, who := "Texas SO2 Trading Program allowance", what := "limited authorization to emit one ton SO2 during one year", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "v/B/i", some 10⟩, rules := [{ kind := .effect, who := "allowance authorization", what := "used only in accordance with Texas SO2 Trading Program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "v/B/ii", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate or limit use and duration of allowance authorization", quote := "" },
+        { kind := .effect, who := "Texas SO2 Trading Program allowance", what := "does not constitute property right", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "v/B/d/1", some 13⟩, rules := [{ kind := .exemption, who := "title V permit", what := "revision not required for allowance allocation, holding, deduction, or transfer", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s97.906», "v/B/d/2", some 14⟩, rules := [{ kind := .permission, who := "title V permit holder", what := "add or change unit monitoring description using minor permit modification", refs := [⟨UsLaw.Cfr.T40.«s70.7», "e/2", some 34⟩, ⟨UsLaw.Cfr.T40.«s71.7», "e/1", some 32⟩], quote := "" },
+        { kind := .duty, who := "owners and operators", what := "keep specified documents on site for 5 years from creation", when := "5 years from creation", quote := "" },
+        { kind := .power, who := "Administrator", what := "extend 5-year document retention period for cause in writing", when := "before end of 5 years", quote := "" },
+        { kind := .duty, who := "owners and operators", what := "retain certificate of representation and truth documents until superseded", refs := [⟨UsLaw.Cfr.T40.«s97.916», "", none⟩], quote := "" },
+        { kind := .duty, who := "designated representative", what := "make all required submissions under Texas SO2 Trading Program", exc := ["provided in § 97.918"], refs := [⟨UsLaw.Cfr.T40.«s97.918», "", none⟩], quote := "" },
+        { kind := .effect, who := "owners and operators", what := "trading program provisions applying to source or representative apply to them", quote := "" },
+        { kind := .effect, who := "owners and operators", what := "trading program provisions applying to unit or representative apply to them", quote := "" },
+        { kind := .effect, who := "trading program and exemptions", what := "do not exempt from SIP, federally enforceable permit, or Act", refs := [⟨UsLaw.Cfr.T40.«s97.905», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 10, some 11, some 13, some 14] }
 
 noncomputable def c_s97_907 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s97.907»,
@@ -2102,18 +2140,12 @@ noncomputable def c_s98_220 : Coverage :=
         { kind := .definition, who := "nitric acid train", what := "train producing nitric acid by ammonia oxidation", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s98_221 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s98.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s98.221», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "report GHG emissions under this subpart", cond := ["facility contains nitric acid train and meets threshold"], refs := [⟨UsLaw.Cfr.T40.«s98.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.2», "a/2", some 2⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s97_907, c_s97_908, c_s97_910, c_s97_911, c_s97_912, c_s97_913, c_s97_914, c_s97_915, c_s97_916, c_s97_917, c_s97_918, c_s97_920, c_s97_921, c_s97_922, c_s97_923, c_s97_924, c_s97_925, c_s97_926, c_s97_927, c_s97_928, c_s97_930, c_s97_931, c_s97_932, c_s97_933, c_s97_934, c_s97_935, c_s98_1, c_s98_110, c_s98_111, c_s98_112, c_s98_113, c_s98_114, c_s98_115, c_s98_116, c_s98_117, c_s98_118, c_s98_120, c_s98_121, c_s98_122, c_s98_123, c_s98_124, c_s98_125, c_s98_126, c_s98_127, c_s98_128, c_s98_140, c_s98_141, c_s98_142, c_s98_143, c_s98_144, c_s98_145, c_s98_146, c_s98_147, c_s98_148, c_s98_150, c_s98_151, c_s98_152, c_s98_153, c_s98_154, c_s98_155, c_s98_156, c_s98_157, c_s98_158, c_s98_160, c_s98_161, c_s98_162, c_s98_163, c_s98_164, c_s98_165, c_s98_166, c_s98_167, c_s98_168, c_s98_170, c_s98_171, c_s98_172, c_s98_173, c_s98_174, c_s98_175, c_s98_176, c_s98_177, c_s98_178, c_s98_180, c_s98_181, c_s98_182, c_s98_183, c_s98_184, c_s98_185, c_s98_186, c_s98_187, c_s98_188, c_s98_190, c_s98_191, c_s98_192, c_s98_193, c_s98_194, c_s98_195, c_s98_196, c_s98_197, c_s98_198, c_s98_2, c_s98_200, c_s98_201, c_s98_202, c_s98_203, c_s98_204, c_s98_205, c_s98_206, c_s98_207, c_s98_208, c_s98_210, c_s98_211, c_s98_212, c_s98_213, c_s98_214, c_s98_215, c_s98_216, c_s98_217, c_s98_218, c_s98_220, c_s98_221]
+noncomputable def all : List Coverage := [c_s97_906, c_s97_907, c_s97_908, c_s97_910, c_s97_911, c_s97_912, c_s97_913, c_s97_914, c_s97_915, c_s97_916, c_s97_917, c_s97_918, c_s97_920, c_s97_921, c_s97_922, c_s97_923, c_s97_924, c_s97_925, c_s97_926, c_s97_927, c_s97_928, c_s97_930, c_s97_931, c_s97_932, c_s97_933, c_s97_934, c_s97_935, c_s98_1, c_s98_110, c_s98_111, c_s98_112, c_s98_113, c_s98_114, c_s98_115, c_s98_116, c_s98_117, c_s98_118, c_s98_120, c_s98_121, c_s98_122, c_s98_123, c_s98_124, c_s98_125, c_s98_126, c_s98_127, c_s98_128, c_s98_140, c_s98_141, c_s98_142, c_s98_143, c_s98_144, c_s98_145, c_s98_146, c_s98_147, c_s98_148, c_s98_150, c_s98_151, c_s98_152, c_s98_153, c_s98_154, c_s98_155, c_s98_156, c_s98_157, c_s98_158, c_s98_160, c_s98_161, c_s98_162, c_s98_163, c_s98_164, c_s98_165, c_s98_166, c_s98_167, c_s98_168, c_s98_170, c_s98_171, c_s98_172, c_s98_173, c_s98_174, c_s98_175, c_s98_176, c_s98_177, c_s98_178, c_s98_180, c_s98_181, c_s98_182, c_s98_183, c_s98_184, c_s98_185, c_s98_186, c_s98_187, c_s98_188, c_s98_190, c_s98_191, c_s98_192, c_s98_193, c_s98_194, c_s98_195, c_s98_196, c_s98_197, c_s98_198, c_s98_2, c_s98_200, c_s98_201, c_s98_202, c_s98_203, c_s98_204, c_s98_205, c_s98_206, c_s98_207, c_s98_208, c_s98_210, c_s98_211, c_s98_212, c_s98_213, c_s98_214, c_s98_215, c_s98_216, c_s98_217, c_s98_218, c_s98_220]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s97_907, c_s97_908, c_s97_910, c_s97_911, c_s97_912, c_s97_913, c_s97_914, c_s97_915, c_s97_916, c_s97_917, c_s97_918, c_s97_920, c_s97_921, c_s97_922, c_s97_923, c_s97_924, c_s97_925, c_s97_926, c_s97_927, c_s97_928, c_s97_930, c_s97_931, c_s97_932, c_s97_933, c_s97_934, c_s97_935, c_s98_1, c_s98_110, c_s98_111, c_s98_112, c_s98_113, c_s98_114, c_s98_115, c_s98_116, c_s98_117, c_s98_118, c_s98_120, c_s98_121, c_s98_122].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s98_123, c_s98_124, c_s98_125, c_s98_126, c_s98_127, c_s98_128, c_s98_140, c_s98_141, c_s98_142, c_s98_143, c_s98_144].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s98_145, c_s98_146, c_s98_147, c_s98_148, c_s98_150, c_s98_151, c_s98_152, c_s98_153, c_s98_154, c_s98_155, c_s98_156, c_s98_157, c_s98_158, c_s98_160, c_s98_161, c_s98_162, c_s98_163, c_s98_164, c_s98_165, c_s98_166, c_s98_167, c_s98_168, c_s98_170, c_s98_171, c_s98_172, c_s98_173, c_s98_174, c_s98_175, c_s98_176].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s97_906, c_s97_907, c_s97_908, c_s97_910, c_s97_911, c_s97_912, c_s97_913, c_s97_914, c_s97_915, c_s97_916, c_s97_917, c_s97_918, c_s97_920, c_s97_921, c_s97_922, c_s97_923, c_s97_924, c_s97_925, c_s97_926, c_s97_927, c_s97_928, c_s97_930, c_s97_931, c_s97_932, c_s97_933, c_s97_934, c_s97_935, c_s98_1, c_s98_110, c_s98_111, c_s98_112, c_s98_113, c_s98_114, c_s98_115, c_s98_116, c_s98_117].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s98_118, c_s98_120, c_s98_121, c_s98_122, c_s98_123, c_s98_124, c_s98_125, c_s98_126, c_s98_127, c_s98_128, c_s98_140, c_s98_141, c_s98_142, c_s98_143].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s98_144, c_s98_145, c_s98_146, c_s98_147, c_s98_148, c_s98_150, c_s98_151, c_s98_152, c_s98_153, c_s98_154, c_s98_155, c_s98_156, c_s98_157, c_s98_158, c_s98_160, c_s98_161, c_s98_162, c_s98_163, c_s98_164, c_s98_165, c_s98_166, c_s98_167, c_s98_168, c_s98_170, c_s98_171, c_s98_172, c_s98_173, c_s98_174, c_s98_175, c_s98_176].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s98_177, c_s98_178, c_s98_180, c_s98_181, c_s98_182, c_s98_183, c_s98_184, c_s98_185, c_s98_186, c_s98_187, c_s98_188, c_s98_190, c_s98_191, c_s98_192, c_s98_193, c_s98_194, c_s98_195, c_s98_196].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s98_197, c_s98_198, c_s98_2, c_s98_200, c_s98_201, c_s98_202, c_s98_203, c_s98_204, c_s98_205, c_s98_206, c_s98_207, c_s98_208, c_s98_210, c_s98_211, c_s98_212, c_s98_213, c_s98_214, c_s98_215, c_s98_216, c_s98_217, c_s98_218, c_s98_220, c_s98_221].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s98_197, c_s98_198, c_s98_2, c_s98_200, c_s98_201, c_s98_202, c_s98_203, c_s98_204, c_s98_205, c_s98_206, c_s98_207, c_s98_208, c_s98_210, c_s98_211, c_s98_212, c_s98_213, c_s98_214, c_s98_215, c_s98_216, c_s98_217, c_s98_218, c_s98_220].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N199

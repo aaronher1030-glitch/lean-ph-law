@@ -697,7 +697,7 @@ noncomputable def c_s1009_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "f/6", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "develop import procedures consistent with Commission responsibilities and philosophy", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "g", some 12⟩, rules := [{ kind := .purpose, who := "Commission", what := "recognize strategic position of importers to guarantee safety", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "h", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "consider trade-barrier exceptions without compromising consumer safety", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "h/i", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "consider modifying regulations to alleviate undue burdens on goods", exc := ["modifications fail to ensure equal protection"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1009.3», "i", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "consider modifying regulations to alleviate undue burdens on goods", exc := ["modifications fail to ensure equal protection"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s1009_8 : Coverage :=

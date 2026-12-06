@@ -7,8 +7,6 @@ import UsLaw.Cfr.T26.S10
 import UsLaw.Cfr.T28.S0
 import UsLaw.Cfr.T45.S17
 import UsLaw.Cfr.T45.S6
-import UsLaw.Cfr.T48.S22
-import UsLaw.Cfr.T48.S28
 import UsLaw.Cfr.T48.S30
 import UsLaw.Cfr.T5.S1
 import UsLaw.Cfr.T7.S13
@@ -27,10 +25,6 @@ import UsLaw.Usc.T9.Index
 namespace UsLaw.Faults.Cfr.DanglingRef.F104
 open UsLaw
 
-/-- /us/cfr/t48/s32.904/f: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
-noncomputable def f_a1ad6e3d5ac2 : Fault := { id := "a1ad6e3d5ac2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s32.904», "f", some 50⟩, words := "7 U.S.C. 499a(4)", evidence := .missing UsLaw.Usc.T7.«s499a» "4", note := "7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4)." }
-/-- /us/cfr/t48/s52.232-25: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
-noncomputable def f_7dc641dab31c : Fault := { id := "7dc641dab31c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s52.232-25», "", none⟩, words := "7 U.S.C. 499a(4)", evidence := .missing UsLaw.Usc.T7.«s499a» "4", note := "7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4)." }
 /-- /us/cfr/t48/s552.232-25: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
 noncomputable def f_4cd05d8e5cec : Fault := { id := "4cd05d8e5cec", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s552.232-25», "", none⟩, words := "7 U.S.C. 499a(4)", evidence := .missing UsLaw.Usc.T7.«s499a» "4", note := "7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4)." }
 /-- /us/cfr/t5/s1315.9/a/4: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
@@ -77,11 +71,11 @@ noncomputable def f_2a59cc89e677 : Fault := { id := "2a59cc89e677", kind := .dan
 noncomputable def f_142bd8859ae9 : Fault := { id := "142bd8859ae9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s85.31», "", none⟩, words := "9 U.S.C. 791", evidence := .notAmong "791" "/us/usc/t9, leading number 791" UsLaw.Usc.T9.Idx.index 0 1, note := "Section 501 of the Rehabilitation Act is 29 U.S.C. 791, not 9 U.S.C. 791." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_a1ad6e3d5ac2, f_7dc641dab31c, f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_9005283244a5, f_02ffb85fd028, f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_d9fb9d05b044, f_2bd153526b6c, f_2a59cc89e677, f_142bd8859ae9].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_a1ad6e3d5ac2, f_7dc641dab31c, f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee, f_9005283244a5, f_02ffb85fd028, f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17, f_d9fb9d05b044, f_2bd153526b6c, f_2a59cc89e677, f_142bd8859ae9]
+theorem ok0 : [f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee, f_9005283244a5, f_02ffb85fd028].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17, f_d9fb9d05b044, f_2bd153526b6c].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_2a59cc89e677, f_142bd8859ae9].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee, f_9005283244a5, f_02ffb85fd028, f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17, f_d9fb9d05b044, f_2bd153526b6c, f_2a59cc89e677, f_142bd8859ae9]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_a1ad6e3d5ac2, f_7dc641dab31c, f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee, f_9005283244a5, f_02ffb85fd028, f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17, f_d9fb9d05b044, f_2bd153526b6c, f_2a59cc89e677, f_142bd8859ae9].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_4cd05d8e5cec, f_70fe9835c213, f_227b5c737119, f_9c3657b882bb, f_980c39f9b7be, f_7868a69c49a1, f_c6ea37f36458, f_583d1f9d98ee, f_9005283244a5, f_02ffb85fd028, f_60e205851784, f_e765371c9c88, f_78929ca4d9c0, f_4aca9edc6ca3, f_e0a1c2f2dcc9, f_d58b35dbfb10, f_9defca254c3e, f_90e01f135b17, f_d9fb9d05b044, f_2bd153526b6c, f_2a59cc89e677, f_142bd8859ae9].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F104

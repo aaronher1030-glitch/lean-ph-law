@@ -765,9 +765,9 @@ noncomputable def c_s203_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s203.43», "d", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.43», "g", some 22⟩, rules := [{ kind := .exemption, who := "mortgage", what := "exempt from 24 CFR 203.28", cond := ["insured under this section"], refs := [⟨UsLaw.Cfr.T24.«s203.28», "", none⟩, ⟨UsLaw.Cfr.T24.«s203.43», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.43», "h", some 23⟩, rules := [{ kind := .exemption, who := "mortgage", what := "exempt from 24 CFR 203.38", cond := ["described in paragraph (b)", "dwelling <= 8 families"], refs := [⟨UsLaw.Cfr.T24.«s203.38», "", none⟩, ⟨UsLaw.Cfr.T24.«s203.43», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s203.43», "h/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T24.«s203.43», "k", some 25⟩, rules := [{ kind := .power, who := "Commissioner", what := "insure assigned mortgage or sale mortgage", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T24.«s203.43», "i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T24.«s203.43», "k", some 26⟩, rules := [{ kind := .power, who := "Commissioner", what := "insure assigned mortgage or sale mortgage", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22, some 23, some 24, some 26] }
 
 noncomputable def c_s203_430 : Coverage :=
   { sec := UsLaw.Cfr.T24.«s203.430»,
@@ -1055,7 +1055,7 @@ noncomputable def c_s203_43i : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s203.43i», "g/3", some 15⟩, rules := [{ kind := .duty, who := "mortgagee", what := "hold principal in interest bearing account pending advancement", when := "construction advances insured", quote := "principal amount of the mortgage is held" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.43i», "g/4", some 16⟩, rules := [{ kind := .effect, who := "mortgage", what := "bear interest on advanced amount and held amount", when := "construction advances insured", quote := "mortgage bears interest on the amount advanced" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.43i», "h", some 17⟩, rules := [{ kind := .duty, who := "Department of Hawaiian Home Lands", what := "obtain Secretary approval to terminate insured or held lease", quote := "lease may not be terminated by DHHL" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s203.43i», "h/i", some 18⟩, rules := [{ kind := .effect, who := "applicant", what := "certified lease possession establishes eligibility to receive insured mortgage", quote := "shall be sufficient to certify eligibility" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s203.43i», "i", some 18⟩, rules := [{ kind := .effect, who := "applicant", what := "certified lease possession establishes eligibility to receive insured mortgage", quote := "shall be sufficient to certify eligibility" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s203_43j : Coverage :=
@@ -1251,7 +1251,7 @@ noncomputable def c_s203_476 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s203.476», "f", some 5⟩, rules := [{ kind := .procedure, who := "claimant", what := "file any title evidence held", quote := "Any title evidence held by the" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.476», "g", some 6⟩, rules := [{ kind := .procedure, who := "claimant", what := "surrender borrower property and specified cash to Commissioner", quote := "All property of the borrower held" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s203.476», "h", some 7⟩, rules := [{ kind := .procedure, who := "claimant", what := "file all loan records, ledger cards, documents, accounts", quote := "All records, ledger cards, documents, books" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s203.476», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "claimant", what := "provide additional information or data required by Commissioner", quote := "Any additional information or data which" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s203.476», "i", some 8⟩, rules := [{ kind := .procedure, who := "claimant", what := "provide additional information or data required by Commissioner", quote := "Any additional information or data which" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s203_477 : Coverage :=

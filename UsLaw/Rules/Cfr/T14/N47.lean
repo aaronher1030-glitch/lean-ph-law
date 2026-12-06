@@ -1,7 +1,6 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T14.S19
 import UsLaw.Cfr.T14.S7
-import UsLaw.Cfr.T14.S8
 import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T49.S2
@@ -9,6 +8,19 @@ import UsLaw.Usc.T49.S3
 
 namespace UsLaw.Rules.Cfr.T14.N47
 open UsLaw
+
+noncomputable def c_s151_77 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s151.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s151.77», "a", some 0⟩, rules := [{ kind := .effect, who := "paving designated instrument runway", what := "eligible for inclusion in a project", quote := "paving of the designated instrument landing runway" },
+        { kind := .effect, who := "runway participation", what := "limited to single runway at each airport", exc := ["more than one runway eligible"], refs := [⟨UsLaw.Cfr.T14.«s151.79», "", none⟩, ⟨UsLaw.Cfr.T14.«s151.80», "", none⟩], quote := "limited to a single runway at each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s151.77», "b", some 1⟩, rules := [{ kind := .effect, who := "runway paving kinds", what := "includes construction, reconstruction, grooving, and resurfacing", quote := "kinds of runway paving that are eligible" },
+        { kind := .effect, who := "resealing or refilling joints", what := "not eligible items", exc := ["specified bituminous resurfacing or surface treatment"], refs := [⟨UsLaw.Cfr.T14.«s151.77», "b", some 1⟩], quote := "Runway resealing or refilling joints as an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s151.77», "c", some 2⟩, rules := [{ kind := .effect, who := "bituminous seal coat", what := "eligible only if analysis indicates need", scope := "new hot-mix pavement construction", quote := "eligible item only if initial engineering analysis" },
+        { kind := .effect, who := "delayed seal coat application", what := "non-eligible maintenance item", cond := ["delay caused other than by construction"], scope := "new hot-mix pavement construction", quote := "makes the application a maintenance item that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s151.77», "d", some 3⟩, rules := [{ kind := .permission, who := "sponsor", what := "seal entire runway", cond := ["seal coat necessary for extension or reconstruction"], quote := "entire runway may be sealed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s151.77», "e", some 4⟩, rules := [{ kind := .other, who := "Appendix C", what := "sets typical eligible and ineligible items", quote := "Appendix C to this part sets forth" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s151_79 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s151.79»,
@@ -1677,27 +1689,11 @@ noncomputable def c_s158_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s158.43», "d", some 9⟩, rules := [{ kind := .duty, who := "public agency", what := "provide copy of notification to appropriate FAA Airports office", quote := "The public agency shall provide a copy" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s158_45 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s158.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a", some 0⟩, rules := [{ kind := .duty, who := "issuing carrier", what := "include required PFC on tickets issued in U.S.", exc := ["provided in paragraphs (c) and (d)"], when := "on and after charge effective date", refs := [⟨UsLaw.Cfr.T14.«s158.45», "c", some 7⟩, ⟨UsLaw.Cfr.T14.«s158.45», "d", some 8⟩], quote := "On and after the charge effective date," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a/1", some 1⟩, rules := [{ kind := .duty, who := "issuing carrier", what := "remain responsible for all funds from collection to remittance", quote := "Issuing carriers shall be responsible for all" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a/2", some 2⟩, rules := [{ kind := .effect, who := "appropriate charge", what := "PFC in effect at the time ticket is issued", quote := "The appropriate charge is the PFC in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a/3", some 3⟩, rules := [{ kind := .duty, who := "issuing carrier and agent", what := "collect PFCs based on itinerary at time of issuance", refs := [⟨UsLaw.Cfr.T14.«s158.45», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T14.«s158.45», "a/3/ii", some 5⟩], quote := "Issuing carriers and their agents shall collect" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "itinerary change", what := "passenger-initiated change adjusting amount paid is subject to collection or refund", quote := "Any change in itinerary initiated by a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "unused ticket", what := "failure to travel on nonrefundable/expired ticket is not change in itinerary", quote := "Failure to travel on a nonrefundable or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "b", some 6⟩, rules := [{ kind := .duty, who := "issuing carrier and agent", what := "note total PFCs paid and airports as separate item on ticket", quote := "Issuing carriers and their agents shall note" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "c", some 7⟩, rules := [{ kind := .duty, who := "issuing carrier and agent", what := "collect PFC only for first two enplaning airports per trip end", quote := "For each one-way trip shown on the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "d", some 8⟩, rules := [{ kind := .prohibition, who := "issuing carrier and agent", what := "not collect PFC from passenger covered by limitations in § 158.9(a)", refs := [⟨UsLaw.Cfr.T14.«s158.9», "a", some 0⟩], quote := "issuing carriers and their agents shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "e", some 9⟩, rules := [{ kind := .duty, who := "issuing carrier", what := "distribute collected PFCs as noted on air travel ticket", quote := "Collected PFC's shall be distributed as noted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s158.45», "f", some 10⟩, rules := [{ kind := .duty, who := "issuing carrier and agent", what := "stop collecting PFCs on charge expiration date stated in notice", quote := "Issuing carriers and their agents shall stop" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def all : List Coverage := [c_s151_79, c_s151_80, c_s151_81, c_s151_83, c_s151_85, c_s151_86, c_s151_87, c_s151_89, c_s151_9, c_s151_91, c_s151_93, c_s151_95, c_s151_97, c_s151_99, c_s152_1, c_s152_101, c_s152_103, c_s152_105, c_s152_107, c_s152_109, c_s152_11, c_s152_111, c_s152_113, c_s152_115, c_s152_117, c_s152_119, c_s152_201, c_s152_203, c_s152_205, c_s152_207, c_s152_209, c_s152_211, c_s152_213, c_s152_3, c_s152_301, c_s152_303, c_s152_305, c_s152_307, c_s152_309, c_s152_311, c_s152_313, c_s152_315, c_s152_317, c_s152_319, c_s152_321, c_s152_323, c_s152_325, c_s152_401, c_s152_403, c_s152_405, c_s152_407, c_s152_409, c_s152_411, c_s152_413, c_s152_415, c_s152_417, c_s152_419, c_s152_421, c_s152_423, c_s152_425, c_s152_5, c_s152_501, c_s152_503, c_s152_505, c_s152_507, c_s152_509, c_s152_601, c_s152_603, c_s152_605, c_s152_607, c_s152_609, c_s152_7, c_s152_9, c_s153_1, c_s153_3, c_s153_5, c_s155_1, c_s155_11, c_s155_13, c_s155_3, c_s155_5, c_s155_7, c_s155_9, c_s156_1, c_s156_2, c_s156_3, c_s156_4, c_s156_5, c_s156_6, c_s156_7, c_s157_1, c_s157_2, c_s157_3, c_s157_5, c_s157_7, c_s157_9, c_s158_1, c_s158_11, c_s158_13, c_s158_15, c_s158_17, c_s158_18, c_s158_19, c_s158_20, c_s158_21, c_s158_23, c_s158_24, c_s158_25, c_s158_27, c_s158_29, c_s158_3, c_s158_30, c_s158_31, c_s158_33, c_s158_35, c_s158_37, c_s158_39, c_s158_41, c_s158_43, c_s158_45]
+noncomputable def all : List Coverage := [c_s151_77, c_s151_79, c_s151_80, c_s151_81, c_s151_83, c_s151_85, c_s151_86, c_s151_87, c_s151_89, c_s151_9, c_s151_91, c_s151_93, c_s151_95, c_s151_97, c_s151_99, c_s152_1, c_s152_101, c_s152_103, c_s152_105, c_s152_107, c_s152_109, c_s152_11, c_s152_111, c_s152_113, c_s152_115, c_s152_117, c_s152_119, c_s152_201, c_s152_203, c_s152_205, c_s152_207, c_s152_209, c_s152_211, c_s152_213, c_s152_3, c_s152_301, c_s152_303, c_s152_305, c_s152_307, c_s152_309, c_s152_311, c_s152_313, c_s152_315, c_s152_317, c_s152_319, c_s152_321, c_s152_323, c_s152_325, c_s152_401, c_s152_403, c_s152_405, c_s152_407, c_s152_409, c_s152_411, c_s152_413, c_s152_415, c_s152_417, c_s152_419, c_s152_421, c_s152_423, c_s152_425, c_s152_5, c_s152_501, c_s152_503, c_s152_505, c_s152_507, c_s152_509, c_s152_601, c_s152_603, c_s152_605, c_s152_607, c_s152_609, c_s152_7, c_s152_9, c_s153_1, c_s153_3, c_s153_5, c_s155_1, c_s155_11, c_s155_13, c_s155_3, c_s155_5, c_s155_7, c_s155_9, c_s156_1, c_s156_2, c_s156_3, c_s156_4, c_s156_5, c_s156_6, c_s156_7, c_s157_1, c_s157_2, c_s157_3, c_s157_5, c_s157_7, c_s157_9, c_s158_1, c_s158_11, c_s158_13, c_s158_15, c_s158_17, c_s158_18, c_s158_19, c_s158_20, c_s158_21, c_s158_23, c_s158_24, c_s158_25, c_s158_27, c_s158_29, c_s158_3, c_s158_30, c_s158_31, c_s158_33, c_s158_35, c_s158_37, c_s158_39, c_s158_41, c_s158_43]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s151_79, c_s151_80, c_s151_81, c_s151_83, c_s151_85, c_s151_86, c_s151_87, c_s151_89, c_s151_9, c_s151_91, c_s151_93, c_s151_95, c_s151_97, c_s151_99, c_s152_1, c_s152_101, c_s152_103, c_s152_105, c_s152_107, c_s152_109, c_s152_11, c_s152_111, c_s152_113, c_s152_115, c_s152_117, c_s152_119, c_s152_201, c_s152_203, c_s152_205, c_s152_207, c_s152_209].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s151_77, c_s151_79, c_s151_80, c_s151_81, c_s151_83, c_s151_85, c_s151_86, c_s151_87, c_s151_89, c_s151_9, c_s151_91, c_s151_93, c_s151_95, c_s151_97, c_s151_99, c_s152_1, c_s152_101, c_s152_103, c_s152_105, c_s152_107, c_s152_109, c_s152_11, c_s152_111, c_s152_113, c_s152_115, c_s152_117, c_s152_119, c_s152_201, c_s152_203, c_s152_205, c_s152_207, c_s152_209].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s152_211, c_s152_213, c_s152_3, c_s152_301, c_s152_303, c_s152_305, c_s152_307, c_s152_309, c_s152_311, c_s152_313, c_s152_315, c_s152_317, c_s152_319, c_s152_321, c_s152_323, c_s152_325, c_s152_401, c_s152_403, c_s152_405, c_s152_407, c_s152_409, c_s152_411, c_s152_413, c_s152_415, c_s152_417, c_s152_419, c_s152_421, c_s152_423, c_s152_425, c_s152_5, c_s152_501, c_s152_503, c_s152_505, c_s152_507, c_s152_509, c_s152_601, c_s152_603, c_s152_605, c_s152_607, c_s152_609, c_s152_7, c_s152_9, c_s153_1, c_s153_3, c_s153_5, c_s155_1, c_s155_11, c_s155_13, c_s155_3, c_s155_5, c_s155_7, c_s155_9, c_s156_1, c_s156_2, c_s156_3, c_s156_4, c_s156_5, c_s156_6, c_s156_7, c_s157_1, c_s157_2, c_s157_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s157_5, c_s157_7, c_s157_9, c_s158_1, c_s158_11, c_s158_13, c_s158_15, c_s158_17, c_s158_18, c_s158_19, c_s158_20, c_s158_21, c_s158_23, c_s158_24, c_s158_25, c_s158_27, c_s158_29, c_s158_3, c_s158_30, c_s158_31, c_s158_33, c_s158_35, c_s158_37].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s158_39, c_s158_41, c_s158_43, c_s158_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s158_39, c_s158_41, c_s158_43].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N47

@@ -712,7 +712,7 @@ noncomputable def c_s141_340 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s141.340», "g/1", some 9⟩, rules := [{ kind := .duty, who := "towing vessel", what := "ensure each lifejacket has approved light attached", quote := "Each lifejacket must have a lifejacket light" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s141.340», "g/2", some 10⟩, rules := [{ kind := .duty, who := "towing vessel", what := "ensure each lifejacket has whistle secured", quote := "Each lifejacket must have a whistle firmly" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s141.340», "h", some 11⟩, rules := [{ kind := .duty, who := "towing vessel", what := "mark lifejacket staterooms and containers", refs := [⟨UsLaw.Cfr.T46.«s136.112», "", none⟩], quote := "Stowage positions for lifejackets stowed in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s141.340», "h/i", some 12⟩, rules := [{ kind := .permission, who := "towing vessel", what := "carry approved wearable PFDs as additional equipment", quote := "Wearable PFDs approved in accordance with §§ 160.064," },
+      { loc := ⟨UsLaw.Cfr.T46.«s141.340», "i", some 12⟩, rules := [{ kind := .permission, who := "towing vessel", what := "carry approved wearable PFDs as additional equipment", quote := "Wearable PFDs approved in accordance with §§ 160.064," },
         { kind := .prohibition, who := "towing vessel", what := "use additional PFDs in lieu of lifejackets", quote := "Additional equipment is not acceptable in lieu" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
@@ -1235,7 +1235,7 @@ noncomputable def c_s143_400 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s143.400», "f", some 5⟩, rules := [{ kind := .duty, who := "towing vessel", what := "suitably protect electrical equipment and cables from wet, corrosive environments", quote := "suitably protected from wet and corrosive" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s143.400», "g", some 6⟩, rules := [{ kind := .duty, who := "towing vessel", what := "place hazardous electrical components in an enclosure", quote := "Electrical components that pose an electrical" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s143.400», "h", some 7⟩, rules := [{ kind := .duty, who := "towing vessel", what := "install conductors so bulkhead remains watertight", quote := "bulkhead remains watertight" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s143.400», "h/i", some 8⟩, rules := [{ kind := .duty, who := "flexible cable plug and socket outlet connections", what := "be designed to prevent unintended separation", quote := "designed to prevent unintended separation" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s143.400», "i", some 8⟩, rules := [{ kind := .duty, who := "flexible cable plug and socket outlet connections", what := "be designed to prevent unintended separation", quote := "designed to prevent unintended separation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s143_410 : Coverage :=

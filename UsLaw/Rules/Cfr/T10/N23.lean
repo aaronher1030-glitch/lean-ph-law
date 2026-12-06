@@ -5,14 +5,41 @@ import UsLaw.Cfr.T10.S16
 import UsLaw.Cfr.T10.S17
 import UsLaw.Cfr.T10.S5
 import UsLaw.Cfr.T36.S9
+import UsLaw.Usc.T16.S17
 import UsLaw.Usc.T2.S5
 import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T43.S0
 import UsLaw.Usc.T43.S1
 import UsLaw.Usc.T43.S4
 
 namespace UsLaw.Rules.Cfr.T10.N23
 open UsLaw
+
+noncomputable def c_s900_3 : Coverage :=
+  { sec := UsLaw.Cfr.T10.«s900.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "determine non-qualifying facility is qualifying project under paragraph (2)", refs := [⟨UsLaw.Cfr.T10.«s900.2», "", none⟩], quote := "the Director may determine that a" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩, rules := [{ kind := .duty, who := "requestor", what := "file request for coordination with Director", refs := [⟨UsLaw.Cfr.T10.«s900.2», "", none⟩, ⟨UsLaw.Cfr.T10.«s900.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T10.«s900.3», "b/2", some 3⟩, ⟨UsLaw.Cfr.T10.«s900.3», "b/3", some 4⟩, ⟨UsLaw.Cfr.T10.«s900.3», "b/4", some 5⟩], quote := "must file a request for coordination" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requestor", what := "include legal name, principal place, and contact details", refs := [⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩], quote := "The legal name of the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "requestor", what := "include concise description of proposed facility scope and purpose", refs := [⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩], quote := "A concise description of the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "requestor", what := "list anticipated relevant Federal entities", refs := [⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩], quote := "A list of anticipated relevant Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "requestor", what := "list anticipated relevant non-Federal entities and docket numbers", refs := [⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩], quote := "A list of anticipated relevant non-Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "c", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "determine if qualifying project and notify proponent in writing", when := "within 30 calendar days of receipt", refs := [⟨UsLaw.Cfr.T10.«s900.3», "c/1", some 7⟩, ⟨UsLaw.Cfr.T10.«s900.3», "c/2", some 8⟩], quote := "will determine if the proposed electric" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "c/1", some 7⟩, rules := [{ kind := .duty, who := "project proponent", what := "submit initiation request under section 900.5", cond := ["request is accepted"], refs := [⟨UsLaw.Cfr.T10.«s900.5», "", none⟩, ⟨UsLaw.Cfr.T10.«s900.3», "c", some 6⟩], quote := "the project proponent must submit an" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "c/2", some 8⟩, rules := [{ kind := .effect, who := "project proponent", what := "must follow relevant Federal entity procedures without DOE coordination", cond := ["request is not accepted"], refs := [⟨UsLaw.Cfr.T10.«s900.3», "c", some 6⟩], quote := "the project proponent must follow the" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d", some 9⟩, rules := [{ kind := .permission, who := "Director", what := "consider CITAP coordination, congestion, reliability, and other factors", refs := [⟨UsLaw.Cfr.T10.«s900.3», "d/1", some 10⟩, ⟨UsLaw.Cfr.T10.«s900.3», "d/2", some 11⟩, ⟨UsLaw.Cfr.T10.«s900.3», "d/3", some 12⟩, ⟨UsLaw.Cfr.T10.«s900.3», "d/4", some 13⟩, ⟨UsLaw.Cfr.T10.«s900.3», "d/5", some 14⟩], quote := "the Director may consider:" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "d/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "e", some 15⟩, rules := [{ kind := .power, who := "DOE", what := "consider request only if consistent with specified delegation order", refs := [⟨UsLaw.Cfr.T10.«s900.3», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s824p», "b", some 19⟩], quote := "DOE may only consider a request" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "f", some 16⟩, rules := [{ kind := .permission, who := "MOU signatory agencies", what := "apply section to OCSLA section 8(p) facility independent of generation", refs := [⟨UsLaw.Usc.T43.«s1337», "p", some 109⟩], quote := "this section may be applied to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "g", some 17⟩, rules := [{ kind := .exemption, who := "§", what := "section 900.3 does not apply to specified transmission facilities", refs := [⟨UsLaw.Cfr.T10.«s900.3», "g/1", some 18⟩, ⟨UsLaw.Cfr.T10.«s900.3», "g/2", some 19⟩], quote := "This section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "g/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s900.3», "g/2", some 19⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s900_4 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s900.4»,
@@ -35,7 +62,7 @@ noncomputable def c_s900_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s900.4», "h", some 15⟩, rules := [{ kind := .duty, who := "person", what := "submit two marked copies of confidential information", refs := [⟨UsLaw.Cfr.T10.«s1004.11», "", none⟩], quote := "should submit two well-marked copies, one" },
         { kind := .power, who := "DOE", what := "make determination about confidential status and treat accordingly", quote := "DOE will make its own determination" },
         { kind := .duty, who := "project proponent", what := "request confidential treatment for cultural resource location/character/ownership data", quote := "The project proponent must request confidential" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s900.4», "h/i", some 16⟩, rules := [{ kind := .duty, who := "person", what := "submit request for CEII designation for potential CEII", refs := [⟨UsLaw.Cfr.T10.«s1004.13», "", none⟩], quote := "should submit a request for CEII" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s900.4», "i", some 16⟩, rules := [{ kind := .duty, who := "person", what := "submit request for CEII designation for potential CEII", refs := [⟨UsLaw.Cfr.T10.«s1004.13», "", none⟩], quote := "should submit a request for CEII" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s900_5 : Coverage :=
@@ -1775,17 +1802,11 @@ noncomputable def c_s950_34 : Coverage :=
         { kind := .effect, who := "Final Claim Determination", what := "final, conclusive, non-appealable, and irrevocable except for fraud", exc := ["for fraud"], quote := "final, conclusive, non-appealable, and may" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s950_35 : Coverage :=
-  { sec := UsLaw.Cfr.T10.«s950.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T10.«s950.35», "", none⟩, rules := [{ kind := .permission, who := "sponsor", what := "immediately present Final Claim Determination to Department for payment", when := "once Final Claim Determination is reached", quote := "sponsor may immediately present to the" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s900_4, c_s900_5, c_s900_6, c_s900_7, c_s900_8, c_s900_9, c_s903_1, c_s903_11, c_s903_13, c_s903_14, c_s903_15, c_s903_16, c_s903_17, c_s903_18, c_s903_2, c_s903_21, c_s903_22, c_s903_23, c_s904_1, c_s904_10, c_s904_11, c_s904_12, c_s904_13, c_s904_14, c_s904_2, c_s904_3, c_s904_4, c_s904_5, c_s904_6, c_s904_7, c_s904_8, c_s904_9, c_s905_1, c_s905_10, c_s905_11, c_s905_12, c_s905_13, c_s905_14, c_s905_15, c_s905_16, c_s905_17, c_s905_18, c_s905_19, c_s905_2, c_s905_20, c_s905_21, c_s905_22, c_s905_23, c_s905_24, c_s905_30, c_s905_31, c_s905_32, c_s905_33, c_s905_34, c_s905_35, c_s905_36, c_s905_37, c_s905_40, c_s905_50, c_s905_51, c_s95_1, c_s95_11, c_s95_13, c_s95_15, c_s95_17, c_s95_18, c_s95_19, c_s95_20, c_s95_21, c_s95_23, c_s95_25, c_s95_27, c_s95_29, c_s95_3, c_s95_31, c_s95_33, c_s95_34, c_s95_35, c_s95_36, c_s95_37, c_s95_39, c_s95_41, c_s95_43, c_s95_45, c_s95_47, c_s95_49, c_s95_5, c_s95_51, c_s95_53, c_s95_55, c_s95_57, c_s95_59, c_s95_61, c_s95_63, c_s95_7, c_s95_8, c_s95_9, c_s950_1, c_s950_10, c_s950_11, c_s950_12, c_s950_13, c_s950_14, c_s950_2, c_s950_20, c_s950_21, c_s950_22, c_s950_23, c_s950_24, c_s950_25, c_s950_26, c_s950_27, c_s950_28, c_s950_3, c_s950_30, c_s950_31, c_s950_32, c_s950_33, c_s950_34, c_s950_35]
+noncomputable def all : List Coverage := [c_s900_3, c_s900_4, c_s900_5, c_s900_6, c_s900_7, c_s900_8, c_s900_9, c_s903_1, c_s903_11, c_s903_13, c_s903_14, c_s903_15, c_s903_16, c_s903_17, c_s903_18, c_s903_2, c_s903_21, c_s903_22, c_s903_23, c_s904_1, c_s904_10, c_s904_11, c_s904_12, c_s904_13, c_s904_14, c_s904_2, c_s904_3, c_s904_4, c_s904_5, c_s904_6, c_s904_7, c_s904_8, c_s904_9, c_s905_1, c_s905_10, c_s905_11, c_s905_12, c_s905_13, c_s905_14, c_s905_15, c_s905_16, c_s905_17, c_s905_18, c_s905_19, c_s905_2, c_s905_20, c_s905_21, c_s905_22, c_s905_23, c_s905_24, c_s905_30, c_s905_31, c_s905_32, c_s905_33, c_s905_34, c_s905_35, c_s905_36, c_s905_37, c_s905_40, c_s905_50, c_s905_51, c_s95_1, c_s95_11, c_s95_13, c_s95_15, c_s95_17, c_s95_18, c_s95_19, c_s95_20, c_s95_21, c_s95_23, c_s95_25, c_s95_27, c_s95_29, c_s95_3, c_s95_31, c_s95_33, c_s95_34, c_s95_35, c_s95_36, c_s95_37, c_s95_39, c_s95_41, c_s95_43, c_s95_45, c_s95_47, c_s95_49, c_s95_5, c_s95_51, c_s95_53, c_s95_55, c_s95_57, c_s95_59, c_s95_61, c_s95_63, c_s95_7, c_s95_8, c_s95_9, c_s950_1, c_s950_10, c_s950_11, c_s950_12, c_s950_13, c_s950_14, c_s950_2, c_s950_20, c_s950_21, c_s950_22, c_s950_23, c_s950_24, c_s950_25, c_s950_26, c_s950_27, c_s950_28, c_s950_3, c_s950_30, c_s950_31, c_s950_32, c_s950_33, c_s950_34]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s900_4, c_s900_5, c_s900_6, c_s900_7, c_s900_8, c_s900_9, c_s903_1, c_s903_11, c_s903_13, c_s903_14, c_s903_15, c_s903_16, c_s903_17, c_s903_18, c_s903_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s903_21, c_s903_22, c_s903_23, c_s904_1, c_s904_10, c_s904_11, c_s904_12, c_s904_13, c_s904_14, c_s904_2, c_s904_3, c_s904_4, c_s904_5, c_s904_6, c_s904_7, c_s904_8, c_s904_9, c_s905_1, c_s905_10, c_s905_11, c_s905_12, c_s905_13, c_s905_14, c_s905_15, c_s905_16, c_s905_17, c_s905_18, c_s905_19, c_s905_2, c_s905_20, c_s905_21, c_s905_22, c_s905_23, c_s905_24, c_s905_30, c_s905_31, c_s905_32, c_s905_33, c_s905_34, c_s905_35, c_s905_36, c_s905_37, c_s905_40, c_s905_50, c_s905_51, c_s95_1, c_s95_11, c_s95_13, c_s95_15, c_s95_17, c_s95_18, c_s95_19, c_s95_20, c_s95_21, c_s95_23, c_s95_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s95_27, c_s95_29, c_s95_3, c_s95_31, c_s95_33, c_s95_34, c_s95_35, c_s95_36, c_s95_37, c_s95_39, c_s95_41, c_s95_43, c_s95_45, c_s95_47, c_s95_49, c_s95_5, c_s95_51, c_s95_53, c_s95_55, c_s95_57, c_s95_59, c_s95_61, c_s95_63, c_s95_7, c_s95_8, c_s95_9, c_s950_1, c_s950_10, c_s950_11, c_s950_12, c_s950_13, c_s950_14, c_s950_2, c_s950_20, c_s950_21, c_s950_22, c_s950_23, c_s950_24, c_s950_25, c_s950_26, c_s950_27, c_s950_28, c_s950_3, c_s950_30, c_s950_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s950_32, c_s950_33, c_s950_34, c_s950_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s900_3, c_s900_4, c_s900_5, c_s900_6, c_s900_7, c_s900_8, c_s900_9, c_s903_1, c_s903_11, c_s903_13, c_s903_14, c_s903_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s903_16, c_s903_17, c_s903_18, c_s903_2, c_s903_21, c_s903_22, c_s903_23, c_s904_1, c_s904_10, c_s904_11, c_s904_12, c_s904_13, c_s904_14, c_s904_2, c_s904_3, c_s904_4, c_s904_5, c_s904_6, c_s904_7, c_s904_8, c_s904_9, c_s905_1, c_s905_10, c_s905_11, c_s905_12, c_s905_13, c_s905_14, c_s905_15, c_s905_16, c_s905_17, c_s905_18, c_s905_19, c_s905_2, c_s905_20, c_s905_21, c_s905_22, c_s905_23, c_s905_24, c_s905_30, c_s905_31, c_s905_32, c_s905_33, c_s905_34, c_s905_35, c_s905_36, c_s905_37, c_s905_40, c_s905_50, c_s905_51, c_s95_1, c_s95_11, c_s95_13, c_s95_15, c_s95_17, c_s95_18, c_s95_19].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s95_20, c_s95_21, c_s95_23, c_s95_25, c_s95_27, c_s95_29, c_s95_3, c_s95_31, c_s95_33, c_s95_34, c_s95_35, c_s95_36, c_s95_37, c_s95_39, c_s95_41, c_s95_43, c_s95_45, c_s95_47, c_s95_49, c_s95_5, c_s95_51, c_s95_53, c_s95_55, c_s95_57, c_s95_59, c_s95_61, c_s95_63, c_s95_7, c_s95_8, c_s95_9, c_s950_1, c_s950_10, c_s950_11, c_s950_12, c_s950_13, c_s950_14, c_s950_2, c_s950_20, c_s950_21, c_s950_22, c_s950_23, c_s950_24, c_s950_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s950_26, c_s950_27, c_s950_28, c_s950_3, c_s950_30, c_s950_31, c_s950_32, c_s950_33, c_s950_34].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T10.N23

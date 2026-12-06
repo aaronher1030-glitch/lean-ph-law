@@ -15,6 +15,21 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N202
 open UsLaw
 
+noncomputable def c_s98_475 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s98.475»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "maintain complete record of measured parameters for GHG calculations", quote := "complete record of all measured parameters used" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "follow missing data procedures for pipeline flow", refs := [⟨UsLaw.Cfr.T40.«s98.475», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.475», "a/2", some 2⟩], quote := "missing data procedures must be followed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "use another § 98.474(a)(1) methodology if possible", refs := [⟨UsLaw.Cfr.T40.«s98.474», "a", some 0⟩], quote := "Another calculation methodology listed in § 98.474(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "a/2", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "estimate flow rate using nearest previous time period value", exc := ["another § 98.474(a)(1) method can be used"], refs := [⟨UsLaw.Cfr.T40.«s98.474», "a", some 0⟩], quote := "estimated using a representative flow rate value" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "b", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "follow missing data procedures for container CO2 quantity", refs := [⟨UsLaw.Cfr.T40.«s98.475», "b/1", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.475», "b/2", some 5⟩], quote := "missing data procedures must be followed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "b/1", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "use another § 98.474(a)(2) methodology if possible", refs := [⟨UsLaw.Cfr.T40.«s98.474», "a/iii", some 3⟩], quote := "Another calculation methodology listed in § 98.474(a)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "b/2", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "estimate container quantity using nearest previous time period value", exc := ["another § 98.474(a)(2) method can be used"], refs := [⟨UsLaw.Cfr.T40.«s98.474», "a/iii", some 3⟩], quote := "estimated using a representative mass or volume" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "c", some 6⟩, rules := [{ kind := .duty, who := "facility", what := "follow missing data procedures for CO2 concentration", refs := [⟨UsLaw.Cfr.T40.«s98.475», "c/1", some 7⟩, ⟨UsLaw.Cfr.T40.«s98.475», "c/2", some 8⟩], quote := "missing data procedures must be followed" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "c/1", some 7⟩, rules := [{ kind := .duty, who := "facility", what := "use another § 98.474(a)(3) methodology if possible", refs := [⟨UsLaw.Cfr.T40.«s98.474», "i", some 4⟩], quote := "Another calculation methodology listed in § 98.474(a)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.475», "c/2", some 8⟩, rules := [{ kind := .duty, who := "facility", what := "estimate CO2 concentration using nearest previous time period value", exc := ["another § 98.474(a)(3) method can be used"], refs := [⟨UsLaw.Cfr.T40.«s98.474», "i", some 4⟩], quote := "estimated using a representative concentration value" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
 noncomputable def c_s98_476 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s98.476»,
     items := [
@@ -264,7 +279,7 @@ noncomputable def c_s98_496 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s98.496», "f", some 5⟩, rules := [{ kind := .duty, who := "reporter", what := "report annual mass marketable petroleum coke", refs := [⟨UsLaw.Cfr.T40.«s98.3», "c", some 20⟩], quote := "Annual mass of marketable petroleum coke" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.496», "g", some 6⟩, rules := [{ kind := .duty, who := "reporter", what := "report annual dust mass and recycle indication", refs := [⟨UsLaw.Cfr.T40.«s98.3», "c", some 20⟩], quote := "Annual mass of petroleum coke dust" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.496», "h", some 7⟩, rules := [{ kind := .duty, who := "reporter", what := "report annual average green coke carbon content", refs := [⟨UsLaw.Cfr.T40.«s98.3», "c", some 20⟩], quote := "Annual average mass fraction carbon content of green coke" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.496», "h/i", some 8⟩, rules := [{ kind := .duty, who := "reporter", what := "report annual average marketable coke carbon content", refs := [⟨UsLaw.Cfr.T40.«s98.3», "c", some 20⟩], quote := "Annual average mass fraction carbon content of marketable" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s98.496», "i", some 8⟩, rules := [{ kind := .duty, who := "reporter", what := "report annual average marketable coke carbon content", refs := [⟨UsLaw.Cfr.T40.«s98.3», "c", some 20⟩], quote := "Annual average mass fraction carbon content of marketable" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s98_497 : Coverage :=
@@ -649,7 +664,7 @@ noncomputable def c_s98_53 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s98.53»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "determine annual N2O emissions from adipic acid production", refs := [⟨UsLaw.Cfr.T40.«s98.53», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.53», "a/2", some 2⟩], quote := "You must determine annual N2O emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "facility", what := "use site-specific emission factor and production data", refs := [⟨UsLaw.Cfr.T40.«s98.53», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s98.53», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s98.53», "d", some 12⟩, ⟨UsLaw.Cfr.T40.«s98.53», "e", some 16⟩, ⟨UsLaw.Cfr.T40.«s98.53», "f", some 17⟩, ⟨UsLaw.Cfr.T40.«s98.53», "g", some 18⟩, ⟨UsLaw.Cfr.T40.«s98.53», "h", some 23⟩, ⟨UsLaw.Cfr.T40.«s98.53», "h/i", some 24⟩], quote := "Use a site-specific emission factor" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "facility", what := "use site-specific emission factor and production data", refs := [⟨UsLaw.Cfr.T40.«s98.53», "b", some 7⟩, ⟨UsLaw.Cfr.T40.«s98.53», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s98.53», "d", some 12⟩, ⟨UsLaw.Cfr.T40.«s98.53», "e", some 16⟩, ⟨UsLaw.Cfr.T40.«s98.53», "f", some 17⟩, ⟨UsLaw.Cfr.T40.«s98.53», "g", some 18⟩, ⟨UsLaw.Cfr.T40.«s98.53», "h", some 23⟩, ⟨UsLaw.Cfr.T40.«s98.53», "i", some 24⟩], quote := "Use a site-specific emission factor" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "facility", what := "request Administrator approval for alternative method", refs := [⟨UsLaw.Cfr.T40.«s98.53», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s98.53», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.53», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T40.«s98.53», "a/2/iv", some 6⟩], quote := "Request Administrator approval for an alternative" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "facility", what := "alternative method is automatically approved for next reporting year", cond := ["approved in previous year", "methodology is unchanged"], quote := "your alternative method is automatically approved" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "notify EPA of previously approved alternative method use", scope := "annual report", quote := "You must notify the EPA" }] },
@@ -672,7 +687,7 @@ noncomputable def c_s98_53 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "g/3", some 21⟩, rules := [{ kind := .duty, who := "facility", what := "calculate unit emissions using Equation E-3c", cond := ["multiple abatement technologies are located in parallel"], refs := [⟨UsLaw.Cfr.T40.«s98.53», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s98.53», "d", some 12⟩, ⟨UsLaw.Cfr.T40.«s98.53», "e", some 16⟩, ⟨UsLaw.Cfr.T40.«s98.53», "f", some 17⟩], quote := "you must use the emissions factor" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "g/4", some 22⟩, rules := [{ kind := .duty, who := "facility", what := "calculate unit emissions using Equation E-3d", cond := ["no abatement technologies located after test point"], refs := [⟨UsLaw.Cfr.T40.«s98.53», "c", some 11⟩, ⟨UsLaw.Cfr.T40.«s98.53», "f", some 17⟩], quote := "you must use the emissions factor" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.53», "h", some 23⟩, rules := [{ kind := .duty, who := "facility", what := "determine facility emissions by summing unit emissions with E-4", refs := [⟨UsLaw.Cfr.T40.«s98.53», "g/1", some 19⟩, ⟨UsLaw.Cfr.T40.«s98.53», "g/2", some 20⟩, ⟨UsLaw.Cfr.T40.«s98.53», "g/3", some 21⟩, ⟨UsLaw.Cfr.T40.«s98.53», "g/4", some 22⟩], quote := "You must determine the emissions for" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.53», "h/i", some 24⟩, rules := [{ kind := .duty, who := "facility", what := "determine amount of process N2O sold or transferred", quote := "You must determine the amount of" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s98.53», "i", some 24⟩, rules := [{ kind := .duty, who := "facility", what := "determine amount of process N2O sold or transferred", quote := "You must determine the amount of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s98_54 : Coverage :=
@@ -740,7 +755,7 @@ noncomputable def c_s98_56 : Coverage :=
 noncomputable def c_s98_57 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s98.57»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "retain facility records specified in paragraphs (a) through (i)", refs := [⟨UsLaw.Cfr.T40.«s98.3», "g", some 101⟩, ⟨UsLaw.Cfr.T40.«s98.57», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s98.57», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.57», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s98.57», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s98.57», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.57», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s98.57», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h/i", some 8⟩], quote := "you must retain the records specified" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "", none⟩, rules := [{ kind := .duty, who := "facility", what := "retain facility records specified in paragraphs (a) through (i)", refs := [⟨UsLaw.Cfr.T40.«s98.3», "g", some 101⟩, ⟨UsLaw.Cfr.T40.«s98.57», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s98.57», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.57», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s98.57», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s98.57», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.57», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s98.57», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s98.57», "i", some 8⟩], quote := "you must retain the records specified" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "c", some 2⟩, rules := [] },
@@ -749,10 +764,10 @@ noncomputable def c_s98_57 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.57», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "h/i", some 8⟩, rules := [{ kind := .duty, who := "facility", what := "keep verification software file satisfying (i)(1)-(3) recordkeeping requirement", refs := [⟨UsLaw.Cfr.T40.«s98.5», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T40.«s98.57», "h/i/3", some 11⟩], quote := "You must keep a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "h/i/3", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "i", some 8⟩, rules := [{ kind := .duty, who := "facility", what := "keep verification software file satisfying (i)(1)-(3) recordkeeping requirement", refs := [⟨UsLaw.Cfr.T40.«s98.5», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.57», "i/1", some 9⟩, ⟨UsLaw.Cfr.T40.«s98.57», "i/2", some 10⟩, ⟨UsLaw.Cfr.T40.«s98.57», "i/3", some 11⟩], quote := "You must keep a record of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.57», "i/3", some 11⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s98_58 : Coverage :=
@@ -1220,37 +1235,37 @@ noncomputable def c_s98_67 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s98.67», "f/2", some 12⟩, rules := [{ kind := .duty, who := "facility", what := "retain annual smelter CO2 emissions for Søderberg cells", quote := "Annual CO2 emissions from the smelter." }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.67», "g", some 13⟩, rules := [{ kind := .duty, who := "facility", what := "retain annual smelter-specific inputs to CO2 process equations", quote := "Smelter-specific inputs to the CO2" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h", some 14⟩, rules := [{ kind := .other, who := "facility", what := "exact data elements required will vary by technology", quote := "Exact data elements required will vary" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "retain verification software file for data in paragraphs (i)(1)-(30)", refs := [⟨UsLaw.Cfr.T40.«s98.5», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/1", some 16⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/2", some 17⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/5", some 20⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/6", some 21⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/7", some 22⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/8", some 23⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/9", some 24⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/10", some 25⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/11", some 26⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/12", some 27⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/13", some 28⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/14", some 29⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/15", some 30⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/16", some 31⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/17", some 32⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/18", some 33⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/19", some 34⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/20", some 35⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/21", some 36⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/22", some 37⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/23", some 38⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/24", some 39⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/25", some 40⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/26", some 41⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/27", some 42⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/28", some 43⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/29", some 44⟩, ⟨UsLaw.Cfr.T40.«s98.67», "h/i/30", some 45⟩], quote := "You must keep a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/7", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/8", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/9", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/10", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/11", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/12", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/13", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/14", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/15", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/16", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/17", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/18", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/19", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/20", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/21", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/22", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/23", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/24", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/25", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/26", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/27", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/28", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/29", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "h/i/30", some 45⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "retain verification software file for data in paragraphs (i)(1)-(30)", refs := [⟨UsLaw.Cfr.T40.«s98.5», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/1", some 16⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/2", some 17⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/3", some 18⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/4", some 19⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/5", some 20⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/6", some 21⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/7", some 22⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/8", some 23⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/9", some 24⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/10", some 25⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/11", some 26⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/12", some 27⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/13", some 28⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/14", some 29⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/15", some 30⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/16", some 31⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/17", some 32⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/18", some 33⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/19", some 34⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/20", some 35⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/21", some 36⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/22", some 37⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/23", some 38⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/24", some 39⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/25", some 40⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/26", some 41⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/27", some 42⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/28", some 43⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/29", some 44⟩, ⟨UsLaw.Cfr.T40.«s98.67», "i/30", some 45⟩], quote := "You must keep a record of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/5", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/6", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/9", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/10", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/11", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/12", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/13", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/14", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/15", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/16", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/17", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/18", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/19", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/20", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/21", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/22", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/23", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/24", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/25", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/26", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/27", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/28", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/29", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.67», "i/30", some 45⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
 
 noncomputable def c_s98_68 : Coverage :=
@@ -1315,7 +1330,7 @@ noncomputable def c_s98_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/33", some 48⟩, rules := [{ kind := .effect, who := "ASTM D5614-94 (Reapproved 2008)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.354», "d", some 3⟩], quote := "ASTM D5614-94 (Reapproved 2008), Standard Test" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/34", some 49⟩, rules := [{ kind := .effect, who := "ASTM D6060-96 (Reapproved 2001)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.244», "b", some 1⟩], quote := "ASTM D6060-96 (Reapproved 2001), Standard Practice" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/35", some 50⟩, rules := [{ kind := .effect, who := "ASTM D6348-03", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.54», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.224», "b", some 4⟩, ⟨UsLaw.Cfr.T40.«s98.414», "n", some 13⟩], quote := "ASTM D6348-03, Standard Test Method" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/36", some 51⟩, rules := [{ kind := .effect, who := "ASTM D6348-12 (Reapproved 2020)", what := "standard is incorporated by reference", quote := "ASTM D6348-12 (Reapproved 2020) Standard Test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/36", some 51⟩, rules := [{ kind := .effect, who := "ASTM D6348-12 (Reapproved 2020)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.234», "i", some 30⟩], quote := "ASTM D6348-12 (Reapproved 2020) Standard Test" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/37", some 52⟩, rules := [{ kind := .effect, who := "ASTM D6349-09", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.144», "b", some 1⟩], quote := "ASTM D6349-09, Standard Test Method" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/38", some 53⟩, rules := [{ kind := .effect, who := "ASTM D6609-08", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.164», "b", some 1⟩], quote := "ASTM D6609-08, Standard Guide for Part-Stream" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s98.7», "d/39", some 54⟩, rules := [{ kind := .effect, who := "ASTM D6751-08", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s98.6», "", none⟩], quote := "ASTM D6751-08, Standard Specification for Biodiesel" }] },
@@ -2349,20 +2364,11 @@ noncomputable def c_s155_44 : Coverage :=
         { kind := .duty, who := "the Agency", what := "maintain schedules for current year and two subsequent years", scope := "website", quote := "maintain schedules for the current year" }] }],
     worded := [none] }
 
-noncomputable def c_s155_46 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s155.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s155.46», "", none⟩, rules := [{ kind := .power, who := "the Agency", what := "propose no further review will be necessary", cond := ["pesticide meets standard of registration"], refs := [⟨UsLaw.Cfr.T40.«s155.50», "", none⟩], quote := "propose that, based on its determination" },
-        { kind := .duty, who := "the Agency", what := "publish notice in Federal Register announcing proposed decision", cond := ["proposing no further review necessary"], amt := "at least 60 calendar days comment period", quote := "publish a notice in the Federal" },
-        { kind := .duty, who := "the Agency", what := "publish notice of final decision, changes, and comment response", cond := ["proposing no further review necessary"], quote := "publish a notice in the Federal Register announcing the availability of a final" },
-        { kind := .effect, who := "date of final notice of availability", what := "used as date of latest review for scheduling", quote := "used as the date of the" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s98_476, c_s98_477, c_s98_478, c_s98_48, c_s98_480, c_s98_481, c_s98_482, c_s98_483, c_s98_484, c_s98_485, c_s98_486, c_s98_487, c_s98_488, c_s98_489, c_s98_490, c_s98_491, c_s98_492, c_s98_493, c_s98_494, c_s98_495, c_s98_496, c_s98_497, c_s98_498, c_s98_5, c_s98_50, c_s98_500, c_s98_501, c_s98_502, c_s98_503, c_s98_504, c_s98_505, c_s98_506, c_s98_507, c_s98_508, c_s98_51, c_s98_510, c_s98_511, c_s98_512, c_s98_513, c_s98_514, c_s98_515, c_s98_516, c_s98_517, c_s98_518, c_s98_52, c_s98_520, c_s98_521, c_s98_522, c_s98_523, c_s98_524, c_s98_525, c_s98_526, c_s98_527, c_s98_528, c_s98_53, c_s98_54, c_s98_55, c_s98_56, c_s98_57, c_s98_58, c_s98_6, c_s98_60, c_s98_61, c_s98_62, c_s98_63, c_s98_64, c_s98_65, c_s98_66, c_s98_67, c_s98_68, c_s98_7, c_s98_70, c_s98_71, c_s98_72, c_s98_73, c_s98_74, c_s98_75, c_s98_76, c_s98_77, c_s98_78, c_s98_8, c_s98_80, c_s98_81, c_s98_82, c_s98_83, c_s98_84, c_s98_85, c_s98_86, c_s98_87, c_s98_88, c_s98_9, c_s98_90, c_s98_91, c_s98_92, c_s98_93, c_s98_94, c_s98_95, c_s98_96, c_s98_97, c_s98_98, c_s154_26, c_s154_27, c_s154_29, c_s154_3, c_s154_31, c_s154_33, c_s154_34, c_s154_35, c_s154_5, c_s154_7, c_s155_23, c_s155_25, c_s155_27, c_s155_30, c_s155_32, c_s155_34, c_s155_40, c_s155_42, c_s155_44, c_s155_46]
+noncomputable def all : List Coverage := [c_s98_475, c_s98_476, c_s98_477, c_s98_478, c_s98_48, c_s98_480, c_s98_481, c_s98_482, c_s98_483, c_s98_484, c_s98_485, c_s98_486, c_s98_487, c_s98_488, c_s98_489, c_s98_490, c_s98_491, c_s98_492, c_s98_493, c_s98_494, c_s98_495, c_s98_496, c_s98_497, c_s98_498, c_s98_5, c_s98_50, c_s98_500, c_s98_501, c_s98_502, c_s98_503, c_s98_504, c_s98_505, c_s98_506, c_s98_507, c_s98_508, c_s98_51, c_s98_510, c_s98_511, c_s98_512, c_s98_513, c_s98_514, c_s98_515, c_s98_516, c_s98_517, c_s98_518, c_s98_52, c_s98_520, c_s98_521, c_s98_522, c_s98_523, c_s98_524, c_s98_525, c_s98_526, c_s98_527, c_s98_528, c_s98_53, c_s98_54, c_s98_55, c_s98_56, c_s98_57, c_s98_58, c_s98_6, c_s98_60, c_s98_61, c_s98_62, c_s98_63, c_s98_64, c_s98_65, c_s98_66, c_s98_67, c_s98_68, c_s98_7, c_s98_70, c_s98_71, c_s98_72, c_s98_73, c_s98_74, c_s98_75, c_s98_76, c_s98_77, c_s98_78, c_s98_8, c_s98_80, c_s98_81, c_s98_82, c_s98_83, c_s98_84, c_s98_85, c_s98_86, c_s98_87, c_s98_88, c_s98_9, c_s98_90, c_s98_91, c_s98_92, c_s98_93, c_s98_94, c_s98_95, c_s98_96, c_s98_97, c_s98_98, c_s154_26, c_s154_27, c_s154_29, c_s154_3, c_s154_31, c_s154_33, c_s154_34, c_s154_35, c_s154_5, c_s154_7, c_s155_23, c_s155_25, c_s155_27, c_s155_30, c_s155_32, c_s155_34, c_s155_40, c_s155_42, c_s155_44]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s98_476, c_s98_477, c_s98_478, c_s98_48, c_s98_480, c_s98_481, c_s98_482, c_s98_483, c_s98_484, c_s98_485, c_s98_486, c_s98_487, c_s98_488, c_s98_489, c_s98_490, c_s98_491, c_s98_492, c_s98_493, c_s98_494, c_s98_495, c_s98_496, c_s98_497, c_s98_498, c_s98_5, c_s98_50, c_s98_500, c_s98_501, c_s98_502, c_s98_503, c_s98_504, c_s98_505, c_s98_506, c_s98_507, c_s98_508, c_s98_51, c_s98_510, c_s98_511, c_s98_512, c_s98_513, c_s98_514, c_s98_515, c_s98_516, c_s98_517, c_s98_518, c_s98_52, c_s98_520, c_s98_521, c_s98_522, c_s98_523, c_s98_524].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s98_525, c_s98_526, c_s98_527, c_s98_528, c_s98_53, c_s98_54, c_s98_55, c_s98_56, c_s98_57, c_s98_58, c_s98_6, c_s98_60, c_s98_61, c_s98_62, c_s98_63, c_s98_64, c_s98_65, c_s98_66, c_s98_67, c_s98_68, c_s98_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s98_475, c_s98_476, c_s98_477, c_s98_478, c_s98_48, c_s98_480, c_s98_481, c_s98_482, c_s98_483, c_s98_484, c_s98_485, c_s98_486, c_s98_487, c_s98_488, c_s98_489, c_s98_490, c_s98_491, c_s98_492, c_s98_493, c_s98_494, c_s98_495, c_s98_496, c_s98_497, c_s98_498, c_s98_5, c_s98_50, c_s98_500, c_s98_501, c_s98_502, c_s98_503, c_s98_504, c_s98_505, c_s98_506, c_s98_507, c_s98_508, c_s98_51, c_s98_510, c_s98_511, c_s98_512, c_s98_513, c_s98_514, c_s98_515, c_s98_516, c_s98_517, c_s98_518, c_s98_52, c_s98_520, c_s98_521, c_s98_522, c_s98_523].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s98_524, c_s98_525, c_s98_526, c_s98_527, c_s98_528, c_s98_53, c_s98_54, c_s98_55, c_s98_56, c_s98_57, c_s98_58, c_s98_6, c_s98_60, c_s98_61, c_s98_62, c_s98_63, c_s98_64, c_s98_65, c_s98_66, c_s98_67, c_s98_68, c_s98_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s98_70, c_s98_71, c_s98_72, c_s98_73, c_s98_74, c_s98_75, c_s98_76, c_s98_77, c_s98_78, c_s98_8, c_s98_80, c_s98_81, c_s98_82, c_s98_83, c_s98_84, c_s98_85, c_s98_86, c_s98_87, c_s98_88, c_s98_9, c_s98_90, c_s98_91, c_s98_92, c_s98_93, c_s98_94].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s98_95, c_s98_96, c_s98_97, c_s98_98, c_s154_26, c_s154_27, c_s154_29, c_s154_3, c_s154_31, c_s154_33, c_s154_34, c_s154_35, c_s154_5, c_s154_7, c_s155_23, c_s155_25, c_s155_27, c_s155_30, c_s155_32, c_s155_34, c_s155_40, c_s155_42, c_s155_44, c_s155_46].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s98_95, c_s98_96, c_s98_97, c_s98_98, c_s154_26, c_s154_27, c_s154_29, c_s154_3, c_s154_31, c_s154_33, c_s154_34, c_s154_35, c_s154_5, c_s154_7, c_s155_23, c_s155_25, c_s155_27, c_s155_30, c_s155_32, c_s155_34, c_s155_40, c_s155_42, c_s155_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N202

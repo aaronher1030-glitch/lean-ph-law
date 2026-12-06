@@ -1148,7 +1148,7 @@ noncomputable def c_s1910_212 : Coverage :=
         { kind := .duty, who := "employer", what := "design guarding device to prevent body entering danger zone", exc := ["appropriate standards apply"], quote := "guarding device shall be in conformity" },
         { kind := .duty, who := "employer", what := "provide handtools permitting material handling outside danger zone", quote := "Special handtools for placing and removing" },
         { kind := .prohibition, who := "employer", what := "use special handtools in lieu of guarding", quote := "Such tools shall not be in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1910.212», "a/3/iv/h/i", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "guard revolving drums barrels containers with interlocked enclosure", quote := "Revolving drums, barrels, and containers shall" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1910.212», "a/3/iv/i", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "guard revolving drums barrels containers with interlocked enclosure", quote := "Revolving drums, barrels, and containers shall" },
         { kind := .duty, who := "employer", what := "guard fan blades when periphery under seven feet", cond := ["periphery of blades is under seven feet"], amt := "7 feet, 1/2 inch", quote := "periphery of the blades of a fan" },
         { kind := .duty, who := "employer", what := "securely anchor fixed machinery against walking or moving", quote := "Machines designed for a fixed location shall" }] }],
     worded := [some 0, some 5, some 16] }

@@ -573,15 +573,15 @@ noncomputable def c_s151_20_1 : Coverage :=
         { kind := .prohibition, who := "barge owner", what := "install underdeck piping outboard without minimum clearances", exc := ["clearances maintained"], quote := "Underdeck cargo piping shall not be" },
         { kind := .duty, who := "barge owner", what := "join external underdeck cargo piping by welding", exc := ["flanged shutoff valves or expansion joints"], quote := "Cargo piping which is external to" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h", some 11⟩, rules := [{ kind := .duty, who := "barge owner", what := "enter independent tanks above weatherdeck near dome", quote := "Piping shall enter independent cargo tanks" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h/i", some 12⟩, rules := [{ kind := .permission, who := "barge owner", what := "run integral tank piping above or below weatherdeck", quote := "Horizontal runs of cargo piping on" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h/i/1", some 13⟩, rules := [{ kind := .duty, who := "barge owner", what := "fit internal run with weatherdeck-operable stop valve", cond := ["run below weatherdeck"], quote := "Horizontal runs located entirely within integral" },
+      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "i", some 12⟩, rules := [{ kind := .permission, who := "barge owner", what := "run integral tank piping above or below weatherdeck", quote := "Horizontal runs of cargo piping on" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "i/1", some 13⟩, rules := [{ kind := .duty, who := "barge owner", what := "fit internal run with weatherdeck-operable stop valve", cond := ["run below weatherdeck"], quote := "Horizontal runs located entirely within integral" },
         { kind := .duty, who := "barge owner", what := "ensure cargo compatibility upon piping failure", cond := ["run below weatherdeck"], quote := "There shall be cargo compatibility in" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h/i/2", some 14⟩, rules := [{ kind := .permission, who := "barge owner", what := "penetrate gravity tanks via pipe tunnels", cond := ["run below weatherdeck", "fitted with operable stop valve"], quote := "Horizontal runs of cargo piping installed" },
+      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "i/2", some 14⟩, rules := [{ kind := .permission, who := "barge owner", what := "penetrate gravity tanks via pipe tunnels", cond := ["run below weatherdeck", "fitted with operable stop valve"], quote := "Horizontal runs of cargo piping installed" },
         { kind := .duty, who := "barge owner", what := "locate tunnel stop valve on tunnel side", cond := ["tunnel directly accessible from weatherdeck"], quote := "stop valve shall be located on" },
         { kind := .duty, who := "barge owner", what := "locate tunnel stop valve on tank side", exc := ["tunnel accessible from weatherdeck"], quote := "valve shall be located on the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h/i/3", some 15⟩, rules := [{ kind := .duty, who := "barge owner", what := "comply with all tank tunnel requirements", cond := ["run below weatherdeck"], quote := "tunnel shall comply with all tank" },
+      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "i/3", some 15⟩, rules := [{ kind := .duty, who := "barge owner", what := "comply with all tank tunnel requirements", cond := ["run below weatherdeck"], quote := "tunnel shall comply with all tank" },
         { kind := .duty, who := "barge owner", what := "ensure cargo compatibility upon piping failure", cond := ["run below weatherdeck"], quote := "There shall be cargo compatibility in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "h/i/4", some 16⟩, rules := [{ kind := .prohibition, who := "barge owner", what := "provide tunnel openings other than weatherdeck or pumproom", cond := ["run below weatherdeck"], quote := "tunnel shall have no other openings" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s151.20-1», "i/4", some 16⟩, rules := [{ kind := .prohibition, who := "barge owner", what := "provide tunnel openings other than weatherdeck or pumproom", cond := ["run below weatherdeck"], quote := "tunnel shall have no other openings" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s151_20_10 : Coverage :=
@@ -938,7 +938,7 @@ noncomputable def c_s151_50_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s151.50-13», "f", some 9⟩, rules := [{ kind := .duty, who := "person", what := "sample tank before loading to verify padding and <= 2% oxygen", amt := "<= 2% oxygen", refs := [⟨UsLaw.Cfr.T46.«s151.50-13», "e/1", some 7⟩, ⟨UsLaw.Cfr.T46.«s151.50-13», "e/2", some 8⟩], quote := "sample from the cargo tank will be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s151.50-13», "g", some 10⟩, rules := [{ kind := .duty, who := "person", what := "hydrostatically test cargo piping at 1.5 times maximum service pressure", refs := [⟨UsLaw.Cfr.T46.«s151.50-13», "", none⟩], quote := "subjected to a hydrostatic test of 1" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s151.50-13», "h", some 11⟩, rules := [{ kind := .power, who := "Commandant", what := "permit propylene oxide transportation in non-pressure-vessel tanks", refs := [⟨UsLaw.Cfr.T46.«s151.50-13», "", none⟩], quote := "Commandant may permit the transportation of" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.50-13», "h/i", some 12⟩, rules := [{ kind := .duty, who := "person", what := "comply with § 151.50-10 to ship propylene oxide", refs := [⟨UsLaw.Cfr.T46.«s151.50-10», "", none⟩], quote := "provisions of § 151.50-10 shall be complied" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s151.50-13», "i", some 12⟩, rules := [{ kind := .duty, who := "person", what := "comply with § 151.50-10 to ship propylene oxide", refs := [⟨UsLaw.Cfr.T46.«s151.50-10», "", none⟩], quote := "provisions of § 151.50-10 shall be complied" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s151_50_20 : Coverage :=
@@ -1110,7 +1110,7 @@ noncomputable def c_s151_50_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s151.50-32», "g", some 9⟩, rules := [{ kind := .duty, who := "every person on vessel", what := "carry or have canister mask or respiratory device", when := "during cargo transfer operations", quote := "carry on his person or have close" },
         { kind := .duty, who := "respiratory protective equipment", what := "not restrict movement or wearing of lifesaving device", quote := "size and weight that the person wearing" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s151.50-32», "h", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s151.50-32», "h/i", some 11⟩, rules := [{ kind := .effect, who := "§ 151.50-30", what := "apply to shipment of anhydrous ammonia", refs := [⟨UsLaw.Cfr.T46.«s151.50-30», "", none⟩], quote := "requirements of § 151.50-30 for compressed" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s151.50-32», "i", some 11⟩, rules := [{ kind := .effect, who := "§ 151.50-30", what := "apply to shipment of anhydrous ammonia", refs := [⟨UsLaw.Cfr.T46.«s151.50-30», "", none⟩], quote := "requirements of § 151.50-30 for compressed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s151_50_34 : Coverage :=

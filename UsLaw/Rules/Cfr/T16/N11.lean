@@ -993,7 +993,7 @@ noncomputable def c_s233_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s233.3», "f", some 5⟩, rules := [{ kind := .permission, who := "retailer", what := "advertise manufacturer suggested price if principal outlets regularly sell at it", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s233.3», "g", some 6⟩, rules := [{ kind := .effect, who := "regional or national distributor", what := "not chargeable with deceptive practice if list price disseminated in good faith", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s233.3», "h", some 7⟩, rules := [{ kind := .other, who := "manufacturer or retailer", what := "illustrates nondeceptive advertising of suggested retail price under survey conditions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s233.3», "h/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer, distributor or retailer", what := "act honestly and in good faith when advertising a list price", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T16.«s233.3», "i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer, distributor or retailer", what := "act honestly and in good faith when advertising a list price", quote := "" },
         { kind := .prohibition, who := "manufacturer", what := "affix inflated price tickets as accommodation to retailers for fictitious reductions", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -1270,7 +1270,7 @@ noncomputable def c_s251_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s251.1», "f/2", some 11⟩, rules := [{ kind := .prohibition, who := "offeror", what := "represent price is for one item unless expected", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s251.1», "g", some 12⟩, rules := [{ kind := .prohibition, who := "offeror", what := "represent item is free when price or terms negotiated", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s251.1», "h", some 13⟩, rules := [{ kind := .prohibition, who := "offeror", what := "advertise free offer exceeding frequency and volume limits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s251.1», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "offeror", what := "correct deceptive free offer by substituting similar terms", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s251.1», "i", some 14⟩, rules := [{ kind := .prohibition, who := "offeror", what := "correct deceptive free offer by substituting similar terms", quote := "" }] }],
     worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s254_0 : Coverage :=

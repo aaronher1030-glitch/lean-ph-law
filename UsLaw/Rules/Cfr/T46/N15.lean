@@ -857,7 +857,7 @@ noncomputable def c_s190_15_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s190.15-5», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel owner", what := "locate at least two inlet and exhaust ducts at opposite compartment ends", amt := "2 ducts", quote := "At least two inlet ducts shall be" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s190.15-5», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel owner", what := "construct ducts of steel, reasonably gastight, direct, fastened, supported", quote := "All ducts shall be of steel construction" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s190.15-5», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel owner", what := "provide supply ducts with cowls/scoops at least twice duct area, no dampers", quote := "All supply ducts shall be provided with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s190.15-5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "make provisions for closing cowls or scoops during fixed extinguishing operation", quote := "Provisions must be made for closing all" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s190.15-5», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "make provisions for closing cowls or scoops during fixed extinguishing operation", quote := "Provisions must be made for closing all" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s190_15_90 : Coverage :=

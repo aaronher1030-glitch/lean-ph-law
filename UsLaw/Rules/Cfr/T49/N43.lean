@@ -970,7 +970,7 @@ noncomputable def c_s5_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s5.7», "f", some 5⟩, rules := [{ kind := .duty, who := "Assistant General Counsel for Regulation and Legislation", what := "supervise office, oversee rulemakings, advise on law, coordinate with OIRA", refs := [⟨UsLaw.Cfr.T49.«s5.9», "", none⟩], quote := "Assistant General Counsel for Regulation and Legislation" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s5.7», "g", some 6⟩, rules := [{ kind := .duty, who := "OA Administrators and Secretarial officers", what := "update NEIL Rules regulatory data accurately at least once monthly", refs := [⟨UsLaw.Usc.T49.«s322», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s5.7», "h", some 7⟩, rules := [{ kind := .duty, who := "OA Chief Counsels", what := "supervise OA legal staff, provide legal guidance, review rulemaking documents", quote := "OA Chief Counsels supervise the legal staffs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s5.7», "h/i", some 8⟩, rules := [{ kind := .establishment, who := "Administrator or Secretarial office head", what := "designate Regulatory Quality Officer to review rulemaking documents for quality", quote := "Each OA or OST component responsible for" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s5.7», "i", some 8⟩, rules := [{ kind := .establishment, who := "Administrator or Secretarial office head", what := "designate Regulatory Quality Officer to review rulemaking documents for quality", quote := "Each OA or OST component responsible for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s5_71 : Coverage :=

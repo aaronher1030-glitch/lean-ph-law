@@ -380,7 +380,7 @@ noncomputable def c_s266_200 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s266.200», "f", some 16⟩, rules := [{ kind := .effect, who := "board and care/assisted living facility", what := "eligible for insurance", refs := [⟨UsLaw.Cfr.T24.«s266.5», "", none⟩], quote := "Board and care projects and assisted living" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s266.200», "g", some 17⟩, rules := [{ kind := .effect, who := "elderly project", what := "eligible for insurance", quote := "Projects or parts of projects specifically designed" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s266.200», "h", some 18⟩, rules := [{ kind := .effect, who := "housing for older persons", what := "eligible for insurance", refs := [⟨UsLaw.Usc.T42.«s3607», "b", some 1⟩], quote := "Projects eligible for and in compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s266.200», "h/i", some 19⟩, rules := [{ kind := .duty, who := "project", what := "meet applicable zoning and State or local requirements", quote := "Projects insured under this part must meet" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s266.200», "i", some 19⟩, rules := [{ kind := .duty, who := "project", what := "meet applicable zoning and State or local requirements", quote := "Projects insured under this part must meet" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s266_205 : Coverage :=
@@ -581,7 +581,7 @@ noncomputable def c_s266_410 : Coverage :=
         { kind := .duty, who := "HFA", what := "obtain hazard insurance and assess mortgagor if mortgagor fails", quote := "If the mortgagor does not obtain" },
         { kind := .effect, who := "hazard insurance requirements", what := "apply while HFA retains interest until claim settled or insurance terminated", quote := "These insurance requirements apply as long" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s266.410», "h", some 9⟩, rules := [{ kind := .effect, who := "mortgage", what := "must contain covenant reducing Section 8 rents upon loan modification", quote := "The mortgage must contain a covenant requiring" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s266.410», "h/i", some 10⟩, rules := [{ kind := .effect, who := "mortgage", what := "must contain provision incorporating Regulatory Agreement by reference", quote := "The mortgage must contain a provision" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s266.410», "i", some 10⟩, rules := [{ kind := .effect, who := "mortgage", what := "must contain provision incorporating Regulatory Agreement by reference", quote := "The mortgage must contain a provision" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s266_415 : Coverage :=

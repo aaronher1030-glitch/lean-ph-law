@@ -1387,7 +1387,7 @@ noncomputable def c_s648_56 : Coverage :=
         { kind := .duty, who := "RSA project proposal", what := "list measures for which exemption is required", refs := [⟨UsLaw.Cfr.T50.«s648.56», "g", some 6⟩], quote := "proposal must list which of these" },
         { kind := .effect, who := "RSA compensation fishing trips", what := "ineligible for research exemptions", refs := [⟨UsLaw.Cfr.T50.«s648.56», "g", some 6⟩], quote := "RSA compensation fishing trips and combined" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s648.56», "h", some 7⟩, rules := [{ kind := .duty, who := "researchers", what := "provide Council and NMFS report of research findings", when := "upon completion of research projects", quote := "researchers must provide the Council and" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s648.56», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "vessel on compensation fishing trip", what := "fish for or land scallops except for RSA compensation", refs := [⟨UsLaw.Cfr.T50.«s648.56», "d", some 3⟩], quote := "may not fish for, or land" },
+      { loc := ⟨UsLaw.Cfr.T50.«s648.56», "i", some 8⟩, rules := [{ kind := .prohibition, who := "vessel on compensation fishing trip", what := "fish for or land scallops except for RSA compensation", refs := [⟨UsLaw.Cfr.T50.«s648.56», "d", some 3⟩], quote := "may not fish for, or land" },
         { kind := .prohibition, who := "vessel on compensation fishing trip", what := "fish for or land scallops on DAS, access, or IFQ", refs := [⟨UsLaw.Cfr.T50.«s648.56», "d", some 3⟩], quote := "may not fish for, or land scallops on DAS" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -1496,7 +1496,7 @@ noncomputable def c_s648_60 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s648.60», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T50.«s648.60», "g", some 6⟩, rules := [{ kind := .definition, who := "Nantucket Lightship Scallop Rotational Area", what := "area defined by straight lines connecting specified coordinates", quote := "defined by straight lines connecting the following" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s648.60», "h", some 9⟩, rules := [{ kind := .definition, who := "Area II Scallop Rotational Area", what := "area defined by straight lines connecting specified coordinates", quote := "defined by straight lines connecting the following" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s648.60», "h/i", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s648.60», "i", some 10⟩, rules := [] }],
     worded := [some 0, some 6, some 9, some 10] }
 
 noncomputable def c_s648_62 : Coverage :=

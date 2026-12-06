@@ -864,7 +864,7 @@ noncomputable def c_s375_312 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T18.«s375.312», "f", some 5⟩, rules := [{ kind := .power, who := "Executive Director", what := "grant or deny waiver of penalty charges for late payment", quote := "Grant or deny waiver of penalty" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s375.312», "g", some 6⟩, rules := [{ kind := .power, who := "Executive Director", what := "give credit for overpayment of annual charges", quote := "Give credit for overpayment of annual" }] },
       { loc := ⟨UsLaw.Cfr.T18.«s375.312», "h", some 7⟩, rules := [{ kind := .power, who := "Executive Director", what := "deny or grant petitions for exemption from annual charges under § 11.6", refs := [⟨UsLaw.Cfr.T18.«s11.6», "", none⟩], quote := "Deny or grant, in whole or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.312», "h/i", some 8⟩, rules := [{ kind := .power, who := "Executive Director", what := "grant or deny petitions for waiver of annual charges for oil pipelines", quote := "Grant or deny petitions for waiver" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s375.312», "i", some 8⟩, rules := [{ kind := .power, who := "Executive Director", what := "grant or deny petitions for waiver of annual charges for oil pipelines", quote := "Grant or deny petitions for waiver" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s375_313 : Coverage :=

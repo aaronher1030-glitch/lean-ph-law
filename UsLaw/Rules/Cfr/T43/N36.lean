@@ -614,10 +614,10 @@ noncomputable def c_s3171_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "f/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "submit standby mud/kill fluid amounts and characteristics", cond := ["air or gas drilling proposed"], quote := "Anticipated amounts, types, and other characteristics" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "g", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include proposed testing, logging, and coring procedures", quote := "testing, logging, and coring procedures proposed," }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "h", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include expected bottom-hole pressure and mitigation plans", quote := "expected bottom-hole pressure and any anticipated" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "h/i", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "submit other facets of proposed operation for review", refs := [⟨UsLaw.Cfr.T43.«s3171.7», "h/i/1", some 12⟩, ⟨UsLaw.Cfr.T43.«s3171.7», "h/i/2", some 13⟩, ⟨UsLaw.Cfr.T43.«s3171.7», "h/i/3", some 14⟩], quote := "Any other facets of the proposed operation" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "h/i/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "h/i/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "h/i/3", some 14⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "i", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "submit other facets of proposed operation for review", refs := [⟨UsLaw.Cfr.T43.«s3171.7», "i/1", some 12⟩, ⟨UsLaw.Cfr.T43.«s3171.7», "i/2", some 13⟩, ⟨UsLaw.Cfr.T43.«s3171.7», "i/3", some 14⟩], quote := "Any other facets of the proposed operation" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "i/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "i/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3171.7», "i/3", some 14⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s3171_8 : Coverage :=

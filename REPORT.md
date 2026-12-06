@@ -6,13 +6,13 @@ Figures for the build in this commit. Sources: US Code release point 119-149 (Pu
 
 | | Constitution | US Code | CFR |
 |---|---:|---:|---:|
-| Units (sections) | 74 | 70,418 | 231,945 |
+| Units (sections) | 74 | 70,418 | 231,951 |
 | of which in force | 71 | 51,001 | 224,072 |
-| Subdivisions | 76 | 706,311 | 1,879,552 |
+| Subdivisions | 76 | 706,311 | 1,878,504 |
 
-**References.** 1,214,485 cross-references are proved, each by the kernel, to name a provision that exists and is in force; 15,863 more, whose subdivision the parser could not place, are proved at their section. The rest are faults (below) or were judged misreadings in triage.
+**References.** 1,214,903 cross-references are proved, each by the kernel, to name a provision that exists and is in force; 15,468 more, whose subdivision the parser could not place, are proved at their section. The rest are faults (below) or were judged misreadings in triage.
 
-**Rules.** 2,175,207 rules from 273,064 sections, each attached to the subdivision that states it, 1,961,837 with an exact quote of its words. Of 2,384,749 subdivisions with words, 2,383,681 are accounted for (a rule's place, or stated to hold none); the remaining 1,068 are listed by name in each section's `todo`.
+**Rules.** 2,175,207 rules from 273,071 sections, each attached to the subdivision that states it, 1,961,837 with an exact quote of its words. Of 2,384,709 subdivisions with words, 2,383,619 are accounted for (a rule's place, or stated to hold none); the remaining 1,090 are listed by name in each section's `todo`.
 
 | Kind | Rules |
 |---|---:|
@@ -41,11 +41,11 @@ Law in force that the two codes do not hold: statutes outside the Code (the Code
 | of which in force | 34,514 | 2,803 | 1,155 | 1,352 |
 | Subdivisions | 165,559 | 40,862 | 5,408 | 125,888 |
 | References read | 36,185 | 7,806 | 4,632 | 21,074 |
-| proved (to a provision in force) | 24,633 | 4,656 | 2,889 | 13,244 |
-| proved at the cited section | 738 | 4 | 67 | 582 |
+| proved (to a provision in force) | 24,633 | 4,656 | 2,889 | 13,246 |
+| proved at the cited section | 738 | 4 | 67 | 580 |
 | outside the build (counted, not checked) | 8,698 | 1,419 | 5 | 4,215 |
 | Rules | 120,296 | 30,890 | 2,262 | 32,472 |
-| Faults | 2,902 | 353 | 20 | 2,449 |
+| Faults | 2,902 | 353 | 20 | 2,447 |
 
 The Supreme Court's holdings give the 21 `heldUnconstitutional` faults below, which sit on the Code provisions they concern.
 
@@ -53,11 +53,11 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 
 ## Faults
 
-64,654 faults, 26,226 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+64,650 faults, 26,222 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
-| reference | danglingRef | cites a provision that does not exist | 13,260 | 13,260 |
+| reference | danglingRef | cites a provision that does not exist | 13,256 | 13,256 |
 | reference | refToInactive | cites a provision that is repealed, omitted or transferred | 7,999 | 7,999 |
 | reference | wrongReference | a reference that exists but cannot be the one meant | 7,242 | 0 |
 | reference | authorityMissing | a regulation's statutory authority cites no existing section | 1,681 | 1,681 |
@@ -81,11 +81,11 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | currency | expired | a deadline or period long passed, still worded as live | 6,221 | 0 |
 | currency | staleName | an office, agency or Act named as current that no longer exists under that name | 1,439 | 0 |
 | currency | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **64,654** | **26,226** |
+| **all** | | | **64,650** | **26,222** |
 
 | Family | Constitution | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| reference | 0 | 4,495 | 24,455 | 1,231 | 208 | 6 | 1,790 |
+| reference | 0 | 4,495 | 24,453 | 1,231 | 208 | 6 | 1,788 |
 | structure | 0 | 542 | 1,578 | 0 | 0 | 0 | 0 |
 | text | 2 | 8,468 | 12,260 | 851 | 96 | 14 | 560 |
 | logic | 0 | 91 | 302 | 14 | 2 | 0 | 8 |
@@ -99,11 +99,11 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 |---|---:|---:|
 | Kernel | 4 | 6 |
 | Constitution | 1 | 2 |
-| Structure and references | 2,419 | 10,331 |
+| Structure and references | 2,419 | 10,332 |
 | Beyond the codes | 480 | 511 |
-| Rules | 2,908 | 9,832 |
+| Rules | 2,908 | 9,829 |
 | Faults | 713 | 6,832 |
-| **all** | **6,525** | **27,514** |
+| **all** | **6,525** | **27,512** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 
@@ -113,4 +113,5 @@ Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no
 - **Fractions in the Code read without their numerators** (6 December 2026). The Code prints some fractions with a superscript numerator ("5⁄10ths parts per billion" in 42 U.S.C. 7671b(f)), and the parser took a superscript figure for a footnote mark, so the words read "⁄10ths parts per billion". A superscript figure before a fraction slash is now kept: 112 numerators came back in 98 subdivisions of 68 sections in 18 titles. The checks of the words were run again on the corrected text (one recorded candidate and the words of 4 definitions changed, no fault), and the quotes of 26 rules now carry the numerator. 10 `typo` faults said only that a numerator was missing (26 U.S.C. 68(a), 995(b)(1)(F)(ii) and 4161(b)(2)(B)(i), 42 U.S.C. 7671b(f) and 3024(a)(3)(C), among others) and are withdrawn: faults 64,662 to 64,652, `typo` 20,664 to 20,654, proved unchanged.
 - **The Constitution read for faults** (6 December 2026). Its reported faults had never gone to the second reading, and the fault layer left it out. It was read again in full; of the 3 faults reported, the second reading confirmed 2, both `typo`: "of the press; of the right" in the First Amendment, a misprint of House Document 110-50 (the enrolled original reads "or the right"), and "the principal officers of the executive department" in the Twenty-fifth Amendment, § 4, which the official text marks "So in original". Faults 64,652 to 64,654.
 - **A note of the GPO edition read as words of Article I, Section 1** (6 December 2026). The GPO text prints its footnotes between two rule lines, each note after a star line. The last paragraph of footnote 1 ("The President informed Congress, on the 28th of January, 1790 ...", on the ratifications of North Carolina, Rhode Island and Vermont) has no star line after it, and was read as words of Article I, Section 1. A footnote block now runs to its closing rule line, and Article I, Section 1 holds its own words only. No rule, fault or structure changed.
+- **CFR paragraphs (i) placed under (h)** (6 December 2026). Where a CFR section's paragraphs ran "(h)", "(i)" and nothing after them showed whether "(i)" was the next letter or the first of a roman list, the parser opened a roman list under (h): 7 CFR 989.110(i) read as 989.110(h)(i). Such an "(i)" is now the next letter. 2,525 paragraph identifiers changed in 1,617 sections of 48 titles, and every reading, second reading, definition and judgment recorded under them was carried to the new identifier. The same rule reads 40 CFR 1045.145 "(i)-(m) [Reserved]" as the letters (i) to (m); it had been read as the roman numerals i to m (1 to 1,000) under (h). 418 more references now resolve to the paragraph they cite (1,214,485 to 1,214,903). Faults 64,654 to 64,650, proved 26,226 to 26,222 (`danglingRef` 13,260 to 13,256): three cited paragraphs the old placement hid exist (12 CFR 1024.7(i), cited twice by a 2014 notice, and 40 CFR 1045.145(k)), and two references in Appendix A to 49 CFR part 372 now stand in one paragraph. 61 faults moved with their paragraph, from (h)(i) to (i) and the like (25 of them under a new identifier, as a fault's identifier is drawn from its place). With the structure of 13 CFR rebuilt, "§§ 120.441-120.447 [Reserved]" is seven reserved sections, no longer one.
 

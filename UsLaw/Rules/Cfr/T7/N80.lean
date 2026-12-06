@@ -239,7 +239,7 @@ noncomputable def c_s1212_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1212.50», "f", some 9⟩, rules := [{ kind := .permission, who := "Board", what := "accept voluntary contributions for programs, plans, and projects free of encumbrance", quote := "accept voluntary contributions, but these" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1212.50», "g", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Department for all Order implementation and referendum expenses", quote := "reimburse the Department for all" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1212.50», "h", some 11⟩, rules := [{ kind := .prohibition, who := "Board", what := "expend more than 15 percent of annual income for administration", amt := "15%", quote := "may not expend for administration," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1212.50», "h/i", some 12⟩, rules := [{ kind := .permission, who := "Board", what := "receive funds from Foreign Agricultural Service or other sources", quote := "receive funds provided through the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.50», "i", some 12⟩, rules := [{ kind := .permission, who := "Board", what := "receive funds from Foreign Agricultural Service or other sources", quote := "receive funds provided through the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1212_51 : Coverage :=
@@ -272,7 +272,7 @@ noncomputable def c_s1212_52 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1212.52», "g/3", some 9⟩, rules := [{ kind := .penalty, who := "first handler or importer", what := "be subject to federal debt collection procedures for untimely remittance", quote := "subject to actions under federal debt collection" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1212.52», "h", some 10⟩, rules := [{ kind := .permission, who := "Board", what := "accept advance assessment payments credited toward future liability", quote := "Board may accept advance payment of assessments" },
         { kind := .exemption, who := "Board", what := "pay interest on advance payments", quote := "Board does not have to pay interest" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1212.52», "h/i", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "receive and invest assessments and transfer proceeds when Board formed", cond := ["Board is not in place by collection date"], quote := "Secretary shall have the authority to receive assessments" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1212.52», "i", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "receive and invest assessments and transfer proceeds when Board formed", cond := ["Board is not in place by collection date"], quote := "Secretary shall have the authority to receive assessments" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1212_520 : Coverage :=

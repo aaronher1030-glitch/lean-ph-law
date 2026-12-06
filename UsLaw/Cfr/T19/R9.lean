@@ -13,6 +13,11 @@ namespace UsLaw.Cfr.T19.Refs9
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.213», "g", some 25⟩, ⟨UsLaw.Cfr.T19.«s351.221», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.213», "h/1", some 27⟩, ⟨UsLaw.Cfr.T19.«s351.221», "b/4", some 5⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.213», "h/1", some 27⟩, ⟨UsLaw.Cfr.T19.«s351.221», "b/5", some 8⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.213», "h/2", some 28⟩, ⟨UsLaw.Cfr.T19.«s351.213», "h/1", some 27⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.213», "i", some 29⟩, ⟨UsLaw.Cfr.T19.«s351.209», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.213», "i", some 29⟩, ⟨UsLaw.Cfr.T19.«s351.213», "h", some 26⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.213», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s351.211», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.213», "j/1", some 31⟩, ⟨UsLaw.Cfr.T19.«s351.218», "d", some 7⟩⟩,
@@ -127,15 +132,15 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "c/2/ii", some 17⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c/2/i/B", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "d/1", some 19⟩, ⟨UsLaw.Cfr.T19.«s351.222», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "d/1", some 19⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c", some 6⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.222», "d/1", some 19⟩, ⟨UsLaw.Cfr.T19.«s351.222», "d/2", some 20⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.222», "d/1", some 19⟩, ⟨UsLaw.Cfr.T19.«s351.222», "d/2", some 20⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "d/1", some 19⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c/1", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e", some 21⟩, ⟨UsLaw.Cfr.T19.«s351.222», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/i", some 22⟩, ⟨UsLaw.Cfr.T19.«s351.213», "e/1", some 18⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.213», "e/2", some 21⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.222», "b", some 1⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.222», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c/1", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c/1/i", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.222», "e/ii", some 23⟩, ⟨UsLaw.Cfr.T19.«s351.222», "c/2", some 13⟩⟩,
@@ -250,15 +255,15 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "n/1", some 101⟩, ⟨UsLaw.Cfr.T19.«s351.225», "d/1", some 31⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "n/4", some 104⟩, ⟨UsLaw.Cfr.T19.«s351.303», "f", some 34⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "n/4", some 104⟩, ⟨UsLaw.Cfr.T19.«s351.103», "d/1", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.225», "n/4", some 104⟩, ⟨UsLaw.Cfr.T19.«s351.225», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.225», "n/4", some 104⟩, ⟨UsLaw.Cfr.T19.«s351.225», "c", some 2⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "p", some 106⟩, ⟨UsLaw.Cfr.T19.«s351.208», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "q", some 107⟩, ⟨UsLaw.Cfr.T19.«s351.225», "q", some 107⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.225», "q/1/iv", some 115⟩, ⟨UsLaw.Cfr.T19.«s351.225», "j/2", some 55⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.226», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.301», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.226», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.308», "", none⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
-
-noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.226», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.308», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.226», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.312», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.226», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.313», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.226», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s351.226», "n", some 68⟩⟩,
@@ -373,15 +378,15 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.227», "l/4", some 45⟩, ⟨UsLaw.Cfr.T19.«s351.227», "e/2", some 25⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.227», "m/2", some 51⟩, ⟨UsLaw.Cfr.T19.«s351.227», "b/1", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.227», "n", some 52⟩, ⟨UsLaw.Cfr.T19.«s351.303», "f", some 34⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.227», "n", some 52⟩, ⟨UsLaw.Cfr.T19.«s351.103», "d/1", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.227», "n", some 52⟩, ⟨UsLaw.Cfr.T19.«s351.103», "d/1", some 4⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.227», "n", some 52⟩, ⟨UsLaw.Cfr.T19.«s351.227», "b/1", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.227», "o", some 53⟩, ⟨UsLaw.Cfr.T19.«s351.208», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.228», "a/2", some 5⟩, ⟨UsLaw.Cfr.T19.«s351.228», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.228», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T19.«s351.228», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.228», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T19.«s351.228», "a", some 0⟩⟩]
-theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
-
-noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.228», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T19.«s351.228», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.228», "b/2", some 10⟩, ⟨UsLaw.Cfr.T19.«s351.228», "b/1/i", some 8⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.228», "b/2", some 10⟩, ⟨UsLaw.Cfr.T19.«s351.228», "b/1/ii", some 9⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.301», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s351.102», "b/21", some 25⟩⟩,
@@ -496,15 +501,15 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.305», "d", some 15⟩, ⟨UsLaw.Cfr.T19.«s351.226», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.305», "d", some 15⟩, ⟨UsLaw.Cfr.T19.«s351.227», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "a/4", some 4⟩, ⟨UsLaw.Usc.T19.«s3571», "i", some 50⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s351.225», "m/2", some 99⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s351.225», "m/2", some 99⟩⟩]
+theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
+
+noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s351.226», "m/2", some 67⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/4", some 11⟩, ⟨UsLaw.Cfr.T19.«s351.227», "m/2", some 51⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/5", some 12⟩, ⟨UsLaw.Cfr.T19.«s351.225», "m/2", some 99⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/5", some 12⟩, ⟨UsLaw.Cfr.T19.«s351.226», "m/2", some 67⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/5", some 12⟩, ⟨UsLaw.Cfr.T19.«s351.227», "m/2", some 51⟩⟩]
-theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
-
-noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.306», "b/5", some 12⟩, ⟨UsLaw.Cfr.T19.«s351.227», "m/2", some 51⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "c/2", some 15⟩, ⟨UsLaw.Cfr.T19.«s351.303», "f/1/iii", some 40⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.306», "d", some 16⟩, ⟨UsLaw.Cfr.T19.«s351.306», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.307», "b/1", some 2⟩, ⟨UsLaw.Cfr.T19.«s351.307», "b/4", some 12⟩⟩,
@@ -619,15 +624,15 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.508», "c/1", some 3⟩, ⟨UsLaw.Cfr.T19.«s351.508», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.508», "c/2", some 4⟩, ⟨UsLaw.Cfr.T19.«s351.505», "c", some 30⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.509», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s351.505», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.509», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.509», "b", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s351.509», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.509», "b", some 3⟩⟩]
+theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
+
+noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s351.509», "d", some 7⟩, ⟨UsLaw.Cfr.T19.«s351.525», "b/4", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.509», "d", some 7⟩, ⟨UsLaw.Cfr.T19.«s351.525», "b/5", some 6⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.510», "a/2", some 2⟩, ⟨UsLaw.Cfr.T19.«s351.505», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.510», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.510», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s351.510», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.510», "b", some 3⟩⟩]
-theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
-
-noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s351.510», "c", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.510», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.511», "v", some 7⟩, ⟨UsLaw.Cfr.T19.«s351.524», "d", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.512», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.512», "a/2/i", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s351.512», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T19.«s351.512», "a/2/ii", some 4⟩⟩,
@@ -742,15 +747,15 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s356.2», "ee", some 45⟩, ⟨UsLaw.Cfr.T19.«s351.226», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.2», "ee", some 45⟩, ⟨UsLaw.Cfr.T19.«s351.227», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.2», "ee", some 45⟩, ⟨UsLaw.Usc.T19.«s1516a», "a/2/B/vi", some 19⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s356.7», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s351.303», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T19.«s356.7», "b", some 1⟩, ⟨UsLaw.Cfr.T19.«s351.303», "b", some 1⟩⟩]
+theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
+
+noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T19.«s356.7», "c", some 2⟩, ⟨UsLaw.Cfr.T19.«s351.303», "f", some 34⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.7», "d", some 3⟩, ⟨UsLaw.Cfr.T19.«s356.7», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s356.8», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s356.8», "c", some 4⟩⟩,
-  ⟨⟨UsLaw.Cfr.T19.«s356.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s356.8», "d", some 10⟩⟩]
-theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
-
-noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T19.«s356.8», "a", some 0⟩, ⟨UsLaw.Cfr.T19.«s356.8», "d", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.8», "a", some 0⟩, ⟨UsLaw.Usc.T19.«s1516a», "a/2/B/iii", some 16⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.8», "b/1", some 2⟩, ⟨UsLaw.Usc.T19.«s1677», "9/C", some 178⟩⟩,
   ⟨⟨UsLaw.Cfr.T19.«s356.8», "b/2", some 3⟩, ⟨UsLaw.Usc.T19.«s1677», "9/A", some 176⟩⟩,

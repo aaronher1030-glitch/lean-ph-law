@@ -512,7 +512,7 @@ noncomputable def c_s330_211 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s330.211», "f/3", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "convert employee from excepted service appointment", refs := [⟨UsLaw.Cfr.T5.«s330.211», "", none⟩, ⟨UsLaw.Cfr.T5.«s330.211», "f", some 5⟩], quote := "excepted service appointment under part 213" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s330.211», "g", some 9⟩, rules := [{ kind := .permission, who := "agency", what := "reappoint employee without break in service to same temporary position", refs := [⟨UsLaw.Cfr.T5.«s330.211», "", none⟩], quote := "Reappoint without a break in service" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s330.211», "h", some 10⟩, rules := [{ kind := .permission, who := "agency", what := "extend employee temporary or term appointment", refs := [⟨UsLaw.Cfr.T5.«s330.211», "", none⟩], quote := "Extend an employee's temporary or term" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s330.211», "h/i", some 11⟩, rules := [{ kind := .permission, who := "agency", what := "appoint individual under excepted service appointing authority", refs := [⟨UsLaw.Cfr.T5.«s330.211», "", none⟩], quote := "Appoint an individual under an excepted" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s330.211», "i", some 11⟩, rules := [{ kind := .permission, who := "agency", what := "appoint individual under excepted service appointing authority", refs := [⟨UsLaw.Cfr.T5.«s330.211», "", none⟩], quote := "Appoint an individual under an excepted" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s330_212 : Coverage :=

@@ -1074,7 +1074,7 @@ noncomputable def c_s5_41 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T6.«s5.41», "f", some 7⟩, rules := [{ kind := .effect, who := "Department", what := "FOIA, Privacy Act, Sunshine Act, and other laws unaffected", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "Nothing in this subpart affects disclosure" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s5.41», "g", some 8⟩, rules := [{ kind := .effect, who := "person", what := "creates no enforceable right or benefit against Department or US", quote := "does not create, and may not" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s5.41», "h", some 9⟩, rules := [{ kind := .effect, who := "person", what := "diplomatic and consular immunity rules and procedures unaffected", quote := "Nothing in this subpart affects the" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s5.41», "h/i", some 10⟩, rules := [{ kind := .effect, who := "person", what := "official information disclosure for litigation or law enforcement unaffected", quote := "Nothing in this subpart affects the disclosure" }] }],
+      { loc := ⟨UsLaw.Cfr.T6.«s5.41», "i", some 10⟩, rules := [{ kind := .effect, who := "person", what := "official information disclosure for litigation or law enforcement unaffected", quote := "Nothing in this subpart affects the disclosure" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s5_42 : Coverage :=
@@ -1501,7 +1501,7 @@ noncomputable def c_s7_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T6.«s7.31», "f", some 5⟩, rules := [{ kind := .permission, who := "challenging individual", what := "report retaliation to Office of Inspector General or appropriate office", quote := "may report the facts to the" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s7.31», "g", some 6⟩, rules := [{ kind := .permission, who := "person", what := "informally challenge classified status directly to original classification authority", quote := "Nothing in this section shall prohibit" }] },
       { loc := ⟨UsLaw.Cfr.T6.«s7.31», "h", some 7⟩, rules := [{ kind := .exemption, who := "documents submitted for prepublication review under nondisclosure agreement", what := "exempt from classification challenge provisions", quote := "provisions are not applicable to documents" }] },
-      { loc := ⟨UsLaw.Cfr.T6.«s7.31», "h/i", some 8⟩, rules := [{ kind := .effect, who := "requests by persons other than authorized holders", what := "governed by 6 CFR 7.32", refs := [⟨UsLaw.Cfr.T6.«s7.32», "", none⟩], quote := "are governed by § 7.32" }] }],
+      { loc := ⟨UsLaw.Cfr.T6.«s7.31», "i", some 8⟩, rules := [{ kind := .effect, who := "requests by persons other than authorized holders", what := "governed by 6 CFR 7.32", refs := [⟨UsLaw.Cfr.T6.«s7.32», "", none⟩], quote := "are governed by § 7.32" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s7_32 : Coverage :=

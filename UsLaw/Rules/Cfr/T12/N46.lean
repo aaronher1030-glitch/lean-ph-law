@@ -402,7 +402,7 @@ noncomputable def c_s1265_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1265.3», "f", some 13⟩, rules := [{ kind := .effect, who := "Bank activities", what := "qualify as core mission activities", cond := ["member or associate materially invests"], quote := "Investments in SBICs, where one or" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1265.3», "g", some 14⟩, rules := [{ kind := .effect, who := "Bank activities", what := "qualify as core mission activities", quote := "SBIC debentures, the short term tranche" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1265.3», "h", some 15⟩, rules := [{ kind := .effect, who := "Bank activities", what := "qualify as core mission activities", quote := "Section 108 Interim Notes and Participation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1265.3», "h/i", some 16⟩, rules := [{ kind := .effect, who := "Bank activities", what := "qualify as core mission activities", quote := "Investments and obligations issued or guaranteed" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1265.3», "i", some 16⟩, rules := [{ kind := .effect, who := "Bank activities", what := "qualify as core mission activities", quote := "Investments and obligations issued or guaranteed" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s1266_1 : Coverage :=

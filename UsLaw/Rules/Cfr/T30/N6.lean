@@ -1123,7 +1123,7 @@ noncomputable def c_s582_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s582.20», "f", some 5⟩, rules := [{ kind := .duty, who := "holder of right-of-use and easement", what := "exercise rights in accordance with regulations of this part", quote := "exercise its rights under the right of" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s582.20», "g", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "submit reports and maintain records in accordance with § 582.29", refs := [⟨UsLaw.Cfr.T30.«s582.29», "", none⟩], quote := "A lessee shall submit reports and maintain" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s582.20», "h", some 7⟩, rules := [{ kind := .duty, who := "lessee or holder", what := "confirm oral request in writing within 72 hours", cond := ["oral approval given by BOEM"], when := "within 72 hours", quote := "oral request shall be confirmed in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s582.20», "h/i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "obtain all permits and approvals needed from BOEM or agencies", quote := "The lessee is responsible for obtaining all" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s582.20», "i", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "obtain all permits and approvals needed from BOEM or agencies", quote := "The lessee is responsible for obtaining all" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s582_21 : Coverage :=
@@ -1284,7 +1284,7 @@ noncomputable def c_s582_29 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s582.29», "g/1", some 19⟩, rules := [{ kind := .duty, who := "lessee", what := "keep original data available for inspection during lease", when := "while lease continues in force", quote := "The lessee shall keep all original data" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s582.29», "g/2", some 20⟩, rules := [{ kind := .duty, who := "lessee", what := "retain navigation tapes for duration of lease", when := "while lease continues in force", quote := "Navigation tapes showing the location(s) where" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s582.29», "h", some 21⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain accounting records of ore and products", quote := "Lessees shall maintain records in which will" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s582.29», "h/i", some 22⟩, rules := [{ kind := .duty, who := "Director", what := "give instructions for filing special forms or reports", cond := ["special forms or reports necessary"], quote := "instructions for the filing of such forms" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s582.29», "i", some 22⟩, rules := [{ kind := .duty, who := "Director", what := "give instructions for filing special forms or reports", cond := ["special forms or reports necessary"], quote := "instructions for the filing of such forms" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s582_3 : Coverage :=

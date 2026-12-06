@@ -271,11 +271,11 @@ noncomputable def c_s105_57_008 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "g", some 13⟩, rules := [{ kind := .effect, who := "employee assignment or allotment", what := "void to extent interfering with order", exc := ["pursuant to family support order"], quote := "assignment or allotment by an employee of" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "withhold appropriate amount each pay period", when := "until notification from GSA to discontinue", quote := "employer will withhold the appropriate amount" },
         { kind := .permission, who := "employer", what := "begin deductions on second payday", cond := ["first payday within 10 days of receipt"], quote := "employer may begin deductions on the second" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/1", some 16⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied first to outstanding penalties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/2", some 17⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied second to GSA administrative costs", quote := "To administrative costs incurred by GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/3", some 18⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied third to accrued interest", quote := "To interest accrued on the debt" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "h/i/4", some 19⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied fourth to outstanding principal", quote := "To outstanding principal." }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "i/1", some 16⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied first to outstanding penalties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "i/2", some 17⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied second to GSA administrative costs", quote := "To administrative costs incurred by GSA" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "i/3", some 18⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied third to accrued interest", quote := "To interest accrued on the debt" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s105-57.008», "i/4", some 19⟩, rules := [{ kind := .effect, who := "garnishment payment", what := "applied fourth to outstanding principal", quote := "To outstanding principal." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s105_57_009 : Coverage :=

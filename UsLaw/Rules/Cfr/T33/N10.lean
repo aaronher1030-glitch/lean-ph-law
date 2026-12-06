@@ -907,7 +907,7 @@ noncomputable def c_s333_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s333.11», "f/5", some 10⟩, rules := [{ kind := .effect, who := "unimproved real estate modification determination", what := "presumptively not major Federal action", refs := [⟨UsLaw.Cfr.T33.«s333.11», "f", some 5⟩], quote := "unimproved real estate of a project" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s333.11», "g", some 11⟩, rules := [{ kind := .exemption, who := "non-Federal actions", what := "not subject to NEPA", quote := "NEPA does not apply to “non-Federal" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s333.11», "h", some 12⟩, rules := [{ kind := .exemption, who := "Corps NEPA procedures issuance or update", what := "not subject to NEPA review", quote := "NEPA procedures is not subject to NEPA" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s333.11», "h/i", some 13⟩, rules := [{ kind := .duty, who := "Corps", what := "consider only project at hand determining NEPA applicability", quote := "consider only the project at hand." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s333.11», "i", some 13⟩, rules := [{ kind := .duty, who := "Corps", what := "consider only project at hand determining NEPA applicability", quote := "consider only the project at hand." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s333_12 : Coverage :=

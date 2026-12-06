@@ -280,7 +280,7 @@ noncomputable def c_s199_150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s199.150», "f/6", some 22⟩, rules := [{ kind := .duty, who := "launching appliance", what := "illuminate craft appliance and water from emergency electrical power", quote := "During preparation and launching, the survival craft" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s199.150», "g", some 23⟩, rules := [{ kind := .duty, who := "launching and recovery arrangement", what := "allow deck operator to observe survival craft during launching", quote := "Each launching and recovery arrangement must allow" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s199.150», "h", some 24⟩, rules := [{ kind := .duty, who := "vessel", what := "provide means outside machinery space preventing water discharge onto craft", quote := "Means must be provided outside the machinery" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s199.150», "h/i", some 25⟩, rules := [{ kind := .duty, who := "vessel", what := "bring stabilizer wings inboard with emergency power and provide bridge indicators", cond := ["danger of survival craft damage by stabilizer wings"], quote := "If there is a danger of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s199.150», "i", some 25⟩, rules := [{ kind := .duty, who := "vessel", what := "bring stabilizer wings inboard with emergency power and provide bridge indicators", cond := ["danger of survival craft damage by stabilizer wings"], quote := "If there is a danger of the" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s199_153 : Coverage :=
@@ -1795,7 +1795,7 @@ noncomputable def c_s2_90_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s2.90-1», "f", some 5⟩, rules := [{ kind := .other, who := "regulated party", what := "comply with electrical engineering rules in parts 110-113", quote := "requirements for electrical engineering installations or" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s2.90-1», "g", some 6⟩, rules := [{ kind := .other, who := "manufacturer", what := "comply with specific approval requirements in parts 160-164", quote := "items to be manufactured under specific" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s2.90-1», "h", some 7⟩, rules := [{ kind := .other, who := "vessel carrying bulk dangerous cargoes", what := "comply with cargo requirements in parts 148, 151, 153, 154", quote := "vessels carrying certain bulk dangerous cargoes" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s2.90-1», "h/i", some 8⟩, rules := [{ kind := .other, who := "regulated party", what := "comply with subdivision and stability rules in part 170", quote := "subdivision and stability plans and calculations" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s2.90-1», "i", some 8⟩, rules := [{ kind := .other, who := "regulated party", what := "comply with subdivision and stability rules in part 170", quote := "subdivision and stability plans and calculations" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2_95_1 : Coverage :=

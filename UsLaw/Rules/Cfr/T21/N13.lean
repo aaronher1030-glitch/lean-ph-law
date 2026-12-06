@@ -122,11 +122,11 @@ noncomputable def c_s516_171 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s516.171», "f/3", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s516.171», "g", some 18⟩, rules := [{ kind := .duty, who := "FDA", what := "regard index file contents as confidential information", exc := ["holder specifically notifies FDA in writing"], quote := "agency shall regard the contents of" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h", some 19⟩, rules := [{ kind := .definition, who := "safety and effectiveness data", what := "all animal drug studies and tests on animals, identity, stability, purity, potency, bioavailability", quote := "safety and effectiveness data include all" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h/i", some 20⟩, rules := [{ kind := .right, who := "public", what := "access undisclosed safety and effectiveness data and information", cond := ["any event in (i)(1) through (i)(4) occurs"], exc := ["extraordinary circumstances are shown"], refs := [⟨UsLaw.Cfr.T21.«s516.171», "h/i/1", some 21⟩, ⟨UsLaw.Cfr.T21.«s516.171», "h/i/2", some 22⟩, ⟨UsLaw.Cfr.T21.«s516.171», "h/i/3", some 23⟩, ⟨UsLaw.Cfr.T21.«s516.171», "h/i/4", some 24⟩], quote := "available for public disclosure at the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h/i/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h/i/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h/i/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "h/i/4", some 24⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "i", some 20⟩, rules := [{ kind := .right, who := "public", what := "access undisclosed safety and effectiveness data and information", cond := ["any event in (i)(1) through (i)(4) occurs"], exc := ["extraordinary circumstances are shown"], refs := [⟨UsLaw.Cfr.T21.«s516.171», "i/1", some 21⟩, ⟨UsLaw.Cfr.T21.«s516.171», "i/2", some 22⟩, ⟨UsLaw.Cfr.T21.«s516.171», "i/3", some 23⟩, ⟨UsLaw.Cfr.T21.«s516.171», "i/4", some 24⟩], quote := "available for public disclosure at the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "i/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "i/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "i/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s516.171», "i/4", some 24⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s516_1760 : Coverage :=
@@ -291,7 +291,7 @@ noncomputable def c_s516_29 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s516.29», "f/5", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s516.29», "g", some 13⟩, rules := [{ kind := .effect, who := "exclusive marketing rights", what := "terminate upon designation termination without withdrawing approval", quote := "termination of MUMS-drug designation also terminates" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s516.29», "h", some 14⟩, rules := [{ kind := .prohibition, who := "FDA", what := "terminate designation solely because potential animal population subsequently increases", scope := "minor use in major species", quote := "its designation will not be terminated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s516.29», "h/i", some 15⟩, rules := [{ kind := .duty, who := "FDA", what := "notify sponsor in writing and give public notice upon termination", quote := "FDA will notify the sponsor in" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s516.29», "i", some 15⟩, rules := [{ kind := .duty, who := "FDA", what := "notify sponsor in writing and give public notice upon termination", quote := "FDA will notify the sponsor in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s516_3 : Coverage :=

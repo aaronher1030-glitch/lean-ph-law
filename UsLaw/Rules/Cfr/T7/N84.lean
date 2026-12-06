@@ -477,7 +477,7 @@ noncomputable def c_s52_53 : Coverage :=
         { kind := .prohibition, who := "person", what := "manufacture, identify, distribute or sell official device without direction/license", exc := ["at direction of or under license"], quote := "No person shall manufacture, identify, distribute" },
         { kind := .permission, who := "licensee", what := "mark official devices with prefix USDA and other identifying words", quote := "official devices may be marked, tagged" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s52.53», "h", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "use descriptive material resembling USDA official marks on processed product", exc := ["specified in section", "or honey and maple syrup grade marks"], quote := "no label or advertising material used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s52.53», "h/i", some 18⟩, rules := [{ kind := .duty, who := "inspection service", what := "control and approve disposition of labels upon contract cancellation", when := "upon cancellation of a contract", quote := "labels bearing approved grade or inspection" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s52.53», "i", some 18⟩, rules := [{ kind := .duty, who := "inspection service", what := "control and approve disposition of labels upon contract cancellation", when := "upon cancellation of a contract", quote := "labels bearing approved grade or inspection" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s52_54 : Coverage :=

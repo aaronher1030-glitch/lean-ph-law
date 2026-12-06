@@ -599,7 +599,7 @@ noncomputable def c_s752_10 : Coverage :=
         { kind := .duty, who := "individual", what := "disclose convictions or program entries to credit unions", cond := ["NCUA approved application and issued consent order"], quote := "individual must disclose the presence of" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s752.10», "h", some 17⟩, rules := [{ kind := .effect, who := "credit union-sponsored application", what := "allow individual to work for same employer across positions", cond := ["deemed appropriate by NCUA"], quote := "credit union-sponsored applications are to allow" },
         { kind := .duty, who := "credit union", what := "obtain prior NCUA consent for significant security-related duty changes", quote := "prior consent of the NCUA (which" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s752.10», "h/i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "submit and obtain approved application before participating at another credit union", cond := ["approved person seeks participation at another credit union"], quote := "another application must be submitted and" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s752.10», "i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "submit and obtain approved application before participating at another credit union", cond := ["approved person seeks participation at another credit union"], quote := "another application must be submitted and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s752_11 : Coverage :=

@@ -7,6 +7,12 @@ import UsLaw.Cfr.T40.S5
 namespace UsLaw.Rules.Cfr.T40.N59
 open UsLaw
 
+noncomputable def c_s414_31 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s414.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s414.31», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified mass-based BPT effluent limitations", exc := ["/us/cfr/t40/s125.30-32 applies", "/us/cfr/t40/s414.11/h/i applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "must achieve discharges not exceeding the quantity" }] }],
+    worded := [none] }
+
 noncomputable def c_s414_33 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.33»,
     items := [
@@ -43,7 +49,7 @@ noncomputable def c_s414_40 : Coverage :=
 noncomputable def c_s414_41 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s414.41», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified mass-based BPT effluent limitations", exc := ["/us/cfr/t40/s125.30-32 applies", "/us/cfr/t40/s414.11/h/i applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "h/i", some 20⟩], quote := "must achieve discharges not exceeding the quantity" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s414.41», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified mass-based BPT effluent limitations", exc := ["/us/cfr/t40/s125.30-32 applies", "/us/cfr/t40/s414.11/h/i applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "must achieve discharges not exceeding the quantity" }] }],
     worded := [none] }
 
 noncomputable def c_s414_43 : Coverage :=
@@ -82,7 +88,7 @@ noncomputable def c_s414_50 : Coverage :=
 noncomputable def c_s414_51 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s414.51», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified mass-based BPT effluent limitations", exc := ["/us/cfr/t40/s125.30-32 applies", "/us/cfr/t40/s414.11/h/i applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "h/i", some 20⟩], quote := "must achieve discharges not exceeding the quantity" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s414.51», "", none⟩, rules := [{ kind := .duty, who := "existing point source", what := "achieve specified mass-based BPT effluent limitations", exc := ["/us/cfr/t40/s125.30-32 applies", "/us/cfr/t40/s414.11/h/i applies"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "must achieve discharges not exceeding the quantity" }] }],
     worded := [none] }
 
 noncomputable def c_s414_53 : Coverage :=
@@ -124,7 +130,7 @@ noncomputable def c_s414_60 : Coverage :=
 noncomputable def c_s414_61 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s414.61», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart F", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s414.61», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart F", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
     worded := [none] }
 
 noncomputable def c_s414_63 : Coverage :=
@@ -168,7 +174,7 @@ noncomputable def c_s414_70 : Coverage :=
 noncomputable def c_s414_71 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s414.71», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart G", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s414.71», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart G", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
     worded := [none] }
 
 noncomputable def c_s414_73 : Coverage :=
@@ -207,7 +213,7 @@ noncomputable def c_s414_80 : Coverage :=
 noncomputable def c_s414_81 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s414.81»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s414.81», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart H", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s414.81», "", none⟩, rules := [{ kind := .duty, who := "existing point source subject to subpart H", what := "achieve discharges not exceeding process wastewater flow times table concentrations", exc := ["/us/cfr/t40/s125.30--125.32", "/us/cfr/t40/s414.11/i"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s414.11», "i", some 20⟩], quote := "any existing point source subject to this subpart must achieve" }] }],
     worded := [none] }
 
 noncomputable def c_s414_83 : Coverage :=
@@ -806,14 +812,8 @@ noncomputable def c_s415_316 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s415.316», "", none⟩, rules := [{ kind := .duty, who := "new source", what := "comply with part 403 and achieve PSNS", cond := ["introduces pollutants into POTW"], exc := ["provided in 40 CFR 403.7"], scope := "Subpart AE", refs := [⟨UsLaw.Cfr.T40.«s403.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s415.312», "", none⟩], quote := "any new source subject to this subpart" }] }],
     worded := [none] }
 
-noncomputable def c_s415_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s415.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s415.32», "", none⟩, rules := [{ kind := .prohibition, who := "existing point source", what := "discharge process wastewater pollutants to navigable waters", exc := ["provided in 40 CFR 125.30 through 125.32"], refs := [⟨UsLaw.Cfr.T40.«s125.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.31», "", none⟩, ⟨UsLaw.Cfr.T40.«s125.32», "", none⟩], quote := "There shall be no discharge" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s414_33, c_s414_34, c_s414_35, c_s414_36, c_s414_40, c_s414_41, c_s414_43, c_s414_44, c_s414_45, c_s414_46, c_s414_50, c_s414_51, c_s414_53, c_s414_54, c_s414_55, c_s414_56, c_s414_60, c_s414_61, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_70, c_s414_71, c_s414_73, c_s414_74, c_s414_75, c_s414_76, c_s414_80, c_s414_81, c_s414_83, c_s414_84, c_s414_85, c_s414_86, c_s414_90, c_s414_91, c_s415_01, c_s415_10, c_s415_110, c_s415_112, c_s415_113, c_s415_115, c_s415_116, c_s415_120, c_s415_122, c_s415_123, c_s415_124, c_s415_125, c_s415_126, c_s415_130, c_s415_132, c_s415_133, c_s415_135, c_s415_136, c_s415_14, c_s415_140, c_s415_142, c_s415_143, c_s415_145, c_s415_146, c_s415_160, c_s415_161, c_s415_162, c_s415_163, c_s415_165, c_s415_166, c_s415_170, c_s415_171, c_s415_172, c_s415_173, c_s415_175, c_s415_176, c_s415_177, c_s415_20, c_s415_200, c_s415_201, c_s415_202, c_s415_203, c_s415_205, c_s415_206, c_s415_207, c_s415_22, c_s415_220, c_s415_221, c_s415_222, c_s415_223, c_s415_225, c_s415_226, c_s415_227, c_s415_23, c_s415_230, c_s415_231, c_s415_232, c_s415_233, c_s415_235, c_s415_237, c_s415_24, c_s415_240, c_s415_241, c_s415_242, c_s415_25, c_s415_26, c_s415_270, c_s415_272, c_s415_276, c_s415_280, c_s415_281, c_s415_282, c_s415_290, c_s415_292, c_s415_296, c_s415_30, c_s415_300, c_s415_301, c_s415_302, c_s415_310, c_s415_311, c_s415_312, c_s415_316, c_s415_32]
+noncomputable def all : List Coverage := [c_s414_31, c_s414_33, c_s414_34, c_s414_35, c_s414_36, c_s414_40, c_s414_41, c_s414_43, c_s414_44, c_s414_45, c_s414_46, c_s414_50, c_s414_51, c_s414_53, c_s414_54, c_s414_55, c_s414_56, c_s414_60, c_s414_61, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_70, c_s414_71, c_s414_73, c_s414_74, c_s414_75, c_s414_76, c_s414_80, c_s414_81, c_s414_83, c_s414_84, c_s414_85, c_s414_86, c_s414_90, c_s414_91, c_s415_01, c_s415_10, c_s415_110, c_s415_112, c_s415_113, c_s415_115, c_s415_116, c_s415_120, c_s415_122, c_s415_123, c_s415_124, c_s415_125, c_s415_126, c_s415_130, c_s415_132, c_s415_133, c_s415_135, c_s415_136, c_s415_14, c_s415_140, c_s415_142, c_s415_143, c_s415_145, c_s415_146, c_s415_160, c_s415_161, c_s415_162, c_s415_163, c_s415_165, c_s415_166, c_s415_170, c_s415_171, c_s415_172, c_s415_173, c_s415_175, c_s415_176, c_s415_177, c_s415_20, c_s415_200, c_s415_201, c_s415_202, c_s415_203, c_s415_205, c_s415_206, c_s415_207, c_s415_22, c_s415_220, c_s415_221, c_s415_222, c_s415_223, c_s415_225, c_s415_226, c_s415_227, c_s415_23, c_s415_230, c_s415_231, c_s415_232, c_s415_233, c_s415_235, c_s415_237, c_s415_24, c_s415_240, c_s415_241, c_s415_242, c_s415_25, c_s415_26, c_s415_270, c_s415_272, c_s415_276, c_s415_280, c_s415_281, c_s415_282, c_s415_290, c_s415_292, c_s415_296, c_s415_30, c_s415_300, c_s415_301, c_s415_302, c_s415_310, c_s415_311, c_s415_312, c_s415_316]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s414_33, c_s414_34, c_s414_35, c_s414_36, c_s414_40, c_s414_41, c_s414_43, c_s414_44, c_s414_45, c_s414_46, c_s414_50, c_s414_51, c_s414_53, c_s414_54, c_s414_55, c_s414_56, c_s414_60, c_s414_61, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_70, c_s414_71, c_s414_73, c_s414_74, c_s414_75, c_s414_76, c_s414_80, c_s414_81, c_s414_83, c_s414_84, c_s414_85, c_s414_86, c_s414_90, c_s414_91, c_s415_01, c_s415_10, c_s415_110, c_s415_112, c_s415_113, c_s415_115, c_s415_116, c_s415_120, c_s415_122, c_s415_123, c_s415_124, c_s415_125, c_s415_126, c_s415_130, c_s415_132, c_s415_133, c_s415_135, c_s415_136, c_s415_14, c_s415_140, c_s415_142, c_s415_143, c_s415_145, c_s415_146, c_s415_160, c_s415_161, c_s415_162, c_s415_163, c_s415_165, c_s415_166, c_s415_170, c_s415_171, c_s415_172, c_s415_173, c_s415_175, c_s415_176, c_s415_177, c_s415_20, c_s415_200, c_s415_201, c_s415_202, c_s415_203, c_s415_205, c_s415_206, c_s415_207, c_s415_22, c_s415_220, c_s415_221, c_s415_222, c_s415_223, c_s415_225, c_s415_226, c_s415_227, c_s415_23, c_s415_230, c_s415_231, c_s415_232, c_s415_233, c_s415_235, c_s415_237, c_s415_24, c_s415_240, c_s415_241, c_s415_242, c_s415_25, c_s415_26, c_s415_270, c_s415_272, c_s415_276, c_s415_280, c_s415_281, c_s415_282, c_s415_290, c_s415_292, c_s415_296, c_s415_30, c_s415_300, c_s415_301, c_s415_302, c_s415_310, c_s415_311, c_s415_312, c_s415_316, c_s415_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s414_31, c_s414_33, c_s414_34, c_s414_35, c_s414_36, c_s414_40, c_s414_41, c_s414_43, c_s414_44, c_s414_45, c_s414_46, c_s414_50, c_s414_51, c_s414_53, c_s414_54, c_s414_55, c_s414_56, c_s414_60, c_s414_61, c_s414_63, c_s414_64, c_s414_65, c_s414_66, c_s414_70, c_s414_71, c_s414_73, c_s414_74, c_s414_75, c_s414_76, c_s414_80, c_s414_81, c_s414_83, c_s414_84, c_s414_85, c_s414_86, c_s414_90, c_s414_91, c_s415_01, c_s415_10, c_s415_110, c_s415_112, c_s415_113, c_s415_115, c_s415_116, c_s415_120, c_s415_122, c_s415_123, c_s415_124, c_s415_125, c_s415_126, c_s415_130, c_s415_132, c_s415_133, c_s415_135, c_s415_136, c_s415_14, c_s415_140, c_s415_142, c_s415_143, c_s415_145, c_s415_146, c_s415_160, c_s415_161, c_s415_162, c_s415_163, c_s415_165, c_s415_166, c_s415_170, c_s415_171, c_s415_172, c_s415_173, c_s415_175, c_s415_176, c_s415_177, c_s415_20, c_s415_200, c_s415_201, c_s415_202, c_s415_203, c_s415_205, c_s415_206, c_s415_207, c_s415_22, c_s415_220, c_s415_221, c_s415_222, c_s415_223, c_s415_225, c_s415_226, c_s415_227, c_s415_23, c_s415_230, c_s415_231, c_s415_232, c_s415_233, c_s415_235, c_s415_237, c_s415_24, c_s415_240, c_s415_241, c_s415_242, c_s415_25, c_s415_26, c_s415_270, c_s415_272, c_s415_276, c_s415_280, c_s415_281, c_s415_282, c_s415_290, c_s415_292, c_s415_296, c_s415_30, c_s415_300, c_s415_301, c_s415_302, c_s415_310, c_s415_311, c_s415_312, c_s415_316].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N59

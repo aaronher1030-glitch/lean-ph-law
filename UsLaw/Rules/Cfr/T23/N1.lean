@@ -245,7 +245,7 @@ noncomputable def c_s1270_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "f", some 10⟩, rules := [{ kind := .definition, who := "Open container law", what := "State law meeting minimum requirements of § 1270.4", refs := [⟨UsLaw.Cfr.T23.«s1270.4», "", none⟩], quote := "Open container law means a State" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "g", some 11⟩, rules := [{ kind := .definition, who := "Passenger area", what := "driver and passenger seating area and readily accessible vehicle areas", quote := "Passenger area means the area designed" }] },
       { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "h", some 12⟩, rules := [{ kind := .definition, who := "Public highway or right-of-way of a public highway", what := "publicly maintained boundary-to-boundary way open for public vehicular travel", quote := "Public highway or right-of-way of" }] },
-      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "h/i", some 13⟩, rules := [{ kind := .definition, who := "State", what := "any 50 State, District of Columbia, or Puerto Rico", quote := "State means any of the 50" }] }],
+      { loc := ⟨UsLaw.Cfr.T23.«s1270.3», "i", some 13⟩, rules := [{ kind := .definition, who := "State", what := "any 50 State, District of Columbia, or Puerto Rico", quote := "State means any of the 50" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s1270_4 : Coverage :=

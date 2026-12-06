@@ -581,7 +581,7 @@ noncomputable def c_s10_41b : Coverage :=
         { kind := .effect, who := "intact in-bond container", what := "released under procedure at subsequent port", quote := "will be released under this procedure at" },
         { kind := .permission, who := "carrier", what := "list non-intact container separately on manifest", quote := "may appear on the inward foreign manifest" },
         { kind := .effect, who := "non-intact container", what := "released at port of arrival before movement", quote := "will be released under this procedure at the port of arrival" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "h/i", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "file continuous bond with port director", refs := [⟨UsLaw.Cfr.T19.«s113.66», "", none⟩], quote := "continuous bond containing the conditions set" },
+      { loc := ⟨UsLaw.Cfr.T19.«s10.41b», "i", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "file continuous bond with port director", refs := [⟨UsLaw.Cfr.T19.«s113.66», "", none⟩], quote := "continuous bond containing the conditions set" },
         { kind := .duty, who := "port director", what := "issue claim for liquidated damages", cond := ["bond conditions are violated"], amt := "domestic value, or bond amount", refs := [⟨UsLaw.Usc.T19.«s1606», "", none⟩], quote := "port director shall issue a claim" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 

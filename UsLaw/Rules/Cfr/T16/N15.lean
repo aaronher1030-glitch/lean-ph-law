@@ -857,7 +857,7 @@ noncomputable def c_s429_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s429.1», "f", some 5⟩, rules := [{ kind := .prohibition, who := "seller", what := "misrepresent buyer's right to cancel", quote := "Misrepresent in any manner the buyer's" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s429.1», "g", some 6⟩, rules := [{ kind := .duty, who := "seller", what := "honor cancellation notice and make refunds", when := "within 10 business days", quote := "Fail or refuse to honor any" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s429.1», "h", some 7⟩, rules := [{ kind := .prohibition, who := "seller", what := "transfer indebtedness note before fifth business day", when := "prior to midnight of fifth day", quote := "Negotiate, transfer, sell, or assign" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s429.1», "h/i", some 8⟩, rules := [{ kind := .duty, who := "seller", what := "notify buyer regarding repossession or abandonment", when := "within 10 business days of notice", quote := "Fail, within 10 business days of" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s429.1», "i", some 8⟩, rules := [{ kind := .duty, who := "seller", what := "notify buyer regarding repossession or abandonment", when := "within 10 business days of notice", quote := "Fail, within 10 business days of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s429_2 : Coverage :=
@@ -1309,7 +1309,7 @@ noncomputable def c_s436_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s436.6», "f", some 5⟩, rules := [{ kind := .duty, who := "subfranchisor", what := "disclose required information concerning franchisor and subfranchisor", quote := "Subfranchisors shall disclose the required" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s436.6», "g", some 6⟩, rules := [{ kind := .duty, who := "franchisor", what := "advise prospective franchisee of formats prerequisites and conditions", when := "before furnishing disclosure document", quote := "franchisor shall advise the prospective" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s436.6», "h", some 7⟩, rules := [{ kind := .duty, who := "franchisor", what := "retain sample copy of materially different disclosure documents", when := "for three years after fiscal year", quote := "Franchisors shall retain, and make" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s436.6», "h/i", some 8⟩, rules := [{ kind := .duty, who := "franchisor", what := "retain copy of signed receipt for completed sales", amt := "at least 3 years", quote := "franchisors shall retain a copy" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s436.6», "i", some 8⟩, rules := [{ kind := .duty, who := "franchisor", what := "retain copy of signed receipt for completed sales", amt := "at least 3 years", quote := "franchisors shall retain a copy" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s436_7 : Coverage :=
@@ -1358,7 +1358,7 @@ noncomputable def c_s436_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s436.9», "g", some 10⟩, rules := [{ kind := .prohibition, who := "franchise seller", what := "present materially different franchise agreement without seven days notice", exc := ["informed prospective franchisee 7 days prior"], refs := [⟨UsLaw.Cfr.T16.«s436.9», "", none⟩], quote := "Present for signing a franchise" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s436.9», "h", some 11⟩, rules := [{ kind := .prohibition, who := "franchise seller", what := "disclaim or require prospective franchisee to waive reliance", refs := [⟨UsLaw.Cfr.T16.«s436.9», "", none⟩], quote := "Disclaim or require a prospective" },
         { kind := .permission, who := "prospective franchisee", what := "voluntarily waive specific disclosure document contract terms", quote := "prospective franchisee from voluntarily waiving" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s436.9», "h/i", some 12⟩, rules := [{ kind := .prohibition, who := "franchise seller", what := "fail to return funds or deposits per disclosed conditions", refs := [⟨UsLaw.Cfr.T16.«s436.9», "", none⟩], quote := "Fail to return any funds" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s436.9», "i", some 12⟩, rules := [{ kind := .prohibition, who := "franchise seller", what := "fail to return funds or deposits per disclosed conditions", refs := [⟨UsLaw.Cfr.T16.«s436.9», "", none⟩], quote := "Fail to return any funds" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s437_1 : Coverage :=

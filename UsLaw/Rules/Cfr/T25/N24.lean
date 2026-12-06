@@ -341,7 +341,7 @@ noncomputable def c_s161_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s161.3», "f", some 5⟩, rules := [{ kind := .purpose, who := "part 161", what := "manage agricultural resources consistent with integrated plans", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s161.3», "g", some 6⟩, rules := [{ kind := .purpose, who := "part 161", what := "enable Navajo Nation to maximize potential member benefits", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s161.3», "h", some 7⟩, rules := [{ kind := .purpose, who := "part 161", what := "develop Navajo Partitioned Lands promoting self-sustaining communities", scope := "Navajo Partitioned Lands", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s161.3», "h/i", some 8⟩, rules := [{ kind := .purpose, who := "part 161", what := "assist Navajo Nation with permitting Navajo Partitioned Lands", scope := "Navajo Partitioned Lands", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s161.3», "i", some 8⟩, rules := [{ kind := .purpose, who := "part 161", what := "assist Navajo Nation with permitting Navajo Partitioned Lands", scope := "Navajo Partitioned Lands", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s161_300 : Coverage :=

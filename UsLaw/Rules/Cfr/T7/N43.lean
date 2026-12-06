@@ -216,7 +216,7 @@ noncomputable def c_s2810_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s2810.3», "f", some 5⟩, rules := [{ kind := .duty, who := "Mail and Reproduction Management Division, Office of Operations", what := "oversee mail, copier, and duplicating programs", quote := "Oversees USDA mail, copier, and duplicating" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s2810.3», "g", some 6⟩, rules := [{ kind := .duty, who := "Personal Property Management Division, Office of Operations", what := "oversee supply, vehicle, and property programs", quote := "Oversees USDA supply, motor vehicle, and" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s2810.3», "h", some 7⟩, rules := [{ kind := .duty, who := "Procurement Division, Office of Operations", what := "oversee procurement programs and operate centralized purchasing", quote := "Oversees USDA procurement programs. Operates centralized" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2810.3», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Real Property Management Division, Office of Operations", what := "oversee USDA real property management programs", quote := "Oversees USDA real property management programs." }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2810.3», "i", some 8⟩, rules := [{ kind := .duty, who := "Real Property Management Division, Office of Operations", what := "oversee USDA real property management programs", quote := "Oversees USDA real property management programs." }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2811_1 : Coverage :=
@@ -297,7 +297,7 @@ noncomputable def c_s2812_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s2812.3», "g/2", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s2812.3», "g/3", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s2812.3», "h", some 10⟩, rules := [{ kind := .definition, who := "Research equipment", what := "Federal property essential to conduct scientific or technical research", quote := "Research equipment. Federal property determined to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s2812.3», "h/i", some 11⟩, rules := [{ kind := .definition, who := "Technical and scientific education and research activities", what := "non-profit public institutions or research organizations conducting research", quote := "Technical and scientific education and research" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s2812.3», "i", some 11⟩, rules := [{ kind := .definition, who := "Technical and scientific education and research activities", what := "non-profit public institutions or research organizations conducting research", quote := "Technical and scientific education and research" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s2812_4 : Coverage :=

@@ -61,7 +61,7 @@ noncomputable def c_s25_705 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s25.705», "f", some 5⟩, rules := [{ kind := .effect, who := "claim", what := "not payable under this subpart", cond := ["for indirect or remote damages"], quote := "Is for indirect or remote damages" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s25.705», "g", some 6⟩, rules := [{ kind := .effect, who := "claim", what := "not payable under this subpart", cond := ["member acted within scope of employment"], quote := "Is for damage to or loss of" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s25.705», "h", some 7⟩, rules := [{ kind := .effect, who := "claim", what := "not payable under this subpart", cond := ["results from failure to mitigate damages"], quote := "Extends to damage or loss that" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s25.705», "h/i", some 8⟩, rules := [{ kind := .effect, who := "claim", what := "not payable under this subpart", cond := ["paid by a third party"], quote := "Has been paid by a third party." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s25.705», "i", some 8⟩, rules := [{ kind := .effect, who := "claim", what := "not payable under this subpart", cond := ["paid by a third party"], quote := "Has been paid by a third party." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s25_707 : Coverage :=

@@ -605,7 +605,7 @@ noncomputable def c_s5_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s5.22», "g", some 10⟩, rules := [{ kind := .permission, who := "FOIA requester", what := "submit authorization, declaration, or proof that individual is deceased", quote := "you may receive greater access by" },
         { kind := .power, who := "HHS", what := "require additional information to verify consent to disclosure", quote := "we may require you to supply" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s5.22», "h", some 11⟩, rules := [{ kind := .duty, who := "FOIA requester", what := "submit HIPAA compliant release authorization form", cond := ["requesting third-party medical records from government health program", "not individual's legally authorized representative"], refs := [⟨UsLaw.Cfr.T45.«s164.508», "", none⟩], quote := "you should submit a Health Insurance" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s5.22», "h/i", some 12⟩, rules := [{ kind := .permission, who := "FOIA requester", what := "consult FOIA Requester Service Centers online or electronic FOIA libraries", quote := "you may find it helpful to" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s5.22», "i", some 12⟩, rules := [{ kind := .permission, who := "FOIA requester", what := "consult FOIA Requester Service Centers online or electronic FOIA libraries", quote := "you may find it helpful to" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s5_23 : Coverage :=
@@ -748,7 +748,7 @@ noncomputable def c_s5_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s5.31», "g/5", some 11⟩, rules := [{ kind := .permission, who := "HHS", what := "withhold law enforcement records disclosing techniques procedures or risk-circumventing guidelines", refs := [⟨UsLaw.Cfr.T45.«s5.31», "g", some 6⟩], quote := "Would disclose techniques and procedures for" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s5.31», "g/6", some 12⟩, rules := [{ kind := .permission, who := "HHS", what := "withhold law enforcement records reasonably expected to endanger life or safety", refs := [⟨UsLaw.Cfr.T45.«s5.31», "g", some 6⟩], quote := "Could reasonably be expected to endanger" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s5.31», "h", some 13⟩, rules := [{ kind := .permission, who := "HHS", what := "withhold records related to financial institution regulation or supervision reports", quote := "withhold records that are contained in" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s5.31», "h/i", some 14⟩, rules := [{ kind := .permission, who := "HHS", what := "withhold geological and geophysical information and data concerning wells", quote := "withhold geological and geophysical information and" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s5.31», "i", some 14⟩, rules := [{ kind := .permission, who := "HHS", what := "withhold geological and geophysical information and data concerning wells", quote := "withhold geological and geophysical information and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s5_32 : Coverage :=
@@ -1100,7 +1100,7 @@ noncomputable def c_s501_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s501.3», "f", some 9⟩, rules := [{ kind := .effect, who := "service by telegraph", what := "complete when deposited with telegraph company properly addressed, prepaid", quote := "regarded as complete when deposited with" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s501.3», "g", some 10⟩, rules := [{ kind := .effect, who := "service by publication", what := "complete when due notice given for time and manner provided", quote := "completed when due notice has been" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s501.3», "h", some 11⟩, rules := [{ kind := .effect, who := "date of service", what := "day document deposited in mail or delivered in person", quote := "date of service is the day" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s501.3», "h/i", some 12⟩, rules := [{ kind := .effect, who := "paper filed with Commission", what := "deemed filed upon actual receipt with proof of service", quote := "deemed filed upon actual receipt by" },
+      { loc := ⟨UsLaw.Cfr.T45.«s501.3», "i", some 12⟩, rules := [{ kind := .effect, who := "paper filed with Commission", what := "deemed filed upon actual receipt with proof of service", quote := "deemed filed upon actual receipt by" },
         { kind := .effect, who := "paper filed upon actual receipt", what := "deemed complete as of date of deposit under (e)/(f)", refs := [⟨UsLaw.Cfr.T45.«s501.3», "e", some 8⟩, ⟨UsLaw.Cfr.T45.«s501.3», "f", some 9⟩], quote := "deemed complete as of the date" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
@@ -1366,7 +1366,7 @@ noncomputable def c_s503_11 : Coverage :=
 noncomputable def c_s503_12 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s503.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s503.12», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "publish annual notice of systems of records", when := "annually", refs := [⟨UsLaw.Cfr.T45.«s503.12», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s503.12», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s503.12», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s503.12», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s503.12», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s503.12», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s503.12», "g", some 6⟩, ⟨UsLaw.Cfr.T45.«s503.12», "h", some 7⟩, ⟨UsLaw.Cfr.T45.«s503.12», "h/i", some 8⟩], quote := "publish in the Federal Register at least" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s503.12», "", none⟩, rules := [{ kind := .duty, who := "Commission", what := "publish annual notice of systems of records", when := "annually", refs := [⟨UsLaw.Cfr.T45.«s503.12», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s503.12», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s503.12», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s503.12», "d", some 3⟩, ⟨UsLaw.Cfr.T45.«s503.12», "e", some 4⟩, ⟨UsLaw.Cfr.T45.«s503.12», "f", some 5⟩, ⟨UsLaw.Cfr.T45.«s503.12», "g", some 6⟩, ⟨UsLaw.Cfr.T45.«s503.12», "h", some 7⟩, ⟨UsLaw.Cfr.T45.«s503.12», "i", some 8⟩], quote := "publish in the Federal Register at least" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "c", some 2⟩, rules := [] },
@@ -1375,7 +1375,7 @@ noncomputable def c_s503_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s503.12», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s503.12», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s503.12», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s503_2 : Coverage :=

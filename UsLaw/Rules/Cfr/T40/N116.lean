@@ -19,6 +19,16 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N116
 open UsLaw
 
+noncomputable def c_s13_37 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s13.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "", none⟩, rules := [{ kind := .duty, who := "EPA", what := "provide 60 days written notice before offset", quote := "A request for reduction of an" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "a", some 0⟩, rules := [{ kind := .duty, who := "EPA", what := "state amount of debt in Notice of Intent", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "The amount of the debt" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "b", some 1⟩, rules := [{ kind := .duty, who := "EPA", what := "state intent to collect through IRS offset", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "EPA intends to collect the debt" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "c", some 2⟩, rules := [{ kind := .duty, who := "EPA", what := "state debtor right to present evidence", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "debtor has a right to present" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s13.37», "d", some 3⟩, rules := [{ kind := .duty, who := "EPA", what := "state mailing address and contact details", refs := [⟨UsLaw.Cfr.T40.«s13.37», "", none⟩], quote := "mailing address for forwarding any written" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
 noncomputable def c_s13_38 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s13.38»,
     items := [
@@ -1355,7 +1365,7 @@ noncomputable def c_s132_5 : Coverage :=
         { kind := .permission, who := "Great Lakes State or Tribe", what := "offset less protective element using more protective element", cond := ["in same provision and overall provision is protective"], quote := "may be used to offset a less" },
         { kind := .prohibition, who := "Great Lakes State or Tribe", what := "justify less protective element using more protective element in another", quote := "is not justification for adoption of a" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s132.5», "h", some 20⟩, rules := [{ kind := .duty, who := "Great Lakes State or Tribe", what := "include provisions necessary under CWA and ESA consultation", refs := [⟨UsLaw.Usc.T16.«s1533», "", none⟩, ⟨UsLaw.Usc.T16.«s1536», "", none⟩], quote := "submission by a Great Lakes State or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s132.5», "h/i", some 21⟩, rules := [{ kind := .effect, who := "EPA approval", what := "constitutes CWA section 118, 303, and 402 approvals", refs := [⟨UsLaw.Usc.T33.«s1268», "", none⟩, ⟨UsLaw.Usc.T33.«s1313», "", none⟩, ⟨UsLaw.Usc.T33.«s1342», "", none⟩], quote := "EPA's approval of the elements of a" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s132.5», "i", some 21⟩, rules := [{ kind := .effect, who := "EPA approval", what := "constitutes CWA section 118, 303, and 402 approvals", refs := [⟨UsLaw.Usc.T33.«s1268», "", none⟩, ⟨UsLaw.Usc.T33.«s1313», "", none⟩, ⟨UsLaw.Usc.T33.«s1342», "", none⟩], quote := "EPA's approval of the elements of a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s132_6 : Coverage :=
@@ -2762,29 +2772,13 @@ noncomputable def c_s61_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s61.31», "k", some 10⟩, rules := [{ kind := .definition, who := "Propellant plant", what := "facility mixing, casting, or machining propellant", quote := "Propellant plant means any facility engaged" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s61_32 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s61.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "a", some 0⟩, rules := [{ kind := .prohibition, who := "stationary source", what := "emit over 10 grams of beryllium per 24 hours", exc := ["paragraph (b) approval granted"], amt := "10 grams", refs := [⟨UsLaw.Cfr.T40.«s61.32», "b", some 1⟩], quote := "shall not exceed 10 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b", some 1⟩, rules := [{ kind := .permission, who := "owner or operator", what := "request approval to meet 0.01 ug/m3 ambient limit", amt := "0.01 µg/m3", refs := [⟨UsLaw.Cfr.T40.«s61.32», "a", some 0⟩], quote := "may request approval from the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "approve ambient concentration limit request", refs := [⟨UsLaw.Cfr.T40.«s61.32», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T40.«s61.32», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii", some 5⟩], quote := "Approval of such requests may be" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/g", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s61.32», "b/1/iii/h/i", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify owner or operator of approval decision within 60 days", when := "within 60 days after receiving report", quote := "Within 60 days after receiving such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def all : List Coverage := [c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s130_0, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_15, c_s130_16, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s131_1, c_s131_10, c_s131_11, c_s131_12, c_s131_13, c_s131_14, c_s131_15, c_s131_2, c_s131_20, c_s131_21, c_s131_22, c_s131_3, c_s131_31, c_s131_33, c_s131_34, c_s131_35, c_s131_36, c_s131_37, c_s131_38, c_s131_4, c_s131_40, c_s131_41, c_s131_42, c_s131_43, c_s131_44, c_s131_45, c_s131_46, c_s131_47, c_s131_48, c_s131_5, c_s131_6, c_s131_7, c_s131_8, c_s131_9, c_s132_1, c_s132_2, c_s132_3, c_s132_4, c_s132_5, c_s132_6, c_s133_100, c_s133_101, c_s133_102, c_s133_103, c_s133_104, c_s133_105, c_s135_1, c_s135_10, c_s135_11, c_s135_12, c_s135_13, c_s135_2, c_s135_3, c_s135_4, c_s135_5, c_s136_1, c_s136_2, c_s136_3__part1, c_s136_3__part2, c_s136_4, c_s136_5, c_s61_242_7, c_s61_242_8, c_s61_242_9, c_s61_243_1, c_s61_243_2, c_s61_244, c_s61_245, c_s61_246, c_s61_247, c_s61_25, c_s61_250, c_s61_251, c_s61_252, c_s61_253, c_s61_254, c_s61_255, c_s61_256, c_s61_26, c_s61_270, c_s61_271, c_s61_272, c_s61_273, c_s61_274, c_s61_275, c_s61_276, c_s61_277, c_s61_30, c_s61_300, c_s61_301, c_s61_302, c_s61_303, c_s61_304, c_s61_305, c_s61_306, c_s61_31, c_s61_32]
+noncomputable def all : List Coverage := [c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s130_0, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_15, c_s130_16, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s131_1, c_s131_10, c_s131_11, c_s131_12, c_s131_13, c_s131_14, c_s131_15, c_s131_2, c_s131_20, c_s131_21, c_s131_22, c_s131_3, c_s131_31, c_s131_33, c_s131_34, c_s131_35, c_s131_36, c_s131_37, c_s131_38, c_s131_4, c_s131_40, c_s131_41, c_s131_42, c_s131_43, c_s131_44, c_s131_45, c_s131_46, c_s131_47, c_s131_48, c_s131_5, c_s131_6, c_s131_7, c_s131_8, c_s131_9, c_s132_1, c_s132_2, c_s132_3, c_s132_4, c_s132_5, c_s132_6, c_s133_100, c_s133_101, c_s133_102, c_s133_103, c_s133_104, c_s133_105, c_s135_1, c_s135_10, c_s135_11, c_s135_12, c_s135_13, c_s135_2, c_s135_3, c_s135_4, c_s135_5, c_s136_1, c_s136_2, c_s136_3__part1, c_s136_3__part2, c_s136_4, c_s136_5, c_s61_242_7, c_s61_242_8, c_s61_242_9, c_s61_243_1, c_s61_243_2, c_s61_244, c_s61_245, c_s61_246, c_s61_247, c_s61_25, c_s61_250, c_s61_251, c_s61_252, c_s61_253, c_s61_254, c_s61_255, c_s61_256, c_s61_26, c_s61_270, c_s61_271, c_s61_272, c_s61_273, c_s61_274, c_s61_275, c_s61_276, c_s61_277, c_s61_30, c_s61_300, c_s61_301, c_s61_302, c_s61_303, c_s61_304, c_s61_305, c_s61_306, c_s61_31]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s130_0, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_15, c_s130_16, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s131_1, c_s131_10, c_s131_11, c_s131_12, c_s131_13, c_s131_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s13_37, c_s13_38, c_s13_39, c_s13_4, c_s13_40, c_s13_5, c_s13_6, c_s13_7, c_s13_8, c_s13_9, c_s130_0, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_15, c_s130_16, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s131_1, c_s131_10, c_s131_11, c_s131_12, c_s131_13, c_s131_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s131_15, c_s131_2, c_s131_20, c_s131_21, c_s131_22, c_s131_3, c_s131_31, c_s131_33, c_s131_34, c_s131_35, c_s131_36, c_s131_37, c_s131_38, c_s131_4, c_s131_40, c_s131_41, c_s131_42, c_s131_43].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s131_44, c_s131_45, c_s131_46, c_s131_47, c_s131_48, c_s131_5, c_s131_6, c_s131_7, c_s131_8, c_s131_9, c_s132_1, c_s132_2, c_s132_3, c_s132_4, c_s132_5, c_s132_6, c_s133_100, c_s133_101, c_s133_102, c_s133_103, c_s133_104, c_s133_105, c_s135_1, c_s135_10, c_s135_11, c_s135_12, c_s135_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s135_2, c_s135_3, c_s135_4, c_s135_5, c_s136_1, c_s136_2, c_s136_3__part1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s136_3__part2, c_s136_4, c_s136_5, c_s61_242_7, c_s61_242_8, c_s61_242_9, c_s61_243_1, c_s61_243_2, c_s61_244, c_s61_245, c_s61_246, c_s61_247, c_s61_25, c_s61_250, c_s61_251, c_s61_252, c_s61_253, c_s61_254, c_s61_255, c_s61_256, c_s61_26, c_s61_270, c_s61_271, c_s61_272].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s61_273, c_s61_274, c_s61_275, c_s61_276, c_s61_277, c_s61_30, c_s61_300, c_s61_301, c_s61_302, c_s61_303, c_s61_304, c_s61_305, c_s61_306, c_s61_31, c_s61_32].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s61_273, c_s61_274, c_s61_275, c_s61_276, c_s61_277, c_s61_30, c_s61_300, c_s61_301, c_s61_302, c_s61_303, c_s61_304, c_s61_305, c_s61_306, c_s61_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N116

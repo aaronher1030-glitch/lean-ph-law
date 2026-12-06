@@ -950,7 +950,7 @@ noncomputable def c_s182_465 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s182.465», "f", some 5⟩, rules := [{ kind := .prohibition, who := "installer", what := "fit dampers in a supply duct", quote := "Dampers may not be fitted in" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s182.465», "g", some 6⟩, rules := [{ kind := .prohibition, who := "installer", what := "locate duct opening where obstructed or near ignition", quote := "duct opening may not be located" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s182.465», "h", some 7⟩, rules := [{ kind := .duty, who := "installer", what := "provide means for closing cowls and discharge openings", quote := "provision must be made for closing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s182.465», "h/i", some 8⟩, rules := [{ kind := .effect, who := "vessel", what := "be considered meeting requirements of section", cond := ["length <= 19.8m", "passengers <= 12", "complies with ABYC H-32"], refs := [⟨UsLaw.Cfr.T46.«s175.600», "", none⟩], quote := "considered as meeting the requirements of" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s182.465», "i", some 8⟩, rules := [{ kind := .effect, who := "vessel", what := "be considered meeting requirements of section", cond := ["length <= 19.8m", "passengers <= 12", "complies with ABYC H-32"], refs := [⟨UsLaw.Cfr.T46.«s175.600», "", none⟩], quote := "considered as meeting the requirements of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s182_470 : Coverage :=

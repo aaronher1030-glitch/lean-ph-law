@@ -996,7 +996,7 @@ noncomputable def c_s165_41 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s165.41», "f/7", some 12⟩, rules := [{ kind := .duty, who := "party seeking business confidential treatment", what := "comply with requirements in § 165.4", refs := [⟨UsLaw.Cfr.T19.«s165.4», "", none⟩], quote := "Each party seeking business confidential treatment" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s165.41», "g", some 13⟩, rules := [{ kind := .duty, who := "CBP", what := "review submission and assign tracking case number", cond := ["submission timely and properly filed"], quote := "a case number will be assigned" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s165.41», "h", some 14⟩, rules := [{ kind := .power, who := "CBP", what := "consolidate multiple requests under same allegation control number", quote := "Multiple requests under the same allegation" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "h/i", some 15⟩, rules := [{ kind := .effect, who := "60 business-day review period", what := "commences when CBP accepts last request and transmits case number", quote := "The 60 business-day review period will" }] }],
+      { loc := ⟨UsLaw.Cfr.T19.«s165.41», "i", some 15⟩, rules := [{ kind := .effect, who := "60 business-day review period", what := "commences when CBP accepts last request and transmits case number", quote := "The 60 business-day review period will" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s165_42 : Coverage :=

@@ -31,7 +31,7 @@ noncomputable def c_s133_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s133.110», "f/3", some 11⟩, rules := [{ kind := .permission, who := "OSV", what := "replace embarkation ladder with approved device if OCMI permits", quote := "may be replaced by a device" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s133.110», "g", some 12⟩, rules := [{ kind := .duty, who := "OSV", what := "arrange davit-launched liferaft for boarding and launching", refs := [⟨UsLaw.Cfr.T46.«s133.130», "", none⟩], quote := "arranged to be boarded and launched" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s133.110», "h", some 13⟩, rules := [{ kind := .duty, who := "OSV", what := "provide means to hold deck-embarked craft alongside OSV", quote := "provide with a means for bringing" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s133.110», "h/i", some 14⟩, rules := [{ kind := .duty, who := "OSV", what := "provide means to hold craft alongside for drill disembarkation", quote := "If a davit-launched survival craft or" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s133.110», "i", some 14⟩, rules := [{ kind := .duty, who := "OSV", what := "provide means to hold craft alongside for drill disembarkation", quote := "If a davit-launched survival craft or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s133_120 : Coverage :=
@@ -170,7 +170,7 @@ noncomputable def c_s133_150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s133.150», "g/6", some 26⟩, rules := [{ kind := .duty, who := "davit-launched liferaft", what := "be boardable by full complement within 3 minutes", when := "instruction to board is given", quote := "Each davit-launched liferaft can be boarded" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s133.150», "g/7", some 27⟩, rules := [{ kind := .duty, who := "OSV", what := "illuminate craft, appliance, and water with emergency power", when := "during preparation and launching", quote := "During preparation and launching, the survival craft," }] },
       { loc := ⟨UsLaw.Cfr.T46.«s133.150», "h", some 28⟩, rules := [{ kind := .duty, who := "launching mechanism", what := "be actuatable by one person from deck and craft", quote := "Each launching mechanism must be arranged so" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s133.150», "h/i", some 29⟩, rules := [{ kind := .duty, who := "OSV", what := "provide means outside machinery space preventing water discharge onto craft", quote := "Means must be provided outside the machinery" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s133.150», "i", some 29⟩, rules := [{ kind := .duty, who := "OSV", what := "provide means outside machinery space preventing water discharge onto craft", quote := "Means must be provided outside the machinery" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s133_153 : Coverage :=
@@ -1119,7 +1119,7 @@ noncomputable def c_s138_215 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s138.215», "f", some 5⟩, rules := [{ kind := .duty, who := "TSMS", what := "include procedures for internal auditing of shoreside and vessels", quote := "Procedures for internal auditing of the TSMS," }] },
       { loc := ⟨UsLaw.Cfr.T46.«s138.215», "g", some 6⟩, rules := [{ kind := .duty, who := "TSMS", what := "include procedures for external audits", quote := "Procedures for external audits" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s138.215», "h", some 7⟩, rules := [{ kind := .duty, who := "TSMS", what := "include procedures for audit reviews and correcting non-conformities", quote := "Procedures for management review of internal and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s138.215», "h/i", some 8⟩, rules := [{ kind := .duty, who := "TSMS", what := "include procedures to evaluate personnel recommendations", quote := "Procedures to evaluate recommendations made by management" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s138.215», "i", some 8⟩, rules := [{ kind := .duty, who := "TSMS", what := "include procedures to evaluate personnel recommendations", quote := "Procedures to evaluate recommendations made by management" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s138_220 : Coverage :=

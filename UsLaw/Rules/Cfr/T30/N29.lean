@@ -839,7 +839,7 @@ noncomputable def c_s203_69 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s203.69», "g", some 9⟩, rules := [{ kind := .right, who := "applicant", what := "receive royalty suspension volume above minimum if needed for viability", quote := "You will get a royalty suspension volume above the minimum" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.69», "h", some 10⟩, rules := [{ kind := .effect, who := "expansion project", what := "minimum suspension volume equals 10 percent median resources plus § 203.66 volumes", refs := [⟨UsLaw.Cfr.T30.«s203.66», "", none⟩], quote := "minimum royalty suspension volume equals 10 percent of the median" },
         { kind := .duty, who := "BSEE", what := "grant royalty suspension volume necessary to make expansion economic", cond := ["expansion project is economic only with more relief"], quote := "determine and grant you the royalty suspension volume" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "h/i", some 11⟩, rules := [{ kind := .effect, who := "royalty suspension volume", what := "continue through end of month cumulative production reaches volume", quote := "continue through the end of the month in which cumulative production" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "i", some 11⟩, rules := [{ kind := .effect, who := "royalty suspension volume", what := "continue through end of month cumulative production reaches volume", quote := "continue through the end of the month in which cumulative production" },
         { kind := .duty, who := "lessee", what := "calculate cumulative production from all entitled leases in field/project", quote := "You must calculate cumulative production from all the leases" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
@@ -1004,7 +1004,7 @@ noncomputable def c_s203_83 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s203.83», "f", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide information on non-US royalties, payments, and relief-based reductions", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "Full information as to whether you" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.83», "g", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "state type of royalty relief requested", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "type of royalty relief you are" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.83», "h", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "confirm BOEM approved DOCD or supplemental DOCD", scope := "Deep Water expansion project applications", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "Confirmation that BOEM approved a DOCD" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.83», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "provide narrative description and timing of capital activities and effects", scope := "Deep Water applications", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "narrative description of the development activities" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s203.83», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "provide narrative description and timing of capital activities and effects", scope := "Deep Water applications", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "narrative description of the development activities" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s203_84 : Coverage :=

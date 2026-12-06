@@ -539,7 +539,7 @@ noncomputable def c_s115_241 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s115.241», "f", some 14⟩, rules := [{ kind := .duty, who := "facility", what := "reassess resident's risk based on additional relevant information", when := "within 30 days of arrival", quote := "facility will reassess the resident's risk" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s115.241», "g", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "reassess resident's risk level when warranted", when := "referral, request, incident, or new information", quote := "resident's risk level shall be reassessed" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s115.241», "h", some 16⟩, rules := [{ kind := .prohibition, who := "facility", what := "discipline residents for not answering specified screening questions", refs := [⟨UsLaw.Cfr.T28.«s115.241», "d/1", some 4⟩, ⟨UsLaw.Cfr.T28.«s115.241», "d/7", some 10⟩, ⟨UsLaw.Cfr.T28.«s115.241», "d/8", some 11⟩, ⟨UsLaw.Cfr.T28.«s115.241», "d/9", some 12⟩], quote := "Residents may not be disciplined for refusing" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s115.241», "h/i", some 17⟩, rules := [{ kind := .duty, who := "agency", what := "implement controls on disseminating screening question responses", quote := "agency shall implement appropriate controls on the" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s115.241», "i", some 17⟩, rules := [{ kind := .duty, who := "agency", what := "implement controls on disseminating screening question responses", quote := "agency shall implement appropriate controls on the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s115_242 : Coverage :=

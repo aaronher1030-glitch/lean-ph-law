@@ -207,7 +207,7 @@ noncomputable def c_s2200_93 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s2200.93», "f", some 11⟩, rules := [{ kind := .duty, who := "filer", what := "comply with formatting, paper size, typeface, and margin rules", amt := "12-point text, 11-point footnotes, 1.5-inch margins", quote := "typeface of text being no smaller" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2200.93», "g", some 12⟩, rules := [{ kind := .duty, who := "filer", what := "include table of contents in brief exceeding 15 pages", cond := ["brief in excess of 15 pages"], amt := "15 pages", quote := "brief in excess of 15 pages" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2200.93», "h", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "return briefs failing to meet length and format requirements", refs := [⟨UsLaw.Cfr.T29.«s2200.93», "e", some 10⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "f", some 11⟩], quote := "return briefs that do not meet" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2200.93», "h/i", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "allow amicus curiae brief meeting criteria and specified requirements", refs := [⟨UsLaw.Cfr.T29.«s2200.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "c", some 8⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "d", some 9⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "e", some 10⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "f", some 11⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "g", some 12⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "h", some 13⟩], quote := "Commission may allow a brief of" },
+      { loc := ⟨UsLaw.Cfr.T29.«s2200.93», "i", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "allow amicus curiae brief meeting criteria and specified requirements", refs := [⟨UsLaw.Cfr.T29.«s2200.24», "", none⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "c", some 8⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "d", some 9⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "e", some 10⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "f", some 11⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "g", some 12⟩, ⟨UsLaw.Cfr.T29.«s2200.93», "h", some 13⟩], quote := "Commission may allow a brief of" },
         { kind := .prohibition, who := "amicus curiae", what := "file a reply brief", quote := "No reply brief of an amicus" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
@@ -396,7 +396,7 @@ noncomputable def c_s2201_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s2201.6», "f", some 18⟩, rules := [{ kind := .duty, who := "FOIA Disclosure Officer", what := "provide written notice of denial with reasons and appeal rights", refs := [⟨UsLaw.Cfr.T29.«s2201.9», "", none⟩, ⟨UsLaw.Cfr.T29.«s2201.10», "", none⟩, ⟨UsLaw.Cfr.T29.«s2201.8», "f", some 17⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.6», "g", some 19⟩, rules := [{ kind := .duty, who := "FOIA Disclosure Officer", what := "provide written justification for deletions within records", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.6», "h", some 20⟩, rules := [{ kind := .duty, who := "FOIA Disclosure Officer", what := "assign individualized tracking number and provide to requester", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2201.6», "h/i", some 21⟩, rules := [{ kind := .procedure, who := "OSHRC", what := "include records in possession on search start date", exc := ["OSHRC informs requester of other date"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2201.6», "i", some 21⟩, rules := [{ kind := .procedure, who := "OSHRC", what := "include records in possession on search start date", exc := ["OSHRC informs requester of other date"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s2201_7 : Coverage :=
@@ -420,7 +420,7 @@ noncomputable def c_s2201_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s2201.7», "f", some 11⟩, rules := [{ kind := .duty, who := "OSHRC", what := "consider submitter's objections and grounds in deciding disclosure", quote := "OSHRC shall consider a submitter's" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.7», "g", some 12⟩, rules := [{ kind := .duty, who := "OSHRC", what := "provide submitter written notice of disclosure decision over objection", quote := "OSHRC shall provide the submitter" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.7», "h", some 13⟩, rules := [{ kind := .duty, who := "OSHRC", what := "promptly notify submitter when requester files lawsuit compelling disclosure", quote := "OSHRC shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2201.7», "h/i", some 14⟩, rules := [{ kind := .duty, who := "OSHRC", what := "notify requester upon submitter notice, intent to disclose, or submitter lawsuit", quote := "OSHRC shall notify the requester" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2201.7», "i", some 14⟩, rules := [{ kind := .duty, who := "OSHRC", what := "notify requester upon submitter notice, intent to disclose, or submitter lawsuit", quote := "OSHRC shall notify the requester" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s2201_8 : Coverage :=
@@ -450,7 +450,7 @@ noncomputable def c_s2201_8 : Coverage :=
         { kind := .duty, who := "FOIA Disclosure Officer", what := "require full payment, interest, and full advance payment before processing", cond := ["requester previously failed to pay fee within 30 days of billing"], amt := "30 days", refs := [⟨UsLaw.Cfr.T29.«s2201.8», "h", some 19⟩], quote := "FOIA Disclosure Officer shall require" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.8», "g", some 18⟩, rules := [{ kind := .duty, who := "FOIA Disclosure Officer", what := "assess direct costs if services not required by FOIA are requested", quote := "FOIA Disclosure Officer shall assess" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s2201.8», "h", some 19⟩, rules := [{ kind := .duty, who := "Office of the Executive Director", what := "assess interest charges on unpaid bills starting thirty-first day after billing", when := "starting 31st day after billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Commission's Office of the Executive" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s2201.8», "h/i", some 20⟩, rules := [{ kind := .power, who := "Office of the Executive Director", what := "use debt collection procedures if bills unpaid 60 days after notice", when := "60 days after notice mailing", quote := "Commission's Office of the Executive" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s2201.8», "i", some 20⟩, rules := [{ kind := .power, who := "Office of the Executive Director", what := "use debt collection procedures if bills unpaid 60 days after notice", when := "60 days after notice mailing", quote := "Commission's Office of the Executive" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s2201_9 : Coverage :=

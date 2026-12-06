@@ -720,7 +720,7 @@ noncomputable def c_s141_45 : Coverage :=
 noncomputable def c_s141_46 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s141.46»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "provide written disclosure statement containing required credit terms", when := "upon approval of credit application", refs := [⟨UsLaw.Cfr.T25.«s141.46», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.46», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.46», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.46», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.46», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.46», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.46», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.46», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s141.46», "h/i", some 8⟩], quote := "Upon approval of a credit application the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "", none⟩, rules := [{ kind := .duty, who := "lender", what := "provide written disclosure statement containing required credit terms", when := "upon approval of credit application", refs := [⟨UsLaw.Cfr.T25.«s141.46», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s141.46», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s141.46», "c", some 2⟩, ⟨UsLaw.Cfr.T25.«s141.46», "d", some 3⟩, ⟨UsLaw.Cfr.T25.«s141.46», "e", some 4⟩, ⟨UsLaw.Cfr.T25.«s141.46», "f", some 5⟩, ⟨UsLaw.Cfr.T25.«s141.46», "g", some 6⟩, ⟨UsLaw.Cfr.T25.«s141.46», "h", some 7⟩, ⟨UsLaw.Cfr.T25.«s141.46», "i", some 8⟩], quote := "Upon approval of a credit application the" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "c", some 2⟩, rules := [] },
@@ -729,7 +729,7 @@ noncomputable def c_s141_46 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s141.46», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s141.46», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s141_47 : Coverage :=

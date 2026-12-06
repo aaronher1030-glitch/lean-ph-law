@@ -613,7 +613,7 @@ noncomputable def c_s35_130 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s35.130», "f", some 29⟩, rules := [{ kind := .prohibition, who := "public entity", what := "place surcharge on individuals with disabilities for required measures", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s35.130», "g", some 30⟩, rules := [{ kind := .prohibition, who := "public entity", what := "deny equal services because of association with individual with disability", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s35.130», "h", some 31⟩, rules := [{ kind := .permission, who := "public entity", what := "impose legitimate safety requirements based on actual risks", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s35.130», "h/i", some 32⟩, rules := [{ kind := .effect, who := "individual without disability", what := "no claim for discrimination based on lack of disability", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s35.130», "i", some 32⟩, rules := [{ kind := .effect, who := "individual without disability", what := "no claim for discrimination based on lack of disability", quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s35_131 : Coverage :=

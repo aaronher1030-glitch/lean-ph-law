@@ -21,6 +21,23 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N121
 open UsLaw
 
+noncomputable def c_s62_15120 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s62.15120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include 11 specified operating procedures in plant manual", refs := [⟨UsLaw.Cfr.T40.«s62.15120», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "i", some 8⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "j", some 9⟩, ⟨UsLaw.Cfr.T40.«s62.15120», "k", some 10⟩], quote := "include 11 items in the operating" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s62.15120», "k", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
 noncomputable def c_s62_15125 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s62.15125»,
     items := [
@@ -2212,19 +2229,12 @@ noncomputable def c_s62_1950 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s62.1950», "d/2/ii", some 7⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s62_1951 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s62.1951»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s62.1951», "a", some 0⟩, rules := [{ kind := .effect, who := "Delaware solid waste landfills plan", what := "applies to specified existing municipal solid waste landfills", scope := "State of Delaware", refs := [⟨UsLaw.Cfr.T40.«s62.1950», "a", some 0⟩], quote := "The plan in § 62.1950(a) applies to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s62.1951», "b", some 1⟩, rules := [{ kind := .effect, who := "Delaware solid waste landfills plan", what := "applies to existing municipal landfills commenced before July 18, 2014", scope := "State of Delaware", refs := [⟨UsLaw.Cfr.T40.«s62.1950», "b", some 1⟩], quote := "The plan in § 62.1950(b) applies to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s62_15125, c_s62_15130, c_s62_15135, c_s62_15140, c_s62_15145, c_s62_15150, c_s62_15155, c_s62_15160, c_s62_15165, c_s62_15170, c_s62_15175, c_s62_15180, c_s62_15185, c_s62_15190, c_s62_15195, c_s62_15200, c_s62_15205, c_s62_15210, c_s62_15215, c_s62_15220, c_s62_15225, c_s62_15230, c_s62_15235, c_s62_15240, c_s62_15245, c_s62_15250, c_s62_15255, c_s62_15260, c_s62_15265, c_s62_15270, c_s62_15275, c_s62_15280, c_s62_15285, c_s62_15290, c_s62_15295, c_s62_15300, c_s62_15305, c_s62_15310, c_s62_15315, c_s62_15320, c_s62_15325, c_s62_15330, c_s62_15335, c_s62_15340, c_s62_15345, c_s62_15350, c_s62_15355, c_s62_15360, c_s62_15365, c_s62_15370, c_s62_15375, c_s62_15380, c_s62_15385, c_s62_15390, c_s62_15395, c_s62_15400, c_s62_15405, c_s62_15410, c_s62_15855, c_s62_15860, c_s62_15865, c_s62_15870, c_s62_15875, c_s62_15885, c_s62_15890, c_s62_15895, c_s62_15900, c_s62_15905, c_s62_15910, c_s62_15915, c_s62_15920, c_s62_15925, c_s62_15930, c_s62_15935, c_s62_15940, c_s62_15945, c_s62_15950, c_s62_15955, c_s62_15960, c_s62_15965, c_s62_15970, c_s62_15980, c_s62_15985, c_s62_15990, c_s62_15995, c_s62_1600, c_s62_16000, c_s62_16005, c_s62_16010, c_s62_16015, c_s62_16020, c_s62_16025, c_s62_16030, c_s62_16035, c_s62_16040, c_s62_16045, c_s62_16050, c_s62_1625, c_s62_1650, c_s62_16710, c_s62_16711, c_s62_16712, c_s62_16714, c_s62_16716, c_s62_16718, c_s62_16720, c_s62_16722, c_s62_16724, c_s62_16726, c_s62_16728, c_s62_16730, c_s62_1700, c_s62_1725, c_s62_1750, c_s62_1850, c_s62_1875, c_s62_1900, c_s62_1925, c_s62_1950, c_s62_1951]
+noncomputable def all : List Coverage := [c_s62_15120, c_s62_15125, c_s62_15130, c_s62_15135, c_s62_15140, c_s62_15145, c_s62_15150, c_s62_15155, c_s62_15160, c_s62_15165, c_s62_15170, c_s62_15175, c_s62_15180, c_s62_15185, c_s62_15190, c_s62_15195, c_s62_15200, c_s62_15205, c_s62_15210, c_s62_15215, c_s62_15220, c_s62_15225, c_s62_15230, c_s62_15235, c_s62_15240, c_s62_15245, c_s62_15250, c_s62_15255, c_s62_15260, c_s62_15265, c_s62_15270, c_s62_15275, c_s62_15280, c_s62_15285, c_s62_15290, c_s62_15295, c_s62_15300, c_s62_15305, c_s62_15310, c_s62_15315, c_s62_15320, c_s62_15325, c_s62_15330, c_s62_15335, c_s62_15340, c_s62_15345, c_s62_15350, c_s62_15355, c_s62_15360, c_s62_15365, c_s62_15370, c_s62_15375, c_s62_15380, c_s62_15385, c_s62_15390, c_s62_15395, c_s62_15400, c_s62_15405, c_s62_15410, c_s62_15855, c_s62_15860, c_s62_15865, c_s62_15870, c_s62_15875, c_s62_15885, c_s62_15890, c_s62_15895, c_s62_15900, c_s62_15905, c_s62_15910, c_s62_15915, c_s62_15920, c_s62_15925, c_s62_15930, c_s62_15935, c_s62_15940, c_s62_15945, c_s62_15950, c_s62_15955, c_s62_15960, c_s62_15965, c_s62_15970, c_s62_15980, c_s62_15985, c_s62_15990, c_s62_15995, c_s62_1600, c_s62_16000, c_s62_16005, c_s62_16010, c_s62_16015, c_s62_16020, c_s62_16025, c_s62_16030, c_s62_16035, c_s62_16040, c_s62_16045, c_s62_16050, c_s62_1625, c_s62_1650, c_s62_16710, c_s62_16711, c_s62_16712, c_s62_16714, c_s62_16716, c_s62_16718, c_s62_16720, c_s62_16722, c_s62_16724, c_s62_16726, c_s62_16728, c_s62_16730, c_s62_1700, c_s62_1725, c_s62_1750, c_s62_1850, c_s62_1875, c_s62_1900, c_s62_1925, c_s62_1950]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s62_15125, c_s62_15130, c_s62_15135, c_s62_15140, c_s62_15145, c_s62_15150, c_s62_15155, c_s62_15160, c_s62_15165, c_s62_15170, c_s62_15175, c_s62_15180, c_s62_15185, c_s62_15190, c_s62_15195, c_s62_15200, c_s62_15205, c_s62_15210, c_s62_15215, c_s62_15220, c_s62_15225, c_s62_15230, c_s62_15235, c_s62_15240, c_s62_15245, c_s62_15250, c_s62_15255, c_s62_15260, c_s62_15265, c_s62_15270, c_s62_15275, c_s62_15280, c_s62_15285, c_s62_15290, c_s62_15295, c_s62_15300, c_s62_15305, c_s62_15310, c_s62_15315, c_s62_15320, c_s62_15325, c_s62_15330, c_s62_15335, c_s62_15340].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s62_15120, c_s62_15125, c_s62_15130, c_s62_15135, c_s62_15140, c_s62_15145, c_s62_15150, c_s62_15155, c_s62_15160, c_s62_15165, c_s62_15170, c_s62_15175, c_s62_15180, c_s62_15185, c_s62_15190, c_s62_15195, c_s62_15200, c_s62_15205, c_s62_15210, c_s62_15215, c_s62_15220, c_s62_15225, c_s62_15230, c_s62_15235, c_s62_15240, c_s62_15245, c_s62_15250, c_s62_15255, c_s62_15260, c_s62_15265, c_s62_15270, c_s62_15275, c_s62_15280, c_s62_15285, c_s62_15290, c_s62_15295, c_s62_15300, c_s62_15305, c_s62_15310, c_s62_15315, c_s62_15320, c_s62_15325, c_s62_15330, c_s62_15335, c_s62_15340].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s62_15345, c_s62_15350, c_s62_15355, c_s62_15360, c_s62_15365, c_s62_15370, c_s62_15375, c_s62_15380, c_s62_15385, c_s62_15390, c_s62_15395, c_s62_15400, c_s62_15405, c_s62_15410, c_s62_15855, c_s62_15860, c_s62_15865, c_s62_15870, c_s62_15875, c_s62_15885, c_s62_15890, c_s62_15895, c_s62_15900, c_s62_15905, c_s62_15910, c_s62_15915, c_s62_15920, c_s62_15925, c_s62_15930, c_s62_15935, c_s62_15940, c_s62_15945, c_s62_15950, c_s62_15955, c_s62_15960, c_s62_15965, c_s62_15970, c_s62_15980, c_s62_15985, c_s62_15990, c_s62_15995, c_s62_1600].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s62_16000, c_s62_16005, c_s62_16010, c_s62_16015, c_s62_16020, c_s62_16025, c_s62_16030].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s62_16035, c_s62_16040, c_s62_16045, c_s62_16050, c_s62_1625, c_s62_1650, c_s62_16710, c_s62_16711, c_s62_16712, c_s62_16714, c_s62_16716, c_s62_16718, c_s62_16720, c_s62_16722, c_s62_16724].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s62_16726, c_s62_16728, c_s62_16730, c_s62_1700, c_s62_1725, c_s62_1750, c_s62_1850, c_s62_1875, c_s62_1900, c_s62_1925, c_s62_1950, c_s62_1951].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s62_16726, c_s62_16728, c_s62_16730, c_s62_1700, c_s62_1725, c_s62_1750, c_s62_1850, c_s62_1875, c_s62_1900, c_s62_1925, c_s62_1950].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N121

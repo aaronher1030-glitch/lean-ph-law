@@ -118,7 +118,7 @@ noncomputable def c_s955_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s955.31», "g", some 6⟩, rules := [{ kind := .duty, who := "committee", what := "submit budget, report, and assessment recommendation to Secretary", when := "prior to fiscal period", refs := [⟨UsLaw.Cfr.T7.«s955.1», "", none⟩, ⟨UsLaw.Cfr.T7.«s955.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s955.31», "h", some 7⟩, rules := [{ kind := .duty, who := "committee", what := "have books audited by CPA at least once per fiscal period", refs := [⟨UsLaw.Cfr.T7.«s955.13», "", none⟩], quote := "" },
         { kind := .duty, who := "committee", what := "furnish audit report to Secretary and make available for inspection", refs := [⟨UsLaw.Cfr.T7.«s955.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s955.31», "h/i", some 8⟩, rules := [{ kind := .duty, who := "committee", what := "give Secretary same meeting notice given to members", refs := [⟨UsLaw.Cfr.T7.«s955.1», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s955.31», "i", some 8⟩, rules := [{ kind := .duty, who := "committee", what := "give Secretary same meeting notice given to members", refs := [⟨UsLaw.Cfr.T7.«s955.1», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s955_4 : Coverage :=
@@ -732,7 +732,7 @@ noncomputable def c_s956_63 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s956.63», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s956.63», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s956.63», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s956.63», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s956.63», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s956_64 : Coverage :=

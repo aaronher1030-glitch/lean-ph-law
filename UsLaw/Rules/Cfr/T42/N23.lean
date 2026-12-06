@@ -374,7 +374,7 @@ noncomputable def c_s483_75 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s483.75», "g/2/ii", some 40⟩, rules := [{ kind := .duty, who := "quality assessment and assurance committee", what := "develop and implement action plans to correct quality deficiencies", quote := "Develop and implement appropriate plans" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s483.75», "g/2/iii", some 41⟩, rules := [{ kind := .duty, who := "quality assessment and assurance committee", what := "regularly review data, including QAPI and drug reviews, and act", quote := "Regularly review and analyze data" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s483.75», "h", some 42⟩, rules := [{ kind := .prohibition, who := "State or Secretary", what := "require disclosure of committee records except for section compliance", refs := [⟨UsLaw.Cfr.T42.«s483.75», "", none⟩], quote := "may not require disclosure of" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s483.75», "h/i", some 43⟩, rules := [{ kind := .prohibition, who := "State or Secretary", what := "use committee good faith quality deficiency efforts as sanctions basis", quote := "will not be used as" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s483.75», "i", some 43⟩, rules := [{ kind := .prohibition, who := "State or Secretary", what := "use committee good faith quality deficiency efforts as sanctions basis", quote := "will not be used as" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43] }
 
 noncomputable def c_s483_80 : Coverage :=
@@ -575,7 +575,7 @@ noncomputable def c_s483_95 : Coverage :=
         { kind := .permission, who := "facility", what := "address special needs of residents in in-service training", scope := "nurse aides", quote := "may address the special needs of residents as" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s483.95», "g/4", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "address care of cognitively impaired", cond := ["nurse aides serve individuals with cognitive impairments"], quote := "also address the care of the cognitively impaired." }] },
       { loc := ⟨UsLaw.Cfr.T42.«s483.95», "h", some 16⟩, rules := [{ kind := .prohibition, who := "facility", what := "use individual as paid feeding assistant", exc := ["successfully completed State-approved training program"], refs := [⟨UsLaw.Cfr.T42.«s483.160», "", none⟩], quote := "A facility must not use any individual" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s483.95», "h/i", some 17⟩, rules := [{ kind := .duty, who := "facility", what := "provide behavioral health training per requirements and assessment", refs := [⟨UsLaw.Cfr.T42.«s483.40», "", none⟩, ⟨UsLaw.Cfr.T42.«s483.70», "e", some 10⟩], quote := "A facility must provide behavioral health training consistent" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s483.95», "i", some 17⟩, rules := [{ kind := .duty, who := "facility", what := "provide behavioral health training per requirements and assessment", refs := [⟨UsLaw.Cfr.T42.«s483.40», "", none⟩, ⟨UsLaw.Cfr.T42.«s483.70», "e", some 10⟩], quote := "A facility must provide behavioral health training consistent" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s484_1 : Coverage :=
@@ -1236,7 +1236,7 @@ noncomputable def c_s484_355 : Coverage :=
 noncomputable def c_s484_358 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s484.358»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s484.358», "", none⟩, rules := [{ kind := .power, who := "CMS", what := "remove quality measure from expanded HHVBP Model", refs := [⟨UsLaw.Cfr.T42.«s484.358», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s484.358», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s484.358», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s484.358», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s484.358», "e", some 4⟩, ⟨UsLaw.Cfr.T42.«s484.358», "f", some 5⟩, ⟨UsLaw.Cfr.T42.«s484.358», "g", some 6⟩, ⟨UsLaw.Cfr.T42.«s484.358», "h", some 7⟩, ⟨UsLaw.Cfr.T42.«s484.358», "h/i", some 8⟩], quote := "CMS may remove a quality measure" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s484.358», "", none⟩, rules := [{ kind := .power, who := "CMS", what := "remove quality measure from expanded HHVBP Model", refs := [⟨UsLaw.Cfr.T42.«s484.358», "a", some 0⟩, ⟨UsLaw.Cfr.T42.«s484.358», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s484.358», "c", some 2⟩, ⟨UsLaw.Cfr.T42.«s484.358», "d", some 3⟩, ⟨UsLaw.Cfr.T42.«s484.358», "e", some 4⟩, ⟨UsLaw.Cfr.T42.«s484.358», "f", some 5⟩, ⟨UsLaw.Cfr.T42.«s484.358», "g", some 6⟩, ⟨UsLaw.Cfr.T42.«s484.358», "h", some 7⟩, ⟨UsLaw.Cfr.T42.«s484.358», "i", some 8⟩], quote := "CMS may remove a quality measure" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "c", some 2⟩, rules := [] },
@@ -1245,7 +1245,7 @@ noncomputable def c_s484_358 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s484.358», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s484.358», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s484.358», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s484_360 : Coverage :=

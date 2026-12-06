@@ -332,7 +332,7 @@ noncomputable def c_s334_850 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s334.850», "f", some 15⟩, rules := [{ kind := .procedure, who := "enforcing officer", what := "display red flags, maintain patrols, and publish notices", scope := "Danger Areas I and II", refs := [⟨UsLaw.Cfr.T33.«s334.850», "e", some 12⟩], quote := "red flags will be flown from" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s334.850», "g", some 22⟩, rules := [{ kind := .duty, who := "fishermen", what := "obtain written permits to set fixed nets", scope := "danger zone", quote := "required in every instance to have" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s334.850», "h", some 23⟩, rules := [{ kind := .prohibition, who := "anyone", what := "discharge phosphorus or poisonous chemicals injurious to wildlife", scope := "waters of the areas", quote := "No phosphorus or other poisonous chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s334.850», "h/i", some 24⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "review regulations annually to consider further limitations", when := "annually", scope := "danger zone", quote := "reviewed annually by the Department of" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s334.850», "i", some 24⟩, rules := [{ kind := .duty, who := "Department of the Army", what := "review regulations annually to consider further limitations", when := "annually", scope := "danger zone", quote := "reviewed annually by the Department of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 22, some 23, some 24] }
 
 noncomputable def c_s334_855 : Coverage :=
@@ -773,7 +773,7 @@ noncomputable def c_s337_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s337.6», "f", some 5⟩, rules := [{ kind := .procedure, who := "Corps of Engineers", what := "include district engineer findings and conclusions on proposed project", quote := "district engineer's findings and conclusions" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s337.6», "g", some 6⟩, rules := [{ kind := .procedure, who := "district engineer", what := "date and sign SOF unless referral to higher authority required", exc := ["requiring referral to higher authority"], quote := "dated and signed by the district" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s337.6», "h", some 7⟩, rules := [{ kind := .duty, who := "district engineer", what := "forward SOF copy to US Coast Guard District Commander", cond := ["activity involves ocean disposal dredged material"], quote := "will forward a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s337.6», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "incorporate FONSI or ROD into SOF", quote := "may be incorporated into the SOF" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s337.6», "i", some 8⟩, rules := [{ kind := .permission, who := "Corps of Engineers", what := "incorporate FONSI or ROD into SOF", quote := "may be incorporated into the SOF" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s337_7 : Coverage :=

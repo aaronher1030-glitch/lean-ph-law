@@ -257,7 +257,7 @@ noncomputable def c_s2400_55 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2400.55», "f", some 5⟩, rules := [{ kind := .procedure, who := "Fellow", what := "submit amount and nature of income from other grants", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2400.55», "g", some 6⟩, rules := [{ kind := .procedure, who := "Fellow", what := "submit information about degree requirements and required credits", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2400.55», "h", some 7⟩, rules := [{ kind := .procedure, who := "Fellow", what := "submit statement of university willingness to transfer 6 Institute credits", refs := [⟨UsLaw.Cfr.T45.«s2400.51», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2400.55», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "Fellow", what := "submit full Plan of Study and, for Senior Fellows, employment evidence", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2400.55», "i", some 8⟩, rules := [{ kind := .procedure, who := "Fellow", what := "submit full Plan of Study and, for Senior Fellows, employment evidence", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2400_56 : Coverage :=

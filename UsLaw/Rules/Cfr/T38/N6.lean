@@ -486,7 +486,7 @@ noncomputable def c_s18_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s18.13», "f/4", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s18.13», "g", some 18⟩, rules := [{ kind := .definition, who := "facility", what := "structures, equipment, real or personal property, or interests", quote := "term facility includes all or any portion" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s18.13», "h", some 19⟩, rules := [{ kind := .definition, who := "recipient", what := "entity or individual receiving Federal financial assistance", quote := "term recipient means any State, political" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s18.13», "h/i", some 20⟩, rules := [{ kind := .definition, who := "applicant", what := "person submitting application, request, or plan for assistance", quote := "term applicant means a person who" },
+      { loc := ⟨UsLaw.Cfr.T38.«s18.13», "i", some 20⟩, rules := [{ kind := .definition, who := "applicant", what := "person submitting application, request, or plan for assistance", quote := "term applicant means a person who" },
         { kind := .definition, who := "application", what := "application, request, or plan submitted by applicant", quote := "application means such an application, request" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 

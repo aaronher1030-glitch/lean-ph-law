@@ -635,7 +635,7 @@ noncomputable def c_s789_61 : Coverage :=
         { kind := .duty, who := "appellant", what := "pay printed transcript expenses", cond := ["hearing officer decides printed transcript necessary"], quote := "transcript expenses must be paid by" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s789.61», "g", some 8⟩, rules := [{ kind := .power, who := "Farm Service Agency Administrator", what := "consider appeal information, recommendations, or consult others", when := "determining an appeal", quote := "Farm Service Agency Administrator may consider" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s789.61», "h", some 9⟩, rules := [{ kind := .effect, who := "appeal submission", what := "does not relieve obligation to comply", exc := ["relief granted in writing by Administrator"], quote := "submission of an appeal under this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "h/i", some 10⟩, rules := [{ kind := .duty, who := "Farm Service Agency Administrator", what := "decide appeal within 5 days, or 1 day for emergency", amt := "5 days, or 1 day", quote := "decision of the Farm Service Agency" },
+      { loc := ⟨UsLaw.Cfr.T7.«s789.61», "i", some 10⟩, rules := [{ kind := .duty, who := "Farm Service Agency Administrator", what := "decide appeal within 5 days, or 1 day for emergency", amt := "5 days, or 1 day", quote := "decision of the Farm Service Agency" },
         { kind := .duty, who := "Farm Service Agency Administrator", what := "issue written statement of reasons to appellant", quote := "Administrator will issue a written statement" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 

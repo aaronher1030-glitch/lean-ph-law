@@ -1215,7 +1215,7 @@ noncomputable def c_s84_174 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s84.174», "f/3", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "continue test until minimum efficiency or 200 mg challenge", quote := "test will continue until minimum efficiency" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s84.174», "g", some 11⟩, rules := [{ kind := .duty, who := "test aerosols", what := "meet specified particle size distribution and standard deviation", quote := "sodium chloride test aerosol will have" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s84.174», "h", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "monitor and record filter efficiency throughout test", quote := "efficiency of the filter will be" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s84.174», "h/i", some 13⟩, rules := [{ kind := .duty, who := "non-powered particulate filters", what := "achieve minimum efficiency required for filter series", quote := "must be equal to or greater" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s84.174», "i", some 13⟩, rules := [{ kind := .duty, who := "non-powered particulate filters", what := "achieve minimum efficiency required for filter series", quote := "must be equal to or greater" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s84_175 : Coverage :=

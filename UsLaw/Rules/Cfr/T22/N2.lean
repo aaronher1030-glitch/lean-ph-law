@@ -13,6 +13,7 @@ import UsLaw.Usc.T22.S6
 import UsLaw.Usc.T22.S9
 import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T42.S23
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S0
@@ -20,6 +21,14 @@ import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T22.N2
 open UsLaw
+
+noncomputable def c_s1008_650 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s1008.650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s1008.650», "", none⟩, rules := [{ kind := .definition, who := "grant", what := "award transferring value to recipient without expected substantial Federal involvement", refs := [⟨UsLaw.Usc.T31.«s6304», "", none⟩, ⟨UsLaw.Cfr.T22.«s1008.650», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s1008.650», "b", some 1⟩], quote := "Grant means an award of financial" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s1008.650», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s1008.650», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
 
 noncomputable def c_s1008_655 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s1008.655»,
@@ -213,7 +222,7 @@ noncomputable def c_s103_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s103.7», "g", some 6⟩, rules := [{ kind := .duty, who := "respondent", what := "submit request, answer, and evidence in English", quote := "must be submitted in English" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s103.7», "h", some 7⟩, rules := [{ kind := .effect, who := "respondent", what := "deem failure to timely file waiver of appearance right", quote := "constitutes a waiver of the respondent's" },
         { kind := .duty, who := "Secretary", what := "sign proposed order making it final and unappealable", cond := ["no hearing requested and no answer provided"], quote := "will sign the proposed order, which" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s103.7», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "Department of State", what := "govern administrative hearing procedures under CWCR", quote := "procedures that apply when a hearing" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s103.7», "i", some 8⟩, rules := [{ kind := .procedure, who := "Department of State", what := "govern administrative hearing procedures under CWCR", quote := "procedures that apply when a hearing" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s103_8 : Coverage :=
@@ -815,7 +824,7 @@ noncomputable def c_s1102_4 : Coverage :=
         { kind := .effect, who := "Section", what := "FOIA response time limit begins only after payment received", when := "Section acts under (f)(1) or (f)(2)", refs := [⟨UsLaw.Cfr.T22.«s1102.4», "f/1", some 19⟩, ⟨UsLaw.Cfr.T22.«s1102.4», "f/2", some 20⟩], quote := "administrative time limit prescribed in subsection" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s1102.4», "g", some 21⟩, rules := [{ kind := .power, who := "Section", what := "disclose to consumer reporting agencies and use collection agencies", quote := "Section reserves the right to disclose" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s1102.4», "h", some 22⟩, rules := [{ kind := .prohibition, who := "Section", what := "bill fees under $10", amt := "$10.00", quote := "No fees under $10 will be" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s1102.4», "h/i", some 23⟩, rules := [{ kind := .procedure, who := "requester", what := "pay fees by check or money order to Finance Office", quote := "Requester should pay fees by check" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s1102.4», "i", some 23⟩, rules := [{ kind := .procedure, who := "requester", what := "pay fees by check or money order to Finance Office", quote := "Requester should pay fees by check" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1102_5 : Coverage :=
@@ -1625,7 +1634,7 @@ noncomputable def c_s120_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s120.40», "g", some 8⟩, rules := [{ kind := .definition, who := "Software", what := "system functional design, logic, algorithms, and programs", quote := "Software includes but is not limited to" },
         { kind := .procedure, who := "exporter", what := "apply under part 125 when exporting software only", exc := ["software specifically enumerated in § 121.1"], refs := [⟨UsLaw.Cfr.T22.«s121.1», "", none⟩], quote := "apply for a license pursuant to" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s120.40», "h", some 9⟩, rules := [{ kind := .definition, who := "System", what := "combination of items operating together for function", quote := "A system is a combination of" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.40», "h/i", some 10⟩, rules := [{ kind := .definition, who := "Equipment", what := "combination operating together for end-item or system", quote := "Equipment is a combination of parts" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s120.40», "i", some 10⟩, rules := [{ kind := .definition, who := "Equipment", what := "combination operating together for end-item or system", quote := "Equipment is a combination of parts" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s120_41 : Coverage :=
@@ -1667,8 +1676,8 @@ noncomputable def c_s120_43 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s120.43», "e", some 6⟩, rules := [{ kind := .definition, who := "manufacturing know-how", what := "detailed manufacturing processes and techniques to produce defense article", quote := "Manufacturing know-how includes information that" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s120.43», "f", some 7⟩, rules := [{ kind := .definition, who := "build-to-print", what := "consignee production from drawings without technical assistance", refs := [⟨UsLaw.Cfr.T22.«s120.43», "c", some 4⟩, ⟨UsLaw.Cfr.T22.«s120.43», "d", some 5⟩, ⟨UsLaw.Cfr.T22.«s120.43», "e", some 6⟩], quote := "Build-to-print means that a foreign consignee" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s120.43», "g", some 8⟩, rules := [{ kind := .definition, who := "build/design-to-specification", what := "consignee design and production from specifications without technical assistance", quote := "Build/design-to-specification means that a foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.43», "h", some 9⟩, rules := [{ kind := .definition, who := "basic research", what := "systemic study toward fundamental aspects of phenomena without specific applications", refs := [⟨UsLaw.Cfr.T22.«s120.43», "h/i", some 10⟩], quote := "Basic research means a systemic study" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.43», "h/i", some 10⟩, rules := [{ kind := .definition, who := "applied research", what := "systemic study to meet recognized need or apply knowledge toward production", quote := "Applied research means a systemic study" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s120.43», "h", some 9⟩, rules := [{ kind := .definition, who := "basic research", what := "systemic study toward fundamental aspects of phenomena without specific applications", refs := [⟨UsLaw.Cfr.T22.«s120.43», "i", some 10⟩], quote := "Basic research means a systemic study" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s120.43», "i", some 10⟩, rules := [{ kind := .definition, who := "applied research", what := "systemic study to meet recognized need or apply knowledge toward production", quote := "Applied research means a systemic study" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s120_45 : Coverage :=
@@ -1693,23 +1702,10 @@ noncomputable def c_s120_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s120.5», "c/3/iii", some 10⟩, rules := [{ kind := .permission, who := "Directorate of Defense Trade Controls", what := "grant license absent cooperation agreement", cond := ["not for use in naval propulsion plant"], refs := [⟨UsLaw.Cfr.T22.«s120.5», "c/3", some 7⟩], quote := "not for use in a naval" }] }],
     worded := [some 0, some 1, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s120_50 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s120.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/1", some 1⟩, rules := [{ kind := .definition, who := "export", what := "shipment or transmission of defense article out of United States", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "An actual shipment or transmission out" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/2", some 2⟩, rules := [{ kind := .definition, who := "export", what := "releasing or transferring technical data to foreign person in US", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "Releasing or otherwise transferring technical data" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/3", some 3⟩, rules := [{ kind := .definition, who := "export", what := "transferring registration, control, or ownership of aircraft, vessel, satellite to foreign person", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.62», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "Transferring registration, control, or ownership" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/4", some 4⟩, rules := [{ kind := .definition, who := "export", what := "releasing or transferring defense article to foreign embassy or mission in US", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "Releasing or otherwise transferring a defense" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/5", some 5⟩, rules := [{ kind := .definition, who := "export", what := "performing defense service for benefit of foreign person", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "Performing a defense service on behalf" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "a/6", some 6⟩, rules := [{ kind := .definition, who := "export", what := "release of previously encrypted technical data described in 120.56(a)(3) and (4)", exc := ["set forth in referenced sections"], refs := [⟨UsLaw.Cfr.T22.«s120.54», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.56», "a/3", some 3⟩, ⟨UsLaw.Cfr.T22.«s120.56», "a/4", some 4⟩, ⟨UsLaw.Cfr.T22.«s126.16», "", none⟩, ⟨UsLaw.Cfr.T22.«s126.17», "", none⟩], quote := "The release of previously encrypted technical" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s120.50», "b", some 7⟩, rules := [{ kind := .effect, who := "release in US of technical data to foreign person", what := "deemed export to all countries of foreign person's citizenship or residency", refs := [⟨UsLaw.Cfr.T22.«s120.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩], quote := "Any release in the United States" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def all : List Coverage := [c_s1008_655, c_s1008_660, c_s1008_665, c_s1008_670, c_s101_1, c_s101_2, c_s101_3, c_s101_4, c_s103_1, c_s103_10, c_s103_11, c_s103_12, c_s103_2, c_s103_3, c_s103_4, c_s103_5, c_s103_6, c_s103_7, c_s103_8, c_s103_9, c_s104_1, c_s104_2, c_s11_10, c_s11_20, c_s11_50, c_s11_60, c_s1100_1, c_s1101_1, c_s1101_10, c_s1101_11, c_s1101_12, c_s1101_13, c_s1101_14, c_s1101_15, c_s1101_16, c_s1101_17, c_s1101_2, c_s1101_3, c_s1101_4, c_s1101_5, c_s1101_6, c_s1101_7, c_s1101_8, c_s1101_9, c_s1102_1, c_s1102_10, c_s1102_2, c_s1102_3, c_s1102_4, c_s1102_5, c_s1102_6, c_s1102_7, c_s1102_8, c_s1102_9, c_s1103_101, c_s1103_102, c_s1103_103, c_s1103_110, c_s1103_111, c_s1103_130, c_s1103_140, c_s1103_149, c_s1103_150, c_s1103_151, c_s1103_160, c_s1103_170, c_s1104_1, c_s1104_10, c_s1104_11, c_s1104_12, c_s1104_13, c_s1104_14, c_s1104_15, c_s1104_16, c_s1104_17, c_s1104_18, c_s1104_2, c_s1104_3, c_s1104_4, c_s1104_5, c_s1104_6, c_s1104_7, c_s1104_8, c_s1104_9, c_s12_1, c_s12_2, c_s120_1, c_s120_10, c_s120_11, c_s120_12, c_s120_13, c_s120_14, c_s120_15, c_s120_16, c_s120_17, c_s120_18, c_s120_19, c_s120_2, c_s120_20, c_s120_21, c_s120_22, c_s120_23, c_s120_3, c_s120_30, c_s120_31, c_s120_32, c_s120_33, c_s120_34, c_s120_36, c_s120_37, c_s120_38, c_s120_39, c_s120_4, c_s120_40, c_s120_41, c_s120_42, c_s120_43, c_s120_45, c_s120_5, c_s120_50]
+noncomputable def all : List Coverage := [c_s1008_650, c_s1008_655, c_s1008_660, c_s1008_665, c_s1008_670, c_s101_1, c_s101_2, c_s101_3, c_s101_4, c_s103_1, c_s103_10, c_s103_11, c_s103_12, c_s103_2, c_s103_3, c_s103_4, c_s103_5, c_s103_6, c_s103_7, c_s103_8, c_s103_9, c_s104_1, c_s104_2, c_s11_10, c_s11_20, c_s11_50, c_s11_60, c_s1100_1, c_s1101_1, c_s1101_10, c_s1101_11, c_s1101_12, c_s1101_13, c_s1101_14, c_s1101_15, c_s1101_16, c_s1101_17, c_s1101_2, c_s1101_3, c_s1101_4, c_s1101_5, c_s1101_6, c_s1101_7, c_s1101_8, c_s1101_9, c_s1102_1, c_s1102_10, c_s1102_2, c_s1102_3, c_s1102_4, c_s1102_5, c_s1102_6, c_s1102_7, c_s1102_8, c_s1102_9, c_s1103_101, c_s1103_102, c_s1103_103, c_s1103_110, c_s1103_111, c_s1103_130, c_s1103_140, c_s1103_149, c_s1103_150, c_s1103_151, c_s1103_160, c_s1103_170, c_s1104_1, c_s1104_10, c_s1104_11, c_s1104_12, c_s1104_13, c_s1104_14, c_s1104_15, c_s1104_16, c_s1104_17, c_s1104_18, c_s1104_2, c_s1104_3, c_s1104_4, c_s1104_5, c_s1104_6, c_s1104_7, c_s1104_8, c_s1104_9, c_s12_1, c_s12_2, c_s120_1, c_s120_10, c_s120_11, c_s120_12, c_s120_13, c_s120_14, c_s120_15, c_s120_16, c_s120_17, c_s120_18, c_s120_19, c_s120_2, c_s120_20, c_s120_21, c_s120_22, c_s120_23, c_s120_3, c_s120_30, c_s120_31, c_s120_32, c_s120_33, c_s120_34, c_s120_36, c_s120_37, c_s120_38, c_s120_39, c_s120_4, c_s120_40, c_s120_41, c_s120_42, c_s120_43, c_s120_45, c_s120_5]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1008_655, c_s1008_660, c_s1008_665, c_s1008_670, c_s101_1, c_s101_2, c_s101_3, c_s101_4, c_s103_1, c_s103_10, c_s103_11, c_s103_12, c_s103_2, c_s103_3, c_s103_4, c_s103_5, c_s103_6, c_s103_7, c_s103_8, c_s103_9, c_s104_1, c_s104_2, c_s11_10, c_s11_20, c_s11_50, c_s11_60, c_s1100_1, c_s1101_1, c_s1101_10, c_s1101_11, c_s1101_12, c_s1101_13, c_s1101_14, c_s1101_15, c_s1101_16, c_s1101_17, c_s1101_2, c_s1101_3, c_s1101_4, c_s1101_5, c_s1101_6, c_s1101_7, c_s1101_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1008_650, c_s1008_655, c_s1008_660, c_s1008_665, c_s1008_670, c_s101_1, c_s101_2, c_s101_3, c_s101_4, c_s103_1, c_s103_10, c_s103_11, c_s103_12, c_s103_2, c_s103_3, c_s103_4, c_s103_5, c_s103_6, c_s103_7, c_s103_8, c_s103_9, c_s104_1, c_s104_2, c_s11_10, c_s11_20, c_s11_50, c_s11_60, c_s1100_1, c_s1101_1, c_s1101_10, c_s1101_11, c_s1101_12, c_s1101_13, c_s1101_14, c_s1101_15, c_s1101_16, c_s1101_17, c_s1101_2, c_s1101_3, c_s1101_4, c_s1101_5, c_s1101_6, c_s1101_7, c_s1101_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s1101_9, c_s1102_1, c_s1102_10, c_s1102_2, c_s1102_3, c_s1102_4, c_s1102_5, c_s1102_6, c_s1102_7, c_s1102_8, c_s1102_9, c_s1103_101, c_s1103_102, c_s1103_103, c_s1103_110, c_s1103_111, c_s1103_130, c_s1103_140, c_s1103_149, c_s1103_150, c_s1103_151, c_s1103_160, c_s1103_170, c_s1104_1, c_s1104_10, c_s1104_11, c_s1104_12, c_s1104_13, c_s1104_14, c_s1104_15, c_s1104_16, c_s1104_17, c_s1104_18, c_s1104_2, c_s1104_3, c_s1104_4, c_s1104_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1104_6, c_s1104_7, c_s1104_8, c_s1104_9, c_s12_1, c_s12_2, c_s120_1, c_s120_10, c_s120_11, c_s120_12, c_s120_13, c_s120_14, c_s120_15, c_s120_16, c_s120_17, c_s120_18, c_s120_19, c_s120_2, c_s120_20, c_s120_21, c_s120_22, c_s120_23, c_s120_3, c_s120_30, c_s120_31, c_s120_32, c_s120_33, c_s120_34, c_s120_36, c_s120_37, c_s120_38, c_s120_39, c_s120_4, c_s120_40, c_s120_41, c_s120_42, c_s120_43, c_s120_45, c_s120_5, c_s120_50].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1104_6, c_s1104_7, c_s1104_8, c_s1104_9, c_s12_1, c_s12_2, c_s120_1, c_s120_10, c_s120_11, c_s120_12, c_s120_13, c_s120_14, c_s120_15, c_s120_16, c_s120_17, c_s120_18, c_s120_19, c_s120_2, c_s120_20, c_s120_21, c_s120_22, c_s120_23, c_s120_3, c_s120_30, c_s120_31, c_s120_32, c_s120_33, c_s120_34, c_s120_36, c_s120_37, c_s120_38, c_s120_39, c_s120_4, c_s120_40, c_s120_41, c_s120_42, c_s120_43, c_s120_45, c_s120_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N2

@@ -1201,7 +1201,7 @@ noncomputable def c_s618_860 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s618.860», "g/1", some 61⟩, rules := [{ kind := .duty, who := "State", what := "use not more than 10 percent of funds for administration costs", amt := "<= 10%", refs := [⟨UsLaw.Cfr.T20.«s618.860», "b/2/i", some 8⟩], quote := "Not more than 10 percent" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s618.860», "g/2", some 62⟩, rules := [{ kind := .duty, who := "State", what := "use not less than 5 percent for employment and case management", amt := ">= 5%", quote := "Not less than 5 percent" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s618.860», "h", some 63⟩, rules := [{ kind := .duty, who := "States", what := "maintain sufficient and effective technology for participant data and services", quote := "States must maintain sufficient and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s618.860», "h/i", some 64⟩, rules := [{ kind := .duty, who := "States", what := "dedicate appropriate administrative and case management funding for MIS", quote := "States are required to dedicate" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s618.860», "i", some 64⟩, rules := [{ kind := .duty, who := "States", what := "dedicate appropriate administrative and case management funding for MIS", quote := "States are required to dedicate" }] }],
     worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 36, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 49, some 50, some 51, some 52, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64] }
 
 noncomputable def c_s618_864 : Coverage :=
@@ -1713,7 +1713,7 @@ noncomputable def c_s625_4 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s625.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s625.4», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "be eligible for DUA payment for week of unemployment", cond := ["a", "b", "c", "d", "e", "f", "g", "h", "h/i"], refs := [⟨UsLaw.Cfr.T20.«s625.4», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s625.4», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s625.4», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s625.4», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s625.4», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s625.4», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s625.4», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s625.4», "h/i", some 8⟩, ⟨UsLaw.Cfr.T20.«s625.2», "f", some 10⟩, ⟨UsLaw.Cfr.T20.«s625.2», "g", some 11⟩, ⟨UsLaw.Cfr.T20.«s625.2», "w", some 33⟩], quote := "An individual shall be eligible to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s625.4», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "be eligible for DUA payment for week of unemployment", cond := ["a", "b", "c", "d", "e", "f", "g", "h", "h/i"], refs := [⟨UsLaw.Cfr.T20.«s625.4», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s625.4», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s625.4», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s625.4», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s625.4», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s625.4», "g", some 6⟩, ⟨UsLaw.Cfr.T20.«s625.4», "h", some 7⟩, ⟨UsLaw.Cfr.T20.«s625.4», "i", some 8⟩, ⟨UsLaw.Cfr.T20.«s625.2», "f", some 10⟩, ⟨UsLaw.Cfr.T20.«s625.2», "g", some 11⟩, ⟨UsLaw.Cfr.T20.«s625.2», "w", some 33⟩], quote := "An individual shall be eligible to" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "d", some 3⟩, rules := [] },
@@ -1721,7 +1721,7 @@ noncomputable def c_s625_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s625.4», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s625.4», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s625.4», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s625_5 : Coverage :=

@@ -410,7 +410,7 @@ noncomputable def c_s316_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s316.13», "g", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use unapproved shipping container stencils, dies, labels", cond := ["not misleading and approved by inspector"], refs := [⟨UsLaw.Cfr.T9.«s317.3», "", none⟩], quote := "Stencils, box dies, labels, and" },
         { kind := .duty, who := "person", what := "obtain Administrator approval for official inspection legend", quote := "The official inspection legend for use" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s316.13», "h", some 7⟩, rules := [{ kind := .duty, who := "person", what := "mark outside containers of livers as prescribed", refs := [⟨UsLaw.Cfr.T9.«s314.10», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s314.10», "c", some 2⟩], quote := "The outside containers of livers prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s316.13», "h/i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "mark outside container of equine product with kind", when := "sold, transported, or offered in commerce", quote := "The outside containers of any equine" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s316.13», "i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "mark outside container of equine product with kind", when := "sold, transported, or offered in commerce", quote := "The outside containers of any equine" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s316_14 : Coverage :=
@@ -1878,7 +1878,7 @@ noncomputable def c_s318_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s318.5», "f", some 7⟩, rules := [{ kind := .duty, who := "official establishment", what := "thoroughly clean cattle paunches and hog stomachs immediately after emptying", quote := "Cattle paunches and hog stomachs for use" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s318.5», "g", some 8⟩, rules := [{ kind := .duty, who := "official establishment", what := "remove clotted blood from hog hearts before shipment or use", quote := "Clotted blood shall be removed from hog" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s318.5», "h", some 9⟩, rules := [{ kind := .duty, who := "official establishment", what := "present specified organs for inspection turned with fat surface exposed", quote := "shall be presented for inspection, turned with" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s318.5», "h/i", some 10⟩, rules := [{ kind := .duty, who := "inspector", what := "reject parasite-infected casings and weasands", exc := ["infestation is slight and nodules and larvae removed"], quote := "Portions of casings which show infection with" },
+      { loc := ⟨UsLaw.Cfr.T9.«s318.5», "i", some 10⟩, rules := [{ kind := .duty, who := "inspector", what := "reject parasite-infected casings and weasands", exc := ["infestation is slight and nodules and larvae removed"], quote := "Portions of casings which show infection with" },
         { kind := .permission, who := "inspector", what := "pass casing or weasand with slight infestation after removal", cond := ["infestation is slight and nodules and larvae removed"], quote := "casing or weasand may be passed." }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
@@ -1927,7 +1927,7 @@ noncomputable def c_s318_8 : Coverage :=
         { kind := .prohibition, who := "anyone", what := "divert boraxed meat, trimmings, or derived fat to domestic use", quote := "In no case shall such meat, nor" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s318.8», "h", some 7⟩, rules := [{ kind := .prohibition, who := "official establishment", what := "reuse borax bulking salt in edible department", exc := ["for packing meat in borax"], quote := "Salt used for bulking meat previously packed" },
         { kind := .permission, who := "official establishment", what := "reuse borax meat boxes for other meat after removing borax", cond := ["all traces of borax effectively removed"], quote := "Boxes from which boraxed meat has been" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s318.8», "h/i", some 8⟩, rules := [{ kind := .permission, who := "official establishment", what := "pack, handle, and store Federal export borax pork as specified", scope := "export cured pork for Federal agencies", quote := "The following instructions pertain to export cured" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s318.8», "i", some 8⟩, rules := [{ kind := .permission, who := "official establishment", what := "pack, handle, and store Federal export borax pork as specified", scope := "export cured pork for Federal agencies", quote := "The following instructions pertain to export cured" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s318_9 : Coverage :=

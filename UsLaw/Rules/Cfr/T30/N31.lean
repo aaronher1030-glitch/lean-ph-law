@@ -833,7 +833,7 @@ noncomputable def c_s250_1916 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.1916», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "address application for new equipment installation and system construction", quote := "The installation of new equipment and" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.1916», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "ensure equipment modifications fit intended application", quote := "The modification of existing equipment and" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.1916», "h", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "verify inspections and tests to ensure installation per design specifications", quote := "The verification that inspections and tests" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.1916», "h/i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "ensure maintenance materials, spare parts, and equipment are suitable", quote := "The assurance that maintenance materials, spare" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.1916», "i", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "ensure maintenance materials, spare parts, and equipment are suitable", quote := "The assurance that maintenance materials, spare" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s250_1917 : Coverage :=

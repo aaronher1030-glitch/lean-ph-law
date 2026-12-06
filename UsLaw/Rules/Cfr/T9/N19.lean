@@ -628,7 +628,7 @@ noncomputable def c_s98_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s98.3», "f", some 5⟩, rules := [{ kind := .effect, who := "donor sire and donor dam", what := "must not have basis for import permit denial under part 93", refs := [⟨UsLaw.Cfr.T9.«s93.304», "a/2", some 23⟩, ⟨UsLaw.Cfr.T9.«s93.404», "a/3", some 9⟩, ⟨UsLaw.Cfr.T9.«s93.404», "a/4", some 10⟩, ⟨UsLaw.Cfr.T9.«s93.504», "a/2", some 2⟩, ⟨UsLaw.Cfr.T9.«s93.504», "a/3", some 3⟩], quote := "no basis for denying an import" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.3», "g", some 6⟩, rules := [{ kind := .effect, who := "animal embryo", what := "must be collected and maintained under Administrator-approved protective conditions", quote := "collected and maintained under conditions determined" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.3», "h", some 7⟩, rules := [{ kind := .effect, who := "animal embryo", what := "must be determined to have intact zona pellucida when containerized", quote := "microscopic examination, to have an intact" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s98.3», "h/i", some 8⟩, rules := [{ kind := .effect, who := "shipping container", what := "must be sealed with official seal by authorized national veterinarian", when := "at time of offer for entry", quote := "sealed with an official seal which" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s98.3», "i", some 8⟩, rules := [{ kind := .effect, who := "shipping container", what := "must be sealed with official seal by authorized national veterinarian", when := "at time of offer for entry", quote := "sealed with an official seal which" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s98_30 : Coverage :=
@@ -848,7 +848,7 @@ noncomputable def c_s98_6 : Coverage :=
 noncomputable def c_s98_7 : Coverage :=
   { sec := UsLaw.Cfr.T9.«s98.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T9.«s98.7», "", none⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "notify APHIS of arrival by giving specified document", when := "upon arrival of embryo at port", refs := [⟨UsLaw.Cfr.T9.«s98.7», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s98.7», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s98.7», "c", some 2⟩, ⟨UsLaw.Cfr.T9.«s98.7», "d", some 3⟩, ⟨UsLaw.Cfr.T9.«s98.7», "e", some 4⟩, ⟨UsLaw.Cfr.T9.«s98.7», "f", some 5⟩, ⟨UsLaw.Cfr.T9.«s98.7», "g", some 6⟩, ⟨UsLaw.Cfr.T9.«s98.7», "h", some 7⟩, ⟨UsLaw.Cfr.T9.«s98.7», "h/i", some 8⟩], quote := "Upon arrival of an embryo at a" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s98.7», "", none⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "notify APHIS of arrival by giving specified document", when := "upon arrival of embryo at port", refs := [⟨UsLaw.Cfr.T9.«s98.7», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s98.7», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s98.7», "c", some 2⟩, ⟨UsLaw.Cfr.T9.«s98.7», "d", some 3⟩, ⟨UsLaw.Cfr.T9.«s98.7», "e", some 4⟩, ⟨UsLaw.Cfr.T9.«s98.7», "f", some 5⟩, ⟨UsLaw.Cfr.T9.«s98.7», "g", some 6⟩, ⟨UsLaw.Cfr.T9.«s98.7», "h", some 7⟩, ⟨UsLaw.Cfr.T9.«s98.7», "i", some 8⟩], quote := "Upon arrival of an embryo at a" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "a", some 0⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state port of entry in arrival document", quote := "The port of entry" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "b", some 1⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state date of arrival in arrival document", quote := "The date of arrival" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "c", some 2⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state import permit number in arrival document", quote := "Import permit number" }] },
@@ -857,7 +857,7 @@ noncomputable def c_s98_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "f", some 5⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state broker name and address in arrival document", quote := "The name and address of the broker" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "g", some 6⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state region of origin in arrival document", quote := "The region of origin of the embryo" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s98.7», "h", some 7⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state number, species, and purpose in arrival document", quote := "The number, species, and purpose of" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s98.7», "h/i", some 8⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state deliveree name and address in arrival document", quote := "The name and address of the person" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s98.7», "i", some 8⟩, rules := [{ kind := .duty, who := "importer or importer's agent", what := "state deliveree name and address in arrival document", quote := "The name and address of the person" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s98_8 : Coverage :=

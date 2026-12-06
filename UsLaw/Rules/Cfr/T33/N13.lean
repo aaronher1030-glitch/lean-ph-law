@@ -1141,7 +1141,7 @@ noncomputable def c_s401_72 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s401.72», "f", some 11⟩, rules := [{ kind := .duty, who := "tanker", what := "detail load plan info on tank layout and cross-section plan", quote := "information required under this section shall be" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s401.72», "g", some 12⟩, rules := [{ kind := .duty, who := "vessel carrying hazardous cargo", what := "provide info to prepare SDS if SDS unavailable at Center", quote := "vessel shall provide information enabling the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s401.72», "h", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "submit load plan to nearest Center; submit updated plan before departure", quote := "submit its load plan to the nearest" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "h/i", some 14⟩, rules := [{ kind := .effect, who := "non-compliant vessel", what := "subject to delays or transit refusal", quote := "may result in unnecessary delays or" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s401.72», "i", some 14⟩, rules := [{ kind := .effect, who := "non-compliant vessel", what := "subject to delays or transit refusal", quote := "may result in unnecessary delays or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s401_73 : Coverage :=

@@ -1140,7 +1140,7 @@ noncomputable def c_s46_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s46.32», "g", some 6⟩, rules := [{ kind := .exemption, who := "growers' agent", what := "responsibility for payment by buyer purchasing on credit", exc := ["guarantees payment or negligent in extending credit"], quote := "not responsible for the payment by the" },
         { kind := .effect, who := "agreement to collect and remit", what := "does not constitute guarantee of payment by agent", quote := "Agreement to collect from the buyer and" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s46.32», "h", some 7⟩, rules := [{ kind := .right, who := "growers' agent", what := "payment of selling fees and expenses incurred", cond := ["agent fully performs duties as agent"], exc := ["specific agreement to contrary"], quote := "entitled to the payment of his selling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s46.32», "h/i", some 8⟩, rules := [{ kind := .effect, who := "growers' agent", what := "liable to buyer for breach when failing to deliver", cond := ["contracting in own name and growers fail"], quote := "may be liable to the buyer for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s46.32», "i", some 8⟩, rules := [{ kind := .effect, who := "growers' agent", what := "liable to buyer for breach when failing to deliver", cond := ["contracting in own name and growers fail"], quote := "may be liable to the buyer for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s46_33 : Coverage :=
@@ -1218,7 +1218,7 @@ noncomputable def c_s46_4 : Coverage :=
         { kind := .effect, who := "supplemented application", what := "deemed new application upon submission of requested info", quote := "constituting a new application." }] },
       { loc := ⟨UsLaw.Cfr.T7.«s46.4», "g", some 18⟩, rules := [{ kind := .effect, who := "fees", what := "refunded when application is withdrawn without new filing", quote := "Fees shall be refunded whenever an" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s46.4», "h", some 19⟩, rules := [{ kind := .duty, who := "Director", what := "notify applicant of denial reasons and refund fee", quote := "Director shall notify the applicant by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s46.4», "h/i", some 20⟩, rules := [{ kind := .duty, who := "Director", what := "return application for different trade name if misleading", quote := "return the application to the applicant" },
+      { loc := ⟨UsLaw.Cfr.T7.«s46.4», "i", some 20⟩, rules := [{ kind := .duty, who := "Director", what := "return application for different trade name if misleading", quote := "return the application to the applicant" },
         { kind := .effect, who := "submitted fees", what := "refunded if applicant fails to return within 30 days", when := "within thirty days after mailed", quote := "fees submitted shall be refunded." },
         { kind := .effect, who := "section 4(d) 30-day period", what := "commences when application under new name is received", refs := [⟨UsLaw.Usc.T7.«s499d», "d", some 7⟩], quote := "period not to exceed thirty days" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
@@ -1645,10 +1645,10 @@ noncomputable def c_s47_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s47.15», "c/4/iii", some 16⟩, rules := [{ kind := .other, who := "examiner", what := "find telephone hearing costs less", refs := [⟨UsLaw.Cfr.T7.«s47.15», "c/4", some 13⟩], quote := "Would cost less than conducting the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s47.15», "d", some 17⟩, rules := [{ kind := .permission, who := "party", what := "appear in person, by counsel, or other representative", quote := "parties may appear in person or" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s47.15», "d/3/ii", some 22⟩, rules := [{ kind := .duty, who := "examiner", what := "submit report and recommendation to Secretary after precluding counsel", quote := "the examiner, within a reasonable time" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "h/i/1", some 45⟩, rules := [{ kind := .duty, who := "examiner", what := "record telephone hearings verbatim and transcribe other hearings", quote := "Hearings to be conducted by telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "h/i/2", some 46⟩, rules := [{ kind := .duty, who := "examiner", what := "order verbatim transcription of recording upon party request", quote := "the examiner shall order the verbatim" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "h/i/3", some 47⟩, rules := [{ kind := .duty, who := "reporter", what := "deliver original transcript or recording to examiner", quote := "the reporter shall deliver the original" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "h/i/4", some 48⟩, rules := [{ kind := .permission, who := "party", what := "purchase copy of transcript or recording from reporter", quote := "Parties to the proceeding, or others," }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "i/1", some 45⟩, rules := [{ kind := .duty, who := "examiner", what := "record telephone hearings verbatim and transcribe other hearings", quote := "Hearings to be conducted by telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "i/2", some 46⟩, rules := [{ kind := .duty, who := "examiner", what := "order verbatim transcription of recording upon party request", quote := "the examiner shall order the verbatim" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "i/3", some 47⟩, rules := [{ kind := .duty, who := "reporter", what := "deliver original transcript or recording to examiner", quote := "the reporter shall deliver the original" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s47.15», "i/4", some 48⟩, rules := [{ kind := .permission, who := "party", what := "purchase copy of transcript or recording from reporter", quote := "Parties to the proceeding, or others," }] }],
     worded := [some 1, some 2, some 3, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 22, some 45, some 46, some 47, some 48] }
 
 noncomputable def c_s47_16 : Coverage :=

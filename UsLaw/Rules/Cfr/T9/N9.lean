@@ -1077,7 +1077,7 @@ noncomputable def c_s354_242 : Coverage :=
         { kind := .duty, who := "official plant operator", what := "completely wash and sanitize conveyor trays after each use", cond := ["a conveyor tray operation is used"], when := "after each use", quote := "such trays shall be completely washed" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s354.242», "h", some 7⟩, rules := [{ kind := .duty, who := "official plant operator", what := "keep ready-to-cook rabbit preparation equipment and tools clean and sanitary", quote := "Tables, shelves, bins, trays, pans," },
         { kind := .duty, who := "official plant operator", what := "drain cleaned equipment and utensils on racks without nesting", quote := "Cleaned equipment and utensils shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s354.242», "h/i", some 8⟩, rules := [{ kind := .duty, who := "official plant operator", what := "keep ready-to-cook rabbit receptacles in clean and sanitary condition", quote := "Drums, cans, tanks, vats, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T9.«s354.242», "i", some 8⟩, rules := [{ kind := .duty, who := "official plant operator", what := "keep ready-to-cook rabbit receptacles in clean and sanitary condition", quote := "Drums, cans, tanks, vats, and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s354_243 : Coverage :=

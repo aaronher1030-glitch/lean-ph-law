@@ -876,7 +876,7 @@ noncomputable def c_s105_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T28.«s105.22», "g/2", some 8⟩, rules := [{ kind := .definition, who := "Private Security Officer", what := "excludes electronic security system technicians or monitors", quote := "Employees of electronic security system companies acting" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s105.22», "g/3", some 9⟩, rules := [{ kind := .definition, who := "Private Security Officer", what := "excludes employees whose duties involve secure prisoner movement", quote := "Employees whose duties involve the secure movement" }] },
       { loc := ⟨UsLaw.Cfr.T28.«s105.22», "h", some 10⟩, rules := [{ kind := .definition, who := "Security services", what := "services protecting people or property by patrol, guard, or deterrence", exc := ["performed by employees excluded in paragraph (g)"], refs := [⟨UsLaw.Cfr.T28.«s105.22», "g", some 6⟩], quote := "Security services means services, whether provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T28.«s105.22», "h/i", some 11⟩, rules := [{ kind := .definition, who := "State Identification Bureau (SIB)", what := "state agency designated to perform centralized criminal history recordkeeping", quote := "State Identification Bureau (SIB) means the" }] }],
+      { loc := ⟨UsLaw.Cfr.T28.«s105.22», "i", some 11⟩, rules := [{ kind := .definition, who := "State Identification Bureau (SIB)", what := "state agency designated to perform centralized criminal history recordkeeping", quote := "State Identification Bureau (SIB) means the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s105_23 : Coverage :=

@@ -1262,7 +1262,7 @@ noncomputable def c_s1942_8 : Coverage :=
         { kind := .duty, who := "OGC", what := "review submitted loan closing material for compliance with legal requirements", refs := [⟨UsLaw.Cfr.T7.«s1942.8», "g", some 8⟩], quote := "OGC will review the submitted material to determine" },
         { kind := .duty, who := "State Director", what := "advise District Director of deficiencies to correct and return review materials", when := "upon receiving OGC opinion", refs := [⟨UsLaw.Cfr.T7.«s1942.8», "g", some 8⟩], quote := "State Director will advise the District Director of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1942.8», "h", some 9⟩, rules := [{ kind := .duty, who := "Rural Development personnel", what := "follow Instruction 2018-E procedures when mailing or delivering bonds", quote := "follow the procedures for safeguarding mailings and deliveries" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1942.8», "h/i", some 10⟩, rules := [{ kind := .duty, who := "District Office", what := "file water stock certificates in District Office loan docket", quote := "Water stock certificates will be filed in the loan" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1942.8», "i", some 10⟩, rules := [{ kind := .duty, who := "District Office", what := "file water stock certificates in District Office loan docket", quote := "Water stock certificates will be filed in the loan" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1942_9 : Coverage :=

@@ -2,6 +2,7 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T43.S13
 import UsLaw.Cfr.T48.S0
 import UsLaw.Cfr.T48.S1
+import UsLaw.Cfr.T48.S11
 import UsLaw.Cfr.T48.S13
 import UsLaw.Cfr.T48.S16
 import UsLaw.Cfr.T48.S18
@@ -291,7 +292,7 @@ noncomputable def c_s18_117 : Coverage :=
 noncomputable def c_s18_118 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s18.118»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s18.118», "", none⟩, rules := [{ kind := .permission, who := "contracting officers", what := "make overtime approvals retroactive", cond := ["justified by emergency circumstances"], quote := "Overtime approvals may be retroactive if justified" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s18.118», "", none⟩, rules := [{ kind := .permission, who := "contracting officers", what := "make overtime approvals retroactive", cond := ["justified by emergency circumstances"], refs := [⟨UsLaw.Cfr.T48.«s22.103-4», "i", some 11⟩], quote := "Overtime approvals may be retroactive if justified" }] }],
     worded := [none] }
 
 noncomputable def c_s18_119 : Coverage :=

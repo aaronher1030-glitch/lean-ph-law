@@ -613,7 +613,7 @@ noncomputable def c_s29_60 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s29.60», "f", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "include statement that tobacco is in or entering commerce", quote := "A statement that the tobacco (1) is in commerce" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s29.60», "g", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "attach previous certificate or show previous service details", cond := ["tobacco officially inspected previously"], quote := "the application must have the previous certificate attached" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s29.60», "h", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "state reason for requesting reinspection, resampling, or reweighing", quote := "The reason for requesting reinspection, resampling, or reweighing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s29.60», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include other necessary information required by Director", quote := "Such other necessary information as the Director may require." }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s29.60», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include other necessary information required by Director", quote := "Such other necessary information as the Director may require." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s29_6001 : Coverage :=

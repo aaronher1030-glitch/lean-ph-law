@@ -574,7 +574,7 @@ noncomputable def c_s117_257 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s117.257», "f", some 9⟩, rules := [{ kind := .duty, who := "order to withdraw qualified facility exemption", what := "include text of section 418(l) of FFDCA and this subpart", quote := "The text of section 418(l)" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s117.257», "g", some 10⟩, rules := [{ kind := .duty, who := "order to withdraw qualified facility exemption", what := "state informal appeal hearing conducted under part 16 with exceptions", refs := [⟨UsLaw.Cfr.T21.«s117.270», "", none⟩], quote := "A statement that any informal hearing" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s117.257», "h", some 11⟩, rules := [{ kind := .duty, who := "order to withdraw qualified facility exemption", what := "include contact information for FDA Division Director or compliance Director", quote := "The mailing address, telephone number, email" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s117.257», "h/i", some 12⟩, rules := [{ kind := .duty, who := "order to withdraw qualified facility exemption", what := "include name and title of FDA representative approving order", quote := "The name and the title of" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s117.257», "i", some 12⟩, rules := [{ kind := .duty, who := "order to withdraw qualified facility exemption", what := "include name and title of FDA representative approving order", quote := "The name and the title of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s117_260 : Coverage :=

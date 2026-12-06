@@ -393,7 +393,7 @@ noncomputable def c_s18_13 : Coverage :=
         { kind := .exemption, who := "settlement judge", what := "not subpoenaed or called as witness regarding settlement", quote := "settlement judge may not be subpoenaed" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s18.13», "h", some 7⟩, rules := [{ kind := .duty, who := "parties", what := "promptly inform presiding judge of settlement outcome", quote := "parties must promptly inform the presiding" },
         { kind := .duty, who := "parties", what := "submit required documents to presiding judge within 14 days", cond := ["settlement is reached"], exc := ["presiding judge orders otherwise"], amt := "14 days", quote := "submit the required documents to the" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s18.13», "h/i", some 8⟩, rules := [{ kind := .effect, who := "settlement judge decisions", what := "not subject to review by Department officials", quote := "matters not subject to review by" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s18.13», "i", some 8⟩, rules := [{ kind := .effect, who := "settlement judge decisions", what := "not subject to review by Department officials", quote := "matters not subject to review by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s18_14 : Coverage :=

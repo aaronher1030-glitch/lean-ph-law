@@ -806,7 +806,7 @@ noncomputable def c_s214_303 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s214.303», "f/5", some 10⟩, rules := [{ kind := .duty, who := "participating agencies", what := "notify HUD of conflicts and corrective action", when := "within 15 calendar days of conflict", amt := "15 calendar days", quote := "notify HUD of conflicts of interest not" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s214.303», "g", some 11⟩, rules := [{ kind := .duty, who := "participating agency", what := "provide explicit disclosure statement to all clients", quote := "must provide to all clients a disclosure" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s214.303», "h", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "employ trained staff and monitor counselors periodically", quote := "The agency must employ staff trained in" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s214.303», "h/i", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "maintain funding level for required client workload", quote := "maintain a level of funds that enables" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s214.303», "i", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "maintain funding level for required client workload", quote := "maintain a level of funds that enables" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s214_305 : Coverage :=
@@ -1136,7 +1136,7 @@ noncomputable def c_s220_821 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s220.821», "f", some 5⟩, rules := [{ kind := .procedure, who := "lender", what := "file title policies, guarantees, and extension evidence", when := "within 30 days after notice filing", quote := "All policies of title or other insurance" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s220.821», "g", some 6⟩, rules := [{ kind := .procedure, who := "lender", what := "deliver held property and required cash", when := "within 30 days after notice filing", quote := "Any property held by the lender or its agents" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s220.821», "h", some 7⟩, rules := [{ kind := .procedure, who := "lender", what := "file all records and documents relating to loan", when := "within 30 days after notice filing", quote := "All records, ledger cards, documents, books" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s220.821», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "lender", what := "file any additional information required by Commissioner", when := "within 30 days after notice filing", quote := "additional information or data which the Commissioner may require" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s220.821», "i", some 8⟩, rules := [{ kind := .procedure, who := "lender", what := "file any additional information required by Commissioner", when := "within 30 days after notice filing", quote := "additional information or data which the Commissioner may require" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_822 : Coverage :=

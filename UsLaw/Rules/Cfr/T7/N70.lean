@@ -1130,7 +1130,7 @@ noncomputable def c_s4284_931 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s4284.931», "f", some 12⟩, rules := [{ kind := .duty, who := "Applicant", what := "provide required priority category supporting documentation", refs := [⟨UsLaw.Cfr.T7.«s4284.923», "", none⟩, ⟨UsLaw.Cfr.T7.«s4284.924», "", none⟩], quote := "Applicants must identify their priority category" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s4284.931», "g", some 13⟩, rules := [{ kind := .duty, who := "Applicant", what := "provide copy of completed Business Plan", exc := ["provided for in § 4284.932"], refs := [⟨UsLaw.Cfr.T7.«s4284.932», "", none⟩], quote := "Applicants must provide a copy of" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s4284.931», "h", some 14⟩, rules := [{ kind := .duty, who := "Applicant", what := "provide Feasibility Study prepared by Qualified Consultant", exc := ["provided for at § 4284.932"], refs := [⟨UsLaw.Cfr.T7.«s4284.932», "", none⟩], quote := "must provide a copy of a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s4284.931», "h/i", some 15⟩, rules := [{ kind := .duty, who := "Applicant", what := "include customer base and revenue increase metrics", quote := "Applicants must include a discussion on" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s4284.931», "i", some 15⟩, rules := [{ kind := .duty, who := "Applicant", what := "include customer base and revenue increase metrics", quote := "Applicants must include a discussion on" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s4284_932 : Coverage :=

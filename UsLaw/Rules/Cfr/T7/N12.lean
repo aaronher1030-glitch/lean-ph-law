@@ -422,7 +422,7 @@ noncomputable def c_s1599_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1599.10», "g/2", some 25⟩, rules := [{ kind := .duty, who := "recipient", what := "obliterate or remove U.S. markings before transfer", quote := "must arrange for all U.S. Government" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1599.10», "h", some 26⟩, rules := [{ kind := .permission, who := "recipient", what := "retain proceeds generated from unfit commodity disposal", quote := "recipient may retain any proceeds generated" },
         { kind := .duty, who := "recipient", what := "use retained disposal proceeds for disposal and agreement activities", quote := "must use the retained proceeds for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1599.10», "h/i", some 27⟩, rules := [{ kind := .duty, who := "recipient", what := "notify FAS immediately of unfit commodity actions and dispositions", quote := "must notify FAS immediately and provide" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1599.10», "i", some 27⟩, rules := [{ kind := .duty, who := "recipient", what := "notify FAS immediately of unfit commodity actions and dispositions", quote := "must notify FAS immediately and provide" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s1599_11 : Coverage :=
@@ -522,7 +522,7 @@ noncomputable def c_s1599_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1599.14», "g", some 12⟩, rules := [{ kind := .duty, who := "recipient", what := "provide additional information or reports requested by FAS", cond := ["requested by FAS"], quote := "If requested by FAS, a recipient" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1599.14», "h", some 13⟩, rules := [{ kind := .duty, who := "recipient", what := "ensure FAS receives extension request five business days prior", cond := ["recipient requires reporting deadline extension"], quote := "If a recipient requires an extension" },
         { kind := .power, who := "FAS", what := "decline to consider extension request received after deadline", quote := "FAS may decline to consider a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1599.14», "h/i", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "retain records and permit access to records", refs := [⟨UsLaw.Cfr.T2.«s200.333», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.334», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.335», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.336», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.337», "", none⟩, ⟨UsLaw.Cfr.T7.«s1599.14», "f/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1599.14», "f/2", some 11⟩], quote := "A recipient must retain records and" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1599.14», "i", some 14⟩, rules := [{ kind := .duty, who := "recipient", what := "retain records and permit access to records", refs := [⟨UsLaw.Cfr.T2.«s200.333», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.334», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.335», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.336», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.337», "", none⟩, ⟨UsLaw.Cfr.T7.«s1599.14», "f/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1599.14», "f/2", some 11⟩], quote := "A recipient must retain records and" },
         { kind := .duty, who := "recipient", what := "retain copies and make available transaction and dispatch records", quote := "The recipient must retain copies of" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
 

@@ -3,7 +3,6 @@ import UsLaw.Cfr.T22.S1
 import UsLaw.Cfr.T26.S8
 import UsLaw.Cfr.T27.S8
 import UsLaw.Cfr.T31.S17
-import UsLaw.Cfr.T31.S3
 import UsLaw.Cfr.T5.S9
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S2
@@ -22,6 +21,33 @@ import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Cfr.T22.N4
 open UsLaw
+
+noncomputable def c_s126_18 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s126.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "a", some 0⟩, rules := [{ kind := .exemption, who := "authorized end-user, foreign governmental entity, or consignee", what := "transfer unclassified defense articles without DDTC approval", cond := ["domestic laws prevent (d) exemption", "transfer within physical territory of country", "within scope of approved export authorization"], refs := [⟨UsLaw.Cfr.T22.«s126.18», "b", some 1⟩, ⟨UsLaw.Cfr.T22.«s126.18», "c", some 2⟩, ⟨UsLaw.Cfr.T22.«s126.18», "d", some 5⟩], quote := "no approval is needed from the Directorate" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign entity receiving defense article", what := "maintain effective procedures to prevent unauthorized diversion", refs := [⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Cfr.T22.«s127.1», "b", some 6⟩, ⟨UsLaw.Cfr.T22.«s126.18», "a", some 0⟩], quote := "must have effective procedures to prevent diversion" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "c/1", some 3⟩, rules := [{ kind := .permission, who := "end-user or consignee", what := "require host nation government approved security clearance", refs := [⟨UsLaw.Cfr.T22.«s126.18», "b", some 1⟩], quote := "A security clearance approved by the host" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "c/2", some 4⟩, rules := [{ kind := .permission, who := "end-user or consignee", what := "screen employees and execute Non-Disclosure Agreement", refs := [⟨UsLaw.Cfr.T22.«s126.18», "b", some 1⟩], quote := "have in place a process to screen" },
+        { kind := .duty, who := "end-user or consignee", what := "screen employees for substantive contacts with 126.1 countries", refs := [⟨UsLaw.Cfr.T22.«s126.1», "", none⟩], quote := "must screen its employees for substantive contacts" },
+        { kind := .effect, who := "employee with substantive contacts", what := "presumed to raise a risk of diversion", exc := ["DDTC determines otherwise"], refs := [⟨UsLaw.Cfr.T22.«s126.1», "d/1", some 13⟩], quote := "shall be presumed to raise a risk" },
+        { kind := .duty, who := "end-user or consignee", what := "maintain technology security plan and screening records for 5 years", amt := "5 years", quote := "maintain records of such screening for five" },
+        { kind := .duty, who := "end-user or consignee", what := "make technology plan and screening records available upon request", quote := "shall be made available to DDTC" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d", some 5⟩, rules := [{ kind := .exemption, who := "authorized end-user, foreign signatory, or consignee", what := "reexport unclassified defense articles or services without DDTC approval", cond := ["individual meets (d)(1) through (d)(5)"], refs := [⟨UsLaw.Cfr.T22.«s126.18», "d/1", some 6⟩, ⟨UsLaw.Cfr.T22.«s126.18», "d/2", some 7⟩, ⟨UsLaw.Cfr.T22.«s126.18», "d/3", some 8⟩, ⟨UsLaw.Cfr.T22.«s126.18», "d/4", some 9⟩, ⟨UsLaw.Cfr.T22.«s126.18», "d/5", some 10⟩], quote := "no approval is needed from the Directorate" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "d/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e", some 11⟩, rules := [{ kind := .exemption, who := "exporter or retransferor", what := "retransfer or reexport classified defense articles without license", cond := ["Australia or UK citizen meets (e)(1)-(4)"], refs := [⟨UsLaw.Cfr.T22.«s126.18», "e/1", some 12⟩, ⟨UsLaw.Cfr.T22.«s126.18», "e/2", some 13⟩, ⟨UsLaw.Cfr.T22.«s126.18», "e/3", some 14⟩, ⟨UsLaw.Cfr.T22.«s126.18», "e/4", some 15⟩], quote := "no license is required for the retransfer" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/4/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T22.«s126.18», "e/4/ii", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s126_2 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s126.2»,
@@ -1516,16 +1542,10 @@ noncomputable def c_s1306_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s1306.8», "b/2", some 3⟩, rules := [{ kind := .power, who := "MCC", what := "transfer past due debt delinquent under 180 days", when := "delinquent for fewer than 180 days", quote := "MCC may transfer any past due" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1306_9 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s1306.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s1306.9», "", none⟩, rules := [{ kind := .effect, who := "MCC", what := "adopts Treasury administrative wage garnishment rules at 31 CFR 285.11", refs := [⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "MCC hereby adopts the administrative wage" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s126_2, c_s126_3, c_s126_4, c_s126_5, c_s126_6, c_s126_7, c_s126_9, c_s127_1, c_s127_10, c_s127_11, c_s127_12, c_s127_2, c_s127_3, c_s127_4, c_s127_5, c_s127_6, c_s127_7, c_s127_9, c_s128_1, c_s128_10, c_s128_11, c_s128_12, c_s128_13, c_s128_14, c_s128_15, c_s128_16, c_s128_17, c_s128_2, c_s128_3, c_s128_4, c_s128_5, c_s128_6, c_s128_7, c_s128_8, c_s128_9, c_s129_1, c_s129_10, c_s129_11, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6, c_s129_7, c_s129_8, c_s129_9, c_s13_1, c_s13_2, c_s13_4, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_13, c_s130_14, c_s130_15, c_s130_16, c_s130_17, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1300_6, c_s1304_1, c_s1304_10, c_s1304_11, c_s1304_12, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1304_6, c_s1304_7, c_s1304_8, c_s1304_9, c_s1305_1, c_s1305_10, c_s1305_11, c_s1305_12, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1305_6, c_s1305_7, c_s1305_8, c_s1305_9, c_s1306_1, c_s1306_10, c_s1306_11, c_s1306_12, c_s1306_13, c_s1306_14, c_s1306_15, c_s1306_16, c_s1306_17, c_s1306_18, c_s1306_19, c_s1306_2, c_s1306_20, c_s1306_21, c_s1306_22, c_s1306_23, c_s1306_24, c_s1306_3, c_s1306_4, c_s1306_5, c_s1306_6, c_s1306_7, c_s1306_8, c_s1306_9]
+noncomputable def all : List Coverage := [c_s126_18, c_s126_2, c_s126_3, c_s126_4, c_s126_5, c_s126_6, c_s126_7, c_s126_9, c_s127_1, c_s127_10, c_s127_11, c_s127_12, c_s127_2, c_s127_3, c_s127_4, c_s127_5, c_s127_6, c_s127_7, c_s127_9, c_s128_1, c_s128_10, c_s128_11, c_s128_12, c_s128_13, c_s128_14, c_s128_15, c_s128_16, c_s128_17, c_s128_2, c_s128_3, c_s128_4, c_s128_5, c_s128_6, c_s128_7, c_s128_8, c_s128_9, c_s129_1, c_s129_10, c_s129_11, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6, c_s129_7, c_s129_8, c_s129_9, c_s13_1, c_s13_2, c_s13_4, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_13, c_s130_14, c_s130_15, c_s130_16, c_s130_17, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1300_6, c_s1304_1, c_s1304_10, c_s1304_11, c_s1304_12, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1304_6, c_s1304_7, c_s1304_8, c_s1304_9, c_s1305_1, c_s1305_10, c_s1305_11, c_s1305_12, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1305_6, c_s1305_7, c_s1305_8, c_s1305_9, c_s1306_1, c_s1306_10, c_s1306_11, c_s1306_12, c_s1306_13, c_s1306_14, c_s1306_15, c_s1306_16, c_s1306_17, c_s1306_18, c_s1306_19, c_s1306_2, c_s1306_20, c_s1306_21, c_s1306_22, c_s1306_23, c_s1306_24, c_s1306_3, c_s1306_4, c_s1306_5, c_s1306_6, c_s1306_7, c_s1306_8]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s126_2, c_s126_3, c_s126_4, c_s126_5, c_s126_6, c_s126_7, c_s126_9, c_s127_1, c_s127_10, c_s127_11, c_s127_12, c_s127_2, c_s127_3, c_s127_4, c_s127_5, c_s127_6, c_s127_7, c_s127_9, c_s128_1, c_s128_10, c_s128_11, c_s128_12, c_s128_13, c_s128_14, c_s128_15, c_s128_16, c_s128_17, c_s128_2, c_s128_3, c_s128_4, c_s128_5, c_s128_6, c_s128_7, c_s128_8, c_s128_9, c_s129_1, c_s129_10, c_s129_11, c_s129_2, c_s129_3, c_s129_4, c_s129_5, c_s129_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s129_7, c_s129_8, c_s129_9, c_s13_1, c_s13_2, c_s13_4, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_13, c_s130_14, c_s130_15, c_s130_16, c_s130_17, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1300_6, c_s1304_1, c_s1304_10, c_s1304_11, c_s1304_12, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1304_6, c_s1304_7, c_s1304_8, c_s1304_9, c_s1305_1, c_s1305_10, c_s1305_11, c_s1305_12, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1305_6, c_s1305_7, c_s1305_8, c_s1305_9, c_s1306_1, c_s1306_10, c_s1306_11].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1306_12, c_s1306_13, c_s1306_14, c_s1306_15, c_s1306_16, c_s1306_17, c_s1306_18, c_s1306_19, c_s1306_2, c_s1306_20, c_s1306_21, c_s1306_22, c_s1306_23, c_s1306_24, c_s1306_3, c_s1306_4, c_s1306_5, c_s1306_6, c_s1306_7, c_s1306_8, c_s1306_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s126_18, c_s126_2, c_s126_3, c_s126_4, c_s126_5, c_s126_6, c_s126_7, c_s126_9, c_s127_1, c_s127_10, c_s127_11, c_s127_12, c_s127_2, c_s127_3, c_s127_4, c_s127_5, c_s127_6, c_s127_7, c_s127_9, c_s128_1, c_s128_10, c_s128_11, c_s128_12, c_s128_13, c_s128_14, c_s128_15, c_s128_16, c_s128_17, c_s128_2, c_s128_3, c_s128_4, c_s128_5, c_s128_6, c_s128_7, c_s128_8, c_s128_9, c_s129_1, c_s129_10, c_s129_11, c_s129_2, c_s129_3, c_s129_4, c_s129_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s129_6, c_s129_7, c_s129_8, c_s129_9, c_s13_1, c_s13_2, c_s13_4, c_s130_1, c_s130_10, c_s130_11, c_s130_12, c_s130_13, c_s130_14, c_s130_15, c_s130_16, c_s130_17, c_s130_2, c_s130_3, c_s130_4, c_s130_5, c_s130_6, c_s130_7, c_s130_8, c_s130_9, c_s1300_1, c_s1300_2, c_s1300_3, c_s1300_4, c_s1300_5, c_s1300_6, c_s1304_1, c_s1304_10, c_s1304_11, c_s1304_12, c_s1304_2, c_s1304_3, c_s1304_4, c_s1304_5, c_s1304_6, c_s1304_7, c_s1304_8, c_s1304_9, c_s1305_1, c_s1305_10, c_s1305_11, c_s1305_12, c_s1305_2, c_s1305_3, c_s1305_4, c_s1305_5, c_s1305_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1305_7, c_s1305_8, c_s1305_9, c_s1306_1, c_s1306_10, c_s1306_11, c_s1306_12, c_s1306_13, c_s1306_14, c_s1306_15, c_s1306_16, c_s1306_17, c_s1306_18, c_s1306_19, c_s1306_2, c_s1306_20, c_s1306_21, c_s1306_22, c_s1306_23, c_s1306_24, c_s1306_3, c_s1306_4, c_s1306_5, c_s1306_6, c_s1306_7, c_s1306_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N4

@@ -703,11 +703,11 @@ noncomputable def c_s1_912 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s1.912», "g/1/ii", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.912», "g/2", some 27⟩, rules := [{ kind := .exemption, who := "payments prohibited by law from offset", what := "exempt from centralized administrative offset", quote := "Payments that are prohibited by law" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h", some 28⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "waive Computer Matching and Privacy Protection Act provisions", refs := [⟨UsLaw.Usc.T31.«s3716», "f", some 44⟩, ⟨UsLaw.Usc.T5.«s552a», "o", some 135⟩, ⟨UsLaw.Usc.T5.«s552a», "p", some 159⟩, ⟨UsLaw.Usc.T31.«s3716», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s1.912», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s1.912», "c", some 8⟩, ⟨UsLaw.Cfr.T38.«s1.912», "g", some 23⟩, ⟨UsLaw.Usc.T31.«s3716», "g", some 45⟩], quote := "Secretary of the Treasury may waive the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h/i", some 29⟩, rules := [{ kind := .duty, who := "VA", what := "comply with creditor agency offset request", cond := ["agency provides required written certification"], exc := ["not in VA best interest or contrary to law"], refs := [⟨UsLaw.Cfr.T38.«s1.912», "h/i/1", some 30⟩, ⟨UsLaw.Cfr.T38.«s1.912», "h/i/2", some 31⟩, ⟨UsLaw.Cfr.T38.«s1.912», "h/i/3", some 32⟩, ⟨UsLaw.Cfr.T38.«s1.912», "h/i/4", some 33⟩], quote := "VA will comply with requests by creditor" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h/i/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h/i/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h/i/3", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "h/i/4", some 33⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "i", some 29⟩, rules := [{ kind := .duty, who := "VA", what := "comply with creditor agency offset request", cond := ["agency provides required written certification"], exc := ["not in VA best interest or contrary to law"], refs := [⟨UsLaw.Cfr.T38.«s1.912», "i/1", some 30⟩, ⟨UsLaw.Cfr.T38.«s1.912», "i/2", some 31⟩, ⟨UsLaw.Cfr.T38.«s1.912», "i/3", some 32⟩, ⟨UsLaw.Cfr.T38.«s1.912», "i/4", some 33⟩], quote := "VA will comply with requests by creditor" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "i/1", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "i/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "i/3", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s1.912», "i/4", some 33⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
 noncomputable def c_s1_912a : Coverage :=
@@ -793,7 +793,7 @@ noncomputable def c_s1_916 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s1.916», "f", some 29⟩, rules := [{ kind := .definition, who := "delinquent", what := "debt unpaid by due date without satisfactory arrangements", quote := "an indebtedness is considered delinquent if not" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.916», "g", some 30⟩, rules := [{ kind := .effect, who := "notification", what := "sufficient when mailed to last known address undelivered", quote := "Notification shall be considered sufficient when effected" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.916», "h", some 31⟩, rules := [{ kind := .exemption, who := "contract", what := "Privacy Act inapplicable to CRA contracts and employees", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T38.«s5701», "i", some 37⟩], quote := "The Privacy Act (5 U.S.C. 552a)" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.916», "h/i", some 32⟩, rules := [{ kind := .definition, who := "consumer reporting agency", what := "person or agency assembling or evaluating consumer credit", quote := "The term “consumer reporting agency” means" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s1.916», "i", some 32⟩, rules := [{ kind := .definition, who := "consumer reporting agency", what := "person or agency assembling or evaluating consumer credit", quote := "The term “consumer reporting agency” means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s1_917 : Coverage :=
@@ -1362,7 +1362,7 @@ noncomputable def c_s1_980 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s1.980», "f", some 5⟩, rules := [{ kind := .exemption, who := "employee", what := "exclude routine pay adjustments within four periods with notice", cond := ["overpayment occurred within four preceding pay"], refs := [⟨UsLaw.Cfr.T38.«s1.980», "", none⟩], quote := "These regulations do not apply to" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.980», "g", some 6⟩, rules := [{ kind := .exemption, who := "employee", what := "exclude debt collection of $50 or less with notice", amt := "<= $50", refs := [⟨UsLaw.Cfr.T38.«s1.980», "", none⟩], quote := "to collect a debt amounting to" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s1.980», "h", some 7⟩, rules := [{ kind := .effect, who := "VA", what := "permit compromise, suspension, or termination under FCCS and VA rules", refs := [⟨UsLaw.Cfr.T38.«s1.930», "", none⟩, ⟨UsLaw.Cfr.T38.«s1.944», "", none⟩], quote := "These regulations do not preclude the" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.980», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "employee", what := "exclude salary offset for recouping judgment debt", refs := [⟨UsLaw.Cfr.T38.«s1.980», "", none⟩], quote := "do not apply to salary offset" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s1.980», "i", some 8⟩, rules := [{ kind := .exemption, who := "employee", what := "exclude salary offset for recouping judgment debt", refs := [⟨UsLaw.Cfr.T38.«s1.980», "", none⟩], quote := "do not apply to salary offset" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1_981 : Coverage :=

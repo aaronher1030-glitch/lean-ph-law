@@ -3,6 +3,7 @@ import UsLaw.Cfr.T22.S1
 import UsLaw.Cfr.T22.S10
 import UsLaw.Cfr.T22.S2
 import UsLaw.Cfr.T22.S5
+import UsLaw.Cfr.T31.S3
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S4
 import UsLaw.Usc.T19.S2
@@ -20,6 +21,12 @@ import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T22.N5
 open UsLaw
+
+noncomputable def c_s1306_9 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s1306.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s1306.9», "", none⟩, rules := [{ kind := .effect, who := "MCC", what := "adopts Treasury administrative wage garnishment rules at 31 CFR 285.11", refs := [⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "MCC hereby adopts the administrative wage" }] }],
+    worded := [none] }
 
 noncomputable def c_s131_1 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s131.1»,
@@ -978,7 +985,7 @@ noncomputable def c_s9_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s9.10», "f", some 8⟩, rules := [{ kind := .duty, who := "Department of State", what := "refer request for other-agency information or review by agreement", quote := "refer the request and the pertinent" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s9.10», "g", some 9⟩, rules := [{ kind := .duty, who := "Department of State", what := "determine declassification and consult foreign government or agency", quote := "determine whether the information may be" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s9.10», "h", some 10⟩, rules := [{ kind := .duty, who := "Department of State", what := "submit RD, TFNI, or FRD material to DOE or DoD", quote := "Documents or material containing RD or" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s9.10», "h/i", some 11⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial of mandatory review request to ARP and ISCAP", quote := "Any denial of a mandatory declassification" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s9.10», "i", some 11⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial of mandatory review request to ARP and ISCAP", quote := "Any denial of a mandatory declassification" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s9_11 : Coverage :=
@@ -1175,15 +1182,9 @@ noncomputable def c_s901_16 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s901.16», "", none⟩, rules := [{ kind := .definition, who := "Grievant", what := "citizen Service member filing grievance, qualifying former member, or surviving relative", refs := [⟨UsLaw.Cfr.T22.«s901.18», "a/7", some 7⟩], quote := "Grievant means anyone who has filed" }] }],
     worded := [none] }
 
-noncomputable def c_s901_17 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s901.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s901.17», "", none⟩, rules := [{ kind := .definition, who := "Charged employee", what := "Senior Foreign Service or salary class member proposed for separation", quote := "Charged employee means a member of" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s131_1, c_s131_2, c_s132_1, c_s133_100, c_s133_105, c_s133_110, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s71_8, c_s71_9, c_s710_1, c_s710_10, c_s710_11, c_s710_12, c_s710_13, c_s710_14, c_s710_15, c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s710_7, c_s710_8, c_s710_9, c_s711_101, c_s711_102, c_s711_103, c_s711_110, c_s711_111, c_s711_130, c_s711_140, c_s711_149, c_s711_150, c_s711_151, c_s711_160, c_s711_170, c_s712_100, c_s712_105, c_s712_110, c_s712_200, c_s712_205, c_s712_210, c_s712_300, c_s712_400, c_s712_405, c_s712_410, c_s712_500, c_s712_600, c_s712_605, c_s713_1, c_s713_10, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s713_8, c_s713_9, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_14, c_s72_15, c_s72_16, c_s72_17, c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_28, c_s72_29, c_s72_3, c_s72_30, c_s72_31, c_s72_4, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s89_1, c_s9_1, c_s9_10, c_s9_11, c_s9_12, c_s9_13, c_s9_14, c_s9_15, c_s9_16, c_s9_2, c_s9_3, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_s901_1, c_s901_10, c_s901_11, c_s901_12, c_s901_13, c_s901_14, c_s901_15, c_s901_16, c_s901_17]
+noncomputable def all : List Coverage := [c_s1306_9, c_s131_1, c_s131_2, c_s132_1, c_s133_100, c_s133_105, c_s133_110, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s71_8, c_s71_9, c_s710_1, c_s710_10, c_s710_11, c_s710_12, c_s710_13, c_s710_14, c_s710_15, c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s710_7, c_s710_8, c_s710_9, c_s711_101, c_s711_102, c_s711_103, c_s711_110, c_s711_111, c_s711_130, c_s711_140, c_s711_149, c_s711_150, c_s711_151, c_s711_160, c_s711_170, c_s712_100, c_s712_105, c_s712_110, c_s712_200, c_s712_205, c_s712_210, c_s712_300, c_s712_400, c_s712_405, c_s712_410, c_s712_500, c_s712_600, c_s712_605, c_s713_1, c_s713_10, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s713_8, c_s713_9, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_14, c_s72_15, c_s72_16, c_s72_17, c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_28, c_s72_29, c_s72_3, c_s72_30, c_s72_31, c_s72_4, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s89_1, c_s9_1, c_s9_10, c_s9_11, c_s9_12, c_s9_13, c_s9_14, c_s9_15, c_s9_16, c_s9_2, c_s9_3, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_s901_1, c_s901_10, c_s901_11, c_s901_12, c_s901_13, c_s901_14, c_s901_15, c_s901_16]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s131_1, c_s131_2, c_s132_1, c_s133_100, c_s133_105, c_s133_110, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s71_8, c_s71_9, c_s710_1, c_s710_10, c_s710_11, c_s710_12, c_s710_13, c_s710_14, c_s710_15, c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s710_7, c_s710_8, c_s710_9, c_s711_101, c_s711_102, c_s711_103, c_s711_110, c_s711_111, c_s711_130, c_s711_140, c_s711_149, c_s711_150, c_s711_151, c_s711_160, c_s711_170, c_s712_100, c_s712_105, c_s712_110, c_s712_200, c_s712_205, c_s712_210, c_s712_300, c_s712_400, c_s712_405, c_s712_410, c_s712_500, c_s712_600, c_s712_605, c_s713_1, c_s713_10, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s713_8, c_s713_9, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_14, c_s72_15, c_s72_16, c_s72_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_28, c_s72_29, c_s72_3, c_s72_30, c_s72_31, c_s72_4, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s89_1, c_s9_1, c_s9_10, c_s9_11, c_s9_12, c_s9_13, c_s9_14, c_s9_15, c_s9_16, c_s9_2, c_s9_3, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_s901_1, c_s901_10, c_s901_11, c_s901_12, c_s901_13, c_s901_14, c_s901_15, c_s901_16, c_s901_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1306_9, c_s131_1, c_s131_2, c_s132_1, c_s133_100, c_s133_105, c_s133_110, c_s71_3, c_s71_4, c_s71_5, c_s71_6, c_s71_7, c_s71_8, c_s71_9, c_s710_1, c_s710_10, c_s710_11, c_s710_12, c_s710_13, c_s710_14, c_s710_15, c_s710_2, c_s710_3, c_s710_4, c_s710_5, c_s710_6, c_s710_7, c_s710_8, c_s710_9, c_s711_101, c_s711_102, c_s711_103, c_s711_110, c_s711_111, c_s711_130, c_s711_140, c_s711_149, c_s711_150, c_s711_151, c_s711_160, c_s711_170, c_s712_100, c_s712_105, c_s712_110, c_s712_200, c_s712_205, c_s712_210, c_s712_300, c_s712_400, c_s712_405, c_s712_410, c_s712_500, c_s712_600, c_s712_605, c_s713_1, c_s713_10, c_s713_2, c_s713_3, c_s713_4, c_s713_5, c_s713_6, c_s713_7, c_s713_8, c_s713_9, c_s72_1, c_s72_10, c_s72_11, c_s72_12, c_s72_13, c_s72_14, c_s72_15, c_s72_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s72_17, c_s72_18, c_s72_19, c_s72_2, c_s72_20, c_s72_21, c_s72_22, c_s72_23, c_s72_24, c_s72_25, c_s72_26, c_s72_27, c_s72_28, c_s72_29, c_s72_3, c_s72_30, c_s72_31, c_s72_4, c_s72_5, c_s72_6, c_s72_7, c_s72_8, c_s72_9, c_s89_1, c_s9_1, c_s9_10, c_s9_11, c_s9_12, c_s9_13, c_s9_14, c_s9_15, c_s9_16, c_s9_2, c_s9_3, c_s9_4, c_s9_5, c_s9_6, c_s9_7, c_s9_8, c_s9_9, c_s901_1, c_s901_10, c_s901_11, c_s901_12, c_s901_13, c_s901_14, c_s901_15, c_s901_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N5

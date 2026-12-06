@@ -622,7 +622,7 @@ noncomputable def c_s1_42_15 : Coverage :=
         { kind := .other, who := "IRS", what := "section is not intended as interpretation under section 142", refs := [⟨UsLaw.Usc.T26.«s142», "", none⟩], quote := "not intended as an interpretation under section" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii/A", some 11⟩, rules := [{ kind := .effect, who := "taxpayer", what := "order in which available units are occupied makes no difference", cond := ["multiple units in building over-income simultaneously"], quote := "order in which available units are occupied" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii/B", some 12⟩, rules := [{ kind := .duty, who := "taxpayer", what := "take into account specified limitations in making designations", cond := ["multiple units in building over-income simultaneously"], refs := [⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii", some 10⟩], quote := "taxpayer must take into account the limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.42-15», "h/i", some 29⟩, rules := [{ kind := .effect, who := "this section", what := "applies to leases entered into or renewed on/after September 26, 1997", exc := ["paragraph (c)(2) applies"], when := "on and after September 26, 1997", refs := [⟨UsLaw.Cfr.T26.«s1.42-15», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii", some 10⟩], quote := "this section applies to leases entered" },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.42-15», "i", some 29⟩, rules := [{ kind := .effect, who := "this section", what := "applies to leases entered into or renewed on/after September 26, 1997", exc := ["paragraph (c)(2) applies"], when := "on and after September 26, 1997", refs := [⟨UsLaw.Cfr.T26.«s1.42-15», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii", some 10⟩], quote := "this section applies to leases entered" },
         { kind := .effect, who := "average income test rules", what := "apply to taxable years beginning after December 31, 2022", when := "taxable years beginning after December 31, 2022", refs := [⟨UsLaw.Cfr.T26.«s1.42-15», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s1.42-15», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.42-15», "c/2/ii", some 10⟩], quote := "apply to taxable years beginning after" },
         { kind := .permission, who := "taxpayer", what := "apply section to taxable year beginning after October 12, 2022", cond := ["taxpayer applies § 1.42-19 to same year"], when := "taxable year after October 12, 2022", refs := [⟨UsLaw.Cfr.T26.«s1.42-19», "", none⟩], quote := "taxpayer may choose to apply this section" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 9, some 10, some 11, some 12, some 29] }
@@ -753,7 +753,7 @@ noncomputable def c_s1_42_1T : Coverage :=
         { kind := .right, who := "taxpayer", what := "claim low-income housing credit annually for 10-year period", when := "\"beginning with the taxable year\"", quote := "" },
         { kind := .effect, who := "taxpayer", what := "allowable credit for additional qualified basis uses two-thirds percentage", cond := ["\"qualified basis of a building is increased\""], quote := "" },
         { kind := .effect, who := "taxpayer", what := "credit for additions allowable for remaining compliance period years", quote := "" },
-        { kind := .right, who := "taxpayer", what := "claim low-income housing credit if receiving housing credit allocation", refs := [⟨UsLaw.Cfr.T26.«s1.42-1T», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "d", some 21⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "e", some 47⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "f", some 56⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "g", some 61⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "h", some 68⟩], quote := "" }] },
+        { kind := .right, who := "taxpayer", what := "claim low-income housing credit if receiving housing credit allocation", refs := [⟨UsLaw.Cfr.T26.«s1.42-1T», "b", some 3⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "c", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "d", some 21⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "e", some 47⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "f", some 56⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "g", some 61⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "h", some 68⟩, ⟨UsLaw.Cfr.T26.«s1.42-1T», "i", some 69⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.42-1T», "b", some 3⟩, rules := [{ kind := .prohibition, who := "State and local housing credit agencies", what := "not exceed State housing credit ceiling in calendar year", scope := "\"within a State\"", quote := "" },
         { kind := .effect, who := "State housing credit ceiling", what := "ceiling equals $1.25 multiplied by State population", amt := "$1.25", quote := "" },
         { kind := .procedure, who := "State", what := "determine population by most recent Census Bureau estimate released", quote := "" },
@@ -3207,7 +3207,7 @@ noncomputable def c_s1_451_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-1», "f", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-1», "g", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-1», "h", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.451-1», "h/i", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.451-1», "i", some 10⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1_451_2 : Coverage :=
@@ -3385,7 +3385,7 @@ noncomputable def c_s1_451_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "g/6", some 16⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "include total sold and drought-related sales during year", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "g/7", some 17⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "include paragraph (e) computation of deferred amount", refs := [⟨UsLaw.Cfr.T26.«s1.451-7», "e", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "h", some 18⟩, rules := [{ kind := .permission, who := "taxpayer", what := "revoke election only with approval of Commissioner", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "h/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "i", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "taxpayer", what := "establish drought conditions necessitated livestock sale", quote := "\"sale or exchange of the livestock must occur solely\"" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "c/2", some 4⟩, rules := [{ kind := .effect, who := "livestock sale", what := "qualifies if drought caused sale and federal assistance designation", quote := "\"regardless of whether all or a portion\"" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.451-7», "e/1", some 7⟩, rules := [{ kind := .effect, who := "amount deferred", what := "equals total income divided by total sold times excess sold", quote := "\"amount of income which may be deferred\"" }] },

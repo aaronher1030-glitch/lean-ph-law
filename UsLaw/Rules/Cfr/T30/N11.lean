@@ -482,7 +482,7 @@ noncomputable def c_s722_12 : Coverage :=
         { kind := .duty, who := "authorized representative of the Secretary", what := "promptly and fully document reasons for granting or denying request", refs := [⟨UsLaw.Cfr.T30.«s722.12», "g", some 12⟩], quote := "promptly and fully document in the file" },
         { kind := .duty, who := "inspector's immediate supervisor", what := "review document and record reasons for concurrence or disapproval", refs := [⟨UsLaw.Cfr.T30.«s722.12», "g", some 12⟩], quote := "inspector's immediate supervisor shall review this" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s722.12», "h", some 13⟩, rules := [{ kind := .duty, who := "authorized representative of the Secretary", what := "make determinations under paragraph (g) in writing including appeal rights", refs := [⟨UsLaw.Cfr.T30.«s722.12», "g", some 12⟩, ⟨UsLaw.Cfr.T43.«s4.1281», "", none⟩], quote := "Any determination made under paragraph (g) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s722.12», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "authorized representative of the Secretary", what := "not grant paragraph (b) extension exceeding 90 days in length", amt := "90 days", refs := [⟨UsLaw.Cfr.T30.«s722.12», "b", some 1⟩], quote := "No extension granted under paragraph (b) may" },
+      { loc := ⟨UsLaw.Cfr.T30.«s722.12», "i", some 14⟩, rules := [{ kind := .prohibition, who := "authorized representative of the Secretary", what := "not grant paragraph (b) extension exceeding 90 days in length", amt := "90 days", refs := [⟨UsLaw.Cfr.T30.«s722.12», "b", some 1⟩], quote := "No extension granted under paragraph (b) may" },
         { kind := .permission, who := "permittee", what := "request further extension per paragraph (g) if condition still exists", refs := [⟨UsLaw.Cfr.T30.«s722.12», "g", some 12⟩], quote := "permittee may request a further extension in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
@@ -1052,7 +1052,7 @@ noncomputable def c_s731_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s731.14», "g/16", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s731.14», "g/17", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s731.14», "h", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s731.14», "h/i", some 29⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s731.14», "i", some 29⟩, rules := [] }],
     worded := [none, some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s732_1 : Coverage :=

@@ -45,10 +45,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T27.«s478.11», "7/iii", some 18⟩, ⟨UsLaw.Cfr.T27.«s478.11», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s478.11», "7/iii/B", some 20⟩, ⟨UsLaw.Cfr.T27.«s478.11», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s478.99», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.99», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s478.122», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.125», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s478.123», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s478.125», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s478.125», "e", some 12⟩, ⟨UsLaw.Cfr.T27.«s478.125», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s478.125», "f/1", some 14⟩, ⟨UsLaw.Cfr.T27.«s478.125», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s555.106», "d", some 23⟩, ⟨UsLaw.Cfr.T27.«s555.105», "", none⟩⟩]
 theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
 

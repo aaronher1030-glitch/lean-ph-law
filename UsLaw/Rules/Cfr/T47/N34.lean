@@ -915,7 +915,7 @@ noncomputable def c_s52_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s52.11», "f", some 5⟩, rules := [{ kind := .permission, who := "North American Numbering Council (NANC)", what := "carry out duties described in § 52.25", refs := [⟨UsLaw.Cfr.T47.«s52.25», "", none⟩], quote := "Carrying out the duties described in" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s52.11», "g", some 6⟩, rules := [{ kind := .permission, who := "North American Numbering Council (NANC)", what := "carry out this part as directed by the Commission", quote := "Carrying out this part as directed" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s52.11», "h", some 7⟩, rules := [{ kind := .permission, who := "North American Numbering Council (NANC)", what := "monitor performance of NANPA and B&C Agent at least annually", quote := "Monitoring the performance of the NANPA" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s52.11», "h/i", some 8⟩, rules := [{ kind := .permission, who := "North American Numbering Council (NANC)", what := "implement action to correct identified performance problems as directed", quote := "Implementing, at the direction of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s52.11», "i", some 8⟩, rules := [{ kind := .permission, who := "North American Numbering Council (NANC)", what := "implement action to correct identified performance problems as directed", quote := "Implementing, at the direction of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s52_111 : Coverage :=
@@ -1309,9 +1309,9 @@ noncomputable def c_s52_25 : Coverage :=
         { kind := .duty, who := "A state", what := "notify Wireline Competition Bureau and NANC of state database", cond := ["state plans to implement state database"], when := "within 60 days of Public Notice", refs := [⟨UsLaw.Cfr.T47.«s52.25», "g", some 6⟩], quote := "must notify the Wireline Competition Bureau" },
         { kind := .permission, who := "Carriers", what := "challenge state opt-out decision by petitioning Commission", refs := [⟨UsLaw.Cfr.T47.«s52.25», "g", some 6⟩], quote := "may challenge a state's decision to opt" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s52.25», "h", some 7⟩, rules := [{ kind := .duty, who := "Individual state databases", what := "meet national requirements, operational standards, and technical compatibility", refs := [⟨UsLaw.Cfr.T47.«s52.25», "g", some 6⟩], quote := "must meet the national requirements and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s52.25», "h/i", some 8⟩, rules := [{ kind := .permission, who := "Individual carriers", what := "download number portability information into downstream databases", quote := "may download information necessary to provide" },
-        { kind := .permission, who := "Individual carriers", what := "mix other service information with downloaded regional database information", refs := [⟨UsLaw.Cfr.T47.«s52.25», "h/i", some 8⟩], quote := "may mix information needed to provide" },
-        { kind := .prohibition, who := "Carriers", what := "withhold number portability information because combined with other data", refs := [⟨UsLaw.Cfr.T47.«s52.25», "h/i", some 8⟩], quote := "may not withhold any information necessary" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s52.25», "i", some 8⟩, rules := [{ kind := .permission, who := "Individual carriers", what := "download number portability information into downstream databases", quote := "may download information necessary to provide" },
+        { kind := .permission, who := "Individual carriers", what := "mix other service information with downloaded regional database information", refs := [⟨UsLaw.Cfr.T47.«s52.25», "i", some 8⟩], quote := "may mix information needed to provide" },
+        { kind := .prohibition, who := "Carriers", what := "withhold number portability information because combined with other data", refs := [⟨UsLaw.Cfr.T47.«s52.25», "i", some 8⟩], quote := "may not withhold any information necessary" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s52_26 : Coverage :=

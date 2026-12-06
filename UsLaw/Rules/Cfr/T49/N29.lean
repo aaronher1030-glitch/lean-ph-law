@@ -416,7 +416,7 @@ noncomputable def c_s350_305 : Coverage :=
 noncomputable def c_s350_307 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s350.307»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s350.307», "", none⟩, rules := [{ kind := .power, who := "FMCSA", what := "consider request to exempt specific industry", cond := ["State submits adequate documentation under paragraphs (a)-(i)"], refs := [⟨UsLaw.Cfr.T49.«s350.307», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s350.307», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s350.307», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s350.307», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s350.307», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s350.307», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s350.307», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s350.307», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s350.307», "h/i", some 8⟩], quote := "FMCSA will only consider a State's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s350.307», "", none⟩, rules := [{ kind := .power, who := "FMCSA", what := "consider request to exempt specific industry", cond := ["State submits adequate documentation under paragraphs (a)-(i)"], refs := [⟨UsLaw.Cfr.T49.«s350.307», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s350.307», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s350.307», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s350.307», "d", some 3⟩, ⟨UsLaw.Cfr.T49.«s350.307», "e", some 4⟩, ⟨UsLaw.Cfr.T49.«s350.307», "f", some 5⟩, ⟨UsLaw.Cfr.T49.«s350.307», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s350.307», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s350.307», "i", some 8⟩], quote := "FMCSA will only consider a State's" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "c", some 2⟩, rules := [] },
@@ -425,7 +425,7 @@ noncomputable def c_s350_307 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s350.307», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s350.307», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s350.307», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s350_309 : Coverage :=

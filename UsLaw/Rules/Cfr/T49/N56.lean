@@ -733,7 +733,7 @@ noncomputable def c_s830_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s830.6», "f", some 5⟩, rules := [{ kind := .procedure, who := "notifier", what := "include position of aircraft with reference to easily defined geographical point", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Position of the aircraft with reference to" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s830.6», "g", some 6⟩, rules := [{ kind := .procedure, who := "notifier", what := "include number of persons aboard, killed, and seriously injured", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Number of persons aboard, number killed, and" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s830.6», "h", some 7⟩, rules := [{ kind := .procedure, who := "notifier", what := "include nature of accident, weather, and known extent of damage", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "Nature of the accident, the weather and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "h/i", some 8⟩, rules := [{ kind := .procedure, who := "notifier", what := "include description of explosives, radioactive materials, or dangerous articles carried", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "A description of any explosives, radioactive materials" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s830.6», "i", some 8⟩, rules := [{ kind := .procedure, who := "notifier", what := "include description of explosives, radioactive materials, or dangerous articles carried", refs := [⟨UsLaw.Cfr.T49.«s830.5», "", none⟩], quote := "A description of any explosives, radioactive materials" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s831_1 : Coverage :=

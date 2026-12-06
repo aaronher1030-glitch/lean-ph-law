@@ -99,7 +99,7 @@ noncomputable def c_s401_404 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s401.404», "f", some 5⟩, rules := [{ kind := .effect, who := "proposed Restructuring Commitment", what := "include terms of sale or transfer of project", quote := "The terms of any sale or" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s401.404», "g", some 6⟩, rules := [{ kind := .effect, who := "proposed Restructuring Commitment", what := "include schedule of sources and uses of funds", quote := "A schedule setting forth all sources" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s401.404», "h", some 7⟩, rules := [{ kind := .effect, who := "proposed Restructuring Commitment", what := "include consideration received or to be received by PAE", exc := ["amounts paid or to be paid by HUD"], quote := "All consideration, direct or indirect, received" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s401.404», "h/i", some 8⟩, rules := [{ kind := .effect, who := "proposed Restructuring Commitment", what := "include other terms and conditions prescribed by HUD", quote := "Other terms and conditions prescribed by" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s401.404», "i", some 8⟩, rules := [{ kind := .effect, who := "proposed Restructuring Commitment", what := "include other terms and conditions prescribed by HUD", quote := "Other terms and conditions prescribed by" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s401_405 : Coverage :=

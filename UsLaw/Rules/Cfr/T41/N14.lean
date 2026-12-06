@@ -1145,7 +1145,7 @@ noncomputable def c_s109_1_106_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T41.«s109-1.106-50», "f", some 5⟩, rules := [{ kind := .effect, who := "responsible Contracting Officer", what := "holds principal authority and responsibility for contractor-held personal property", quote := "Principal authority and responsibility for" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s109-1.106-50», "g", some 6⟩, rules := [{ kind := .duty, who := "contracting officers", what := "use FPMR/FMR and DOE-PMR in administering contracts and reviewing contractor operations", quote := "shall be used by contracting officers" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s109-1.106-50», "h", some 7⟩, rules := [{ kind := .other, who := "FAR and DEAR", what := "contain regulations for property with other contractors", quote := "Regulations for the management of Government" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s109-1.106-50», "h/i", some 8⟩, rules := [{ kind := .other, who := "10 CFR 600, 2 CFR 200, 2 CFR 910, DOE Order 534.1", what := "contain regulations for personal property held by financial assistance recipients", quote := "Regulations for the management of personal" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s109-1.106-50», "i", some 8⟩, rules := [{ kind := .other, who := "10 CFR 600, 2 CFR 200, 2 CFR 910, DOE Order 534.1", what := "contain regulations for personal property held by financial assistance recipients", quote := "Regulations for the management of personal" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s109_1_107_50 : Coverage :=

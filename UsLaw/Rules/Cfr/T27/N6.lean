@@ -741,7 +741,7 @@ noncomputable def c_s7_235 : Coverage :=
         { kind := .prohibition, who := "advertisements", what := "not show flag or armed forces creating misleading endorsement", exc := ["flag used as origin claim"], quote := "" },
         { kind := .prohibition, who := "advertiser", what := "not use subliminal or similar techniques", quote := "" },
         { kind := .definition, who := "Subliminal or similar techniques", what := "device conveying message via brief imperceptible stimuli", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s7.235», "h/i", some 32⟩, rules := [{ kind := .duty, who := "advertiser", what := "comply with USDA National Organic Program rules", cond := ["using term organic in advertisement"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s7.235», "i", some 32⟩, rules := [{ kind := .duty, who := "advertiser", what := "comply with USDA National Organic Program rules", cond := ["using term organic in advertisement"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 23, some 25, some 27, some 28, some 32] }
 
 noncomputable def c_s7_236 : Coverage :=

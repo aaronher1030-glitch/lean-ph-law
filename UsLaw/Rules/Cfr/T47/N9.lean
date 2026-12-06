@@ -197,7 +197,7 @@ noncomputable def c_s74_1232 : Coverage :=
         { kind := .duty, who := "applicant", what := "submit separate application for each FM booster station", quote := "A separate application is required for each" },
         { kind := .effect, who := "FM broadcast booster stations", what := "not counted as FM stations for multiple ownership rules", quote := "booster stations are not counted as FM" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s74.1232», "h", some 7⟩, rules := [{ kind := .prohibition, who := "program originating FM booster station", what := "broadcast programming not permitted by primary station authorization", refs := [⟨UsLaw.Cfr.T47.«s74.1201», "f/2", some 7⟩, ⟨UsLaw.Cfr.T47.«s73.503», "", none⟩], quote := "may not broadcast programming that is not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s74.1232», "h/i", some 8⟩, rules := [{ kind := .effect, who := "FM translator authorization under (d) or (e)", what := "terminable upon at least 60 days written notice", amt := "60 days", refs := [⟨UsLaw.Cfr.T47.«s74.1232», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s74.1232», "e", some 4⟩], quote := "issued subject to the condition that it" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s74.1232», "i", some 8⟩, rules := [{ kind := .effect, who := "FM translator authorization under (d) or (e)", what := "terminable upon at least 60 days written notice", amt := "60 days", refs := [⟨UsLaw.Cfr.T47.«s74.1232», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s74.1232», "e", some 4⟩], quote := "issued subject to the condition that it" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s74_1233 : Coverage :=
@@ -790,7 +790,7 @@ noncomputable def c_s74_431 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s74.431», "f", some 5⟩, rules := [{ kind := .permission, who := "remote pickup base and mobile stations", what := "be used for broadcasting programming or technical operation", exc := ["direct reception by general public"], scope := "Alaska, Guam, Hawaii, Puerto Rico, Virgin Islands", quote := "may be used for any purpose" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s74.431», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s74.431», "h", some 7⟩, rules := [{ kind := .permission, who := "stations licensed under Subpart D", what := "provide temporary circuits for up to 30 days", cond := ["normal aural studio transmitter circuits damaged"], amt := "30 days", quote := "may be used to provide temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s74.431», "h/i", some 8⟩, rules := [{ kind := .permission, who := "remote pickup mobile or base stations", what := "be used for EAS and emergency survival activities", quote := "may be used for activities associated" },
+      { loc := ⟨UsLaw.Cfr.T47.«s74.431», "i", some 8⟩, rules := [{ kind := .permission, who := "remote pickup mobile or base stations", what := "be used for EAS and emergency survival activities", quote := "may be used for activities associated" },
         { kind := .permission, who := "remote pickup mobile or base stations", what := "conduct drills and tests", refs := [⟨UsLaw.Cfr.T47.«s74.403», "b", some 1⟩], quote := "Drills and test are also permitted" },
         { kind := .duty, who := "licensee", what := "observe priority requirements of § 74.403(b) for drills", refs := [⟨UsLaw.Cfr.T47.«s74.403», "b", some 1⟩], quote := "priority requirements of § 74.403(b) must" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
@@ -1492,7 +1492,7 @@ noncomputable def c_s74_703 : Coverage :=
         { kind := .duty, who := "low power TV and TV translator stations", what := "correct interference caused to land mobile stations or cease operation", quote := "must correct whatever interference they cause" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s74.703», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s74.703», "h", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "submit full report to FCC after operation resumed via LMS", cond := ["suspension of operation was required"], quote := "the licensee shall submit a full" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s74.703», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s74.703», "i", some 8⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
 
 noncomputable def c_s74_709 : Coverage :=

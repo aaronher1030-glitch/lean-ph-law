@@ -1161,7 +1161,7 @@ noncomputable def c_s581_14 : Coverage :=
         { kind := .effect, who := "unremoved improvements", what := "become United States property if United States consents", quote := "will become the property of the" },
         { kind := .duty, who := "transferee", what := "reimburse United States for removal costs if United States dissents", quote := "shall reimburse the United States for" },
         { kind := .duty, who := "GSA or landholding agency", what := "assume responsibility for protection and maintenance upon termination or reversion", quote := "will assume responsibility for protection and" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s581.14», "h/i", some 25⟩, rules := [{ kind := .power, who := "transferee", what := "abrogate restrictions in paragraph (f) with written consent of HHS", refs := [⟨UsLaw.Cfr.T24.«s581.14», "f", some 5⟩, ⟨UsLaw.Cfr.T24.«s581.20», "", none⟩], quote := "may abrogate the restrictions set forth" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s581.14», "i", some 25⟩, rules := [{ kind := .power, who := "transferee", what := "abrogate restrictions in paragraph (f) with written consent of HHS", refs := [⟨UsLaw.Cfr.T24.«s581.14», "f", some 5⟩, ⟨UsLaw.Cfr.T24.«s581.20», "", none⟩], quote := "may abrogate the restrictions set forth" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s581_15 : Coverage :=
@@ -1328,7 +1328,7 @@ noncomputable def c_s581_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s581.5», "g", some 8⟩, rules := [{ kind := .duty, who := "GSA", what := "concurrently notify HHS and interested entities", when := "notice published on HUD website", quote := "GSA will concurrently notify HHS, State" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s581.5», "h", some 9⟩, rules := [{ kind := .permission, who := "GSA", what := "screen property for Federal use", quote := "GSA may screen the property for" },
         { kind := .permission, who := "GSA", what := "screen governmental units and non-profits for interest", quote := "GSA may screen State and local" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s581.5», "h/i", some 10⟩, rules := [{ kind := .duty, who := "landholding agency", what := "retain custody, accountability, protect and maintain property", quote := "landholding agency will retain custody and" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s581.5», "i", some 10⟩, rules := [{ kind := .duty, who := "landholding agency", what := "retain custody, accountability, protect and maintain property", quote := "landholding agency will retain custody and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s581_6 : Coverage :=

@@ -73,7 +73,7 @@ noncomputable def c_s13_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s13.50», "h", some 15⟩, rules := [{ kind := .power, who := "Superintendent", what := "close or restrict specific facilities for health, safety, property protection", quote := "Superintendent may close or restrict specific facilities" },
         { kind := .duty, who := "Superintendent", what := "provide notice of facility closures and restrictions", quote := "Notice of facility closures and restrictions will" },
         { kind := .prohibition, who := "anyone", what := "violate facility closures or restrictions", quote := "Violating facilities closures or restrictions is prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s13.50», "h/i", some 16⟩, rules := [{ kind := .prohibition, who := "anyone", what := "enter closed areas or fail to abide by restrictions", exc := ["specifically permitted under this part"], refs := [⟨UsLaw.Cfr.T36.«s13.50», "", none⟩], quote := "entry into closed areas or failure to" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s13.50», "i", some 16⟩, rules := [{ kind := .prohibition, who := "anyone", what := "enter closed areas or fail to abide by restrictions", exc := ["specifically permitted under this part"], refs := [⟨UsLaw.Cfr.T36.«s13.50», "", none⟩], quote := "entry into closed areas or failure to" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s13_55 : Coverage :=
@@ -581,7 +581,7 @@ noncomputable def c_s14_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s14.4», "g/2", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate evaluation of co-location options", when := "before proposing new or undisturbed location", refs := [⟨UsLaw.Cfr.T36.«s14.4», "g/2", some 31⟩], quote := "demonstrate that they have evaluated all options" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s14.4», "g/3", some 32⟩, rules := [{ kind := .duty, who := "co-locating entity", what := "have a separate right-of-way permit", refs := [⟨UsLaw.Cfr.T36.«s14.4», "g/3", some 32⟩], quote := "required to have a separate right-of-way" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s14.4», "h", some 33⟩, rules := [{ kind := .power, who := "NPS", what := "require financial assurance and liability insurance", refs := [⟨UsLaw.Cfr.T36.«s14.4», "h", some 33⟩], quote := "NPS may require proof of acceptable financial" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s14.4», "h/i", some 34⟩, rules := [{ kind := .power, who := "NPS", what := "require additional information in writing", refs := [⟨UsLaw.Cfr.T36.«s14.4», "h/i", some 34⟩], quote := "NPS may require in writing that applicants" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s14.4», "i", some 34⟩, rules := [{ kind := .power, who := "NPS", what := "require additional information in writing", refs := [⟨UsLaw.Cfr.T36.«s14.4», "i", some 34⟩], quote := "NPS may require in writing that applicants" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34] }
 
 noncomputable def c_s14_5 : Coverage :=
@@ -941,7 +941,7 @@ noncomputable def c_s1600_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "b", some 4⟩, rules := [{ kind := .prohibition, who := "Foundation", what := "disclose business submitter confidential commercial info except under section", refs := [⟨UsLaw.Cfr.T36.«s1600.7», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "c", some 5⟩, rules := [{ kind := .procedure, who := "business submitters", what := "use good-faith efforts to designate protected business information", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "" },
         { kind := .effect, who := "designation", what := "expires 10 years after submission", exc := ["submitter requests and justifies longer designation period"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Foundation", what := "provide submitter prompt written notice of request or appeal", cond := ["required under paragraph (e)"], exc := ["provided for in paragraph (i)"], refs := [⟨UsLaw.Cfr.T36.«s1600.7», "e", some 9⟩, ⟨UsLaw.Cfr.T36.«s1600.7», "h/i", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "d/1", some 7⟩, rules := [{ kind := .duty, who := "Foundation", what := "provide submitter prompt written notice of request or appeal", cond := ["required under paragraph (e)"], exc := ["provided for in paragraph (i)"], refs := [⟨UsLaw.Cfr.T36.«s1600.7», "e", some 9⟩, ⟨UsLaw.Cfr.T36.«s1600.7», "i", some 20⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "d/2", some 8⟩, rules := [{ kind := .duty, who := "Foundation", what := "notify requester that request includes arguably exempt info and submitter notified", when := "providing notice under paragraph (e)", refs := [⟨UsLaw.Cfr.T36.«s1600.7», "e", some 9⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "e", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "e/1", some 10⟩, rules := [{ kind := .duty, who := "Foundation", what := "provide business submitter notice of request", cond := ["submitter good-faith designated info under 5 USC 552(b)(4)"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "" }] },
@@ -954,11 +954,11 @@ noncomputable def c_s1600_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "g/1/iii", some 17⟩, rules := [{ kind := .duty, who := "Foundation", what := "include specified disclosure date", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "g/2", some 18⟩, rules := [{ kind := .duty, who := "Foundation", what := "forward notice of intent to disclose to requester", when := "at least 10 working days prior to disclosure", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h", some 19⟩, rules := [{ kind := .duty, who := "Foundation", what := "promptly notify business submitter of FOIA lawsuit", cond := ["requester brings suit seeking disclosure"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h/i/1", some 21⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["Foundation determines information should not be disclosed"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h/i/2", some 22⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["information lawfully published or officially available"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h/i/3", some 23⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["disclosure is required by law other than FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "h/i/4", some 24⟩, rules := [{ kind := .exemption, who := "Foundation", what := "predisclosure notification requirements do not apply", cond := ["submitter designation appears obviously frivolous"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "i/1", some 21⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["Foundation determines information should not be disclosed"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "i/2", some 22⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["information lawfully published or officially available"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "i/3", some 23⟩, rules := [{ kind := .exemption, who := "Foundation", what := "notification requirements do not apply", cond := ["disclosure is required by law other than FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.7», "i/4", some 24⟩, rules := [{ kind := .exemption, who := "Foundation", what := "predisclosure notification requirements do not apply", cond := ["submitter designation appears obviously frivolous"], quote := "" },
         { kind := .duty, who := "Foundation", what := "provide submitter written notice of final decision to disclose", cond := ["designation is frivolous"], when := "reasonable days prior to specified disclosure date", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
@@ -1185,7 +1185,7 @@ noncomputable def c_s18_8 : Coverage :=
         { kind := .power, who := "Director", what := "extend negotiation, negotiate next proposal, or cancel", cond := ["negotiations fail within specified time"], quote := "in his discretion, may extend the" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s18.8», "h", some 12⟩, rules := [{ kind := .permission, who := "RFP", what := "state rent will be negotiated subsequently", quote := "RFPs may state that the amount" },
         { kind := .power, who := "Director", what := "execute lease", cond := ["requires at least fair market value rent"], quote := "execute a lease only if the" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s18.8», "h/i", some 13⟩, rules := [{ kind := .power, who := "Director", what := "execute lease of historic property", cond := ["complied with 36 CFR part 800"], quote := "may execute a lease that includes" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s18.8», "i", some 13⟩, rules := [{ kind := .power, who := "Director", what := "execute lease of historic property", cond := ["complied with 36 CFR part 800"], quote := "may execute a lease that includes" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s18_9 : Coverage :=

@@ -367,7 +367,7 @@ noncomputable def c_s282_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s282.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Member", what := "member or former member of Uniformed Services", quote := "Member. A member or former member" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s282.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Secretary Concerned", what := "designated Secretary for specific armed service or uniformed component", quote := "Secretary Concerned. The Secretary of the Army" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s282.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Settlement", what := "claim and amount due administratively determined valid", quote := "Settlement. A claim and the amount due" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s282.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Uniformed Services", what := "Armed Forces and Commissioned Corps of PHS and NOAA", quote := "Uniformed Services. The Army, the Navy" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s282.3», "i", some 8⟩, rules := [{ kind := .definition, who := "Uniformed Services", what := "Armed Forces and Commissioned Corps of PHS and NOAA", quote := "Uniformed Services. The Army, the Navy" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s282_4 : Coverage :=
@@ -547,7 +547,7 @@ noncomputable def c_s286_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s286.10», "g/2", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s286.10», "g/3", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s286.10», "h", some 23⟩, rules := [{ kind := .duty, who := "DoD Component", what := "promptly notify submitter whenever requester files lawsuit to compel disclosure", quote := "Component shall promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s286.10», "h/i", some 24⟩, rules := [{ kind := .duty, who := "DoD Component", what := "notify requester upon submitter notice, intent to disclose, or lawsuit", quote := "Component shall notify a requester whenever" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s286.10», "i", some 24⟩, rules := [{ kind := .duty, who := "DoD Component", what := "notify requester upon submitter notice, intent to disclose, or lawsuit", quote := "Component shall notify a requester whenever" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s286_11 : Coverage :=

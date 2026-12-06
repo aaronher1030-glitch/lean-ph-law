@@ -211,7 +211,7 @@ noncomputable def c_s310_51 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s310.51», "f", some 5⟩, rules := [{ kind := .definition, who := "Cost of Education Provided", what := "Federal costs incurred providing training or assistance to USMMA students", quote := "Cost of Education Provided means the" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s310.51», "g", some 6⟩, rules := [{ kind := .definition, who := "Foreign student", what := "individual owing allegiance other than US, including US nationals", quote := "Foreign student means an individual who" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s310.51», "h", some 7⟩, rules := [{ kind := .definition, who := "NOAA", what := "National Oceanic and Atmospheric Administration", quote := "NOAA means the National Oceanic and" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s310.51», "h/i", some 8⟩, rules := [{ kind := .definition, who := "USNR", what := "United States Naval Reserve", quote := "USNR means the United States Naval" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s310.51», "i", some 8⟩, rules := [{ kind := .definition, who := "USNR", what := "United States Naval Reserve", quote := "USNR means the United States Naval" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s310_52 : Coverage :=

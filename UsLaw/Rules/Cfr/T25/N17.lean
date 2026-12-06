@@ -1181,7 +1181,7 @@ noncomputable def c_s900_164 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s900.164», "f", some 5⟩, rules := [{ kind := .right, who := "party", what := "receive hearing transcript and documentary evidence copies", quote := "Receive a copy of the transcript of" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s900.164», "g", some 6⟩, rules := [{ kind := .right, who := "party", what := "compel presence of witnesses or document production by subpoena", quote := "Compel the presence of witnesses, or the" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s900.164», "h", some 7⟩, rules := [{ kind := .right, who := "party", what := "conduct depositions, document requests, interrogatories, and requests for admissions", quote := "Take depositions, to request the production of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s900.164», "h/i", some 8⟩, rules := [{ kind := .right, who := "party", what := "exercise other APA procedural rights", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Any other procedural rights under the Administrative" }] }],
+      { loc := ⟨UsLaw.Cfr.T25.«s900.164», "i", some 8⟩, rules := [{ kind := .right, who := "party", what := "exercise other APA procedural rights", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "Any other procedural rights under the Administrative" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s900_165 : Coverage :=

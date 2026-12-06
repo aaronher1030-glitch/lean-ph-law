@@ -1138,7 +1138,7 @@ noncomputable def c_s125_17 : Coverage :=
 noncomputable def c_s125_19 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s125.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s125.19», "", none⟩, rules := [{ kind := .effect, who := "disqualifying information", what := "relates to listed categories a through i", refs := [⟨UsLaw.Cfr.T33.«s125.19», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.19», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.19», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.19», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.19», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.19», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.19», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.19», "h/i", some 8⟩], quote := "shall relate to the following" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.19», "", none⟩, rules := [{ kind := .effect, who := "disqualifying information", what := "relates to listed categories a through i", refs := [⟨UsLaw.Cfr.T33.«s125.19», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.19», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.19», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.19», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.19», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.19», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.19», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.19», "i", some 8⟩], quote := "shall relate to the following" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "c", some 2⟩, rules := [] },
@@ -1147,7 +1147,7 @@ noncomputable def c_s125_19 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.19», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s125.19», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s125.19», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s125_21 : Coverage :=
@@ -1167,7 +1167,7 @@ noncomputable def c_s125_21 : Coverage :=
 noncomputable def c_s125_23 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s125.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "", none⟩, rules := [{ kind := .effect, who := "acceptable evidence of United States citizenship", what := "listed in order of desirability", refs := [⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.23», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.23», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.23», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h/i", some 8⟩], quote := "Acceptable evidence of United States citizenship" },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "", none⟩, rules := [{ kind := .effect, who := "acceptable evidence of United States citizenship", what := "listed in order of desirability", refs := [⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.23», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.23», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.23», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.23», "i", some 8⟩], quote := "Acceptable evidence of United States citizenship" },
         { kind := .power, who := "Coast Guard", what := "reject any evidence not believed to be authentic", quote := "Coast Guard will reject any evidence" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant claiming naturalization", what := "present certificate of naturalization", cond := ["claiming citizenship through naturalization"], quote := "This shall be presented by all" }] },
@@ -1177,9 +1177,9 @@ noncomputable def c_s125_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s125.23», "h", some 7⟩, rules := [{ kind := .effect, who := "delayed certificate of birth", what := "accepted as prima facie evidence of citizenship", cond := ["paragraphs (a)-(g) unmet and no collateral facts indicating fraud"], refs := [⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.23», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.23», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.23», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩], quote := "delayed certificate of birth issued under" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "h/i", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "make statement and submit secondary records to establish citizenship", cond := ["requirements in paragraphs (a)-(h) cannot be met"], refs := [⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.23», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.23», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.23», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h/i/2", some 10⟩], quote := "applicant, he should make a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "applicant requesting Census data", what := "address Director of Census and furnish specified residence and household details", refs := [⟨UsLaw.Cfr.T33.«s125.23», "h/i", some 8⟩], quote := "Request for such information should be" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "h/i/2", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "i", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "make statement and submit secondary records to establish citizenship", cond := ["requirements in paragraphs (a)-(h) cannot be met"], refs := [⟨UsLaw.Cfr.T33.«s125.23», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s125.23», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s125.23», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s125.23», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s125.23», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s125.23», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s125.23», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s125.23», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s125.23», "i/1", some 9⟩, ⟨UsLaw.Cfr.T33.«s125.23», "i/2", some 10⟩], quote := "applicant, he should make a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "i/1", some 9⟩, rules := [{ kind := .duty, who := "applicant requesting Census data", what := "address Director of Census and furnish specified residence and household details", refs := [⟨UsLaw.Cfr.T33.«s125.23», "i", some 8⟩], quote := "Request for such information should be" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s125.23», "i/2", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s125_25 : Coverage :=

@@ -1299,7 +1299,7 @@ noncomputable def c_s160_520 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s160.520», "f", some 8⟩, rules := [{ kind := .permission, who := "any party", what := "file opposition or response to subpoena motion", when := "within 15 days after motion served", quote := "may file an opposition or other response" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s160.520», "g", some 9⟩, rules := [{ kind := .duty, who := "party seeking subpoena", what := "serve subpoena by personal delivery or certified mail", cond := ["motion requesting subpoena is granted"], quote := "must serve it by delivery to the" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s160.520», "h", some 10⟩, rules := [{ kind := .permission, who := "recipient of subpoena", what := "file motion to quash with ALJ", when := "within 10 days after service", quote := "file with the ALJ a motion to" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s160.520», "h/i", some 11⟩, rules := [{ kind := .effect, who := "contumacy or refusal to obey subpoena", what := "governed exclusively by 42 U.S.C. 405(e)", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s160.520», "i", some 11⟩, rules := [{ kind := .effect, who := "contumacy or refusal to obey subpoena", what := "governed exclusively by 42 U.S.C. 405(e)", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by, or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s160_522 : Coverage :=

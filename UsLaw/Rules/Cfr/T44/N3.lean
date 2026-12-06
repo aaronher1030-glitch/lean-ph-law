@@ -425,7 +425,7 @@ noncomputable def c_s295_41 : Coverage :=
         { kind := .duty, who := "Director of OCGFC", what := "transcribe hearings and enter transcript into Administrative Record", quote := "Hearings will be transcribed and" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s295.41», "h", some 7⟩, rules := [{ kind := .duty, who := "Director of OCGFC", what := "close Administrative Record and render written decision", when := "After allotted time for evidence", quote := "will close the Administrative Record" },
         { kind := .effect, who := "Director of OCGFC's decision", what := "constitute final decision of Administrator of FEMA", quote := "will constitute the final decision" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "h/i", some 8⟩, rules := [{ kind := .effect, who := "Claimant's concurrence", what := "conclusively presumed", exc := ["Claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s295.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩], quote := "will be conclusively presumed unless" },
+      { loc := ⟨UsLaw.Cfr.T44.«s295.41», "i", some 8⟩, rules := [{ kind := .effect, who := "Claimant's concurrence", what := "conclusively presumed", exc := ["Claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s295.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s295.43», "", none⟩], quote := "will be conclusively presumed unless" },
         { kind := .duty, who := "OCGFC", what := "pay additional damages awarded to Claimant", cond := ["Claimant concurs", "properly executed form received"], quote := "payment of any additional damages" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -771,7 +771,7 @@ noncomputable def c_s296_41 : Coverage :=
         { kind := .power, who := "Director of the Claims Office", what := "convene in-person hearing in New Mexico", scope := "limited circumstances", quote := "Director may convene an in-person hearing" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s296.41», "h", some 7⟩, rules := [{ kind := .duty, who := "Director of the Claims Office", what := "close Administrative Record and render written decision", when := "after time for evidence submission passed", quote := "Director of the Claims Office will close" },
         { kind := .effect, who := "decision of Director of the Claims Office", what := "constitute final decision of Administrator of FEMA", quote := "decision on the Administrative Appeal will constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "h/i", some 8⟩, rules := [{ kind := .effect, who := "claimant concurrence with decision", what := "conclusively presumed", exc := ["claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s296.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩], quote := "claimant's concurrence with the decision in the" },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.41», "i", some 8⟩, rules := [{ kind := .effect, who := "claimant concurrence with decision", what := "conclusively presumed", exc := ["claimant initiates arbitration or judicial review"], refs := [⟨UsLaw.Cfr.T44.«s296.42», "", none⟩, ⟨UsLaw.Cfr.T44.«s296.43», "", none⟩], quote := "claimant's concurrence with the decision in the" },
         { kind := .duty, who := "Claims Office", what := "pay additional damages upon receipt of executed form", cond := ["claimant concurs with Director determination"], quote := "payment of any additional damages awarded by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -794,7 +794,7 @@ noncomputable def c_s296_42 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s296.42», "g", some 6⟩, rules := [{ kind := .effect, who := "decision of arbitrator", what := "final, binding, and not subject to review", quote := "decision of the arbitrator(s) will be" },
         { kind := .power, who := "arbitrator", what := "correct clerical, typographical, or computational errors", cond := ["requested by Arbitration Administrator"], quote := "arbitrator(s) may correct clerical, typographical or" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s296.42», "h", some 7⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "oversee arbitration procedures and resolve procedural disputes", quote := "Arbitration Administrator oversees arbitration procedures and" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "pay all fees and expenses of arbitrator", quote := "Arbitration Administrator will pay all fees and" },
+      { loc := ⟨UsLaw.Cfr.T44.«s296.42», "i", some 8⟩, rules := [{ kind := .duty, who := "Arbitration Administrator", what := "pay all fees and expenses of arbitrator", quote := "Arbitration Administrator will pay all fees and" },
         { kind := .duty, who := "claimant", what := "pay incurred expenses including travel costs", quote := "claimant is responsible for any expenses they" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 

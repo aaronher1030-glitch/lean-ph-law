@@ -63,7 +63,7 @@ noncomputable def c_s2638_107 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2638.107», "f", some 5⟩, rules := [{ kind := .duty, who := "agency head", what := "require CIO and officials to support DAEO technology", quote := "Requiring the Chief Information Officer and" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.107», "g", some 6⟩, rules := [{ kind := .duty, who := "agency head", what := "require submission of October-March travel reports to OGE", when := "by May 31 each year", refs := [⟨UsLaw.Usc.T31.«s1353», "", none⟩], quote := "by May 31 each year, required" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.107», "h", some 7⟩, rules := [{ kind := .duty, who := "agency head", what := "require submission of April-September travel reports to OGE", when := "by November 30 each year", refs := [⟨UsLaw.Usc.T31.«s1353», "", none⟩], quote := "by November 30 each year, required" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2638.107», "h/i", some 8⟩, rules := [{ kind := .duty, who := "agency head", what := "support ethics program preparing for Presidential transition", when := "prior to any Presidential election", quote := "Prior to any Presidential election, supporting" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2638.107», "i", some 8⟩, rules := [{ kind := .duty, who := "agency head", what := "support ethics program preparing for Presidential transition", when := "prior to any Presidential election", quote := "Prior to any Presidential election, supporting" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2638_108 : Coverage :=
@@ -401,7 +401,7 @@ noncomputable def c_s2638_401 : Coverage :=
 noncomputable def c_s2638_402 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s2638.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "", none⟩, rules := [{ kind := .power, who := "the Director", what := "take informal measures regarding agency ethics program noncompliance", cond := ["information indicates program is not compliant"], refs := [⟨UsLaw.Cfr.T5.«s2638.402», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "f", some 5⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "h", some 7⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "h/i", some 8⟩], quote := "authorized to take any or all" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "", none⟩, rules := [{ kind := .power, who := "the Director", what := "take informal measures regarding agency ethics program noncompliance", cond := ["information indicates program is not compliant"], refs := [⟨UsLaw.Cfr.T5.«s2638.402», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "c", some 2⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "d", some 3⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "e", some 4⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "f", some 5⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "h", some 7⟩, ⟨UsLaw.Cfr.T5.«s2638.402», "i", some 8⟩], quote := "authorized to take any or all" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "a", some 0⟩, rules := [{ kind := .permission, who := "the Director", what := "contact agency ethics officials informally to resolve issues", quote := "Contact agency ethics officials informally to" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "b", some 1⟩, rules := [{ kind := .permission, who := "the Director", what := "issue notice of deficiency regarding possible noncompliance", quote := "Issue a notice of deficiency to" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "c", some 2⟩, rules := [{ kind := .power, who := "the Director", what := "require agency to respond in writing to notice of deficiency", quote := "Require the agency to respond in" }] },
@@ -410,7 +410,7 @@ noncomputable def c_s2638_402 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "f", some 5⟩, rules := [{ kind := .power, who := "the Director", what := "require agency to correct or satisfactorily mitigate deficiency", quote := "Require the agency to correct or," }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "g", some 6⟩, rules := [{ kind := .permission, who := "the Director", what := "provide agency guidance on correcting or mitigating deficiency", quote := "Provide the agency with guidance on" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "h", some 7⟩, rules := [{ kind := .power, who := "the Director", what := "monitor efforts to correct deficiency and require progress reports", quote := "Monitor the agency's efforts to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "h/i", some 8⟩, rules := [{ kind := .power, who := "the Director", what := "take other authorized actions to resolve matter informally", quote := "Take other actions authorized under the" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2638.402», "i", some 8⟩, rules := [{ kind := .power, who := "the Director", what := "take other authorized actions to resolve matter informally", quote := "Take other actions authorized under the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2638_403 : Coverage :=
@@ -964,7 +964,7 @@ noncomputable def c_s2641_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2641.203», "f", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s2641.203», "g", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s2641.203», "h", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2641.203», "h/i", some 13⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2641.203», "i", some 13⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s2641_204 : Coverage :=
@@ -1031,7 +1031,7 @@ noncomputable def c_s2641_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2641.205», "f", some 14⟩, rules := [{ kind := .effect, who := "section coverage", what := "covers only former very senior employees and former agencies", refs := [⟨UsLaw.Cfr.T5.«s2641.204», "g", some 25⟩, ⟨UsLaw.Cfr.T5.«s2641.204», "g/2", some 32⟩], quote := "covers only former very senior employees" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2641.205», "g", some 15⟩, rules := [{ kind := .effect, who := "section coverage", what := "extends to officials currently appointed to Executive Schedule positions", refs := [⟨UsLaw.Cfr.T5.«s2641.204», "g/3", some 41⟩, ⟨UsLaw.Usc.T5.«s5312», "", none⟩, ⟨UsLaw.Usc.T5.«s5316», "", none⟩], quote := "covers only former very senior employees and" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2641.205», "h", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2641.205», "h/i", some 17⟩, rules := [{ kind := .effect, who := "section coverage", what := "covers only former very senior employees", refs := [⟨UsLaw.Cfr.T5.«s2641.204», "i", some 52⟩], quote := "this section only covers former very senior" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2641.205», "i", some 17⟩, rules := [{ kind := .effect, who := "section coverage", what := "covers only former very senior employees", refs := [⟨UsLaw.Cfr.T5.«s2641.204», "i", some 52⟩], quote := "this section only covers former very senior" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s2641_206 : Coverage :=

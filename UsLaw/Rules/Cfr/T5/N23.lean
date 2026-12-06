@@ -177,7 +177,7 @@ noncomputable def c_s930_204 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s930.204», "f", some 11⟩, rules := [{ kind := .duty, who := "the agency", what := "provide bona fide management reason for reassignment prior to approval", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s930.204», "g", some 12⟩, rules := [{ kind := .power, who := "an agency", what := "reinstate former ALJ who served, passed exam, and meets licensure", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩, ⟨UsLaw.Cfr.T5.«s930.204», "b", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s930.204», "h", some 13⟩, rules := [{ kind := .prohibition, who := "an agency", what := "transfer ALJ within 1 year of last appointment", exc := ["gaining and losing agencies agree"], amt := "1 year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s930.204», "h/i", some 14⟩, rules := [{ kind := .duty, who := "an agency", what := "ensure actions under section are consistent with § 930.201(f)", refs := [⟨UsLaw.Cfr.T5.«s930.201», "f", some 16⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s930.204», "i", some 14⟩, rules := [{ kind := .duty, who := "an agency", what := "ensure actions under section are consistent with § 930.201(f)", refs := [⟨UsLaw.Cfr.T5.«s930.201», "f", some 16⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s930_205 : Coverage :=

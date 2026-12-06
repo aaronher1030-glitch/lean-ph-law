@@ -951,7 +951,7 @@ noncomputable def c_s655_655 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.655», "g", some 16⟩, rules := [{ kind := .duty, who := "party", what := "serve copies of filed documents on all parties", refs := [⟨UsLaw.Cfr.T20.«s655.640», "b", some 1⟩], quote := "Copies of all documents filed with the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.655», "h", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue final decision within 180 days of notice", quote := "Secretary's final decision shall be issued within" },
         { kind := .duty, who := "Secretary", what := "serve decision upon all parties and ALJ", quote := "Secretary's decision shall be served upon all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit record to Chief ALJ for custody", when := "upon issuance of decision", refs := [⟨UsLaw.Cfr.T20.«s655.660», "", none⟩], quote := "Secretary shall transmit the entire record to" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "i", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit record to Chief ALJ for custody", when := "upon issuance of decision", refs := [⟨UsLaw.Cfr.T20.«s655.660», "", none⟩], quote := "Secretary shall transmit the entire record to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s655_660 : Coverage :=
@@ -2014,7 +2014,7 @@ noncomputable def c_s655_845 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.845», "g", some 16⟩, rules := [{ kind := .duty, who := "filer", what := "serve copies of filed documents on all parties", refs := [⟨UsLaw.Cfr.T20.«s655.830», "b", some 1⟩], quote := "Copies of all documents filed with the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.845», "h", some 17⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "issue decision within 180 calendar days", when := "within 180 calendar days of notice", quote := "Board's decision shall be issued within 180" },
         { kind := .duty, who := "Administrative Review Board", what := "serve decision on all parties and ALJ", quote := "Board's decision shall be served upon all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.845», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "transmit entire record to Chief ALJ", when := "after Board decision becomes final", refs := [⟨UsLaw.Cfr.T20.«s655.850», "", none⟩], quote := "Board shall transmit the entire record to" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s655.845», "i", some 18⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "transmit entire record to Chief ALJ", when := "after Board decision becomes final", refs := [⟨UsLaw.Cfr.T20.«s655.850», "", none⟩], quote := "Board shall transmit the entire record to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s655_850 : Coverage :=

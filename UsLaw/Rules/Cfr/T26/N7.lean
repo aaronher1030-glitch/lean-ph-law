@@ -2049,7 +2049,7 @@ noncomputable def c_s1_861_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.861-20», "g/12", some 132⟩, rules := [{ kind := .other, who := "taxpayer", what := "apportion $15x tax to general tested group and $5x passive", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.861-20», "g/13", some 138⟩, rules := [{ kind := .other, who := "taxpayer", what := "allocate $40x tax to FDE1 and $150x to FDE2", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.861-20», "g/14", some 150⟩, rules := [{ kind := .other, who := "taxpayer", what := "determine assets of FDE1, FDE2, and FDE3 tested units", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.861-20», "h/i", some 157⟩, rules := [{ kind := .effect, who := "taxpayer", what := "section applies to taxable years beginning after December 31, 2019", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.861-20», "i", some 157⟩, rules := [{ kind := .effect, who := "taxpayer", what := "section applies to taxable years beginning after December 31, 2019", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 36, some 44, some 45, some 46, some 47, some 48, some 83, some 84, some 85, some 86, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 105, some 108, some 111, some 112, some 115, some 118, some 121, some 124, some 127, some 132, some 138, some 150, some 157] }
 
 noncomputable def c_s1_861_3 : Coverage :=

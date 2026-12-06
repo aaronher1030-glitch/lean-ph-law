@@ -589,7 +589,7 @@ noncomputable def c_s240_12h_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.12h-1», "g/1/iii", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.12h-1», "g/2", some 21⟩, rules := [{ kind := .duty, who := "issuer", what := "file registration statement for stock options", cond := ["exemption under (g)(1) ceases"], when := "within 60 days after exemption ceases", refs := [⟨UsLaw.Cfr.T17.«s240.12h-1», "g/1", some 17⟩], quote := "must file a registration statement to" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.12h-1», "h", some 22⟩, rules := [{ kind := .exemption, who := "clearing-agency security-based swaps sold to ECPs", what := "exempt from section 12(g)", refs := [⟨UsLaw.Cfr.T17.«s240.12h-1», "", none⟩], quote := "Any security-based swap that is" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.12h-1», "h/i", some 23⟩, rules := [{ kind := .exemption, who := "security-based swap under § 230.240", what := "exempt from section 12(g)", refs := [⟨UsLaw.Cfr.T17.«s240.12h-1», "", none⟩], quote := "Any security-based swap offered and" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.12h-1», "i", some 23⟩, rules := [{ kind := .exemption, who := "security-based swap under § 230.240", what := "exempt from section 12(g)", refs := [⟨UsLaw.Cfr.T17.«s240.12h-1», "", none⟩], quote := "Any security-based swap offered and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s240_12h_3 : Coverage :=

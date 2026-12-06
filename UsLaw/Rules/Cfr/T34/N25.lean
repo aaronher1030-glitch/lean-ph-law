@@ -517,7 +517,7 @@ noncomputable def c_s75_253 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s75.253», "g/1/ii", some 32⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T34.«s75.253», "g/2", some 33⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider request for reconsideration", quote := "Secretary will consider the request for reconsideration" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s75.253», "h", some 34⟩, rules := [{ kind := .power, who := "Secretary", what := "authorize no-cost extension for orderly closeout", quote := "Secretary may authorize a no-cost extension" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s75.253», "h/i", some 35⟩, rules := [{ kind := .effect, who := "award reduction or non-continuation", what := "does not constitute withholding under GEPA section 455", refs := [⟨UsLaw.Cfr.T34.«s75.253», "e", some 17⟩, ⟨UsLaw.Cfr.T34.«s75.253», "f", some 26⟩, ⟨UsLaw.Usc.T20.«s1234d», "", none⟩], quote := "does not constitute a withholding under section" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s75.253», "i", some 35⟩, rules := [{ kind := .effect, who := "award reduction or non-continuation", what := "does not constitute withholding under GEPA section 455", refs := [⟨UsLaw.Cfr.T34.«s75.253», "e", some 17⟩, ⟨UsLaw.Cfr.T34.«s75.253», "f", some 26⟩, ⟨UsLaw.Usc.T20.«s1234d», "", none⟩], quote := "does not constitute a withholding under section" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
 
 noncomputable def c_s75_254 : Coverage :=

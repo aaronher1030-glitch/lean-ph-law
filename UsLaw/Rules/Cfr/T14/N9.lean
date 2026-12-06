@@ -8,6 +8,15 @@ import UsLaw.Cfr.T14.S9
 namespace UsLaw.Rules.Cfr.T14.N9
 open UsLaw
 
+noncomputable def c_s25_1397 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s25.1397»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s25.1397», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s25.1397», "a", some 0⟩, rules := [{ kind := .duty, who := "aviation red", what := "have y <= 0.335 and z <= 0.002", quote := "y is not greater than 0.335" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s25.1397», "b", some 1⟩, rules := [{ kind := .duty, who := "aviation green", what := "meet specified chromaticity coordinate limits relative to y and x", quote := "x is not greater than 0.440−0.320y" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s25.1397», "c", some 2⟩, rules := [{ kind := .duty, who := "aviation white", what := "meet specified chromaticity coordinate limits relative to x and y0", quote := "x is not less than 0.300" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
 noncomputable def c_s25_1399 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s25.1399»,
     items := [
@@ -775,7 +784,7 @@ noncomputable def c_s25_1583 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s25.1583», "f", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish ambient temperature and altitude extremes under § 25.1527", refs := [⟨UsLaw.Cfr.T14.«s25.1527», "", none⟩], quote := "extremes of the ambient air temperatures and" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s25.1583», "g", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s25.1583», "h", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish additional operating limitations established under § 25.1533", refs := [⟨UsLaw.Cfr.T14.«s25.1533», "", none⟩], quote := "operating limitations established under § 25.1533 must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.1583», "h/i", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish positive maneuvering limit load factors in accelerations", quote := "positive maneuvering limit load factors for which" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s25.1583», "i", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "furnish positive maneuvering limit load factors in accelerations", quote := "positive maneuvering limit load factors for which" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s25_1585 : Coverage :=
@@ -1571,26 +1580,11 @@ noncomputable def c_s25_343 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s25.343», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "meet flutter, deformation, and vibration requirements with zero fuel", cond := ["structural reserve fuel condition is selected"], quote := "The flutter, deformation, and vibration requirements" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s25_345 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s25.345»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "design for maneuvering to positive limit load factor 2.0", cond := ["wing flaps used for takeoff, approach, landing"], refs := [⟨UsLaw.Cfr.T14.«s25.335», "e", some 18⟩], quote := "Maneuvering to a positive limit load" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "design for +/- 25 ft/sec EAS normal gusts", cond := ["wing flaps used for takeoff, approach, landing"], amt := "25 ft/sec EAS", refs := [⟨UsLaw.Cfr.T14.«s25.341», "a/2", some 2⟩], quote := "Positive and negative gusts of 25" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "b/1", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "design for propeller slipstream conditions with load factor up to 1.0", refs := [⟨UsLaw.Cfr.T14.«s25.345», "a", some 0⟩], quote := "Propeller slipstream corresponding to maximum continuous" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "b/2", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "design for 25 ft/sec EAS head-on gust", amt := "25 ft/sec EAS", refs := [⟨UsLaw.Cfr.T14.«s25.345», "a", some 0⟩], quote := "A head-on gust of 25" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "c/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "design for maneuvering positive limit load factor per § 25.337(b)", cond := ["flaps or high lift devices used en route"], refs := [⟨UsLaw.Cfr.T14.«s25.337», "b", some 1⟩], quote := "Maneuvering to a positive limit load" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "c/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "design for vertical gust and turbulence per § 25.341(a), (b)", cond := ["flaps or high lift devices used en route"], refs := [⟨UsLaw.Cfr.T14.«s25.341», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s25.341», "b", some 10⟩], quote := "The vertical gust and turbulence conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s25.345», "d", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "design for 1.5g maneuvering load factor at MTOW in landing configuration", amt := "1.5 g", quote := "The airplane must be designed for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def all : List Coverage := [c_s25_1399, c_s25_1401, c_s25_1403, c_s25_1411, c_s25_1415, c_s25_1419, c_s25_1420, c_s25_1421, c_s25_1423, c_s25_143, c_s25_1431, c_s25_1433, c_s25_1435, c_s25_1438, c_s25_1439, c_s25_1441, c_s25_1443, c_s25_1445, c_s25_1447, c_s25_1449, c_s25_145, c_s25_1450, c_s25_1453, c_s25_1455, c_s25_1457, c_s25_1459, c_s25_1461, c_s25_147, c_s25_149, c_s25_1501, c_s25_1503, c_s25_1505, c_s25_1507, c_s25_1511, c_s25_1513, c_s25_1515, c_s25_1516, c_s25_1517, c_s25_1519, c_s25_1521, c_s25_1522, c_s25_1523, c_s25_1525, c_s25_1527, c_s25_1529, c_s25_1531, c_s25_1533, c_s25_1535, c_s25_1541, c_s25_1543, c_s25_1545, c_s25_1547, c_s25_1549, c_s25_1551, c_s25_1553, c_s25_1555, c_s25_1557, c_s25_1561, c_s25_1563, c_s25_1581, c_s25_1583, c_s25_1585, c_s25_1587, c_s25_161, c_s25_1701, c_s25_1703, c_s25_1705, c_s25_1707, c_s25_1709, c_s25_171, c_s25_1711, c_s25_1713, c_s25_1715, c_s25_1717, c_s25_1719, c_s25_1721, c_s25_1723, c_s25_1725, c_s25_1727, c_s25_1729, c_s25_173, c_s25_1731, c_s25_1733, c_s25_175, c_s25_177, c_s25_1801, c_s25_181, c_s25_2, c_s25_201, c_s25_203, c_s25_207, c_s25_21, c_s25_23, c_s25_231, c_s25_233, c_s25_235, c_s25_237, c_s25_239, c_s25_25, c_s25_251, c_s25_253, c_s25_255, c_s25_27, c_s25_29, c_s25_3, c_s25_301, c_s25_302, c_s25_303, c_s25_305, c_s25_307, c_s25_31, c_s25_321, c_s25_33, c_s25_331, c_s25_333, c_s25_335, c_s25_337, c_s25_341, c_s25_343, c_s25_345]
+noncomputable def all : List Coverage := [c_s25_1397, c_s25_1399, c_s25_1401, c_s25_1403, c_s25_1411, c_s25_1415, c_s25_1419, c_s25_1420, c_s25_1421, c_s25_1423, c_s25_143, c_s25_1431, c_s25_1433, c_s25_1435, c_s25_1438, c_s25_1439, c_s25_1441, c_s25_1443, c_s25_1445, c_s25_1447, c_s25_1449, c_s25_145, c_s25_1450, c_s25_1453, c_s25_1455, c_s25_1457, c_s25_1459, c_s25_1461, c_s25_147, c_s25_149, c_s25_1501, c_s25_1503, c_s25_1505, c_s25_1507, c_s25_1511, c_s25_1513, c_s25_1515, c_s25_1516, c_s25_1517, c_s25_1519, c_s25_1521, c_s25_1522, c_s25_1523, c_s25_1525, c_s25_1527, c_s25_1529, c_s25_1531, c_s25_1533, c_s25_1535, c_s25_1541, c_s25_1543, c_s25_1545, c_s25_1547, c_s25_1549, c_s25_1551, c_s25_1553, c_s25_1555, c_s25_1557, c_s25_1561, c_s25_1563, c_s25_1581, c_s25_1583, c_s25_1585, c_s25_1587, c_s25_161, c_s25_1701, c_s25_1703, c_s25_1705, c_s25_1707, c_s25_1709, c_s25_171, c_s25_1711, c_s25_1713, c_s25_1715, c_s25_1717, c_s25_1719, c_s25_1721, c_s25_1723, c_s25_1725, c_s25_1727, c_s25_1729, c_s25_173, c_s25_1731, c_s25_1733, c_s25_175, c_s25_177, c_s25_1801, c_s25_181, c_s25_2, c_s25_201, c_s25_203, c_s25_207, c_s25_21, c_s25_23, c_s25_231, c_s25_233, c_s25_235, c_s25_237, c_s25_239, c_s25_25, c_s25_251, c_s25_253, c_s25_255, c_s25_27, c_s25_29, c_s25_3, c_s25_301, c_s25_302, c_s25_303, c_s25_305, c_s25_307, c_s25_31, c_s25_321, c_s25_33, c_s25_331, c_s25_333, c_s25_335, c_s25_337, c_s25_341, c_s25_343]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s25_1399, c_s25_1401, c_s25_1403, c_s25_1411, c_s25_1415, c_s25_1419, c_s25_1420, c_s25_1421, c_s25_1423, c_s25_143, c_s25_1431, c_s25_1433, c_s25_1435, c_s25_1438, c_s25_1439, c_s25_1441, c_s25_1443, c_s25_1445, c_s25_1447, c_s25_1449, c_s25_145, c_s25_1450, c_s25_1453, c_s25_1455, c_s25_1457, c_s25_1459, c_s25_1461, c_s25_147, c_s25_149].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s25_1397, c_s25_1399, c_s25_1401, c_s25_1403, c_s25_1411, c_s25_1415, c_s25_1419, c_s25_1420, c_s25_1421, c_s25_1423, c_s25_143, c_s25_1431, c_s25_1433, c_s25_1435, c_s25_1438, c_s25_1439, c_s25_1441, c_s25_1443, c_s25_1445, c_s25_1447, c_s25_1449, c_s25_145, c_s25_1450, c_s25_1453, c_s25_1455, c_s25_1457, c_s25_1459, c_s25_1461, c_s25_147, c_s25_149].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s25_1501, c_s25_1503, c_s25_1505, c_s25_1507, c_s25_1511, c_s25_1513, c_s25_1515, c_s25_1516, c_s25_1517, c_s25_1519, c_s25_1521, c_s25_1522, c_s25_1523, c_s25_1525, c_s25_1527, c_s25_1529, c_s25_1531, c_s25_1533, c_s25_1535, c_s25_1541, c_s25_1543, c_s25_1545, c_s25_1547, c_s25_1549, c_s25_1551, c_s25_1553, c_s25_1555, c_s25_1557, c_s25_1561, c_s25_1563, c_s25_1581, c_s25_1583, c_s25_1585, c_s25_1587, c_s25_161, c_s25_1701, c_s25_1703, c_s25_1705, c_s25_1707, c_s25_1709, c_s25_171, c_s25_1711, c_s25_1713, c_s25_1715, c_s25_1717, c_s25_1719, c_s25_1721, c_s25_1723, c_s25_1725, c_s25_1727, c_s25_1729, c_s25_173, c_s25_1731, c_s25_1733, c_s25_175].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s25_177, c_s25_1801, c_s25_181, c_s25_2, c_s25_201, c_s25_203, c_s25_207, c_s25_21, c_s25_23, c_s25_231, c_s25_233, c_s25_235, c_s25_237, c_s25_239, c_s25_25, c_s25_251, c_s25_253, c_s25_255, c_s25_27, c_s25_29, c_s25_3, c_s25_301, c_s25_302, c_s25_303, c_s25_305, c_s25_307, c_s25_31, c_s25_321, c_s25_33, c_s25_331, c_s25_333, c_s25_335, c_s25_337, c_s25_341].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s25_343, c_s25_345].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s25_343].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N9

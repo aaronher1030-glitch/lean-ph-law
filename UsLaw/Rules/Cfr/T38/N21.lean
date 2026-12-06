@@ -225,7 +225,7 @@ noncomputable def c_s59_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s59.50», "g/2", some 45⟩, rules := [{ kind := .definition, who := "significant need for nursing home and domiciliary beds", what := "State has unmet need of 1,000 to 1,999 beds", amt := "1,000 to 1,999 beds", quote := "A State has a significant need" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s59.50», "g/3", some 46⟩, rules := [{ kind := .definition, who := "limited need for nursing home and domiciliary beds", what := "State has unmet need of 999 or fewer beds", amt := "999 or fewer beds", quote := "A State has a limited need" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s59.50», "h", some 47⟩, rules := [{ kind := .procedure, who := "VA", what := "prioritize multi-component application according to largest cost share component", exc := ["application included in subpriority 1"], amt := "$400,000.00", refs := [⟨UsLaw.Cfr.T38.«s59.50», "a/1/i", some 2⟩], quote := "applications for projects with components that" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s59.50», "h/i", some 48⟩, rules := [{ kind := .prohibition, who := "VA", what := "change priorities once listed unless necessary due to appeal", quote := "VA will not change the priorities" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s59.50», "i", some 48⟩, rules := [{ kind := .prohibition, who := "VA", what := "change priorities once listed unless necessary due to appeal", quote := "VA will not change the priorities" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
 
 noncomputable def c_s59_60 : Coverage :=
@@ -611,13 +611,13 @@ noncomputable def c_s61_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s61.11», "b/7/iv", some 20⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.11», "b/7/v", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.11», "b/7/vi", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.11», "c", some 23⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for more than one capital grant", refs := [⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩], quote := "applicants may apply for more" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s61.11», "c", some 23⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for more than one capital grant", refs := [⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩], quote := "applicants may apply for more" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s61_12 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s61.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "meet threshold requirements or application will be rejected", refs := [⟨UsLaw.Cfr.T38.«s61.12», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.12», "b", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.12», "c", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.12», "d", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.12», "e", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.12», "f", some 9⟩, ⟨UsLaw.Cfr.T38.«s61.12», "g", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩, ⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "threshold requirements for a capital" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "meet threshold requirements or application will be rejected", refs := [⟨UsLaw.Cfr.T38.«s61.12», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s61.12», "b", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.12», "c", some 6⟩, ⟨UsLaw.Cfr.T38.«s61.12», "d", some 7⟩, ⟨UsLaw.Cfr.T38.«s61.12», "e", some 8⟩, ⟨UsLaw.Cfr.T38.«s61.12», "f", some 9⟩, ⟨UsLaw.Cfr.T38.«s61.12», "g", some 10⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h", some 11⟩, ⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩, ⟨UsLaw.Cfr.T38.«s61.13», "", none⟩], quote := "threshold requirements for a capital" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit on correct application form", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "Be on the correct application" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "applicant", what := "complete all parts of application package", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "Be completed in all parts," }] },
@@ -630,10 +630,10 @@ noncomputable def c_s61_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "f", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "agree and demonstrate capacity to comply with part", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "agree to comply with the" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "g", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "not have arrears to VA or audit deficiency", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "must not have an outstanding" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.12», "h", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "not have been notified by VA of default", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩], quote := "must not have been notified" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "h/i/1", some 13⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have >2 grants under part remaining in development", when := "during 5 preceding years", amt := "2 grants", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩], quote := "Had more than two grants" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "h/i/2", some 14⟩, rules := [{ kind := .prohibition, who := "applicant", what := "fail to establish 2 previous awarded projects", when := "during 5 preceding years", amt := "2 projects", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩], quote := "Failed to establish two previous" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "h/i/3", some 15⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have previous award terminated/transferred for noncompliance", when := "during 5 preceding years", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "h/i", some 12⟩], quote := "Had a previous grant or" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "i/1", some 13⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have >2 grants under part remaining in development", when := "during 5 preceding years", amt := "2 grants", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩], quote := "Had more than two grants" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "i/2", some 14⟩, rules := [{ kind := .prohibition, who := "applicant", what := "fail to establish 2 previous awarded projects", when := "during 5 preceding years", amt := "2 projects", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩], quote := "Failed to establish two previous" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s61.12», "i/3", some 15⟩, rules := [{ kind := .prohibition, who := "applicant", what := "have previous award terminated/transferred for noncompliance", when := "during 5 preceding years", refs := [⟨UsLaw.Cfr.T38.«s61.12», "", none⟩, ⟨UsLaw.Cfr.T38.«s61.12», "i", some 12⟩], quote := "Had a previous grant or" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s61_13 : Coverage :=
@@ -695,7 +695,7 @@ noncomputable def c_s61_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/1/iii", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/2", some 10⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "entity whose sole general partner/manager is described organization", refs := [⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩], quote := "sole general partner or manager of" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s61.14», "d/3", some 11⟩, rules := [{ kind := .definition, who := "private nonprofit organization", what := "corporation wholly owned and controlled by described organization", refs := [⟨UsLaw.Cfr.T38.«s61.14», "d", some 5⟩, ⟨UsLaw.Cfr.T38.«s61.14», "d/1", some 6⟩], quote := "corporation wholly owned and controlled by" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "e", some 12⟩, rules := [{ kind := .power, who := "VA", what := "transfer grant to another entity without competition", refs := [⟨UsLaw.Cfr.T38.«s61.12», "h/i/3", some 15⟩], quote := "VA may transfer a capital grant" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s61.14», "e", some 12⟩, rules := [{ kind := .power, who := "VA", what := "transfer grant to another entity without competition", refs := [⟨UsLaw.Cfr.T38.«s61.12», "i/3", some 15⟩], quote := "VA may transfer a capital grant" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s61_15 : Coverage :=
@@ -1776,13 +1776,13 @@ noncomputable def c_s62_38 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s62.38», "f", some 5⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for direct cash assistance", quote := "Direct cash assistance to participants." }] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.38», "g", some 6⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for court judgments or fines", exc := ["supported under § 62.34(a)(1)"], refs := [⟨UsLaw.Cfr.T38.«s62.34», "a/1", some 1⟩], quote := "Court-ordered judgments or fines, except for" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.38», "h", some 7⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for pet care", quote := "Pet care." }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for entertainment activities", quote := "Entertainment activities." }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s62.38», "i", some 8⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for entertainment activities", quote := "Entertainment activities." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s62_40 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s62.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish Notice of Fund Availability in Federal Register", when := "funds are available for grants", refs := [⟨UsLaw.Cfr.T38.«s62.40», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.40», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s62.40», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s62.40», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.40», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.40», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.40», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s62.40», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.40», "h/i", some 8⟩], quote := "VA will publish a Notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "publish Notice of Fund Availability in Federal Register", when := "funds are available for grants", refs := [⟨UsLaw.Cfr.T38.«s62.40», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s62.40», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s62.40», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s62.40», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s62.40», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s62.40», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s62.40», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s62.40», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s62.40», "i", some 8⟩], quote := "VA will publish a Notice of" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "c", some 2⟩, rules := [] },
@@ -1791,7 +1791,7 @@ noncomputable def c_s62_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s62.40», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s62.40», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s62_50 : Coverage :=

@@ -1577,7 +1577,7 @@ noncomputable def c_s225_113 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s225.113», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s225.113», "g", some 6⟩, rules := [{ kind := .definition, who := "managing or controlling banks", what := "exercise of stockholder management or control", refs := [⟨UsLaw.Usc.T12.«s1843», "a/2", some 2⟩], quote := "referring to the exercise of a" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s225.113», "h", some 7⟩, rules := [{ kind := .prohibition, who := "bank holding company", what := "perform operating services for nonsubsidiary banks", cond := ["company owns under 25 percent shares"], refs := [⟨UsLaw.Usc.T12.«s1843», "a/2", some 2⟩], quote := "these activities are prohibited by section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s225.113», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s225.113», "i", some 8⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s225_115 : Coverage :=
@@ -1714,7 +1714,7 @@ noncomputable def c_s225_125 : Coverage :=
         { kind := .duty, who := "bank holding company or nonbank subsidiary", what := "disclose in writing role as investment adviser", when := "providing brokerage or advisory services", quote := "must also disclose in writing to" },
         { kind := .permission, who := "bank holding company or nonbank subsidiary", what := "make required disclosures orally", cond := ["written disclosure is provided immediately thereafter"], quote := "disclosures may be made orally so long" },
         { kind := .duty, who := "bank holding company", what := "require subsidiary bank to make paragraph disclosures", cond := ["bank provides services without comparable regulator requirements"], refs := [⟨UsLaw.Cfr.T12.«s225.125», "h", some 7⟩], quote := "should require its subsidiary bank to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s225.125», "h/i", some 8⟩, rules := [{ kind := .permission, who := "bank holding company", what := "act as registrar, transfer agent, or custodian", quote := "is permitted under § 225.4(a)(4)" },
+      { loc := ⟨UsLaw.Cfr.T12.«s225.125», "i", some 8⟩, rules := [{ kind := .permission, who := "bank holding company", what := "act as registrar, transfer agent, or custodian", quote := "is permitted under § 225.4(a)(4)" },
         { kind := .duty, who := "bank holding company advising and custodian", what := "maintain minimal demand deposit accounts with affiliate bank", quote := "should exercise care to maintain at" },
         { kind := .prohibition, who := "bank holding company advising and custodian", what := "not invest funds in affiliate bank time deposits", quote := "should not invest cash funds of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }

@@ -114,7 +114,7 @@ noncomputable def c_s790_17 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s790.17», "f", some 5⟩, rules := [{ kind := .effect, who := "failure to act or reply", what := "not constitute regulation, order, ruling, approval, or interpretation", quote := "failure to act or a failure" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s790.17», "g", some 6⟩, rules := [{ kind := .effect, who := "agency inaction", what := "refraining from interpreting rather than giving interpretation", quote := "refraining from interpreting the law rather" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s790.17», "h", some 7⟩, rules := [{ kind := .effect, who := "employer", what := "has good faith defense only if action in effect", quote := "employer does not have a defense under" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s790.17», "h/i", some 8⟩, rules := [{ kind := .effect, who := "employer", what := "has no defense for reliance after effective rescission date", refs := [⟨UsLaw.Cfr.T29.«s790.17», "h", some 7⟩], quote := "has no defense for his reliance upon" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s790.17», "i", some 8⟩, rules := [{ kind := .effect, who := "employer", what := "has no defense for reliance after effective rescission date", refs := [⟨UsLaw.Cfr.T29.«s790.17», "h", some 7⟩], quote := "has no defense for his reliance upon" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s790_18 : Coverage :=
@@ -128,7 +128,7 @@ noncomputable def c_s790_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s790.18», "f", some 5⟩, rules := [{ kind := .effect, who := "employer", what := "non-relief from employee suit but defense to federal action", refs := [⟨UsLaw.Cfr.T29.«s790.18», "d", some 3⟩, ⟨UsLaw.Cfr.T29.«s790.18», "e", some 4⟩], quote := "employer will not be relieved from" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s790.18», "g", some 6⟩, rules := [{ kind := .exemption, who := "employer", what := "has defense for reliance on practice", cond := ["practice pertains to employer's class"], quote := "employer has a defense for good" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s790.18», "h", some 7⟩, rules := [{ kind := .effect, who := "administrative practice or enforcement policy", what := "requires affirmative adoption action by administrative agency", quote := "required affirmative action by an administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s790.18», "h/i", some 8⟩, rules := [{ kind := .effect, who := "employer", what := "has defense only if practice in effect when relied", quote := "do not offer a defense to" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s790.18», "i", some 8⟩, rules := [{ kind := .effect, who := "employer", what := "has defense only if practice in effect when relied", quote := "do not offer a defense to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s790_19 : Coverage :=

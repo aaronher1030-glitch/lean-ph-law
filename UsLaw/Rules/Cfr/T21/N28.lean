@@ -260,7 +260,7 @@ noncomputable def c_s801_410 : Coverage :=
         { kind := .permission, who := "importer", what := "have required tests conducted in country of origin", refs := [⟨UsLaw.Cfr.T21.«s801.410», "d", some 6⟩], quote := "importer may have the tests required" },
         { kind := .duty, who := "importer", what := "make foreign test results available to FDA upon request", quote := "must make the results thereof available" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s801.410», "h", some 12⟩, rules := [{ kind := .duty, who := "dispenser", what := "supply only impact-resistant lenses", exc := ["prescriber finds nonfulfillment of visual requirements"], quote := "All lenses must be impact-resistant except" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s801.410», "h/i", some 13⟩, rules := [{ kind := .exemption, who := "contact lenses", what := "exempt contact lenses from this section", quote := "does not apply to contact lenses" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s801.410», "i", some 13⟩, rules := [{ kind := .exemption, who := "contact lenses", what := "exempt contact lenses from this section", quote := "does not apply to contact lenses" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s801_415 : Coverage :=
@@ -1454,7 +1454,7 @@ noncomputable def c_s807_65 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s807.65», "f", some 5⟩, rules := [{ kind := .exemption, who := "research, teaching, or analysis manufacturers", what := "exempt from device establishment registration", scope := "any State", refs := [⟨UsLaw.Cfr.T21.«s807.20», "", none⟩], quote := "Persons who manufacture, prepare, propagate, compound" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s807.65», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s807.65», "h", some 7⟩, rules := [{ kind := .exemption, who := "carriers", what := "exempt from device establishment registration", refs := [⟨UsLaw.Cfr.T21.«s807.20», "", none⟩], quote := "Carriers by reason of their receipt, carriage" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s807.65», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "ultimate consumer dispensers or service renderers", what := "exempt from device establishment registration", scope := "any State", refs := [⟨UsLaw.Cfr.T21.«s807.20», "", none⟩], quote := "Persons who dispense devices to the ultimate" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s807.65», "i", some 8⟩, rules := [{ kind := .exemption, who := "ultimate consumer dispensers or service renderers", what := "exempt from device establishment registration", scope := "any State", refs := [⟨UsLaw.Cfr.T21.«s807.20», "", none⟩], quote := "Persons who dispense devices to the ultimate" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s807_81 : Coverage :=

@@ -465,7 +465,7 @@ noncomputable def c_s23_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s23.601», "f", some 5⟩, rules := [{ kind := .duty, who := "swap dealer and major swap participant", what := "test Position Limit Procedures quarterly and maintain records of tests", when := "firm transacts in instruments subject limits", quote := "test its Position Limit Procedures for" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s23.601», "g", some 6⟩, rules := [{ kind := .duty, who := "swap dealer and major swap participant", what := "document position limit compliance quarterly, report to management, and retain", quote := "document its compliance with applicable position" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s23.601», "h", some 7⟩, rules := [{ kind := .duty, who := "swap dealer and major swap participant", what := "audit Position Limit Procedures annually as part of Risk Management Program", quote := "audit its Position Limit Procedures as" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s23.601», "h/i", some 8⟩, rules := [{ kind := .duty, who := "swap dealer and major swap participant", what := "maintain records under regulation 1.31 and provide upon request", refs := [⟨UsLaw.Cfr.T17.«s1.31», "", none⟩], quote := "maintained in accordance with Commission Regulation" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s23.601», "i", some 8⟩, rules := [{ kind := .duty, who := "swap dealer and major swap participant", what := "maintain records under regulation 1.31 and provide upon request", refs := [⟨UsLaw.Cfr.T17.«s1.31», "", none⟩], quote := "maintained in accordance with Commission Regulation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s23_602 : Coverage :=
@@ -495,7 +495,7 @@ noncomputable def c_s23_603 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s23.603», "f", some 12⟩, rules := [{ kind := .duty, who := "senior management member", what := "review plan annually or upon material change and document deficiencies", quote := "shall review the business continuity and" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s23.603», "g", some 13⟩, rules := [{ kind := .duty, who := "swap dealer or major swap participant", what := "test plan annually, audit triennially, and document details", quote := "Each business continuity and disaster recovery" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s23.603», "h", some 14⟩, rules := [{ kind := .duty, who := "swap dealer or major swap participant", what := "comply with section in addition to other regulatory authority requirements", quote := "comply with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s23.603», "h/i", some 15⟩, rules := [{ kind := .duty, who := "swap dealer or major swap participant", what := "maintain records under section 1.31 and make available promptly", refs := [⟨UsLaw.Cfr.T17.«s1.31», "", none⟩], quote := "maintained in accordance with Commission Regulation" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s23.603», "i", some 15⟩, rules := [{ kind := .duty, who := "swap dealer or major swap participant", what := "maintain records under section 1.31 and make available promptly", refs := [⟨UsLaw.Cfr.T17.«s1.31», "", none⟩], quote := "maintained in accordance with Commission Regulation" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s23_605 : Coverage :=

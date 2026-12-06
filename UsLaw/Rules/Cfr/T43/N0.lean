@@ -1651,8 +1651,8 @@ noncomputable def c_s10005_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "g/4", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "complement existing and future activities of resource agencies and Indian tribes", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "g/5", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "utilize cooperative agreements and partnerships with private landowners and nonprofits", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "g/6", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "ensure plan measures are consistent with legal rights of Indian tribes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "h", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "undertake uncompleted 1988 draft DPR mitigation commitments per DPR and schedule", exc := ["otherwise provided for in the Act"], refs := [⟨UsLaw.Cfr.T43.«s10005.5», "h/i", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "h/i", some 14⟩, rules := [{ kind := .effect, who := "Section 315", what := "identifies mitigation and conservation projects, schedule, and budget", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "h", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "undertake uncompleted 1988 draft DPR mitigation commitments per DPR and schedule", exc := ["otherwise provided for in the Act"], refs := [⟨UsLaw.Cfr.T43.«s10005.5», "i", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s10005.5», "i", some 14⟩, rules := [{ kind := .effect, who := "Section 315", what := "identifies mitigation and conservation projects, schedule, and budget", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s10005_6 : Coverage :=

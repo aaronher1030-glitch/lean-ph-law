@@ -231,7 +231,7 @@ noncomputable def c_s1260_302 : Coverage :=
         { kind := .duty, who := "Board", what := "issue Certificate of Exemption and 1-year alphanumeric number", cond := ["importer complies with section requirements"], quote := "Board will grant the exemption and issue" },
         { kind := .duty, who := "importer", what := "pay assessments associated with non-qualifying imported agricultural products", quote := "continue to be obligated to pay assessments under" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "h", some 17⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies immediately following issuance of Certificate of Exemption", quote := "exemption will apply immediately following the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "h/i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "reimbursement of assessments collected by Customs on organic products", refs := [⟨UsLaw.Cfr.T7.«s1260.302», "g", some 16⟩], quote := "eligible for reimbursement of assessments collected by" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1260.302», "i", some 18⟩, rules := [{ kind := .right, who := "exempt importer", what := "reimbursement of assessments collected by Customs on organic products", refs := [⟨UsLaw.Cfr.T7.«s1260.302», "g", some 16⟩], quote := "eligible for reimbursement of assessments collected by" },
         { kind := .duty, who := "importer", what := "submit proof of assessment payment to Secretary for reimbursement", quote := "required to submit satisfactory proof to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 

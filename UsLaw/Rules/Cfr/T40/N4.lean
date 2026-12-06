@@ -97,7 +97,7 @@ noncomputable def c_p63_app_Table_4_to_Subpart_F_of_Part_63 : Coverage :=
 noncomputable def c_p63_app_Table_4_to_Subpart_FFFF_of_Part_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«p63/app-Table-4-to-Subpart-FFFF-of-Part-63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-4-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable emission limit in the table", refs := [⟨UsLaw.Cfr.T40.«s63.2470», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.982», "d", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2445», "g", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/5", some 37⟩, ⟨UsLaw.Cfr.T40.«s63.101», "", none⟩], quote := "you must meet each emission limit in the following table" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-4-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable emission limit in the table", refs := [⟨UsLaw.Cfr.T40.«s63.2470», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.982», "d", some 12⟩, ⟨UsLaw.Cfr.T40.«s63.2445», "i", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2445», "g", some 8⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/5", some 37⟩, ⟨UsLaw.Cfr.T40.«s63.101», "", none⟩], quote := "you must meet each emission limit in the following table" }] }],
     worded := [none] }
 
 noncomputable def c_p63_app_Table_4_to_Subpart_G_of_Part_63 : Coverage :=
@@ -381,7 +381,7 @@ noncomputable def c_p63_app_Table_6_to_Subpart_EEEE_of_Part_63 : Coverage :=
 noncomputable def c_p63_app_Table_6_to_Subpart_FFFF_of_Part_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«p63/app-Table-6-to-Subpart-FFFF-of-Part-63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-6-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable equipment leak requirement in the table", refs := [⟨UsLaw.Cfr.T40.«s63.2480», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2493», "d", some 53⟩, ⟨UsLaw.Cfr.T40.«s63.2493», "e", some 69⟩], quote := "you must meet each requirement in the following table" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-6-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable equipment leak requirement in the table", refs := [⟨UsLaw.Cfr.T40.«s63.2480», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2445», "i", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.2493», "d", some 53⟩, ⟨UsLaw.Cfr.T40.«s63.2493», "e", some 69⟩], quote := "you must meet each requirement in the following table" }] }],
     worded := [none] }
 
 noncomputable def c_p63_app_Table_6_to_Subpart_G_of_Part_63 : Coverage :=

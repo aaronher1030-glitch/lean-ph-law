@@ -551,9 +551,9 @@ noncomputable def c_s1280_52 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "f", some 5⟩, rules := [{ kind := .permission, who := "requester", what := "press interview NARA personnel regarding official business in designated areas", quote := "press interviews of NARA personnel on" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "g", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "film and photograph documents only in designated areas", quote := "film and photograph documents only in" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "h", some 7⟩, rules := [{ kind := .duty, who := "NARA", what := "limit film and photography sessions to two hours", quote := "limit your film and photography sessions" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "h/i/1", some 9⟩, rules := [{ kind := .prohibition, who := "requester", what := "state or imply NARA approves or sponsors activities or views", quote := "state or imply that NARA approves" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "h/i/2", some 10⟩, rules := [{ kind := .prohibition, who := "requester", what := "state or imply NARA approves uses of images", quote := "uses to which you put images" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "i/1", some 9⟩, rules := [{ kind := .prohibition, who := "requester", what := "state or imply NARA approves or sponsors activities or views", quote := "state or imply that NARA approves" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1280.52», "i/2", some 10⟩, rules := [{ kind := .prohibition, who := "requester", what := "state or imply NARA approves uses of images", quote := "uses to which you put images" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1280_6 : Coverage :=
@@ -876,7 +876,7 @@ noncomputable def c_s1290_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1290.3», "f", some 5⟩, rules := [{ kind := .effect, who := "assassination records and additional records", what := "may be located with persons obtaining records from specified sources", refs := [⟨UsLaw.Cfr.T36.«s1290.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "e", some 4⟩], quote := "Persons, including individuals and corporations, who have" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1290.3», "g", some 6⟩, rules := [{ kind := .effect, who := "assassination records and additional records", what := "may be located with persons creating or obtaining from other sources", refs := [⟨UsLaw.Cfr.T36.«s1290.3», "a", some 0⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "b", some 1⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "c", some 2⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "d", some 3⟩, ⟨UsLaw.Cfr.T36.«s1290.3», "e", some 4⟩], quote := "Persons, including individuals and corporations, who have themselves" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1290.3», "h", some 7⟩, rules := [{ kind := .effect, who := "assassination records and additional records", what := "may be located at courts holding records under seal", quote := "Federal, state, and local courts where such" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1290.3», "h/i", some 8⟩, rules := [{ kind := .effect, who := "assassination records and additional records", what := "may be located at foreign governments", quote := "Foreign governments." }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s1290.3», "i", some 8⟩, rules := [{ kind := .effect, who := "assassination records and additional records", what := "may be located at foreign governments", quote := "Foreign governments." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1290_4 : Coverage :=

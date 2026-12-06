@@ -587,7 +587,7 @@ noncomputable def c_s1223_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "f/2", some 7⟩, rules := [{ kind := .effect, who := "partnership", what := "includes joint ventures contributing land, capital, labor, management, services", quote := "So-called “joint ventures” wherein one or more parties" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "g", some 8⟩, rules := [{ kind := .definition, who := "Referendum agent or agent", what := "individuals designated by Secretary to conduct referendum", quote := "Referendum agent or agent means the individual or individuals" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "h", some 9⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by the Secretary", quote := "Representative period means the period designated by the Secretary." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "h/i", some 10⟩, rules := [{ kind := .definition, who := "United States", what := "50 states, DC, Puerto Rico, and territories and possessions", quote := "United States means collectively the 50 states" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "i", some 10⟩, rules := [{ kind := .definition, who := "United States", what := "50 states, DC, Puerto Rico, and territories and possessions", quote := "United States means collectively the 50 states" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s1223_102 : Coverage :=
@@ -814,7 +814,7 @@ noncomputable def c_s1223_44 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "f", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "take action by remote vote supported by majority plus one", cond := ["Chairperson considers necessary"], quote := "In lieu of voting at a" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "voting by proxy on the Board", quote := "There shall be no voting by" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "h", some 7⟩, rules := [{ kind := .effect, who := "Chairperson", what := "voting member of the Board", quote := "The Chairperson shall be a voting" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct organization and meetings in accordance with Secretary-approved bylaws", quote := "The organization of the Board and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct organization and meetings in accordance with Secretary-approved bylaws", quote := "The organization of the Board and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1223_45 : Coverage :=

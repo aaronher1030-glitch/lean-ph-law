@@ -1364,7 +1364,7 @@ noncomputable def c_s1251_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1251.8», "f", some 5⟩, rules := [{ kind := .procedure, who := "demanding party", what := "serve archival demand on designated official", quote := "must be addressed to, and served on" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1251.8», "g", some 6⟩, rules := [{ kind := .procedure, who := "Department of Justice", what := "contact General Counsel instead of submitting demand", cond := ["United States is party"], quote := "should contact the General Counsel instead of" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1251.8», "h", some 7⟩, rules := [{ kind := .duty, who := "demanding party", what := "comply with all service requirements", quote := "responsible for complying with all service requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1251.8», "h/i", some 8⟩, rules := [{ kind := .other, who := "NARA", what := "provide NARA facility contact information", quote := "Contact information for each NARA facility" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s1251.8», "i", some 8⟩, rules := [{ kind := .other, who := "NARA", what := "provide NARA facility contact information", quote := "Contact information for each NARA facility" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1252_1 : Coverage :=

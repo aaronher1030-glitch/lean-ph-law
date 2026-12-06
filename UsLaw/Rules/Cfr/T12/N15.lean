@@ -2039,7 +2039,7 @@ noncomputable def c_s303_229 : Coverage :=
         { kind := .duty, who := "individual", what := "must disclose convictions or program entries to all IDIs", cond := ["individual application approved and consent order issued"], quote := "individual must disclose the presence of the" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s303.229», "h", some 17⟩, rules := [{ kind := .effect, who := "approval", what := "allows individual to work for same employer across positions", cond := ["deemed appropriate by FDIC"], quote := "allow the individual to work for the" },
         { kind := .duty, who := "applicant", what := "must obtain prior consent for security-related duty changes", quote := "prior consent of the FDIC (which may" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s303.229», "h/i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "must obtain approved application before participating at another IDI", when := "after approval for particular IDI", quote := "another application must be submitted and" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s303.229», "i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "must obtain approved application before participating at another IDI", when := "after approval for particular IDI", quote := "another application must be submitted and" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s303_23 : Coverage :=

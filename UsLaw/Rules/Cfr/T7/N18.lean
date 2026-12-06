@@ -1097,7 +1097,7 @@ noncomputable def c_s1737_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1737.11», "f", some 5⟩, rules := [{ kind := .other, who := "borrower", what := "see 7 CFR 1735.13 for nonrural subscriber service", refs := [⟨UsLaw.Cfr.T7.«s1735.13», "", none⟩], quote := "RUS loan funds may be used" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1737.11», "g", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "perform detailed studies to complete application", quote := "RUS requires detailed studies by the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1737.11», "h", some 7⟩, rules := [{ kind := .power, who := "RUS", what := "consider loan application financing portion of borrower's system", cond := ["financing entire service area impractical"], quote := "RUS will consider a loan application" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1737.11», "h/i", some 8⟩, rules := [{ kind := .other, who := "borrower", what := "refer to 7 CFR part 1751 subpart B", quote := "borrower applying for hardship or concurrent" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1737.11», "i", some 8⟩, rules := [{ kind := .other, who := "borrower", what := "refer to 7 CFR part 1751 subpart B", quote := "borrower applying for hardship or concurrent" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1737_2 : Coverage :=

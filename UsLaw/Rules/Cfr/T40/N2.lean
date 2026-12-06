@@ -608,7 +608,7 @@ noncomputable def c_p63_app_Table_1_to_Subpart_EEEE_of_Part_63 : Coverage :=
 noncomputable def c_p63_app_Table_1_to_Subpart_FFFF_of_Part_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-FFFF-of-Part-63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable emission limit and work practice standard", refs := [⟨UsLaw.Cfr.T40.«s63.2455», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.993», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩], quote := "you must meet each emission limit and work practice standard" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-FFFF-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet each applicable emission limit and work practice standard", refs := [⟨UsLaw.Cfr.T40.«s63.2455», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2450», "e/4", some 20⟩, ⟨UsLaw.Cfr.T40.«s63.993», "", none⟩, ⟨UsLaw.Cfr.T40.«s63.2445», "i", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.2550», "", none⟩], quote := "you must meet each emission limit and work practice standard" }] }],
     worded := [none] }
 
 noncomputable def c_p63_app_Table_1_to_Subpart_G_of_Part_63 : Coverage :=
@@ -689,7 +689,7 @@ noncomputable def c_p63_app_Table_1_to_Subpart_KKKK_of_Part_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-KKKK-of-Part-63»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-1-to-Subpart-KKKK-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "meet specified organic HAP emission limits for new or reconstructed sources", refs := [⟨UsLaw.Cfr.T40.«s63.3490», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s63.3490», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s63.3490», "c", some 2⟩], quote := "You must comply with the emission limits" },
-        { kind := .permission, who := "owner or operator", what := "calculate an OSEL according to § 63.3531(i)", cond := ["applying surface coatings of multiple types within subcategory"], quote := "you may calculate an OSEL according to" }] }],
+        { kind := .permission, who := "owner or operator", what := "calculate an OSEL according to § 63.3531(i)", cond := ["applying surface coatings of multiple types within subcategory"], refs := [⟨UsLaw.Cfr.T40.«s63.3531», "i", some 15⟩], quote := "you may calculate an OSEL according to" }] }],
     worded := [none] }
 
 noncomputable def c_p63_app_Table_1_to_Subpart_LL_of_Part_63 : Coverage :=

@@ -1418,7 +1418,7 @@ noncomputable def c_s178_42 : Coverage :=
         { kind := .duty, who := "person", what := "pass all prescribed tests after reheat treatment", cond := ["reheat treated"], quote := "cylinders must pass all prescribed tests" },
         { kind := .prohibition, who := "person", what := "repair rejected cylinders by welding or spinning", quote := "Repair by welding or spinning is" },
         { kind := .permission, who := "person", what := "drill, tap, and plug rejected spun cylinders", refs := [⟨UsLaw.Cfr.T49.«s178.42», "g", some 12⟩], quote := "Spun cylinders rejected under the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s178.42», "h/i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "stamp markings required by § 178.35 plainly and permanently", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "Markings required by § 178.35 must" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s178.42», "i", some 18⟩, rules := [{ kind := .duty, who := "person", what := "stamp markings required by § 178.35 plainly and permanently", refs := [⟨UsLaw.Cfr.T49.«s178.35», "", none⟩], quote := "Markings required by § 178.35 must" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s178_44 : Coverage :=

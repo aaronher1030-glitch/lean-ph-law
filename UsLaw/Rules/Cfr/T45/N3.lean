@@ -552,7 +552,7 @@ noncomputable def c_s1171_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1171.9», "g/2", some 20⟩, rules := [{ kind := .duty, who := "NEH", what := "provide written notice describing business information to be disclosed", cond := ["NEH decides to disclose over objection"], quote := "description of the business information to" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1171.9», "g/3", some 21⟩, rules := [{ kind := .duty, who := "NEH", what := "provide written notice specifying disclosure date a reasonable time after notice", cond := ["NEH decides to disclose over objection"], quote := "specified disclosure date, which will be" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1171.9», "h", some 22⟩, rules := [{ kind := .duty, who := "NEH", what := "promptly notify submitter", when := "requester files lawsuit seeking to compel disclosure", quote := "will promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1171.9», "h/i", some 23⟩, rules := [{ kind := .duty, who := "NEH", what := "notify requester", when := "notice/opportunity given, or disclosure intent notified, or submitter sues", quote := "will notify the requester whenever the" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1171.9», "i", some 23⟩, rules := [{ kind := .duty, who := "NEH", what := "notify requester", when := "notice/opportunity given, or disclosure intent notified, or submitter sues", quote := "will notify the requester whenever the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1172_1 : Coverage :=
@@ -1183,7 +1183,7 @@ noncomputable def c_s1174_37 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1174.37», "f", some 5⟩, rules := [{ kind := .permission, who := "authority representative", what := "file opposition brief within 30 days of receipt", when := "within 30 days of receiving appeal", quote := "may file a brief in opposition" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1174.37», "g", some 6⟩, rules := [{ kind := .duty, who := "ALJ", what := "forward record to authority head", when := "notice filed and reconsideration time expired", quote := "ALJ will forward the record of" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1174.37», "h", some 7⟩, rules := [{ kind := .effect, who := "initial decision", what := "automatically stayed pending reconsideration or appeal", quote := "initial decision is automatically stayed pending" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1174.37», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative stay after final decision", quote := "No administrative stay is available following" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s1174.37», "i", some 8⟩, rules := [{ kind := .prohibition, who := "any person", what := "obtain administrative stay after final decision", quote := "No administrative stay is available following" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1174_38 : Coverage :=

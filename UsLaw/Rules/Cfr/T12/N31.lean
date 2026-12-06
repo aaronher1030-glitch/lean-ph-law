@@ -193,7 +193,7 @@ noncomputable def c_s1081_205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1081.205», "g", some 12⟩, rules := [{ kind := .duty, who := "hearing officer", what := "rule on non-dispositive motion", when := "within 14 days after papers expiration", quote := "ruling shall be issued within 14 days" },
         { kind := .power, who := "Director", what := "extend time allowed for ruling for good cause", quote := "Director, for good cause, may extend" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1081.205», "h", some 13⟩, rules := [{ kind := .effect, who := "motion under consideration", what := "does not stay proceedings", exc := ["Director or hearing officer orders stay"], quote := "motion under consideration by the Director or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1081.205», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "party", what := "file frivolous, dilatory, or repetitive motions", quote := "Frivolous, dilatory, or repetitive motions are" },
+      { loc := ⟨UsLaw.Cfr.T12.«s1081.205», "i", some 14⟩, rules := [{ kind := .prohibition, who := "party", what := "file frivolous, dilatory, or repetitive motions", quote := "Frivolous, dilatory, or repetitive motions are" },
         { kind := .penalty, who := "party filing dilatory motion", what := "subject to sanctions", quote := "may form the basis for sanctions" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 

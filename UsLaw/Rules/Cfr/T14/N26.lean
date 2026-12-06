@@ -13,6 +13,42 @@ import UsLaw.Usc.T49.S3
 namespace UsLaw.Rules.Cfr.T14.N26
 open UsLaw
 
+noncomputable def c_s450_185 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s450.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "perform, document, and maintain ground hazard analysis throughout lifecycle", refs := [⟨UsLaw.Cfr.T14.«s450.185», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s450.185», "b", some 16⟩, ⟨UsLaw.Cfr.T14.«s450.185», "c", some 17⟩, ⟨UsLaw.Cfr.T14.«s450.185», "d", some 20⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e", some 21⟩], quote := "perform and document a ground hazard" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "identify vehicle, ground hardware, site, and support equipment hazards", refs := [⟨UsLaw.Cfr.T14.«s450.185», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s450.185», "a/2", some 11⟩], quote := "Identify system and operation hazards posed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/vii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/viii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/1/ix", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/2/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/2/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/2/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "a/2/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "b", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "assess likelihood and severity of each hazard", quote := "Assess each hazard's likelihood and severity" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "c/1", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "ensure likelihood of death or serious injury condition is extremely remote", quote := "must be extremely remote" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "c/2", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "ensure likelihood of major non-associated property damage condition is remote", quote := "must be remote" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "d", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "identify and describe risk elimination and mitigation measures satisfying paragraph (c)", refs := [⟨UsLaw.Cfr.T14.«s450.185», "c", some 17⟩], quote := "Identify and describe the risk elimination" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "e", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "document risk elimination/mitigation measures achieve required risk levels", refs := [⟨UsLaw.Cfr.T14.«s450.185», "c", some 17⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e/1", some 22⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e/2", some 23⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e/3", some 24⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e/4", some 25⟩], quote := "Document that the risk elimination and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "e/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "e/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "e/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "e/4", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "f", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "f/1", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "submit description of ground hazard analysis methodology", quote := "A description of the methodology used" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "f/2", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "submit list of all systems and operations causing vehicle/payload hazard", quote := "A list of all systems and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s450.185», "f/3", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "submit ground hazard analysis products and verification data", refs := [⟨UsLaw.Cfr.T14.«s450.185», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s450.185», "b", some 16⟩, ⟨UsLaw.Cfr.T14.«s450.185», "c", some 17⟩, ⟨UsLaw.Cfr.T14.«s450.185», "d", some 20⟩, ⟨UsLaw.Cfr.T14.«s450.185», "e", some 21⟩], quote := "The ground hazard analysis products of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
 noncomputable def c_s450_187 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s450.187»,
     items := [
@@ -1436,24 +1472,10 @@ noncomputable def c_s5_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s5.21», "d", some 10⟩, rules := [{ kind := .duty, who := "accountable executive", what := "regularly review safety policy", quote := "The safety policy must be regularly" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s5_23 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s5.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "define accountability for safety in safety policy", refs := [⟨UsLaw.Cfr.T14.«s5.25», "", none⟩], quote := "Any person required to have an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s5.23», "b", some 8⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "identify management levels authorized for safety risk acceptance", quote := "The person must identify the levels" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def all : List Coverage := [c_s450_187, c_s450_189, c_s450_201, c_s450_203, c_s450_205, c_s450_207, c_s450_209, c_s450_211, c_s450_213, c_s450_215, c_s450_217, c_s450_219, c_s450_3, c_s450_31, c_s450_33, c_s450_35, c_s450_37, c_s450_39, c_s450_41, c_s450_43, c_s450_45, c_s450_47, c_s450_5, c_s450_7, c_s450_9, c_s460_1, c_s460_11, c_s460_13, c_s460_15, c_s460_17, c_s460_19, c_s460_3, c_s460_41, c_s460_43, c_s460_45, c_s460_49, c_s460_5, c_s460_51, c_s460_53, c_s460_55, c_s460_57, c_s460_59, c_s460_61, c_s460_63, c_s460_65, c_s460_67, c_s460_7, c_s460_9, c_s47_1, c_s47_11, c_s47_13, c_s47_14, c_s47_15, c_s47_16, c_s47_17, c_s47_19, c_s47_2, c_s47_3, c_s47_31, c_s47_33, c_s47_35, c_s47_37, c_s47_39, c_s47_40, c_s47_41, c_s47_43, c_s47_45, c_s47_47, c_s47_49, c_s47_5, c_s47_61, c_s47_63, c_s47_65, c_s47_67, c_s47_69, c_s47_7, c_s47_71, c_s47_8, c_s47_9, c_s48_1, c_s48_10, c_s48_100, c_s48_105, c_s48_110, c_s48_115, c_s48_120, c_s48_125, c_s48_15, c_s48_20, c_s48_200, c_s48_205, c_s48_25, c_s48_30, c_s49_1, c_s49_11, c_s49_13, c_s49_15, c_s49_17, c_s49_19, c_s49_21, c_s49_31, c_s49_33, c_s49_35, c_s49_37, c_s49_41, c_s49_43, c_s49_45, c_s49_51, c_s49_53, c_s49_55, c_s49_61, c_s49_63, c_s5_1, c_s5_11, c_s5_13, c_s5_15, c_s5_17, c_s5_19, c_s5_21, c_s5_23]
+noncomputable def all : List Coverage := [c_s450_185, c_s450_187, c_s450_189, c_s450_201, c_s450_203, c_s450_205, c_s450_207, c_s450_209, c_s450_211, c_s450_213, c_s450_215, c_s450_217, c_s450_219, c_s450_3, c_s450_31, c_s450_33, c_s450_35, c_s450_37, c_s450_39, c_s450_41, c_s450_43, c_s450_45, c_s450_47, c_s450_5, c_s450_7, c_s450_9, c_s460_1, c_s460_11, c_s460_13, c_s460_15, c_s460_17, c_s460_19, c_s460_3, c_s460_41, c_s460_43, c_s460_45, c_s460_49, c_s460_5, c_s460_51, c_s460_53, c_s460_55, c_s460_57, c_s460_59, c_s460_61, c_s460_63, c_s460_65, c_s460_67, c_s460_7, c_s460_9, c_s47_1, c_s47_11, c_s47_13, c_s47_14, c_s47_15, c_s47_16, c_s47_17, c_s47_19, c_s47_2, c_s47_3, c_s47_31, c_s47_33, c_s47_35, c_s47_37, c_s47_39, c_s47_40, c_s47_41, c_s47_43, c_s47_45, c_s47_47, c_s47_49, c_s47_5, c_s47_61, c_s47_63, c_s47_65, c_s47_67, c_s47_69, c_s47_7, c_s47_71, c_s47_8, c_s47_9, c_s48_1, c_s48_10, c_s48_100, c_s48_105, c_s48_110, c_s48_115, c_s48_120, c_s48_125, c_s48_15, c_s48_20, c_s48_200, c_s48_205, c_s48_25, c_s48_30, c_s49_1, c_s49_11, c_s49_13, c_s49_15, c_s49_17, c_s49_19, c_s49_21, c_s49_31, c_s49_33, c_s49_35, c_s49_37, c_s49_41, c_s49_43, c_s49_45, c_s49_51, c_s49_53, c_s49_55, c_s49_61, c_s49_63, c_s5_1, c_s5_11, c_s5_13, c_s5_15, c_s5_17, c_s5_19, c_s5_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s450_187, c_s450_189, c_s450_201, c_s450_203, c_s450_205, c_s450_207, c_s450_209, c_s450_211, c_s450_213, c_s450_215, c_s450_217, c_s450_219, c_s450_3, c_s450_31, c_s450_33, c_s450_35, c_s450_37, c_s450_39, c_s450_41, c_s450_43, c_s450_45, c_s450_47, c_s450_5, c_s450_7, c_s450_9, c_s460_1, c_s460_11, c_s460_13, c_s460_15, c_s460_17, c_s460_19, c_s460_3, c_s460_41, c_s460_43, c_s460_45, c_s460_49, c_s460_5, c_s460_51, c_s460_53].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s460_55, c_s460_57, c_s460_59, c_s460_61, c_s460_63, c_s460_65, c_s460_67, c_s460_7, c_s460_9, c_s47_1, c_s47_11, c_s47_13, c_s47_14, c_s47_15, c_s47_16, c_s47_17, c_s47_19, c_s47_2, c_s47_3, c_s47_31, c_s47_33, c_s47_35, c_s47_37, c_s47_39, c_s47_40, c_s47_41, c_s47_43, c_s47_45, c_s47_47, c_s47_49, c_s47_5, c_s47_61, c_s47_63, c_s47_65, c_s47_67, c_s47_69, c_s47_7, c_s47_71, c_s47_8, c_s47_9, c_s48_1, c_s48_10, c_s48_100, c_s48_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s48_110, c_s48_115, c_s48_120, c_s48_125, c_s48_15, c_s48_20, c_s48_200, c_s48_205, c_s48_25, c_s48_30, c_s49_1, c_s49_11, c_s49_13, c_s49_15, c_s49_17, c_s49_19, c_s49_21, c_s49_31, c_s49_33, c_s49_35, c_s49_37, c_s49_41, c_s49_43, c_s49_45, c_s49_51, c_s49_53, c_s49_55, c_s49_61, c_s49_63, c_s5_1, c_s5_11, c_s5_13, c_s5_15, c_s5_17, c_s5_19, c_s5_21, c_s5_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s450_185, c_s450_187, c_s450_189, c_s450_201, c_s450_203, c_s450_205, c_s450_207, c_s450_209, c_s450_211, c_s450_213, c_s450_215, c_s450_217, c_s450_219, c_s450_3, c_s450_31, c_s450_33, c_s450_35, c_s450_37, c_s450_39, c_s450_41, c_s450_43, c_s450_45, c_s450_47, c_s450_5, c_s450_7, c_s450_9, c_s460_1, c_s460_11, c_s460_13, c_s460_15, c_s460_17, c_s460_19, c_s460_3, c_s460_41, c_s460_43, c_s460_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s460_49, c_s460_5, c_s460_51, c_s460_53, c_s460_55, c_s460_57, c_s460_59, c_s460_61, c_s460_63, c_s460_65, c_s460_67, c_s460_7, c_s460_9, c_s47_1, c_s47_11, c_s47_13, c_s47_14, c_s47_15, c_s47_16, c_s47_17, c_s47_19, c_s47_2, c_s47_3, c_s47_31, c_s47_33, c_s47_35, c_s47_37, c_s47_39, c_s47_40, c_s47_41, c_s47_43, c_s47_45, c_s47_47, c_s47_49, c_s47_5, c_s47_61, c_s47_63, c_s47_65, c_s47_67, c_s47_69, c_s47_7, c_s47_71, c_s47_8, c_s47_9, c_s48_1, c_s48_10, c_s48_100].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s48_105, c_s48_110, c_s48_115, c_s48_120, c_s48_125, c_s48_15, c_s48_20, c_s48_200, c_s48_205, c_s48_25, c_s48_30, c_s49_1, c_s49_11, c_s49_13, c_s49_15, c_s49_17, c_s49_19, c_s49_21, c_s49_31, c_s49_33, c_s49_35, c_s49_37, c_s49_41, c_s49_43, c_s49_45, c_s49_51, c_s49_53, c_s49_55, c_s49_61, c_s49_63, c_s5_1, c_s5_11, c_s5_13, c_s5_15, c_s5_17, c_s5_19, c_s5_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N26

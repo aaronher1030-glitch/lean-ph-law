@@ -7,6 +7,13 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N205
 open UsLaw
 
+noncomputable def c_s1603_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s1603.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s1603.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "CSB", what := "implement Government in the Sunshine Act for Board meetings", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s1603.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 1603", what := "does not affect public availability of records under Part 1601", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T40.«s1603.7», "", none⟩, ⟨UsLaw.Cfr.T40.«s1603.11», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s1603_10 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s1603.10»,
     items := [
@@ -363,8 +370,8 @@ noncomputable def c_s1612_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s1612.1», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "CSB", what := "protect confidential information and deliberative processes", quote := "To protect confidential, sensitive information" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def all : List Coverage := [c_s1603_10, c_s1603_11, c_s1603_12, c_s1603_13, c_s1603_14, c_s1603_2, c_s1603_3, c_s1603_4, c_s1603_5, c_s1603_6, c_s1603_7, c_s1603_8, c_s1603_9, c_s1604_1, c_s1604_2, c_s1604_3, c_s1604_4, c_s1604_5, c_s1604_6, c_s1610_1, c_s1610_2, c_s1610_3, c_s1610_4, c_s1611_1, c_s1611_10, c_s1611_2, c_s1611_3, c_s1611_4, c_s1611_5, c_s1611_6, c_s1611_7, c_s1611_8, c_s1611_9, c_s1612_1]
+noncomputable def all : List Coverage := [c_s1603_1, c_s1603_10, c_s1603_11, c_s1603_12, c_s1603_13, c_s1603_14, c_s1603_2, c_s1603_3, c_s1603_4, c_s1603_5, c_s1603_6, c_s1603_7, c_s1603_8, c_s1603_9, c_s1604_1, c_s1604_2, c_s1604_3, c_s1604_4, c_s1604_5, c_s1604_6, c_s1610_1, c_s1610_2, c_s1610_3, c_s1610_4, c_s1611_1, c_s1611_10, c_s1611_2, c_s1611_3, c_s1611_4, c_s1611_5, c_s1611_6, c_s1611_7, c_s1611_8, c_s1611_9, c_s1612_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1603_10, c_s1603_11, c_s1603_12, c_s1603_13, c_s1603_14, c_s1603_2, c_s1603_3, c_s1603_4, c_s1603_5, c_s1603_6, c_s1603_7, c_s1603_8, c_s1603_9, c_s1604_1, c_s1604_2, c_s1604_3, c_s1604_4, c_s1604_5, c_s1604_6, c_s1610_1, c_s1610_2, c_s1610_3, c_s1610_4, c_s1611_1, c_s1611_10, c_s1611_2, c_s1611_3, c_s1611_4, c_s1611_5, c_s1611_6, c_s1611_7, c_s1611_8, c_s1611_9, c_s1612_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1603_1, c_s1603_10, c_s1603_11, c_s1603_12, c_s1603_13, c_s1603_14, c_s1603_2, c_s1603_3, c_s1603_4, c_s1603_5, c_s1603_6, c_s1603_7, c_s1603_8, c_s1603_9, c_s1604_1, c_s1604_2, c_s1604_3, c_s1604_4, c_s1604_5, c_s1604_6, c_s1610_1, c_s1610_2, c_s1610_3, c_s1610_4, c_s1611_1, c_s1611_10, c_s1611_2, c_s1611_3, c_s1611_4, c_s1611_5, c_s1611_6, c_s1611_7, c_s1611_8, c_s1611_9, c_s1612_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N205

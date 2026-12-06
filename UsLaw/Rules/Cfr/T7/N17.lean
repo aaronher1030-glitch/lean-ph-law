@@ -1629,7 +1629,7 @@ noncomputable def c_s1734_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1734.2», "g", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "allocate appropriated funds each fiscal year among subparts", quote := "Administrator will allocate funds that are appropriated" },
         { kind := .power, who := "Administrator", what := "transfer uncommitted combination grant funds to grant program", when := "not more than 30 days before FY end", quote := "Administrator may transfer any funds not committed" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1734.2», "h", some 9⟩, rules := [{ kind := .permission, who := "RUS", what := "provide financial assistance for end user sites and hubs", quote := "Financial assistance may be provided for end" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1734.2», "h/i", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish annual notice of funded applications on website", when := "end of each fiscal year", quote := "Administrator will publish, at the end of" },
+      { loc := ⟨UsLaw.Cfr.T7.«s1734.2», "i", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish annual notice of funded applications on website", when := "end of each fiscal year", quote := "Administrator will publish, at the end of" },
         { kind := .right, who := "public", what := "inspect applications subject to Freedom of Information Act", quote := "applications will be available for public inspection" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 

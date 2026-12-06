@@ -717,7 +717,7 @@ noncomputable def c_s12_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s12.9», "g/2", some 8⟩, rules := [{ kind := .other, who := "responsible employee", what := "post notice where property is situated", refs := [⟨UsLaw.Cfr.T38.«s12.9», "g", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s12.9», "g/3", some 9⟩, rules := [{ kind := .other, who := "responsible employee", what := "post notice where county probate notices are posted", refs := [⟨UsLaw.Cfr.T38.«s12.9», "g", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s12.9», "h", some 10⟩, rules := [{ kind := .duty, who := "manager", what := "include required sale terms in notice of sale", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s12.9», "h/i", some 11⟩, rules := [{ kind := .duty, who := "posting person", what := "make affidavit on copy of notice of sale", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s12.9», "i", some 11⟩, rules := [{ kind := .duty, who := "posting person", what := "make affidavit on copy of notice of sale", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s13_10 : Coverage :=

@@ -273,7 +273,7 @@ noncomputable def c_s560_230 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s560.230», "f", some 5⟩, rules := [{ kind := .power, who := "BOEM", what := "consider discovering and recovering oil and gas", quote := "Discovering and recovering oil and gas" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s560.230», "g", some 6⟩, rules := [{ kind := .power, who := "BOEM", what := "consider developing new oil and gas resources", quote := "Developing new oil and gas resources" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s560.230», "h", some 7⟩, rules := [{ kind := .power, who := "BOEM", what := "consider limiting administrative burdens", quote := "Limiting the administrative burdens" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s560.230», "h/i", some 8⟩, rules := [{ kind := .power, who := "BOEM", what := "consider providing opportunity to experiment with systems", quote := "Providing an opportunity to experiment" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s560.230», "i", some 8⟩, rules := [{ kind := .power, who := "BOEM", what := "consider providing opportunity to experiment with systems", quote := "Providing an opportunity to experiment" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s560_300 : Coverage :=

@@ -294,7 +294,7 @@ noncomputable def c_s46_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s46.9», "f", some 25⟩, rules := [{ kind := .duty, who := "operator", what := "provide departing miner copies of training records upon request", quote := "provide each miner with a copy" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s46.9», "g", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "make copies of training records available for inspection", quote := "You must make available at the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s46.9», "h", some 27⟩, rules := [{ kind := .duty, who := "operator", what := "maintain copies of records during employment and 60 days post-termination", quote := "You must maintain copies of training" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s46.9», "h/i", some 28⟩, rules := [{ kind := .exemption, who := "operator", what := "recordmaking under section not required for non-miner hazard awareness training", refs := [⟨UsLaw.Cfr.T30.«s46.11», "", none⟩, ⟨UsLaw.Cfr.T30.«s46.2», "", none⟩], quote := "You are not required to make" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s46.9», "i", some 28⟩, rules := [{ kind := .exemption, who := "operator", what := "recordmaking under section not required for non-miner hazard awareness training", refs := [⟨UsLaw.Cfr.T30.«s46.11», "", none⟩, ⟨UsLaw.Cfr.T30.«s46.2», "", none⟩], quote := "You are not required to make" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s47_1 : Coverage :=
@@ -1296,8 +1296,8 @@ noncomputable def c_s49_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s49.4», "f/3", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s49.4», "g", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "adopt approved plan, post with emergency numbers, and notify representative", cond := ["alternative compliance approved by MSHA"], quote := "operator shall adopt the alternative plan" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s49.4», "h", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager of changed conditions affecting application", quote := "operator shall notify the District Manager" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s49.4», "h/i/1", some 25⟩, rules := [{ kind := .power, who := "MSHA", what := "revoke or modify approved alternative plan for cause upon hearing", quote := "subject be to revocation or modification" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s49.4», "h/i/2", some 26⟩, rules := [{ kind := .duty, who := "District Manager", what := "provide written reason for denial or revocation to operator", quote := "District Manager shall provide the reason" },
+      { loc := ⟨UsLaw.Cfr.T30.«s49.4», "i/1", some 25⟩, rules := [{ kind := .power, who := "MSHA", what := "revoke or modify approved alternative plan for cause upon hearing", quote := "subject be to revocation or modification" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s49.4», "i/2", some 26⟩, rules := [{ kind := .duty, who := "District Manager", what := "provide written reason for denial or revocation to operator", quote := "District Manager shall provide the reason" },
         { kind := .right, who := "operator", what := "appeal denial or revocation in writing to Administrator", quote := "operator may appeal this decision in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26] }
 

@@ -1077,7 +1077,7 @@ noncomputable def c_s902_105 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s902.105», "f/3", some 15⟩, rules := [{ kind := .duty, who := "field office", what := "execute CAA", quote := "The field office" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s902.105», "g", some 16⟩, rules := [{ kind := .other, who := "HUD", what := "encourage inclusion of resident leadership in CAA execution", quote := "HUD encourages the inclusion of the" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s902.105», "h", some 17⟩, rules := [{ kind := .duty, who := "field office", what := "refer troubled PHA to Assistant Secretary for remedial actions", cond := ["PHA fails to execute CAA or improve"], refs := [⟨UsLaw.Cfr.T24.«s902.105», "d", some 10⟩, ⟨UsLaw.Cfr.T24.«s902.105», "e", some 11⟩], quote := "field office shall refer the PHA" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s902.105», "h/i", some 18⟩, rules := [{ kind := .duty, who := "PHA", what := "continue all services to residents uninterrupted to extent feasible", cond := ["PHA in troubled performer status"], quote := "all services to residents will continue" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s902.105», "i", some 18⟩, rules := [{ kind := .duty, who := "PHA", what := "continue all services to residents uninterrupted to extent feasible", cond := ["PHA in troubled performer status"], quote := "all services to residents will continue" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s902_107 : Coverage :=

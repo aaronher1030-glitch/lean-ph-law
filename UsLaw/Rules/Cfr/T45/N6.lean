@@ -268,7 +268,7 @@ noncomputable def c_s2550_50 : Coverage :=
         { kind := .effect, who := "vacancy on Commission", what := "does not affect power of remaining members to execute duties", quote := "vacancy will not affect the power" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2550.50», "h", some 22⟩, rules := [{ kind := .prohibition, who := "member of a State Commission", what := "receive compensation for services", quote := "may not receive compensation for his" },
         { kind := .permission, who := "State", what := "reimburse Commission member for travel and daily expenses", quote := "may be reimbursed (at the discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2550.50», "h/i", some 23⟩, rules := [{ kind := .duty, who := "Corporation", what := "designate employee to serve as representative to State", quote := "Corporation will designate one of its" },
+      { loc := ⟨UsLaw.Cfr.T45.«s2550.50», "i", some 23⟩, rules := [{ kind := .duty, who := "Corporation", what := "designate employee to serve as representative to State", quote := "Corporation will designate one of its" },
         { kind := .duty, who := "State Commission", what := "include Corporation representative as ex officio non-voting member", quote := "must be included as an ex" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
@@ -1321,7 +1321,7 @@ noncomputable def c_s2553_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s2553.25», "f", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "establish risk management policies and appropriate insurance for volunteers", quote := "Establish risk management policies and" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2553.25», "g", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "establish compliant record keeping, reporting, and evaluation cooperation systems", quote := "Establish record keeping and reporting" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s2553.25», "h", some 7⟩, rules := [{ kind := .duty, who := "sponsor", what := "comply with civil rights laws and ensure station MOUs require compliance", quote := "Comply with, and ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s2553.25», "h/i", some 8⟩, rules := [{ kind := .duty, who := "sponsor", what := "conduct National Service Criminal History Checks", refs := [⟨UsLaw.Cfr.T45.«s2540.200», "", none⟩, ⟨UsLaw.Cfr.T45.«s2540.207», "", none⟩], quote := "Conduct National Service Criminal History" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s2553.25», "i", some 8⟩, rules := [{ kind := .duty, who := "sponsor", what := "conduct National Service Criminal History Checks", refs := [⟨UsLaw.Cfr.T45.«s2540.200», "", none⟩, ⟨UsLaw.Cfr.T45.«s2540.207», "", none⟩], quote := "Conduct National Service Criminal History" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2553_31 : Coverage :=

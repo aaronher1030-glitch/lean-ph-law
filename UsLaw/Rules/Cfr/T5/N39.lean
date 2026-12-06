@@ -377,7 +377,7 @@ noncomputable def c_s410_101 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s410.101», "f", some 12⟩, rules := [{ kind := .definition, who := "Continued service agreement", what := "meaning given service agreements in 5 U.S.C. 4108", refs := [⟨UsLaw.Usc.T5.«s4108», "", none⟩], quote := "Continued service agreement has the meaning" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s410.101», "g", some 13⟩, rules := [{ kind := .definition, who := "Interagency training", what := "training provided by one agency or shared between agencies", quote := "Interagency training means training provided by" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s410.101», "h", some 14⟩, rules := [{ kind := .definition, who := "State and local government", what := "meanings given terms by 42 U.S.C. 4762", refs := [⟨UsLaw.Usc.T42.«s4762», "", none⟩], quote := "State and local government have the" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s410.101», "h/i", some 15⟩, rules := [{ kind := .definition, who := "Established contact hours", what := "credit hours times term weeks times required terms", quote := "Established contact hours are the number" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s410.101», "i", some 15⟩, rules := [{ kind := .definition, who := "Established contact hours", what := "credit hours times term weeks times required terms", quote := "Established contact hours are the number" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s410_201 : Coverage :=

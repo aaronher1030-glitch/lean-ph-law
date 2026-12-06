@@ -11,6 +11,13 @@ import UsLaw.Usc.T42.S12
 namespace UsLaw.Rules.Cfr.T40.N49
 open UsLaw
 
+noncomputable def c_s35_172 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s35.172»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s35.172», "a", some 0⟩, rules := [{ kind := .procedure, who := "Administrator", what := "allots funds based on population, area, water systems, and relevant factors", quote := "allots funds for grants to support" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s35.172», "b", some 1⟩, rules := [{ kind := .effect, who := "any State", what := "allotted not less than $334,500", exc := ["State is American Samoa, Guam, VI, or CNMI"], amt := "$334,500", quote := "shall be allotted less than $334,500" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s35_175 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s35.175»,
     items := [
@@ -686,10 +693,10 @@ noncomputable def c_s35_2140 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "f", some 14⟩, rules := [{ kind := .duty, who := "grantee", what := "use project revenues to offset O&M and reduce user charges", quote := "revenue from the project (e.g., sale" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "g", some 15⟩, rules := [{ kind := .duty, who := "grantee", what := "incorporate user charge system via municipal legislative enactments", quote := "municipal legislative enactments or other appropriate" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "h", some 16⟩, rules := [{ kind := .effect, who := "user charge system", what := "takes precedence over inconsistent contract terms or agreements", quote := "system shall take precedence over any" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "h/i/1", some 18⟩, rules := [{ kind := .power, who := "grantee", what := "establish lower user charge rates for low income residential users", quote := "Grantees may establish lower user charge" },
+      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "i/1", some 18⟩, rules := [{ kind := .power, who := "grantee", what := "establish lower user charge rates for low income residential users", quote := "Grantees may establish lower user charge" },
         { kind := .definition, who := "low income residential user", what := "residence below Federal poverty level or designated under State law", quote := "low income residential user is any" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "h/i/2", some 19⟩, rules := [{ kind := .duty, who := "grantee", what := "define low income rate as uniform percentage of residential rate", quote := "must be defined as a uniform" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "h/i/3", some 20⟩, rules := [{ kind := .duty, who := "grantee", what := "proportionately absorb low income rate reductions across other user classes", quote := "costs of any user charge reductions" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "i/2", some 19⟩, rules := [{ kind := .duty, who := "grantee", what := "define low income rate as uniform percentage of residential rate", quote := "must be defined as a uniform" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s35.2140», "i/3", some 20⟩, rules := [{ kind := .duty, who := "grantee", what := "proportionately absorb low income rate reductions across other user classes", quote := "costs of any user charge reductions" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20] }
 
 noncomputable def c_s35_215 : Coverage :=
@@ -1173,7 +1180,7 @@ noncomputable def c_s35_3105 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s35.3105», "f", some 5⟩, rules := [{ kind := .definition, who := "Equivalency projects", what := "certain section 212 projects constructed before October 1 1994", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s35.3105», "g", some 6⟩, rules := [{ kind := .definition, who := "Funds “directly made available by” capitalization grants", what := "funds equaling the amount of the grant", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s35.3105», "h", some 7⟩, rules := [{ kind := .definition, who := "Payment", what := "action by EPA increasing funds available for cash draw", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s35.3105», "h/i", some 8⟩, rules := [{ kind := .definition, who := "SRF", what := "State water pollution control revolving fund", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s35.3105», "i", some 8⟩, rules := [{ kind := .definition, who := "SRF", what := "State water pollution control revolving fund", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s35_3110 : Coverage :=
@@ -1457,16 +1464,10 @@ noncomputable def c_s35_332 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s35.332», "", none⟩, rules := [{ kind := .procedure, who := "Regional Administrator", what := "award UST Grant funds to States based on programmatic needs and guidance", quote := "award funds to States based on" }] }],
     worded := [none] }
 
-noncomputable def c_s35_335 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s35.335»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s35.335», "", none⟩, rules := [{ kind := .power, who := "Regional Administrator", what := "provide up to 75 percent of approved work plan costs", amt := "75%", quote := "provide up to 75 percent of" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s35_175, c_s35_178, c_s35_190, c_s35_192, c_s35_195, c_s35_198, c_s35_2000, c_s35_2005, c_s35_2010, c_s35_2012, c_s35_2015, c_s35_2020, c_s35_2021, c_s35_2023, c_s35_2024, c_s35_2025, c_s35_2030, c_s35_2032, c_s35_2034, c_s35_2035, c_s35_2036, c_s35_2040, c_s35_2042, c_s35_2050, c_s35_210, c_s35_2100, c_s35_2101, c_s35_2102, c_s35_2103, c_s35_2104, c_s35_2105, c_s35_2106, c_s35_2107, c_s35_2108, c_s35_2109, c_s35_2110, c_s35_2111, c_s35_2112, c_s35_2113, c_s35_2114, c_s35_2116, c_s35_2118, c_s35_212, c_s35_2120, c_s35_2122, c_s35_2123, c_s35_2125, c_s35_2127, c_s35_2130, c_s35_2140, c_s35_215, c_s35_2152, c_s35_218, c_s35_2200, c_s35_2202, c_s35_2203, c_s35_2204, c_s35_2205, c_s35_2206, c_s35_2208, c_s35_2210, c_s35_2211, c_s35_2212, c_s35_2214, c_s35_2216, c_s35_2218, c_s35_2250, c_s35_2260, c_s35_2262, c_s35_230, c_s35_2300, c_s35_232, c_s35_235, c_s35_2350, c_s35_240, c_s35_242, c_s35_245, c_s35_250, c_s35_251, c_s35_252, c_s35_260, c_s35_265, c_s35_266, c_s35_268, c_s35_270, c_s35_272, c_s35_290, c_s35_292, c_s35_295, c_s35_298, c_s35_3000, c_s35_3005, c_s35_3010, c_s35_3015, c_s35_3020, c_s35_3025, c_s35_3030, c_s35_3035, c_s35_310, c_s35_3100, c_s35_3105, c_s35_3110, c_s35_3115, c_s35_312, c_s35_3120, c_s35_3125, c_s35_3130, c_s35_3135, c_s35_3140, c_s35_3145, c_s35_315, c_s35_3150, c_s35_3155, c_s35_3160, c_s35_3165, c_s35_3170, c_s35_318, c_s35_330, c_s35_332, c_s35_335]
+noncomputable def all : List Coverage := [c_s35_172, c_s35_175, c_s35_178, c_s35_190, c_s35_192, c_s35_195, c_s35_198, c_s35_2000, c_s35_2005, c_s35_2010, c_s35_2012, c_s35_2015, c_s35_2020, c_s35_2021, c_s35_2023, c_s35_2024, c_s35_2025, c_s35_2030, c_s35_2032, c_s35_2034, c_s35_2035, c_s35_2036, c_s35_2040, c_s35_2042, c_s35_2050, c_s35_210, c_s35_2100, c_s35_2101, c_s35_2102, c_s35_2103, c_s35_2104, c_s35_2105, c_s35_2106, c_s35_2107, c_s35_2108, c_s35_2109, c_s35_2110, c_s35_2111, c_s35_2112, c_s35_2113, c_s35_2114, c_s35_2116, c_s35_2118, c_s35_212, c_s35_2120, c_s35_2122, c_s35_2123, c_s35_2125, c_s35_2127, c_s35_2130, c_s35_2140, c_s35_215, c_s35_2152, c_s35_218, c_s35_2200, c_s35_2202, c_s35_2203, c_s35_2204, c_s35_2205, c_s35_2206, c_s35_2208, c_s35_2210, c_s35_2211, c_s35_2212, c_s35_2214, c_s35_2216, c_s35_2218, c_s35_2250, c_s35_2260, c_s35_2262, c_s35_230, c_s35_2300, c_s35_232, c_s35_235, c_s35_2350, c_s35_240, c_s35_242, c_s35_245, c_s35_250, c_s35_251, c_s35_252, c_s35_260, c_s35_265, c_s35_266, c_s35_268, c_s35_270, c_s35_272, c_s35_290, c_s35_292, c_s35_295, c_s35_298, c_s35_3000, c_s35_3005, c_s35_3010, c_s35_3015, c_s35_3020, c_s35_3025, c_s35_3030, c_s35_3035, c_s35_310, c_s35_3100, c_s35_3105, c_s35_3110, c_s35_3115, c_s35_312, c_s35_3120, c_s35_3125, c_s35_3130, c_s35_3135, c_s35_3140, c_s35_3145, c_s35_315, c_s35_3150, c_s35_3155, c_s35_3160, c_s35_3165, c_s35_3170, c_s35_318, c_s35_330, c_s35_332]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s35_175, c_s35_178, c_s35_190, c_s35_192, c_s35_195, c_s35_198, c_s35_2000, c_s35_2005, c_s35_2010, c_s35_2012, c_s35_2015, c_s35_2020, c_s35_2021, c_s35_2023, c_s35_2024, c_s35_2025, c_s35_2030, c_s35_2032, c_s35_2034, c_s35_2035, c_s35_2036, c_s35_2040, c_s35_2042, c_s35_2050, c_s35_210, c_s35_2100, c_s35_2101, c_s35_2102, c_s35_2103, c_s35_2104].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s35_172, c_s35_175, c_s35_178, c_s35_190, c_s35_192, c_s35_195, c_s35_198, c_s35_2000, c_s35_2005, c_s35_2010, c_s35_2012, c_s35_2015, c_s35_2020, c_s35_2021, c_s35_2023, c_s35_2024, c_s35_2025, c_s35_2030, c_s35_2032, c_s35_2034, c_s35_2035, c_s35_2036, c_s35_2040, c_s35_2042, c_s35_2050, c_s35_210, c_s35_2100, c_s35_2101, c_s35_2102, c_s35_2103, c_s35_2104].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s35_2105, c_s35_2106, c_s35_2107, c_s35_2108, c_s35_2109, c_s35_2110, c_s35_2111, c_s35_2112, c_s35_2113, c_s35_2114, c_s35_2116, c_s35_2118, c_s35_212, c_s35_2120, c_s35_2122, c_s35_2123, c_s35_2125, c_s35_2127, c_s35_2130, c_s35_2140, c_s35_215, c_s35_2152, c_s35_218, c_s35_2200, c_s35_2202, c_s35_2203, c_s35_2204, c_s35_2205, c_s35_2206, c_s35_2208, c_s35_2210, c_s35_2211, c_s35_2212, c_s35_2214, c_s35_2216, c_s35_2218, c_s35_2250, c_s35_2260, c_s35_2262, c_s35_230, c_s35_2300, c_s35_232, c_s35_235, c_s35_2350, c_s35_240, c_s35_242, c_s35_245, c_s35_250, c_s35_251, c_s35_252, c_s35_260, c_s35_265, c_s35_266, c_s35_268, c_s35_270, c_s35_272, c_s35_290, c_s35_292, c_s35_295, c_s35_298, c_s35_3000, c_s35_3005, c_s35_3010, c_s35_3015, c_s35_3020, c_s35_3025, c_s35_3030, c_s35_3035, c_s35_310, c_s35_3100, c_s35_3105, c_s35_3110].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s35_3115, c_s35_312, c_s35_3120, c_s35_3125, c_s35_3130, c_s35_3135, c_s35_3140, c_s35_3145, c_s35_315, c_s35_3150, c_s35_3155, c_s35_3160, c_s35_3165, c_s35_3170, c_s35_318, c_s35_330, c_s35_332, c_s35_335].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s35_3115, c_s35_312, c_s35_3120, c_s35_3125, c_s35_3130, c_s35_3135, c_s35_3140, c_s35_3145, c_s35_315, c_s35_3150, c_s35_3155, c_s35_3160, c_s35_3165, c_s35_3170, c_s35_318, c_s35_330, c_s35_332].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N49

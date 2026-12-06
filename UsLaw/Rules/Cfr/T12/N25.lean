@@ -1516,7 +1516,7 @@ noncomputable def c_s403_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s403.7», "g", some 6⟩, rules := [{ kind := .exemption, who := "presidential advice and records", what := "exempt from mandatory review for declassification", exc := ["consistent with applicable presidential records laws"], quote := "exempted from the provisions of mandatory" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s403.7», "h", some 7⟩, rules := [{ kind := .duty, who := "Export-Import Bank", what := "process FOIA and Privacy Act declassification requests per those acts", quote := "The bank shall process requests for" },
         { kind := .permission, who := "Export-Import Bank", what := "invoke FOIA or other statutory exemptions on non-classification grounds", quote := "exemptions under the Freedom of Information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s403.7», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Export-Import Bank", what := "refuse to confirm or deny existence when existence itself classifiable", quote := "Bank shall refuse to confirm or" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s403.7», "i", some 8⟩, rules := [{ kind := .duty, who := "Export-Import Bank", what := "refuse to confirm or deny existence when existence itself classifiable", quote := "Bank shall refuse to confirm or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s403_8 : Coverage :=

@@ -1,6 +1,5 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T14.S10
-import UsLaw.Cfr.T14.S12
 import UsLaw.Cfr.T14.S13
 import UsLaw.Cfr.T14.S14
 import UsLaw.Cfr.T14.S16
@@ -10,6 +9,12 @@ import UsLaw.Usc.T49.S3
 
 namespace UsLaw.Rules.Cfr.T14.N17
 open UsLaw
+
+noncomputable def c_s29_959 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s29.959»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s29.959», "", none⟩, rules := [{ kind := .duty, who := "rotorcraft designer", what := "establish unusable fuel supply as not less than first malfunction quantity", amt := ">= first malfunction quantity", quote := "unusable fuel supply for each tank" }] }],
+    worded := [none] }
 
 noncomputable def c_s29_961 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s29.961»,
@@ -668,7 +673,7 @@ noncomputable def c_s294_40 : Coverage :=
 noncomputable def c_s294_50 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s294.50»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s294.50», "", none⟩, rules := [{ kind := .power, who := "Department", what := "revoke, cancel, suspend, or modify registration on specified grounds", refs := [⟨UsLaw.Cfr.T14.«s294.50», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s294.50», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s294.50», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s294.50», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s294.50», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s294.50», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s294.50», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s294.50», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s294.50», "h/i", some 8⟩], quote := "The registration of a carrier subject" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s294.50», "", none⟩, rules := [{ kind := .power, who := "Department", what := "revoke, cancel, suspend, or modify registration on specified grounds", refs := [⟨UsLaw.Cfr.T14.«s294.50», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s294.50», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s294.50», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s294.50», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s294.50», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s294.50», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s294.50», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s294.50», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s294.50», "i", some 8⟩], quote := "The registration of a carrier subject" }] },
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "c", some 2⟩, rules := [] },
@@ -677,13 +682,13 @@ noncomputable def c_s294_50 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T14.«s294.50», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s294.50», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s294.50», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s294_51 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s294.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s294.51», "", none⟩, rules := [{ kind := .power, who := "President", what := "stay or disapprove Department order under § 294.50(e), (g), or (i)", when := "within 60 days", refs := [⟨UsLaw.Cfr.T14.«s294.50», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s294.50», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s294.50», "h/i", some 8⟩], quote := "subject to stay or disapproval by" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s294.51», "", none⟩, rules := [{ kind := .power, who := "President", what := "stay or disapprove Department order under § 294.50(e), (g), or (i)", when := "within 60 days", refs := [⟨UsLaw.Cfr.T14.«s294.50», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s294.50», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s294.50», "i", some 8⟩], quote := "subject to stay or disapproval by" }] }],
     worded := [none] }
 
 noncomputable def c_s294_60 : Coverage :=
@@ -1186,17 +1191,9 @@ noncomputable def c_s298_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s298.3», "c", some 13⟩, rules := [{ kind := .effect, who := "non-observing person", what := "not be air taxi or commuter carrier and lose exemptions", cond := ["fails to observe conditions in paragraph (a) or (b)"], refs := [⟨UsLaw.Cfr.T14.«s298.3», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s298.3», "b", some 6⟩], quote := "shall not be an air taxi" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s298_30 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s298.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "a", some 0⟩, rules := [{ kind := .duty, who := "air taxi and commuter air carrier", what := "conspicuously display sign detailing baggage liability and denied boarding compensation", scope := "United States", quote := "Every air taxi and commuter air" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "b", some 1⟩, rules := [{ kind := .duty, who := "air taxi or commuter air carrier", what := "provide written baggage liability notice on ticket for large aircraft flights", refs := [⟨UsLaw.Cfr.T14.«s254.5», "", none⟩], quote := "provide a written notice on or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s298.30», "c", some 2⟩, rules := [{ kind := .effect, who := "air taxi or commuter air carrier", what := "ticket notice terms govern if counter sign differs", refs := [⟨UsLaw.Cfr.T14.«s298.30», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s298.30», "b", some 1⟩], quote := "required ticket notice govern." }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s29_961, c_s29_963, c_s29_965, c_s29_967, c_s29_969, c_s29_971, c_s29_973, c_s29_975, c_s29_977, c_s29_979, c_s29_991, c_s29_993, c_s29_995, c_s29_997, c_s29_999, c_s291_1, c_s291_10, c_s291_2, c_s291_20, c_s291_22, c_s291_23, c_s291_24, c_s291_30, c_s291_31, c_s291_41, c_s291_42, c_s291_43, c_s291_44, c_s291_45, c_s291_50, c_s291_60, c_s292_1, c_s292_10, c_s292_11, c_s292_2, c_s292_20, c_s292_21, c_s292_22, c_s293_1, c_s293_10, c_s293_11, c_s293_12, c_s293_2, c_s293_20, c_s293_21, c_s293_22, c_s294_1, c_s294_10, c_s294_2, c_s294_20, c_s294_21, c_s294_22, c_s294_3, c_s294_30, c_s294_31, c_s294_32, c_s294_33, c_s294_34, c_s294_40, c_s294_50, c_s294_51, c_s294_60, c_s294_61, c_s294_70, c_s294_80, c_s294_81, c_s294_83, c_s294_84, c_s294_85, c_s294_86, c_s294_87, c_s295_1, c_s295_10, c_s295_12, c_s295_20, c_s295_22, c_s295_23, c_s295_24, c_s295_26, c_s295_3, c_s295_5, c_s295_50, c_s295_52, c_s295_7, c_s296_1, c_s296_10, c_s296_2, c_s296_20, c_s296_3, c_s296_4, c_s296_5, c_s296_6, c_s297_1, c_s297_10, c_s297_11, c_s297_12, c_s297_2, c_s297_20, c_s297_21, c_s297_22, c_s297_23, c_s297_24, c_s297_25, c_s297_3, c_s297_30, c_s297_31, c_s297_4, c_s297_5, c_s297_50, c_s297_6, c_s298_1, c_s298_11, c_s298_12, c_s298_2, c_s298_21, c_s298_22, c_s298_23, c_s298_24, c_s298_3, c_s298_30]
+noncomputable def all : List Coverage := [c_s29_959, c_s29_961, c_s29_963, c_s29_965, c_s29_967, c_s29_969, c_s29_971, c_s29_973, c_s29_975, c_s29_977, c_s29_979, c_s29_991, c_s29_993, c_s29_995, c_s29_997, c_s29_999, c_s291_1, c_s291_10, c_s291_2, c_s291_20, c_s291_22, c_s291_23, c_s291_24, c_s291_30, c_s291_31, c_s291_41, c_s291_42, c_s291_43, c_s291_44, c_s291_45, c_s291_50, c_s291_60, c_s292_1, c_s292_10, c_s292_11, c_s292_2, c_s292_20, c_s292_21, c_s292_22, c_s293_1, c_s293_10, c_s293_11, c_s293_12, c_s293_2, c_s293_20, c_s293_21, c_s293_22, c_s294_1, c_s294_10, c_s294_2, c_s294_20, c_s294_21, c_s294_22, c_s294_3, c_s294_30, c_s294_31, c_s294_32, c_s294_33, c_s294_34, c_s294_40, c_s294_50, c_s294_51, c_s294_60, c_s294_61, c_s294_70, c_s294_80, c_s294_81, c_s294_83, c_s294_84, c_s294_85, c_s294_86, c_s294_87, c_s295_1, c_s295_10, c_s295_12, c_s295_20, c_s295_22, c_s295_23, c_s295_24, c_s295_26, c_s295_3, c_s295_5, c_s295_50, c_s295_52, c_s295_7, c_s296_1, c_s296_10, c_s296_2, c_s296_20, c_s296_3, c_s296_4, c_s296_5, c_s296_6, c_s297_1, c_s297_10, c_s297_11, c_s297_12, c_s297_2, c_s297_20, c_s297_21, c_s297_22, c_s297_23, c_s297_24, c_s297_25, c_s297_3, c_s297_30, c_s297_31, c_s297_4, c_s297_5, c_s297_50, c_s297_6, c_s298_1, c_s298_11, c_s298_12, c_s298_2, c_s298_21, c_s298_22, c_s298_23, c_s298_24, c_s298_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s29_961, c_s29_963, c_s29_965, c_s29_967, c_s29_969, c_s29_971, c_s29_973, c_s29_975, c_s29_977, c_s29_979, c_s29_991, c_s29_993, c_s29_995, c_s29_997, c_s29_999, c_s291_1, c_s291_10, c_s291_2, c_s291_20, c_s291_22, c_s291_23, c_s291_24, c_s291_30, c_s291_31, c_s291_41, c_s291_42, c_s291_43, c_s291_44, c_s291_45, c_s291_50, c_s291_60, c_s292_1, c_s292_10, c_s292_11, c_s292_2, c_s292_20, c_s292_21, c_s292_22, c_s293_1, c_s293_10, c_s293_11, c_s293_12, c_s293_2, c_s293_20, c_s293_21, c_s293_22, c_s294_1, c_s294_10, c_s294_2, c_s294_20, c_s294_21, c_s294_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s294_3, c_s294_30, c_s294_31, c_s294_32, c_s294_33, c_s294_34, c_s294_40, c_s294_50, c_s294_51, c_s294_60, c_s294_61, c_s294_70, c_s294_80, c_s294_81, c_s294_83, c_s294_84, c_s294_85, c_s294_86, c_s294_87, c_s295_1, c_s295_10, c_s295_12, c_s295_20, c_s295_22, c_s295_23, c_s295_24, c_s295_26, c_s295_3, c_s295_5, c_s295_50, c_s295_52, c_s295_7, c_s296_1, c_s296_10, c_s296_2, c_s296_20, c_s296_3, c_s296_4, c_s296_5, c_s296_6, c_s297_1, c_s297_10, c_s297_11, c_s297_12, c_s297_2, c_s297_20, c_s297_21, c_s297_22, c_s297_23, c_s297_24, c_s297_25, c_s297_3, c_s297_30, c_s297_31, c_s297_4, c_s297_5, c_s297_50, c_s297_6, c_s298_1, c_s298_11, c_s298_12, c_s298_2, c_s298_21, c_s298_22, c_s298_23, c_s298_24, c_s298_3, c_s298_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s29_959, c_s29_961, c_s29_963, c_s29_965, c_s29_967, c_s29_969, c_s29_971, c_s29_973, c_s29_975, c_s29_977, c_s29_979, c_s29_991, c_s29_993, c_s29_995, c_s29_997, c_s29_999, c_s291_1, c_s291_10, c_s291_2, c_s291_20, c_s291_22, c_s291_23, c_s291_24, c_s291_30, c_s291_31, c_s291_41, c_s291_42, c_s291_43, c_s291_44, c_s291_45, c_s291_50, c_s291_60, c_s292_1, c_s292_10, c_s292_11, c_s292_2, c_s292_20, c_s292_21, c_s292_22, c_s293_1, c_s293_10, c_s293_11, c_s293_12, c_s293_2, c_s293_20, c_s293_21, c_s293_22, c_s294_1, c_s294_10, c_s294_2, c_s294_20, c_s294_21, c_s294_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s294_3, c_s294_30, c_s294_31, c_s294_32, c_s294_33, c_s294_34, c_s294_40, c_s294_50, c_s294_51, c_s294_60, c_s294_61, c_s294_70, c_s294_80, c_s294_81, c_s294_83, c_s294_84, c_s294_85, c_s294_86, c_s294_87, c_s295_1, c_s295_10, c_s295_12, c_s295_20, c_s295_22, c_s295_23, c_s295_24, c_s295_26, c_s295_3, c_s295_5, c_s295_50, c_s295_52, c_s295_7, c_s296_1, c_s296_10, c_s296_2, c_s296_20, c_s296_3, c_s296_4, c_s296_5, c_s296_6, c_s297_1, c_s297_10, c_s297_11, c_s297_12, c_s297_2, c_s297_20, c_s297_21, c_s297_22, c_s297_23, c_s297_24, c_s297_25, c_s297_3, c_s297_30, c_s297_31, c_s297_4, c_s297_5, c_s297_50, c_s297_6, c_s298_1, c_s298_11, c_s298_12, c_s298_2, c_s298_21, c_s298_22, c_s298_23, c_s298_24, c_s298_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N17

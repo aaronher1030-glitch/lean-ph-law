@@ -819,7 +819,7 @@ noncomputable def c_s38_05_3 : Coverage :=
         { kind := .power, who := "Commandant", what := "specify additional factors relating design and maximum allowable pressure", cond := ["mechanically stress relieved tanks"], quote := "specified by the Commandant." },
         { kind := .duty, who := "vessel owner", what := "satisfy subchapter F material toughness and permanently mark temperature", refs := [⟨UsLaw.Cfr.T46.«s38.05-5», "", none⟩], quote := "material of the tank shall satisfy the" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s38.05-3», "h", some 7⟩, rules := [{ kind := .duty, who := "designer", what := "investigate thermal stresses induced at service temperature", cond := ["applicable"], quote := "design shall investigate the thermal stresses induced" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s38.05-3», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "maintain shell and head thickness at least five-sixteenths inch", amt := "5/16 inch", quote := "shell and head thickness of liquefied gas" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s38.05-3», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel owner", what := "maintain shell and head thickness at least five-sixteenths inch", amt := "5/16 inch", quote := "shell and head thickness of liquefied gas" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s38_05_4 : Coverage :=

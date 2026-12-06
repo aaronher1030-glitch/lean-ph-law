@@ -988,7 +988,7 @@ noncomputable def c_s195_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s195.2», "f", some 10⟩, rules := [{ kind := .definition, who := "facility", what := "all or portion of structures, equipment, or property interests", quote := "The term facility includes all" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s195.2», "g", some 11⟩, rules := [{ kind := .definition, who := "recipient", what := "entity or individual to whom Federal financial assistance is extended", exc := ["ultimate beneficiary under any such program"], quote := "The term recipient means any" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s195.2», "h", some 12⟩, rules := [{ kind := .definition, who := "primary recipient", what := "recipient authorized or required to extend assistance to another recipient", quote := "The term primary recipient means" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s195.2», "h/i", some 13⟩, rules := [{ kind := .definition, who := "applicant", what := "one submitting application required to be approved for assistance", quote := "The term applicant means one" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s195.2», "i", some 13⟩, rules := [{ kind := .definition, who := "applicant", what := "one submitting application required to be approved for assistance", quote := "The term applicant means one" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s195_3 : Coverage :=

@@ -519,7 +519,7 @@ noncomputable def c_s3030_260 : Coverage :=
 noncomputable def c_s3030_261 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s3030.261»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "a", some 0⟩, rules := [{ kind := .duty, who := "Postal Service", what := "include specified items in exigent request", refs := [⟨UsLaw.Cfr.T39.«s3030.261», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "d", some 3⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "e", some 4⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "f", some 5⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "g", some 6⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "h", some 7⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "h/i", some 8⟩], quote := "Each exigent request shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "a", some 0⟩, rules := [{ kind := .duty, who := "Postal Service", what := "include specified items in exigent request", refs := [⟨UsLaw.Cfr.T39.«s3030.261», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "d", some 3⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "e", some 4⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "f", some 5⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "g", some 6⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "h", some 7⟩, ⟨UsLaw.Cfr.T39.«s3030.261», "i", some 8⟩], quote := "Each exigent request shall include the" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "d", some 3⟩, rules := [] },
@@ -527,7 +527,7 @@ noncomputable def c_s3030_261 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3030.261», "i", some 8⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s3030_262 : Coverage :=
@@ -829,7 +829,7 @@ noncomputable def c_s3040_132 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3040.132», "f", some 9⟩, rules := [{ kind := .duty, who := "Postal Service", what := "describe availability and nature of private sector delivery enterprises", quote := "Provide a description of the availability" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.132», "g", some 10⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide available user views on appropriateness of proposed modification", quote := "Provide any information available on the" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.132», "h", some 11⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide description of likely impact on small business concerns", quote := "Provide a description of the likely" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3040.132», "h/i", some 12⟩, rules := [{ kind := .duty, who := "Postal Service", what := "include information, data, and reasons necessary to inform Commission fully", quote := "Include such information and data, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3040.132», "i", some 12⟩, rules := [{ kind := .duty, who := "Postal Service", what := "include information, data, and reasons necessary to inform Commission fully", quote := "Include such information and data, and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s3040_133 : Coverage :=
@@ -903,7 +903,7 @@ noncomputable def c_s3040_152 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3040.152», "f", some 9⟩, rules := [{ kind := .duty, who := "proponent of request", what := "provide description of availability and nature of private sector delivery enterprises", quote := "Provide a description of the availability" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.152», "g", some 10⟩, rules := [{ kind := .duty, who := "proponent of request", what := "provide available user views on appropriateness of proposed modification", quote := "Provide any information available on the" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.152», "h", some 11⟩, rules := [{ kind := .duty, who := "proponent of request", what := "provide description of likely impact on small business concerns", quote := "Provide a description of the likely" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3040.152», "h/i", some 12⟩, rules := [{ kind := .duty, who := "proponent of request", what := "include information, data, and reasons necessary to inform Commission fully", quote := "Include such information and data, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3040.152», "i", some 12⟩, rules := [{ kind := .duty, who := "proponent of request", what := "include information, data, and reasons necessary to inform Commission fully", quote := "Include such information and data, and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s3040_153 : Coverage :=
@@ -984,7 +984,7 @@ noncomputable def c_s3040_172 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3040.172», "f", some 9⟩, rules := [{ kind := .duty, who := "Postal Regulatory Commission", what := "describe availability and nature of private sector delivery enterprises", quote := "Provide a description of the availability" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.172», "g", some 10⟩, rules := [{ kind := .duty, who := "Postal Regulatory Commission", what := "provide available user views on appropriateness of proposed modification", quote := "Provide any information available on the" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s3040.172», "h", some 11⟩, rules := [{ kind := .duty, who := "Postal Regulatory Commission", what := "provide description of likely impact on small business concerns", quote := "Provide a description of the likely" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s3040.172», "h/i", some 12⟩, rules := [{ kind := .duty, who := "Postal Regulatory Commission", what := "include information, data, and reasons necessary to inform Postal Service and users", quote := "Include such information and data, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3040.172», "i", some 12⟩, rules := [{ kind := .duty, who := "Postal Regulatory Commission", what := "include information, data, and reasons necessary to inform Postal Service and users", quote := "Include such information and data, and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s3040_173 : Coverage :=

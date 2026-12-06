@@ -4,7 +4,7 @@ namespace UsLaw.Cfr.T20
 open UsLaw
 
 noncomputable def «p220/app-Appendix-1-to-Part-220» : Sec := ⟨"/us/cfr/t20/p220/app-Appendix-1-to-Part-220", .reserved, []⟩
-noncomputable def «p220/app-Appendix-2-to-Part-220» : Sec := ⟨"/us/cfr/t20/p220/app-Appendix-2-to-Part-220", .inForce, [("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/2", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("h/i", .inForce), ("h/c", .inForce), ("h/d", .inForce)]⟩
+noncomputable def «p220/app-Appendix-2-to-Part-220» : Sec := ⟨"/us/cfr/t20/p220/app-Appendix-2-to-Part-220", .inForce, [("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/2", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce)]⟩
 noncomputable def «p220/app-Appendix-3-to-Part-220» : Sec := ⟨"/us/cfr/t20/p220/app-Appendix-3-to-Part-220", .inForce, []⟩
 noncomputable def «p401/app-Appendix-A-to-Part-401» : Sec := ⟨"/us/cfr/t20/p401/app-Appendix-A-to-Part-401", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("d", .inForce), ("d/1", .inForce), ("d/2", .inForce), ("d/3", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/2", .inForce), ("e/3", .inForce), ("f", .inForce), ("f/1", .inForce), ("f/2", .inForce), ("f/3", .inForce), ("f/4", .inForce)]⟩
 noncomputable def «p404/app-Appendix-to-Subpart-B-of-Part-404» : Sec := ⟨"/us/cfr/t20/p404/app-Appendix-to-Subpart-B-of-Part-404", .inForce, []⟩

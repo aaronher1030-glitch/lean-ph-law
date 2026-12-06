@@ -765,7 +765,7 @@ noncomputable def c_s147_116 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s147.116», "g/1", some 13⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Cfr.T45.«s147.116», "g/2", some 14⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Cfr.T45.«s147.116», "h", some 15⟩, rules := [{ kind := .effect, who := "person complying with section", what := "compliance does not determine compliance with other laws", quote := "Compliance with this section is not determinative" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s147.116», "h/i", some 16⟩, rules := [{ kind := .procedure, who := "group health plan or health insurance issuer", what := "apply section provisions", when := "plan years beginning on or after January 1, 2015", refs := [⟨UsLaw.Cfr.T45.«s147.140», "", none⟩], quote := "apply for plan years beginning on or" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s147.116», "i", some 16⟩, rules := [{ kind := .procedure, who := "group health plan or health insurance issuer", what := "apply section provisions", when := "plan years beginning on or after January 1, 2015", refs := [⟨UsLaw.Cfr.T45.«s147.140», "", none⟩], quote := "apply for plan years beginning on or" }] }],
     worded := [some 0, some 1, some 2, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s147_120 : Coverage :=
@@ -1397,7 +1397,7 @@ noncomputable def c_s148_122 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s148.122», "g/3/v", some 36⟩, rules := [{ kind := .effect, who := "product", what := "provides same covered benefits subject to cumulative ±2 percentage points variation", refs := [⟨UsLaw.Cfr.T45.«s148.122», "g/3", some 31⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s148.122», "g/4", some 37⟩, rules := [{ kind := .power, who := "State", what := "broaden standards in paragraphs (g)(3)(iii) and (iv)", refs := [⟨UsLaw.Cfr.T45.«s148.122», "g/3/iii", some 34⟩, ⟨UsLaw.Cfr.T45.«s148.122», "g/3/iv", some 35⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s148.122», "h", some 38⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to include association of which individual is member", scope := "coverage offered only through associations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s148.122», "h/i", some 39⟩, rules := [{ kind := .duty, who := "issuer", what := "provide written renewal notice at least 60 calendar days before", cond := ["renewing or modifying grandfathered coverage"], refs := [⟨UsLaw.Cfr.T45.«s148.122», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s148.122», "g/1", some 27⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s148.122», "i", some 39⟩, rules := [{ kind := .duty, who := "issuer", what := "provide written renewal notice at least 60 calendar days before", cond := ["renewing or modifying grandfathered coverage"], refs := [⟨UsLaw.Cfr.T45.«s148.122», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s148.122», "g/1", some 27⟩], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
 noncomputable def c_s148_124 : Coverage :=

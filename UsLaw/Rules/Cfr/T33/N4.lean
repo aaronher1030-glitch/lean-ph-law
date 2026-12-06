@@ -73,7 +73,7 @@ noncomputable def c_s110_8 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s110.8», "f", some 5⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in northerly portion of St. Albans Bay", scope := "Lake Champlain, Vt.", quote := "(f) St. Albans Bay, Vt." }] },
       { loc := ⟨UsLaw.Cfr.T33.«s110.8», "g", some 6⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area at Charlotte", scope := "Lake Champlain, Vt.", quote := "(g) Charlotte, Vt. An area" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s110.8», "h", some 7⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area in Burlington Harbor", scope := "Lake Champlain, Vt.", quote := "(h) Burlington Harbor, VT. The" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s110.8», "h/i", some 8⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area at Point Au Roche in Deep Bay", scope := "Lake Champlain, N.Y.", quote := "(i) Point Au Roche, New" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s110.8», "i", some 8⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "establish special anchorage area at Point Au Roche in Deep Bay", scope := "Lake Champlain, N.Y.", quote := "(i) Point Au Roche, New" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s110_80 : Coverage :=

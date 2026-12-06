@@ -302,7 +302,7 @@ noncomputable def c_s890_1405 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s890.1405», "h", some 12⟩, rules := [{ kind := .effect, who := "family members of tribal employee", what := "covered by FEHB according to § 890.302", refs := [⟨UsLaw.Cfr.T5.«s890.302», "", none⟩], quote := "covered by FEHB according to terms described" },
         { kind := .effect, who := "children of tribal employee", what := "covered up to age 26", quote := "covered under a self and family enrollment" },
         { kind := .prohibition, who := "former spouse of tribal employee", what := "elect coverage under subpart H", refs := [⟨UsLaw.Usc.T5.«s8901», "10", some 37⟩], quote := "not eligible to elect coverage under subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s890.1405», "h/i", some 13⟩, rules := [{ kind := .effect, who := "tribal employee", what := "not identified as Federal employee nor conveyed rights", quote := "does not identify an individual as a" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s890.1405», "i", some 13⟩, rules := [{ kind := .effect, who := "tribal employee", what := "not identified as Federal employee nor conveyed rights", quote := "does not identify an individual as a" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s890_1406 : Coverage :=

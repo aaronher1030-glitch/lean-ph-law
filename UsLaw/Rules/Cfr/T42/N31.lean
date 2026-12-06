@@ -1541,7 +1541,7 @@ noncomputable def c_s3_520 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s3.520», "f", some 8⟩, rules := [{ kind := .permission, who := "any party", what := "file opposition or response to subpoena motion", when := "within 15 days after motion served", quote := "any party may file an opposition" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s3.520», "g", some 9⟩, rules := [{ kind := .duty, who := "party seeking subpoena", what := "serve subpoena by delivery or certified mail", cond := ["motion for subpoena is granted"], quote := "must serve it by delivery" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s3.520», "h", some 10⟩, rules := [{ kind := .permission, who := "subpoena recipient", what := "file motion with ALJ to quash subpoena", when := "within 10 days after service", quote := "may file with the ALJ a motion" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s3.520», "h/i", some 11⟩, rules := [{ kind := .effect, who := "person", what := "remedy for contumacy or refusal governed by statute", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by" }] }],
+      { loc := ⟨UsLaw.Cfr.T42.«s3.520», "i", some 11⟩, rules := [{ kind := .effect, who := "person", what := "remedy for contumacy or refusal governed by statute", refs := [⟨UsLaw.Usc.T42.«s405», "e", some 100⟩], quote := "exclusive remedy for contumacy by" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s3_522 : Coverage :=

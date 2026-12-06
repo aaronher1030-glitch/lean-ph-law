@@ -504,12 +504,12 @@ noncomputable def c_s9405_9 : Coverage :=
         { kind := .procedure, who := "requester", what := "make payment to Treasury and mail to Chief FOIA Officer", quote := "Remittance shall be made payable to" }] },
       { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "h", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "provide receipt for fees paid upon request", quote := "A receipt for fees paid will" },
         { kind := .prohibition, who := "Commission", what := "refund fees paid for services actually rendered", quote := "Refund of fees paid for services" }] },
-      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "h/i", some 10⟩, rules := [{ kind := .prohibition, who := "Commission", what := "assess search or duplication fees", cond := ["Commission fails to comply with time limit"], quote := "The Commission shall not assess search" },
+      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "i", some 10⟩, rules := [{ kind := .prohibition, who := "Commission", what := "assess search or duplication fees", cond := ["Commission fails to comply with time limit"], quote := "The Commission shall not assess search" },
         { kind := .prohibition, who := "Commission", what := "charge fees equal to or less than collection cost", quote := "The Commission will not charge fees" },
         { kind := .exemption, who := "requester", what := "exempt from first 100 pages and two search hours", exc := ["requester seeking documents for commercial use"], amt := "100 pages, 2 hours", quote := "With the exception of requesters seeking" }] },
-      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "h/i/1", some 11⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider administrative remittance and deposit costs", quote := "The elements to be considered in" }] },
-      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "h/i/2", some 12⟩, rules := [{ kind := .definition, who := "pages", what := "paper copies of 8.5x11 or 11x14 inches", amt := "8.5x11 or 11x14 inches", quote := "the word “pages” means paper copies" }] },
-      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "h/i/3", some 13⟩, rules := [{ kind := .definition, who := "search time", what := "manual search", quote := "the term “search time” means" },
+      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "i/1", some 11⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider administrative remittance and deposit costs", quote := "The elements to be considered in" }] },
+      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "i/2", some 12⟩, rules := [{ kind := .definition, who := "pages", what := "paper copies of 8.5x11 or 11x14 inches", amt := "8.5x11 or 11x14 inches", quote := "the word “pages” means paper copies" }] },
+      { loc := ⟨UsLaw.Cfr.T11.«s9405.9», "i/3", some 13⟩, rules := [{ kind := .definition, who := "search time", what := "manual search", quote := "the term “search time” means" },
         { kind := .procedure, who := "Commission", what := "calculate computer search equivalent to two operator hours", amt := "2 hours", quote := "To apply this term to searches" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 

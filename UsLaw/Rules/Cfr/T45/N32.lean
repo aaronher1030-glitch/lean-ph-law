@@ -874,7 +874,7 @@ noncomputable def c_s153_405 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s153.405», "g/4/ii/B", some 37⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s153.405», "g/4/ii/C", some 38⟩, rules := [{ kind := .duty, who := "contributing entity", what := "maintain enrollment count documents and records for 10 years", quote := "A contributing entity must maintain documents and" },
         { kind := .duty, who := "contributing entity", what := "make documents and records available upon request", quote := "must make those documents and records available" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s153.405», "h/i", some 40⟩, rules := [{ kind := .power, who := "HHS or designee", what := "audit contributing entity to assess compliance", quote := "HHS or its designee may audit a" },
+      { loc := ⟨UsLaw.Cfr.T45.«s153.405», "i", some 40⟩, rules := [{ kind := .power, who := "HHS or designee", what := "audit contributing entity to assess compliance", quote := "HHS or its designee may audit a" },
         { kind := .duty, who := "contributing entity", what := "ensure third party assisting with obligations cooperates with audit", quote := "contributing entity that uses a third party" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40] }
 

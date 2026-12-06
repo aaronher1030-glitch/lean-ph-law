@@ -120,7 +120,7 @@ noncomputable def c_s600_746 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s600.746», "f/7", some 18⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must check other fishery-area and vessel specific items", refs := [⟨UsLaw.Cfr.T50.«s600.746», "f", some 11⟩], quote := "Other fishery-area and vessel specific" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s600.746», "g", some 19⟩, rules := [{ kind := .effect, who := "fishing vessel", what := "vessel adequate if passing alternative safety equipment examination", cond := ["under 26 ft", "remote location", "USCG cannot provide exam"], amt := "$0", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c/2", some 4⟩], quote := "the vessel will be adequate" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s600.746», "h", some 20⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "must comply with section requirements upon notification", when := "from notification through disembarkation", quote := "required to comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "h/i", some 21⟩, rules := [{ kind := .prohibition, who := "fishing vessel", what := "vessel inadequate for observer deployment must not fish", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩], quote := "is prohibited from fishing without" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s600.746», "i", some 21⟩, rules := [{ kind := .prohibition, who := "fishing vessel", what := "vessel inadequate for observer deployment must not fish", refs := [⟨UsLaw.Cfr.T50.«s600.746», "c", some 2⟩], quote := "is prohibited from fishing without" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s600_747 : Coverage :=
@@ -2676,7 +2676,7 @@ noncomputable def c_s622_28 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s622.28», "f", some 10⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "use only NMFS-approved VMS installed by qualified marine electrician", quote := "VMS must be installed by a" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s622.28», "g", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "interfere with, tamper with, damage, disable, or impede VMS", quote := "No person may interfere with, tamper" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s622.28», "h", some 12⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "contact NMFS OLE immediately and follow instructions", cond := ["VMS is not operating properly"], quote := "must immediately contact NMFS Office for" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "h/i", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow NMFS, USCG, and designees access to VMS data", quote := "must allow NMFS, the USCG, and" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s622.28», "i", some 13⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "allow NMFS, USCG, and designees access to VMS data", quote := "must allow NMFS, the USCG, and" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s622_280 : Coverage :=

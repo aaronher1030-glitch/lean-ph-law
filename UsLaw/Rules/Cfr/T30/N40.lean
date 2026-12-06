@@ -177,7 +177,7 @@ noncomputable def c_s556_402 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s556.402», "f", some 27⟩, rules := [{ kind := .duty, who := "qualification number holder", what := "ensure qualification number not used outside operating rules", quote := "is responsible to ensure that it" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s556.402», "g", some 28⟩, rules := [{ kind := .penalty, who := "submitting person", what := "face penalties under 18 U.S.C. 1001", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Cfr.T30.«s556.402», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s556.402», "d", some 6⟩, ⟨UsLaw.Cfr.T30.«s556.402», "e", some 26⟩], quote := "submitted subject to 18 U.S.C." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s556.402», "h", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "hold leases on OCS | until: evidence accepted and qualification number issued", quote := "A person may not hold leases" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "h/i", some 30⟩, rules := [{ kind := .permission, who := "applicant", what := "meet corporate seal requirement per § 556.107", refs := [⟨UsLaw.Cfr.T30.«s556.107», "", none⟩], quote := "you may meet the requirement as" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s556.402», "i", some 30⟩, rules := [{ kind := .permission, who := "applicant", what := "meet corporate seal requirement per § 556.107", refs := [⟨UsLaw.Cfr.T30.«s556.107», "", none⟩], quote := "you may meet the requirement as" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s556_403 : Coverage :=

@@ -455,7 +455,7 @@ noncomputable def c_s2002_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s2002.1», "f", some 5⟩, rules := [{ kind := .other, who := "Agencies", what := "part applies to executive branch agencies designating or handling CUI", refs := [⟨UsLaw.Cfr.T32.«s2002.4», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s2002.16», "a", some 0⟩], quote := "This part applies to all executive" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s2002.1», "g", some 6⟩, rules := [{ kind := .effect, who := "CUI Office Notice 2011-01", what := "rescinds Initial Implementation Guidance for Executive Order 13556", quote := "This part rescinds Controlled Unclassified Information" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s2002.1», "h", some 7⟩, rules := [{ kind := .effect, who := "This part", what := "creates no enforceable substantive or procedural right or benefit", quote := "This part creates no right or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s2002.1», "h/i", some 8⟩, rules := [{ kind := .effect, who := "CUI EA control policy", what := "overrides conflicting agency-specific or ad hoc requirements", quote := "overrides agency-specific or ad hoc requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s2002.1», "i", some 8⟩, rules := [{ kind := .effect, who := "CUI EA control policy", what := "overrides conflicting agency-specific or ad hoc requirements", quote := "overrides agency-specific or ad hoc requirements" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2002_10 : Coverage :=

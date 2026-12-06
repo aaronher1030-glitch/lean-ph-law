@@ -109,7 +109,7 @@ noncomputable def c_s1273_7 : Coverage :=
         { kind := .power, who := "OF", what := "maintain insurance for directors CEO officers and employees", quote := "authorized to maintain insurance for its" },
         { kind := .effect, who := "paragraph (g)(3)", what := "does not affect prior indemnification rights", when := "prior to December 2, 2016", quote := "Nothing in this paragraph (g)(3) shall" },
         { kind := .power, who := "OF board of directors", what := "delegate authority or duties to OF employee", refs := [⟨UsLaw.Cfr.T12.«s1273.7», "e/2", some 18⟩], quote := "OF board of directors may delegate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1273.7», "h/i", some 32⟩, rules := [{ kind := .power, who := "OF board of directors", what := "retain staff outside counsel accountants or consultants at OF expense", quote := "authority to retain staff and outside" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1273.7», "i", some 32⟩, rules := [{ kind := .power, who := "OF board of directors", what := "retain staff outside counsel accountants or consultants at OF expense", quote := "authority to retain staff and outside" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 20, some 21, some 22, some 26, some 27, some 28, some 29, some 32] }
 
 noncomputable def c_s1273_8 : Coverage :=

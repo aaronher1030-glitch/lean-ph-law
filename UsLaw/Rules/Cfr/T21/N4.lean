@@ -1033,7 +1033,7 @@ noncomputable def c_s111_105 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s111.105», "f", some 5⟩, rules := [{ kind := .duty, who := "quality control personnel", what := "ensure required representative samples are collected", quote := "Ensuring that required representative samples are" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s111.105», "g", some 6⟩, rules := [{ kind := .duty, who := "quality control personnel", what := "ensure required reserve samples are collected and held", quote := "Ensuring that required reserve samples are" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s111.105», "h", some 7⟩, rules := [{ kind := .duty, who := "quality control personnel", what := "determine whether all specifications under 111.70 a are met", refs := [⟨UsLaw.Cfr.T21.«s111.70», "a", some 0⟩], quote := "Determining whether all specifications established under" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s111.105», "h/i", some 8⟩, rules := [{ kind := .duty, who := "quality control personnel", what := "perform other operations required under subpart F", quote := "Performing other operations required under this" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s111.105», "i", some 8⟩, rules := [{ kind := .duty, who := "quality control personnel", what := "perform other operations required under subpart F", quote := "Performing other operations required under this" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s111_110 : Coverage :=

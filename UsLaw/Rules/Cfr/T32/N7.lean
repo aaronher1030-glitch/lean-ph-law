@@ -303,7 +303,7 @@ noncomputable def c_s767_27 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s767.27», "f", some 5⟩, rules := [{ kind := .other, who := "applicant", what := "Antiquities Act of 1906 reference", refs := [⟨UsLaw.Usc.T16.«s431», "", none⟩], quote := "Antiquities Act of 1906, Public" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s767.27», "g", some 6⟩, rules := [{ kind := .other, who := "applicant", what := "Executive Order 11593 reference", quote := "Executive Order 11593, 36 FR" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s767.27», "h", some 7⟩, rules := [{ kind := .other, who := "applicant", what := "Department of Defense Instruction 4140.21M reference", quote := "Department of Defense Instruction 4140.21M (DoDI" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s767.27», "h/i", some 8⟩, rules := [{ kind := .other, who := "applicant", what := "Secretary of the Navy Instruction 4000.35A reference", quote := "Secretary of the Navy Instruction 4000.35A" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s767.27», "i", some 8⟩, rules := [{ kind := .other, who := "applicant", what := "Secretary of the Navy Instruction 4000.35A reference", quote := "Secretary of the Navy Instruction 4000.35A" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s767_3 : Coverage :=

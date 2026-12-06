@@ -41,7 +41,7 @@ noncomputable def c_s576_103 : Coverage :=
         { kind := .duty, who := "agency", what := "take appropriate corrective action upon finding coercion", cond := ["agency finds any instances of coercion"], quote := "If an agency finds any instances" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s576.103», "g", some 8⟩, rules := [{ kind := .prohibition, who := "agency", what := "offer payments beyond expiration date or stated time period", quote := "An agency may not offer Voluntary" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s576.103», "h", some 9⟩, rules := [{ kind := .prohibition, who := "agency", what := "offer payments to employees outside scope of approved authority", quote := "An agency may not offer Voluntary Separation" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s576.103», "h/i", some 10⟩, rules := [{ kind := .power, who := "OPM", what := "amend, limit, or terminate VSIP authority", quote := "OPM may amend, limit, or terminate" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s576.103», "i", some 10⟩, rules := [{ kind := .power, who := "OPM", what := "amend, limit, or terminate VSIP authority", quote := "OPM may amend, limit, or terminate" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s576_104 : Coverage :=

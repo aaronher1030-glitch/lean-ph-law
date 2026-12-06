@@ -13,6 +13,12 @@ import UsLaw.Usc.T49.S2
 namespace UsLaw.Rules.Cfr.T14.N12
 open UsLaw
 
+noncomputable def c_s258_4 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s258.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s258.4», "", none⟩, rules := [{ kind := .prohibition, who := "carriers and ticket agents", what := "hold out or sell change-of-gauge passenger transportation", exc := ["requirements of this part are followed"], refs := [⟨UsLaw.Usc.T49.«s41712», "", none⟩], quote := "holding out or sale of scheduled" }] }],
+    worded := [none] }
+
 noncomputable def c_s258_5 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s258.5»,
     items := [
@@ -1601,27 +1607,10 @@ noncomputable def c_s27_1505 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s27.1505», "c/2/iii", some 16⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s27_1509 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s27.1509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "establish maximum power-off rotor speed not exceeding 95 percent of lesser", amt := "<= 95%", refs := [⟨UsLaw.Cfr.T14.«s27.1509», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s27.1509», "a/2", some 2⟩], quote := "must be established so that it" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-off rotor speed not less than 105 percent of greater", amt := ">= 105%", refs := [⟨UsLaw.Cfr.T14.«s27.1509», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s27.1509», "b/2", some 5⟩], quote := "must be established so that it" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "c/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-on rotor speed not less than greater specified minimum", refs := [⟨UsLaw.Cfr.T14.«s27.1509», "c/1/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s27.1509», "c/1/ii", some 9⟩], quote := "Not less than the greater of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "c/1/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "c/1/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s27.1509», "c/2", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "establish minimum power-on rotor speed not exceeding value under 27.33", refs := [⟨UsLaw.Cfr.T14.«s27.33», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s27.33», "b/1", some 4⟩], quote := "Not more than a value determined" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def all : List Coverage := [c_s258_5, c_s258_6, c_s259_1, c_s259_2, c_s259_3, c_s259_4, c_s259_5, c_s259_6, c_s259_7, c_s259_8, c_s259_9, c_s26_1, c_s26_11, c_s26_21, c_s26_23, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_41, c_s26_43, c_s26_45, c_s26_47, c_s26_49, c_s26_5, c_s260_1, c_s260_10, c_s260_11, c_s260_2, c_s260_3, c_s260_4, c_s260_5, c_s260_6, c_s260_7, c_s260_8, c_s260_9, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s262_8, c_s262_9, c_s27_1, c_s27_1011, c_s27_1013, c_s27_1015, c_s27_1017, c_s27_1019, c_s27_1021, c_s27_1027, c_s27_1041, c_s27_1043, c_s27_1045, c_s27_1091, c_s27_1093, c_s27_1121, c_s27_1123, c_s27_1141, c_s27_1143, c_s27_1145, c_s27_1147, c_s27_1151, c_s27_1163, c_s27_1183, c_s27_1185, c_s27_1187, c_s27_1189, c_s27_1191, c_s27_1193, c_s27_1194, c_s27_1195, c_s27_1301, c_s27_1303, c_s27_1305, c_s27_1307, c_s27_1309, c_s27_1316, c_s27_1317, c_s27_1321, c_s27_1322, c_s27_1323, c_s27_1325, c_s27_1327, c_s27_1329, c_s27_1337, c_s27_1351, c_s27_1353, c_s27_1357, c_s27_1361, c_s27_1365, c_s27_1367, c_s27_1381, c_s27_1383, c_s27_1385, c_s27_1387, c_s27_1389, c_s27_1391, c_s27_1393, c_s27_1395, c_s27_1397, c_s27_1399, c_s27_1401, c_s27_141, c_s27_1411, c_s27_1413, c_s27_1415, c_s27_1419, c_s27_143, c_s27_1435, c_s27_1457, c_s27_1459, c_s27_1461, c_s27_1501, c_s27_1503, c_s27_1505, c_s27_1509]
+noncomputable def all : List Coverage := [c_s258_4, c_s258_5, c_s258_6, c_s259_1, c_s259_2, c_s259_3, c_s259_4, c_s259_5, c_s259_6, c_s259_7, c_s259_8, c_s259_9, c_s26_1, c_s26_11, c_s26_21, c_s26_23, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_41, c_s26_43, c_s26_45, c_s26_47, c_s26_49, c_s26_5, c_s260_1, c_s260_10, c_s260_11, c_s260_2, c_s260_3, c_s260_4, c_s260_5, c_s260_6, c_s260_7, c_s260_8, c_s260_9, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s262_8, c_s262_9, c_s27_1, c_s27_1011, c_s27_1013, c_s27_1015, c_s27_1017, c_s27_1019, c_s27_1021, c_s27_1027, c_s27_1041, c_s27_1043, c_s27_1045, c_s27_1091, c_s27_1093, c_s27_1121, c_s27_1123, c_s27_1141, c_s27_1143, c_s27_1145, c_s27_1147, c_s27_1151, c_s27_1163, c_s27_1183, c_s27_1185, c_s27_1187, c_s27_1189, c_s27_1191, c_s27_1193, c_s27_1194, c_s27_1195, c_s27_1301, c_s27_1303, c_s27_1305, c_s27_1307, c_s27_1309, c_s27_1316, c_s27_1317, c_s27_1321, c_s27_1322, c_s27_1323, c_s27_1325, c_s27_1327, c_s27_1329, c_s27_1337, c_s27_1351, c_s27_1353, c_s27_1357, c_s27_1361, c_s27_1365, c_s27_1367, c_s27_1381, c_s27_1383, c_s27_1385, c_s27_1387, c_s27_1389, c_s27_1391, c_s27_1393, c_s27_1395, c_s27_1397, c_s27_1399, c_s27_1401, c_s27_141, c_s27_1411, c_s27_1413, c_s27_1415, c_s27_1419, c_s27_143, c_s27_1435, c_s27_1457, c_s27_1459, c_s27_1461, c_s27_1501, c_s27_1503, c_s27_1505]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s258_5, c_s258_6, c_s259_1, c_s259_2, c_s259_3, c_s259_4, c_s259_5, c_s259_6, c_s259_7, c_s259_8, c_s259_9, c_s26_1, c_s26_11, c_s26_21, c_s26_23, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_41, c_s26_43, c_s26_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s258_4, c_s258_5, c_s258_6, c_s259_1, c_s259_2, c_s259_3, c_s259_4, c_s259_5, c_s259_6, c_s259_7, c_s259_8, c_s259_9, c_s26_1, c_s26_11, c_s26_21, c_s26_23, c_s26_31, c_s26_33, c_s26_35, c_s26_37, c_s26_39, c_s26_41, c_s26_43, c_s26_45].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s26_47, c_s26_49, c_s26_5, c_s260_1, c_s260_10, c_s260_11, c_s260_2, c_s260_3, c_s260_4, c_s260_5, c_s260_6, c_s260_7, c_s260_8, c_s260_9, c_s262_1, c_s262_2, c_s262_3, c_s262_4, c_s262_5, c_s262_6, c_s262_7, c_s262_8, c_s262_9, c_s27_1, c_s27_1011, c_s27_1013, c_s27_1015, c_s27_1017, c_s27_1019, c_s27_1021, c_s27_1027, c_s27_1041, c_s27_1043, c_s27_1045, c_s27_1091, c_s27_1093, c_s27_1121, c_s27_1123, c_s27_1141, c_s27_1143, c_s27_1145, c_s27_1147, c_s27_1151, c_s27_1163, c_s27_1183, c_s27_1185, c_s27_1187, c_s27_1189, c_s27_1191, c_s27_1193, c_s27_1194, c_s27_1195, c_s27_1301, c_s27_1303, c_s27_1305].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s27_1307, c_s27_1309, c_s27_1316, c_s27_1317, c_s27_1321, c_s27_1322, c_s27_1323, c_s27_1325, c_s27_1327, c_s27_1329, c_s27_1337, c_s27_1351, c_s27_1353, c_s27_1357, c_s27_1361, c_s27_1365, c_s27_1367, c_s27_1381, c_s27_1383, c_s27_1385, c_s27_1387, c_s27_1389, c_s27_1391, c_s27_1393, c_s27_1395, c_s27_1397, c_s27_1399, c_s27_1401, c_s27_141, c_s27_1411, c_s27_1413, c_s27_1415, c_s27_1419, c_s27_143, c_s27_1435, c_s27_1457, c_s27_1459, c_s27_1461, c_s27_1501, c_s27_1503, c_s27_1505].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s27_1509].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N12

@@ -707,7 +707,7 @@ noncomputable def c_s1610_19 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1610.19», "g/2", some 21⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1610.19», "g/3", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T29.«s1610.19», "h", some 23⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly notify submitter", cond := ["requester files lawsuit seeking to compel disclosure"], quote := "must promptly notify the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1610.19», "h/i", some 24⟩, rules := [{ kind := .duty, who := "Commission", what := "notify requester of notice, intent to disclose, or submitter lawsuit", quote := "must notify the requester whenever it" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1610.19», "i", some 24⟩, rules := [{ kind := .duty, who := "Commission", what := "notify requester of notice, intent to disclose, or submitter lawsuit", quote := "must notify the requester whenever it" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
 
 noncomputable def c_s1610_2 : Coverage :=
@@ -1391,15 +1391,15 @@ noncomputable def c_s1614_109 : Coverage :=
         { kind := .duty, who := "administrative judge", what := "make accepted hearing documents part of hearing record", quote := "accepted by, the administrative judge at the" },
         { kind := .duty, who := "agency", what := "furnish copy of accepted agency document to complainant", quote := "agency submits a document that is accepted" },
         { kind := .duty, who := "administrative judge", what := "make accepted complainant document available to agency for reproduction", quote := "administrative judge shall make the document" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1614.109», "h/i", some 22⟩, rules := [{ kind := .duty, who := "administrative judge", what := "issue decision within 180 days of receiving complaint file", exc := ["written determination of good cause for extension"], amt := "180 days", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "h/i", some 22⟩], quote := "administrative judge shall issue a decision" },
-        { kind := .duty, who := "administrative judge", what := "transmit hearing record and decision to parties", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "h/i", some 22⟩], quote := "administrative judge shall transmit copies of" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1614.109», "i", some 22⟩, rules := [{ kind := .duty, who := "administrative judge", what := "issue decision within 180 days of receiving complaint file", exc := ["written determination of good cause for extension"], amt := "180 days", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "i", some 22⟩], quote := "administrative judge shall issue a decision" },
+        { kind := .duty, who := "administrative judge", what := "transmit hearing record and decision to parties", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "i", some 22⟩], quote := "administrative judge shall transmit copies of" },
         { kind := .effect, who := "administrative judge's decision", what := "becomes final agency action if agency fails to issue order", when := "agency fails to act within 40 days", amt := "40 days", refs := [⟨UsLaw.Cfr.T29.«s1614.110», "", none⟩], quote := "decision of the administrative judge shall become" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s1614_110 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1614.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1614.110», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "take final action by issuing order within 40 days", when := "within 40 days of receipt", amt := "40 days", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s1614.109», "g", some 17⟩], quote := "agency shall take final action on the" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1614.110», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "take final action by issuing order within 40 days", when := "within 40 days of receipt", amt := "40 days", refs := [⟨UsLaw.Cfr.T29.«s1614.109», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s1614.109», "g", some 17⟩, ⟨UsLaw.Cfr.T29.«s1614.109», "i", some 22⟩], quote := "agency shall take final action on the" },
         { kind := .duty, who := "agency", what := "include appeal, civil action, defendant, and time limit notices", refs := [⟨UsLaw.Cfr.T29.«s1614.110», "a", some 0⟩], quote := "final order shall notify the complainant" },
         { kind := .duty, who := "agency", what := "simultaneously file appeal and append copy if not fully implementing", cond := ["final order does not fully implement decision"], refs := [⟨UsLaw.Cfr.T29.«s1614.110», "a", some 0⟩, ⟨UsLaw.Cfr.T29.«s1614.403», "", none⟩], quote := "agency shall simultaneously file an appeal in" },
         { kind := .duty, who := "agency", what := "attach EEOC Form 573 to final order", refs := [⟨UsLaw.Cfr.T29.«s1614.110», "a", some 0⟩], quote := "copy of EEOC Form 573 shall be attached" }] },
@@ -1706,7 +1706,7 @@ noncomputable def c_s1614_310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s1614.310», "f", some 5⟩, rules := [{ kind := .right, who := "individual with mixed complaint", what := "file civil action in District Court", when := "within 30 days of Special Panel", refs := [⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1614.310», "g", some 6⟩, rules := [{ kind := .right, who := "individual with mixed complaint", what := "file civil action in District Court", when := "after 120 days from complaint filing", refs := [⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1614.310», "h", some 7⟩, rules := [{ kind := .right, who := "individual with mixed complaint", what := "file civil action in District Court", when := "after 120 days from MSPB appeal", refs := [⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1614.310», "h/i", some 8⟩, rules := [{ kind := .right, who := "individual with mixed complaint", what := "file civil action in District Court", when := "after 180 days from EEOC petition", refs := [⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1614.310», "i", some 8⟩, rules := [{ kind := .right, who := "individual with mixed complaint", what := "file civil action in District Court", when := "after 180 days from EEOC petition", refs := [⟨UsLaw.Usc.T5.«s7702», "", none⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1614_401 : Coverage :=

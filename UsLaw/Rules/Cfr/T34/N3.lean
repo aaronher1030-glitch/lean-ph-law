@@ -820,7 +820,7 @@ noncomputable def c_s222_184 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s222.184», "g/5", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "include local real property tax levy for capital expenditures", quote := "Local real property tax levy, in mills" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s222.184», "g/6", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include sources and amounts of funds for proposed project", quote := "Sources and amounts of funds available for" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s222.184», "h", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "describe need and proposed project with cost estimate", quote := "description of the need for funds and" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s222.184», "h/i", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicable assurances and certifications from package", quote := "Applicable assurances and certifications identified in" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s222.184», "i", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include applicable assurances and certifications from package", quote := "Applicable assurances and certifications identified in" }] }],
     worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s222_185 : Coverage :=

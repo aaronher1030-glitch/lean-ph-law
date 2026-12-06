@@ -682,7 +682,7 @@ noncomputable def c_s573_2 : Coverage :=
 noncomputable def c_s573_3 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s573.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s573.3», "a", some 0⟩, rules := [{ kind := .other, who := "manufacturers", what := "part 573 applies to complete, incomplete, and equipment manufacturers", exc := ["as provided in paragraphs (g), (h), (i)"], refs := [⟨UsLaw.Cfr.T49.«s573.3», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s573.3», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s573.3», "h/i", some 8⟩], quote := "this part applies to manufacturers of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s573.3», "a", some 0⟩, rules := [{ kind := .other, who := "manufacturers", what := "part 573 applies to complete, incomplete, and equipment manufacturers", exc := ["as provided in paragraphs (g), (h), (i)"], refs := [⟨UsLaw.Cfr.T49.«s573.3», "g", some 6⟩, ⟨UsLaw.Cfr.T49.«s573.3», "h", some 7⟩, ⟨UsLaw.Cfr.T49.«s573.3», "i", some 8⟩], quote := "this part applies to manufacturers of" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s573.3», "b", some 1⟩, rules := [{ kind := .effect, who := "fabricating manufacturer and importer", what := "compliance with §§ 573.6 and 573.7 by either satisfies both", when := "defect or noncompliance in imported vehicle/equipment", refs := [⟨UsLaw.Cfr.T49.«s573.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s573.7», "", none⟩], quote := "compliance with §§ 573.6 and 573.7" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s573.3», "c", some 2⟩, rules := [{ kind := .effect, who := "multistage vehicle manufacturers", what := "compliance with §§ 573.6 and 573.7 by any manufacturer satisfies all", when := "defect/noncompliance in multistage vehicle", refs := [⟨UsLaw.Cfr.T49.«s573.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s573.7», "", none⟩], quote := "compliance with §§ 573.6 and 573.7 by either" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s573.3», "d", some 3⟩, rules := [{ kind := .effect, who := "replacement equipment manufacturer", what := "compliance by brand name or trademark owner satisfies manufacturer", exc := ["tires"], refs := [⟨UsLaw.Cfr.T49.«s573.6», "", none⟩, ⟨UsLaw.Cfr.T49.«s573.7», "", none⟩], quote := "compliance with §§ 573.6 and 573.7 by the" }] },
@@ -692,7 +692,7 @@ noncomputable def c_s573_3 : Coverage :=
         { kind := .duty, who := "conducting manufacturer", what := "comply with § 573.7 for recall campaign", refs := [⟨UsLaw.Cfr.T49.«s573.7», "", none⟩], quote := "Compliance with § 573.7 is required" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s573.3», "g", some 6⟩, rules := [{ kind := .other, who := "§ 573.10", what := "applies to all persons", refs := [⟨UsLaw.Cfr.T49.«s573.10», "", none⟩], quote := "The provisions of § 573.10 apply" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s573.3», "h", some 7⟩, rules := [{ kind := .other, who := "§ 573.11", what := "applies to dealers including equipment retailers", refs := [⟨UsLaw.Cfr.T49.«s573.11», "", none⟩], quote := "The provisions of § 573.11 apply" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s573.3», "h/i", some 8⟩, rules := [{ kind := .other, who := "§ 573.12", what := "applies to all persons", refs := [⟨UsLaw.Cfr.T49.«s573.12», "", none⟩], quote := "The provisions of § 573.12 apply" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s573.3», "i", some 8⟩, rules := [{ kind := .other, who := "§ 573.12", what := "applies to all persons", refs := [⟨UsLaw.Cfr.T49.«s573.12», "", none⟩], quote := "The provisions of § 573.12 apply" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s573_4 : Coverage :=

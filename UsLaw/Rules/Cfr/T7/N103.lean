@@ -270,7 +270,7 @@ noncomputable def c_s810_302 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s810.302», "f", some 5⟩, rules := [{ kind := .definition, who := "Heat-damaged kernels", what := "crushed canola exhibiting discoloration and heat damage", quote := "discolored and damaged by heat." }] },
       { loc := ⟨UsLaw.Cfr.T7.«s810.302», "g", some 6⟩, rules := [{ kind := .definition, who := "Inconspicuous admixture", what := "seed difficult to distinguish from canola including wild and domestic mustards", quote := "Any seed which is difficult to distinguish" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s810.302», "h", some 7⟩, rules := [{ kind := .definition, who := "Sclerotia", what := "dark colored or black resting bodies of Sclerotinia and Claviceps fungi", quote := "Dark colored or black resting bodies of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s810.302», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Sclerotinia", what := "fungal genus including Sclerotinia sclerotiorum producing plant stem sclerotia", quote := "Genus name which includes the fungus Sclerotinia" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s810.302», "i", some 8⟩, rules := [{ kind := .definition, who := "Sclerotinia", what := "fungal genus including Sclerotinia sclerotiorum producing plant stem sclerotia", quote := "Genus name which includes the fungus Sclerotinia" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s810_303 : Coverage :=
@@ -526,7 +526,7 @@ noncomputable def c_s82_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s82.5», "g/2", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s82.5», "g/3", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s82.5», "h", some 15⟩, rules := [{ kind := .duty, who := "participant", what := "refund all payments with interest if replanted before May 31, 2036", when := "before May 31, 2036", quote := "participants must refund all USDA payments, with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s82.5», "h/i", some 16⟩, rules := [{ kind := .duty, who := "participant", what := "certify no 2026 peach production harvested or marketed", quote := "Any grower participating in the Program must" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s82.5», "i", some 16⟩, rules := [{ kind := .duty, who := "participant", what := "certify no 2026 peach production harvested or marketed", quote := "Any grower participating in the Program must" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s82_6 : Coverage :=

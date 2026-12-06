@@ -13,6 +13,12 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T22.N17
 open UsLaw
 
+noncomputable def c_s214_12 : Coverage :=
+  { sec := UsLaw.Cfr.T22.«s214.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T22.«s214.12», "", none⟩, rules := [{ kind := .duty, who := "A.I.D.", what := "ensure advisory committee membership fairly balanced", quote := "Membership is to be fairly balanced in" }] }],
+    worded := [none] }
+
 noncomputable def c_s214_13 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s214.13»,
     items := [
@@ -340,7 +346,7 @@ noncomputable def c_s215_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s215.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "any item or grouping of information about an individual", quote := "Record means any item, collection, or" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s215.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Routine use", what := "disclosure use compatible with purpose for which collected", quote := "Routine use means, with respect to" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s215.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Statistical record", what := "record maintained for statistical research/reporting not used for determinations", quote := "Statistical record means a record in" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s215.2», "h/i", some 8⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrieved by individual name or identifying particular", quote := "System of records means a group" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s215.2», "i", some 8⟩, rules := [{ kind := .definition, who := "System of records", what := "group of records retrieved by individual name or identifying particular", quote := "System of records means a group" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s215_3 : Coverage :=
@@ -1394,16 +1400,10 @@ noncomputable def c_s221_41 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T22.«s221.41», "", none⟩, rules := [{ kind := .duty, who := "A.I.D. and noteholder", what := "settle controversy or claim by arbitration in Washington, DC", quote := "Any controversy or claim between" }] }],
     worded := [none] }
 
-noncomputable def c_s221_42 : Coverage :=
-  { sec := UsLaw.Cfr.T22.«s221.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s221.42», "", none⟩, rules := [{ kind := .procedure, who := "sender", what := "send written English communication referring to Guarantee Number to AID", quote := "Any communication to A.I.D." }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s214_13, c_s214_14, c_s214_15, c_s214_2, c_s214_21, c_s214_22, c_s214_3, c_s214_31, c_s214_32, c_s214_33, c_s214_34, c_s214_35, c_s214_36, c_s214_37, c_s214_38, c_s214_41, c_s214_42, c_s214_43, c_s214_44, c_s214_51, c_s214_52, c_s215_1, c_s215_10, c_s215_11, c_s215_12, c_s215_13, c_s215_14, c_s215_2, c_s215_3, c_s215_4, c_s215_5, c_s215_6, c_s215_7, c_s215_8, c_s215_9, c_s216_1, c_s216_10, c_s216_2, c_s216_3, c_s216_4, c_s216_5, c_s216_6, c_s216_7, c_s216_8, c_s216_9, c_s217_1, c_s217_10, c_s217_11, c_s217_12, c_s217_13, c_s217_14, c_s217_2, c_s217_21, c_s217_22, c_s217_23, c_s217_3, c_s217_4, c_s217_41, c_s217_42, c_s217_43, c_s217_44, c_s217_45, c_s217_46, c_s217_47, c_s217_5, c_s217_6, c_s217_61, c_s217_7, c_s217_8, c_s217_9, c_s218_01, c_s218_02, c_s218_03, c_s218_11, c_s218_21, c_s218_22, c_s218_23, c_s218_24, c_s218_31, c_s218_32, c_s218_33, c_s218_34, c_s218_35, c_s218_36, c_s218_37, c_s218_38, c_s218_39, c_s219_101, c_s219_102, c_s219_103, c_s219_110, c_s219_111, c_s219_130, c_s219_140, c_s219_149, c_s219_150, c_s219_151, c_s219_160, c_s219_170, c_s22_1, c_s22_2, c_s22_3, c_s22_4, c_s22_5, c_s22_6, c_s22_7, c_s221_01, c_s221_11, c_s221_12, c_s221_13, c_s221_14, c_s221_15, c_s221_21, c_s221_22, c_s221_23, c_s221_24, c_s221_31, c_s221_32, c_s221_41, c_s221_42]
+noncomputable def all : List Coverage := [c_s214_12, c_s214_13, c_s214_14, c_s214_15, c_s214_2, c_s214_21, c_s214_22, c_s214_3, c_s214_31, c_s214_32, c_s214_33, c_s214_34, c_s214_35, c_s214_36, c_s214_37, c_s214_38, c_s214_41, c_s214_42, c_s214_43, c_s214_44, c_s214_51, c_s214_52, c_s215_1, c_s215_10, c_s215_11, c_s215_12, c_s215_13, c_s215_14, c_s215_2, c_s215_3, c_s215_4, c_s215_5, c_s215_6, c_s215_7, c_s215_8, c_s215_9, c_s216_1, c_s216_10, c_s216_2, c_s216_3, c_s216_4, c_s216_5, c_s216_6, c_s216_7, c_s216_8, c_s216_9, c_s217_1, c_s217_10, c_s217_11, c_s217_12, c_s217_13, c_s217_14, c_s217_2, c_s217_21, c_s217_22, c_s217_23, c_s217_3, c_s217_4, c_s217_41, c_s217_42, c_s217_43, c_s217_44, c_s217_45, c_s217_46, c_s217_47, c_s217_5, c_s217_6, c_s217_61, c_s217_7, c_s217_8, c_s217_9, c_s218_01, c_s218_02, c_s218_03, c_s218_11, c_s218_21, c_s218_22, c_s218_23, c_s218_24, c_s218_31, c_s218_32, c_s218_33, c_s218_34, c_s218_35, c_s218_36, c_s218_37, c_s218_38, c_s218_39, c_s219_101, c_s219_102, c_s219_103, c_s219_110, c_s219_111, c_s219_130, c_s219_140, c_s219_149, c_s219_150, c_s219_151, c_s219_160, c_s219_170, c_s22_1, c_s22_2, c_s22_3, c_s22_4, c_s22_5, c_s22_6, c_s22_7, c_s221_01, c_s221_11, c_s221_12, c_s221_13, c_s221_14, c_s221_15, c_s221_21, c_s221_22, c_s221_23, c_s221_24, c_s221_31, c_s221_32, c_s221_41]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s214_13, c_s214_14, c_s214_15, c_s214_2, c_s214_21, c_s214_22, c_s214_3, c_s214_31, c_s214_32, c_s214_33, c_s214_34, c_s214_35, c_s214_36, c_s214_37, c_s214_38, c_s214_41, c_s214_42, c_s214_43, c_s214_44, c_s214_51, c_s214_52, c_s215_1, c_s215_10, c_s215_11, c_s215_12, c_s215_13, c_s215_14, c_s215_2, c_s215_3, c_s215_4, c_s215_5, c_s215_6, c_s215_7, c_s215_8, c_s215_9, c_s216_1, c_s216_10, c_s216_2, c_s216_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s214_12, c_s214_13, c_s214_14, c_s214_15, c_s214_2, c_s214_21, c_s214_22, c_s214_3, c_s214_31, c_s214_32, c_s214_33, c_s214_34, c_s214_35, c_s214_36, c_s214_37, c_s214_38, c_s214_41, c_s214_42, c_s214_43, c_s214_44, c_s214_51, c_s214_52, c_s215_1, c_s215_10, c_s215_11, c_s215_12, c_s215_13, c_s215_14, c_s215_2, c_s215_3, c_s215_4, c_s215_5, c_s215_6, c_s215_7, c_s215_8, c_s215_9, c_s216_1, c_s216_10, c_s216_2, c_s216_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s216_4, c_s216_5, c_s216_6, c_s216_7, c_s216_8, c_s216_9, c_s217_1, c_s217_10, c_s217_11, c_s217_12, c_s217_13, c_s217_14, c_s217_2, c_s217_21, c_s217_22, c_s217_23, c_s217_3, c_s217_4, c_s217_41, c_s217_42, c_s217_43, c_s217_44, c_s217_45, c_s217_46, c_s217_47, c_s217_5, c_s217_6, c_s217_61, c_s217_7, c_s217_8, c_s217_9, c_s218_01, c_s218_02, c_s218_03, c_s218_11, c_s218_21, c_s218_22, c_s218_23, c_s218_24, c_s218_31, c_s218_32, c_s218_33, c_s218_34, c_s218_35, c_s218_36, c_s218_37, c_s218_38, c_s218_39, c_s219_101, c_s219_102, c_s219_103, c_s219_110, c_s219_111, c_s219_130, c_s219_140, c_s219_149, c_s219_150].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s219_151, c_s219_160, c_s219_170, c_s22_1, c_s22_2, c_s22_3, c_s22_4, c_s22_5, c_s22_6, c_s22_7, c_s221_01, c_s221_11, c_s221_12, c_s221_13, c_s221_14, c_s221_15, c_s221_21, c_s221_22, c_s221_23, c_s221_24, c_s221_31, c_s221_32, c_s221_41, c_s221_42].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s219_151, c_s219_160, c_s219_170, c_s22_1, c_s22_2, c_s22_3, c_s22_4, c_s22_5, c_s22_6, c_s22_7, c_s221_01, c_s221_11, c_s221_12, c_s221_13, c_s221_14, c_s221_15, c_s221_21, c_s221_22, c_s221_23, c_s221_24, c_s221_31, c_s221_32, c_s221_41].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T22.N17

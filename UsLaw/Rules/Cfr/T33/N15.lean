@@ -919,7 +919,7 @@ noncomputable def c_s66_01_45 : Coverage :=
 noncomputable def c_s66_01_5 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s66.01-5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply to District Commander using form CG-2554", refs := [⟨UsLaw.Cfr.T33.«s66.01-5», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "h/i", some 8⟩], quote := "you must apply to the Commander" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "apply to District Commander using form CG-2554", refs := [⟨UsLaw.Cfr.T33.«s66.01-5», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s66.01-5», "i", some 8⟩], quote := "you must apply to the Commander" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "c", some 2⟩, rules := [] },
@@ -928,7 +928,7 @@ noncomputable def c_s66_01_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "equip AIS AtoN and racons with FCC-authorized devices", quote := "Equipment must have FCC authorization." }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s66.01-5», "i", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "equip AIS AtoN and racons with FCC-authorized devices", quote := "Equipment must have FCC authorization." }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s66_01_50 : Coverage :=

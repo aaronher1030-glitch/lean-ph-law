@@ -1261,7 +1261,7 @@ noncomputable def c_s2812_0_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s2812.0-6», "f", some 9⟩, rules := [{ kind := .power, who := "authorized officer", what := "condition or waive right-of-way requirements", quote := "the United States may issue a permit" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2812.0-6», "g", some 10⟩, rules := [{ kind := .duty, who := "authorized officer", what := "seek agreement with applicant regarding road terms", when := "permit issued with US use rights", quote := "the authorized officer will seek to agree" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2812.0-6», "h", some 11⟩, rules := [{ kind := .power, who := "authorized officer", what := "issue short term right-of-way permits", amt := "at most 3 years", refs := [⟨UsLaw.Cfr.T43.«s2812.3-1», "", none⟩, ⟨UsLaw.Cfr.T43.«s2812.3-3», "", none⟩], quote := "The authorized officer may in his discretion," }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2812.0-6», "h/i", some 12⟩, rules := [{ kind := .power, who := "authorized officer", what := "issue salvage rights-of-way across lands", amt := "at most 5 years", refs := [⟨UsLaw.Cfr.T43.«s2812.3-5», "", none⟩, ⟨UsLaw.Cfr.T43.«s2812.3-6», "", none⟩], quote := "The authorized officer may, in his discretion," }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s2812.0-6», "i", some 12⟩, rules := [{ kind := .power, who := "authorized officer", what := "issue salvage rights-of-way across lands", amt := "at most 5 years", refs := [⟨UsLaw.Cfr.T43.«s2812.3-5», "", none⟩, ⟨UsLaw.Cfr.T43.«s2812.3-6», "", none⟩], quote := "The authorized officer may, in his discretion," }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s2812_0_7 : Coverage :=

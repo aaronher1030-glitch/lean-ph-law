@@ -390,7 +390,7 @@ noncomputable def c_s400_154 : Coverage :=
 noncomputable def c_s400_155 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s400.155»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T45.«s400.155», "", none⟩, rules := [{ kind := .permission, who := "State", what := "provide specified other services", refs := [⟨UsLaw.Cfr.T45.«s400.155», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s400.155», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s400.155», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s400.155», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s400.155», "e", some 7⟩, ⟨UsLaw.Cfr.T45.«s400.155», "f", some 8⟩, ⟨UsLaw.Cfr.T45.«s400.155», "g", some 9⟩, ⟨UsLaw.Cfr.T45.«s400.155», "h", some 10⟩, ⟨UsLaw.Cfr.T45.«s400.155», "h/i", some 11⟩], quote := "A State may provide the following" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s400.155», "", none⟩, rules := [{ kind := .permission, who := "State", what := "provide specified other services", refs := [⟨UsLaw.Cfr.T45.«s400.155», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s400.155», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s400.155», "c", some 2⟩, ⟨UsLaw.Cfr.T45.«s400.155», "d", some 6⟩, ⟨UsLaw.Cfr.T45.«s400.155», "e", some 7⟩, ⟨UsLaw.Cfr.T45.«s400.155», "f", some 8⟩, ⟨UsLaw.Cfr.T45.«s400.155», "g", some 9⟩, ⟨UsLaw.Cfr.T45.«s400.155», "h", some 10⟩, ⟨UsLaw.Cfr.T45.«s400.155», "i", some 11⟩], quote := "A State may provide the following" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "c", some 2⟩, rules := [] },
@@ -402,7 +402,7 @@ noncomputable def c_s400_155 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "f", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "g", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.155», "h", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.155», "h/i", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s400.155», "i", some 11⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s400_156 : Coverage :=
@@ -774,11 +774,11 @@ noncomputable def c_s400_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s400.5», "f", some 5⟩, rules := [{ kind := .duty, who := "State", what := "describe procedures to identify and monitor refugee medical conditions", quote := "Provide for and describe (1)" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.5», "g", some 6⟩, rules := [{ kind := .duty, who := "State", what := "provide assistance without regard to race, religion, sex, or politics", quote := "assistance and services funded under" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h", some 7⟩, rules := [{ kind := .duty, who := "State", what := "assure quarterly coordination meetings convene between resettlement entities", exc := ["exempted by the Director"], quote := "assure that meetings are convened" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "State", what := "comply with INA title IV Chapter 2 and Director issuances", refs := [⟨UsLaw.Usc.T8.«s1521», "", none⟩], quote := "Comply with the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "State", what := "meet all requirements in this part", quote := "Meet the requirements in this" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "State", what := "comply with applicable Federal statutes and regulations in effect", quote := "Comply with all other applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "h/i/4", some 12⟩, rules := [{ kind := .duty, who := "State", what := "amend plan as needed to comply with Director standards", quote := "Amend the plan as needed" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "i/1", some 9⟩, rules := [{ kind := .duty, who := "State", what := "comply with INA title IV Chapter 2 and Director issuances", refs := [⟨UsLaw.Usc.T8.«s1521», "", none⟩], quote := "Comply with the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "i/2", some 10⟩, rules := [{ kind := .duty, who := "State", what := "meet all requirements in this part", quote := "Meet the requirements in this" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "i/3", some 11⟩, rules := [{ kind := .duty, who := "State", what := "comply with applicable Federal statutes and regulations in effect", quote := "Comply with all other applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s400.5», "i/4", some 12⟩, rules := [{ kind := .duty, who := "State", what := "amend plan as needed to comply with Director standards", quote := "Amend the plan as needed" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s400_50 : Coverage :=

@@ -546,7 +546,7 @@ noncomputable def c_s516_68 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s516.68», "f", some 5⟩, rules := [{ kind := .duty, who := "USACIDC", what := "coordinate with SAFM-RO and forward status to Investigating Official", refs := [⟨UsLaw.Cfr.T32.«s516.68», "e", some 4⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s516.68», "g", some 6⟩, rules := [{ kind := .duty, who := "PFD", what := "prepare legal memoranda transmitting intention to issue PFCRA complaint", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s516.68», "h", some 7⟩, rules := [{ kind := .duty, who := "PFD", what := "coordinate transportation and pay fraud cases with SAFM-RO", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s516.68», "h/i", some 8⟩, rules := [{ kind := .duty, who := "PFD", what := "prepare complaint and designate attorneys for PFCRA hearings", cond := ["Attorney General approves complaint issuance"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s516.68», "i", some 8⟩, rules := [{ kind := .duty, who := "PFD", what := "prepare complaint and designate attorneys for PFCRA hearings", cond := ["Attorney General approves complaint issuance"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s516_69 : Coverage :=
@@ -778,7 +778,7 @@ noncomputable def c_s525_3 : Coverage :=
         { kind := .penalty, who := "unauthorized marine vessels and aircraft", what := "seizure for prosecution along with crew, passengers, and cargo", quote := "Unauthorized marine vessels and aircraft will" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s525.3», "g", some 10⟩, rules := [{ kind := .power, who := "Commander, Kwajalein Missile Range", what := "impose and enforce regulations restricting movement within military operations areas", quote := "do not restrict the authority of" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s525.3», "h", some 11⟩, rules := [{ kind := .power, who := "National Range Commander", what := "waive requirements of this regulation in writing", quote := "No one except the National Range" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s525.3», "h/i", some 12⟩, rules := [{ kind := .duty, who := "assigning organizations", what := "comply with security clearance requirements and forward clearance notification copy", quote := "comply with security clearance requirements for" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s525.3», "i", some 12⟩, rules := [{ kind := .duty, who := "assigning organizations", what := "comply with security clearance requirements and forward clearance notification copy", quote := "comply with security clearance requirements for" }] }],
     worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s525_4 : Coverage :=
@@ -919,7 +919,7 @@ noncomputable def c_s534_1 : Coverage :=
 noncomputable def c_s534_2 : Coverage :=
   { sec := UsLaw.Cfr.T32.«s534.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s534.2», "a", some 0⟩, rules := [{ kind := .right, who := "reporter", what := "receive payment at specified rates or lower appointing rates", refs := [⟨UsLaw.Usc.T10.«s828», "", none⟩, ⟨UsLaw.Cfr.T32.«s534.2», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s534.2», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s534.2», "d", some 3⟩, ⟨UsLaw.Cfr.T32.«s534.2», "e", some 10⟩, ⟨UsLaw.Cfr.T32.«s534.2», "f", some 11⟩, ⟨UsLaw.Cfr.T32.«s534.2», "g", some 14⟩, ⟨UsLaw.Cfr.T32.«s534.2», "h", some 15⟩, ⟨UsLaw.Cfr.T32.«s534.2», "h/i", some 16⟩], quote := "Reporters appointed under the Uniform Code" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s534.2», "a", some 0⟩, rules := [{ kind := .right, who := "reporter", what := "receive payment at specified rates or lower appointing rates", refs := [⟨UsLaw.Usc.T10.«s828», "", none⟩, ⟨UsLaw.Cfr.T32.«s534.2», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s534.2», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s534.2», "d", some 3⟩, ⟨UsLaw.Cfr.T32.«s534.2», "e", some 10⟩, ⟨UsLaw.Cfr.T32.«s534.2», "f", some 11⟩, ⟨UsLaw.Cfr.T32.«s534.2», "g", some 14⟩, ⟨UsLaw.Cfr.T32.«s534.2», "h", some 15⟩, ⟨UsLaw.Cfr.T32.«s534.2», "i", some 16⟩], quote := "Reporters appointed under the Uniform Code" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s534.2», "b", some 1⟩, rules := [{ kind := .right, who := "reporter", what := "receive per diem pay up to $5 per day", amt := "<= $5/day", quote := "entitled to a per diem payment" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s534.2», "c", some 2⟩, rules := [{ kind := .right, who := "reporter", what := "receive hourly pay up to 50 cents per hour", amt := "<= $0.50/hour", quote := "entitled to an hourly payment of" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s534.2», "d", some 3⟩, rules := [] },
@@ -933,7 +933,7 @@ noncomputable def c_s534_2 : Coverage :=
         { kind := .right, who := "reporter", what := "receive subsistence per diem for each necessary assistant", cond := ["ordered by court"], amt := "<= $4/day", quote := "like allowance when ordered by the" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s534.2», "g", some 14⟩, rules := [{ kind := .right, who := "reporter", what := "receive mileage, day's pay, and subsistence for constructive attendance", cond := ["employed but performs no service due to adjournment"], refs := [⟨UsLaw.Cfr.T32.«s534.2», "c", some 2⟩, ⟨UsLaw.Cfr.T32.«s534.2», "f", some 11⟩], quote := "entitled to mileage; to a day's" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s534.2», "h", some 15⟩, rules := [{ kind := .permission, who := "military authority", what := "detail enlisted members as stenographic reporters without extra pay", quote := "Enlisted members may be detailed to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s534.2», "h/i", some 16⟩, rules := [{ kind := .prohibition, who := "court", what := "pay clerical compensation to person in pay of Government", exc := ["retired military members permitted under dual compensation laws"], quote := "Compensation for clerical duties performed for" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s534.2», "i", some 16⟩, rules := [{ kind := .prohibition, who := "court", what := "pay clerical compensation to person in pay of Government", exc := ["retired military members permitted under dual compensation laws"], quote := "Compensation for clerical duties performed for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 14, some 15, some 16] }
 
 noncomputable def c_s534_3 : Coverage :=

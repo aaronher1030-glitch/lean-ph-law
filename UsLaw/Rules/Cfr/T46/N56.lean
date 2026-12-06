@@ -673,7 +673,7 @@ noncomputable def c_s131_620 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s131.620», "f", some 5⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enter hatches and openings status in logbook", exc := ["vessels on protected waters"], refs := [⟨UsLaw.Cfr.T46.«s131.520», "", none⟩], quote := "Hatches and Other Openings. Each opening" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s131.620», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enter emergency lighting and power tests in logbook", when := "weekly, monthly, and twice-yearly", refs := [⟨UsLaw.Cfr.T46.«s131.525», "", none⟩], quote := "Tests of Emergency Lighting and Power" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s131.620», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enter abandon-ship and firefighting drills in logbook", refs := [⟨UsLaw.Cfr.T46.«s131.530», "", none⟩, ⟨UsLaw.Cfr.T46.«s131.535», "", none⟩], quote := "Abandon-Ship Training and Drills, and Firefighting" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s131.620», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enter lifeboat winch inspection in logbook", when := "once each 3 months", refs := [⟨UsLaw.Cfr.T46.«s131.570», "", none⟩], quote := "Inspection of Lifeboat Winches. Once each" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s131.620», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "enter lifeboat winch inspection in logbook", when := "once each 3 months", refs := [⟨UsLaw.Cfr.T46.«s131.570», "", none⟩], quote := "Inspection of Lifeboat Winches. Once each" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s131_630 : Coverage :=

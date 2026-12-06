@@ -143,7 +143,7 @@ noncomputable def c_s240_17g_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.17g-1», "f", some 5⟩, rules := [{ kind := .duty, who := "nationally recognized statistical rating organization", what := "file annual certification on Form NRSRO electronically on EDGAR", when := "not later than 90 days after calendar year", quote := "must file with the Commission an" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.17g-1», "g", some 6⟩, rules := [{ kind := .duty, who := "nationally recognized statistical rating organization", what := "furnish notice of withdrawal on Form NRSRO electronically on EDGAR", quote := "must furnish the Commission with a" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.17g-1», "h", some 7⟩, rules := [{ kind := .effect, who := "Form NRSRO", what := "considered filed or furnished on date Commission receives complete executed Form", quote := "will be considered filed with or" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.17g-1», "h/i", some 8⟩, rules := [{ kind := .duty, who := "nationally recognized statistical rating organization", what := "make current Form NRSRO and Exhibits publicly available on website and in writing", when := "within 10 business days", quote := "must make its current Form NRSRO" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.17g-1», "i", some 8⟩, rules := [{ kind := .duty, who := "nationally recognized statistical rating organization", what := "make current Form NRSRO and Exhibits publicly available on website and in writing", when := "within 10 business days", quote := "must make its current Form NRSRO" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s240_17g_10 : Coverage :=
@@ -1811,7 +1811,7 @@ noncomputable def c_s240_21F_10 : Coverage :=
         { kind := .power, who := "Commissioner", what := "request review of Proposed Final Determination", when := "within 30 days after notification", quote := "Commissioner may request that the Proposed" },
         { kind := .effect, who := "Proposed Final Determination", what := "becomes Final Order of the Commission", exc := ["Commissioner requests review within 30 days"], quote := "Proposed Final Determination will become the" },
         { kind := .duty, who := "Commission", what := "review record and issue Final Order", cond := ["Commissioner requests review"], quote := "Commission will review the record that" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.21F-10», "h/i", some 14⟩, rules := [{ kind := .duty, who := "Office of the Whistleblower", what := "provide claimant Final Order of Commission", quote := "provide you with the Final Order" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.21F-10», "i", some 14⟩, rules := [{ kind := .duty, who := "Office of the Whistleblower", what := "provide claimant Final Order of Commission", quote := "provide you with the Final Order" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s240_21F_11 : Coverage :=
@@ -1844,7 +1844,7 @@ noncomputable def c_s240_21F_11 : Coverage :=
         { kind := .power, who := "Commissioner", what := "request review of Proposed Final Determination", when := "within 30 days after notification", quote := "Commissioner may request that the Proposed" },
         { kind := .effect, who := "Proposed Final Determination", what := "becomes Final Order of the Commission", exc := ["Commissioner requests review within 30 days"], quote := "Proposed Final Determination will become the" },
         { kind := .duty, who := "Commission", what := "review record and issue Final Order", cond := ["Commissioner requests review"], quote := "Commission will review the record that" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.21F-11», "h/i", some 16⟩, rules := [{ kind := .duty, who := "Office of the Whistleblower", what := "provide claimant Final Order of Commission", quote := "provide you with the Final Order" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.21F-11», "i", some 16⟩, rules := [{ kind := .duty, who := "Office of the Whistleblower", what := "provide claimant Final Order of Commission", quote := "provide you with the Final Order" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s240_21F_12 : Coverage :=

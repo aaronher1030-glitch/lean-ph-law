@@ -447,7 +447,7 @@ noncomputable def c_s964_308 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s964.308», "f", some 5⟩, rules := [{ kind := .permission, who := "HA", what := "include necessary transportation services", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s964.308», "g", some 6⟩, rules := [{ kind := .permission, who := "HA", what := "include personal welfare services", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s964.308», "h", some 7⟩, rules := [{ kind := .permission, who := "HA", what := "include supportive health care services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s964.308», "h/i", some 8⟩, rules := [{ kind := .permission, who := "HA", what := "include any other appropriate services and resources", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s964.308», "i", some 8⟩, rules := [{ kind := .permission, who := "HA", what := "include any other appropriate services and resources", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s964_310 : Coverage :=

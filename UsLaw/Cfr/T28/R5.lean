@@ -15,6 +15,7 @@ import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T32.S0
 import UsLaw.Usc.T42.S18
+import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S3
 import UsLaw.Usc.T8.S0
@@ -23,6 +24,10 @@ namespace UsLaw.Cfr.T28.Refs5
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T28.«s802.5», "f", some 5⟩, ⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s802.5», "i", some 8⟩, ⟨UsLaw.Usc.T44.«s3301», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s802.5», "j", some 9⟩, ⟨UsLaw.Usc.T5.«s552», "a/3", some 19⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s802.6», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s552», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s802.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T28.«s802.8», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s802.6», "a/5/i/A", some 7⟩, ⟨UsLaw.Usc.T28.«s1746», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s802.6», "a/6", some 12⟩, ⟨UsLaw.Cfr.T28.«s802.4», "b", some 1⟩⟩,
@@ -138,14 +143,14 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/2/iv", some 7⟩, ⟨UsLaw.Usc.T5.«s5705», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/2/iv", some 7⟩, ⟨UsLaw.Usc.T5.«s4108», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/3", some 9⟩, ⟨UsLaw.Usc.T5.«s5584», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/3", some 9⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/3", some 9⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/4", some 10⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1110», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩⟩]
+  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/3", some 9⟩, ⟨UsLaw.Usc.T10.«s2774», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/3", some 9⟩, ⟨UsLaw.Usc.T32.«s716», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s814.1», "b/4", some 10⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Cfr.T5.«s550.1110», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "g", some 40⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Usc.T5.«s5514», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Usc.T5.«s5584», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T28.«s814.2», "", none⟩, ⟨UsLaw.Usc.T5.«s8346», "b", some 1⟩⟩,

@@ -415,7 +415,7 @@ noncomputable def c_s166_40 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s166.40», "f", some 8⟩, rules := [{ kind := .effect, who := "article represented as oleomargarine", what := "deemed misbranded if failing identity standard despite meeting statutory definition", quote := "misbranded if it fails to comply" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s166.40», "g", some 9⟩, rules := [{ kind := .effect, who := "colored oleomargarine sold intrastate", what := "subject to act provisions as if introduced in interstate commerce", quote := "subject in the same manner and" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s166.40», "h", some 10⟩, rules := [{ kind := .effect, who := "20-point type requirement", what := "interpreted as letter height no less than 20/72 inch", amt := "20/72 inch", quote := "height of the actual letters is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s166.40», "h/i", some 11⟩, rules := [{ kind := .duty, who := "retail margarine wrapper", what := "contain required label information", exc := ["/us/cfr/t21/s166.40/h/i#1"], quote := "wrappers on the subdivisions of oleomargarine" },
+      { loc := ⟨UsLaw.Cfr.T21.«s166.40», "i", some 11⟩, rules := [{ kind := .duty, who := "retail margarine wrapper", what := "contain required label information", exc := ["/us/cfr/t21/s166.40/h/i#1"], quote := "wrappers on the subdivisions of oleomargarine" },
         { kind := .exemption, who := "retail margarine wrapper", what := "exempt from specified retail label declarations", cond := ["/us/cfr/t21/s166.40/h/i#1"], quote := "exempt from compliance with the requirements" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 

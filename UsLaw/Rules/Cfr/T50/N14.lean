@@ -925,7 +925,7 @@ noncomputable def c_s300_212 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s300.212», "f", some 10⟩, rules := [{ kind := .effect, who := "WCPFC Area Endorsement", what := "expires upon expiration, and voids upon voiding/suspension/revocation, of underlying permit", quote := "expires upon the expiration of the underlying" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s300.212», "g", some 11⟩, rules := [{ kind := .duty, who := "vessel owner or operator", what := "report application changes in writing to Regional Administrator within 15 days", when := "within 15 days of such change", quote := "must be reported by the vessel owner" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s300.212», "h", some 12⟩, rules := [{ kind := .effect, who := "WCPFC Area Endorsement", what := "valid only for specified vessel, owner, and permit and not transferable", quote := "is valid only for the vessel, owner" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s300.212», "h/i", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep valid WCPFC Area Endorsement on board available for inspection", scope := "at sea", quote := "must be on board the vessel and" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s300.212», "i", some 13⟩, rules := [{ kind := .duty, who := "vessel operator", what := "keep valid WCPFC Area Endorsement on board available for inspection", scope := "at sea", quote := "must be on board the vessel and" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s300_213 : Coverage :=
@@ -2087,7 +2087,7 @@ noncomputable def c_s300_333 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s300.333», "f", some 20⟩, rules := [{ kind := .duty, who := "permit holder", what := "report application information changes in writing within 15 days", when := "within 15 days of changes", quote := "Any changes in vessel documentation status" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s300.333», "g", some 21⟩, rules := [{ kind := .procedure, who := "permit holder", what := "apply for permit renewal prior to expiration", refs := [⟨UsLaw.Cfr.T50.«s300.333», "c", some 7⟩, ⟨UsLaw.Cfr.T50.«s300.341», "", none⟩, ⟨UsLaw.Cfr.T50.«s300.337», "c/2", some 4⟩], quote := "Application for renewal of a permit" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s300.333», "h", some 22⟩, rules := [{ kind := .prohibition, who := "vessel or person subject to United States jurisdiction", what := "take marine mammals or ESA-listed species without authorization", refs := [⟨UsLaw.Cfr.T50.«s300.333», "", none⟩], quote := "No marine mammals or ESA-listed species" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s300.333», "h/i", some 23⟩, rules := [{ kind := .power, who := "NMFS", what := "modify, suspend, or revoke permit with notice and opportunity to respond", refs := [⟨UsLaw.Cfr.T50.«s300.333», "f", some 20⟩], quote := "NMFS may modify, suspend, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s300.333», "i", some 23⟩, rules := [{ kind := .power, who := "NMFS", what := "modify, suspend, or revoke permit with notice and opportunity to respond", refs := [⟨UsLaw.Cfr.T50.«s300.333», "f", some 20⟩], quote := "NMFS may modify, suspend, or" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s300_334 : Coverage :=

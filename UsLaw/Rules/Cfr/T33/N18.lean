@@ -126,7 +126,7 @@ noncomputable def c_s89_23 : Coverage :=
 noncomputable def c_s89_25 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s89.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s89.25», "", none⟩, rules := [{ kind := .effect, who := "Inland Rules 9(a)(ii), 14(d), and 15(b)", what := "apply on Great Lakes, Western Rivers, and specified waters (a)-(i)", refs := [⟨UsLaw.Cfr.T33.«s89.25», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s89.25», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s89.25», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s89.25», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s89.25», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s89.25», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s89.25», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s89.25», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s89.25», "h/i", some 8⟩], quote := "apply on the Great Lakes, the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s89.25», "", none⟩, rules := [{ kind := .effect, who := "Inland Rules 9(a)(ii), 14(d), and 15(b)", what := "apply on Great Lakes, Western Rivers, and specified waters (a)-(i)", refs := [⟨UsLaw.Cfr.T33.«s89.25», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s89.25», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s89.25», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s89.25», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s89.25», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s89.25», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s89.25», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s89.25», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s89.25», "i", some 8⟩], quote := "apply on the Great Lakes, the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "c", some 2⟩, rules := [] },
@@ -135,13 +135,13 @@ noncomputable def c_s89_25 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.25», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s89.25», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s89.25», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s89_27 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s89.27»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s89.27», "a", some 0⟩, rules := [{ kind := .effect, who := "Inland Rule 24(j)", what := "applies on Western Rivers and specified waters", refs := [⟨UsLaw.Cfr.T33.«s89.25», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s89.25», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s89.25», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s89.25», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s89.25», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s89.25», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s89.25», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s89.25», "h", some 7⟩], quote := "Inland Rule 24(j) applies on" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s89.27», "a", some 0⟩, rules := [{ kind := .effect, who := "Inland Rule 24(j)", what := "applies on Western Rivers and specified waters", refs := [⟨UsLaw.Cfr.T33.«s89.25», "a", some 0⟩, ⟨UsLaw.Cfr.T33.«s89.25», "b", some 1⟩, ⟨UsLaw.Cfr.T33.«s89.25», "c", some 2⟩, ⟨UsLaw.Cfr.T33.«s89.25», "d", some 3⟩, ⟨UsLaw.Cfr.T33.«s89.25», "e", some 4⟩, ⟨UsLaw.Cfr.T33.«s89.25», "f", some 5⟩, ⟨UsLaw.Cfr.T33.«s89.25», "g", some 6⟩, ⟨UsLaw.Cfr.T33.«s89.25», "h", some 7⟩, ⟨UsLaw.Cfr.T33.«s89.25», "i", some 8⟩], quote := "Inland Rule 24(j) applies on" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.27», "b", some 1⟩, rules := [{ kind := .effect, who := "Inland Rule 24(j)", what := "applies on Gulf Intracoastal Waterway", exc := ["b/1, b/2, b/3, b/4, b/5, b/6, b/7, b/8, b/9, b/10, b/11, b/12"], quote := "Inland Rule 24(j) applies on the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.27», "b/1", some 2⟩, rules := [{ kind := .duty, who := "power-driven vessel pushing ahead or towing alongside", what := "exhibit lights required by Inland Rule 24(c)", when := "transiting specified area", scope := "St. Andrews Bay", quote := "shall exhibit the lights required by" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s89.27», "b/2", some 3⟩, rules := [{ kind := .duty, who := "power-driven vessel pushing ahead or towing alongside", what := "exhibit lights required by Inland Rule 24(c)", when := "transiting specified area", scope := "Pensacola Bay, Santa Rosa Sound and Big Lagoon", quote := "shall exhibit the lights required by" }] },

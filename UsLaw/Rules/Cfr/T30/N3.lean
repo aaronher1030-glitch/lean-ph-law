@@ -56,7 +56,7 @@ noncomputable def c_s1227_102 : Coverage :=
 noncomputable def c_s1227_103 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s1227.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "", none⟩, rules := [{ kind := .duty, who := "State applicant", what := "submit delegation proposal to Director for ONRR", cond := ["State wants ONRR to delegate royalty management"], refs := [⟨UsLaw.Cfr.T30.«s1227.103», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "e", some 8⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "f", some 27⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "g", some 31⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "h", some 32⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "h/i", some 33⟩], quote := "you must submit a delegation proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "", none⟩, rules := [{ kind := .duty, who := "State applicant", what := "submit delegation proposal to Director for ONRR", cond := ["State wants ONRR to delegate royalty management"], refs := [⟨UsLaw.Cfr.T30.«s1227.103», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "e", some 8⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "f", some 27⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "g", some 31⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "h", some 32⟩, ⟨UsLaw.Cfr.T30.«s1227.103», "i", some 33⟩], quote := "you must submit a delegation proposal" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "a", some 0⟩, rules := [{ kind := .duty, who := "State applicant", what := "include name and title of authorized State official", quote := "The name and title of the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "b", some 1⟩, rules := [{ kind := .duty, who := "State applicant", what := "include name, address, and telephone number of State contact", quote := "The name, address, and telephone number" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "c", some 2⟩, rules := [] },
@@ -90,7 +90,7 @@ noncomputable def c_s1227_103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "f/3", some 30⟩, rules := [{ kind := .duty, who := "State applicant", what := "provide cost estimates to fund equipment", quote := "Equipment, including acquisition, operation, and maintenance;" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "g", some 31⟩, rules := [{ kind := .duty, who := "State applicant", what := "provide plans to fund resources and items requested from ONRR", refs := [⟨UsLaw.Cfr.T30.«s1227.103», "f", some 27⟩], quote := "Your plans to fund the resources" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "h", some 32⟩, rules := [{ kind := .duty, who := "State applicant", what := "identify limitations under State law and propose removal", quote := "A statement identifying any areas where" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "h/i", some 33⟩, rules := [{ kind := .duty, who := "State applicant", what := "submit statement acknowledging confidentiality laws, FOIA records, and use restrictions", refs := [⟨UsLaw.Usc.T30.«s1733», "", none⟩], quote := "A statement that in accordance with" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s1227.103», "i", some 33⟩, rules := [{ kind := .duty, who := "State applicant", what := "submit statement acknowledging confidentiality laws, FOIA records, and use restrictions", refs := [⟨UsLaw.Usc.T30.«s1733», "", none⟩], quote := "A statement that in accordance with" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
 noncomputable def c_s1227_104 : Coverage :=
@@ -111,7 +111,7 @@ noncomputable def c_s1227_105 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s1227.105», "f", some 5⟩, rules := [{ kind := .permission, who := "any person", what := "attend hearing and present testimony and written information", quote := "Other persons may attend the hearing" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.105», "g", some 6⟩, rules := [{ kind := .duty, who := "ONRR", what := "record the hearing", quote := "ONRR will record the hearing;" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1227.105», "h", some 7⟩, rules := [{ kind := .duty, who := "ONRR", what := "maintain record of all documents related to proposal process", quote := "ONRR will maintain a record of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1227.105», "h/i", some 8⟩, rules := [{ kind := .power, who := "ONRR", what := "require State applicant to submit additional information", when := "After the hearing", quote := "ONRR may require you to submit" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s1227.105», "i", some 8⟩, rules := [{ kind := .power, who := "ONRR", what := "require State applicant to submit additional information", when := "After the hearing", quote := "ONRR may require you to submit" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1227_106 : Coverage :=

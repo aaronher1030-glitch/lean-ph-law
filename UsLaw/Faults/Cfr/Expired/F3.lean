@@ -31,8 +31,8 @@ import UsLaw.Cfr.T21.S5
 namespace UsLaw.Faults.Cfr.Expired.F3
 open UsLaw
 
-/-- /us/cfr/t17/s240.12h-1/h/i: The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05. -/
-noncomputable def f_d3b792981d24 : Fault := { id := "d3b792981d24", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s240.12h-1», "h/i", some 23⟩, words := "section will expire on February 11, 2018", evidence := .reading "section will expire on February 11, 2018" "The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05.", note := "The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05." }
+/-- /us/cfr/t17/s240.12h-1/i: The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05. -/
+noncomputable def f_d3b792981d24 : Fault := { id := "d3b792981d24", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s240.12h-1», "i", some 23⟩, words := "section will expire on February 11, 2018", evidence := .reading "section will expire on February 11, 2018" "The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05.", note := "The exemption states it will expire on February 11, 2018, a date long past as of 2026-12-05." }
 /-- /us/cfr/t17/s240.15Ga-1/c/1: The one-time filing requirement with a February 14, 2012 deadline has long since passed. -/
 noncomputable def f_3af70c0e3b67 : Fault := { id := "3af70c0e3b67", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s240.15Ga-1», "c/1", some 17⟩, words := "filed no later than February 14, 2012", evidence := .reading "filed no later than February 14, 2012" "The one-time filing requirement with a February 14, 2012 deadline has long since passed.", note := "The one-time filing requirement with a February 14, 2012 deadline has long since passed." }
 /-- /us/cfr/t17/s240.15b7-3T/h: Paragraph (h) states this temporary Y2K section expired on July 1, 2001, long before 2026-12-05. -/

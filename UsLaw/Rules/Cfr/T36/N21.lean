@@ -49,7 +49,7 @@ noncomputable def c_s60_11 : Coverage :=
 noncomputable def c_s60_12 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s60.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "a", some 0⟩, rules := [{ kind := .right, who := "any person or local government", what := "appeal nominating authority's failure or refusal to nominate", refs := [⟨UsLaw.Cfr.T36.«s60.11», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.6», "t", some 26⟩], quote := "may appeal to the Keeper the failure" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.12», "a", some 0⟩, rules := [{ kind := .right, who := "any person or local government", what := "appeal nominating authority's failure or refusal to nominate", refs := [⟨UsLaw.Cfr.T36.«s60.11», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.6», "t", some 26⟩, ⟨UsLaw.Cfr.T36.«s60.9», "i", some 15⟩], quote := "may appeal to the Keeper the failure" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s60.12», "b", some 1⟩, rules := [{ kind := .duty, who := "appellant", what := "include copy of nomination, explanation, and correspondence", quote := "Such appeal shall include a copy of" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s60.12», "c", some 2⟩, rules := [{ kind := .duty, who := "Keeper", what := "respond with written explanation denying or sustaining appeal", when := "within 45 days of receipt", quote := "respond to the appellant and the State" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s60.12», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Keeper", what := "request nomination submittal within 15 days", cond := ["appeal sustained and procedural requirements completed"], refs := [⟨UsLaw.Cfr.T36.«s60.6», "", none⟩, ⟨UsLaw.Cfr.T36.«s60.9», "", none⟩], quote := "Request the State Historic Preservation Officer" }] },
@@ -261,7 +261,7 @@ noncomputable def c_s60_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s60.9», "g", some 13⟩, rules := [{ kind := .duty, who := "National Park Service", what := "provide notice in Federal Register that nomination is considered", refs := [⟨UsLaw.Cfr.T36.«s60.13», "", none⟩], quote := "Notice will be provided in the" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s60.9», "h", some 14⟩, rules := [{ kind := .duty, who := "Keeper of the National Register", what := "include nomination in National Register within 45 days of receipt", exc := ["Keeper disapproves nomination or appeal filed"], when := "within 45 days of receipt", quote := "Nominations will be included in the" },
         { kind := .duty, who := "Keeper of the National Register", what := "return inadequate nominations for correction or with explanation", quote := "will be returned for correction and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "h/i", some 15⟩, rules := [{ kind := .permission, who := "any person or organization", what := "petition Keeper to accept or reject a nomination", quote := "may petition the Keeper during the" },
+      { loc := ⟨UsLaw.Cfr.T36.«s60.9», "i", some 15⟩, rules := [{ kind := .permission, who := "any person or organization", what := "petition Keeper to accept or reject a nomination", quote := "may petition the Keeper during the" },
         { kind := .duty, who := "Keeper of the National Register", what := "consider timely petitions and substantively review nomination", quote := "will be considered by the Keeper" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
@@ -1167,7 +1167,7 @@ noncomputable def c_s65_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s65.9», "g/1", some 13⟩, rules := [{ kind := .duty, who := "NPS", what := "provide written notice of withdrawal and status and report to designated parties", refs := [⟨UsLaw.Cfr.T36.«s65.5», "d/3", some 19⟩], quote := "National Park Service will provide written" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s65.9», "g/2", some 14⟩, rules := [{ kind := .duty, who := "NPS", what := "publish notice of withdrawal and related determinations periodically in Federal Register", quote := "Notice of withdrawal of designation and" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s65.9», "h", some 15⟩, rules := [{ kind := .duty, who := "NPS", what := "reclaim certificate and plaque upon landmark designation withdrawal", quote := "NPS will reclaim the certificate and" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "h/i", some 16⟩, rules := [{ kind := .effect, who := "owner", what := "not considered to have exhausted administrative remedies until after appeal and response", quote := "not be considered as having exhausted" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s65.9», "i", some 16⟩, rules := [{ kind := .effect, who := "owner", what := "not considered to have exhausted administrative remedies until after appeal and response", quote := "not be considered as having exhausted" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s67_1 : Coverage :=

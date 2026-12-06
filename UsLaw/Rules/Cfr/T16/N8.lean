@@ -1660,7 +1660,7 @@ noncomputable def c_s1500_89 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s1500.89», "f", some 18⟩, rules := [{ kind := .duty, who := "EXHR", what := "assess complete request and recommend within 30 days", refs := [⟨UsLaw.Cfr.T16.«s1500.89», "a", some 0⟩], quote := "will assess the request to determine" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1500.89», "g", some 19⟩, rules := [{ kind := .procedure, who := "Commission", what := "vote by ballot and notify requestor if denying", refs := [⟨UsLaw.Cfr.T16.«s1500.89», "f", some 18⟩], quote := "Commission, by ballot vote, will render" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s1500.89», "h", some 20⟩, rules := [{ kind := .procedure, who := "Commission", what := "publish NPR, receive evaluation, and decide final rule", refs := [⟨UsLaw.Cfr.T16.«s1500.89», "f", some 18⟩], quote := "decide by ballot vote, on whether" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s1500.89», "h/i", some 21⟩, rules := [{ kind := .effect, who := "filing of determination request", what := "does not stay effect of statutory or regulatory limits", quote := "does not have the effect of staying" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s1500.89», "i", some 21⟩, rules := [{ kind := .effect, who := "filing of determination request", what := "does not stay effect of statutory or regulatory limits", quote := "does not have the effect of staying" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s1500_90 : Coverage :=

@@ -190,6 +190,17 @@ CHANGES = [
     "the 28th of January, 1790 ...\", on the ratifications of North Carolina, Rhode Island and Vermont) has no star line after it, "
     "and was read as words of Article I, Section 1. A footnote block now runs to its closing rule line, and Article I, Section 1 "
     "holds its own words only. No rule, fault or structure changed.",
+    "**CFR paragraphs (i) placed under (h)** (6 December 2026). Where a CFR section's paragraphs ran \"(h)\", \"(i)\" and nothing after "
+    "them showed whether \"(i)\" was the next letter or the first of a roman list, the parser opened a roman list under (h): "
+    "7 CFR 989.110(i) read as 989.110(h)(i). Such an \"(i)\" is now the next letter. 2,525 paragraph identifiers changed in 1,617 "
+    "sections of 48 titles, and every reading, second reading, definition and judgment recorded under them was carried to the new "
+    "identifier. The same rule reads 40 CFR 1045.145 \"(i)-(m) [Reserved]\" as the letters (i) to (m); it had been read as the "
+    "roman numerals i to m (1 to 1,000) under (h). 418 more references now resolve to the paragraph they cite (1,214,485 to "
+    "1,214,903). Faults 64,654 to 64,650, proved 26,226 to 26,222 (`danglingRef` 13,260 to 13,256): three cited paragraphs the "
+    "old placement hid exist (12 CFR 1024.7(i), cited twice by a 2014 notice, and 40 CFR 1045.145(k)), and two references in "
+    "Appendix A to 49 CFR part 372 now stand in one paragraph. 61 faults moved with their paragraph, from (h)(i) to (i) and the like (25 of them under a new "
+    "identifier, as a fault's identifier is drawn from its place). With the structure of 13 CFR rebuilt, \"§§ 120.441-120.447 "
+    "[Reserved]\" is seven reserved sections, no longer one.",
 ]
 if CHANGES:
     w("## Changes\n")

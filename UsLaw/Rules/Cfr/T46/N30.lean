@@ -892,7 +892,7 @@ noncomputable def c_s112_05_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s112.05-5», "f", some 5⟩, rules := [{ kind := .prohibition, who := "vessel operator", what := "run cable supplied from emergency switchboard penetrating engineroom boundaries", exc := ["cable connects equipment in engineroom or boilerroom"], quote := "no cable supplied from the emergency" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s112.05-5», "g", some 6⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate emergency switchboard near source but not with battery source", quote := "as near as practicable to the" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s112.05-5», "h", some 7⟩, rules := [{ kind := .duty, who := "vessel operator", what := "locate emergency switchboard in same space as generator source", cond := ["emergency power source is a generator"], quote := "emergency switchboard must be in the" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s112.05-5», "h/i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use diesel engine or gas turbine as prime mover", quote := "prime mover of an emergency generator" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s112.05-5», "i", some 8⟩, rules := [{ kind := .duty, who := "vessel operator", what := "use diesel engine or gas turbine as prime mover", quote := "prime mover of an emergency generator" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s112_05_7 : Coverage :=

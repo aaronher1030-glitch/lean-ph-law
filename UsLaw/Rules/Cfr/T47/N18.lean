@@ -93,7 +93,7 @@ noncomputable def c_s90_645 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s90.645», "h", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "combine up to 10 contiguous 896-901/935-940 MHz band channels", amt := "10 channels", refs := [⟨UsLaw.Cfr.T47.«s90.617», "", none⟩], quote := "Up to 10 contiguous 896-901/935-940 MHz" },
         { kind := .permission, who := "licensees", what := "trade channels to obtain contiguous frequencies", quote := "licensees may trade channels amongst themselves in order" },
         { kind := .duty, who := "licensees", what := "notify coordinator and Commission via license modification application", cond := ["proposing channel exchanges"], quote := "Notification of such proposed exchanges shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.645», "h/i", some 8⟩, rules := [{ kind := .permission, who := "facility licensees", what := "utilize paging operations on community repeaters", cond := ["all licensees of facility agree"], quote := "Paging operations may be utilized on multiple" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s90.645», "i", some 8⟩, rules := [{ kind := .permission, who := "facility licensees", what := "utilize paging operations on community repeaters", cond := ["all licensees of facility agree"], quote := "Paging operations may be utilized on multiple" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s90_647 : Coverage :=

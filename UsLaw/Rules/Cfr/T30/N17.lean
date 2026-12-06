@@ -988,7 +988,7 @@ noncomputable def c_s77_1710 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s77.1710», "f", some 5⟩, rules := [{ kind := .duty, who := "employee", what := "wear snug-fitting clothing around moving machinery or equipment", quote := "Snug-fitting clothing when working around" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.1710», "g", some 6⟩, rules := [{ kind := .duty, who := "employee", what := "wear safety belts and lines where falling danger exists; tend lifeline", quote := "Safety belts and lines where there" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s77.1710», "h", some 7⟩, rules := [{ kind := .duty, who := "employee", what := "wear lifejackets or belts where danger exists from falling into water", quote := "Lifejackets or belts where there is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s77.1710», "h/i", some 8⟩, rules := [{ kind := .duty, who := "employee", what := "wear seatbelts in vehicle where overturning danger and roll protection provided", quote := "Seatbelts in a vehicle where there" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s77.1710», "i", some 8⟩, rules := [{ kind := .duty, who := "employee", what := "wear seatbelts in vehicle where overturning danger and roll protection provided", quote := "Seatbelts in a vehicle where there" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s77_1710_1 : Coverage :=

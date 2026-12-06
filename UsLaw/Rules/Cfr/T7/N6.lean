@@ -460,7 +460,7 @@ noncomputable def c_s1436_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1436.6», "g/4", some 45⟩, rules := [{ kind := .prohibition, who := "CCC", what := "make FSFL for structures or equipment unsuitable for cold storage", quote := "FSFLs will not be made for" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1436.6», "h", some 46⟩, rules := [{ kind := .power, who := "Deputy Administrator", what := "establish guidelines authorizing storage and handling trucks", quote := "Storage and handling trucks for facility" },
         { kind := .power, who := "Deputy Administrator Farm Programs", what := "rescind truck loan provision statewide if defaults increase", quote := "may rescind this provision on a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1436.6», "h/i", some 47⟩, rules := [{ kind := .duty, who := "borrower", what := "use loan collateral for intended purpose for entire loan term", quote := "loan collateral must be used for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1436.6», "i", some 47⟩, rules := [{ kind := .duty, who := "borrower", what := "use loan collateral for intended purpose for entire loan term", quote := "loan collateral must be used for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
 
 noncomputable def c_s1436_7 : Coverage :=
@@ -858,13 +858,13 @@ noncomputable def c_s1437_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1437.12», "g/1", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.12», "g/2", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.12», "h", some 17⟩, rules := [{ kind := .effect, who := "average market price", what := "base on historical production evidence for buy-up coverage", refs := [⟨UsLaw.Cfr.T7.«s1437.12», "g", some 14⟩, ⟨UsLaw.Cfr.T7.«s1437.5», "d", some 5⟩], quote := "average market price used to determine assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.12», "h/i", some 18⟩, rules := [{ kind := .effect, who := "final payment price", what := "multiply average market price by payment factor", refs := [⟨UsLaw.Cfr.T7.«s1437.12», "g", some 14⟩, ⟨UsLaw.Cfr.T7.«s1437.12», "h", some 17⟩], quote := "multiplying, as appropriate, the average market" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.12», "i", some 18⟩, rules := [{ kind := .effect, who := "final payment price", what := "multiply average market price by payment factor", refs := [⟨UsLaw.Cfr.T7.«s1437.12», "g", some 14⟩, ⟨UsLaw.Cfr.T7.«s1437.12», "h", some 17⟩], quote := "multiplying, as appropriate, the average market" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1437_13 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s1437.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "a", some 0⟩, rules := [{ kind := .power, who := "FSA", what := "define crops under this section", refs := [⟨UsLaw.Cfr.T7.«s1437.13», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "h/i", some 8⟩], quote := "FSA will, at its discretion, define" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "a", some 0⟩, rules := [{ kind := .power, who := "FSA", what := "define crops under this section", refs := [⟨UsLaw.Cfr.T7.«s1437.13», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "i", some 8⟩], quote := "FSA will, at its discretion, define" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "b", some 1⟩, rules := [{ kind := .power, who := "FSA", what := "separate or combine types and varieties as crop", quote := "FSA may separate or combine types and" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "c", some 2⟩, rules := [{ kind := .power, who := "FSA", what := "recognize multiple crops on same acreage", cond := ["practice recognized as good farming practice"], quote := "FSA may recognize two or more different" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "d", some 3⟩, rules := [{ kind := .power, who := "FSA", what := "consider multiple harvests from same plant single crop", cond := ["practice recognized as good farming practice"], quote := "FSA may consider crop acreage that is" }] },
@@ -872,10 +872,10 @@ noncomputable def c_s1437_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "f", some 5⟩, rules := [{ kind := .power, who := "FSA", what := "define forage as separate crops by harvest method", quote := "FSA may define forage as separate crops" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "g", some 6⟩, rules := [{ kind := .power, who := "FSA", what := "define grazed forage as warm and cool season", quote := "Forage acreage intended to be grazed may" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "h", some 7⟩, rules := [{ kind := .power, who := "FSA", what := "define mechanically harvested forage as separate crop", refs := [⟨UsLaw.Cfr.T7.«s1437.13», "b", some 1⟩], quote := "Forage acreage intended to be mechanically" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "h/i", some 8⟩, rules := [{ kind := .power, who := "FSA", what := "consider seed acreage separate crop from other uses", cond := ["commercial seed intent", "no other commercial uses", "uniquely conducive"], refs := [⟨UsLaw.Cfr.T7.«s1437.13», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "h/i/3", some 11⟩], quote := "Crop acreage intended for the production of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "h/i/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "h/i/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "h/i/3", some 11⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "i", some 8⟩, rules := [{ kind := .power, who := "FSA", what := "consider seed acreage separate crop from other uses", cond := ["commercial seed intent", "no other commercial uses", "uniquely conducive"], refs := [⟨UsLaw.Cfr.T7.«s1437.13», "i/1", some 9⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "i/2", some 10⟩, ⟨UsLaw.Cfr.T7.«s1437.13», "i/3", some 11⟩], quote := "Crop acreage intended for the production of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "i/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "i/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.13», "i/3", some 11⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s1437_14 : Coverage :=
@@ -1184,7 +1184,7 @@ noncomputable def c_s1437_310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "a", some 0⟩, rules := [{ kind := .definition, who := "sea grass and sea oats eligibility", what := "limited to commercial ornamentals, seeds, transplants", quote := "eligibility will be limited to ornamental" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ornamental plant claim", what := "subject to ornamental nursery conditions", refs := [⟨UsLaw.Cfr.T7.«s1437.305», "", none⟩], quote := "can produce a claim in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "b/2", some 3⟩, rules := [{ kind := .effect, who := "propagation stock claim", what := "governed by paragraphs (c) through (i)", refs := [⟨UsLaw.Cfr.T7.«s1437.310», "c", some 4⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "d", some 7⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "f", some 12⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "g", some 21⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "h", some 24⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "h/i", some 25⟩], quote := "Propagation stock (seed or transplant) can" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "b/2", some 3⟩, rules := [{ kind := .effect, who := "propagation stock claim", what := "governed by paragraphs (c) through (i)", refs := [⟨UsLaw.Cfr.T7.«s1437.310», "c", some 4⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "d", some 7⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "f", some 12⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "g", some 21⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "h", some 24⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "i", some 25⟩], quote := "Propagation stock (seed or transplant) can" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "c/1", some 5⟩, rules := [{ kind := .effect, who := "seed loss calculation", what := "determined on yield basis and market price", refs := [⟨UsLaw.Cfr.T7.«s1437.12», "", none⟩], quote := "Seed will be determined on a" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "c/2", some 6⟩, rules := [{ kind := .effect, who := "transplant loss calculation", what := "determined based on inventory before/after disaster", refs := [⟨UsLaw.Cfr.T7.«s1437.12», "", none⟩], quote := "Transplant losses will be determined based" }] },
@@ -1206,7 +1206,7 @@ noncomputable def c_s1437_310 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "g/1", some 22⟩, rules := [{ kind := .effect, who := "eligible commodity", what := "must be grown in conducive region/environment", quote := "Grown in a region or controlled" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "g/2", some 23⟩, rules := [{ kind := .effect, who := "eligible commodity", what := "placed in facility and not indigenous", quote := "Placed in the waterbed or facility" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "h", some 24⟩, rules := [{ kind := .effect, who := "eligible commodities with value or rejuvenating", what := "counted as worth full value", quote := "Eligible commodities having any dollar value" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "h/i", some 25⟩, rules := [{ kind := .power, who := "FSA", what := "require evidence commodity produced in compliance", when := "in year notice of loss filed", refs := [⟨UsLaw.Cfr.T7.«s1437.310», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "f", some 12⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "g", some 21⟩], quote := "producers may be required, at the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s1437.310», "i", some 25⟩, rules := [{ kind := .power, who := "FSA", what := "require evidence commodity produced in compliance", when := "in year notice of loss filed", refs := [⟨UsLaw.Cfr.T7.«s1437.310», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "f", some 12⟩, ⟨UsLaw.Cfr.T7.«s1437.310», "g", some 21⟩], quote := "producers may be required, at the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s1437_4 : Coverage :=

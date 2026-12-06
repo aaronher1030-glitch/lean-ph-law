@@ -595,7 +595,7 @@ noncomputable def c_s220_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s220.14», "g", some 6⟩, rules := [{ kind := .duty, who := "FNSRO", what := "notify SFA of reasons for disallowance or refund demand", quote := "it shall notify the School Food" },
         { kind := .right, who := "School Food Authority", what := "submit evidence or file reclaims with FNSRO", quote := "School Food Authority shall have full" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s220.14», "h", some 7⟩, rules := [{ kind := .exemption, who := "State agency or FNSRO", what := "need not disallow or collect overpayment", cond := ["taking other action having corrective effect"], refs := [⟨UsLaw.Cfr.T7.«s220.8», "", none⟩], quote := "need not disallow payment or collect" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s220.14», "h/i", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "settle, adjust, compromise, deny, or waive claims", quote := "Secretary shall have the authority to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s220.14», "i", some 8⟩, rules := [{ kind := .power, who := "Secretary", what := "settle, adjust, compromise, deny, or waive claims", quote := "Secretary shall have the authority to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s220_15 : Coverage :=

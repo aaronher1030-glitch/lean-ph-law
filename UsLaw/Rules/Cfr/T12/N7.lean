@@ -1908,7 +1908,7 @@ noncomputable def c_s229_31 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s229.31», "g/1", some 25⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.31», "g/2", some 26⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.31», "h", some 27⟩, rules := [{ kind := .effect, who := "check payable at or through paying bank", what := "considered drawn on paying bank for expeditious return/notice", scope := "this subpart", refs := [⟨UsLaw.Cfr.T12.«s229.31», "b", some 5⟩, ⟨UsLaw.Cfr.T12.«s229.31», "c/1", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s229.31», "h/i", some 28⟩, rules := [{ kind := .permission, who := "paying bank", what := "may return check based on depositary bank indorsement routing number", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s229.31», "i", some 28⟩, rules := [{ kind := .permission, who := "paying bank", what := "may return check based on depositary bank indorsement routing number", quote := "" }] }],
     worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s229_32 : Coverage :=
@@ -1953,7 +1953,7 @@ noncomputable def c_s229_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s229.33», "f", some 22⟩, rules := [{ kind := .duty, who := "bank", what := "promptly send misrouted return to depositary or prior bank", cond := ["bank receives return and is not depositary"], quote := "shall either promptly send the returned check" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.33», "g", some 23⟩, rules := [{ kind := .prohibition, who := "depositary bank", what := "impose charge for accepting and paying returned checks", quote := "may not impose a charge for accepting" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.33», "h", some 24⟩, rules := [{ kind := .duty, who := "depositary bank", what := "notify customer of returned check or recovery notice", when := "by midnight of next banking day or longer", refs := [⟨UsLaw.Cfr.T12.«s229.35», "b", some 1⟩], quote := "shall send or give notice to its" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s229.33», "h/i", some 25⟩, rules := [{ kind := .exemption, who := "depositary bank without accounts", what := "notice of nonpayment requirements do not apply", quote := "do not apply to checks deposited in" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s229.33», "i", some 25⟩, rules := [{ kind := .exemption, who := "depositary bank without accounts", what := "notice of nonpayment requirements do not apply", quote := "do not apply to checks deposited in" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s229_34 : Coverage :=
@@ -2061,8 +2061,8 @@ noncomputable def c_s229_38 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s229.38», "f", some 9⟩, rules := [{ kind := .exemption, who := "subpart C", what := "section 229.21 and EFA Act section 611 inapplicable", refs := [⟨UsLaw.Cfr.T12.«s229.21», "", none⟩, ⟨UsLaw.Usc.T12.«s4010», "a", some 0⟩, ⟨UsLaw.Usc.T12.«s4010», "b", some 8⟩, ⟨UsLaw.Usc.T12.«s4010», "c", some 14⟩], quote := "do not apply to this subpart" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.38», "g", some 10⟩, rules := [{ kind := .right, who := "plaintiff", what := "bring action in US district or competent court", when := "within one year after violation date", quote := "Any action under this subpart may" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s229.38», "h", some 11⟩, rules := [{ kind := .exemption, who := "person acting in good faith", what := "no liability applies if conforming with Board rulings", quote := "No provision of this subpart imposing" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s229.38», "h/i", some 12⟩, rules := [{ kind := .effect, who := "substitute or electronic check", what := "rebuttable presumption that check contains an alteration", cond := ["dispute arises between banks on alteration or unauthorized signature"], exc := ["Federal statute or regulation provides to contrary", "original check made available"], refs := [⟨UsLaw.Cfr.T12.«s229.38», "h/i", some 12⟩], quote := "rebuttable presumption that the substitute check" },
-        { kind := .effect, who := "presumption of alteration", what := "overcome by preponderance proving no alteration or unauthorized signature", refs := [⟨UsLaw.Cfr.T12.«s229.38», "h/i", some 12⟩], quote := "overcome by proving by a preponderance" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s229.38», "i", some 12⟩, rules := [{ kind := .effect, who := "substitute or electronic check", what := "rebuttable presumption that check contains an alteration", cond := ["dispute arises between banks on alteration or unauthorized signature"], exc := ["Federal statute or regulation provides to contrary", "original check made available"], refs := [⟨UsLaw.Cfr.T12.«s229.38», "i", some 12⟩], quote := "rebuttable presumption that the substitute check" },
+        { kind := .effect, who := "presumption of alteration", what := "overcome by preponderance proving no alteration or unauthorized signature", refs := [⟨UsLaw.Cfr.T12.«s229.38», "i", some 12⟩], quote := "overcome by proving by a preponderance" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s229_39 : Coverage :=

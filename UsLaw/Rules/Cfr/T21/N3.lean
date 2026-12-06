@@ -2445,7 +2445,7 @@ noncomputable def c_s106_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s106.20», "f/4", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make and retain water testing records", refs := [⟨UsLaw.Cfr.T21.«s106.100», "f/1", some 32⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s106.20», "g", some 13⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "allow backflow or cross-connection between waste and formula piping", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s106.20», "h", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use only compliant culinary steam at direct contact points", refs := [⟨UsLaw.Cfr.T21.«s106.160», "", none⟩, ⟨UsLaw.Cfr.T21.«s173.310», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s106.20», "h/i", some 15⟩, rules := [{ kind := .duty, who := "infant formula manufacturing site", what := "provide accessible toilet and hand washing facilities", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T21.«s106.20», "i", some 15⟩, rules := [{ kind := .duty, who := "infant formula manufacturing site", what := "provide accessible toilet and hand washing facilities", quote := "" },
         { kind := .duty, who := "infant formula manufacturing site", what := "maintain toilet and hand washing facilities in sanitary condition", quote := "" },
         { kind := .prohibition, who := "infant formula manufacturing site", what := "open toilet doors into processing, handling, or storage areas", exc := ["alternate means taken to protect against contamination"], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }

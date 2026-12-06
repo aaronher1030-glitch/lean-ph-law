@@ -1699,7 +1699,7 @@ noncomputable def c_s80_52 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s80.52», "g/1", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T50.«s80.52», "g/2", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T50.«s80.52», "h", some 12⟩, rules := [{ kind := .effect, who := "public communication on eligible activities", what := "eligible for funding", cond := ["supporting other eligible activities", "costs allocated to appropriate source", "allowable under 2 CFR 200 subpart E"], refs := [⟨UsLaw.Cfr.T50.«s80.50», "a/8", some 15⟩, ⟨UsLaw.Cfr.T50.«s80.51», "a/10", some 22⟩], quote := "Communicating with the public on eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s80.52», "h/i", some 13⟩, rules := [{ kind := .effect, who := "qualifying advertising", what := "eligible for funding", cond := ["supporting other eligible activities", "costs allocated to appropriate source"], refs := [⟨UsLaw.Cfr.T2.«s200.421», "", none⟩], quote := "Advertising (see 2 CFR 200.421)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s80.52», "i", some 13⟩, rules := [{ kind := .effect, who := "qualifying advertising", what := "eligible for funding", cond := ["supporting other eligible activities", "costs allocated to appropriate source"], refs := [⟨UsLaw.Cfr.T2.«s200.421», "", none⟩], quote := "Advertising (see 2 CFR 200.421)" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s80_53 : Coverage :=

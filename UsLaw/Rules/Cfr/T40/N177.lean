@@ -1,6 +1,5 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T19.S3
-import UsLaw.Cfr.T40.S14
 import UsLaw.Cfr.T40.S38
 import UsLaw.Cfr.T40.S43
 import UsLaw.Cfr.T40.S62
@@ -10,12 +9,25 @@ import UsLaw.Cfr.T40.S72
 import UsLaw.Cfr.T40.S73
 import UsLaw.Cfr.T40.S74
 import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T42.S22
 import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T42.S25
 
 namespace UsLaw.Rules.Cfr.T40.N177
 open UsLaw
+
+noncomputable def c_s725_250 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s725.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "", none⟩, rules := [{ kind := .effect, who := "TERA submission", what := "subparts A through C and additional subpart requirements apply", quote := "following requirements apply to TERAs submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "a", some 0⟩, rules := [{ kind := .duty, who := "eligible person", what := "submit TERA at least 60 calendar days before initiating activity", when := "at least 60 calendar days before activity", quote := "must submit the TERA at least" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "b", some 1⟩, rules := [{ kind := .duty, who := "submitter", what := "provide information and test data enabling EPA evaluation of requested activities", refs := [⟨UsLaw.Cfr.T40.«s725.255», "", none⟩, ⟨UsLaw.Cfr.T40.«s725.260», "", none⟩], quote := "must provide the information and test" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "submit TERA for multiple microorganisms and R&D activities or programs", quote := "may submit a TERA for one" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "d", some 3⟩, rules := [{ kind := .power, who := "EPA", what := "approve TERA with or without conditions, or disapprove it", quote := "EPA will either approve the TERA" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer, importer, or processor receiving TERA approval", what := "comply with all approval terms and TERA conditions and remain liable", quote := "must comply with all terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "f", some 5⟩, rules := [{ kind := .duty, who := "person submitting TERA", what := "comply with recordkeeping requirements of § 725.65", refs := [⟨UsLaw.Cfr.T40.«s725.65», "", none⟩], quote := "must comply with the recordkeeping requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "f/1", some 6⟩, rules := [{ kind := .duty, who := "submitter", what := "retain documentation of TERA information for 3 years from submission date", when := "3 years from study results submission", amt := "3 years", quote := "must retain documentation of information contained" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s725.250», "f/2", some 7⟩, rules := [{ kind := .duty, who := "submitter", what := "submit summaries of data, conclusions, and reports to EPA", when := "within 1 year of activity termination", amt := "1 year", refs := [⟨UsLaw.Cfr.T40.«s725.25», "c", some 4⟩], quote := "must be submitted to the EPA" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s725_255 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s725.255»,
@@ -612,7 +624,7 @@ noncomputable def c_s725_920 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s725.920»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s725.920», "a", some 0⟩, rules := [{ kind := .duty, who := "persons intending to export subpart M microorganism or proposed amendment", what := "comply with section 12(b) export notification provisions", quote := "are subject to the export notification provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s725.920», "b", some 1⟩, rules := [{ kind := .duty, who := "persons importing substance identified in specific subpart M section", what := "comply with import certification requirements under section 13 of the Act", refs := [⟨UsLaw.Cfr.T19.«s12.118», "", none⟩], quote := "are subject to the import certification requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s725.920», "b", some 1⟩, rules := [{ kind := .duty, who := "persons importing substance identified in specific subpart M section", what := "comply with import certification requirements under section 13 of the Act", refs := [⟨UsLaw.Cfr.T19.«s12.118», "", none⟩, ⟨UsLaw.Cfr.T19.«s127.28», "i", some 8⟩], quote := "are subject to the import certification requirements" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s725_95 : Coverage :=
@@ -1308,7 +1320,7 @@ noncomputable def c_s74_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s74.18», "g/1", some 11⟩, rules := [{ kind := .duty, who := "permitting authority", what := "amend permit to terminate opt-in permit within 60 days", when := "within 60 days from notification", refs := [⟨UsLaw.Cfr.T40.«s74.18», "f/1", some 8⟩, ⟨UsLaw.Cfr.T40.«s72.80», "", none⟩, ⟨UsLaw.Cfr.T40.«s72.83», "", none⟩], quote := "amend, in accordance with §§ 72.80" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s74.18», "g/2", some 12⟩, rules := [{ kind := .effect, who := "opt-in permit termination", what := "effective on January 1 of requested year", refs := [⟨UsLaw.Cfr.T40.«s74.18», "g/1", some 11⟩], quote := "effective on January 1 of the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s74.18», "h", some 13⟩, rules := [{ kind := .permission, who := "designated representative", what := "reapply to withdraw upon denial", refs := [⟨UsLaw.Cfr.T40.«s74.18», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s74.18», "c", some 2⟩], quote := "submit another request to withdraw in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s74.18», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "combustion or process source", what := "submit new application within four years of permit", when := "within four years of permit effective", quote := "may not be submitted prior to" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s74.18», "i", some 14⟩, rules := [{ kind := .prohibition, who := "combustion or process source", what := "submit new application within four years of permit", when := "within four years of permit effective", quote := "may not be submitted prior to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s74_19 : Coverage :=
@@ -1733,22 +1745,11 @@ noncomputable def c_s745_115 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s745.115», "b", some 3⟩, rules := [{ kind := .exemption, who := "agent", what := "not liable for undisclosed seller/lessor lead hazards", cond := ["agent informed seller or lessor of obligations"], refs := [⟨UsLaw.Cfr.T40.«s745.115», "a/1", some 1⟩], quote := "agent shall not be liable for" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s745_118 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s745.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "civil monetary penalties under 42 U.S.C. 3545 and 24 CFR 30", cond := ["knowing failure to comply with subpart"], refs := [⟨UsLaw.Usc.T42.«s3545», "", none⟩], quote := "subject to civil monetary penalties in" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "enjoin subpart violations in Federal district court", refs := [⟨UsLaw.Cfr.T40.«s745.103», "", none⟩], quote := "Secretary is authorized to take such" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "c", some 2⟩, rules := [{ kind := .penalty, who := "violator", what := "joint and several liability for triple damages to buyer/lessee", cond := ["knowing violation of subpart"], amt := "3x damages", quote := "jointly and severally liable to the" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "d", some 3⟩, rules := [{ kind := .permission, who := "court", what := "award costs, attorney fees, and expert fees to prevailing party", cond := ["prevailing in action under 42 U.S.C. 4852d(b)(3)"], refs := [⟨UsLaw.Usc.T42.«s4852d», "b/3", some 15⟩], quote := "appropriate court may award court costs" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "e", some 4⟩, rules := [{ kind := .effect, who := "violator", what := "failure/refusal to comply constitutes violation of TSCA 409 and 42 U.S.C. 4852d(b)(5)", refs := [⟨UsLaw.Usc.T42.«s4852d», "b/5", some 17⟩, ⟨UsLaw.Usc.T15.«s2689», "", none⟩, ⟨UsLaw.Cfr.T40.«s745.107», "", none⟩, ⟨UsLaw.Cfr.T40.«s745.110», "", none⟩, ⟨UsLaw.Cfr.T40.«s745.113», "", none⟩, ⟨UsLaw.Cfr.T40.«s745.115», "", none⟩], quote := "Failure or refusal to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s745.118», "f", some 5⟩, rules := [{ kind := .penalty, who := "violator", what := "civil and criminal sanctions pursuant to TSCA section 16", refs := [⟨UsLaw.Usc.T15.«s2615», "", none⟩, ⟨UsLaw.Cfr.T40.«s19.4», "", none⟩], quote := "Violators may be subject to civil" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s725_255, c_s725_260, c_s725_27, c_s725_270, c_s725_28, c_s725_288, c_s725_29, c_s725_3, c_s725_300, c_s725_305, c_s725_32, c_s725_33, c_s725_350, c_s725_355, c_s725_36, c_s725_370, c_s725_40, c_s725_400, c_s725_420, c_s725_421, c_s725_422, c_s725_424, c_s725_426, c_s725_428, c_s725_450, c_s725_455, c_s725_470, c_s725_50, c_s725_54, c_s725_56, c_s725_60, c_s725_65, c_s725_67, c_s725_70, c_s725_75, c_s725_8, c_s725_80, c_s725_88, c_s725_900, c_s725_910, c_s725_912, c_s725_920, c_s725_95, c_s725_950, c_s725_975, c_s725_980, c_s725_984, c_s73_1, c_s73_10, c_s73_12, c_s73_13, c_s73_18, c_s73_19, c_s73_2, c_s73_20, c_s73_21, c_s73_25, c_s73_26, c_s73_27, c_s73_3, c_s73_30, c_s73_31, c_s73_33, c_s73_34, c_s73_35, c_s73_36, c_s73_37, c_s73_38, c_s73_50, c_s73_52, c_s73_53, c_s73_70, c_s73_71, c_s73_72, c_s73_73, c_s73_80, c_s73_81, c_s73_82, c_s73_83, c_s73_84, c_s73_85, c_s73_86, c_s73_90, c_s74_1, c_s74_10, c_s74_12, c_s74_14, c_s74_16, c_s74_18, c_s74_19, c_s74_2, c_s74_20, c_s74_22, c_s74_23, c_s74_24, c_s74_25, c_s74_26, c_s74_28, c_s74_3, c_s74_4, c_s74_40, c_s74_41, c_s74_42, c_s74_43, c_s74_44, c_s74_46, c_s74_47, c_s74_49, c_s74_50, c_s74_60, c_s74_61, c_s745_100, c_s745_101, c_s745_102, c_s745_103, c_s745_107, c_s745_110, c_s745_113, c_s745_115, c_s745_118]
+noncomputable def all : List Coverage := [c_s725_250, c_s725_255, c_s725_260, c_s725_27, c_s725_270, c_s725_28, c_s725_288, c_s725_29, c_s725_3, c_s725_300, c_s725_305, c_s725_32, c_s725_33, c_s725_350, c_s725_355, c_s725_36, c_s725_370, c_s725_40, c_s725_400, c_s725_420, c_s725_421, c_s725_422, c_s725_424, c_s725_426, c_s725_428, c_s725_450, c_s725_455, c_s725_470, c_s725_50, c_s725_54, c_s725_56, c_s725_60, c_s725_65, c_s725_67, c_s725_70, c_s725_75, c_s725_8, c_s725_80, c_s725_88, c_s725_900, c_s725_910, c_s725_912, c_s725_920, c_s725_95, c_s725_950, c_s725_975, c_s725_980, c_s725_984, c_s73_1, c_s73_10, c_s73_12, c_s73_13, c_s73_18, c_s73_19, c_s73_2, c_s73_20, c_s73_21, c_s73_25, c_s73_26, c_s73_27, c_s73_3, c_s73_30, c_s73_31, c_s73_33, c_s73_34, c_s73_35, c_s73_36, c_s73_37, c_s73_38, c_s73_50, c_s73_52, c_s73_53, c_s73_70, c_s73_71, c_s73_72, c_s73_73, c_s73_80, c_s73_81, c_s73_82, c_s73_83, c_s73_84, c_s73_85, c_s73_86, c_s73_90, c_s74_1, c_s74_10, c_s74_12, c_s74_14, c_s74_16, c_s74_18, c_s74_19, c_s74_2, c_s74_20, c_s74_22, c_s74_23, c_s74_24, c_s74_25, c_s74_26, c_s74_28, c_s74_3, c_s74_4, c_s74_40, c_s74_41, c_s74_42, c_s74_43, c_s74_44, c_s74_46, c_s74_47, c_s74_49, c_s74_50, c_s74_60, c_s74_61, c_s745_100, c_s745_101, c_s745_102, c_s745_103, c_s745_107, c_s745_110, c_s745_113, c_s745_115]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s725_255, c_s725_260, c_s725_27, c_s725_270, c_s725_28, c_s725_288, c_s725_29, c_s725_3, c_s725_300, c_s725_305, c_s725_32, c_s725_33, c_s725_350, c_s725_355, c_s725_36, c_s725_370, c_s725_40, c_s725_400, c_s725_420, c_s725_421, c_s725_422, c_s725_424, c_s725_426, c_s725_428, c_s725_450, c_s725_455, c_s725_470, c_s725_50, c_s725_54, c_s725_56, c_s725_60, c_s725_65, c_s725_67, c_s725_70, c_s725_75].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s725_8, c_s725_80, c_s725_88, c_s725_900, c_s725_910, c_s725_912, c_s725_920, c_s725_95, c_s725_950, c_s725_975, c_s725_980, c_s725_984, c_s73_1, c_s73_10, c_s73_12, c_s73_13, c_s73_18, c_s73_19, c_s73_2, c_s73_20, c_s73_21, c_s73_25, c_s73_26, c_s73_27, c_s73_3, c_s73_30, c_s73_31, c_s73_33, c_s73_34, c_s73_35, c_s73_36, c_s73_37, c_s73_38, c_s73_50, c_s73_52, c_s73_53, c_s73_70, c_s73_71, c_s73_72, c_s73_73].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s73_80, c_s73_81, c_s73_82, c_s73_83, c_s73_84, c_s73_85, c_s73_86, c_s73_90, c_s74_1, c_s74_10, c_s74_12, c_s74_14, c_s74_16, c_s74_18, c_s74_19, c_s74_2, c_s74_20, c_s74_22, c_s74_23, c_s74_24, c_s74_25, c_s74_26, c_s74_28, c_s74_3, c_s74_4, c_s74_40, c_s74_41, c_s74_42, c_s74_43, c_s74_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s74_46, c_s74_47, c_s74_49, c_s74_50, c_s74_60, c_s74_61, c_s745_100, c_s745_101, c_s745_102, c_s745_103, c_s745_107, c_s745_110, c_s745_113, c_s745_115, c_s745_118].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s725_250, c_s725_255, c_s725_260, c_s725_27, c_s725_270, c_s725_28, c_s725_288, c_s725_29, c_s725_3, c_s725_300, c_s725_305, c_s725_32, c_s725_33, c_s725_350, c_s725_355, c_s725_36, c_s725_370, c_s725_40, c_s725_400, c_s725_420, c_s725_421, c_s725_422, c_s725_424, c_s725_426, c_s725_428, c_s725_450, c_s725_455, c_s725_470, c_s725_50, c_s725_54, c_s725_56, c_s725_60, c_s725_65, c_s725_67].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s725_70, c_s725_75, c_s725_8, c_s725_80, c_s725_88, c_s725_900, c_s725_910, c_s725_912, c_s725_920, c_s725_95, c_s725_950, c_s725_975, c_s725_980, c_s725_984, c_s73_1, c_s73_10, c_s73_12, c_s73_13, c_s73_18, c_s73_19, c_s73_2, c_s73_20, c_s73_21, c_s73_25, c_s73_26, c_s73_27, c_s73_3, c_s73_30, c_s73_31, c_s73_33, c_s73_34, c_s73_35, c_s73_36, c_s73_37, c_s73_38, c_s73_50, c_s73_52, c_s73_53, c_s73_70, c_s73_71].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s73_72, c_s73_73, c_s73_80, c_s73_81, c_s73_82, c_s73_83, c_s73_84, c_s73_85, c_s73_86, c_s73_90, c_s74_1, c_s74_10, c_s74_12, c_s74_14, c_s74_16, c_s74_18, c_s74_19, c_s74_2, c_s74_20, c_s74_22, c_s74_23, c_s74_24, c_s74_25, c_s74_26, c_s74_28, c_s74_3, c_s74_4, c_s74_40, c_s74_41, c_s74_42, c_s74_43, c_s74_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s74_46, c_s74_47, c_s74_49, c_s74_50, c_s74_60, c_s74_61, c_s745_100, c_s745_101, c_s745_102, c_s745_103, c_s745_107, c_s745_110, c_s745_113, c_s745_115].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N177

@@ -1293,7 +1293,7 @@ noncomputable def c_s2634_202 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2634.202», "f", some 5⟩, rules := [{ kind := .definition, who := "public filer", what := "Postmaster General, Deputy, Governors, and Postal personnel at GS-15 120% rate", scope := "/us/cfr/t5/pt2634", refs := [⟨UsLaw.Usc.T5.«s5332», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2634.202», "g", some 6⟩, rules := [{ kind := .definition, who := "public filer", what := "Director of OGE and each designated agency ethics official", scope := "/us/cfr/t5/pt2634", refs := [⟨UsLaw.Cfr.T5.«s2634.105», "e", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2634.202», "h", some 7⟩, rules := [{ kind := .definition, who := "public filer", what := "non-SGE Executive Office of the President employee holding presidential commission", scope := "/us/cfr/t5/pt2634", refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2634.202», "h/i", some 8⟩, rules := [{ kind := .definition, who := "public filer", what := "terminated individual who has not satisfied termination filing requirements", scope := "/us/cfr/t5/pt2634", refs := [⟨UsLaw.Cfr.T5.«s2634.201», "e", some 15⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s2634.202», "i", some 8⟩, rules := [{ kind := .definition, who := "public filer", what := "terminated individual who has not satisfied termination filing requirements", scope := "/us/cfr/t5/pt2634", refs := [⟨UsLaw.Cfr.T5.«s2634.201», "e", some 15⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s2634_203 : Coverage :=

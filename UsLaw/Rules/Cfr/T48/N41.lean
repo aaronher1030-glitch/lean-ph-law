@@ -997,7 +997,7 @@ noncomputable def c_s48_102 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s48.102», "g/6", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s48.102», "g/7", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s48.102», "h", some 18⟩, rules := [{ kind := .prohibition, who := "architect-engineer contract", what := "must not share value engineering savings", refs := [⟨UsLaw.Cfr.T48.«s48.101», "b/2", some 3⟩], quote := "there must be no sharing of value" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s48.102», "h/i", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "establish procedures for funding contractor shares", quote := "Agencies shall establish procedures for funding and" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s48.102», "i", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "establish procedures for funding contractor shares", quote := "Agencies shall establish procedures for funding and" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s48_103 : Coverage :=
@@ -1220,7 +1220,7 @@ noncomputable def c_s49_104 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s49.104», "f", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "promptly notify TCO in writing of legal proceedings", quote := "Promptly notify the TCO in writing" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s49.104», "g", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "settle outstanding liabilities and proposals arising from subcontract termination", quote := "Settle outstanding liabilities and proposals arising" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s49.104», "h", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "promptly submit own settlement proposal supported by schedules", quote := "Promptly submit the contractor's own settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s49.104», "h/i", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "dispose of termination inventory as directed or authorized", quote := "Dispose of termination inventory, as directed" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s49.104», "i", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "dispose of termination inventory as directed or authorized", quote := "Dispose of termination inventory, as directed" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s49_105 : Coverage :=

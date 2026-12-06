@@ -644,7 +644,7 @@ noncomputable def c_s570_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s570.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Secretary or Secretary of Labor", what := "Secretary of Labor or his authorized representative", quote := "means the Secretary of Labor" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s570.1», "g", some 6⟩, rules := [{ kind := .definition, who := "Wage and Hour Division", what := "Wage and Hour Division Department of Labor", quote := "means the Wage and Hour Division" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s570.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Wage and Hour Division or authorized representative", quote := "means the Administrator of the Wage" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s570.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "State agency", what := "State officer, department, board, bureau, commission, division, or unit", quote := "means any officer, executive department" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s570.1», "i", some 8⟩, rules := [{ kind := .definition, who := "State agency", what := "State officer, department, board, bureau, commission, division, or unit", quote := "means any officer, executive department" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s570_10 : Coverage :=

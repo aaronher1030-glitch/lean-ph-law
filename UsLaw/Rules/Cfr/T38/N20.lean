@@ -97,7 +97,7 @@ noncomputable def c_s47_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s47.1», "f", some 5⟩, rules := [{ kind := .definition, who := "Generally accepted standards of clinical practice", what := "competence, moral and ethical behavior in responsibilities", quote := "Generally accepted standards of clinical practice" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s47.1», "g", some 6⟩, rules := [{ kind := .definition, who := "Separated licensed health care professional", what := "licensed health care professional no longer on rolls", quote := "Separated licensed health care professional means" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s47.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Currently employed licensed health care professional", what := "licensed health care professional on VA rolls", quote := "Currently employed licensed health care professional" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s47.1», "h/i", some 8⟩, rules := [{ kind := .definition, who := "On VA rolls", what := "on VA rolls regardless of employment status", quote := "On VA rolls means on VA" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s47.1», "i", some 8⟩, rules := [{ kind := .definition, who := "On VA rolls", what := "on VA rolls regardless of employment status", quote := "On VA rolls means on VA" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s47_2 : Coverage :=
@@ -1034,7 +1034,7 @@ noncomputable def c_s51_320 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s51.320», "g/4", some 27⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.320», "g/5", some 28⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.320», "h", some 29⟩, rules := [{ kind := .duty, who := "State home", what := "follow unnecessary drugs standards in § 51.120(m) for domiciliary care", refs := [⟨UsLaw.Cfr.T38.«s51.120», "m", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s51.320», "h/i", some 30⟩, rules := [{ kind := .duty, who := "State home", what := "follow medication errors standards in § 51.120(n) for domiciliary care", refs := [⟨UsLaw.Cfr.T38.«s51.120», "n", some 64⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s51.320», "i", some 30⟩, rules := [{ kind := .duty, who := "State home", what := "follow medication errors standards in § 51.120(n) for domiciliary care", refs := [⟨UsLaw.Cfr.T38.«s51.120», "n", some 64⟩], quote := "" }] }],
     worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s51_330 : Coverage :=
@@ -1111,7 +1111,7 @@ noncomputable def c_s51_400 : Coverage :=
 noncomputable def c_s51_405 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s51.405»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T38.«s51.405», "", none⟩, rules := [{ kind := .duty, who := "State home", what := "post participant and family caregiver responsibilities statement and provide copy", when := "at or before intake screening", refs := [⟨UsLaw.Cfr.T38.«s51.405», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s51.405», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s51.405», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s51.405», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s51.405», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s51.405», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s51.405», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s51.405», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s51.405», "h/i", some 8⟩], quote := "post a written statement of participant" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s51.405», "", none⟩, rules := [{ kind := .duty, who := "State home", what := "post participant and family caregiver responsibilities statement and provide copy", when := "at or before intake screening", refs := [⟨UsLaw.Cfr.T38.«s51.405», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s51.405», "b", some 1⟩, ⟨UsLaw.Cfr.T38.«s51.405», "c", some 2⟩, ⟨UsLaw.Cfr.T38.«s51.405», "d", some 3⟩, ⟨UsLaw.Cfr.T38.«s51.405», "e", some 4⟩, ⟨UsLaw.Cfr.T38.«s51.405», "f", some 5⟩, ⟨UsLaw.Cfr.T38.«s51.405», "g", some 6⟩, ⟨UsLaw.Cfr.T38.«s51.405», "h", some 7⟩, ⟨UsLaw.Cfr.T38.«s51.405», "i", some 8⟩], quote := "post a written statement of participant" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "a", some 0⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "treat personnel with respect and courtesy", quote := "Treat personnel with respect and courtesy" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "b", some 1⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "communicate with staff to develop relationship of trust", quote := "Communicate with staff to develop a" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "c", some 2⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "make appropriate choices and seek appropriate care", quote := "Make appropriate choices and seek appropriate" }] },
@@ -1120,7 +1120,7 @@ noncomputable def c_s51_405 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "f", some 5⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "communicate any changes in participant condition", quote := "Communicate any changes in the participant's" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "g", some 6⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "communicate medications and remedies used by participant", quote := "Communicate to the program director about" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s51.405», "h", some 7⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "inform program director if deciding not to follow treatment", quote := "Let the program director know if" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s51.405», "h/i", some 8⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "communicate with staff if unable to attend adult day care", quote := "Communicate with the adult day health" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s51.405», "i", some 8⟩, rules := [{ kind := .duty, who := "participant and family caregiver", what := "communicate with staff if unable to attend adult day care", quote := "Communicate with the adult day health" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s51_41 : Coverage :=

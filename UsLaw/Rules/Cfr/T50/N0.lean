@@ -299,7 +299,7 @@ noncomputable def c_p660_app_Table_3b_North_to_Part_660_Subpart_F : Coverage :=
 noncomputable def c_p660_app_Table_3b_South_to_Part_660_Subpart_F : Coverage :=
   { sec := UsLaw.Cfr.T50.«p660/app-Table-3b-South-to-Part-660-Subpart-F»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p660/app-Table-3b-South-to-Part-660-Subpart-F», "", none⟩, rules := [{ kind := .effect, who := "Open access fishery", what := "subject to specified species trip limits south of 40°10′ N. lat.", scope := "40°10′ N lat. to U.S.-Mexico border", refs := [⟨UsLaw.Cfr.T50.«s660.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s660.333», "e", some 12⟩, ⟨UsLaw.Cfr.T50.«s660.333», "f", some 16⟩, ⟨UsLaw.Cfr.T50.«s660.333», "g", some 19⟩, ⟨UsLaw.Cfr.T50.«s660.334», "b/2", some 3⟩], quote := "Trip limits are effective from 40°10′ N lat. to the U.S.-Mexico border" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p660/app-Table-3b-South-to-Part-660-Subpart-F», "", none⟩, rules := [{ kind := .effect, who := "Open access fishery", what := "subject to specified species trip limits south of 40°10′ N. lat.", scope := "40°10′ N lat. to U.S.-Mexico border", refs := [⟨UsLaw.Cfr.T50.«s660.11», "", none⟩, ⟨UsLaw.Cfr.T50.«s660.333», "e", some 12⟩, ⟨UsLaw.Cfr.T50.«s660.333», "f", some 16⟩, ⟨UsLaw.Cfr.T50.«s660.333», "g", some 19⟩, ⟨UsLaw.Cfr.T50.«s660.333», "i", some 21⟩, ⟨UsLaw.Cfr.T50.«s660.334», "b/2", some 3⟩], quote := "Trip limits are effective from 40°10′ N lat. to the U.S.-Mexico border" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Appendix_A_to_Part_679 : Coverage :=

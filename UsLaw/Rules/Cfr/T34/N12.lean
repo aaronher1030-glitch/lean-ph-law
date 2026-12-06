@@ -275,7 +275,7 @@ noncomputable def c_s361_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s361.24», "f", some 13⟩, rules := [{ kind := .duty, who := "State Plan", what := "include assurance of formal cooperative agreement regarding Medicaid waiver individuals", quote := "must include an assurance that the designated" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.24», "g", some 14⟩, rules := [{ kind := .duty, who := "State Plan", what := "describe collaboration with Medicaid, developmental disability, and mental health agencies", quote := "shall describe how the designated State agency" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s361.24», "h", some 15⟩, rules := [{ kind := .duty, who := "State Plan", what := "include assurance of working relationships and coordination agreements with AT programs", quote := "must include an assurance that the designated" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s361.24», "h/i", some 16⟩, rules := [{ kind := .duty, who := "State Plan", what := "include assurance of coordinated activities with Ticket to Work employment networks", quote := "must include an assurance that the designated" }] }],
+      { loc := ⟨UsLaw.Cfr.T34.«s361.24», "i", some 16⟩, rules := [{ kind := .duty, who := "State Plan", what := "include assurance of coordinated activities with Ticket to Work employment networks", quote := "must include an assurance that the designated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s361_240 : Coverage :=

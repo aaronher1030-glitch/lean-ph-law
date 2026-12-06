@@ -18,6 +18,12 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T40.N43
 open UsLaw
 
+noncomputable def c_s27_42 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s27.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s27.42», "", none⟩, rules := [{ kind := .effect, who := "final decision of EAB", what := "subject to judicial review under 31 U.S.C. 3805", refs := [⟨UsLaw.Usc.T31.«s3805», "", none⟩], quote := "Section 3805 of title 31, United" }] }],
+    worded := [none] }
+
 noncomputable def c_s27_43 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s27.43»,
     items := [
@@ -297,7 +303,7 @@ noncomputable def c_s270_11 : Coverage :=
 noncomputable def c_s270_110 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s270.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s270.110», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified information in RAP application", refs := [⟨UsLaw.Cfr.T40.«s270.110», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s270.110», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s270.110», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s270.110», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s270.110», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s270.110», "f", some 8⟩, ⟨UsLaw.Cfr.T40.«s270.110», "g", some 12⟩, ⟨UsLaw.Cfr.T40.«s270.110», "h", some 13⟩, ⟨UsLaw.Cfr.T40.«s270.110», "h/i", some 14⟩], quote := "You must include the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.110», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified information in RAP application", refs := [⟨UsLaw.Cfr.T40.«s270.110», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s270.110», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s270.110», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s270.110», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s270.110», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s270.110», "f", some 8⟩, ⟨UsLaw.Cfr.T40.«s270.110», "g", some 12⟩, ⟨UsLaw.Cfr.T40.«s270.110», "h", some 13⟩, ⟨UsLaw.Cfr.T40.«s270.110», "i", some 14⟩], quote := "You must include the following information" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "c", some 2⟩, rules := [] },
@@ -312,7 +318,7 @@ noncomputable def c_s270_110 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "f/3", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "g", some 12⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.110», "h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.110», "h/i", some 14⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s270.110», "i", some 14⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s270_115 : Coverage :=
@@ -698,11 +704,11 @@ noncomputable def c_s270_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s270.18», "f", some 15⟩, rules := [{ kind := .duty, who := "owners and operators of waste piles", what := "explain compliance with § 264.256", cond := ["placing ignitable or reactive wastes"], exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.256», "", none⟩], quote := "If ignitable or reactive wastes are" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.18», "g", some 16⟩, rules := [{ kind := .duty, who := "owners and operators of waste piles", what := "explain compliance with § 264.257", cond := ["placing incompatible wastes or materials"], exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.257», "", none⟩], quote := "If incompatible wastes, or incompatible wastes" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h", some 17⟩, rules := [{ kind := .duty, who := "owners and operators of waste piles", what := "submit closure removal description or detailed plans for wastes remaining", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.258», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s264.310», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s264.310», "b", some 6⟩, ⟨UsLaw.Cfr.T40.«s270.14», "b/13", some 38⟩], quote := "A description of how hazardous waste" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h/i/1", some 19⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address waste volume, physical, and chemical characteristics", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.250», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The volume, physical, and chemical characteristics" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h/i/2", some 20⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address attenuative properties of underlying and surrounding soils", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The attenuative properties of underlying and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h/i/3", some 21⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address mobilizing properties of co-disposed materials", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The mobilizing properties of other materials" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "h/i/4", some 22⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address effectiveness of additional treatment, design, or monitoring", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The effectiveness of additional treatment, design" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "i/1", some 19⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address waste volume, physical, and chemical characteristics", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.250», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The volume, physical, and chemical characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "i/2", some 20⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address attenuative properties of underlying and surrounding soils", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The attenuative properties of underlying and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "i/3", some 21⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address mobilizing properties of co-disposed materials", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The mobilizing properties of other materials" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.18», "i/4", some 22⟩, rules := [{ kind := .duty, who := "owners and operators managing specified dioxin wastes", what := "address effectiveness of additional treatment, design, or monitoring", exc := ["/us/cfr/t40/s264.1"], refs := [⟨UsLaw.Cfr.T40.«s264.259», "", none⟩], quote := "The effectiveness of additional treatment, design" }] }],
     worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s270_180 : Coverage :=
@@ -848,11 +854,11 @@ noncomputable def c_s270_20 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s270.20», "f", some 38⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "submit vegetative cover description and post-closure maintenance plan", refs := [⟨UsLaw.Cfr.T40.«s264.280», "a/8", some 8⟩, ⟨UsLaw.Cfr.T40.«s264.280», "c/2", some 12⟩, ⟨UsLaw.Cfr.T40.«s270.14», "b/13", some 38⟩], quote := "A description of the vegetative cover" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.20», "g", some 39⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "explain compliance with § 264.281", cond := ["ignitable or reactive wastes placed in zone"], refs := [⟨UsLaw.Cfr.T40.«s264.281», "", none⟩], quote := "an explanation of how the requirements" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h", some 40⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "explain compliance with § 264.282", cond := ["incompatible wastes placed in same zone"], refs := [⟨UsLaw.Cfr.T40.«s264.282», "", none⟩], quote := "an explanation of how § 264.282" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h/i", some 41⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "submit waste management plan for specified dioxin wastes under § 264.283", refs := [⟨UsLaw.Cfr.T40.«s264.283», "", none⟩], quote := "A waste management plan for EPA" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h/i/1", some 42⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address volume, physical, chemical waste characteristics and migration potential", refs := [⟨UsLaw.Cfr.T40.«s270.20», "h/i", some 41⟩], quote := "The volume, physical, and chemical characteristics" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h/i/2", some 43⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address attenuative properties of underlying and surrounding soils", refs := [⟨UsLaw.Cfr.T40.«s270.20», "h/i", some 41⟩], quote := "The attenuative properties of underlying and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h/i/3", some 44⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address mobilizing properties of co-disposed materials", refs := [⟨UsLaw.Cfr.T40.«s270.20», "h/i", some 41⟩], quote := "The mobilizing properties of other materials" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "h/i/4", some 45⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address effectiveness of additional treatment, design, or monitoring techniques", refs := [⟨UsLaw.Cfr.T40.«s270.20», "h/i", some 41⟩], quote := "The effectiveness of additional treatment, design" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "i", some 41⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "submit waste management plan for specified dioxin wastes under § 264.283", refs := [⟨UsLaw.Cfr.T40.«s264.283», "", none⟩], quote := "A waste management plan for EPA" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "i/1", some 42⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address volume, physical, chemical waste characteristics and migration potential", refs := [⟨UsLaw.Cfr.T40.«s270.20», "i", some 41⟩], quote := "The volume, physical, and chemical characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "i/2", some 43⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address attenuative properties of underlying and surrounding soils", refs := [⟨UsLaw.Cfr.T40.«s270.20», "i", some 41⟩], quote := "The attenuative properties of underlying and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "i/3", some 44⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address mobilizing properties of co-disposed materials", refs := [⟨UsLaw.Cfr.T40.«s270.20», "i", some 41⟩], quote := "The mobilizing properties of other materials" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s270.20», "i/4", some 45⟩, rules := [{ kind := .duty, who := "owners and operators of facilities using land treatment", what := "address effectiveness of additional treatment, design, or monitoring techniques", refs := [⟨UsLaw.Cfr.T40.«s270.20», "i", some 41⟩], quote := "The effectiveness of additional treatment, design" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
 
 noncomputable def c_s270_200 : Coverage :=
@@ -1117,7 +1123,7 @@ noncomputable def c_s270_260 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s270.260», "f", some 5⟩, rules := [{ kind := .effect, who := "standardized permit", what := "§ 270.67 of subpart F applies", refs := [⟨UsLaw.Cfr.T40.«s270.67», "", none⟩], quote := "Subpart F—Special Forms of Permits" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.260», "g", some 6⟩, rules := [{ kind := .effect, who := "standardized permit", what := "subpart G applies to standardized permit", quote := "Subpart G—Interim Status: All sections" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.260», "h", some 7⟩, rules := [{ kind := .exemption, who := "standardized permit", what := "subpart H does not apply", quote := "Subpart H—Remedial Action Plans: Does" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.260», "h/i", some 8⟩, rules := [{ kind := .effect, who := "standardized permit", what := "subpart J applies to standardized permit", quote := "Subpart J—Standardized Permits: All sections" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s270.260», "i", some 8⟩, rules := [{ kind := .effect, who := "standardized permit", what := "subpart J applies to standardized permit", quote := "Subpart J—Standardized Permits: All sections" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s270_27 : Coverage :=
@@ -2367,31 +2373,12 @@ noncomputable def c_s271_21 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s271.21», "h/5", some 54⟩, rules := [{ kind := .duty, who := "State", what := "be authorized for provisions amended by rule in Table 1", quote := "a State must be authorized for the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
 
-noncomputable def c_s271_22 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s271.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "withdraw program approval when State program noncompliant", quote := "The Administrator may withdraw program approval" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/3/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s271.22», "a/4", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def all : List Coverage := [c_s27_43, c_s27_44, c_s27_45, c_s27_46, c_s27_47, c_s27_48, c_s27_5, c_s27_6, c_s27_7, c_s27_8, c_s27_9, c_s270_1, c_s270_10, c_s270_100, c_s270_105, c_s270_11, c_s270_110, c_s270_115, c_s270_12, c_s270_120, c_s270_125, c_s270_13, c_s270_130, c_s270_135, c_s270_14, c_s270_140, c_s270_145, c_s270_15, c_s270_150, c_s270_155, c_s270_16, c_s270_160, c_s270_165, c_s270_17, c_s270_170, c_s270_175, c_s270_18, c_s270_180, c_s270_185, c_s270_19, c_s270_190, c_s270_195, c_s270_2, c_s270_20, c_s270_200, c_s270_205, c_s270_21, c_s270_210, c_s270_215, c_s270_22, c_s270_220, c_s270_225, c_s270_23, c_s270_230, c_s270_235, c_s270_24, c_s270_25, c_s270_250, c_s270_255, c_s270_26, c_s270_260, c_s270_27, c_s270_270, c_s270_275, c_s270_28, c_s270_280, c_s270_29, c_s270_290, c_s270_3, c_s270_30, c_s270_300, c_s270_305, c_s270_31, c_s270_310, c_s270_315, c_s270_32, c_s270_320, c_s270_33, c_s270_4, c_s270_40, c_s270_41, c_s270_42, c_s270_43, c_s270_5, c_s270_50, c_s270_51, c_s270_6, c_s270_60, c_s270_61, c_s270_62, c_s270_63, c_s270_64, c_s270_65, c_s270_66, c_s270_67, c_s270_68, c_s270_70, c_s270_71, c_s270_72, c_s270_73, c_s270_79, c_s270_80, c_s270_85, c_s270_90, c_s270_95, c_s271_1, c_s271_10, c_s271_11, c_s271_12, c_s271_13, c_s271_14, c_s271_15, c_s271_16, c_s271_17, c_s271_18, c_s271_19, c_s271_2, c_s271_20, c_s271_21, c_s271_22]
+noncomputable def all : List Coverage := [c_s27_42, c_s27_43, c_s27_44, c_s27_45, c_s27_46, c_s27_47, c_s27_48, c_s27_5, c_s27_6, c_s27_7, c_s27_8, c_s27_9, c_s270_1, c_s270_10, c_s270_100, c_s270_105, c_s270_11, c_s270_110, c_s270_115, c_s270_12, c_s270_120, c_s270_125, c_s270_13, c_s270_130, c_s270_135, c_s270_14, c_s270_140, c_s270_145, c_s270_15, c_s270_150, c_s270_155, c_s270_16, c_s270_160, c_s270_165, c_s270_17, c_s270_170, c_s270_175, c_s270_18, c_s270_180, c_s270_185, c_s270_19, c_s270_190, c_s270_195, c_s270_2, c_s270_20, c_s270_200, c_s270_205, c_s270_21, c_s270_210, c_s270_215, c_s270_22, c_s270_220, c_s270_225, c_s270_23, c_s270_230, c_s270_235, c_s270_24, c_s270_25, c_s270_250, c_s270_255, c_s270_26, c_s270_260, c_s270_27, c_s270_270, c_s270_275, c_s270_28, c_s270_280, c_s270_29, c_s270_290, c_s270_3, c_s270_30, c_s270_300, c_s270_305, c_s270_31, c_s270_310, c_s270_315, c_s270_32, c_s270_320, c_s270_33, c_s270_4, c_s270_40, c_s270_41, c_s270_42, c_s270_43, c_s270_5, c_s270_50, c_s270_51, c_s270_6, c_s270_60, c_s270_61, c_s270_62, c_s270_63, c_s270_64, c_s270_65, c_s270_66, c_s270_67, c_s270_68, c_s270_70, c_s270_71, c_s270_72, c_s270_73, c_s270_79, c_s270_80, c_s270_85, c_s270_90, c_s270_95, c_s271_1, c_s271_10, c_s271_11, c_s271_12, c_s271_13, c_s271_14, c_s271_15, c_s271_16, c_s271_17, c_s271_18, c_s271_19, c_s271_2, c_s271_20, c_s271_21]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s27_43, c_s27_44, c_s27_45, c_s27_46, c_s27_47, c_s27_48, c_s27_5, c_s27_6, c_s27_7, c_s27_8, c_s27_9, c_s270_1, c_s270_10, c_s270_100, c_s270_105, c_s270_11, c_s270_110, c_s270_115, c_s270_12, c_s270_120, c_s270_125, c_s270_13, c_s270_130, c_s270_135, c_s270_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s27_42, c_s27_43, c_s27_44, c_s27_45, c_s27_46, c_s27_47, c_s27_48, c_s27_5, c_s27_6, c_s27_7, c_s27_8, c_s27_9, c_s270_1, c_s270_10, c_s270_100, c_s270_105, c_s270_11, c_s270_110, c_s270_115, c_s270_12, c_s270_120, c_s270_125, c_s270_13, c_s270_130, c_s270_135, c_s270_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s270_140, c_s270_145, c_s270_15, c_s270_150, c_s270_155, c_s270_16, c_s270_160, c_s270_165, c_s270_17, c_s270_170, c_s270_175, c_s270_18, c_s270_180, c_s270_185, c_s270_19, c_s270_190, c_s270_195, c_s270_2, c_s270_20, c_s270_200, c_s270_205, c_s270_21, c_s270_210, c_s270_215, c_s270_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s270_220, c_s270_225, c_s270_23, c_s270_230, c_s270_235, c_s270_24, c_s270_25, c_s270_250, c_s270_255, c_s270_26, c_s270_260, c_s270_27, c_s270_270, c_s270_275, c_s270_28, c_s270_280, c_s270_29, c_s270_290, c_s270_3, c_s270_30, c_s270_300, c_s270_305, c_s270_31, c_s270_310, c_s270_315, c_s270_32, c_s270_320, c_s270_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s270_4, c_s270_40, c_s270_41, c_s270_42, c_s270_43, c_s270_5, c_s270_50, c_s270_51, c_s270_6, c_s270_60, c_s270_61, c_s270_62, c_s270_63].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok4 : [c_s270_64, c_s270_65, c_s270_66, c_s270_67, c_s270_68, c_s270_70, c_s270_71, c_s270_72, c_s270_73, c_s270_79, c_s270_80, c_s270_85, c_s270_90, c_s270_95, c_s271_1, c_s271_10, c_s271_11, c_s271_12, c_s271_13, c_s271_14, c_s271_15, c_s271_16, c_s271_17, c_s271_18, c_s271_19, c_s271_2, c_s271_20, c_s271_21].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s271_22].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N43

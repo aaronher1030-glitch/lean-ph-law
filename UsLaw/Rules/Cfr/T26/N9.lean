@@ -1460,7 +1460,7 @@ noncomputable def c_s1_907_a__0 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.907(a)-0», "f", some 9⟩, rules := [{ kind := .effect, who := "sales prices", what := "disregard certain sales prices when computing FOGEI under chapter 1", refs := [⟨UsLaw.Cfr.T26.«s1.907(d)-1», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.907(a)-0», "g", some 10⟩, rules := [{ kind := .effect, who := "section 907(e)", what := "provides carryover and carryback rules for FOGEI taxes", refs := [⟨UsLaw.Usc.T26.«s907», "e", some 51⟩, ⟨UsLaw.Cfr.T26.«s1.907(e)-1», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.907(a)-0», "h", some 11⟩, rules := [{ kind := .permission, who := "taxpayer", what := "carry back or forward FOGEI taxes disallowed under section 907(a)", refs := [⟨UsLaw.Usc.T26.«s907», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s1.907(f)-1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.907(a)-0», "h/i", some 12⟩, rules := [{ kind := .purpose, who := "Internal Revenue Service", what := "state statutory authorities under which section 907 regulations are issued", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.907(a)-0», "i", some 12⟩, rules := [{ kind := .purpose, who := "Internal Revenue Service", what := "state statutory authorities under which section 907 regulations are issued", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1_907_a__1 : Coverage :=

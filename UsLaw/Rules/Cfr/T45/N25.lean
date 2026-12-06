@@ -437,7 +437,7 @@ noncomputable def c_s96_66 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s96.66», "g", some 6⟩, rules := [{ kind := .duty, who := "presiding officer", what := "must furnish copy of decision to parties", quote := "presiding officer shall furnish a copy" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s96.66», "h", some 7⟩, rules := [{ kind := .power, who := "presiding officer", what := "may take actions and make rulings to maintain order and fairness", quote := "presiding officer has the power to" },
         { kind := .power, who := "presiding officer", what := "may direct hearing be conducted in any suitable manner", quote := "direct that the hearing be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s96.66», "h/i", some 8⟩, rules := [{ kind := .power, who := "Secretary or presiding officer", what := "may suspend, modify, or waive any provision of this subpart", quote := "power to suspend, modify, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s96.66», "i", some 8⟩, rules := [{ kind := .power, who := "Secretary or presiding officer", what := "may suspend, modify, or waive any provision of this subpart", quote := "power to suspend, modify, or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s96_67 : Coverage :=
@@ -1833,7 +1833,7 @@ noncomputable def c_s98_60 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s98.60», "g/1", some 33⟩, rules := [{ kind := .duty, who := "Lead Agency", what := "use returned funds or program income for approved plan and obligate", cond := ["received during obligation period"], refs := [⟨UsLaw.Cfr.T45.«s98.60», "d", some 9⟩, ⟨UsLaw.Cfr.T45.«s98.60», "e", some 28⟩], quote := "be used for activities specified in" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s98.60», "g/2", some 34⟩, rules := [{ kind := .duty, who := "Lead Agency", what := "return funds or program income received after obligation period to Federal government", cond := ["received after end of obligation period"], refs := [⟨UsLaw.Cfr.T45.«s98.60», "d", some 9⟩, ⟨UsLaw.Cfr.T45.«s98.60», "e", some 28⟩], quote := "be returned to the Federal government." }] },
       { loc := ⟨UsLaw.Cfr.T45.«s98.60», "h", some 35⟩, rules := [{ kind := .permission, who := "child care providers", what := "repay quality improvement loans in cash or in-kind services", refs := [⟨UsLaw.Cfr.T45.«s98.53», "", none⟩], quote := "may be made in cash or" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s98.60», "h/i", some 36⟩, rules := [{ kind := .duty, who := "Lead Agencies", what := "recover child care payments resulting from fraud from responsible party", quote := "Lead Agencies shall recover child care" }] }],
+      { loc := ⟨UsLaw.Cfr.T45.«s98.60», "i", some 36⟩, rules := [{ kind := .duty, who := "Lead Agencies", what := "recover child care payments resulting from fraud from responsible party", quote := "Lead Agencies shall recover child care" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
 
 noncomputable def c_s98_61 : Coverage :=

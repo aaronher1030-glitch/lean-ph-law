@@ -1477,7 +1477,7 @@ noncomputable def c_s80_1081 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s80.1081», "f", some 5⟩, rules := [{ kind := .duty, who := "ship", what := "transmit and receive signals for locating", when := "while at sea", quote := "transmitting and receiving signals for locating" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.1081», "g", some 6⟩, rules := [{ kind := .duty, who := "ship", what := "transmit and receive maritime safety information", when := "while at sea", quote := "transmitting and receiving maritime safety information" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.1081», "h", some 7⟩, rules := [{ kind := .duty, who := "ship", what := "transmit and receive general radiocommunications with shore systems", when := "while at sea", quote := "transmitting and receiving general radiocommunications to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1081», "h/i", some 8⟩, rules := [{ kind := .duty, who := "ship", what := "transmit and receive bridge-to-bridge communications", when := "while at sea", quote := "transmitting and receiving bridge-to-bridge communications" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s80.1081», "i", some 8⟩, rules := [{ kind := .duty, who := "ship", what := "transmit and receive bridge-to-bridge communications", when := "while at sea", quote := "transmitting and receiving bridge-to-bridge communications" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s80_1083 : Coverage :=
@@ -1621,7 +1621,7 @@ noncomputable def c_s80_1099 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s80.1099», "f/2", some 12⟩, rules := [{ kind := .procedure, who := "ship personnel", what := "check battery charge levels at intervals of 30 days or less and log results", refs := [⟨UsLaw.Cfr.T47.«s80.1099», "f", some 10⟩], quote := "Battery charge levels should be checked at" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.1099», "g", some 13⟩, rules := [{ kind := .duty, who := "ship", what := "install accumulator batteries to ensure required service, safety, temperature, and operation", quote := "The accumulator batteries which provide a reserve" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.1099», "h", some 14⟩, rules := [{ kind := .duty, who := "ship", what := "provide means for continuous supply of navigational information to radio installations on power failure", quote := "If an uninterrupted input of information from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1099», "h/i", some 15⟩, rules := [{ kind := .duty, who := "ship", what := "provide uninterruptible power supply or continuous electrical power to sensitive GMDSS equipment", quote := "An uninterruptible power supply or other means" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s80.1099», "i", some 15⟩, rules := [{ kind := .duty, who := "ship", what := "provide uninterruptible power supply or continuous electrical power to sensitive GMDSS equipment", quote := "An uninterruptible power supply or other means" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s80_1101 : Coverage :=

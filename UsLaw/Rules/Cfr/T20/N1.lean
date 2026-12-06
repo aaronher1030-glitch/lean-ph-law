@@ -774,7 +774,7 @@ noncomputable def c_s10_707 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s10.707», "f", some 5⟩, rules := [{ kind := .duty, who := "FECA beneficiary", what := "submit names and relationships of all non-beneficiary plaintiffs to suit or settlement", when := "required to prosecute third party claim", quote := "Submit information regarding the names of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s10.707», "g", some 6⟩, rules := [{ kind := .duty, who := "FECA beneficiary", what := "advise amount and percentage specified for each individual receiving settlement or judgment", when := "portion of recovery was paid to multiple individuals", quote := "advise whether it was indicated in" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s10.707», "h", some 7⟩, rules := [{ kind := .duty, who := "FECA beneficiary", what := "advise whether portion of settlement or judgment was paid in multiple capacities", when := "required to prosecute third party claim", quote := "Advise whether any portion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.707», "h/i", some 8⟩, rules := [{ kind := .duty, who := "FECA beneficiary", what := "pay any required refund", when := "required to prosecute third party claim", quote := "Pay any required refund" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s10.707», "i", some 8⟩, rules := [{ kind := .duty, who := "FECA beneficiary", what := "pay any required refund", when := "required to prosecute third party claim", quote := "Pay any required refund" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s10_708 : Coverage :=

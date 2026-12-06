@@ -144,7 +144,7 @@ noncomputable def c_s684_630 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s684.630», "f", some 11⟩, rules := [{ kind := .prohibition, who := "any person", what := "involve WIOA assistance in political activities", quote := "No assistance provided under WIOA may involve" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s684.630», "g", some 12⟩, rules := [{ kind := .duty, who := "INA program grantee", what := "comply with lobbying restrictions", quote := "INA program grantees must comply with the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s684.630», "h", some 13⟩, rules := [{ kind := .effect, who := "programs under WIOA", what := "subject to 18 U.S.C. 665 and 666", refs := [⟨UsLaw.Usc.T18.«s665», "", none⟩, ⟨UsLaw.Usc.T18.«s666», "", none⟩], quote := "The provisions of 18 U.S.C. 665" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s684.630», "h/i", some 14⟩, rules := [{ kind := .prohibition, who := "financial assistance recipient", what := "engage in discriminatory practices", quote := "Recipients of financial assistance under WIOA sec." },
+      { loc := ⟨UsLaw.Cfr.T20.«s684.630», "i", some 14⟩, rules := [{ kind := .prohibition, who := "financial assistance recipient", what := "engage in discriminatory practices", quote := "Recipients of financial assistance under WIOA sec." },
         { kind := .exemption, who := "INA program grantee", what := "not obligated to serve populations outside boundaries", quote := "INA program grantees are not obligated to" },
         { kind := .permission, who := "INA program grantee", what := "serve eligible individuals outside geographic boundaries", quote := "INA program grantees are not precluded from" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
@@ -554,7 +554,7 @@ noncomputable def c_s685_420 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s685.420», "f", some 5⟩, rules := [{ kind := .duty, who := "grantee's 4-year program plan", what := "describe availability, accessibility, and delivery of local resources", quote := "The availability and accessibility of local" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s685.420», "g", some 6⟩, rules := [{ kind := .duty, who := "grantee's 4-year program plan", what := "describe plan for outreach, career planning, assessment, and delivery", quote := "The plan for providing services including" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s685.420», "h", some 7⟩, rules := [{ kind := .duty, who := "grantee's 4-year program plan", what := "describe methods used to target specific segments of population", quote := "The methods the grantee will use" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s685.420», "h/i", some 8⟩, rules := [{ kind := .duty, who := "grantee's 4-year program plan", what := "describe other information required by Secretary in instructions", refs := [⟨UsLaw.Cfr.T20.«s685.410», "", none⟩], quote := "Such other information as required by" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s685.420», "i", some 8⟩, rules := [{ kind := .duty, who := "grantee's 4-year program plan", what := "describe other information required by Secretary in instructions", refs := [⟨UsLaw.Cfr.T20.«s685.410», "", none⟩], quote := "Such other information as required by" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s685_430 : Coverage :=

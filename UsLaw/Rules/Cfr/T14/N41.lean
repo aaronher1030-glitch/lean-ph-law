@@ -20,6 +20,15 @@ import UsLaw.Usc.T5.S1
 namespace UsLaw.Rules.Cfr.T14.N41
 open UsLaw
 
+noncomputable def c_s1264_135 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s1264.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s1264.135», "", none⟩, rules := [{ kind := .power, who := "presiding officer", what := "require post-hearing briefs or approve voluntary filing", quote := "may require the parties to file post-hearing" },
+        { kind := .duty, who := "presiding officer", what := "fix brief filing deadline within 60 days of transcript", quote := "shall fix the time for filing such" },
+        { kind := .permission, who := "any party", what := "accompany brief with proposed findings and conclusions", quote := "briefs may be accompanied by proposed findings" },
+        { kind := .power, who := "presiding officer", what := "permit reply briefs and grant time extensions for good cause", quote := "may permit the parties to file reply" }] }],
+    worded := [none] }
+
 noncomputable def c_s1264_136 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s1264.136»,
     items := [
@@ -1768,18 +1777,11 @@ noncomputable def c_s13_226 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T14.«s13.226», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "grant motion to withhold information", cond := ["detrimental to safety, contrary to public interest, or nonmandatory"], quote := "must grant the motion to withhold" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s13_227 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s13.227»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s13.227», "", none⟩, rules := [{ kind := .prohibition, who := "agency employee", what := "be called as expert witness for non-FAA party", quote := "may not be called as an" },
-        { kind := .prohibition, who := "agency attorney", what := "call respondent employee as expert witness for FAA", quote := "may not be called by an" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s1264_136, c_s1264_137, c_s1264_138, c_s1264_139, c_s1264_140, c_s1264_141, c_s1264_142, c_s1264_143, c_s1264_144, c_s1264_145, c_s1264_146, c_s1266_100, c_s1266_101, c_s1266_102, c_s1266_104, c_s1271_100, c_s1271_105, c_s1271_110, c_s1271_200, c_s1271_205, c_s1271_210, c_s1271_300, c_s1271_400, c_s1271_405, c_s1271_410, c_s1271_500, c_s1271_600, c_s1271_605, c_s1275_100, c_s1275_101, c_s1275_102, c_s1275_103, c_s1275_104, c_s1275_105, c_s1275_106, c_s1275_107, c_s1275_108, c_s129_1, c_s129_101, c_s129_105, c_s129_107, c_s129_109, c_s129_11, c_s129_111, c_s129_113, c_s129_115, c_s129_117, c_s129_119, c_s129_13, c_s129_14, c_s129_15, c_s129_16, c_s129_17, c_s129_18, c_s129_19, c_s129_20, c_s129_201, c_s129_21, c_s129_22, c_s129_23, c_s129_24, c_s129_25, c_s129_28, c_s129_29, c_s129_5, c_s129_7, c_s129_9, c_s13_1, c_s13_101, c_s13_103, c_s13_105, c_s13_107, c_s13_109, c_s13_11, c_s13_111, c_s13_113, c_s13_115, c_s13_117, c_s13_119, c_s13_121, c_s13_123, c_s13_125, c_s13_127, c_s13_129, c_s13_13, c_s13_131, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_201, c_s13_202, c_s13_203, c_s13_204, c_s13_205, c_s13_206, c_s13_207, c_s13_208, c_s13_209, c_s13_210, c_s13_211, c_s13_212, c_s13_213, c_s13_214, c_s13_215, c_s13_216, c_s13_217, c_s13_218, c_s13_219, c_s13_220, c_s13_221, c_s13_222, c_s13_223, c_s13_224, c_s13_225, c_s13_226, c_s13_227]
+noncomputable def all : List Coverage := [c_s1264_135, c_s1264_136, c_s1264_137, c_s1264_138, c_s1264_139, c_s1264_140, c_s1264_141, c_s1264_142, c_s1264_143, c_s1264_144, c_s1264_145, c_s1264_146, c_s1266_100, c_s1266_101, c_s1266_102, c_s1266_104, c_s1271_100, c_s1271_105, c_s1271_110, c_s1271_200, c_s1271_205, c_s1271_210, c_s1271_300, c_s1271_400, c_s1271_405, c_s1271_410, c_s1271_500, c_s1271_600, c_s1271_605, c_s1275_100, c_s1275_101, c_s1275_102, c_s1275_103, c_s1275_104, c_s1275_105, c_s1275_106, c_s1275_107, c_s1275_108, c_s129_1, c_s129_101, c_s129_105, c_s129_107, c_s129_109, c_s129_11, c_s129_111, c_s129_113, c_s129_115, c_s129_117, c_s129_119, c_s129_13, c_s129_14, c_s129_15, c_s129_16, c_s129_17, c_s129_18, c_s129_19, c_s129_20, c_s129_201, c_s129_21, c_s129_22, c_s129_23, c_s129_24, c_s129_25, c_s129_28, c_s129_29, c_s129_5, c_s129_7, c_s129_9, c_s13_1, c_s13_101, c_s13_103, c_s13_105, c_s13_107, c_s13_109, c_s13_11, c_s13_111, c_s13_113, c_s13_115, c_s13_117, c_s13_119, c_s13_121, c_s13_123, c_s13_125, c_s13_127, c_s13_129, c_s13_13, c_s13_131, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_201, c_s13_202, c_s13_203, c_s13_204, c_s13_205, c_s13_206, c_s13_207, c_s13_208, c_s13_209, c_s13_210, c_s13_211, c_s13_212, c_s13_213, c_s13_214, c_s13_215, c_s13_216, c_s13_217, c_s13_218, c_s13_219, c_s13_220, c_s13_221, c_s13_222, c_s13_223, c_s13_224, c_s13_225, c_s13_226]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1264_136, c_s1264_137, c_s1264_138, c_s1264_139, c_s1264_140, c_s1264_141, c_s1264_142, c_s1264_143, c_s1264_144, c_s1264_145, c_s1264_146, c_s1266_100, c_s1266_101, c_s1266_102, c_s1266_104, c_s1271_100, c_s1271_105, c_s1271_110, c_s1271_200, c_s1271_205, c_s1271_210, c_s1271_300, c_s1271_400, c_s1271_405, c_s1271_410, c_s1271_500, c_s1271_600, c_s1271_605, c_s1275_100, c_s1275_101, c_s1275_102, c_s1275_103, c_s1275_104, c_s1275_105, c_s1275_106, c_s1275_107, c_s1275_108, c_s129_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1264_135, c_s1264_136, c_s1264_137, c_s1264_138, c_s1264_139, c_s1264_140, c_s1264_141, c_s1264_142, c_s1264_143, c_s1264_144, c_s1264_145, c_s1264_146, c_s1266_100, c_s1266_101, c_s1266_102, c_s1266_104, c_s1271_100, c_s1271_105, c_s1271_110, c_s1271_200, c_s1271_205, c_s1271_210, c_s1271_300, c_s1271_400, c_s1271_405, c_s1271_410, c_s1271_500, c_s1271_600, c_s1271_605, c_s1275_100, c_s1275_101, c_s1275_102, c_s1275_103, c_s1275_104, c_s1275_105, c_s1275_106, c_s1275_107, c_s1275_108, c_s129_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s129_101, c_s129_105, c_s129_107, c_s129_109, c_s129_11, c_s129_111, c_s129_113, c_s129_115, c_s129_117, c_s129_119, c_s129_13, c_s129_14, c_s129_15, c_s129_16, c_s129_17, c_s129_18, c_s129_19, c_s129_20, c_s129_201, c_s129_21, c_s129_22, c_s129_23, c_s129_24, c_s129_25, c_s129_28, c_s129_29, c_s129_5, c_s129_7, c_s129_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s13_1, c_s13_101, c_s13_103, c_s13_105, c_s13_107, c_s13_109, c_s13_11, c_s13_111, c_s13_113, c_s13_115, c_s13_117, c_s13_119, c_s13_121, c_s13_123, c_s13_125, c_s13_127, c_s13_129, c_s13_13, c_s13_131, c_s13_15, c_s13_16, c_s13_17, c_s13_18, c_s13_19, c_s13_2, c_s13_20, c_s13_201, c_s13_202, c_s13_203, c_s13_204, c_s13_205, c_s13_206, c_s13_207, c_s13_208, c_s13_209, c_s13_210, c_s13_211, c_s13_212, c_s13_213, c_s13_214].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s13_215, c_s13_216, c_s13_217, c_s13_218, c_s13_219, c_s13_220, c_s13_221, c_s13_222, c_s13_223, c_s13_224, c_s13_225, c_s13_226, c_s13_227].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s13_215, c_s13_216, c_s13_217, c_s13_218, c_s13_219, c_s13_220, c_s13_221, c_s13_222, c_s13_223, c_s13_224, c_s13_225, c_s13_226].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N41

@@ -9,6 +9,12 @@ import UsLaw.Cfr.T40.S77
 namespace UsLaw.Rules.Cfr.T40.N64
 open UsLaw
 
+noncomputable def c_s421_1 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s421.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s421.1», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to specified primary and secondary metals facilities discharging pollutants", quote := "This part applies to facilities producing primary" }] }],
+    worded := [none] }
+
 noncomputable def c_s421_10 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s421.10»,
     items := [
@@ -2096,31 +2102,11 @@ noncomputable def c_s1065_415 : Coverage :=
         { kind := .duty, who := "tester", what := "evenly space tests throughout durability period", exc := ["EPA approves otherwise"], quote := "Evenly space any tests between the" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1065_5 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s1065.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a", some 0⟩, rules := [{ kind := .other, who := "EPA", what := "specifies general brake-specific emission measurement procedures", refs := [⟨UsLaw.Cfr.T40.«s1065.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/4", some 4⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/5", some 5⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/6", some 6⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/7", some 7⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/8", some 8⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/9", some 9⟩, ⟨UsLaw.Cfr.T40.«s1065.5», "a/10", some 10⟩], quote := "specifies procedures that apply generally to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "tester", what := "measure all exhaust constituents subject to standards", quote := "Measure all exhaust constituents that are" },
-        { kind := .permission, who := "tester", what := "omit measurement of N2O and CH4", exc := ["subject to N2O or CH4 standard"], quote := "you may omit the measurement of" },
-        { kind := .duty, who := "tester", what := "provide information/data for estimating emission rates", cond := ["omitting N2O and CH4 measurement"], quote := "you must provide other information and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/9", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "a/10", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "b", some 11⟩, rules := [{ kind := .duty, who := "tester", what := "comply with standard-setting part specifications", cond := ["conflict between standard-setting part and 1065"], quote := "you must comply with the specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1065.5», "c", some 12⟩, rules := [{ kind := .other, who := "EPA", what := "outlines testing specification divisions across subparts", quote := "following table shows how this part" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def all : List Coverage := [c_s421_10, c_s421_100, c_s421_101, c_s421_102, c_s421_103, c_s421_104, c_s421_105, c_s421_106, c_s421_11, c_s421_110, c_s421_111, c_s421_112, c_s421_113, c_s421_114, c_s421_115, c_s421_116, c_s421_12, c_s421_120, c_s421_121, c_s421_122, c_s421_123, c_s421_124, c_s421_125, c_s421_126, c_s421_13, c_s421_130, c_s421_131, c_s421_132, c_s421_133, c_s421_134, c_s421_135, c_s421_136, c_s421_140, c_s421_141, c_s421_142, c_s421_143, c_s421_144, c_s421_146, c_s421_15, c_s421_150, c_s421_151, c_s421_152, c_s421_153, c_s421_154, c_s421_156, c_s421_16, c_s421_180, c_s421_181, c_s421_182, c_s421_183, c_s421_184, c_s421_185, c_s421_186, c_s421_190, c_s421_191, c_s1065_205, c_s1065_210, c_s1065_215, c_s1065_220, c_s1065_225, c_s1065_230, c_s1065_240, c_s1065_245, c_s1065_247, c_s1065_248, c_s1065_25, c_s1065_250, c_s1065_255, c_s1065_257, c_s1065_260, c_s1065_265, c_s1065_266, c_s1065_267, c_s1065_269, c_s1065_270, c_s1065_272, c_s1065_274, c_s1065_275, c_s1065_277, c_s1065_280, c_s1065_284, c_s1065_290, c_s1065_295, c_s1065_298, c_s1065_301, c_s1065_303, c_s1065_305, c_s1065_307, c_s1065_308, c_s1065_309, c_s1065_310, c_s1065_315, c_s1065_320, c_s1065_325, c_s1065_330, c_s1065_340, c_s1065_341, c_s1065_342, c_s1065_345, c_s1065_350, c_s1065_355, c_s1065_357, c_s1065_360, c_s1065_362, c_s1065_365, c_s1065_366, c_s1065_369, c_s1065_370, c_s1065_372, c_s1065_375, c_s1065_376, c_s1065_377, c_s1065_378, c_s1065_390, c_s1065_395, c_s1065_401, c_s1065_405, c_s1065_410, c_s1065_415, c_s1065_5]
+noncomputable def all : List Coverage := [c_s421_1, c_s421_10, c_s421_100, c_s421_101, c_s421_102, c_s421_103, c_s421_104, c_s421_105, c_s421_106, c_s421_11, c_s421_110, c_s421_111, c_s421_112, c_s421_113, c_s421_114, c_s421_115, c_s421_116, c_s421_12, c_s421_120, c_s421_121, c_s421_122, c_s421_123, c_s421_124, c_s421_125, c_s421_126, c_s421_13, c_s421_130, c_s421_131, c_s421_132, c_s421_133, c_s421_134, c_s421_135, c_s421_136, c_s421_140, c_s421_141, c_s421_142, c_s421_143, c_s421_144, c_s421_146, c_s421_15, c_s421_150, c_s421_151, c_s421_152, c_s421_153, c_s421_154, c_s421_156, c_s421_16, c_s421_180, c_s421_181, c_s421_182, c_s421_183, c_s421_184, c_s421_185, c_s421_186, c_s421_190, c_s421_191, c_s1065_205, c_s1065_210, c_s1065_215, c_s1065_220, c_s1065_225, c_s1065_230, c_s1065_240, c_s1065_245, c_s1065_247, c_s1065_248, c_s1065_25, c_s1065_250, c_s1065_255, c_s1065_257, c_s1065_260, c_s1065_265, c_s1065_266, c_s1065_267, c_s1065_269, c_s1065_270, c_s1065_272, c_s1065_274, c_s1065_275, c_s1065_277, c_s1065_280, c_s1065_284, c_s1065_290, c_s1065_295, c_s1065_298, c_s1065_301, c_s1065_303, c_s1065_305, c_s1065_307, c_s1065_308, c_s1065_309, c_s1065_310, c_s1065_315, c_s1065_320, c_s1065_325, c_s1065_330, c_s1065_340, c_s1065_341, c_s1065_342, c_s1065_345, c_s1065_350, c_s1065_355, c_s1065_357, c_s1065_360, c_s1065_362, c_s1065_365, c_s1065_366, c_s1065_369, c_s1065_370, c_s1065_372, c_s1065_375, c_s1065_376, c_s1065_377, c_s1065_378, c_s1065_390, c_s1065_395, c_s1065_401, c_s1065_405, c_s1065_410, c_s1065_415]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s421_10, c_s421_100, c_s421_101, c_s421_102, c_s421_103, c_s421_104, c_s421_105, c_s421_106, c_s421_11, c_s421_110, c_s421_111, c_s421_112, c_s421_113, c_s421_114, c_s421_115, c_s421_116, c_s421_12, c_s421_120, c_s421_121, c_s421_122, c_s421_123, c_s421_124, c_s421_125, c_s421_126, c_s421_13, c_s421_130, c_s421_131, c_s421_132, c_s421_133, c_s421_134, c_s421_135, c_s421_136, c_s421_140, c_s421_141, c_s421_142, c_s421_143, c_s421_144, c_s421_146, c_s421_15, c_s421_150, c_s421_151, c_s421_152].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s421_1, c_s421_10, c_s421_100, c_s421_101, c_s421_102, c_s421_103, c_s421_104, c_s421_105, c_s421_106, c_s421_11, c_s421_110, c_s421_111, c_s421_112, c_s421_113, c_s421_114, c_s421_115, c_s421_116, c_s421_12, c_s421_120, c_s421_121, c_s421_122, c_s421_123, c_s421_124, c_s421_125, c_s421_126, c_s421_13, c_s421_130, c_s421_131, c_s421_132, c_s421_133, c_s421_134, c_s421_135, c_s421_136, c_s421_140, c_s421_141, c_s421_142, c_s421_143, c_s421_144, c_s421_146, c_s421_15, c_s421_150, c_s421_151, c_s421_152].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s421_153, c_s421_154, c_s421_156, c_s421_16, c_s421_180, c_s421_181, c_s421_182, c_s421_183, c_s421_184, c_s421_185, c_s421_186, c_s421_190, c_s421_191, c_s1065_205, c_s1065_210, c_s1065_215, c_s1065_220, c_s1065_225, c_s1065_230, c_s1065_240, c_s1065_245, c_s1065_247, c_s1065_248, c_s1065_25, c_s1065_250, c_s1065_255, c_s1065_257, c_s1065_260, c_s1065_265, c_s1065_266, c_s1065_267, c_s1065_269, c_s1065_270, c_s1065_272, c_s1065_274, c_s1065_275, c_s1065_277, c_s1065_280, c_s1065_284, c_s1065_290, c_s1065_295, c_s1065_298, c_s1065_301, c_s1065_303, c_s1065_305, c_s1065_307].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s1065_308, c_s1065_309, c_s1065_310, c_s1065_315, c_s1065_320, c_s1065_325, c_s1065_330, c_s1065_340, c_s1065_341, c_s1065_342, c_s1065_345, c_s1065_350, c_s1065_355, c_s1065_357, c_s1065_360, c_s1065_362].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1065_365, c_s1065_366, c_s1065_369, c_s1065_370, c_s1065_372, c_s1065_375, c_s1065_376, c_s1065_377, c_s1065_378, c_s1065_390, c_s1065_395, c_s1065_401, c_s1065_405, c_s1065_410, c_s1065_415, c_s1065_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1065_365, c_s1065_366, c_s1065_369, c_s1065_370, c_s1065_372, c_s1065_375, c_s1065_376, c_s1065_377, c_s1065_378, c_s1065_390, c_s1065_395, c_s1065_401, c_s1065_405, c_s1065_410, c_s1065_415].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N64

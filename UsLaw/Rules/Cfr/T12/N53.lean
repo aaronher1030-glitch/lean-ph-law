@@ -165,7 +165,7 @@ noncomputable def c_s19_221 : Coverage :=
         { kind := .duty, who := "each party", what := "bear own electronic presentation costs", exc := ["parties agree to another cost allocation"], quote := "each party will be responsible for its" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s19.221», "g/4", some 21⟩, rules := [{ kind := .power, who := "presiding officer", what := "continue hearing following oral proceedings for additional submissions", quote := "presiding officer(s) may order that the" },
         { kind := .duty, who := "presiding officer", what := "make recommendation to OCC within 20 calendar days", quote := "presiding officer(s) will make a recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s19.221», "h/i", some 23⟩, rules := [{ kind := .duty, who := "OCC", what := "decide reclassification within 60 calendar days and notify institution", quote := "OCC will decide whether to reclassify the" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s19.221», "i", some 23⟩, rules := [{ kind := .duty, who := "OCC", what := "decide reclassification within 60 calendar days and notify institution", quote := "OCC will decide whether to reclassify the" }] }],
     worded := [some 0, some 3, some 4, some 5, some 8, some 9, some 10, some 21, some 23] }
 
 noncomputable def c_s19_222 : Coverage :=

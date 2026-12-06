@@ -1572,7 +1572,7 @@ noncomputable def c_s701_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s701.6», "g", some 13⟩, rules := [{ kind := .duty, who := "National Library Service for the Blind and Print Disabled", what := "maintain and directly loan accessible music scores and materials", quote := "maintains a special collection of accessible" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s701.6», "h", some 14⟩, rules := [{ kind := .power, who := "Librarian of Congress", what := "provide accessible works online to Marrakesh Treaty authorized entities", refs := [⟨UsLaw.Usc.T2.«s135a», "", none⟩], quote := "authorized by Public Law 116-94" },
         { kind := .duty, who := "Librarian of Congress", what := "comply with and contractually require compliance with 17 U.S.C. 121A", refs := [⟨UsLaw.Usc.T17.«s121A», "", none⟩], quote := "Librarian shall comply with section 121A" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s701.6», "h/i", some 15⟩, rules := [{ kind := .other, who := "person", what := "contact Director of NLS for more information", quote := "contact the Director, National Library Service" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s701.6», "i", some 15⟩, rules := [{ kind := .other, who := "person", what := "contact Director of NLS for more information", quote := "contact the Director, National Library Service" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s701_7 : Coverage :=
@@ -2036,7 +2036,7 @@ noncomputable def c_s71_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s71.13», "f", some 5⟩, rules := [{ kind := .exemption, who := "person entering Great Smoky Mountains", what := "no entrance fee charged unless charged at main entrances", quote := "No entrance fee shall be charged at" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s71.13», "g", some 6⟩, rules := [{ kind := .exemption, who := "person under 16", what := "no entrance fee charged", quote := "No entrance fees shall be charged for" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s71.13», "h", some 7⟩, rules := [{ kind := .exemption, who := "foreign visitor with valid passport", what := "no entrance fee charged", when := "until July 12, 1975", quote := "Until July 12, 1975, no" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s71.13», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "person with right to hunt or fish", what := "no entrance fee charged", quote := "No entrance fees shall be charged persons" }] }],
+      { loc := ⟨UsLaw.Cfr.T36.«s71.13», "i", some 8⟩, rules := [{ kind := .exemption, who := "person with right to hunt or fish", what := "no entrance fee charged", quote := "No entrance fees shall be charged persons" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s71_14 : Coverage :=

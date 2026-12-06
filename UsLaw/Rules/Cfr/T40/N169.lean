@@ -10,6 +10,21 @@ import UsLaw.Usc.T42.S20
 namespace UsLaw.Rules.Cfr.T40.N169
 open UsLaw
 
+noncomputable def c_s144_84 : Coverage :=
+  { sec := UsLaw.Cfr.T40.«s144.84»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "a", some 0⟩, rules := [{ kind := .permission, who := "Class V well owner or operator", what := "inject without individual permit under rule authorization", exc := ["falls within exception under paragraph (b)"], refs := [⟨UsLaw.Cfr.T40.«s144.82», "b", some 3⟩, ⟨UsLaw.Cfr.T40.«s144.84», "b", some 1⟩], quote := "injection activity is “authorized by rule,”" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Class V well owner or operator", what := "well authorization expires for fluid movement noncompliance", refs := [⟨UsLaw.Cfr.T40.«s144.12», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s144.82», "a", some 0⟩], quote := "fail to comply with the prohibition" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Class V well owner or operator", what := "well authorization expires for cesspool or specified MVDW", quote := "own or operate a Class V" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/3/i", some 5⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well upon failing timely permit application submission", quote := "prohibited from injecting into your well" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/3/ii", some 6⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well upon effective date of permit denial", quote := "Upon the effective date of permit" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well until inventory requirements are complied with", refs := [⟨UsLaw.Cfr.T40.«s144.83», "a", some 0⟩], quote := "prohibited from injecting into your well until" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/5", some 8⟩, rules := [{ kind := .prohibition, who := "DI State Class V well owner or operator", what := "inject into well until getting permit after request default", refs := [⟨UsLaw.Cfr.T40.«s144.83», "b", some 22⟩], quote := "prohibited from injecting into your well until you" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
 noncomputable def c_s144_85 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s144.85»,
     items := [
@@ -104,7 +119,7 @@ noncomputable def c_s145_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s145.1», "h", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "delegate primary UIC enforcement responsibility to eligible Indian Tribes", quote := "delegate primary enforcement responsibility for the" },
         { kind := .duty, who := "Indian Tribe", what := "establish eligibility to be treated as State before applying", quote := "Indian Tribe must establish its eligibility" },
         { kind := .effect, who := "Indian Tribe", what := "UIC requirements applying to States apply to eligible Indian Tribes", exc := ["specifically noted otherwise"], quote := "also apply to Indian Tribes except" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s145.1», "h/i", some 10⟩, rules := [{ kind := .duty, who := "State", what := "submit Class VI primacy application under subpart C and meet part requirements", quote := "submit a primacy application in accordance" },
+      { loc := ⟨UsLaw.Cfr.T40.«s145.1», "i", some 10⟩, rules := [{ kind := .duty, who := "State", what := "submit Class VI primacy application under subpart C and meet part requirements", quote := "submit a primacy application in accordance" },
         { kind := .permission, who := "State", what := "apply for primary enforcement responsibility for Class VI wells independently", quote := "States may apply for primary enforcement" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
@@ -1240,7 +1255,7 @@ noncomputable def c_s146_69 : Coverage :=
 noncomputable def c_s146_7 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s146.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s146.7», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "consider listed criteria in determining corrective action adequacy", refs := [⟨UsLaw.Cfr.T40.«s144.55», "", none⟩, ⟨UsLaw.Cfr.T40.«s146.7», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s146.7», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s146.7», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s146.7», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s146.7», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s146.7», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s146.7», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s146.7», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s146.7», "h/i", some 8⟩], quote := "criteria and factors shall be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s146.7», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "consider listed criteria in determining corrective action adequacy", refs := [⟨UsLaw.Cfr.T40.«s144.55», "", none⟩, ⟨UsLaw.Cfr.T40.«s146.7», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s146.7», "b", some 1⟩, ⟨UsLaw.Cfr.T40.«s146.7», "c", some 2⟩, ⟨UsLaw.Cfr.T40.«s146.7», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s146.7», "e", some 4⟩, ⟨UsLaw.Cfr.T40.«s146.7», "f", some 5⟩, ⟨UsLaw.Cfr.T40.«s146.7», "g", some 6⟩, ⟨UsLaw.Cfr.T40.«s146.7», "h", some 7⟩, ⟨UsLaw.Cfr.T40.«s146.7», "i", some 8⟩], quote := "criteria and factors shall be considered" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "c", some 2⟩, rules := [] },
@@ -1249,7 +1264,7 @@ noncomputable def c_s146_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s146.7», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s146.7», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s146.7», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s146_70 : Coverage :=
@@ -2441,20 +2456,12 @@ noncomputable def c_s147_1550 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s147.1550», "d", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s147_1551 : Coverage :=
-  { sec := UsLaw.Cfr.T40.«s147.1551»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T40.«s147.1551», "a", some 0⟩, rules := [{ kind := .effect, who := "EPA", what := "administers UIC program for Indian lands", scope := "Indian lands in New Jersey", quote := "The UIC program for all classes" },
-        { kind := .duty, who := "injection well owners and operators, and EPA", what := "comply with specified UIC program requirements", scope := "Indian lands in New Jersey", quote := "Injection well owners and operators, and" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s147.1551», "b", some 1⟩, rules := [{ kind := .effect, who := "UIC program for Indian lands in New Jersey", what := "takes effect on November 25, 1988", scope := "Indian lands in New Jersey", quote := "The effective date of the UIC" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def all : List Coverage := [c_s144_85, c_s144_86, c_s144_87, c_s144_88, c_s144_89, c_s145_1, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_25, c_s145_31, c_s145_32, c_s145_33, c_s145_34, c_s145_52, c_s145_56, c_s145_58, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13, c_s146_14, c_s146_15, c_s146_16, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_34, c_s146_4, c_s146_5, c_s146_51, c_s146_6, c_s146_61, c_s146_62, c_s146_63, c_s146_64, c_s146_65, c_s146_66, c_s146_67, c_s146_68, c_s146_69, c_s146_7, c_s146_70, c_s146_71, c_s146_72, c_s146_73, c_s146_8, c_s146_81, c_s146_82, c_s146_83, c_s146_84, c_s146_85, c_s146_86, c_s146_87, c_s146_88, c_s146_89, c_s146_9, c_s146_90, c_s146_91, c_s146_92, c_s146_93, c_s146_94, c_s146_95, c_s147_1, c_s147_100, c_s147_1000, c_s147_1001, c_s147_101, c_s147_102, c_s147_103, c_s147_104, c_s147_1050, c_s147_1053, c_s147_1100, c_s147_1101, c_s147_1150, c_s147_1151, c_s147_1153, c_s147_1154, c_s147_1155, c_s147_1201, c_s147_1210, c_s147_1250, c_s147_1251, c_s147_1252, c_s147_1300, c_s147_1301, c_s147_1303, c_s147_1350, c_s147_1351, c_s147_1352, c_s147_1353, c_s147_1354, c_s147_1355, c_s147_1400, c_s147_1401, c_s147_1403, c_s147_1450, c_s147_1451, c_s147_1453, c_s147_1454, c_s147_150, c_s147_1500, c_s147_1501, c_s147_151, c_s147_1550, c_s147_1551]
+noncomputable def all : List Coverage := [c_s144_84, c_s144_85, c_s144_86, c_s144_87, c_s144_88, c_s144_89, c_s145_1, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_25, c_s145_31, c_s145_32, c_s145_33, c_s145_34, c_s145_52, c_s145_56, c_s145_58, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13, c_s146_14, c_s146_15, c_s146_16, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_34, c_s146_4, c_s146_5, c_s146_51, c_s146_6, c_s146_61, c_s146_62, c_s146_63, c_s146_64, c_s146_65, c_s146_66, c_s146_67, c_s146_68, c_s146_69, c_s146_7, c_s146_70, c_s146_71, c_s146_72, c_s146_73, c_s146_8, c_s146_81, c_s146_82, c_s146_83, c_s146_84, c_s146_85, c_s146_86, c_s146_87, c_s146_88, c_s146_89, c_s146_9, c_s146_90, c_s146_91, c_s146_92, c_s146_93, c_s146_94, c_s146_95, c_s147_1, c_s147_100, c_s147_1000, c_s147_1001, c_s147_101, c_s147_102, c_s147_103, c_s147_104, c_s147_1050, c_s147_1053, c_s147_1100, c_s147_1101, c_s147_1150, c_s147_1151, c_s147_1153, c_s147_1154, c_s147_1155, c_s147_1201, c_s147_1210, c_s147_1250, c_s147_1251, c_s147_1252, c_s147_1300, c_s147_1301, c_s147_1303, c_s147_1350, c_s147_1351, c_s147_1352, c_s147_1353, c_s147_1354, c_s147_1355, c_s147_1400, c_s147_1401, c_s147_1403, c_s147_1450, c_s147_1451, c_s147_1453, c_s147_1454, c_s147_150, c_s147_1500, c_s147_1501, c_s147_151, c_s147_1550]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s144_85, c_s144_86, c_s144_87, c_s144_88, c_s144_89, c_s145_1, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_25, c_s145_31, c_s145_32, c_s145_33, c_s145_34, c_s145_52, c_s145_56, c_s145_58, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13, c_s146_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s146_15, c_s146_16, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_34, c_s146_4, c_s146_5, c_s146_51, c_s146_6, c_s146_61, c_s146_62, c_s146_63, c_s146_64, c_s146_65].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s146_66, c_s146_67, c_s146_68, c_s146_69, c_s146_7, c_s146_70, c_s146_71, c_s146_72, c_s146_73, c_s146_8, c_s146_81, c_s146_82, c_s146_83, c_s146_84, c_s146_85].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s146_86, c_s146_87, c_s146_88, c_s146_89, c_s146_9, c_s146_90, c_s146_91, c_s146_92, c_s146_93, c_s146_94, c_s146_95, c_s147_1, c_s147_100, c_s147_1000, c_s147_1001, c_s147_101, c_s147_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s147_103, c_s147_104, c_s147_1050, c_s147_1053, c_s147_1100, c_s147_1101, c_s147_1150, c_s147_1151, c_s147_1153, c_s147_1154, c_s147_1155, c_s147_1201, c_s147_1210, c_s147_1250, c_s147_1251, c_s147_1252, c_s147_1300, c_s147_1301, c_s147_1303, c_s147_1350, c_s147_1351, c_s147_1352, c_s147_1353, c_s147_1354, c_s147_1355, c_s147_1400, c_s147_1401, c_s147_1403, c_s147_1450, c_s147_1451, c_s147_1453, c_s147_1454, c_s147_150, c_s147_1500, c_s147_1501, c_s147_151, c_s147_1550, c_s147_1551].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s144_84, c_s144_85, c_s144_86, c_s144_87, c_s144_88, c_s144_89, c_s145_1, c_s145_11, c_s145_12, c_s145_13, c_s145_14, c_s145_2, c_s145_21, c_s145_22, c_s145_23, c_s145_24, c_s145_25, c_s145_31, c_s145_32, c_s145_33, c_s145_34, c_s145_52, c_s145_56, c_s145_58, c_s146_1, c_s146_10, c_s146_11, c_s146_12, c_s146_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s146_14, c_s146_15, c_s146_16, c_s146_2, c_s146_21, c_s146_22, c_s146_23, c_s146_24, c_s146_3, c_s146_31, c_s146_32, c_s146_33, c_s146_34, c_s146_4, c_s146_5, c_s146_51, c_s146_6, c_s146_61, c_s146_62, c_s146_63, c_s146_64].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s146_65, c_s146_66, c_s146_67, c_s146_68, c_s146_69, c_s146_7, c_s146_70, c_s146_71, c_s146_72, c_s146_73, c_s146_8, c_s146_81, c_s146_82, c_s146_83, c_s146_84].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s146_85, c_s146_86, c_s146_87, c_s146_88, c_s146_89, c_s146_9, c_s146_90, c_s146_91, c_s146_92, c_s146_93, c_s146_94, c_s146_95].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s147_1, c_s147_100, c_s147_1000, c_s147_1001, c_s147_101, c_s147_102, c_s147_103, c_s147_104, c_s147_1050, c_s147_1053, c_s147_1100, c_s147_1101, c_s147_1150, c_s147_1151, c_s147_1153, c_s147_1154, c_s147_1155, c_s147_1201, c_s147_1210, c_s147_1250, c_s147_1251, c_s147_1252, c_s147_1300, c_s147_1301, c_s147_1303, c_s147_1350, c_s147_1351, c_s147_1352, c_s147_1353, c_s147_1354, c_s147_1355, c_s147_1400, c_s147_1401, c_s147_1403, c_s147_1450, c_s147_1451, c_s147_1453, c_s147_1454, c_s147_150, c_s147_1500, c_s147_1501, c_s147_151, c_s147_1550].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T40.N169

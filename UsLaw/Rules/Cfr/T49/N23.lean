@@ -588,7 +588,7 @@ noncomputable def c_s246_207 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s246.207», "g/2", some 29⟩, rules := [{ kind := .exemption, who := "certified signal employee", what := "exempt from carrying/displaying certificate", cond := ["certificate lost/damaged and awaiting replacement"], refs := [⟨UsLaw.Cfr.T49.«s246.207», "e", some 19⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s246.207», "h", some 30⟩, rules := [{ kind := .duty, who := "person", what := "notify railroad if work exceeds limitations", when := "called to work exceeding limitations", refs := [⟨UsLaw.Cfr.T49.«s246.207», "h", some 30⟩], quote := "" },
         { kind := .prohibition, who := "railroad", what := "require work exceeding certificate limitations", refs := [⟨UsLaw.Cfr.T49.«s246.207», "h", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s246.207», "h/i", some 31⟩, rules := [{ kind := .other, who := "certified signal employee", what := "safety rule compliance duties unaffected", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s246.207», "i", some 31⟩, rules := [{ kind := .other, who := "certified signal employee", what := "safety rule compliance duties unaffected", quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
 noncomputable def c_s246_213 : Coverage :=

@@ -1160,7 +1160,7 @@ noncomputable def c_s219_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s219.11», "f", some 17⟩, rules := [{ kind := .effect, who := "deceased employee", what := "deemed to have consented to specimen removal", cond := ["employee dies within 12 hours of accident"], when := "within 12 hours of that accident", quote := "deemed to have consented to the removal" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s219.11», "g", some 18⟩, rules := [{ kind := .duty, who := "supervisor of regulated employees", what := "be trained in alcohol and drug influence signs", exc := ["working supervisor who is co-worker"], refs := [⟨UsLaw.Cfr.T49.«s219.5», "", none⟩], quote := "must be trained in the signs and" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s219.11», "h", some 19⟩, rules := [{ kind := .prohibition, who := "railroad", what := "perform additional testing on specimens provided under this part", quote := "no such testing may be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.11», "h/i", some 20⟩, rules := [{ kind := .permission, who := "foreign railroad", what := "conduct required testing in home country complying with part", quote := "may conduct such tests in its home" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s219.11», "i", some 20⟩, rules := [{ kind := .permission, who := "foreign railroad", what := "conduct required testing in home country complying with part", quote := "may conduct such tests in its home" }] }],
     worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s219_12 : Coverage :=
@@ -1359,7 +1359,7 @@ noncomputable def c_s219_211 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s219.211», "g/3", some 11⟩, rules := [{ kind := .effect, who := "provision", what := "not authorize holding employee out of service pending results", quote := "does not authorize holding any employee" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s219.211», "h", some 12⟩, rules := [{ kind := .duty, who := "railroad", what := "retain each specimen for required period", exc := ["provided in § 219.201"], refs := [⟨UsLaw.Cfr.T49.«s219.201», "", none⟩], quote := "is retained for not less than" },
         { kind := .permission, who := "FRA", what := "make post-mortem specimens available to NTSB on request", quote := "Post-mortem specimens may be made available" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.211», "h/i", some 13⟩, rules := [{ kind := .permission, who := "employee", what := "request retest of PAT testing specimen", when := "within 60 days of receipt", refs := [⟨UsLaw.Cfr.T49.«s40.3», "", none⟩], quote := "employee may, within 60 days" },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.211», "i", some 13⟩, rules := [{ kind := .permission, who := "employee", what := "request retest of PAT testing specimen", when := "within 60 days of receipt", refs := [⟨UsLaw.Cfr.T49.«s40.3», "", none⟩], quote := "employee may, within 60 days" },
         { kind := .duty, who := "FRA", what := "identify qualified referee laboratory and report corroborative result", cond := ["referee laboratory detects levels above LOD"], refs := [⟨UsLaw.Cfr.T49.«s40.3», "", none⟩], quote := "FRA will identify and select" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
 

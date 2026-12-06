@@ -1393,7 +1393,7 @@ noncomputable def c_s1_219_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.219-2», "f", some 11⟩, rules := [{ kind := .exemption, who := "electing individual", what := "not an active participant for elected non-participation year", quote := "not an active participant under a plan" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.219-2», "g", some 12⟩, rules := [{ kind := .effect, who := "provisions of section 1.219-2", what := "apply to determinations under section 220", refs := [⟨UsLaw.Usc.T26.«s220», "", none⟩], quote := "apply in determining whether an individual or" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.219-2», "h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.219-2», "h/i", some 14⟩, rules := [{ kind := .effect, who := "section 1.219-2", what := "effective for taxable years beginning after December 31, 1978", when := "taxable years beginning after December 31, 1978", quote := "effective for taxable years beginning after" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.219-2», "i", some 14⟩, rules := [{ kind := .effect, who := "section 1.219-2", what := "effective for taxable years beginning after December 31, 1978", when := "taxable years beginning after December 31, 1978", quote := "effective for taxable years beginning after" }] }],
     worded := [some 0, some 1, some 6, some 7, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s1_221_1 : Coverage :=
@@ -2795,7 +2795,7 @@ noncomputable def c_s1_25E_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.25E-2», "f", some 27⟩, rules := [{ kind := .duty, who := "taxpayer", what := "file tax return with Form 8936 and Schedule A", cond := ["claiming section 25E credit"], refs := [⟨UsLaw.Usc.T26.«s25E», "", none⟩], quote := "No section 25E credit is allowed unless" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.25E-2», "g", some 28⟩, rules := [{ kind := .permission, who := "taxpayer", what := "rely on manufacturer certifications and periodic reports to IRS", refs := [⟨UsLaw.Usc.T26.«s25E», "c/1/D", some 19⟩, ⟨UsLaw.Cfr.T26.«s1.25E-3», "g/2", some 54⟩], quote := "taxpayer also may rely on the information" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.25E-2», "h", some 29⟩, rules := [{ kind := .effect, who := "section provisions", what := "provisions of section are separate and severable", quote := "provisions of this section are separate and" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.25E-2», "h/i", some 30⟩, rules := [{ kind := .effect, who := "section provisions", what := "section applies to vehicles placed in service after December 31, 2022", when := "tax years ending after October 10, 2023", quote := "section applies to previously-owned clean vehicles" }] }],
+      { loc := ⟨UsLaw.Cfr.T26.«s1.25E-2», "i", some 30⟩, rules := [{ kind := .effect, who := "section provisions", what := "section applies to vehicles placed in service after December 31, 2022", when := "tax years ending after October 10, 2023", quote := "section applies to previously-owned clean vehicles" }] }],
     worded := [some 0, some 1, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 25, some 26, some 27, some 28, some 29, some 30] }
 
 noncomputable def c_s1_25E_3 : Coverage :=

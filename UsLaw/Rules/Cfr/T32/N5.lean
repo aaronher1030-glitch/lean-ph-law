@@ -1342,7 +1342,7 @@ noncomputable def c_s1701_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s1701.5», "f", some 9⟩, rules := [{ kind := .prohibition, who := "ODNI", what := "maintain record of First Amendment rights exercise", exc := ["authorized by statute, subject, or law enforcement"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s1701.5», "g", some 10⟩, rules := [{ kind := .duty, who := "ODNI", what := "maintain accounting of all record disclosures", when := "required by the Act", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s1701.5», "h", some 11⟩, rules := [{ kind := .duty, who := "each ODNI component", what := "implement controls to prevent unauthorized access, disclosure, or damage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s1701.5», "h/i", some 12⟩, rules := [{ kind := .duty, who := "ODNI", what := "establish rules, instructions, and non-compliance penalty notices", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s1701.5», "i", some 12⟩, rules := [{ kind := .duty, who := "ODNI", what := "establish rules, instructions, and non-compliance penalty notices", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1701_6 : Coverage :=
@@ -1357,7 +1357,7 @@ noncomputable def c_s1701_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s1701.6», "f", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s1701.6», "g", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s1701.6», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s1701.6», "h/i", some 8⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s1701.6», "i", some 8⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s1701_7 : Coverage :=
@@ -1754,7 +1754,7 @@ noncomputable def c_s174_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s174.13», "g", some 18⟩, rules := [{ kind := .permission, who := "DoD", what := "convey personal property separately under personal EDC", cond := ["Secretary determines transfer necessary for redevelopment"], refs := [⟨UsLaw.Cfr.T32.«s174.9», "", none⟩, ⟨UsLaw.Cfr.T32.«s174.10», "", none⟩], quote := "may also be conveyed separately to" },
         { kind := .duty, who := "LRA", what := "agree to accept property after reasonable period", refs := [⟨UsLaw.Cfr.T32.«s174.9», "", none⟩, ⟨UsLaw.Cfr.T32.«s174.10», "", none⟩], quote := "must include the LRA's agreement" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s174.13», "h", some 19⟩, rules := [{ kind := .duty, who := "DoD", what := "transfer remaining personal property to DRMO", quote := "will be transferred to the Defense" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s174.13», "h/i", some 20⟩, rules := [{ kind := .permission, who := "DoD", what := "donate useful personal property through SASP", quote := "may be donated to the community" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s174.13», "i", some 20⟩, rules := [{ kind := .permission, who := "DoD", what := "donate useful personal property through SASP", quote := "may be donated to the community" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s174_14 : Coverage :=

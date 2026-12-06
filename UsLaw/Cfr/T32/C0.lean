@@ -144,7 +144,6 @@ theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
 
 noncomputable def c1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T32.«s286h.3», "b/5/ii/A", some 35⟩, ⟨UsLaw.Cfr.T32.«s286h.3», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T32.«s534.2», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s534.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s552.18», "k/5", some 32⟩, ⟨UsLaw.Cfr.T32.«s552.18», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s552.110», "", none⟩, ⟨UsLaw.Cfr.T32.«s552.110», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«p552/app-Appendix-B-to-Part-552», "", none⟩, ⟨UsLaw.Cfr.T32.«s552.87», "", none⟩⟩,

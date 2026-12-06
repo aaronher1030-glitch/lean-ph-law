@@ -1575,7 +1575,7 @@ noncomputable def c_s1253_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "f", some 15⟩, rules := [{ kind := .power, who := "Director", what := "establish terms, conditions, or limitations on offering new product", quote := "Director may establish terms, conditions, or" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "g", some 16⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "not offer new product", cond := ["Director disapproves new product"], quote := "Enterprise may not offer the new" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "h", some 17⟩, rules := [{ kind := .permission, who := "Enterprise", what := "offer new product", cond := ["Director makes no determination within 30 days of comment close"], amt := "30 days", quote := "Enterprise may offer the new product" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "h/i", some 18⟩, rules := [{ kind := .power, who := "Director", what := "request additional information and disapprove product if not timely received", quote := "Director may request any information in" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "i", some 18⟩, rules := [{ kind := .power, who := "Director", what := "request additional information and disapprove product if not timely received", quote := "Director may request any information in" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s1253_7 : Coverage :=

@@ -341,7 +341,7 @@ noncomputable def c_s57_06_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s57.06-4», "f/2", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "machine weld tension-test specimen entirely from deposited metal", cond := ["boiler drums 5/8 inch or thicker"], quote := "tension-test specimen of the weld metal" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s57.06-4», "g", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bend freebend specimen until elongation meets 30 or 20 percent", quote := "Each freebend specimen must be bent" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s57.06-4», "h", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bend guided-bend specimen to full capacity of jig without cracks", quote := "specimen must withstand being bent cold" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s57.06-4», "h/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make one retest for each specimen failing requirements", quote := "One retest must be made for" },
+      { loc := ⟨UsLaw.Cfr.T46.«s57.06-4», "i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make one retest for each specimen failing requirements", quote := "One retest must be made for" },
         { kind := .duty, who := "manufacturer", what := "chip out, reweld, and provide new test plates", cond := ["retests fail to meet requirements"], quote := "welds which they represent must be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
@@ -537,7 +537,7 @@ noncomputable def c_s58_10_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s58.10-15», "g/2", some 23⟩, rules := [{ kind := .effect, who := "regenerator or recuperator", what := "is subject to submission of drawings and design data", quote := "Regenerator or recuperator." }] },
       { loc := ⟨UsLaw.Cfr.T46.«s58.10-15», "g/3", some 24⟩, rules := [{ kind := .effect, who := "casing or gas piping", what := "is subject to submission of drawings and design data", quote := "Casing or piping conveying the gas" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s58.10-15», "h", some 25⟩, rules := [{ kind := .duty, who := "gas turbine fuel systems", what := "meet requirements of part 56", quote := "must meet the requirements of part" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s58.10-15», "h/i", some 26⟩, rules := [{ kind := .power, who := "Commandant", what := "require special local fire extinguishing system for gas turbine installations", quote := "may be required for gas turbine" }] }],
+      { loc := ⟨UsLaw.Cfr.T46.«s58.10-15», "i", some 26⟩, rules := [{ kind := .power, who := "Commandant", what := "require special local fire extinguishing system for gas turbine installations", quote := "may be required for gas turbine" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s58_10_5 : Coverage :=

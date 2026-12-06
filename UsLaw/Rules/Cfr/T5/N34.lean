@@ -393,7 +393,7 @@ noncomputable def c_s297_402 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s297.402», "f", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "furnish explanation setting forth desired testimony", cond := ["oral testimony requested"], quote := "explanation that sets forth the testimony" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s297.402», "g", some 10⟩, rules := [{ kind := .prohibition, who := "employee", what := "produce material or testimony without prior approval", quote := "employee shall not provide the information" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s297.402», "h", some 11⟩, rules := [{ kind := .duty, who := "individual", what := "decline demand based on instructions from official", cond := ["determined information should not be provided"], quote := "individual ordered or subpoenaed to do" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s297.402», "h/i", some 12⟩, rules := [{ kind := .exemption, who := "Office", what := "provide notice of ex parte order if system exempt", quote := "Notice of the issuance of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T5.«s297.402», "i", some 12⟩, rules := [{ kind := .exemption, who := "Office", what := "provide notice of ex parte order if system exempt", quote := "Notice of the issuance of the" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s297_403 : Coverage :=

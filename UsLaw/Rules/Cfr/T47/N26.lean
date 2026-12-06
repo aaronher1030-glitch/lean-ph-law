@@ -22,7 +22,7 @@ noncomputable def c_s211_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s211.4», "f", some 5⟩, rules := [{ kind := .power, who := "Executive Agent", what := "instruct carriers on percentage of trunks to be restored", quote := "The Executive Agent is authorized to instruct" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s211.4», "g", some 6⟩, rules := [{ kind := .power, who := "carriers", what := "honor NCS-certified priorities from other authorized carriers", quote := "The carriers are authorized to honor NCS-certified" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s211.4», "h", some 7⟩, rules := [{ kind := .power, who := "carriers", what := "honor restoration priorities certified by the Executive Agent", quote := "The carriers are authorized to honor restoration" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s211.4», "h/i", some 8⟩, rules := [{ kind := .duty, who := "users", what := "examine private line service requirements under specified criteria", quote := "Users are requested and directed to examine" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s211.4», "i", some 8⟩, rules := [{ kind := .duty, who := "users", what := "examine private line service requirements under specified criteria", quote := "Users are requested and directed to examine" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s211_5 : Coverage :=
@@ -531,7 +531,7 @@ noncomputable def c_s22_165 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s22.165», "f", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s22.165», "g", some 9⟩, rules := [{ kind := .effect, who := "licensee", what := "rural service area and interfering contours must be encompassed by existing", exc := ["Basic Exchange Telecommunications Radio Systems"], scope := "Rural Radiotelephone Service", quote := "service area and interfering contours so" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s22.165», "h", some 10⟩, rules := [{ kind := .exemption, who := "licensee", what := "operation of additional transmitters without approval does not apply", scope := "Offshore Radiotelephone Service", quote := "This section does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s22.165», "h/i", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "supply administrative or technical information on additional transmitters upon request", refs := [⟨UsLaw.Cfr.T47.«s22.303», "", none⟩], quote := "Upon request by the FCC, licensees" },
+      { loc := ⟨UsLaw.Cfr.T47.«s22.165», "i", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "supply administrative or technical information on additional transmitters upon request", refs := [⟨UsLaw.Cfr.T47.«s22.303», "", none⟩], quote := "Upon request by the FCC, licensees" },
         { kind := .duty, who := "licensee", what := "record pertinent technical and administrative information when transmitters are added", refs := [⟨UsLaw.Cfr.T47.«s22.303», "", none⟩], quote := "licensees must make a record of" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 

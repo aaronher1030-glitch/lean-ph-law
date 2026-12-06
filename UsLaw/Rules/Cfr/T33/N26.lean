@@ -228,7 +228,7 @@ noncomputable def c_s149_315 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s149.315», "f", some 5⟩, rules := [{ kind := .duty, who := "rescue boat", what := "be capable of rapid recovery with full complement of persons and equipment", quote := "must be capable of being recovered" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s149.315», "g", some 6⟩, rules := [{ kind := .duty, who := "rescue boat launching appliance", what := "be fitted with a powered winch motor", quote := "must be fitted with a powered" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s149.315», "h", some 7⟩, rules := [{ kind := .duty, who := "rescue boat launching appliance", what := "hoist rescue boat at rate not less than 59 feet per minute", amt := "59 feet per minute", quote := "must be capable of hoisting the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s149.315», "h/i", some 8⟩, rules := [{ kind := .permission, who := "operator", what := "use onboard crane to launch rescue boat meeting section requirements", refs := [⟨UsLaw.Cfr.T33.«s149.315», "", none⟩], quote := "operator may use an onboard crane" }] }],
+      { loc := ⟨UsLaw.Cfr.T33.«s149.315», "i", some 8⟩, rules := [{ kind := .permission, who := "operator", what := "use onboard crane to launch rescue boat meeting section requirements", refs := [⟨UsLaw.Cfr.T33.«s149.315», "", none⟩], quote := "operator may use an onboard crane" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s149_316 : Coverage :=

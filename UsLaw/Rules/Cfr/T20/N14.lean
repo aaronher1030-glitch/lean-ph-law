@@ -713,7 +713,7 @@ noncomputable def c_s654_411 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s654.411», "f", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "maintain well-lighted, ventilated, clean, sanitary common toilets", quote := "Common use toilets and privies must" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s654.411», "g", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "locate toilet facilities within 200 feet of living units", amt := "<= 200 feet", quote := "located within 200 feet of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s654.411», "h", some 7⟩, rules := [{ kind := .prohibition, who := "employer", what := "locate privies closer than 50 feet from living or food units", amt := "< 50 feet", quote := "Privies may not be located closer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "h/i", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "provide fly-tight privy structures with adequate pit capacity", quote := "Privy structures and pits must be" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "i", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "provide fly-tight privy structures with adequate pit capacity", quote := "Privy structures and pits must be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s654_412 : Coverage :=
@@ -780,7 +780,7 @@ noncomputable def c_s654_417 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s654.417», "f", some 5⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide specified fire extinguisher within 100 feet of housing", amt := "100 feet", quote := "Fire extinguishing equipment must be provided" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s654.417», "g", some 6⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide accessible first aid facilities equivalent to Red Cross kit", amt := "1 per 50 persons", quote := "First aid facilities must be provided" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s654.417», "h", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not store flammable liquids in living rooms", exc := ["needed for current household use"], quote := "No flammable or volatile liquids or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not store agricultural pesticides or toxic chemicals in housing", quote := "Agricultural pesticides and toxic chemicals may" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not store agricultural pesticides or toxic chemicals in housing", quote := "Agricultural pesticides and toxic chemicals may" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s654_5 : Coverage :=
@@ -1294,7 +1294,7 @@ noncomputable def c_s655_1135 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1135», "f/4", some 9⟩, rules := [{ kind := .duty, who := "BALCA", what := "render decision within 120 calendar days after receiving file", when := "within 120 calendar days", refs := [⟨UsLaw.Cfr.T20.«s655.1135», "f/4", some 9⟩], quote := "BALCA's decision shall be rendered within" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1135», "g", some 10⟩, rules := [{ kind := .duty, who := "BALCA", what := "dismiss or stay and refer misrepresentation or nonperformance matters", refs := [⟨UsLaw.Cfr.T20.«s655.1135», "f/4", some 9⟩], quote := "BALCA shall dismiss the case and" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1135», "h", some 11⟩, rules := [{ kind := .duty, who := "BALCA", what := "affirm or reverse ETA decision and notify parties", refs := [⟨UsLaw.Cfr.T20.«s655.1135», "h", some 11⟩], quote := "BALCA shall either affirm or reverse" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1135», "h/i", some 12⟩, rules := [{ kind := .effect, who := "BALCA decision", what := "is final decision of Secretary without further DOL review", refs := [⟨UsLaw.Cfr.T20.«s655.1135», "h/i", some 12⟩], quote := "shall be the final decision of" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1135», "i", some 12⟩, rules := [{ kind := .effect, who := "BALCA decision", what := "is final decision of Secretary without further DOL review", refs := [⟨UsLaw.Cfr.T20.«s655.1135», "i", some 12⟩], quote := "shall be the final decision of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s655_1150 : Coverage :=
@@ -1667,7 +1667,7 @@ noncomputable def c_s655_1245 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1245», "g", some 16⟩, rules := [{ kind := .duty, who := "submitting party", what := "serve copies of filed documents on all other parties", quote := "Copies of all documents filed with" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1245», "h", some 17⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "issue final decision within 180 days from notice of intent", when := "within 180 days from date", quote := "Board's final decision shall be issued" },
         { kind := .duty, who := "Administrative Review Board", what := "serve decision upon all parties and administrative law judge", quote := "Board's decision shall be served upon" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1245», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "transmit entire record to Chief ALJ for custody", refs := [⟨UsLaw.Cfr.T20.«s655.1250», "", none⟩], quote := "Board shall transmit the entire record" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1245», "i", some 18⟩, rules := [{ kind := .duty, who := "Administrative Review Board", what := "transmit entire record to Chief ALJ for custody", refs := [⟨UsLaw.Cfr.T20.«s655.1250», "", none⟩], quote := "Board shall transmit the entire record" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s655_1250 : Coverage :=

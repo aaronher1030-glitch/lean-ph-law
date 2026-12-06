@@ -1230,7 +1230,7 @@ noncomputable def c_s408_1004 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s408.1004», "f", some 5⟩, rules := [{ kind := .definition, who := "Actions not initial determinations", what := "denial of request to readjudicate claim under ruling", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s408.1004», "g", some 6⟩, rules := [{ kind := .definition, who := "Actions not initial determinations", what := "declining to determine misinformation claim", refs := [⟨UsLaw.Cfr.T20.«s408.351», "f", some 32⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s408.1004», "h", some 7⟩, rules := [{ kind := .definition, who := "Actions not initial determinations", what := "findings on overpayment collection by tax refund offset", refs := [⟨UsLaw.Cfr.T20.«s408.943», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s408.1004», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Actions not initial determinations", what := "mass change reduction, suspension, or termination", exc := ["provided in § 408.1003(h)"], refs := [⟨UsLaw.Cfr.T20.«s408.1001», "", none⟩, ⟨UsLaw.Cfr.T20.«s408.1003», "h", some 7⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s408.1004», "i", some 8⟩, rules := [{ kind := .definition, who := "Actions not initial determinations", what := "mass change reduction, suspension, or termination", exc := ["provided in § 408.1003(h)"], refs := [⟨UsLaw.Cfr.T20.«s408.1001», "", none⟩, ⟨UsLaw.Cfr.T20.«s408.1003», "h", some 7⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s408_1005 : Coverage :=

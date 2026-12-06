@@ -1,4 +1,3 @@
-import UsLaw.Cfr.T22.A0
 import UsLaw.Cfr.T22.S0
 import UsLaw.Cfr.T22.S1
 import UsLaw.Cfr.T22.S10
@@ -44,7 +43,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T22.«s123.15», "a/3", some 3⟩, ⟨UsLaw.Cfr.T22.«s123.15», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s125.4», "c", some 23⟩, ⟨UsLaw.Cfr.T22.«s125.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s126.14», "b", some 9⟩, ⟨UsLaw.Cfr.T22.«s126.9», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T22.«p126/app-Supplement-No-1-to-Part-126», "", none⟩, ⟨UsLaw.Cfr.T22.«s120.43», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s130.4», "", none⟩, ⟨UsLaw.Cfr.T22.«s130.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s130.10», "c", some 18⟩, ⟨UsLaw.Cfr.T22.«s130.10», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s142.5», "b/2", some 3⟩, ⟨UsLaw.Cfr.T22.«s142.5», "", none⟩⟩,

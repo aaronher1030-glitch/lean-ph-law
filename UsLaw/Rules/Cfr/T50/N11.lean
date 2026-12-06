@@ -851,7 +851,7 @@ noncomputable def c_s23_71 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s23.71», "g", some 27⟩, rules := [{ kind := .permission, who := "person", what := "import or export mixed caviar", cond := ["exact quantity of roe from each species known/indicated"], quote := "Caviar that consists of roe from" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s23.71», "h", some 28⟩, rules := [{ kind := .procedure, who := "applicant", what := "complete Form 3-200-76/80 and submit to Management Authority", cond := ["exporting sturgeon caviar"], refs := [⟨UsLaw.Cfr.T50.«s23.36», "", none⟩], quote := "complete Form 3-200-76 or Form 3-200-80" },
         { kind := .procedure, who := "applicant", what := "complete Form 3-200-73 and submit to FWS/Management Authority", cond := ["re-exporting sturgeon caviar"], refs := [⟨UsLaw.Cfr.T50.«s23.37», "", none⟩], quote := "complete Form 3-200-73 and submit it" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s23.71», "h/i", some 29⟩, rules := [{ kind := .permission, who := "license holder", what := "submit contact info and plant codes to Management Authority", cond := ["holding current import-export license from FWS"], quote := "you may submit your contact information" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s23.71», "i", some 29⟩, rules := [{ kind := .permission, who := "license holder", what := "submit contact info and plant codes to Management Authority", cond := ["holding current import-export license from FWS"], quote := "you may submit your contact information" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
 
 noncomputable def c_s23_72 : Coverage :=
@@ -1335,7 +1335,7 @@ noncomputable def c_s25_21 : Coverage :=
         { kind := .prohibition, who := "Service", what := "permit or re-authorize uses over 10 years", exc := ["terms specifically allow for modifications"], when := "after November 17, 2000", quote := "no uses will be permitted or" },
         { kind := .duty, who := "Service", what := "make new compatibility determination prior to extension", quote := "We will make a new compatibility" },
         { kind := .duty, who := "Service", what := "base analysis on existing conditions", when := "preparing determination for re-authorizing right-of-way", quote := "we will base our analysis on" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s25.21», "h/i", some 17⟩, rules := [{ kind := .duty, who := "Service", what := "prepare new compatibility determination", when := "re-evaluating a use for compatibility", refs := [⟨UsLaw.Cfr.T50.«s26.41», "", none⟩], quote := "we will take a fresh look" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s25.21», "i", some 17⟩, rules := [{ kind := .duty, who := "Service", what := "prepare new compatibility determination", when := "re-evaluating a use for compatibility", refs := [⟨UsLaw.Cfr.T50.«s26.41», "", none⟩], quote := "we will take a fresh look" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s25_22 : Coverage :=
@@ -1810,7 +1810,7 @@ noncomputable def c_s253_28 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s253.28», "f", some 25⟩, rules := [{ kind := .procedure, who := "borrower", what := "repay by equal quarterly installments of principal and interest", quote := "Repayment will be by equal quarterly" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s253.28», "g", some 26⟩, rules := [{ kind := .power, who := "the Program", what := "require additional security pledges or personal guarantees", quote := "Program may require additional security pledges" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s253.28», "h", some 27⟩, rules := [{ kind := .procedure, who := "the Program", what := "accept RAM certification as eligibility proof or decline application", quote := "Program will accept RAM certification as" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s253.28», "h/i", some 28⟩, rules := [{ kind := .effect, who := "HSQS loans", what := "subject to all Program general credit standards", quote := "HSQS loans, regardless of purpose, are" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s253.28», "i", some 28⟩, rules := [{ kind := .effect, who := "HSQS loans", what := "subject to all Program general credit standards", quote := "HSQS loans, regardless of purpose, are" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
 
 noncomputable def c_s253_29 : Coverage :=
@@ -1855,7 +1855,7 @@ noncomputable def c_s253_30 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s253.30», "f", some 20⟩, rules := [{ kind := .power, who := "the Program", what := "require additional security pledges or personal guarantees", quote := "Program may require additional security pledges" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s253.30», "g", some 21⟩, rules := [{ kind := .procedure, who := "the Program", what := "accept RAM transfer eligibility certification or decline application", quote := "Program will accept RAM transfer eligibility" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s253.30», "h", some 22⟩, rules := [{ kind := .duty, who := "program obligor", what := "comply with applicable Crab Quota Share maximum amounts", quote := "program obligor must comply with all" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s253.30», "h/i", some 23⟩, rules := [{ kind := .effect, who := "Crab QS loans", what := "subject to all Program general credit standards", quote := "Crab QS loans are subject to" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«s253.30», "i", some 23⟩, rules := [{ kind := .effect, who := "Crab QS loans", what := "subject to all Program general credit standards", quote := "Crab QS loans are subject to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s253_31 : Coverage :=
