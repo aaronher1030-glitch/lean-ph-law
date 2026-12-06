@@ -60,14 +60,16 @@ Then:
 | Logic screen | `python3 tools/screen_logic.py build data/faults.jsonl data/logic_screen.jsonl` | `data/logic_screen.jsonl` |
 | Results | `python3 tools/export_results.py` (needs `pyarrow` and `openpyxl`) | `results/`, the README's results section |
 
-The structure, reference and fault layers follow from the official text by these programs alone, except where a fault's
-evidence is a reading: the judgments on mechanical candidates (`build/triage.jsonl`, `build/ext/triage.jsonl`), the
-readings of each section (`build/rules/*.jsonl`, the rules and the faults found in reading), their second review
-(`build/verify_*.jsonl`), the review of overlapping definitions (`build/def_triage.jsonl`) and the judgement of which
-memoranda, determinations and notices of the President are spent (`build/ext/pres_status.jsonl`). A second reading of the
-subdivisions the first left unaccounted for (`build/rules/*_fill.jsonl`) only adds rules to those subdivisions. Those
-judgments are recorded in the Lean files themselves (each rule and each fault quotes its words and states its reason),
-not re-derived by the build. A judgment on a candidate carries over to a later parse when the citing provision, the
+The structure and reference layers, and every fault proved or found by a fixed check, follow from the official text by
+these programs alone. The rules and the faults found in reading are inputs: the reading of each section
+(`build/rules/*.jsonl`: its rules and the faults found in it; `build/rules/*_fill.jsonl`, a second reading of the
+subdivisions the first left unaccounted for, which only adds rules to them), the second review of each fault found in
+reading (`build/verify_*.jsonl`), the judgments on mechanical candidates (`build/triage.jsonl`,
+`build/ext/triage.jsonl`), the review of overlapping definitions (`build/def_triage.jsonl`) and the judgement of which
+memoranda, determinations and notices of the President are spent (`build/ext/pres_status.jsonl`). Those files are not in
+this repository; every judgment in them is recorded in the generated Lean files (each rule and each fault quotes its
+words and states its reason) and in `data/faults.jsonl`, and `lake build` checks them there. From the official sources
+and those inputs, the programs above and `lake build` reproduce everything else. A judgment on a candidate carries over to a later parse when the citing provision, the
 target and the words are the same; when the parser of the CFR changes how it places paragraphs, `tools/cfr_remap.py`
 maps the identifiers the readings were recorded under to the new ones (`compute` per title with the old and the new
 parser, then `apply`).

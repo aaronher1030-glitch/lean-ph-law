@@ -107,3 +107,8 @@ on, so a reader can check it against the official text.
 A fault found in reading saw one section at a time: an undefined term may be defined elsewhere in its chapter, and a
 conflicting definition may apply to a narrower scope than it seems. The screening notes on the logic faults mark the
 cases the official text itself makes doubtful; they are not a second proof.
+
+## Licence
+
+CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are works of the United States
+Government, which are not protected by copyright (17 U.S.C. 105).
