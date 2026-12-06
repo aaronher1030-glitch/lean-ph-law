@@ -21,12 +21,6 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Notice.«03-23511», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13286», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«03-24191», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«03-26631», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«12978», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«05-18239», "p1", some 0⟩, ⟨UsLaw.Pres.Proc.«7463», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«05-18239», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13223», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«05-18239», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13253», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«05-18239», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13235», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«05-18239», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13286», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«E9-23055», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13224», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2024-10966», "2/a", some 3⟩, ⟨UsLaw.Cfr.T31.«s802.233», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2025-14789», "p1", some 0⟩, ⟨UsLaw.Pres.Proc.«10886», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2025-14789», "p2", some 1⟩, ⟨UsLaw.Usc.T10.«s12302», "", none⟩⟩,
@@ -132,16 +126,16 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Notice.«2026-09176», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13438», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-09176», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13668», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-09385», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13611», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«2026-09385», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13611», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Pres.Notice.«2026-09385», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13611», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-09671», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-09671», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13873», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«14038», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p2", some 1⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
-  ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p3", some 2⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩,
+  ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p3", some 2⟩, ⟨UsLaw.Pres.Eo.«13405», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Pres.Notice.«2026-10481», "p3", some 2⟩, ⟨UsLaw.Pres.Eo.«14038», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-12836», "p1", some 0⟩, ⟨UsLaw.Pres.Eo.«13466», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Notice.«2026-12836», "p1", some 0⟩, ⟨UsLaw.Pres.Proc.«8271», "", none⟩⟩,

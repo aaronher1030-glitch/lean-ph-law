@@ -11,7 +11,9 @@ ceremonial (a day, week or month of observance, an anniversary, a death or a day
 lasting effect (tariffs, trade, monuments, entry of aliens, emergencies, boundaries); a notice continuing a national
 emergency is superseded by the next one for the same emergency, and the latest lapses when it is more than 13 months old
 (50 U.S.C. 1622(d): an emergency not continued within a year ends); a determination for a fiscal year that has ended is
-spent. Memoranda, determinations and other notices are kept here and judged in reading ("S" line: spent or in force).
+spent. Memoranda, determinations and other notices are judged from their words in a separate reading
+(build/ext/pres_status.jsonl: spent when what the instrument does is done, with no continuing effect, else in force);
+those judged spent are kept in the structure, marked omitted, as the Code marks provisions of spent effect.
 
 Writes build/ext/pres_select.jsonl (every document with its decision and reason), <fr dir>/pres_ids.txt (the documents
 whose text is fetched), and in build mode build/ext/pres.units.jsonl, build/sections/pres.jsonl, build/ext/pres_stats.json.
@@ -259,6 +261,16 @@ def build():
             u["status"] = "repealed"
             u["meta"]["why"] = why
             stats[f"{kk} revoked by the words of a later order"] += 1
+    # memoranda, determinations and notices judged spent in reading
+    if (B / "ext/pres_status.jsonl").exists():
+        for ln in open(B / "ext/pres_status.jsonl", encoding="utf-8"):
+            r = json.loads(ln)
+            u = units.get(r["sid"])
+            if r.get("v") == "spent" and u and u["status"] == "in-force" and u["meta"]["kind"] in ("memo", "det", "notice"):
+                u["status"] = "omitted"
+                u["meta"]["why"] = "spent: " + r.get("why", "")
+                stats[f"{u['meta']['kind']} in force"] -= 1
+                stats[f"{u['meta']['kind']} spent (judged in reading)"] += 1
     with open(B / "ext/pres.units.jsonl", "w", encoding="utf-8") as fu, open(B / "sections/pres.jsonl", "w", encoding="utf-8") as fs:
         for sid, u in units.items():
             items = u.pop("_items", None)

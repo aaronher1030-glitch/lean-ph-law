@@ -8,57 +8,57 @@ noncomputable def «02-1455» : Sec := ⟨"/us/pres/notice/02-1455", .inForce, [
 /-- Continuation of the National Emergency With Respect to -/
 noncomputable def «02-1727» : Sec := ⟨"/us/pres/notice/02-1727", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Designation Under Executive Order 12958 -/
-noncomputable def «02-24984» : Sec := ⟨"/us/pres/notice/02-24984", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «02-24984» : Sec := ⟨"/us/pres/notice/02-24984", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Chile -/
-noncomputable def «03-2529» : Sec := ⟨"/us/pres/notice/03-2529", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «03-2529» : Sec := ⟨"/us/pres/notice/03-2529", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Singapore -/
-noncomputable def «03-2530» : Sec := ⟨"/us/pres/notice/03-2530", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «03-2530» : Sec := ⟨"/us/pres/notice/03-2530", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Continuation of the National Emergency With Respect to -/
 noncomputable def «03-23511» : Sec := ⟨"/us/pres/notice/03-23511", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce)]⟩
 /-- Continuation of the National Emergency With Respect to -/
 noncomputable def «03-24191» : Sec := ⟨"/us/pres/notice/03-24191", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Report to the Congress on the Memorandum of Understanding Between the Secretaries of State and Homeland Security Concern -/
-noncomputable def «03-25023» : Sec := ⟨"/us/pres/notice/03-25023", .inForce, [("p1", .inForce)]⟩
+noncomputable def «03-25023» : Sec := ⟨"/us/pres/notice/03-25023", .omitted, [("p1", .inForce)]⟩
 /-- Continuation of the National Emergency With Respect to -/
 noncomputable def «03-26631» : Sec := ⟨"/us/pres/notice/03-26631", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Australia -/
-noncomputable def «04-3712» : Sec := ⟨"/us/pres/notice/04-3712", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «04-3712» : Sec := ⟨"/us/pres/notice/04-3712", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention to Enter Into a Free Trade Agreement with Costa Rica, El Salvador, Honduras, Guatemala, and Nicaragu -/
-noncomputable def «04-4229» : Sec := ⟨"/us/pres/notice/04-4229", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «04-4229» : Sec := ⟨"/us/pres/notice/04-4229", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention to Enter Into a Free Trade Agreement With Morocco -/
-noncomputable def «04-5581» : Sec := ⟨"/us/pres/notice/04-5581", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «04-5581» : Sec := ⟨"/us/pres/notice/04-5581", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention to Enter Into a Free Trade Agreement With the Dominican Republic -/
-noncomputable def «04-7017» : Sec := ⟨"/us/pres/notice/04-7017", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «04-7017» : Sec := ⟨"/us/pres/notice/04-7017", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Bahrain -/
-noncomputable def «04-13979» : Sec := ⟨"/us/pres/notice/04-13979", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «04-13979» : Sec := ⟨"/us/pres/notice/04-13979", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice Continuation of the National Emergency With Respect to Certain Terrorist Attacks -/
-noncomputable def «05-18239» : Sec := ⟨"/us/pres/notice/05-18239", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «05-18239» : Sec := ⟨"/us/pres/notice/05-18239", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Intention To Enter Into a Free Trade Agreement With Oman -/
-noncomputable def «05-21053» : Sec := ⟨"/us/pres/notice/05-21053", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «05-21053» : Sec := ⟨"/us/pres/notice/05-21053", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Peru -/
-noncomputable def «06-261» : Sec := ⟨"/us/pres/notice/06-261", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «06-261» : Sec := ⟨"/us/pres/notice/06-261", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Intention To Enter Into a Free Trade Agreement With Colombia -/
-noncomputable def «06-7221» : Sec := ⟨"/us/pres/notice/06-7221", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «06-7221» : Sec := ⟨"/us/pres/notice/06-7221", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Panama -/
-noncomputable def «07-1647» : Sec := ⟨"/us/pres/notice/07-1647", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «07-1647» : Sec := ⟨"/us/pres/notice/07-1647", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Free Trade Agreement With Korea -/
-noncomputable def «07-1677» : Sec := ⟨"/us/pres/notice/07-1677", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «07-1677» : Sec := ⟨"/us/pres/notice/07-1677", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of September 21, 2009Continuation of the National Emergency With Respect to Persons Who Commit, Threaten to Commi -/
-noncomputable def «E9-23055» : Sec := ⟨"/us/pres/notice/E9-23055", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «E9-23055» : Sec := ⟨"/us/pres/notice/E9-23055", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- The Continuation of the National Emergency With Respect to the Former Liberian Regime of Charles Taylor -/
-noncomputable def «2012-17703» : Sec := ⟨"/us/pres/notice/2012-17703", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
+noncomputable def «2012-17703» : Sec := ⟨"/us/pres/notice/2012-17703", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce)]⟩
 /-- Correction -/
-noncomputable def «C1-2012-17703» : Sec := ⟨"/us/pres/notice/C1-2012-17703", .inForce, [("p1", .inForce)]⟩
+noncomputable def «C1-2012-17703» : Sec := ⟨"/us/pres/notice/C1-2012-17703", .omitted, [("p1", .inForce)]⟩
 /-- Correction -/
-noncomputable def «C1-2012-22710» : Sec := ⟨"/us/pres/notice/C1-2012-22710", .inForce, [("p1", .inForce)]⟩
+noncomputable def «C1-2012-22710» : Sec := ⟨"/us/pres/notice/C1-2012-22710", .omitted, [("p1", .inForce)]⟩
 /-- Waiver From Rescission of Unobligated Funds Under the American Recovery and Reinvestment Act of 2009 -/
-noncomputable def «2012-28856» : Sec := ⟨"/us/pres/notice/2012-28856", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
+noncomputable def «2012-28856» : Sec := ⟨"/us/pres/notice/2012-28856", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce)]⟩
 /-- Waiver From Rescission of Unobligated Funds Under the American Recovery and Reinvestment Act of 2009 -/
-noncomputable def «2013-00042» : Sec := ⟨"/us/pres/notice/2013-00042", .inForce, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce)]⟩
+noncomputable def «2013-00042» : Sec := ⟨"/us/pres/notice/2013-00042", .omitted, [("p1", .inForce), ("p2", .inForce), ("p3", .inForce), ("p4", .inForce), ("p5", .inForce), ("p6", .inForce), ("p7", .inForce), ("p8", .inForce), ("p9", .inForce), ("p10", .inForce)]⟩
 /-- Notice of Intention To Enter Into the Trans- Pacific Partnership Agreement -/
-noncomputable def «2015-28709» : Sec := ⟨"/us/pres/notice/2015-28709", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «2015-28709» : Sec := ⟨"/us/pres/notice/2015-28709", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Notice of Intention To Enter Into a Trade Agreement -/
-noncomputable def «2018-19411» : Sec := ⟨"/us/pres/notice/2018-19411", .inForce, [("p1", .inForce), ("p2", .inForce)]⟩
+noncomputable def «2018-19411» : Sec := ⟨"/us/pres/notice/2018-19411", .omitted, [("p1", .inForce), ("p2", .inForce)]⟩
 /-- Regarding the Acquisition of Certain Real Property of Cheyenne Leads by MineOne Cloud Computing Investment I L.P. -/
 noncomputable def «2024-10966» : Sec := ⟨"/us/pres/notice/2024-10966", .inForce, [("1", .inForce), ("1/a", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/i", .inForce), ("2/a/ii", .inForce), ("2/d", .inForce), ("2/d/i", .inForce), ("2/d/ii", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/ii", .inForce), ("2/iii", .inForce), ("2/iv", .inForce), ("2/k", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
 /-- Notice on Declaring a National Emergency at the Southern Border of the United States -/
