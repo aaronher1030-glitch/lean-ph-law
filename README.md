@@ -89,6 +89,11 @@ Every fault, with how it is known: [results/index.html](results/index.html) (tot
 Each fault is known in one of three ways. **Proved** (26,222): a theorem checked by Lean's kernel from the official structure, such as a cited section being absent from its title's index. **Mechanical** (7,750): found by a check of the structure, the official compiler's own "So in original" note or an official table, and not proved. **Reading** (30,678): found in a reading of the words and kept only when a second reviewer confirmed it; a reading-only fault is never marked proved. Logic faults carry a `screen_note` where the official text makes them doubtful. Columns: [results/SCHEMA.md](results/SCHEMA.md); regenerate with `python3 tools/export_results.py`.
 <!-- results:end -->
 
+The judgments behind the faults are in [data/verify/](data/verify): the second reading of each fault the first reading
+reported, confirmed or rejected, with its reason; the judgment on each pattern of candidates the mechanical checks
+found; the review of overlapping definitions; and which memoranda, determinations and notices of the President are
+spent. Columns: [results/SCHEMA.md](results/SCHEMA.md).
+
 ## Build
 
 ```

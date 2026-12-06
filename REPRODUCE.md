@@ -66,9 +66,19 @@ these programs alone. The rules and the faults found in reading are inputs: the 
 subdivisions the first left unaccounted for, which only adds rules to them), the second review of each fault found in
 reading (`build/verify_*.jsonl`), the judgments on mechanical candidates (`build/triage.jsonl`,
 `build/ext/triage.jsonl`), the review of overlapping definitions (`build/def_triage.jsonl`) and the judgement of which
-memoranda, determinations and notices of the President are spent (`build/ext/pres_status.jsonl`). Those files are not in
-this repository; every judgment in them is recorded in the generated Lean files (each rule and each fault quotes its
-words and states its reason) and in `data/faults.jsonl`, and `lake build` checks them there. From the official sources
+memoranda, determinations and notices of the President are spent (`build/ext/pres_status.jsonl`).
+The judgments are in `data/verify/` (columns in `results/SCHEMA.md`);
+unpack them into `build/` before `ext_pres.py` and `gen_faults.py`:
+
+```
+mkdir -p build/ext
+for f in data/verify/*.jsonl.zst; do zstd -dqf "$f" -o build/$(basename "$f" .zst); done
+mv build/triage_ext.jsonl build/ext/triage.jsonl; mv build/pres_status.jsonl build/ext/pres_status.jsonl
+```
+
+The readings of each section are not in this repository; every rule in them and every fault found in them is recorded
+in the generated Lean files (each quotes its words and states its reason) and in `data/faults.jsonl`, and `lake build`
+checks them there. From the official sources
 and those inputs, the programs above and `lake build` reproduce everything else. A judgment on a candidate carries over to a later parse when the citing provision, the
 target and the words are the same; when the parser of the CFR changes how it places paragraphs, `tools/cfr_remap.py`
 maps the identifiers the readings were recorded under to the new ones (`compute` per title with the old and the new

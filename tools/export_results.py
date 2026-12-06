@@ -419,6 +419,49 @@ are 1 and 0.
 
 `summary.csv` / `summary.json`: the number of faults by `family`, `kind` and `basis`. `faults.sqlite` holds the tables
 `faults` and `summary`.
+
+# The judgments behind the faults (`data/verify/`)
+
+JSON Lines packed with zstd (`zstd -d`); unpacked into `build/` as REPRODUCE.md shows, they are the build's inputs. A
+reason is short and in the reviewer's words; "the reviewed text" is the section's words as the reviewer had them (at
+times an excerpt).
+
+`verify_<corpus>.jsonl.zst` (`const`, `usc`, `cfr`, `stat`, `pres`, `scotus`, `guid`): the second reading of every
+fault the first reading of a section reported, confirmed or rejected.
+
+| Column | What it holds |
+|---|---|
+| `fid` | the reported fault: the section's id, `##` and its number in that section's reading. A confirmed fault's `id` in the tables is the first 12 hex digits of the SHA-1 of `fid` |
+| `sid`, `p` | the section and the subdivision within it (`p` empty: the section's own words) |
+| `type0`, `why0` | the type and the reason the first reading gave: `drafting-error`, `wrong-reference`, `contradiction`, `circular`, `undefined-term`, `impossible-condition`, `numeric-inconsistency`, `expired` or `stale-name` |
+| `q` | the words the fault rests on |
+| `v` | the second reading's verdict: `confirmed` or `rejected` |
+| `t`, `why` | the type and the reason the second reading gave |
+| `sev` | high, medium or low |
+
+A confirmed fault is in the tables unless its provision is no longer in force in the build or a correction listed under
+Changes in REPORT.md withdrew it.
+
+`triage.jsonl.zst` (the codes) and `triage_ext.jsonl.zst` (beyond the codes): the judgment on each pattern of candidates
+the mechanical checks found, a pattern being one corpus, one check and one cited provision. A new place of a pattern
+already judged takes the pattern's verdict.
+
+| Column | What it holds |
+|---|---|
+| `key` | the pattern: corpus, check (`dangling-ref`, `ref-to-inactive`, `authority-missing`, `authority-inactive`, `cfr-ref-reserved`, `wrong-level-word`, `duplicate-designation`, `designation-gap`, `unbalanced-parens`, `definition-ref-missing`) and cited provision |
+| `v` | `fault`; `misread` (the check misread the words); `intended` (the words are right as they stand) |
+| `t` | for a fault, its type: `dead-target`, `stale-renumbered`, `wrong-designation`, `wrong-title`, `wrong-level-word`, `skipped-designation`, `duplicate-designation`, `unbalanced-parens` or `other` |
+| `why` | the reason |
+| `by` | `record`: decided on the official record alone (a regulation's authority cites a section the Code marks repealed, omitted or transferred); `review`: judged by a reviewer from the words |
+| `n`, `cids` | the number of places and their candidate ids; a candidate judged a fault keeps its id in the tables |
+| `places` | for each candidate id, in order: `citing` (the provision with the words), `target` (the provision they name) and `phrase` (the words); empty where the candidate belongs to an earlier parse |
+
+`def_triage.jsonl.zst`: the review of pairs of definitions of one term whose scopes overlap: `cid` (the id in the tables
+of a pair judged a conflict), `term`, `a` and `b` (the two definitions), `v` (`conflict`, `consistent` or `misread`),
+`sev`, `why`.
+
+`pres_status.jsonl.zst`: memoranda, determinations and notices of the President judged spent (what they do is done, with
+no continuing effect) or in force: `sid`, `v` (`spent` or `in-force`), `why`.
 """
 (R / "SCHEMA.md").write_text(SCHEMA, encoding="utf-8")
 # the README's results section, from summary.json
