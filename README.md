@@ -112,14 +112,6 @@ cases the official text itself makes doubtful; they are not a second proof.
 - [Visualisations](visualisations/): charts of the faults found
 - [Mechanical tests](tests/mechanical-test-results.html): checks of the build itself (proof mutations, re-derived structure, quote fidelity, broken references) and of the law (missing authority, cycles, uncited sections, duties, deadlines passed, defunct bodies); run on 5 Dec 2026
 
-## Key visualisations
-
-**US Code by title.** Title 42 The Public Health and Welfare has the most faults (4,340), then 15 Commerce and Trade (1,340) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
-
-![US Code faults by title](visualisations/02-usc.png)
-
-[All visualisations](visualisations/)
-
 ## Video
 
 https://github.com/user-attachments/assets/6b338320-1ef3-49ce-aec3-30d4b37fc87b

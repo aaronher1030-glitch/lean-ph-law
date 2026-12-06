@@ -120,7 +120,7 @@ The same causes run through every reference kind: a repealed or removed target e
 
 ### One gone target, many faults (old taxonomy)
 
-74% of authorityMissing and 56% of refToInactive faults cite a target cited five times or more: 13,256 danglingRef faults point at 8,180 targets.
+74% of authorityMissing and 57% of refToInactive faults cite a target cited five times or more: 13,255 danglingRef faults point at 8,179 targets.
 
 ![One gone target, many faults (old taxonomy)](18-conc.png)
 
@@ -144,23 +144,23 @@ Five kinds mix routes: typo is 3,704 OLRC notes and 16,952 readings, wrongRefere
 
 ### What the published files hold (old taxonomy)
 
-mechanical.csv (33,972) and logical.csv (417) leave out 30,261 reading faults of the other families, 47% of the whole.
+mechanical.csv (33,936) and logical.csv (417) leave out 30,261 reading faults of the other families, 47% of the whole.
 
 ![What the published files hold (old taxonomy)](22-files.png)
 
 ### Faults withdrawn when the build errors were fixed (old taxonomy)
 
-The three build errors are fixed at source. Revocations read backwards had made 190 proved refToInactive faults: the build read "EO 12958, revoked by EO 13526" as EO 13526 revoked. Fixed, 62 instruments are in force again and 29 faults were added.
+The five build errors are fixed at source. Revocations read backwards had made 190 proved refToInactive faults: the build read "EO 12958, revoked by EO 13526" as EO 13526 revoked. Fixed, 62 instruments are in force again and 29 faults were added.
 
 ![Faults withdrawn when the build errors were fixed (old taxonomy)](23-builderr.png)
 
 ## 4. A cleaner taxonomy
 
-> New taxonomy: all 64,650 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
+> New taxonomy: all 64,614 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
 
 ### Before and after (new taxonomy)
 
-64,650 old faults − 1,876 merged − 68 not faults = 62,706 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
+64,614 old faults − 1,876 merged − 68 not faults = 62,670 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
 
 ![Before and after (new taxonomy)](24-nhead.png)
 
@@ -172,7 +172,7 @@ Most faults keep their class. 1,876 merge, 68 are dropped, 1,459 wrongReference 
 
 ### Faults by defect (new taxonomy)
 
-Reference is the largest class (33,461), led by targets that do not exist (16,418) or are not in force (9,732); then Text (20,993), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
+Reference is the largest class (33,425), led by targets that do not exist (16,417) or are not in force (9,697); then Text (20,993), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
 
 ![Faults by defect (new taxonomy)](26-ntotal.png)
 
@@ -184,30 +184,30 @@ The CFR holds 24,701 reference faults, 74% of the class, and 12,819 text faults;
 
 ### How each class is known (new taxonomy)
 
-24,524 reference faults are proved, 73% of the class. Text faults rest on two readings (14,952) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
+24,488 reference faults are proved, 73% of the class. Text faults rest on two readings (14,952) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
 
 ![How each class is known (new taxonomy)](28-nev.png)
 
 ### Effect by class (new taxonomy)
 
-38,354 faults are editorial and 712 operative; 23,640 stay undetermined, 19,604 of them references whose effect turns on the cited rule.
+38,352 faults are editorial and 712 operative; 23,606 stay undetermined, 19,570 of them references whose effect turns on the cited rule.
 
 ![Effect by class (new taxonomy)](29-neff.png)
 
 ### Scope by class (new taxonomy)
 
-20,593 reference faults cite another instrument, 77% of those with a recorded target; 5,074 cite another provision of the same instrument. Text, temporal and designation faults sit within one provision.
+20,557 reference faults cite another instrument, 77% of those with a recorded target; 5,074 cite another provision of the same instrument. Text, temporal and designation faults sit within one provision.
 
 ![Scope by class (new taxonomy)](30-nscope.png)
 
 ### Cause of reference faults (new taxonomy)
 
-A repealed or removed target explains 6,727 absent and 6,727 not-in-force references, a renumbered or moved one 6,363 and 2,821. Most mis-aimed references cite a wrong number (2,725); 3,563 name no cause.
+A repealed or removed target explains 6,726 absent and 6,696 not-in-force references, a renumbered or moved one 6,363 and 2,819. Most mis-aimed references cite a wrong number (2,725); 3,563 name no cause.
 
 ![Cause of reference faults (new taxonomy)](31-ncause.png)
 
 ### Shared targets of reference faults (new taxonomy)
 
-25,998 reference faults with a known target cite 8,907 targets. 155 targets cited 20 times or more account for 8,317 faults; the most cited, 40 U.S.C. 486, accounts for 295.
+25,962 reference faults with a known target cite 8,903 targets. 155 targets cited 20 times or more account for 8,314 faults; the most cited, 40 U.S.C. 486, accounts for 295.
 
 ![Shared targets of reference faults (new taxonomy)](32-nroot.png)
