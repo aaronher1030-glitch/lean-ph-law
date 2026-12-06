@@ -7,8 +7,6 @@ find where it fails.
 
 Every fault found: [results/](results/index.html). Figures and coverage: [REPORT.md](REPORT.md).
 
-**By body of law.** The CFR holds 41,603 faults (64%), the US Code 17,289 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
-
 ![Faults by body of law](visualisations/01-corpus.png)
 
 ## Sources
@@ -24,13 +22,11 @@ Every fault found: [results/](results/index.html). Figures and coverage: [REPORT
 | Laws held unconstitutional; decisions overruled | Constitution Annotated, tables | Library of Congress |
 | Agency guidance | interpretive rules and statements of policy, Federal Register 1994 on | Office of the Federal Register |
 
-Only law in force is modelled. Repealed sections appear only so that references to them can be shown to fail; the
-Eighteenth Amendment and the clauses later amendments superseded are marked not in force. Beyond the codes, a statute
-note is in force while the Code still carries it and it is not a repealed stub; an executive order or proclamation
-while no later instrument revokes or supersedes it (ceremonial proclamations, spent once their day has passed, are left
-out; only the latest continuation of each national emergency is kept); a holding while no later decision overrules it;
-guidance while no later document withdraws or rescinds it. A memorandum, determination or notice of the President is
-judged from its words: spent (marked omitted) when what it does is done and has no continuing effect.
+Only law in force is modelled. Repealed sections appear only so that references to them can be shown to fail, and the
+Eighteenth Amendment and clauses superseded by later amendments are marked not in force. Other sources count while in
+force: statute notes while the Code carries them; executive orders and proclamations until revoked or superseded
+(ceremonial proclamations and all but the latest continuation of each national emergency are left out); presidential
+memoranda, determinations and notices until spent; holdings until overruled; guidance until withdrawn.
 
 ## Layers
 
@@ -40,21 +36,14 @@ judged from its words: spent (marked omitted) when what it does is done and has 
    its structure files, in order: an index that does not match the sections fails the build.
 2. **References** (generated): every cross-reference read from the words, between and within all of these, as Lean
    values. Each list carries a theorem, checked by the kernel, that every reference in it names a provision that exists
-   and is in force. A reference to law outside the build (an Act not modelled, the Statutes at Large, a court decision)
-   is counted, not checked.
+   and is in force.
 3. **Faults** (`UsLaw/Faults`, generated): every reference that fails, every broken designation, every place the official
    compiler marks "So in original", the logical faults found in reading, and every provision the Supreme Court held
    unconstitutional that the Code still carries as it stood. Where the evidence is the official structure, a theorem
-   proves the fault: that a cited section is absent is proved by searching the title's index; that parentheses do not
-   balance is counted in Lean from the quoted words themselves.
+   proves the fault: that a cited section is absent is proved by searching the title's index.
 4. **Rules** (`UsLaw/Rules`, generated): every rule each section states, as a typed `Norm` (duty, prohibition,
    permission, power, right, exemption, definition, penalty, effect, ...), attached to the subdivision that states it and
-   quoting its words exactly. Theorems prove that each rule's place and every provision it relies on exist, and that every
-   subdivision with words is accounted for.
-
-Beyond the codes the same layers apply: a statute note, an instrument, a holding or a guidance document is read into
-rules as a code section is (a holding's rules are the rules of law the Court holds, with the provisions it construes),
-and the faults found in reading are kept only when a second reviewer confirms them.
+   quoting its words exactly.
 
 Each fault is typed in one of five families:
 
@@ -125,7 +114,7 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 ## Key visualisations
 
-**US Code by title.** Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Commerce and Trade (1,341) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
+**US Code by title.** Title 42 The Public Health and Welfare has the most faults (4,340), then 15 Commerce and Trade (1,340) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
 
 ![US Code faults by title](visualisations/02-usc.png)
 

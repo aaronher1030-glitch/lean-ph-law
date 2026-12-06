@@ -8,19 +8,19 @@ Every chart of [error-analysis.html](error-analysis.html), "Faults in US federal
 
 ### By body of law (old taxonomy)
 
-The CFR holds 41,603 faults (64%), the US Code 17,289 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
+The CFR holds 41,601 faults (64%), the US Code 17,279 and the Constitution, read in full, 2; by rate the US Code leads, at 22.8 per 1,000 against 19.8 in the CFR.
 
 ![By body of law (old taxonomy)](01-corpus.png)
 
 ### US Code by title (old taxonomy)
 
-Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Commerce and Trade (1,341) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
+Title 42 The Public Health and Welfare has the most faults (4,340), then 15 Commerce and Trade (1,340) and 16 Conservation (1,308); by rate, title 45 Railroads leads at 66.7 per 1,000.
 
 ![US Code by title (old taxonomy)](02-usc.png)
 
 ### CFR by title, with the main agencies (old taxonomy)
 
-26 CFR has the most faults (7,770), then 40 CFR (6,065) and 7 CFR (2,413); by rate 26 CFR also leads at 54.0 per 1,000. 6,612 of its faults cite tax-code or regulation sections that no longer exist or are repealed.
+26 CFR has the most faults (7,770), then 40 CFR (6,064) and 7 CFR (2,413); by rate 26 CFR also leads at 54.0 per 1,000. 6,612 of its faults cite tax-code or regulation sections that no longer exist or are repealed.
 
 ![CFR by title, with the main agencies (old taxonomy)](03-cfr.png)
 
@@ -42,7 +42,7 @@ Title 42 The Public Health and Welfare has the most faults (4,342), then 15 Comm
 
 ### Family × kind, by how the fault is known (old taxonomy)
 
-Only reference and structure faults are proved. typo is the largest kind (20,666) and is split between OLRC notes and reading; every logic and currency fault rests on reading.
+Only reference and structure faults are proved. typo is the largest kind (20,656) and is split between OLRC notes and reading; every logic and currency fault rests on reading.
 
 ![Family × kind, by how the fault is known (old taxonomy)](06-matrix.png)
 
@@ -58,7 +58,7 @@ Only reference and structure faults are proved. typo is the largest kind (20,666
 
 ### Faults by family and body of law (old taxonomy)
 
-The CFR holds 24,435 reference and 12,258 text faults, more than any other body; the Constitution holds 2, both text. By rate, text faults are densest in the US Code among the large bodies (11.2 per 1,000).
+The CFR holds 24,433 reference and 12,258 text faults, more than any other body; the Constitution holds 2, both text. By rate, text faults are densest in the US Code among the large bodies (11.2 per 1,000).
 
 ![Faults by family and body of law (old taxonomy)](08-fambody.png)
 
@@ -120,7 +120,7 @@ The same causes run through every reference kind: a repealed or removed target e
 
 ### One gone target, many faults (old taxonomy)
 
-74% of authorityMissing and 57% of refToInactive faults cite a target cited five times or more: 13,260 danglingRef faults point at 8,182 targets.
+74% of authorityMissing and 56% of refToInactive faults cite a target cited five times or more: 13,256 danglingRef faults point at 8,180 targets.
 
 ![One gone target, many faults (old taxonomy)](18-conc.png)
 
@@ -132,82 +132,82 @@ The second reading rejected 66% of undefined-term and 54% of contradiction finds
 
 ### Severity exists only for reading faults (old taxonomy)
 
-83% of reference and all structure faults have no severity; 98% of currency faults are rated low, so severity says more about the route than the effect.
+82% of reference and all structure faults have no severity; 98% of currency faults are rated low, so severity says more about the route than the effect.
 
 ![Severity exists only for reading faults (old taxonomy)](20-severity.png)
 
 ### Kinds found by more than one route (old taxonomy)
 
-Five kinds mix routes: typo is 3,704 OLRC notes and 16,962 readings, wrongReference 1,593 checks and 5,649 readings. "Mechanical" and "logical" record the route, not the error.
+Five kinds mix routes: typo is 3,704 OLRC notes and 16,952 readings, wrongReference 1,593 checks and 5,649 readings. "Mechanical" and "logical" record the route, not the error.
 
 ![Kinds found by more than one route (old taxonomy)](21-routes.png)
 
 ### What the published files hold (old taxonomy)
 
-mechanical.csv (34,137) and logical.csv (417) leave out 30,271 reading faults of the other families, 47% of the whole.
+mechanical.csv (33,972) and logical.csv (417) leave out 30,261 reading faults of the other families, 47% of the whole.
 
 ![What the published files hold (old taxonomy)](22-files.png)
 
-### Faults that come from build errors (old taxonomy)
+### Faults withdrawn when the build errors were fixed (old taxonomy)
 
-66 proved refToInactive faults rest on executive-order revocations read backwards: the build reads "EO 12958, revoked by EO 13526" as EO 13526 revoked, and 37 orders carry the same inversion.
+The three build errors are fixed at source. Revocations read backwards had made 190 proved refToInactive faults: the build read "EO 12958, revoked by EO 13526" as EO 13526 revoked. Fixed, 62 instruments are in force again and 29 faults were added.
 
-![Faults that come from build errors (old taxonomy)](23-builderr.png)
+![Faults withdrawn when the build errors were fixed (old taxonomy)](23-builderr.png)
 
 ## 4. A cleaner taxonomy
 
-> New taxonomy: all 64,825 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
+> New taxonomy: all 64,650 faults relabelled with the fields above. The repository's results are unchanged; sections 1–3 keep the old families and kinds. The relabelled set: [faults-new-taxonomy.csv](faults-new-taxonomy.csv), one row per old fault with its old id, family, kind and basis, its status (fault, merged or not a fault), the fault it merges into, and the new fields: defect, evidence, effect, scope, cause and root.
 
 ### Before and after (new taxonomy)
 
-64,825 old faults − 1,876 merged − 134 not faults = 62,815 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
+64,650 old faults − 1,876 merged − 68 not faults = 62,706 faults under the new taxonomy. The largest merge: 677 text faults about parentheses proved unbalanced.
 
 ![Before and after (new taxonomy)](24-nhead.png)
 
 ### Old kinds to new defects (new taxonomy)
 
-Most faults keep their class. 1,876 merge, 134 are dropped, 1,459 wrongReference faults become target absent, 1,883 text faults move to Reference and 211 self-references split out.
+Most faults keep their class. 1,876 merge, 68 are dropped, 1,459 wrongReference faults become target absent, 1,883 text faults move to Reference and 211 self-references split out.
 
 ![Old kinds to new defects (new taxonomy)](25-flow.png)
 
 ### Faults by defect (new taxonomy)
 
-Reference is the largest class (33,560), led by targets that do not exist (16,422) or are not in force (9,827); then Text (21,003), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
+Reference is the largest class (33,461), led by targets that do not exist (16,418) or are not in force (9,732); then Text (20,993), Temporal (7,665), Semantic (300), Designation (266) and Validity (21).
 
 ![Faults by defect (new taxonomy)](26-ntotal.png)
 
 ### Defect class by body of law (new taxonomy)
 
-The CFR holds 24,703 reference faults, 74% of the class, and 12,819 text faults; the US Code holds the most temporal faults (3,683) and all 21 held unconstitutional; the Constitution holds 2, both text. By rate among the large bodies, reference faults are densest in agency guidance (14.0 per 1,000) and text faults in the US Code (8.9).
+The CFR holds 24,701 reference faults, 74% of the class, and 12,819 text faults; the US Code holds the most temporal faults (3,683) and all 21 held unconstitutional; the Constitution holds 2, both text. By rate among the large bodies, reference faults are densest in agency guidance (13.9 per 1,000) and text faults in the US Code (8.9).
 
 ![Defect class by body of law (new taxonomy)](27-nbody.png)
 
 ### How each class is known (new taxonomy)
 
-24,623 reference faults are proved, 73% of the class. Text faults rest on two readings (14,962) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
+24,524 reference faults are proved, 73% of the class. Text faults rest on two readings (14,952) or an OLRC note (4,187); semantic and temporal faults rest almost wholly on reading.
 
 ![How each class is known (new taxonomy)](28-nev.png)
 
 ### Effect by class (new taxonomy)
 
-38,343 faults are editorial and 718 operative; 23,754 stay undetermined, 19,714 of them references whose effect turns on the cited rule.
+38,354 faults are editorial and 712 operative; 23,640 stay undetermined, 19,604 of them references whose effect turns on the cited rule.
 
 ![Effect by class (new taxonomy)](29-neff.png)
 
 ### Scope by class (new taxonomy)
 
-20,691 reference faults cite another instrument, 77% of those with a recorded target; 5,075 cite another provision of the same instrument. Text, temporal and designation faults sit within one provision.
+20,593 reference faults cite another instrument, 77% of those with a recorded target; 5,074 cite another provision of the same instrument. Text, temporal and designation faults sit within one provision.
 
 ![Scope by class (new taxonomy)](30-nscope.png)
 
 ### Cause of reference faults (new taxonomy)
 
-A repealed or removed target explains 6,730 absent and 6,834 not-in-force references, a renumbered or moved one 6,364 and 2,809. Most mis-aimed references cite a wrong number (2,725); 3,563 name no cause.
+A repealed or removed target explains 6,727 absent and 6,727 not-in-force references, a renumbered or moved one 6,363 and 2,821. Most mis-aimed references cite a wrong number (2,725); 3,563 name no cause.
 
 ![Cause of reference faults (new taxonomy)](31-ncause.png)
 
 ### Shared targets of reference faults (new taxonomy)
 
-26,097 reference faults with a known target cite 8,923 targets. 157 targets cited 20 times or more account for 8,399 faults; the most cited, 40 U.S.C. 486, accounts for 295.
+25,998 reference faults with a known target cite 8,907 targets. 155 targets cited 20 times or more account for 8,317 faults; the most cited, 40 U.S.C. 486, accounts for 295.
 
 ![Shared targets of reference faults (new taxonomy)](32-nroot.png)
