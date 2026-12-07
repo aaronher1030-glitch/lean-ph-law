@@ -146,7 +146,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | South Carolina | 38,076 | 43,331 | 241,846 | 1,284 | 87 | 1,078 | 81 | 186 | [sc](results/states/sc/) |
 | South Dakota | 84,350 | 78,875 | 211,669 | 1,679 | 46 | 959 | 39 | 117 | [sd](results/states/sd/) |
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
-| Utah | 47,785 | 150,182 | pending reading | 0 | 594 | 50 | pending reading | 0 | [ut](results/states/ut/) |
+| Utah | 47,785 | 150,182 | 253,577 (partial) | 483 | 4 | 626 | 41 | 332 | [ut](results/states/ut/) |
 | Virginia | 67,494 | 121,120 | 413,494 | 2,327 | 134 | 1,769 | 96 | 542 | [va](results/states/va/) |
 | Wisconsin | 37,904 | 210,589 | 235,101 (partial) | 237 | 10 | 335 | 42 | 213 | [wi](results/states/wi/) |
 | West Virginia | 32,011 | 33,942 | 205,054 | 1,097 | 213 | 1,458 | 78 | 235 | [wv](results/states/wv/) |

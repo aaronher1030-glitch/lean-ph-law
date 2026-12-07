@@ -6,50 +6,98 @@
  "subdivisions": 622338,
  "references_proved": 150182,
  "references_section_level": 1617,
- "rules": 0,
- "faults": 644,
+ "rules": 253577,
+ "faults": 1486,
  "by_family": {
-  "reference": 0,
-  "structure": 594,
-  "text": 50,
-  "logic": 0,
-  "currency": 0
+  "reference": 483,
+  "structure": 4,
+  "text": 626,
+  "logic": 41,
+  "currency": 332
  },
  "by_basis": {
-  "proved": 564,
-  "mechanical": 80,
-  "reading": 0
+  "proved": 388,
+  "mechanical": 82,
+  "reading": 1016
  },
  "rows": [
   {
-   "family": "structure",
-   "kind": "designationGap",
+   "family": "currency",
+   "kind": "expired",
    "basis": "mechanical",
+   "count": 56
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 276
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
    "count": 23
   },
   {
-   "family": "structure",
-   "kind": "designationGap",
-   "basis": "proved",
-   "count": 144
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 3
   },
   {
-   "family": "structure",
-   "kind": "duplicateDesignation",
-   "basis": "proved",
-   "count": 340
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 2
   },
   {
-   "family": "structure",
-   "kind": "unbalancedParens",
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 382
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 11
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
    "basis": "mechanical",
-   "count": 7
+   "count": 15
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 73
   },
   {
    "family": "structure",
    "kind": "unbalancedParens",
    "basis": "proved",
-   "count": 80
+   "count": 4
   },
   {
    "family": "text",
@@ -59,9 +107,27 @@
   },
   {
    "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 101
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 78
+  },
+  {
+   "family": "text",
    "kind": "typo",
    "basis": "mechanical",
-   "count": 49
+   "count": 10
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 436
   }
  ],
  "sources": [

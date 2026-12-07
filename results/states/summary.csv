@@ -12,7 +12,7 @@ mo,Missouri,41153,30684,52968,pending reading,805,0,7,798,pending reading,0,pend
 sc,South Carolina,38076,36584,43331,241846,2716,1284,87,1078,81,186,81,results/states/sc/,complete
 sd,South Dakota,84350,59645,78875,211669,2840,1679,46,959,39,117,39,results/states/sd/,complete
 tx,Texas,122866,122516,129241,518672,752,280,68,252,81,71,81,results/states/tx/,complete
-ut,Utah,47785,47202,150182,pending reading,644,0,594,50,pending reading,0,pending reading,results/states/ut/,pending
+ut,Utah,47785,47202,150182,253577,1486,483,4,626,41,332,41,results/states/ut/,partial
 va,Virginia,67494,53914,121120,413494,4868,2327,134,1769,96,542,96,results/states/va/,complete
 wi,Wisconsin,37904,37872,210589,235101,837,237,10,335,42,213,42,results/states/wi/,partial
 wv,West Virginia,32011,27069,33942,205054,3081,1097,213,1458,78,235,78,results/states/wv/,complete
