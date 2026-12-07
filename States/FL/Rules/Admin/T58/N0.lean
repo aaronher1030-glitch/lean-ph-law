@@ -1,0 +1,1152 @@
+import UsLaw.Kernel.Norm
+import States.FL.Admin.T58.S0
+
+namespace States.FL.Rules.Admin.T58.N0
+open UsLaw
+
+noncomputable abbrev x0 : Sec := States.FL.Admin.T58.«s58A-1.001»
+noncomputable abbrev x1 : Sec := States.FL.Admin.T58.«s58A-1.007»
+noncomputable abbrev x2 : Sec := States.FL.Admin.T58.«s58A-1.008»
+noncomputable abbrev x3 : Sec := States.FL.Admin.T58.«s58A-1.010»
+noncomputable abbrev x4 : Sec := States.FL.Admin.T58.«s58A-4.001»
+noncomputable abbrev x5 : Sec := States.FL.Admin.T58.«s58A-4.002»
+noncomputable abbrev x6 : Sec := States.FL.Admin.T58.«s58A-5.0194»
+noncomputable abbrev x7 : Sec := States.FL.Admin.T58.«s58A-6.016»
+noncomputable abbrev x8 : Sec := States.FL.Admin.T58.«s58A-8.001»
+noncomputable abbrev x9 : Sec := States.FL.Admin.T58.«s58A-8.002»
+noncomputable abbrev x10 : Sec := States.FL.Admin.T58.«s58B-1.001»
+noncomputable abbrev x11 : Sec := States.FL.Admin.T58.«s58B-1.003»
+noncomputable abbrev x12 : Sec := States.FL.Admin.T58.«s58B-1.005»
+noncomputable abbrev x13 : Sec := States.FL.Admin.T58.«s58B-1.007»
+noncomputable abbrev x14 : Sec := States.FL.Admin.T58.«s58B-1.009»
+noncomputable abbrev x15 : Sec := States.FL.Admin.T58.«s58C-1.001»
+noncomputable abbrev x16 : Sec := States.FL.Admin.T58.«s58C-1.002»
+noncomputable abbrev x17 : Sec := States.FL.Admin.T58.«s58C-1.0031»
+noncomputable abbrev x18 : Sec := States.FL.Admin.T58.«s58C-1.007»
+noncomputable abbrev x19 : Sec := States.FL.Admin.T58.«s58C-1.008»
+noncomputable abbrev x20 : Sec := States.FL.Admin.T58.«s58D-1.002»
+noncomputable abbrev x21 : Sec := States.FL.Admin.T58.«s58D-1.003»
+noncomputable abbrev x22 : Sec := States.FL.Admin.T58.«s58D-1.004»
+noncomputable abbrev x23 : Sec := States.FL.Admin.T58.«s58D-1.005»
+noncomputable abbrev x24 : Sec := States.FL.Admin.T58.«s58D-1.006»
+noncomputable abbrev x25 : Sec := States.FL.Admin.T58.«s58D-1.007»
+noncomputable abbrev x26 : Sec := States.FL.Admin.T58.«s58H-1.002»
+noncomputable abbrev x27 : Sec := States.FL.Admin.T58.«s58H-1.003»
+noncomputable abbrev x28 : Sec := States.FL.Admin.T58.«s58H-1.005»
+noncomputable abbrev x29 : Sec := States.FL.Admin.T58.«s58H-1.006»
+noncomputable abbrev x30 : Sec := States.FL.Admin.T58.«s58H-1.007»
+noncomputable abbrev x31 : Sec := States.FL.Admin.T58.«s58H-1.009»
+noncomputable abbrev x32 : Sec := States.FL.Admin.T58.«s58L-1.001»
+noncomputable abbrev x33 : Sec := States.FL.Admin.T58.«s58L-1.0011»
+noncomputable abbrev x34 : Sec := States.FL.Admin.T58.«s58L-1.005»
+noncomputable abbrev x35 : Sec := States.FL.Admin.T58.«s58L-1.006»
+noncomputable abbrev x36 : Sec := States.FL.Admin.T58.«s58L-1.007»
+noncomputable abbrev x37 : Sec := States.FL.Admin.T58.«s58L-1.008»
+noncomputable abbrev x38 : Sec := States.FL.Admin.T58.«s58M-2.001»
+noncomputable abbrev x39 : Sec := States.FL.Admin.T58.«s58M-2.003»
+noncomputable abbrev x40 : Sec := States.FL.Admin.T58.«s58M-2.007»
+noncomputable abbrev x41 : Sec := States.FL.Admin.T58.«s58M-2.009»
+noncomputable abbrev x42 : Sec := States.FL.Admin.T58.«s58M-2.011»
+
+noncomputable def c_s58A_1_001 : Coverage :=
+  ⟨x0, [
+    ⟨⟨x0, "", none⟩, [], true⟩,
+    ⟨⟨x0, "1", some 0⟩, [⟨.definition, "AREA AGENCY ON AGING", "agency designated to administer Area Plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2", some 1⟩, [⟨.definition, "CONTRACTING AGENCY", "agency contracting with contractor for services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "3", some 2⟩, [⟨.definition, "CONTRACTOR", "entity initiating contract with contracting agency", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "4", some 3⟩, [⟨.definition, "PLANNING AND SERVICE AREAS (PSAs)", "designated geographic areas for area plans", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3]⟩
+
+noncomputable def c_s58A_1_007 : Coverage :=
+  ⟨x1, [
+    ⟨⟨x1, "1", some 0⟩, [], true⟩,
+    ⟨⟨x1, "1/a", some 1⟩, [⟨.duty, "area agency on aging", "serve as advocate for older persons", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "1/b", some 2⟩, [⟨.duty, "area agency on aging", "develop and administer area plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2", some 3⟩, [], true⟩,
+    ⟨⟨x1, "2/a", some 4⟩, [⟨.duty, "area agency on aging", "establish and maintain board and council", [], [], "", "", "Section 306(a)(6)(D) Older Americans Act", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/b", some 5⟩, [⟨.duty, "area agency on aging", "establish and maintain administrative staff", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/c", some 6⟩, [⟨.duty, "area agency on aging", "plan services within available funds limits", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/d", some 7⟩, [⟨.duty, "area agency on aging", "contract with providers for needy individuals", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/e", some 8⟩, [⟨.duty, "area agency on aging", "maintain procedures for handling service complaints", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/f", some 9⟩, [⟨.duty, "area agency on aging", "provide assistance and monitor provider services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/g", some 10⟩, [⟨.duty, "area agency on aging", "provide financial management and maintain accountability", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/h", some 11⟩, [⟨.duty, "area agency on aging", "provide training and staff development", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/i", some 12⟩, [⟨.duty, "area agency on aging", "prepare and submit reports timely", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/j", some 13⟩, [⟨.duty, "area agency on aging", "coordinate with other elderly service programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2/k", some 14⟩, [⟨.duty, "area agency on aging", "ensure governing board members reside locally", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "governing board", "adopt conflict of interest policy", [], [], "", "", "chapter 112 part III F.S.", [], ""⟩], true⟩,
+    ⟨⟨x1, "3", some 15⟩, [], true⟩,
+    ⟨⟨x1, "3/a", some 16⟩, [⟨.power, "Area Agency on Aging", "administer Older Americans Act programs", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "department", "directly administer Title VII elder abuse programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "3/b", some 17⟩, [⟨.power, "Area Agency on Aging", "administer Emergency Home Energy Assistance Program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "3/c", some 18⟩, [⟨.power, "Area Agency on Aging", "administer Medicaid Waiver ADA and ALE programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "3/d", some 19⟩, [⟨.power, "Area Agency on Aging", "administer USDA programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "3/e", some 20⟩, [⟨.power, "Area Agency on Aging", "administer additional federal grant programs", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20]⟩
+
+noncomputable def c_s58A_1_008 : Coverage :=
+  ⟨x2, [
+    ⟨⟨x2, "1", some 0⟩, [⟨.right, "non-profit agency or organization", "eligible for Older Americans Act subgrant", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "regional or local state agency", "serve as service provider", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "area agency on aging", "provide direct services", [], ["department determines necessary"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2", some 1⟩, [⟨.duty, "applicant provider", "apply to local area agency", ["request for proposals issued"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1]⟩
+
+noncomputable def c_s58A_1_010 : Coverage :=
+  ⟨x3, [
+    ⟨⟨x3, "", none⟩, [], true⟩,
+    ⟨⟨x3, "1", some 0⟩, [], true⟩,
+    ⟨⟨x3, "1/a", some 1⟩, [⟨.duty, "regulated programs", "use DOEA Form 701A for assessment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "1/b", some 2⟩, [⟨.duty, "regulated programs", "use DOEA Form 701B for assessment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "1/c", some 3⟩, [⟨.duty, "regulated programs", "use DOEA Form 701C for assessment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "1/d", some 4⟩, [⟨.duty, "regulated programs", "use DOEA Form 701S for assessment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "1/e", some 5⟩, [⟨.duty, "regulated programs", "use DOEA Form 701T for assessment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2", some 6⟩, [], true⟩,
+    ⟨⟨x3, "2/a", some 7⟩, [⟨.duty, "case management agency", "include client name and ID in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/b", some 8⟩, [⟨.duty, "case management agency", "include agency name and ID in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/c", some 9⟩, [⟨.duty, "case management agency", "include assessed service needs in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/d", some 10⟩, [⟨.duty, "case management agency", "include planned services specifications in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/e", some 11⟩, [⟨.duty, "case management agency", "include provider and costs in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/f", some 12⟩, [⟨.duty, "case management agency", "include plan dates in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/g", some 13⟩, [⟨.duty, "case management agency", "include client involvement acknowledgement in care plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2/h", some 14⟩, [⟨.duty, "case management agency", "include required signatures and dates in care plan", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14]⟩
+
+noncomputable def c_s58A_4_001 : Coverage :=
+  ⟨x4, [
+    ⟨⟨x4, "1", some 0⟩, [], true⟩,
+    ⟨⟨x4, "1/a", some 1⟩, [⟨.duty, "nursing home facility", "ensure employees complete initial one-hour training", [], [], "", "1 hour", "", [], ""⟩,
+        ⟨.effect, "qualified ADRD training provider", "meets initial training requirement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/a/1", some 2⟩, [⟨.duty, "nursing home facility", "address understanding ADRD in initial training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/a/2", some 3⟩, [⟨.duty, "nursing home facility", "address characteristics of ADRD in initial training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/a/3", some 4⟩, [⟨.duty, "nursing home facility", "address communicating with residents in initial training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b", some 5⟩, [⟨.duty, "nursing home facility", "ensure employees complete continuing three-hour training", [], [], "", "3 hours", "", [], ""⟩,
+        ⟨.effect, "qualified ADRD training provider", "meets continuing training requirement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/1", some 6⟩, [⟨.duty, "nursing home facility", "address behavior management in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/2", some 7⟩, [⟨.duty, "nursing home facility", "address daily life assistance in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/3", some 8⟩, [⟨.duty, "nursing home facility", "address resident activities in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/4", some 9⟩, [⟨.duty, "nursing home facility", "address caregiver stress in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/5", some 10⟩, [⟨.duty, "nursing home facility", "address family issues in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/6", some 11⟩, [⟨.duty, "nursing home facility", "address resident environment in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/b/7", some 12⟩, [⟨.duty, "nursing home facility", "address ethical issues in continuing training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/c", some 13⟩, [⟨.procedure, "department", "specify curriculum guidelines in incorporated document", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/d", some 14⟩, [⟨.duty, "training provider applicant", "provide documentation of degree and experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/d/1", some 15⟩, [⟨.duty, "training provider applicant", "possess ADRD educator experience", [], ["subparagraph 1/d/2 or 1/d/3"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/d/2", some 16⟩, [⟨.duty, "training provider applicant", "have practical care experience", [], ["subparagraph 1/d/1 or 1/d/3"], "", "1 year", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/d/3", some 17⟩, [⟨.duty, "training provider applicant", "complete specialized ADRD training program", [], ["subparagraph 1/d/1 or 1/d/2"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1/e", some 18⟩, [⟨.effect, "Master's degree", "substitutes for teaching or training experience", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "teaching or training experience", "substitutes year-by-year for Bachelor's degree", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "2", some 19⟩, [⟨.effect, "facility employee", "trained under s. 429.178 F.S. meets requirements", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
+
+noncomputable def c_s58A_4_002 : Coverage :=
+  ⟨x5, [
+    ⟨⟨x5, "1", some 0⟩, [⟨.duty, "training provider applicant", "complete DOEA Form ADRD-001", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "curriculum applicant", "complete DOEA Form ADRD-002", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "obtain Department approval before commencing training", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "curriculum approval", "valid for 3 years", [], [], "", "3 years", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "2", some 1⟩, [], true⟩,
+    ⟨⟨x5, "2/a", some 2⟩, [⟨.procedure, "Department", "notify applicant of decision", [], [], "within 30 calendar days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/b", some 3⟩, [⟨.procedure, "Department", "request additional information and determine", [], [], "within 30 calendar days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/c", some 4⟩, [⟨.procedure, "Department", "extend review period by 30 days", [], [], "within 30 calendar days", "", "", [], ""⟩,
+        ⟨.power, "approved applicant", "be identified as approved", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Department", "maintain and provide lists of approved providers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "3", some 5⟩, [⟨.duty, "Department", "state reasons and requirements for unapproved application", [], [], "within 30 calendar days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "4", some 6⟩, [⟨.duty, "approved training provider", "maintain course records for three years", [], [], "3 years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "5", some 7⟩, [⟨.duty, "approved training provider", "issue certificate upon successful completion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "6", some 8⟩, [⟨.power, "Department", "monitor courses, review records, revoke approval", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "7", some 9⟩, [⟨.duty, "facility", "document training certificates in personnel files", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "8", some 10⟩, [⟨.effect, "training providers and curricula", "approved under s. 429.178 F.S. meet requirements", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10]⟩
+
+noncomputable def c_s58A_5_0194 : Coverage :=
+  ⟨x6, [
+    ⟨⟨x6, "1", some 0⟩, [⟨.duty, "training provider and curriculum", "be approved by department before training", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "department", "maintain list of approved providers and curricula", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x6, "1/a/1", some 2⟩, [], true⟩,
+    ⟨⟨x6, "1/a/1/a", some 3⟩, [⟨.duty, "training provider applicant", "document Master's degree in related field", [], ["subparagraph 1/a/1/b"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/1/b", some 4⟩, [⟨.duty, "training provider applicant", "document Bachelor's degree or RN license", [], ["subparagraph 1/a/1/a"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/1/b/I", some 5⟩, [⟨.duty, "training provider applicant", "prove 1 year teaching experience", [], ["subparagraph 1/a/1/b/I/II or III"], "", "1 year", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/1/b/I/II", some 6⟩, [⟨.duty, "training provider applicant", "prove training and 2 years experience", [], ["subparagraph 1/a/1/b/I or III"], "", "2 years", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/1/b/I/III", some 7⟩, [⟨.duty, "training provider applicant", "prove 3 years practical experience", [], ["subparagraph 1/a/1/b/I or II"], "", "3 years", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/1/c", some 8⟩, [⟨.effect, "teaching experience", "substitutes year-by-year for Bachelor's degree", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/a/2", some 9⟩, [⟨.duty, "provider applicant", "complete DOEA form ALF/ADRD-001", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/b", some 10⟩, [⟨.duty, "curriculum applicant", "complete DOEA form ALF/ADRD-002", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "curriculum approval", "valid for 3 years", [], [], "", "3 years", "", [], ""⟩,
+        ⟨.duty, "applicant", "resubmit curriculum for approval after 3 years", [], [], "after 3 years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2", some 11⟩, [⟨.duty, "approved provider", "maintain course records for 3 years", [], [], "3 years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3", some 12⟩, [⟨.duty, "approved provider", "issue certificate upon completion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4", some 13⟩, [⟨.power, "department", "monitor courses, review materials, revoke approval", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "5", some 14⟩, [⟨.effect, "training providers under cited statutes", "satisfy Level 1 and 2 requirements", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "curricula under cited statutes", "satisfy Level 1 curriculum requirements", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14]⟩
+
+noncomputable def c_s58A_6_016 : Coverage :=
+  ⟨x7, [
+    ⟨⟨x7, "1", some 0⟩, [], true⟩,
+    ⟨⟨x7, "1/a", some 1⟩, [⟨.duty, "training provider applicant", "document required degree or RN license", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/a/1", some 2⟩, [⟨.duty, "training provider applicant", "possess one year training experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/a/2", some 3⟩, [⟨.duty, "training provider applicant", "have one year care program experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/a/3", some 4⟩, [⟨.duty, "training provider applicant", "complete specialized ADRD training program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/a/4", some 5⟩, [⟨.effect, "teaching or training experience", "may substitute for Bachelor's degree", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "Master's degree", "may substitute for training experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/b", some 6⟩, [⟨.duty, "training provider applicant", "complete DOEA form ADC/ADRD-001", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2", some 7⟩, [⟨.duty, "curriculum approval applicant", "complete DOEA form ADC/ADRD-002", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3", some 8⟩, [⟨.duty, "specialized curriculum applicant", "complete DOEA form SAADC/ADRD-003", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "4", some 9⟩, [⟨.duty, "training provider applicant", "obtain approval before commencing training", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "training curricula approval", "expires after three years", [], [], "", "3 years", "", [], ""⟩,
+        ⟨.duty, "curriculum provider", "resubmit training curricula for re-approval", [], [], "after three years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "5", some 10⟩, [], true⟩,
+    ⟨⟨x7, "5/a", some 11⟩, [⟨.procedure, "Department or designee", "notify applicant of approval or disapproval", [], [], "within 30 calendar days", "", "", [], ""⟩,
+        ⟨.duty, "Department or designee", "state reasons and needed documentation in writing", ["application not approved"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "5/b", some 12⟩, [⟨.power, "Department or designee", "request additional information from applicant", [], [], "within 30 calendar days", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "file requested omitted information", [], [], "within 90 days of request", "", "", [], ""⟩,
+        ⟨.effect, "omitted information not filed", "application deemed incomplete and withdrawn", [], [], "after 90 days", "", "", [], ""⟩,
+        ⟨.procedure, "Department or designee", "make determination", [], [], "within 30 days of receipt", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "5/c", some 13⟩, [⟨.procedure, "Department or designee", "notify applicant additional review time needed", [], [], "within 30 calendar days", "30 calendar days", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "6", some 14⟩, [⟨.right, "approved applicant", "be identified as approved provider or curriculum", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Department or designee", "maintain list of approved providers and curricula", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Department or designee", "provide list of providers upon request", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "7", some 15⟩, [⟨.duty, "approved training provider", "issue certificate to successful trainee", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "approved training provider", "include required course details on certificate", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "training provider signature", "verifies trainee completed required training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "8", some 16⟩, [⟨.power, "Department", "attend, monitor training and review materials", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Department", "revoke approved training provider status", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "9", some 17⟩, [⟨.exemption, "statutorily approved provider or curriculum", "considered meeting requirements of this rule", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "10", some 18⟩, [⟨.duty, "adult day care center", "document training certificates in personnel files", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18]⟩
+
+noncomputable def c_s58A_8_001 : Coverage :=
+  ⟨x8, [
+    ⟨⟨x8, "1", some 0⟩, [⟨.duty, "licensed home health agency", "ensure direct care employees receive training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a", some 1⟩, [⟨.effect, "two hours training completion", "satisfies Section 400.4785(1)(b) requirement", [], [], "after June 30, 2005", "2 hours", "", [], ""⟩,
+        ⟨.exemption, "qualifying ADRD training providers", "considered meeting direct care training requirement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a/1", some 2⟩, [⟨.duty, "home health agency", "address understanding ADRD in training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a/2", some 3⟩, [⟨.duty, "home health agency", "address communicating with ADRD patients", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a/3", some 4⟩, [⟨.duty, "home health agency", "address behavior management in training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a/4", some 5⟩, [⟨.duty, "home health agency", "address promoting independence through daily living", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/a/5", some 6⟩, [⟨.duty, "home health agency", "address developing skills for working with families", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/b", some 7⟩, [⟨.effect, "Training Guidelines document", "provides detailed description of curriculum areas", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/c", some 8⟩, [⟨.duty, "ADRD training provider applicant", "document required degree or RN license", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/c/1", some 9⟩, [⟨.duty, "ADRD training provider applicant", "have 1 year teaching experience", [], [], "", "1 year", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/c/2", some 10⟩, [⟨.duty, "ADRD training provider applicant", "have 1 year clinical care experience", [], [], "", "1 year", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/c/3", some 11⟩, [⟨.duty, "ADRD training provider applicant", "complete specialized ADRD training program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "1/d", some 12⟩, [⟨.effect, "relevant Master's degree", "substitutes for teaching experience", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "relevant teaching experience", "substitutes year-by-year for Bachelor's degree", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "2", some 13⟩, [⟨.exemption, "trained facility employee", "considered meeting training requirements of rule", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13]⟩
+
+noncomputable def c_s58A_8_002 : Coverage :=
+  ⟨x9, [
+    ⟨⟨x9, "1", some 0⟩, [⟨.duty, "ADRD training provider", "obtain Department approval before commencing training", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Department or designee", "maintain list of approved providers, curricula", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "1/a", some 1⟩, [⟨.duty, "ADRD training provider applicant", "complete DOEA form HH/ADRD-001", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "1/b", some 2⟩, [⟨.duty, "ADRD curriculum applicant", "complete DOEA form HH/ADRD-002", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "ADRD training curriculum approval", "granted for 3 years", [], [], "", "3 years", "", [], ""⟩,
+        ⟨.duty, "curriculum applicant", "resubmit curriculum for re-approval", [], [], "after 3 years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2", some 3⟩, [⟨.duty, "approved ADRD training provider", "maintain course records for three years", [], [], "", "3 years", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3", some 4⟩, [⟨.duty, "approved ADRD training provider", "issue certificate upon successful training completion", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "approved ADRD training provider", "include required course information on certificate", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "training provider signature", "serves as documentation trainee completed training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "4", some 5⟩, [⟨.power, "Department or designee", "attend, monitor courses and review materials", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Department or designee", "revoke approved training provider status", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5", some 6⟩, [⟨.duty, "home health agency", "document ADRD training certificates in personnel files", [], ["except as notified"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6", some 7⟩, [⟨.exemption, "statutorily approved provider or curriculum", "considered meeting requirements of this subsection", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+
+noncomputable def c_s58B_1_001 : Coverage :=
+  ⟨x10, [
+    ⟨⟨x10, "", none⟩, [], true⟩,
+    ⟨⟨x10, "1", some 0⟩, [⟨.definition, "Access Point", "entity performing aging resource center functions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2", some 1⟩, [⟨.definition, "Aging Resource Center (ARC)", "Department-approved entity providing elder care access", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/a", some 2⟩, [⟨.duty, "DCF ESS staff", "determine financial and technical eligibility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/b", some 3⟩, [⟨.duty, "DOEA CARES staff", "determine medical eligibility for waiver, nursing home", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c", some 4⟩, [], true⟩,
+    ⟨⟨x10, "2/c/1", some 5⟩, [⟨.duty, "ARC", "provide customer friendly information and entry", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/2", some 6⟩, [⟨.duty, "ARC", "respond to person inquiries regarding resources", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/3", some 7⟩, [⟨.duty, "ARC", "direct people to resources and contact resources", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ARC", "perform follow-up to determine outcome", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/4", some 8⟩, [⟨.duty, "ARC", "collect applicant data and evaluate eligibility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/5", some 9⟩, [⟨.duty, "ARC", "sort and prioritize applicants for services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/6", some 10⟩, [⟨.duty, "ARC", "review program criteria to decide qualification", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/7", some 11⟩, [⟨.duty, "ARC", "answer questions and provide unbiased information", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/8", some 12⟩, [⟨.duty, "DOEA CARES staff", "explore nursing home alternatives and recommend placement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/9", some 13⟩, [⟨.duty, "ARC", "maximize use, efficiency, targeting of resources", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2/c/10", some 14⟩, [⟨.duty, "ARC", "ensure cost-effective, high quality, responsive services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "3", some 15⟩, [⟨.definition, "Aging Resource Center client", "individual currently receiving services through referred programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "4", some 16⟩, [⟨.definition, "Executive Director", "individual delegated ARC management and policy implementation", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "area agency executive director", "serve as ARC executive director", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "5", some 17⟩, [⟨.definition, "Governing Body", "board of area agency on aging", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "6", some 18⟩, [], true⟩,
+    ⟨⟨x10, "6/a", some 19⟩, [⟨.duty, "Information and Referral Specialist", "provide information to individuals regarding resources", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "6/b", some 20⟩, [⟨.duty, "Information and Referral Specialist", "refer individuals to capable resources", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "6/c", some 21⟩, [⟨.duty, "Information and Referral Specialist", "follow up on referrals", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "7", some 22⟩, [], true⟩,
+    ⟨⟨x10, "7/a", some 23⟩, [], true⟩,
+    ⟨⟨x10, "7/a/1", some 24⟩, [⟨.duty, "Intake, Screening and Triaging Professional", "assist in preliminary determination of programs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "7/a/2", some 25⟩, [⟨.duty, "Intake, Screening and Triaging Professional", "provide information on criteria and application", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "7/b", some 26⟩, [], true⟩,
+    ⟨⟨x10, "7/b/1", some 27⟩, [⟨.duty, "Intake, Screening and Triaging Professional", "determine applicant potential non-Medicaid eligibility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "7/b/2", some 28⟩, [⟨.duty, "Intake, Screening and Triaging Professional", "determine applicant prioritized need for services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "7/b/3", some 29⟩, [⟨.duty, "Intake, Screening and Triaging Professional", "determine applicant priority for comprehensive assessment", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29]⟩
+
+noncomputable def c_s58B_1_003 : Coverage :=
+  ⟨x11, [
+    ⟨⟨x11, "1", some 0⟩, [⟨.duty, "ARC", "provide information via phone, internet, or in person", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/a", some 1⟩, [⟨.duty, "ARC", "maintain regular business hours", [], [], "", "", "8am-5pm Mon-Fri except holidays", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/b", some 2⟩, [⟨.duty, "ARC", "assign staff to answer main phone", [], [], "during regular business hours", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/c", some 3⟩, [⟨.duty, "ARC", "ensure system answers calls outside business hours", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/c/1", some 4⟩, [⟨.duty, "system", "identify agency, hours, and offer message option", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/c/2", some 5⟩, [⟨.duty, "system", "instruct callers to dial 911 for emergencies", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/c/3", some 6⟩, [⟨.duty, "ARC", "respond to messages the next business day", [], [], "next business day", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "1/d", some 7⟩, [⟨.duty, "ARC", "maintain adequate access points across all counties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "2", some 8⟩, [], true⟩,
+    ⟨⟨x11, "2/a", some 9⟩, [⟨.duty, "ARC", "employ full-time executive director with designated authority", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "2/b", some 10⟩, [⟨.duty, "ARC", "employ a fiscal officer", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3", some 11⟩, [⟨.duty, "ARC", "provide professional staff to perform required tasks", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ARC", "employ additional professional staff if needed", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/a", some 12⟩, [⟨.duty, "ARC", "employ one Information and Referral Specialist", [], [], "", "1 specialist", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/b", some 13⟩, [⟨.duty, "ARC", "employ one Intake, Screening, Triaging Professional", [], [], "", "1 professional", "", [], ""⟩,
+        ⟨.permission, "individual", "perform functions of both positions", ["meets minimum qualifications for each"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4", some 14⟩, [⟨.duty, "ARC executive and professional staff", "meet education and experience standards; demonstrate competency", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/a", some 15⟩, [], true⟩,
+    ⟨⟨x11, "4/a/1", some 16⟩, [⟨.duty, "executive director", "have qualifying bachelor's degree and supervisory experience", [], [], "", "5 years experience", "", [], ""⟩,
+        ⟨.effect, "master's degree", "substitutes for one year work experience", [], [], "", "1 year", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/a/2", some 17⟩, [⟨.effect, "work experience", "substitutes for college education year for year", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/a/3", some 18⟩, [⟨.other, "executive director candidate", "five years experience in elderly services preferred", [], [], "", "5 years", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/b", some 19⟩, [], true⟩,
+    ⟨⟨x11, "4/b/1", some 20⟩, [], true⟩,
+    ⟨⟨x11, "4/b/1/a", some 21⟩, [⟨.duty, "fiscal officer", "hold current CPA certification", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/b/1/b", some 22⟩, [⟨.duty, "fiscal officer", "have accounting bachelor's and cost accounting experience", [], [], "", "2 years experience", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/b/1/c", some 23⟩, [⟨.duty, "fiscal officer", "have Medicaid regulations and state accounting experience", [], [], "", "4 years each", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/b/2", some 24⟩, [⟨.duty, "fiscal officer", "demonstrate knowledge of federal cost principles/controls", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/c", some 25⟩, [], true⟩,
+    ⟨⟨x11, "4/c/1", some 26⟩, [⟨.duty, "Information and Referral Specialist", "have bachelor's degree in human services field", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/c/2", some 27⟩, [⟨.duty, "Information and Referral Specialist", "have associate degree and related experience", [], [], "", "2 years experience", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/c/3", some 28⟩, [⟨.duty, "Information and Referral Specialist", "have high school diploma or GED; related experience", [], [], "", "4 years experience", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/d", some 29⟩, [], true⟩,
+    ⟨⟨x11, "4/d/1", some 30⟩, [⟨.duty, "Intake, Screening, Triaging Professional", "have bachelor's degree in human services field", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/d/2", some 31⟩, [⟨.duty, "Intake, Screening, Triaging Professional", "have associate degree and long-term care experience", [], [], "", "2 years experience", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "4/d/3", some 32⟩, [⟨.duty, "Intake, Screening, Triaging Professional", "have high school diploma or GED; long-term care experience", [], [], "", "4 years experience", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "5", some 33⟩, [⟨.duty, "ARC", "maintain accounting books, records, and documents", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ARC", "make documentation available for monitoring and auditing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/a", some 34⟩, [⟨.duty, "ARC", "retain financial documents per contract", [], [], "at least 5 years post-termination", "", "", [], ""⟩,
+        ⟨.duty, "ARC", "retain records until audit findings resolved", ["audit unresolved at 5 years"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/b", some 35⟩, [⟨.duty, "ARC", "be audited annually by independent accounting firm", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ARC", "submit audit report to department", [], [], "within 9 months post-fiscal year", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6", some 36⟩, [], true⟩,
+    ⟨⟨x11, "6/a", some 37⟩, [], true⟩,
+    ⟨⟨x11, "6/a/1", some 38⟩, [⟨.duty, "ARC", "provide connectivity to DOEA applications via network", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "department", "verify security of connections to its systems", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/a/2", some 39⟩, [⟨.duty, "ARC", "provide computing environment supporting required software/standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/b", some 40⟩, [⟨.duty, "ARC", "maintain IT measures against viruses, DOS, malware; HIPAA", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/c", some 41⟩, [⟨.duty, "ARC", "maintain operational security including current security patches", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/d", some 42⟩, [⟨.duty, "ARC", "use IT ensuring compatibility and connectivity with department", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/e", some 43⟩, [⟨.duty, "ARC", "employ IT technical support staff per contract", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "6/f", some 44⟩, [⟨.duty, "ARC", "include IT protocols in emergency/continuity plans", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44]⟩
+
+noncomputable def c_s58B_1_005 : Coverage :=
+  ⟨x12, [
+    ⟨⟨x12, "", none⟩, [⟨.effect, "Rule 58B-1.005", "applies only to directly funded access points", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1", some 0⟩, [], true⟩,
+    ⟨⟨x12, "1/a", some 1⟩, [⟨.duty, "ARC", "review monitoring areas in subparagraphs 1-7", [], [], "", "", "monitoring process", [], ""⟩,
+        ⟨.duty, "access points", "make required monitoring information available to ARC", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/1", some 2⟩, [⟨.duty, "access points", "maintain grievance process for subcontracted entities", ["entity eligible for grievance"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/2", some 3⟩, [⟨.duty, "access points", "ensure professional staff meet Rule 58B-1.003 requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/3", some 4⟩, [⟨.duty, "access points", "ensure functional screening and financial eligibility timely/accurate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/4", some 5⟩, [⟨.duty, "access points", "ensure eligibility determinations and enrollment timely/accurate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/5", some 6⟩, [⟨.duty, "access points", "provide accurate information and options counseling", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/6", some 7⟩, [⟨.duty, "access points", "maintain effective complaint and grievance processes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/7", some 8⟩, [⟨.duty, "access points", "identify training and technical assistance needs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/b", some 9⟩, [], true⟩,
+    ⟨⟨x12, "1/b/1", some 10⟩, [⟨.duty, "ARC", "perform annual on-site monitoring of access points", [], [], "annually", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/b/2", some 11⟩, [⟨.duty, "ARC executive director", "submit written monitoring report by certified mail", [], [], "within 21 calendar days post-visit", "", "", [], ""⟩,
+        ⟨.procedure, "ARC executive director", "report must state findings, corrective plan, sanctions, rights", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/b/3", some 12⟩, [⟨.penalty, "access point", "sanctions under subparagraphs (2)(a)2.-12.", ["fails to timely submit corrective plan"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/b/4", some 13⟩, [⟨.duty, "ARC", "determine acceptability of corrective plan; notify access point", [], [], "within 21 calendar days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2", some 14⟩, [⟨.effect, "noncompliant ARC access points", "subject to sanctioning", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a", some 15⟩, [], true⟩,
+    ⟨⟨x12, "2/a/1", some 16⟩, [⟨.penalty, "access point", "development and implementation of corrective action plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/2", some 17⟩, [⟨.penalty, "access point", "submission of additional financial or performance reports", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/3", some 18⟩, [⟨.penalty, "access point", "designation as high-risk access point; additional monitoring", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/4", some 19⟩, [⟨.penalty, "access point", "repayment of disallowed costs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/5", some 20⟩, [⟨.penalty, "access point", "amendments to current ARC agreement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/6", some 21⟩, [⟨.penalty, "access point", "restrictions on drawing programmatic and administrative funding", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/7", some 22⟩, [⟨.penalty, "access point", "imposition of required technical assistance", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/8", some 23⟩, [⟨.penalty, "access point", "limitation or prohibition of direct service provision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/9", some 24⟩, [⟨.penalty, "access point", "limitation or prohibition of specific service providers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/10", some 25⟩, [⟨.penalty, "access point", "financial penalties", [], [], "", "not to exceed $5,000.00 per violation", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/11", some 26⟩, [⟨.penalty, "access point", "suspension of ability to function as access point", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a/12", some 27⟩, [⟨.penalty, "access point", "termination of ability to function as access point", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/b", some 28⟩, [], true⟩,
+    ⟨⟨x12, "2/b/1", some 29⟩, [⟨.duty, "ARC executive director", "submit written notification by certified mail", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/b/2", some 30⟩, [⟨.procedure, "notification", "outline implemented sanctions and reasons", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/b/3", some 31⟩, [⟨.procedure, "notification", "state right to review or grievance", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31]⟩
+
+noncomputable def c_s58B_1_007 : Coverage :=
+  ⟨x13, [
+    ⟨⟨x13, "", none⟩, [⟨.duty, "department", "monitor ARC governing body performance and oversight", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ARC governing body", "accountable for ARC oversight standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "1", some 0⟩, [⟨.duty, "ARC governing body", "ensure compliance with laws, contracts, policies, management", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "2", some 1⟩, [⟨.duty, "ARC governing body", "ensure services provided cost-effectively to community residents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "3", some 2⟩, [⟨.duty, "ARC governing body", "review implementation of policies, directives, and accountability", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "4", some 3⟩, [⟨.duty, "ARC governing body", "review human resource management", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "5", some 4⟩, [⟨.duty, "ARC governing body", "ensure ARC has employee personnel system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "6", some 5⟩, [⟨.duty, "ARC governing body", "ensure ARC has protocols and community agency relationships", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "7", some 6⟩, [⟨.duty, "ARC governing body", "ensure compliance with program guidelines", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "8", some 7⟩, [⟨.duty, "ARC governing body", "ensure information management and data integrity", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "9", some 8⟩, [⟨.duty, "ARC governing body", "complete written annual evaluation of executive director", [], [], "annually", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "10", some 9⟩, [⟨.duty, "ARC governing body", "ensure ARC submits annual operational plan to department", [], [], "annually", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "11", some 10⟩, [⟨.duty, "ARC governing body", "ensure ARC develops emergency and continuity plans", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x13, "12", some 11⟩, [⟨.duty, "ARC governing body", "oversee appropriateness of ARC financial operations", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11]⟩
+
+noncomputable def c_s58B_1_009 : Coverage :=
+  ⟨x14, [
+    ⟨⟨x14, "1", some 0⟩, [], true⟩,
+    ⟨⟨x14, "1/a", some 1⟩, [⟨.duty, "ARC governing body", "ensure ARC adheres to legislative placement percentage", [], [], "annually", "", "", [], ""⟩], true⟩,
+    ⟨⟨x14, "1/b", some 2⟩, [⟨.duty, "ARC governing body", "ensure ARC demonstrates monthly home care savings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x14, "2", some 3⟩, [], true⟩,
+    ⟨⟨x14, "2/a", some 4⟩, [⟨.duty, "ARC", "ensure access points adhere to agreements cost-effectively", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x14, "2/b", some 5⟩, [⟨.duty, "ARC", "ensure clients receive care avoiding nursing home placement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x14, "2/c", some 6⟩, [⟨.duty, "ARC", "ensure annual program improvement plan submitted", [], [], "annually", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+
+noncomputable def c_s58C_1_001 : Coverage :=
+  ⟨x15, [
+    ⟨⟨x15, "", none⟩, [], true⟩,
+    ⟨⟨x15, "1", some 0⟩, [⟨.definition, "AGING OUT CLIENTS", "individuals turning 60 transitioning from DCF services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "2", some 1⟩, [⟨.definition, "ASSESSMENT INSTRUMENT", "prescribed tool determining functioning, resources, needs, priority", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "3", some 2⟩, [⟨.definition, "CONTRACTOR", "department, AAA, lead agency, or contracting entity", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2]⟩
+
+noncomputable def c_s58C_1_002 : Coverage :=
+  ⟨x16, [
+    ⟨⟨x16, "", none⟩, [], true⟩,
+    ⟨⟨x16, "1", some 0⟩, [⟨.right, "person", "eligible for Community Care for Elderly services", ["age 60 or over"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2", some 1⟩, [⟨.right, "person", "eligible for Community Care for Elderly services", ["functionally impaired pursuant to Section 430.203(7)"], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1]⟩
+
+noncomputable def c_s58C_1_0031 : Coverage :=
+  ⟨x17, [
+    ⟨⟨x17, "1", some 0⟩, [], true⟩,
+    ⟨⟨x17, "1/a", some 1⟩, [⟨.duty, "area agency on aging", "specify intent notice publication method in RFP", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "1/b", some 2⟩, [⟨.duty, "area agency on aging", "comply with bid process standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "1/c", some 3⟩, [⟨.duty, "area agency on aging", "post notice of intent to award", [], [], "upon selection of lead agency", "", "", [], ""⟩,
+        ⟨.duty, "area agency on aging", "include hearing and waiver instructions in notice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2", some 4⟩, [], true⟩,
+    ⟨⟨x17, "2/a", some 5⟩, [⟨.duty, "AAA", "solicit and maintain impartial decisionmaker registry", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/b", some 6⟩, [], true⟩,
+    ⟨⟨x17, "2/b/1", some 7⟩, [⟨.duty, "decisionmaker", "be Florida Bar member in good standing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/b/2", some 8⟩, [⟨.duty, "decisionmaker", "have at least 5 years administrative law experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/b/3", some 9⟩, [⟨.duty, "decisionmaker", "have no involvement in protested bid", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/b/4", some 10⟩, [⟨.prohibition, "decisionmaker", "be employed by involved agency", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/b/5", some 11⟩, [⟨.prohibition, "decisionmaker", "have conflict of interest affecting impartiality", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "2/c", some 12⟩, [⟨.duty, "interested individual", "complete DOEA Form CCE-001", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "3", some 13⟩, [], true⟩,
+    ⟨⟨x17, "3/a", some 14⟩, [], true⟩,
+    ⟨⟨x17, "3/a/1", some 15⟩, [⟨.prohibition, "decisionmaker", "consider post-opening amendments or supplements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "3/a/2", some 16⟩, [⟨.duty, "protesting party", "bear burden of proof", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "3/b", some 17⟩, [⟨.duty, "decisionmaker", "conduct de novo proceeding", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "standard of proof", "clearly erroneous, contrary to competition, arbitrary or capricious", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "4", some 18⟩, [], true⟩,
+    ⟨⟨x17, "4/a", some 19⟩, [⟨.duty, "substantially affected party", "file written protest notice with AAA", [], [], "within 72 hours of posting", "", "", [], ""⟩,
+        ⟨.definition, "substantially affected party", "party bidding on AAA RFP for lead agency", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "4/b", some 20⟩, [⟨.duty, "protesting party", "file formal written protest", [], [], "within 10 calendar days of notice", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "4/c", some 21⟩, [⟨.duty, "protesting party", "state facts and law with particularity", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "4/d", some 22⟩, [⟨.effect, "failure to file protest", "constitutes waiver of proceedings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "4/e", some 23⟩, [⟨.duty, "substantially affected party", "give notice to participate", [], [], "within 3 business days of posting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "5", some 24⟩, [], true⟩,
+    ⟨⟨x17, "_1", some 25⟩, [], true⟩,
+    ⟨⟨x17, "_1/a", some 26⟩, [⟨.duty, "AAA", "stop contract award process", [], [], "upon receipt of protest notice", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/b", some 27⟩, [⟨.duty, "AAA", "post notice of protest immediately", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/c", some 28⟩, [⟨.duty, "AAA", "select impartial decisionmaker from registry", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/c/1", some 29⟩, [⟨.duty, "AAA", "randomly select decisionmaker", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/c/2", some 30⟩, [⟨.duty, "AAA", "immediately provide decisionmaker name to protester", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/c/3", some 31⟩, [⟨.duty, "protesting party", "raise written objection to decisionmaker", [], [], "within 48 hours of notice", "", "", [], ""⟩,
+        ⟨.permission, "party", "raise written objection to conflict", [], [], "within 48 hours of knowledge", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/c/4", some 32⟩, [⟨.duty, "AAA", "randomly select another decisionmaker", [], [], "upon timely objection", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "_1/d", some 33⟩, [⟨.duty, "AAA", "provide opportunity for mutual agreement resolution", [], [], "within 7 days", "", "", [], ""⟩,
+        ⟨.duty, "AAA", "conduct proceeding under subsection (6)", ["protest not resolved by agreement"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6", some 34⟩, [], true⟩,
+    ⟨⟨x17, "6/a", some 35⟩, [⟨.duty, "impartial decisionmaker", "commence hearing", [], ["stipulation by all parties"], "within 30 calendar days of protest", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b", some 36⟩, [], true⟩,
+    ⟨⟨x17, "6/b/1", some 37⟩, [⟨.permission, "party", "serve discovery immediately upon formal protest filing", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "responding party", "serve discovery responses", [], [], "within 5 business days of receipt", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/1/a", some 38⟩, [⟨.duty, "parties", "conclude all discovery", [], [], "at least 48 hours before hearing", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/1/b", some 39⟩, [⟨.duty, "requesting party", "commence discovery timely", [], [], "concluding 48 hours before hearing", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/2", some 40⟩, [⟨.power, "decisionmaker", "issue subpoenas", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/3", some 41⟩, [⟨.duty, "deposing party", "provide at least 3 business days notice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/4", some 42⟩, [⟨.duty, "decisionmaker", "exclude evidence for discovery non-compliance", [], ["just cause shown"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/b/5", some 43⟩, [⟨.power, "decisionmaker", "continue hearing up to 5 business days", ["party prejudiced by discovery failure"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "non-complying party", "comply with requested discovery", [], [], "within 48 hours of continuance", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/c", some 44⟩, [⟨.duty, "decisionmaker", "render written decision", [], ["stipulation by all parties"], "within 30 calendar days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/c/1", some 45⟩, [⟨.duty, "decisionmaker", "include findings of fact and conclusions of law", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "decisionmaker", "affirm or reject AAA intended award", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/c/2", some 46⟩, [⟨.duty, "decisionmaker", "issue recommendation to AAA", ["rejecting AAA intended award"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/c/3", some 47⟩, [⟨.permission, "AAA", "accept or reject decisionmaker recommendation", ["review not timely requested"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "AAA", "notify parties in writing of rejection reasons", [], [], "within 10 calendar days of recommendation", "", "", [], ""⟩,
+        ⟨.duty, "AAA", "restart procurement or award consistent with reasons", ["rejecting decisionmaker recommendation"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/c/4", some 48⟩, [⟨.duty, "AAA", "proceed under subsection (7)", ["timely review request made"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/d", some 49⟩, [⟨.duty, "decisionmaker", "permit parties to submit findings and orders", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/e", some 50⟩, [], true⟩,
+    ⟨⟨x17, "6/e/1", some 51⟩, [⟨.duty, "decisionmaker", "enter default against party missing hearing", [], ["qualifying illness, act of God, threat, continuance"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/e/1/a", some 52⟩, [], true⟩,
+    ⟨⟨x17, "6/e/1/b", some 53⟩, [], true⟩,
+    ⟨⟨x17, "6/e/1/c", some 54⟩, [], true⟩,
+    ⟨⟨x17, "6/e/1/d", some 55⟩, [], true⟩,
+    ⟨⟨x17, "6/e/2", some 56⟩, [⟨.duty, "decisionmaker", "enter default against party failing discovery", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "6/f", some 57⟩, [⟨.effect, "entry of default", "is final decision not subject to review", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7", some 58⟩, [], true⟩,
+    ⟨⟨x17, "7/a", some 59⟩, [⟨.duty, "parties", "mutually agree upon reviewer", ["party requests review"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/a/1", some 60⟩, [⟨.definition, "arbitrator", "American Arbitration Association arbitrator with government experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/a/2", some 61⟩, [⟨.definition, "circuit court mediator", "Supreme Court certified mediator with government experience", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/b", some 62⟩, [⟨.prohibition, "reviewer", "have conflict of interest affecting impartiality", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "conflict of interest", "current or past business association with parties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/c", some 63⟩, [⟨.duty, "party", "request review", [], [], "within 10 days of decision", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/d", some 64⟩, [⟨.effect, "review", "is record review, not de novo proceeding", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/e", some 65⟩, [⟨.duty, "reviewer", "render written decision", [], [], "within 30 calendar days of request", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/e/1", some 66⟩, [⟨.duty, "reviewer", "include findings and conclusions in decision", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "reviewer", "affirm or reject decisionmaker recommendation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/e/2", some 67⟩, [⟨.duty, "reviewer", "state affirmance in recommendation to AAA", ["affirming decisionmaker recommendation"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/e/3", some 68⟩, [⟨.duty, "reviewer", "issue recommendation with findings to AAA", ["rejecting decisionmaker recommendation"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x17, "7/f", some 69⟩, [⟨.permission, "AAA", "accept or reject reviewer recommendation", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "AAA", "notify parties of reasons for rejecting recommendation", [], [], "within 10 calendar days of receipt", "", "", [], ""⟩,
+        ⟨.duty, "AAA", "restart procurement or make consistent award", ["rejecting reviewer recommendation"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69]⟩
+
+noncomputable def c_s58C_1_007 : Coverage :=
+  ⟨x18, [
+    ⟨⟨x18, "1", some 0⟩, [⟨.duty, "contracting agencies", "collect co-payments and contributions from clients", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "2", some 1⟩, [⟨.duty, "contracting agencies", "determine assessed dollar amount", [], [], "", "", "overall ability to pay", [], ""⟩,
+        ⟨.permission, "contracting agencies", "assess partial payments", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "3", some 2⟩, [⟨.duty, "contracting agencies", "calculate dollar amount using federal poverty guidelines", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2]⟩
+
+noncomputable def c_s58C_1_008 : Coverage :=
+  ⟨x19, [
+    ⟨⟨x19, "", none⟩, [⟨.effect, "forms in Rule 58A-1.010", "incorporated by reference", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "program administrator", "develop care plan meeting Rule 58A-1.010(2) criteria", [], [], "", "", "", [], ""⟩], true⟩],
+    [none]⟩
+
+noncomputable def c_s58D_1_002 : Coverage :=
+  ⟨x20, [
+    ⟨⟨x20, "", none⟩, [], true⟩,
+    ⟨⟨x20, "1", some 0⟩, [⟨.definition, "Alzheimer’s Disease Advisory Committee", "committee created under Section 430.501 to advise", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "2", some 1⟩, [⟨.definition, "ADRD Research Brain Bank", "entity designated to collect post mortem brains", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "3", some 2⟩, [⟨.definition, "Client", "person with ADRD", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "client's caregiver", "receive education, training, respite, and support benefits", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "4", some 3⟩, [⟨.definition, "Memory Disorder Clinic", "programs providing diagnostic, referral, and research services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "4/a", some 4⟩, [⟨.duty, "memory disorder clinics", "provide annual 4-hour in-service training", [], [], "", "4 hours", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "4/b", some 5⟩, [⟨.duty, "memory disorder clinics", "make annual contact with designated care providers", [], [], "", "1 contact", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "5", some 6⟩, [⟨.definition, "Model Day Care Program", "three specialized day care programs authorized by statute", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "6", some 7⟩, [⟨.definition, "Related Memory Disorders", "progressive cognitive disorders causing functional decline", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "7", some 8⟩, [⟨.definition, "Research", "investigations into ADRD causes, treatment, and impact", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x20, "8", some 9⟩, [⟨.definition, "Training", "educational activities and instruction on ADRD", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9]⟩
+
+noncomputable def c_s58D_1_003 : Coverage :=
+  ⟨x21, [
+    ⟨⟨x21, "1", some 0⟩, [⟨.right, "individual", "eligible for model day care services", ["at least 18", "diagnosed with ADRD"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x21, "2", some 1⟩, [⟨.right, "individual", "eligible for other ADI funded services", ["at least 18", "diagnosed or suspected ADRD"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x21, "3", some 2⟩, [⟨.right, "caregivers", "eligible for training and related support services", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2]⟩
+
+noncomputable def c_s58D_1_004 : Coverage :=
+  ⟨x22, [
+    ⟨⟨x22, "1", some 0⟩, [⟨.duty, "Alzheimer’s Disease Advisory Committee", "provide feedback for designated ADI components", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x22, "1/b", some 2⟩, [], true⟩,
+    ⟨⟨x22, "1/c", some 3⟩, [], true⟩,
+    ⟨⟨x22, "1/d", some 4⟩, [], true⟩,
+    ⟨⟨x22, "2", some 5⟩, [⟨.duty, "Alzheimer’s Disease Advisory Committee", "address service, training, research, and coordination", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "3", some 6⟩, [⟨.power, "Alzheimer’s Disease Advisory Committee", "enlist services and assistance from broad representatives", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+
+noncomputable def c_s58D_1_005 : Coverage :=
+  ⟨x23, [
+    ⟨⟨x23, "1", some 0⟩, [⟨.duty, "Department of Elder Affairs", "plan, develop, coordinate statewide ADI program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "2", some 1⟩, [⟨.duty, "area agency on aging", "plan, administer, and contract for respite/day care", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "2/a", some 2⟩, [⟨.duty, "area agency on aging", "comply with Florida agreement solicitation procedures", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "2/b", some 3⟩, [⟨.duty, "area agency on aging", "maintain coordination with memory disorder clinics and bank", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "2/c", some 4⟩, [⟨.duty, "area agency on aging", "comply with department contract terms and conditions", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4]⟩
+
+noncomputable def c_s58D_1_006 : Coverage :=
+  ⟨x24, [
+    ⟨⟨x24, "", none⟩, [], true⟩,
+    ⟨⟨x24, "1", some 0⟩, [⟨.duty, "service provider", "establish service priorities and coordinate service delivery", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "2", some 1⟩, [⟨.duty, "service provider", "employ competent and qualified staff", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "3", some 2⟩, [⟨.duty, "service provider", "maintain contractual minimum staffing requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "4", some 3⟩, [⟨.duty, "service provider", "provide contractually specified case management services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "5", some 4⟩, [⟨.duty, "service provider", "provide services and coordinate with clinics and bank", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "6", some 5⟩, [⟨.duty, "service provider", "provide pre-service and in-service training", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "7", some 6⟩, [⟨.duty, "service provider", "monitor subcontract providers for quality assurance", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "8", some 7⟩, [⟨.duty, "service provider", "make payments to subcontractors", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "9", some 8⟩, [⟨.duty, "service provider", "collect co-payments determined under Rule 58C-1.007", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "10", some 9⟩, [⟨.duty, "service provider", "maximize use of volunteers in service delivery", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "11", some 10⟩, [⟨.duty, "service provider", "develop and implement client appeal procedures", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "12", some 11⟩, [⟨.duty, "service provider", "ensure quality service delivery to clients and caregivers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "13", some 12⟩, [⟨.duty, "service provider", "maintain records and provide required reports", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "14", some 13⟩, [⟨.duty, "service provider", "establish ADI research goals and submit reports", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13]⟩
+
+noncomputable def c_s58D_1_007 : Coverage :=
+  ⟨x25, [
+    ⟨⟨x25, "", none⟩, [⟨.effect, "forms in Rule 58A-1.010", "incorporated by reference", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "program administrator", "develop care plan meeting Rule 58A-1.010(2) criteria", [], [], "", "", "", [], ""⟩], true⟩],
+    [none]⟩
+
+noncomputable def c_s58H_1_002 : Coverage :=
+  ⟨x26, [
+    ⟨⟨x26, "", none⟩, [], true⟩,
+    ⟨⟨x26, "1", some 0⟩, [⟨.definition, "Assessment Instrument", "tool prescribed by AAA for client evaluation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "2", some 1⟩, [⟨.definition, "Basic Subsidy", "monthly support and health maintenance payment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "3", some 2⟩, [⟨.definition, "Caregiver", "adult approved to care for elderly persons", [], [], "", "3 or fewer elderly persons", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "4", some 3⟩, [⟨.definition, "Case Management Agency", "CCE lead agency or contracted case management provider", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "5", some 4⟩, [⟨.definition, "Dwelling", "family-type home serving as primary residence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "6", some 5⟩, [⟨.definition, "Service Provider", "CCE lead agency contracted for HCE services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x26, "7", some 6⟩, [⟨.definition, "Special Subsidy", "flexible actual-cost payment pre-authorized on care plan", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+
+noncomputable def c_s58H_1_003 : Coverage :=
+  ⟨x27, [
+    ⟨⟨x27, "1", some 0⟩, [⟨.duty, "Department of Elder Affairs", "plan, develop, and coordinate statewide HCE program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "2", some 1⟩, [], true⟩,
+    ⟨⟨x27, "2/a", some 2⟩, [⟨.duty, "area agency on aging", "comply with Florida contract solicitation procedures", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "2/b", some 3⟩, [⟨.duty, "area agency on aging", "comply with department contract terms and conditions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "3", some 4⟩, [], true⟩,
+    ⟨⟨x27, "3/a", some 5⟩, [⟨.duty, "case management agency", "determine HCE eligibility using incorporated assessment instrument", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "3/b", some 6⟩, [⟨.duty, "case management agency", "provide contractually specified case management services", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "3/c", some 7⟩, [⟨.duty, "case management agency", "provide basic subsidy to each program participant", [], [], "", "$160", "", [], ""⟩], true⟩,
+    ⟨⟨x27, "3/d", some 8⟩, [⟨.duty, "case management agency", "maintain client, fiscal, program records and reports", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
+
+noncomputable def c_s58H_1_005 : Coverage :=
+  ⟨x28, [
+    ⟨⟨x28, "", none⟩, [], true⟩,
+    ⟨⟨x28, "1", some 0⟩, [⟨.duty, "applicant", "be age 60 or older", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "2", some 1⟩, [⟨.duty, "applicant", "be Florida resident intending to remain", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "3", some 2⟩, [], true⟩,
+    ⟨⟨x28, "3/a", some 3⟩, [⟨.duty, "applicant", "be assessed at risk of nursing placement", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "3/b", some 4⟩, [⟨.duty, "applicant", "have income and assets within ICP limits", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "3/c", some 5⟩, [⟨.duty, "applicant", "receive Supplemental Security Income", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "3/d", some 6⟩, [⟨.duty, "applicant", "receive QMB or SLMB benefits", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩,
+    ⟨⟨x28, "3/e", some 7⟩, [⟨.duty, "applicant", "have approved caregiver meeting rules", [], [], "", "", "Home Care for Elderly program", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+
+noncomputable def c_s58H_1_006 : Coverage :=
+  ⟨x29, [
+    ⟨⟨x29, "1", some 0⟩, [], true⟩,
+    ⟨⟨x29, "1/a", some 1⟩, [⟨.duty, "caregiver", "be at least 18 and capable", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "1/b", some 2⟩, [⟨.duty, "caregiver", "be accepted relative, friend, or responsible adult", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "1/c", some 3⟩, [⟨.duty, "caregiver", "accept responsibility for client's needs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "1/d", some 4⟩, [⟨.duty, "caregiver", "be physically present to supervise and assist", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "1/e", some 5⟩, [⟨.duty, "caregiver", "maintain dwelling free of immediate threats", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "1/f", some 6⟩, [⟨.duty, "caregiver", "be without conviction for abuse, neglect, exploitation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x29, "2", some 7⟩, [⟨.power, "case management agency", "exempt caregiver from certain contract requirements", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+
+noncomputable def c_s58H_1_007 : Coverage :=
+  ⟨x30, [
+    ⟨⟨x30, "1", some 0⟩, [⟨.duty, "dwelling", "comply with safety, fire, sanitation standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x30, "2", some 1⟩, [⟨.duty, "case management agency", "notify applicant in writing", ["home does not meet standards"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1]⟩
+
+noncomputable def c_s58H_1_009 : Coverage :=
+  ⟨x31, [
+    ⟨⟨x31, "", none⟩, [⟨.effect, "chapter forms", "incorporated by reference in rule 58A-1.010", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "care plan developer", "meet criteria in rule 58A-1.010(2)", [], [], "", "", "", [], ""⟩], true⟩],
+    [none]⟩
+
+noncomputable def c_s58L_1_001 : Coverage :=
+  ⟨x32, [
+    ⟨⟨x32, "1", some 0⟩, [⟨.effect, "confidentiality and disclosure requirements", "apply to complaint files of listed entities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x32, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x32, "1/b", some 2⟩, [], true⟩,
+    ⟨⟨x32, "1/c", some 3⟩, [], true⟩,
+    ⟨⟨x32, "2", some 4⟩, [], true⟩,
+    ⟨⟨x32, "2/a", some 5⟩, [⟨.duty, "specified individuals", "be aware of complaint confidentiality requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x32, "2/a/1", some 6⟩, [], true⟩,
+    ⟨⟨x32, "2/a/2", some 7⟩, [], true⟩,
+    ⟨⟨x32, "2/b", some 8⟩, [⟨.prohibition, "program", "release complaint case files", [], ["case is closed"], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
+
+noncomputable def c_s58L_1_0011 : Coverage :=
+  ⟨x33, [
+    ⟨⟨x33, "", none⟩, [], true⟩,
+    ⟨⟨x33, "1", some 0⟩, [], true⟩,
+    ⟨⟨x33, "1/a", some 1⟩, [⟨.definition, "case", "inquiry involving complaints requiring investigation and follow-up", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "1/b", some 2⟩, [⟨.definition, "case closed", "case with no further action and approved", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "1/c", some 3⟩, [⟨.definition, "complaint", "concern regarding resident health, safety, welfare, rights", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "1/d", some 4⟩, [⟨.definition, "complainant", "individual or party filing complaints with program", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "2", some 5⟩, [], true⟩,
+    ⟨⟨x33, "2/a", some 6⟩, [⟨.definition, "complaint disposition code", "partially or fully resolved", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "2/b", some 7⟩, [⟨.definition, "complaint disposition code", "withdrawn or no action needed", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "2/c", some 8⟩, [⟨.definition, "complaint disposition code", "no action needed", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "3", some 9⟩, [], true⟩,
+    ⟨⟨x33, "3/a", some 10⟩, [⟨.definition, "not verified", "complaint circumstances determined inaccurate after work", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "3/b", some 11⟩, [⟨.definition, "verified", "complaint circumstances determined accurate after work", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4", some 12⟩, [], true⟩,
+    ⟨⟨x33, "4/a", some 13⟩, [⟨.definition, "conflict of interest", "competing interest compromising representative's integrity or duties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/a/1", some 14⟩, [⟨.definition, "conflicts of loyalty", "issues of judgment and objectivity", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/a/2", some 15⟩, [⟨.definition, "conflicts of commitment", "issues directing time away from residents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/a/3", some 16⟩, [⟨.definition, "conflicts of control", "issues of independence preventing advocacy", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/b", some 17⟩, [⟨.definition, "immediate family", "parents, spouse, children, siblings, or co-residents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/c", some 18⟩, [⟨.definition, "indirect remuneration", "remuneration from company serving facility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "4/d", some 19⟩, [⟨.definition, "long-term care services", "services provided by specified facilities or fiduciaries", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "5", some 20⟩, [], true⟩,
+    ⟨⟨x33, "5/a", some 21⟩, [⟨.definition, "district", "geographic area where program is administered", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "5/b", some 22⟩, [⟨.definition, "DOM", "district ombudsman manager", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "5/c", some 23⟩, [⟨.definition, "program", "Office of State Ombudsman and councils", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23]⟩
+
+noncomputable def c_s58L_1_005 : Coverage :=
+  ⟨x34, [
+    ⟨⟨x34, "1", some 0⟩, [⟨.duty, "long-term care facilities", "be aware of ombudsman access provisions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x34, "1/b", some 2⟩, [], true⟩,
+    ⟨⟨x34, "2", some 3⟩, [⟨.duty, "ombudsman", "identify self to administrator or designee", [], [], "upon entering facility", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "3", some 4⟩, [⟨.duty, "ombudsman", "report access denial to DOM", ["facility denies access"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "DOM", "contact Office of Long-Term Care Ombudsman", ["facility denies ombudsman access"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4]⟩
+
+noncomputable def c_s58L_1_006 : Coverage :=
+  ⟨x35, [
+    ⟨⟨x35, "1", some 0⟩, [], true⟩,
+    ⟨⟨x35, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x35, "1/a/1", some 2⟩, [⟨.prohibition, "ombudsman or council personnel", "have financial interest in facility or service", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/2", some 3⟩, [⟨.prohibition, "ombudsman or council personnel", "provide long-term care services or personnel", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/3", some 4⟩, [⟨.prohibition, "ombudsman or council personnel", "participate in facility management or medical direction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/4", some 5⟩, [⟨.prohibition, "ombudsman or council personnel", "regulate facility or provide services to residents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/5", some 6⟩, [⟨.prohibition, "ombudsman or council personnel", "receive remuneration under facility compensation arrangement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/6", some 7⟩, [⟨.prohibition, "ombudsman or council personnel", "accept gifts from facility, personnel, or resident", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/7", some 8⟩, [⟨.prohibition, "ombudsman or council personnel", "perform ombudsman duties where family resides", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/8", some 9⟩, [⟨.prohibition, "ombudsman or council personnel", "stand to gain financially from ombudsman action", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/a/9", some 10⟩, [⟨.prohibition, "ombudsman or council personnel", "participate in activities compromising program advocacy", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "1/b", some 11⟩, [⟨.exemption, "past employment or relation to resident", "not an impermissible conflict of itself", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "2", some 12⟩, [], true⟩,
+    ⟨⟨x35, "2/a", some 13⟩, [⟨.duty, "appointee, officer, employee, representative", "sign and date conflict statement", [], [], "upon approval, employment, or affiliation", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "2/a/1", some 14⟩, [], true⟩,
+    ⟨⟨x35, "2/a/2", some 15⟩, [], true⟩,
+    ⟨⟨x35, "2/a/3", some 16⟩, [], true⟩,
+    ⟨⟨x35, "2/b", some 17⟩, [⟨.duty, "appointee, officer, employee, representative", "submit conflict statement to Ombudsman Office", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Office of State Ombudsman", "keep conflict statements on file", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "2/c", some 18⟩, [⟨.duty, "State Long-Term Care Ombudsman", "review conflict allegations and request removal", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "2/d", some 19⟩, [⟨.duty, "State Long-Term Care Ombudsman", "de-designate representative or terminate employee", ["individual does not remove conflict"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x35, "2/e", some 20⟩, [⟨.effect, "deliberate nondisclosure or rule violation", "sufficient grounds for de-designation or termination", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20]⟩
+
+noncomputable def c_s58L_1_007 : Coverage :=
+  ⟨x36, [
+    ⟨⟨x36, "", none⟩, [⟨.purpose, "rule", "outline procedures for receiving and investigating complaints", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "1", some 0⟩, [], true⟩,
+    ⟨⟨x36, "1/a", some 1⟩, [⟨.permission, "any person", "make written, verbal, or anonymous complaint", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "1/b", some 2⟩, [⟨.effect, "receipt of complaint by DOM", "triggers opening of a case", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "1/b/1", some 3⟩, [⟨.duty, "DOM or designee", "code complaints under NORS requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "1/b/2", some 4⟩, [⟨.duty, "DOM or designee", "complete and provide Case Investigation Form", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2", some 5⟩, [], true⟩,
+    ⟨⟨x36, "2/a", some 6⟩, [⟨.effect, "contact with complainant or resident", "initiates investigation", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "ombudsman", "initiate investigation", [], [], "within 7 business days of receipt", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/b", some 7⟩, [⟨.duty, "ombudsman", "visit resident, representative, or family or document", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/c", some 8⟩, [⟨.procedure, "ombudsman", "focus on rights, health, safety, welfare", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/d", some 9⟩, [⟨.duty, "ombudsman", "close investigation within 120 calendar days", [], ["extension granted by ROM"], "within 120 days", "", "", [], ""⟩,
+        ⟨.power, "ROM or designee", "grant extension of 120-day period", ["circumstances beyond ombudsman's control"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/d/1", some 10⟩, [], true⟩,
+    ⟨⟨x36, "2/d/2", some 11⟩, [], true⟩,
+    ⟨⟨x36, "2/d/3", some 12⟩, [], true⟩,
+    ⟨⟨x36, "2/d/4", some 13⟩, [], true⟩,
+    ⟨⟨x36, "2/e", some 14⟩, [], true⟩,
+    ⟨⟨x36, "2/e/1", some 15⟩, [⟨.duty, "ombudsman", "complete Case Investigation Form with codes", [], [], "at conclusion of case investigation", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/e/2", some 16⟩, [⟨.duty, "ombudsman", "contact resident or representative regarding preliminary disposition", [], [], "at conclusion of case investigation", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/e/3", some 17⟩, [⟨.duty, "ombudsman", "conduct exit interview with facility administrator", [], [], "at conclusion of case investigation", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/e/4", some 18⟩, [⟨.duty, "ombudsman", "submit form and documentation to DOM", [], [], "within 14 days after interview", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "2/f", some 19⟩, [⟨.duty, "DOM or designee", "review and approve complaint investigation", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
+
+noncomputable def c_s58L_1_008 : Coverage :=
+  ⟨x37, [
+    ⟨⟨x37, "1", some 0⟩, [⟨.duty, "program", "conduct onsite administrative assessment annually", [], [], "October 1 through September 30", "", "long-term care facilities", [], ""⟩], true⟩,
+    ⟨⟨x37, "2", some 1⟩, [⟨.duty, "DOM or designee", "identify all facilities within council jurisdiction", [], [], "by October 1 each year", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "3", some 2⟩, [⟨.duty, "program", "focus assessment on residents' perspectives", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "4", some 3⟩, [], true⟩,
+    ⟨⟨x37, "4/a", some 4⟩, [⟨.procedure, "ombudsman", "identify issues perceived by residents or noted", [], [], "at conclusion of assessment visit", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "4/b", some 5⟩, [⟨.procedure, "ombudsman", "identify issues corrected during assessment visit", [], [], "at conclusion of assessment visit", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "4/c", some 6⟩, [⟨.procedure, "ombudsman", "identify issues remaining to be addressed", [], [], "at conclusion of assessment visit", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "4/d", some 7⟩, [⟨.procedure, "ombudsman", "conduct exit consultation and make recommendations", [], [], "at conclusion of assessment visit", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "4/e", some 8⟩, [⟨.procedure, "ombudsman", "submit assessment to DOM or designee", [], [], "after completing exit consultation", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
+
+noncomputable def c_s58M_2_001 : Coverage :=
+  ⟨x38, [
+    ⟨⟨x38, "", none⟩, [⟨.duty, "applicants", "score 75% on exam or receive waiver", [], [], "", "75%", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1", some 0⟩, [], true⟩,
+    ⟨⟨x38, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x38, "1/a/1", some 2⟩, [⟨.definition, "adverse credit history information", "personal bankruptcy within previous 5 years", [], [], "", "5 years", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/a/2", some 3⟩, [⟨.definition, "adverse credit history information", "bankruptcy of controlled organization within 5 years", [], [], "", "5 years", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/a/3", some 4⟩, [⟨.definition, "adverse credit history information", "outstanding tax or governmental lien", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/a/4", some 5⟩, [⟨.definition, "adverse credit history information", "outstanding or 15-year fraud judgment", [], [], "", "15 years", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/a/5", some 6⟩, [⟨.definition, "adverse credit history information", "unpaid open collection or charged-off account", [], ["unpaid medical expenses"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/a/6", some 7⟩, [⟨.definition, "adverse credit history information", "foreclosure on owned property within 5 years", [], [], "", "5 years", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/b", some 8⟩, [⟨.definition, "charged-off", "account identified as uncollectable debt", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "1/c", some 9⟩, [⟨.definition, "employee with fiduciary responsibility", "employee directing investments, care, or health decisions", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "employee with fiduciary responsibility", "employee with in-person ward contact over 5 times", [], [], "", "> 5 times in 30 days", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "2", some 10⟩, [⟨.duty, "persons required to register", "complete Form DOEA/OPPG 001", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "persons required to register", "complete Form DOEA/OPPG 002 for fiduciary employee", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "3", some 11⟩, [⟨.duty, "applicant or corporate officer", "sign registration forms", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "4", some 12⟩, [⟨.procedure, "applicant", "file completed form by hand-delivery or mail", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "applicant", "file form by facsimile", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "5", some 13⟩, [], true⟩,
+    ⟨⟨x38, "5/a", some 14⟩, [⟨.duty, "applicant", "submit complete credit report from recognized agency", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "nationally recognized credit agency", "agency maintaining multi-state accurate credit information", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "5/b", some 15⟩, [⟨.duty, "applicant", "submit criminal history record per F.S. 744.3135", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "5/c", some 16⟩, [⟨.duty, "applicant", "submit documentation of bonding per F.S. 744.2003", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "6", some 17⟩, [⟨.duty, "initial applicant", "submit proof of 40-hour course completion", [], [], "", "40 hours", "", [], ""⟩,
+        ⟨.duty, "initial applicant", "submit proof of approved exam or waiver", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "renewal applicant", "submit proof of minimum continuing education", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "7", some 18⟩, [⟨.duty, "applicant", "submit thirty-five dollar fee per registrant", [], [], "", "$35.00", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "8", some 19⟩, [⟨.duty, "OPPG", "notify applicant in writing of adverse credit", ["report contains adverse credit information"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "8/a", some 20⟩, [⟨.right, "applicant", "explain adverse items and provide relevant information", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "8/b", some 21⟩, [⟨.duty, "OPPG", "inform applicant of required documents", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "provide legible documents or non-availability evidence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9", some 22⟩, [], true⟩,
+    ⟨⟨x38, "9/a", some 23⟩, [⟨.duty, "OPPG", "determine character, fitness, and financial responsibility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/1", some 24⟩, [⟨.duty, "OPPG", "consider entire credit report history", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/2", some 25⟩, [⟨.duty, "OPPG", "consider applicant explanation and information", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/3", some 26⟩, [⟨.duty, "OPPG", "consider registration application responses", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/4", some 27⟩, [⟨.duty, "OPPG", "consider registration history with OPPG and SPGO", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/5", some 28⟩, [⟨.duty, "OPPG", "consider other character and fitness information", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "9/a/6", some 29⟩, [⟨.duty, "OPPG", "consider timing, context, and behavioral patterns", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "10/a", some 31⟩, [⟨.effect, "registration period", "runs from approval until bond anniversary date", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "registration period", "expires on day and month multi-year bond expires", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "10/b", some 32⟩, [⟨.power, "OPPG", "prorate registration fee up to 50%", ["bond expires in under 6 months"], [], "", "up to 50%", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "11", some 33⟩, [⟨.duty, "registrant", "submit Form 001 at least 30 days prior", [], [], "30 days before expiration", "", "", [], ""⟩,
+        ⟨.duty, "registrant", "pay all fees prior to registration processing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "12", some 34⟩, [⟨.duty, "professional guardian", "submit amended Form 001 before employee acts", ["hires fiduciary employee during registration period"], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34]⟩
+
+noncomputable def c_s58M_2_003 : Coverage :=
+  ⟨x39, [
+    ⟨⟨x39, "1", some 0⟩, [⟨.effect, "F.S. 744.1085(3)", "sets minimum hours of instruction and training", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "obtain SPGO approval prior to taking course", [], [], "prior to taking course", "", "", [], ""⟩,
+        ⟨.permission, "public", "obtain coursework information from SPGO or online", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x39, "2", some 1⟩, [⟨.effect, "course completion", "mandatory prerequisite to sit for competency exam", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "approved contractor", "administer competency exam", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "approved contractor", "set examination fee up to $500", [], [], "", "up to $500.00", "", [], ""⟩,
+        ⟨.power, "OPPG", "waive examination per F.S. 744.1085(8)", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x39, "3", some 2⟩, [⟨.effect, "competency exam", "comprises ethics and Florida law parts", [], [], "", "2 parts", "", [], ""⟩,
+        ⟨.duty, "registrants", "score minimum 75% on both parts", [], [], "", "75%", "", [], ""⟩], true⟩,
+    ⟨⟨x39, "4", some 3⟩, [⟨.duty, "registrant", "retake instruction course before re-examination", ["fails either portion in three attempts"], [], "", "3 attempts", "", [], ""⟩], true⟩,
+    ⟨⟨x39, "5", some 4⟩, [⟨.duty, "professional guardians", "complete continuing education credits per statute", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "SPGO", "approve coursework prior to class attendance", [], [], "prior to attendance", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "submit proof of continuing education with renewal", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4]⟩
+
+noncomputable def c_s58M_2_007 : Coverage :=
+  ⟨x40, [
+    ⟨⟨x40, "", none⟩, [⟨.permission, "professional guardian and fiduciary employees", "use electronic fingerprinting methods", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "registrants", "use provider on SPGO maintained list", ["completing check by electronic fingerprinting"], [], "", "", "", [], ""⟩,
+        ⟨.permission, "public", "obtain provider list from SPGO or online", [], [], "", "", "", [], ""⟩], true⟩],
+    [none]⟩
+
+noncomputable def c_s58M_2_009 : Coverage :=
+  ⟨x41, [
+    ⟨⟨x41, "1", some 0⟩, [], true⟩,
+    ⟨⟨x41, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x41, "1/a/1", some 2⟩, [⟨.definition, "Interested Person", "person identified as interested person in proceeding", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/2", some 3⟩, [], true⟩,
+    ⟨⟨x41, "1/a/2/a", some 4⟩, [⟨.definition, "Family or Family Member", "relative of individual within third degree", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/2/b", some 5⟩, [⟨.definition, "Family or Family Member", "stepparent of minor married to parent", [], ["party in pending proceeding against parent"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/3", some 6⟩, [⟨.definition, "Friend", "known person with bond of mutual affection", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/4", some 7⟩, [⟨.definition, "Abuse", "willful act causing impairment to health", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/5", some 8⟩, [⟨.definition, "Neglect", "failure to provide essential care or protection", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/6", some 9⟩, [], true⟩,
+    ⟨⟨x41, "1/a/6/a", some 10⟩, [⟨.definition, "Exploitation", "knowingly obtaining or using ward's property wrongfully", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/6/b", some 11⟩, [⟨.definition, "Exploitation", "breach of fiduciary duty causing unauthorized appropriation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "1/a/6/c", some 12⟩, [⟨.definition, "Exploitation", "failing to use ward's income for support", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2", some 13⟩, [], true⟩,
+    ⟨⟨x41, "2/a", some 14⟩, [⟨.duty, "Professional Guardians", "know extent of authority granted by court", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardians", "act consistently with court orders and law", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "Professional Guardians", "action pursuant to court order not violation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2/b", some 15⟩, [⟨.duty, "Professional Guardians", "obtain court authorization in advance", [], ["emergency situations"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2/c", some 16⟩, [⟨.duty, "Professional Guardians", "clarify questions about court orders before acting", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2/d", some 17⟩, [⟨.duty, "Professional Guardians", "seek assistance as needed", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardians", "disclose all employees or agents to court", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2/e", some 18⟩, [⟨.duty, "Professional Guardians", "submit payments from ward's assets for approval", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "2/f", some 19⟩, [⟨.duty, "Professional Guardians", "submit status reports to court as ordered", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "3", some 20⟩, [⟨.prohibition, "Professional Guardians", "engage in prohibited sexual activity with ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "4", some 21⟩, [], true⟩,
+    ⟨⟨x41, "4/a", some 22⟩, [⟨.duty, "Professional Guardians of the person", "allow social interactions with family and friends", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "4/b", some 23⟩, [⟨.duty, "Professional Guardians", "keep interested persons advised of medical issues", ["ordered to do so by Court"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "5", some 24⟩, [⟨.duty, "Professional Guardians", "strive to enhance cooperation between all parties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "5/a", some 25⟩, [⟨.prohibition, "non-family Professional Guardians", "provide services other than guardianship services", [], ["emergency"], "", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardians", "coordinate and monitor services needed by Wards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "5/b", some 26⟩, [⟨.duty, "Professional Guardians", "make good faith effort to cooperate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6", some 27⟩, [], true⟩,
+    ⟨⟨x41, "6/a", some 28⟩, [⟨.duty, "Professional Guardians", "base decisions on informed consent principle", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/b", some 29⟩, [⟨.definition, "Informed Consent", "agreement to action based on full disclosure", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/c", some 30⟩, [⟨.duty, "decision maker", "have adequate information, act voluntarily without coercion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d", some 31⟩, [], true⟩,
+    ⟨⟨x41, "6/d/1", some 32⟩, [⟨.duty, "Professional Guardians", "understand issue for which consent is sought", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/2", some 33⟩, [⟨.duty, "Professional Guardians", "understand options, expected outcomes, risks and benefits", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/3", some 34⟩, [⟨.duty, "Professional Guardians", "determine conditions that necessitate treatment or action", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/4", some 35⟩, [⟨.duty, "Professional Guardians", "maximize ward participation in directing decision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/5", some 36⟩, [⟨.duty, "Professional Guardians", "determine whether ward has previously stated preferences", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/6", some 37⟩, [⟨.duty, "Professional Guardians", "determine why decision needed now", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/7", some 38⟩, [⟨.duty, "Professional Guardians", "determine consequences of taking no action", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/8", some 39⟩, [⟨.duty, "Professional Guardians", "determine least restrictive alternative", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "6/d/9", some 40⟩, [⟨.duty, "Professional Guardians", "obtain written documentation of relevant reports", ["possible"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7", some 41⟩, [], true⟩,
+    ⟨⟨x41, "7/a", some 42⟩, [⟨.duty, "Professional Guardians", "assist and encourage wards to participate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/b", some 43⟩, [⟨.duty, "Professional Guardians", "exercise authority only as necessitated by limitations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/c", some 44⟩, [⟨.duty, "Professional Guardians", "make informed decisions based on informed consent", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/d", some 45⟩, [⟨.duty, "Professional Guardians", "identify and advocate for ward's preferences", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/d/1", some 46⟩, [⟨.duty, "Professional Guardians", "ask wards what they want", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/d/2", some 47⟩, [⟨.duty, "Professional Guardian", "help ward express goals, needs, and preferences", ["ward has difficulty expressing"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/d/3", some 48⟩, [⟨.duty, "Professional Guardians", "seek input from others familiar with ward", ["ward cannot express goals"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/d/4", some 49⟩, [⟨.duty, "Professional Guardian", "honor ward's known goals or preferences", [], ["would cause significant impairment to health"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/e", some 50⟩, [], true⟩,
+    ⟨⟨x41, "7/e/1", some 51⟩, [⟨.definition, "Substituted Judgment", "principle considering decision ward would have made", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/e/2", some 52⟩, [⟨.duty, "Professional Guardians", "use substituted judgment when making decisions", [], ["causes significant impairment", "cannot establish preferences"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/f", some 53⟩, [], true⟩,
+    ⟨⟨x41, "7/f/1", some 54⟩, [⟨.definition, "Best Interest", "principle used when preferences cannot be ascertained", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/f/2", some 55⟩, [⟨.duty, "guardian", "consider least restrictive course of action", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/f/3", some 56⟩, [⟨.duty, "guardians", "consider ward's past practice and evaluate choices", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "7/f/4", some 57⟩, [⟨.duty, "guardian", "pursue course maximizing what is best", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8", some 58⟩, [], true⟩,
+    ⟨⟨x41, "8/a", some 59⟩, [⟨.duty, "Professional Guardians", "evaluate resources and choose least restrictive alternative", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8/b", some 60⟩, [⟨.duty, "Professional Guardians", "balance independence with dignity, protection, and safety", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8/c", some 61⟩, [⟨.duty, "Professional Guardians", "make individualized decisions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8/d", some 62⟩, [], true⟩,
+    ⟨⟨x41, "8/d/1", some 63⟩, [⟨.duty, "Professional Guardians", "become familiar with available delegated resources", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8/d/2", some 64⟩, [⟨.duty, "Professional Guardians", "strive to know ward's goals and preferences", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "8/d/3", some 65⟩, [⟨.duty, "Professional Guardians", "consider assessments of ward's needs by specialists", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "9", some 66⟩, [], true⟩,
+    ⟨⟨x41, "9/a", some 67⟩, [⟨.duty, "Professional Guardians", "provide opportunities to exercise individual rights", ["consistent with court orders regarding capacity"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "9/b", some 68⟩, [⟨.duty, "Professional Guardian", "seek to ensure ward leads planning process", ["possible"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardian", "seek ward's participation", ["ward unable to lead process"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "10", some 69⟩, [], true⟩,
+    ⟨⟨x41, "_1", some 70⟩, [⟨.duty, "Professional Guardians", "determine ward's identification with diversity values", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "_1/a", some 71⟩, [], true⟩,
+    ⟨⟨x41, "_1/b", some 72⟩, [], true⟩,
+    ⟨⟨x41, "_1/c", some 73⟩, [], true⟩,
+    ⟨⟨x41, "_1/d", some 74⟩, [], true⟩,
+    ⟨⟨x41, "_1/e", some 75⟩, [], true⟩,
+    ⟨⟨x41, "11", some 76⟩, [], false⟩,
+    ⟨⟨x41, "11/a", some 77⟩, [⟨.duty, "Professional Guardians", "keep affairs of wards confidential", [], ["otherwise provided by law", "ordered by Court"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "11/b", some 78⟩, [⟨.duty, "Professional Guardians", "respect wards' privacy and dignity", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "11/c", some 79⟩, [⟨.duty, "Professional Guardians", "limit disclosure of information to necessary items", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "11/d", some 80⟩, [⟨.duty, "Professional Guardians", "assist wards in communicating with third parties", [], ["disclosure will substantially harm ward"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12", some 81⟩, [], true⟩,
+    ⟨⟨x41, "12/a", some 82⟩, [], true⟩,
+    ⟨⟨x41, "12/a/1", some 83⟩, [⟨.duty, "Professional Guardians of the person", "see that wards live in appropriate environment", [], ["authority not delegated", "letters provide otherwise"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/1/a", some 84⟩, [⟨.duty, "Professional Guardians", "prioritize home or community-based settings", [], ["inconsistent with ward's preferences"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/1/b", some 85⟩, [⟨.duty, "Professional Guardians", "authorize move to more restrictive environment conditionally", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/1/c", some 86⟩, [⟨.duty, "Professional Guardians", "consider proximity of setting to important people", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/1/d", some 87⟩, [⟨.duty, "Professional Guardians", "base residential placement decisions on minimizing impairment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/2", some 88⟩, [⟨.duty, "Professional Guardians of the person", "ensure provision for support, care, and maintenance", [], ["authority not delegated", "letters provide otherwise"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/3", some 89⟩, [⟨.duty, "Professional Guardians of the person", "make reasonable efforts to secure needed services", [], ["authority not delegated", "letters provide otherwise"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "12/a/4", some 90⟩, [⟨.duty, "Professional Guardians of the person", "report abuse, neglect, or exploitation", [], ["authority not delegated", "letters provide otherwise"], "within reasonable period of time", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13", some 91⟩, [], true⟩,
+    ⟨⟨x41, "13/a", some 92⟩, [], true⟩,
+    ⟨⟨x41, "13/a/1", some 93⟩, [⟨.duty, "Professional Guardians of the person", "address ward's issues requiring immediate action", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2", some 94⟩, [⟨.duty, "Professional Guardians of the person", "meet with wards as soon as feasible", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/a", some 95⟩, [⟨.duty, "Professional Guardians", "communicate role to ward", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/b", some 96⟩, [⟨.duty, "Professional Guardians", "explain retained rights to ward", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/c", some 97⟩, [⟨.duty, "Professional Guardians", "assess ward's physical and social situation", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/d", some 98⟩, [⟨.duty, "Professional Guardians", "assess educational, vocational, and recreational needs", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/e", some 99⟩, [⟨.duty, "Professional Guardians", "obtain ward's preferences", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/f", some 100⟩, [⟨.duty, "Professional Guardians", "assess available support systems", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/2/g", some 101⟩, [⟨.duty, "Professional Guardians", "attempt to gather missing necessary information", [], [], "at first meeting", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/3", some 102⟩, [⟨.duty, "Professional Guardian", "notify agencies and individuals of appointment", [], [], "after first meeting with ward", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardian", "complete intake process and gather information", [], [], "after first meeting with ward", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/3/a", some 103⟩, [⟨.duty, "Professional Guardian", "obtain psychological evaluation", ["appropriate"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/3/b", some 104⟩, [⟨.duty, "Professional Guardian", "obtain inventory of advance directives", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/a/3/c", some 105⟩, [⟨.duty, "Professional Guardian", "communicate with property guardian or other fiduciaries", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/b", some 106⟩, [⟨.duty, "Professional Guardians of the person", "maintain separate file for each ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/b/1", some 107⟩, [], true⟩,
+    ⟨⟨x41, "13/b/2", some 108⟩, [], true⟩,
+    ⟨⟨x41, "13/b/3", some 109⟩, [], true⟩,
+    ⟨⟨x41, "13/b/4", some 110⟩, [], true⟩,
+    ⟨⟨x41, "13/b/5", some 111⟩, [], true⟩,
+    ⟨⟨x41, "13/b/6", some 112⟩, [], true⟩,
+    ⟨⟨x41, "13/b/7", some 113⟩, [], true⟩,
+    ⟨⟨x41, "13/b/8", some 114⟩, [], true⟩,
+    ⟨⟨x41, "13/b/9", some 115⟩, [], true⟩,
+    ⟨⟨x41, "13/b/10", some 116⟩, [], true⟩,
+    ⟨⟨x41, "13/c", some 117⟩, [⟨.duty, "Professional Guardians of the person", "visit wards at least quarterly each year", [], [], "", "at least quarterly", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/1", some 118⟩, [⟨.duty, "Professional Guardians of the person", "assess ward's appearance, living situation, services", ["delegated"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/2", some 119⟩, [⟨.duty, "Professional Guardians of the person", "maintain substantive communication with service providers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/3", some 120⟩, [⟨.duty, "Professional Guardians of the person", "examine all services, charts, and evaluations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/4", some 121⟩, [⟨.duty, "Professional Guardians of the person", "advocate on behalf of ward", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Professional Guardians of the person", "assess service quality and seek remedies", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/5", some 122⟩, [⟨.duty, "Professional Guardians of the person", "monitor residential setting on ongoing basis", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/c/5/a", some 123⟩, [], true⟩,
+    ⟨⟨x41, "13/c/5/b", some 124⟩, [], true⟩,
+    ⟨⟨x41, "13/c/5/c", some 125⟩, [], true⟩,
+    ⟨⟨x41, "13/d", some 126⟩, [⟨.duty, "Professional Guardians of the person", "seek information regarding options available to ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/d/1", some 127⟩, [⟨.duty, "Professional Guardians of the person", "use professional assistance in identifying service options", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "13/d/2", some 128⟩, [], true⟩,
+    ⟨⟨x41, "14", some 129⟩, [], true⟩,
+    ⟨⟨x41, "14/a", some 130⟩, [⟨.duty, "guardian of the person", "promote and maintain ward health and well-being", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/b", some 131⟩, [⟨.duty, "guardian of the person", "ensure ward receives appropriate available medical care", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/c", some 132⟩, [], true⟩,
+    ⟨⟨x41, "14/c/1", some 133⟩, [⟨.duty, "professional guardians", "maximize ward participation in health decisions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/c/2", some 134⟩, [⟨.duty, "professional guardians", "acquire clear understanding of medical facts", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/c/3", some 135⟩, [⟨.duty, "professional guardians", "understand health options, risks, and benefits", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/c/4", some 136⟩, [⟨.duty, "professional guardians", "support ward in understanding and directing decision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/d", some 137⟩, [⟨.duty, "professional guardians", "use substituted judgment standard for health decisions", [], ["cannot determine wishes", "significant impairment caused"], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "use best interest standard for health decisions", ["substituted judgment impossible or inappropriate"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/e", some 138⟩, [⟨.duty, "professional guardians", "determine if ward executed advance directives", ["possible"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "inform court and parties of advance directives", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/f", some 139⟩, [⟨.duty, "guardian of the person", "follow ward's known prior preferences and values", ["ward cannot participate", "preferences serve best interest"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/g", some 140⟩, [⟨.duty, "guardian of the person", "consult interested persons to determine best interests", ["ward preferences unknown and unascertainable"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/h", some 141⟩, [⟨.prohibition, "guardian of the person", "authorize or deny medical intervention", [], ["emergency", "advance directive", "criteria considered"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/i", some 142⟩, [⟨.power, "authorized professional guardian", "grant or deny emergency treatment based criteria", ["in event of emergency"], [], "within time allotted by emergency", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/j", some 143⟩, [⟨.duty, "guardian of the person", "seek second opinion from licensed physician", ["reasonable person would", "significant risk posed"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/k", some 144⟩, [⟨.duty, "guardian of the person", "communicate with provider before altering approved treatment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "14/l", some 145⟩, [⟨.duty, "guardian of the person", "seek to incorporate palliative care", [], ["inconsistent with ward preferences and values"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "15", some 146⟩, [], true⟩,
+    ⟨⟨x41, "15/a", some 147⟩, [⟨.duty, "professional guardian", "follow ward preferences regarding withholding medical treatment", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardian", "submit ethical dilemma to court for direction", ["wishes conflict or oppose best interest"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "15/b", some 148⟩, [⟨.duty, "professional guardians", "gather and document information per specified standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16", some 149⟩, [], true⟩,
+    ⟨⟨x41, "16/a", some 150⟩, [⟨.duty, "professional guardians", "avoid conflicts of interest and self-dealing", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "conflict of interest", "personal or agency interest perceived as adverse", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "self-dealing", "acting for own interest rather than ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b", some 151⟩, [], true⟩,
+    ⟨⟨x41, "16/b/1", some 152⟩, [⟨.prohibition, "self-dealing", "directly provide housing, medical, or other services", [], ["ward is family", "approved by court"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/1/a", some 153⟩, [⟨.duty, "self-dealing", "coordinate and assure necessary services to wards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/1/b", some 154⟩, [⟨.duty, "self-dealing", "remain independent from service providers and advocate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/1/c", some 155⟩, [⟨.exemption, "self-dealing", "direct provision of services permitted", ["unique circumstances", "court approved", "best interest"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/2", some 156⟩, [⟨.permission, "unrelated professional guardian", "petition for guardian appointment", ["acting officially", "no other entity", "exhausted"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/3", some 157⟩, [⟨.prohibition, "professional guardians", "employ friends or family for profit", [], ["no alternative", "disclosed to court", "market rate"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/4", some 158⟩, [⟨.prohibition, "professional guardians", "solicit or accept incentives from providers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/5", some 159⟩, [⟨.duty, "professional guardians", "select providers best meeting ward needs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/6", some 160⟩, [⟨.permission, "attorney professional guardians", "provide legal services to ward", ["best meets needs", "court approved", "disclosed"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "attorney professional guardians", "ensure legal services and fees are reasonable", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "16/b/7", some 161⟩, [⟨.permission, "professional guardians", "enter transaction with potential conflict of interest", ["necessary or significant benefit", "prior court approval"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17", some 162⟩, [], true⟩,
+    ⟨⟨x41, "17/a", some 163⟩, [⟨.duty, "guardian of the property", "perform duties and obligations to wards", [], ["authority not delegated", "letters provide otherwise"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/b", some 164⟩, [], true⟩,
+    ⟨⟨x41, "17/b/1", some 165⟩, [⟨.duty, "guardian of the property", "prioritize ward goals, needs, and preferences", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/b/2", some 166⟩, [⟨.duty, "guardian of the property", "weigh costs and benefits to estate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/c", some 167⟩, [⟨.duty, "guardian of the property", "consider wishes, past practices, and likely choices", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "guardian of the property", "consider best interests of ward", ["substantial harm would result", "no evidence"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/d", some 168⟩, [⟨.duty, "professional guardians", "encourage ward participation in decisions", [], ["inconsistent with court order"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/e", some 169⟩, [⟨.duty, "guardian of the property", "manage property and supervise income and disbursements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/g", some 170⟩, [⟨.duty, "guardian of the property", "manage estate solely for benefit of ward", [], ["directed otherwise by court"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/h", some 171⟩, [⟨.duty, "guardian of the property", "keep assets safe and accurately account", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/i", some 172⟩, [⟨.duty, "guardian of the property", "keep estate money separate from personal money", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/j", some 173⟩, [⟨.duty, "guardian of the property", "apply state prudent investment practices", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/k", some 174⟩, [⟨.duty, "guardian of the property", "determine if will exists to guide management", ["possible"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "17/l", some 175⟩, [⟨.duty, "guardian of the property", "report abuse, neglect, or exploitation", [], [], "within reasonable period of time", "", "", [], ""⟩,
+        ⟨.definition, "reasonable period of time", "period reasonably prudent person would report incidents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18", some 176⟩, [], true⟩,
+    ⟨⟨x41, "18/a", some 177⟩, [], true⟩,
+    ⟨⟨x41, "18/a/1", some 178⟩, [⟨.duty, "professional guardians", "address immediate estate issues and secure property", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/1/a", some 179⟩, [⟨.duty, "professional guardians", "ascertain ward income, assets, and liabilities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/1/b", some 180⟩, [⟨.duty, "professional guardians", "ascertain ward goals, needs, and preferences", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/2", some 181⟩, [⟨.duty, "professional guardians", "meet with ward under guardianship", [], [], "as soon as feasible after appointment", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/2/a", some 182⟩, [⟨.procedure, "professional guardians", "communicate role of professional guardian to ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/2/b", some 183⟩, [⟨.procedure, "professional guardians", "outline retained rights and available grievance procedures", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/2/c", some 184⟩, [⟨.duty, "professional guardians", "assess and evaluate expressed wishes of ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/2/d", some 185⟩, [⟨.duty, "professional guardians", "attempt to gather estate information from ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/3", some 186⟩, [⟨.duty, "professional guardians", "file required IRS tax returns and forms", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/4", some 187⟩, [⟨.duty, "professional guardians", "develop and implement budget matching care plan", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "guardian of property and person", "communicate regularly and coordinate efforts", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/4/a", some 188⟩, [⟨.duty, "professional guardians", "include assets, income, and recurring monthly expenses", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/4/b", some 189⟩, [⟨.duty, "professional guardians", "prioritize ward well-being over estate preservation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/4/c", some 190⟩, [⟨.duty, "professional guardians", "manage rather than necessarily eliminate risks", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/5", some 191⟩, [⟨.duty, "professional guardians", "assess feasibility of pursuing public and insurance", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/6", some 192⟩, [⟨.duty, "professional guardians", "document management of estate and carried duties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/7", some 193⟩, [⟨.duty, "professional guardians", "prepare inventory of all responsible property", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/8", some 194⟩, [⟨.duty, "professional guardians", "ensure accountings describe all significant transactions clearly", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/9", some 195⟩, [⟨.duty, "professional guardians", "oversee disposition of assets for public benefits", ["after obtaining court approval"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/10", some 196⟩, [⟨.duty, "professional guardians", "facilitate closing estate and submit final accounting", [], [], "on termination of guardianship or death", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11", some 197⟩, [⟨.duty, "guardian of the property", "maintain separate file for each ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/a", some 198⟩, [⟨.procedure, "guardian of the property", "record ward identification and contact details", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/b", some 199⟩, [⟨.procedure, "guardian of the property", "keep legal documents involving ward in file", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/c", some 200⟩, [⟨.procedure, "guardian of the property", "maintain contact list for next of kin", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/d", some 201⟩, [⟨.procedure, "guardian of the property", "maintain provider list, service descriptions, and reports", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/e", some 202⟩, [⟨.procedure, "guardian of the property", "maintain dated progress notes of work performed", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/f", some 203⟩, [⟨.procedure, "guardian of the property", "include initial inventory and annual accountings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/11/g", some 204⟩, [⟨.duty, "guardian of the property", "document ward preferences requiring expenditures over $1,000", [], [], "", "exceeding $1,000.00", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/a/12", some 205⟩, [⟨.duty, "professional guardians", "open burial trust or make funeral arrangements", ["when appropriate"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "18/b", some 206⟩, [⟨.duty, "guardian of the property", "maintain substantive communication with caregivers and providers", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19", some 207⟩, [], true⟩,
+    ⟨⟨x41, "19/a", some 208⟩, [⟨.duty, "guardian of the property", "seek court approval and notify interested persons", [], [], "when disposing of ward assets", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/b", some 209⟩, [⟨.prohibition, "guardian of the property", "transfer ward property or interest in property", [], ["evidence of wishes", "in best interest"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c", some 210⟩, [], true⟩,
+    ⟨⟨x41, "19/c/1", some 211⟩, [⟨.duty, "guardian of the property", "consider if disposal benefits life of ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/2", some 212⟩, [⟨.duty, "guardian of the property", "consider likelihood of ward needing property later", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/3", some 213⟩, [⟨.duty, "guardian of the property", "consider known expressed or current ward desires", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/4", some 214⟩, [⟨.duty, "guardian of the property", "consider provisions of ward estate plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/5", some 215⟩, [⟨.duty, "guardian of the property", "consider tax consequences of property transaction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/6", some 216⟩, [⟨.duty, "guardian of the property", "consider impact on entitlement to public benefits", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/7", some 217⟩, [⟨.duty, "guardian of the property", "consider condition of entire estate", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/8", some 218⟩, [⟨.duty, "guardian of the property", "consider ability of ward to maintain property", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/9", some 219⟩, [⟨.duty, "guardian of the property", "consider availability of alternatives to disposition", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/10", some 220⟩, [⟨.duty, "guardian of the property", "consider likelihood of property deterioration or waste", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/11", some 221⟩, [⟨.duty, "guardian of the property", "consider benefits versus maintenance liability and costs", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/c/12", some 222⟩, [⟨.duty, "guardian of the property", "consider any other factor relevant to disposition", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/d", some 223⟩, [⟨.duty, "guardian of the property", "consider necessity for independent property appraisal", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "19/e", some 224⟩, [⟨.duty, "guardian of the property", "obtain appropriate insurance coverage for estate property", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20", some 225⟩, [], true⟩,
+    ⟨⟨x41, "20/a", some 226⟩, [⟨.duty, "professional guardians", "avoid conflicts of interest and self-dealing", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "impropriety or conflict of interest", "personal or agency interest perceived as self-serving", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "self-dealing", "acting for own interest rather than ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/b", some 227⟩, [⟨.prohibition, "guardians of the property", "commingle personal or program funds with ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/c", some 228⟩, [⟨.prohibition, "guardians of the property", "maintain ward funds in joint accounts", [], ["public guardian offices under Section 744.2006"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/d", some 229⟩, [⟨.prohibition, "guardian of the property", "transfer ward property to self or associates", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/e", some 230⟩, [⟨.prohibition, "guardian of the property", "loan estate money or objects of worth", [], ["prior court approval obtained"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/f", some 231⟩, [⟨.prohibition, "guardian of the property", "use ward funds to benefit others directly", [], ["prior court approval obtained"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/g", some 232⟩, [⟨.prohibition, "professional guardians", "borrow funds from ward", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/h", some 233⟩, [⟨.prohibition, "professional guardians", "lend funds to ward", [], ["prior notice given", "approved by court"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/i", some 234⟩, [⟨.prohibition, "professional guardians", "profit from estate transactions or compete", [], ["prior court approval obtained"], "", "", "", [], ""⟩,
+        ⟨.exemption, "professional guardians", "guardian fees paid from ward assets allowed", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "20/j", some 235⟩, [⟨.prohibition, "professional guardians", "give monetary value for guardianship referral", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21", some 236⟩, [], true⟩,
+    ⟨⟨x41, "21/a", some 237⟩, [⟨.duty, "professional guardians", "assist ward to regain capacity if possible", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b", some 238⟩, [], true⟩,
+    ⟨⟨x41, "21/b/1", some 239⟩, [⟨.duty, "professional guardians", "seek termination or limitation of guardianship", ["ward developed or regained capacity"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b/2", some 240⟩, [⟨.duty, "professional guardians", "seek termination or limitation of guardianship", ["unaddressed less restrictive alternatives exist"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b/3", some 241⟩, [⟨.duty, "professional guardians", "seek termination or limitation of guardianship", ["ward desires to challenge guardianship"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b/4", some 242⟩, [⟨.duty, "professional guardians", "seek termination of guardianship", ["ward has died"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b/5", some 243⟩, [⟨.duty, "professional guardians", "seek termination or limitation of guardianship", ["guardianship no longer benefits ward"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "21/b/6", some 244⟩, [⟨.duty, "professional guardians", "seek termination or limitation of guardianship", ["ward not located after diligent search"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22", some 245⟩, [], true⟩,
+    ⟨⟨x41, "22/a", some 246⟩, [⟨.duty, "court", "review and approve all guardianship fees", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "apprise court of all guardianship fees paid", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "charge reasonable fees related only to duties", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "professional guardians", "state payment source in fee petitions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/b", some 247⟩, [], true⟩,
+    ⟨⟨x41, "22/b/1", some 248⟩, [⟨.duty, "professional guardians", "document date and time spent on task", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/b/2", some 249⟩, [⟨.duty, "professional guardians", "document duty performed in billings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/b/3", some 250⟩, [⟨.duty, "professional guardians", "document expenses incurred in billings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/b/4", some 251⟩, [⟨.duty, "professional guardians", "document third parties involved in billings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/b/5", some 252⟩, [⟨.duty, "professional guardians", "document identity of individual performing duty", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "22/c", some 253⟩, [⟨.duty, "all parties", "respect ward privacy and dignity regarding fees", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "23", some 254⟩, [⟨.duty, "professional guardians", "limit caseload to carry out statutory duties", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 190, some 191, some 192, some 193, some 194, some 195, some 196, some 197, some 198, some 199, some 200, some 201, some 202, some 203, some 204, some 205, some 206, some 207, some 208, some 209, some 210, some 211, some 212, some 213, some 214, some 215, some 216, some 217, some 218, some 219, some 220, some 221, some 222, some 223, some 224, some 225, some 226, some 227, some 228, some 229, some 230, some 231, some 232, some 233, some 234, some 235, some 236, some 237, some 238, some 239, some 240, some 241, some 242, some 243, some 244, some 245, some 246, some 247, some 248, some 249, some 250, some 251, some 252, some 253, some 254]⟩
+
+noncomputable def c_s58M_2_011 : Coverage :=
+  ⟨x42, [
+    ⟨⟨x42, "1", some 0⟩, [⟨.purpose, "OPPG", "provide disciplinary guidelines for applicants and guardians", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "OPPG", "refuse to certify application for registration", ["applicant commits guideline offense"], [], "", "", "", [], ""⟩,
+        ⟨.power, "OPPG", "deviate from guidelines", ["reasons stated in subsection (3)"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x42, "2", some 1⟩, [⟨.duty, "OPPG", "impose penalty within Form 003 range", [], ["finds deviation necessary under subsection (3)"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x42, "3", some 2⟩, [⟨.duty, "OPPG", "consider mitigating and aggravating circumstances", [], [], "", "", "determining appropriate disciplinary action", [], ""⟩], true⟩],
+    [some 0, some 1, some 2]⟩
+
+noncomputable def all : List Coverage := [c_s58A_1_001, c_s58A_1_007, c_s58A_1_008, c_s58A_1_010, c_s58A_4_001, c_s58A_4_002, c_s58A_5_0194, c_s58A_6_016, c_s58A_8_001, c_s58A_8_002, c_s58B_1_001, c_s58B_1_003, c_s58B_1_005, c_s58B_1_007, c_s58B_1_009, c_s58C_1_001, c_s58C_1_002, c_s58C_1_0031, c_s58C_1_007, c_s58C_1_008, c_s58D_1_002, c_s58D_1_003, c_s58D_1_004, c_s58D_1_005, c_s58D_1_006, c_s58D_1_007, c_s58H_1_002, c_s58H_1_003, c_s58H_1_005, c_s58H_1_006, c_s58H_1_007, c_s58H_1_009, c_s58L_1_001, c_s58L_1_0011, c_s58L_1_005, c_s58L_1_006, c_s58L_1_007, c_s58L_1_008, c_s58M_2_001, c_s58M_2_003, c_s58M_2_007, c_s58M_2_009, c_s58M_2_011]
+/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
+theorem ok0 : [c_s58A_1_001, c_s58A_1_007, c_s58A_1_008, c_s58A_1_010, c_s58A_4_001, c_s58A_4_002, c_s58A_5_0194, c_s58A_6_016, c_s58A_8_001, c_s58A_8_002, c_s58B_1_001, c_s58B_1_003, c_s58B_1_005, c_s58B_1_007, c_s58B_1_009, c_s58C_1_001, c_s58C_1_002, c_s58C_1_0031].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s58C_1_007, c_s58C_1_008, c_s58D_1_002, c_s58D_1_003, c_s58D_1_004, c_s58D_1_005, c_s58D_1_006, c_s58D_1_007, c_s58H_1_002, c_s58H_1_003, c_s58H_1_005, c_s58H_1_006, c_s58H_1_007, c_s58H_1_009, c_s58L_1_001, c_s58L_1_0011, c_s58L_1_005, c_s58L_1_006, c_s58L_1_007, c_s58L_1_008, c_s58M_2_001, c_s58M_2_003, c_s58M_2_007, c_s58M_2_009].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s58M_2_011].all (fun c => c.ok && c.complete) = true := by decide +kernel
+
+end States.FL.Rules.Admin.T58.N0

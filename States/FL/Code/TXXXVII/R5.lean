@@ -14,6 +14,7 @@ namespace States.FL.Code.TXXXVII.Refs5
 open UsLaw States.FL.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s651.0246», "4/b", some 26⟩, ⟨«s651.0246», "2/a", some 8⟩⟩,
   ⟨⟨«s651.0246», "4/d", some 28⟩, ⟨«s651.035», "", none⟩⟩,
   ⟨⟨«s651.0246», "6", some 33⟩, ⟨«s651.0246», "5/b", some 32⟩⟩,
   ⟨⟨«s651.026», "1", some 0⟩, ⟨«s651.015», "2/c", some 4⟩⟩,
@@ -132,11 +133,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s651.085», "2", some 1⟩, ⟨«s651.085», "3", some 2⟩⟩,
   ⟨⟨«s651.091», "2/h", some 9⟩, ⟨«s651.085», "4", some 3⟩⟩,
   ⟨⟨«s651.091», "2/n", some 15⟩, ⟨«s651.091», "3/d", some 20⟩⟩,
-  ⟨⟨«s651.091», "3/b", some 18⟩, ⟨«s651.091», "2/b", some 3⟩⟩,
-  ⟨⟨«s651.091», "3/c", some 19⟩, ⟨«s651.022», "2/b/8", some 11⟩⟩]
+  ⟨⟨«s651.091», "3/b", some 18⟩, ⟨«s651.091», "2/b", some 3⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s651.091», "3/c", some 19⟩, ⟨«s651.022», "2/b/8", some 11⟩⟩,
   ⟨⟨«s651.091», "3/g", some 23⟩, ⟨«s651.071», "", none⟩⟩,
   ⟨⟨«s651.091», "3/h", some 24⟩, ⟨«s651.083», "", none⟩⟩,
   ⟨⟨«s651.091», "3/j", some 26⟩, ⟨«s651.055», "2", some 26⟩⟩,

@@ -1,3 +1,4 @@
+import States.FL.Admin.T18.S0
 import States.FL.Code.TI.S0
 import States.FL.Code.TIII.S0
 import States.FL.Code.TIV.S0
@@ -579,6 +580,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s258.42», "3/e/4", some 19⟩, ⟨«s258.42», "3/a", some 5⟩⟩,
   ⟨⟨«s258.43», "1", some 0⟩, ⟨TX.«s120.536», "1", some 0⟩⟩,
   ⟨⟨«s258.43», "1", some 0⟩, ⟨TX.«s120.54», "", none⟩⟩,
+  ⟨⟨«s258.43», "3/a/1", some 4⟩, ⟨States.FL.Admin.T18.«s18-20.013», "2", some 1⟩⟩,
   ⟨⟨«s258.43», "3/c", some 9⟩, ⟨«s253.115», "", none⟩⟩,
   ⟨⟨«s258.43», "3/d", some 10⟩, ⟨«s258.46», "", none⟩⟩,
   ⟨⟨«s258.46», "", none⟩, ⟨TXXIX.«s403.412», "", none⟩⟩,
@@ -675,11 +677,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s259.105», "2/a/11/a", some 14⟩, ⟨TXXXV.«s589.012», "", none⟩⟩,
   ⟨⟨«s259.105», "2/a/11/a", some 14⟩, ⟨«s259.032», "9/c", some 57⟩⟩,
   ⟨⟨«s259.105», "2/a/11/a", some 14⟩, ⟨«s259.105», "3", some 28⟩⟩,
-  ⟨⟨«s259.105», "2/a/11/a", some 14⟩, ⟨«s259.105», "9", some 107⟩⟩,
-  ⟨⟨«s259.105», "2/b", some 17⟩, ⟨TXXXV.«s570.71», "2/a", some 6⟩⟩]
+  ⟨⟨«s259.105», "2/a/11/a", some 14⟩, ⟨«s259.105», "9", some 107⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s259.105», "2/b", some 17⟩, ⟨TXXXV.«s570.71», "2/a", some 6⟩⟩,
   ⟨⟨«s259.105», "2/b", some 17⟩, ⟨«s259.105», "2/a/11", some 13⟩⟩,
   ⟨⟨«s259.105», "2/c", some 18⟩, ⟨«s259.105», "2/a/11", some 13⟩⟩,
   ⟨⟨«s259.105», "2/c", some 18⟩, ⟨«s259.105», "2/b", some 17⟩⟩,
@@ -798,11 +800,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s265.006», "2/b", some 3⟩, ⟨TXIX.«s281.01», "", none⟩⟩,
   ⟨⟨«s265.006», "2/b", some 3⟩, ⟨«s265.111», "", none⟩⟩,
   ⟨⟨«s265.006», "2/b", some 3⟩, ⟨«s267.0612», "9", some 18⟩⟩,
-  ⟨⟨«s265.007», "4/a", some 4⟩, ⟨TXIX.«s281.01», "", none⟩⟩,
-  ⟨⟨«s265.007», "4/a", some 4⟩, ⟨«s265.111», "", none⟩⟩]
+  ⟨⟨«s265.007», "4/a", some 4⟩, ⟨TXIX.«s281.01», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s265.007», "4/a", some 4⟩, ⟨«s265.111», "", none⟩⟩,
   ⟨⟨«s265.007», "4/a", some 4⟩, ⟨«s267.0612», "9", some 18⟩⟩,
   ⟨⟨«s265.008», "4", some 3⟩, ⟨«s265.111», "2", some 1⟩⟩,
   ⟨⟨«s265.008», "4", some 3⟩, ⟨«s267.0612», "9", some 18⟩⟩,
@@ -921,11 +923,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s267.13», "3", some 10⟩, ⟨TXLVI.«s775.083», "", none⟩⟩,
   ⟨⟨«s267.135», "", none⟩, ⟨TX.«s119.07», "1", some 0⟩⟩,
   ⟨⟨«s267.135», "", none⟩, ⟨States.FL.Const.TI.«s24», "a", some 0⟩⟩,
-  ⟨⟨«s267.17», "3", some 9⟩, ⟨TXIV.«s215.981», "", none⟩⟩,
-  ⟨⟨«s267.17», "3", some 9⟩, ⟨TX.«s119.07», "1", some 0⟩⟩]
+  ⟨⟨«s267.17», "3", some 9⟩, ⟨TXIV.«s215.981», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s267.17», "3", some 9⟩, ⟨TX.«s119.07», "1", some 0⟩⟩,
   ⟨⟨«s267.172», "", none⟩, ⟨«s267.17», "", none⟩⟩,
   ⟨⟨«s267.173», "2", some 1⟩, ⟨«s267.1732», "", none⟩⟩,
   ⟨⟨«s267.173», "4/a", some 4⟩, ⟨«s267.1732», "", none⟩⟩,

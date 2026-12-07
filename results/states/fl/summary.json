@@ -1,26 +1,189 @@
 {
  "state": "fl",
  "name": "Florida",
- "sections": 25207,
- "sections_in_force": 25206,
- "subdivisions": 235425,
- "references_proved": 79309,
- "references_section_level": 72,
- "rules": 0,
- "faults": 0,
+ "sections": 51560,
+ "sections_in_force": 39239,
+ "subdivisions": 467624,
+ "references_proved": 186037,
+ "references_section_level": 521,
+ "rules": 548594,
+ "faults": 5924,
  "by_family": {
-  "reference": 0,
-  "structure": 0,
-  "text": 0,
-  "logic": 0,
-  "currency": 0
+  "reference": 2210,
+  "structure": 433,
+  "text": 2639,
+  "logic": 76,
+  "currency": 566
  },
  "by_basis": {
-  "proved": 0,
-  "mechanical": 0,
-  "reading": 0
+  "proved": 2401,
+  "mechanical": 352,
+  "reading": 3171
  },
- "rows": [],
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 206
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 360
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 18
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 15
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 27
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 13
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 30
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 561
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 916
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 52
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 524
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 14
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 22
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 91
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 173
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 72
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 5
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 18
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 155
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 12
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 375
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 352
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 64
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 1836
+  }
+ ],
  "sources": [
   {
    "corpus": "code",
@@ -36,12 +199,23 @@
    "format": "html",
    "fetched": "2026-12-07",
    "notes": "Constitution of the State of Florida, one page"
-  }
- ],
- "gaps": [
+  },
   {
    "corpus": "admin",
-   "why": "the Florida Administrative Code (flrules.org, Department of State) publishes rule text one rule at a time as Word or PDF files; no bulk file or HTML text"
+   "url": "https://github.com/lexifina/united-states-florida-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "commit": "c79576a39284ebd56624801e717f5d45e0ad9408",
+   "notes": "Florida Administrative Code (Department of State, flrules.org) as kept in the global-law repository united-states-florida-law, one file per chapter; emergency rules left out"
+  },
+  {
+   "corpus": "admin",
+   "extra": "admin_extra.jsonl",
+   "fetched": "2026-12-07",
+   "format": "official files",
+   "notes": "Florida Administrative Code: the 722 chapters the global-law repository lacks (4,623 rules, almost all repealed or transferred), from flrules.org (seat A2)",
+   "sections": 4623
   }
- ]
+ ],
+ "gaps": []
 }

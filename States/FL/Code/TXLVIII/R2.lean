@@ -1,3 +1,4 @@
+import States.FL.Admin.T6.S3
 import States.FL.Code.TIII.S0
 import States.FL.Code.TIV.S0
 import States.FL.Code.TIX.S0
@@ -1061,7 +1062,9 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s1007.55», "5", some 9⟩, ⟨«s1001.92», "", none⟩⟩,
   ⟨⟨«s1008.212», "1/a", some 1⟩, ⟨«s1008.22», "3/d", some 20⟩⟩,
   ⟨⟨«s1008.212», "2", some 3⟩, ⟨«s1008.22», "3/d", some 20⟩⟩,
+  ⟨⟨«s1008.212», "2", some 3⟩, ⟨States.FL.Admin.T6.«s6A-6.03020», "", none⟩⟩,
   ⟨⟨«s1008.212», "3/h", some 12⟩, ⟨«s1008.212», "1", some 0⟩⟩,
+  ⟨⟨«s1008.212», "4", some 13⟩, ⟨States.FL.Admin.T6.«s6A-6.03311», "", none⟩⟩,
   ⟨⟨«s1008.2125», "1", some 0⟩, ⟨TIV.«s20.03», "7", some 6⟩⟩,
   ⟨⟨«s1008.2125», "1", some 0⟩, ⟨«s1008.25», "9", some 117⟩⟩,
   ⟨⟨«s1008.2125», "1", some 0⟩, ⟨TIV.«s20.052», "", none⟩⟩,
@@ -1157,12 +1160,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s1008.25», "4/a", some 20⟩, ⟨«s1008.22», "", none⟩⟩,
   ⟨⟨«s1008.25», "4/a", some 20⟩, ⟨«s1008.25», "9", some 117⟩⟩,
   ⟨⟨«s1008.25», "4/c", some 25⟩, ⟨«s1008.25», "5/a", some 33⟩⟩,
-  ⟨⟨«s1008.25», "4/c", some 25⟩, ⟨«s1008.25», "6/a", some 59⟩⟩,
-  ⟨⟨«s1008.25», "4/c/5", some 30⟩, ⟨«s1003.485», "", none⟩⟩,
-  ⟨⟨«s1008.25», "5/a", some 33⟩, ⟨«s1008.25», "9", some 117⟩⟩]
+  ⟨⟨«s1008.25», "4/c", some 25⟩, ⟨«s1008.25», "6/a", some 59⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s1008.25», "4/c/5", some 30⟩, ⟨«s1003.485», "", none⟩⟩,
+  ⟨⟨«s1008.25», "5/a", some 33⟩, ⟨«s1008.25», "9", some 117⟩⟩,
   ⟨⟨«s1008.25», "5/a/2", some 38⟩, ⟨«s1003.57», "", none⟩⟩,
   ⟨⟨«s1008.25», "5/a/2", some 38⟩, ⟨«s1008.25», "4/b", some 21⟩⟩,
   ⟨⟨«s1008.25», "5/b", some 40⟩, ⟨«s1008.25», "9", some 117⟩⟩,
@@ -1280,9 +1283,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s1008.3415», "1", some 0⟩, ⟨«s1008.34», "", none⟩⟩,
   ⟨⟨«s1008.3415», "1", some 0⟩, ⟨«s1008.341», "", none⟩⟩,
   ⟨⟨«s1008.3415», "2", some 1⟩, ⟨«s1008.34», "", none⟩⟩,
-  ⟨⟨«s1008.3415», "2", some 1⟩, ⟨«s1008.22», "3/d", some 20⟩⟩,
-  ⟨⟨«s1008.3415», "3", some 2⟩, ⟨«s1002.331», "3", some 13⟩⟩,
-  ⟨⟨«s1008.3415», "4", some 3⟩, ⟨TX.«s120.536», "1", some 0⟩⟩]
+  ⟨⟨«s1008.3415», "2", some 1⟩, ⟨«s1008.22», "3/d", some 20⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.FL.Code.TXLVIII.Refs2

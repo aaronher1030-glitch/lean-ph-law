@@ -1,3 +1,5 @@
+import States.FL.Admin.T60.S2
+import States.FL.Admin.T60.S3
 import States.FL.Code.TI.S0
 import States.FL.Code.TIV.S0
 import States.FL.Code.TIX.S1
@@ -1047,6 +1049,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s121.081», "1/h/2", some 10⟩, ⟨«s121.081», "1/b", some 2⟩⟩,
   ⟨⟨«s121.081», "1/h/2", some 10⟩, ⟨«s121.081», "1/e", some 5⟩⟩,
   ⟨⟨«s121.081», "1/h/2", some 10⟩, ⟨«s121.081», "1/f", some 6⟩⟩,
+  ⟨⟨«s121.081», "1/h/5", some 13⟩, ⟨States.FL.Admin.T60.«s60S-1.007», "5/f", some 17⟩⟩,
   ⟨⟨«s121.081», "1/k", some 26⟩, ⟨«s121.021», "18", some 23⟩⟩,
   ⟨⟨«s121.081», "2", some 27⟩, ⟨«s121.021», "", none⟩⟩,
   ⟨⟨«s121.081», "2", some 27⟩, ⟨«s121.35», "", none⟩⟩,
@@ -1160,11 +1163,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s121.091», "9/c", some 138⟩, ⟨«s121.091», "4", some 24⟩⟩,
   ⟨⟨«s121.091», "9/c", some 138⟩, ⟨«s121.091», "9/d", some 142⟩⟩,
   ⟨⟨«s121.091», "9/c", some 138⟩, ⟨«s121.091», "13", some 150⟩⟩,
-  ⟨⟨«s121.091», "9/c/1", some 139⟩, ⟨«s121.122», "", none⟩⟩,
-  ⟨⟨«s121.091», "9/c/2", some 140⟩, ⟨«s121.76», "", none⟩⟩]
+  ⟨⟨«s121.091», "9/c/1", some 139⟩, ⟨«s121.122», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s121.091», "9/c/2", some 140⟩, ⟨«s121.76», "", none⟩⟩,
   ⟨⟨«s121.091», "9/d", some 142⟩, ⟨«s121.021», "", none⟩⟩,
   ⟨⟨«s121.091», "9/e", some 143⟩, ⟨«s121.4501», "2", some 1⟩⟩,
   ⟨⟨«s121.091», "10", some 147⟩, ⟨«s121.021», "6", some 5⟩⟩,
@@ -1231,6 +1234,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s121.091», "13/j", some 212⟩, ⟨States.FL.Const.TII.«s8», "d", some 3⟩⟩,
   ⟨⟨«s121.091», "13/j", some 212⟩, ⟨«s112.3173», "", none⟩⟩,
   ⟨⟨«s121.091», "13/j", some 212⟩, ⟨«s121.091», "5/f", some 75⟩⟩,
+  ⟨⟨«s121.091», "14/b", some 216⟩, ⟨States.FL.Admin.T60.«s60S-4.015», "", none⟩⟩,
   ⟨⟨«s121.091», "14/b/4", some 220⟩, ⟨TVI.«s61.1301», "", none⟩⟩,
   ⟨⟨«s121.091», "14/b/4", some 220⟩, ⟨TXV.«s222.21», "", none⟩⟩,
   ⟨⟨«s121.091», "14/d", some 223⟩, ⟨«s121.30», "5", some 4⟩⟩,
@@ -1255,6 +1259,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s121.111», "2/d/1", some 13⟩, ⟨«s121.111», "2/c", some 11⟩⟩,
   ⟨⟨«s121.111», "2/d/2", some 14⟩, ⟨«s121.111», "2/c", some 11⟩⟩,
   ⟨⟨«s121.111», "2/e", some 15⟩, ⟨«s121.111», "2/d", some 12⟩⟩,
+  ⟨⟨«s121.111», "2/f", some 16⟩, ⟨States.FL.Admin.T60.«s60S-2.005», "2/j", some 27⟩⟩,
   ⟨⟨«s121.1115», "1/b", some 5⟩, ⟨«s121.1122», "", none⟩⟩,
   ⟨⟨«s121.1115», "1/c", some 6⟩, ⟨«s121.1122», "", none⟩⟩,
   ⟨⟨«s121.1115», "1/d", some 7⟩, ⟨«s112.65», "", none⟩⟩,
@@ -1281,10 +1286,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s121.122», "1/e/2", some 7⟩, ⟨«s121.055», "1/j", some 38⟩⟩,
   ⟨⟨«s121.122», "1/h", some 10⟩, ⟨«s112.363», "", none⟩⟩,
   ⟨⟨«s121.122», "2", some 11⟩, ⟨«s121.122», "3", some 12⟩⟩,
-  ⟨⟨«s121.122», "2", some 11⟩, ⟨«s121.122», "4", some 27⟩⟩,
-  ⟨⟨«s121.122», "2", some 11⟩, ⟨«s121.122», "5", some 33⟩⟩,
-  ⟨⟨«s121.122», "3", some 12⟩, ⟨«s121.122», "4", some 27⟩⟩,
-  ⟨⟨«s121.122», "3", some 12⟩, ⟨«s121.122», "5", some 33⟩⟩]
+  ⟨⟨«s121.122», "2", some 11⟩, ⟨«s121.122», "4", some 27⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.FL.Code.TX.Refs1

@@ -1,3 +1,5 @@
+import States.FL.Admin.T59.S2
+import States.FL.Code.TV.S0
 import States.FL.Code.TVI.S0
 import States.FL.Code.TVII.S0
 import States.FL.Code.TX.S0
@@ -46,6 +48,12 @@ namespace States.FL.Code.TXXIX.Refs4
 open UsLaw States.FL.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s403.9416», "6", some 7⟩, ⟨«s403.0885», "", none⟩⟩,
+  ⟨⟨«s403.9417», "", none⟩, ⟨TV.«s28.222», "", none⟩⟩,
+  ⟨⟨«s403.9418», "2", some 6⟩, ⟨«s403.9418», "1/b", some 2⟩⟩,
+  ⟨⟨«s403.9419», "", none⟩, ⟨«s403.061», "", none⟩⟩,
+  ⟨⟨«s403.9419», "", none⟩, ⟨«s403.121», "", none⟩⟩,
+  ⟨⟨«s403.942», "1", some 0⟩, ⟨«s403.0872», "", none⟩⟩,
   ⟨⟨«s403.942», "1", some 0⟩, ⟨«s403.0885», "", none⟩⟩,
   ⟨⟨«s403.9421», "3/b", some 7⟩, ⟨«s403.9412», "", none⟩⟩,
   ⟨⟨«s403.9421», "5/c", some 16⟩, ⟨«s403.941», "2/a", some 2⟩⟩,
@@ -159,16 +167,16 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s406.135», "6/a", some 24⟩, ⟨TXLVI.«s775.084», "", none⟩⟩,
   ⟨⟨«s406.135», "6/b", some 25⟩, ⟨TXLVI.«s775.082», "", none⟩⟩,
   ⟨⟨«s406.135», "6/b", some 25⟩, ⟨TXLVI.«s775.083», "", none⟩⟩,
-  ⟨⟨«s406.135», "6/b", some 25⟩, ⟨TXLVI.«s775.084», "", none⟩⟩,
+  ⟨⟨«s406.135», "6/b", some 25⟩, ⟨TXLVI.«s775.084», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s406.135», "9", some 28⟩, ⟨TX.«s119.15», "", none⟩⟩,
   ⟨⟨«s406.17», "", none⟩, ⟨TXLVII.«s925.09», "", none⟩⟩,
   ⟨⟨«s406.49», "2", some 1⟩, ⟨TXXXIII.«s497.005», "", none⟩⟩,
   ⟨⟨«s406.49», "3", some 2⟩, ⟨TXXXIII.«s497.005», "", none⟩⟩,
   ⟨⟨«s406.49», "4", some 3⟩, ⟨TXXXIII.«s497.005», "", none⟩⟩,
-  ⟨⟨«s406.49», "6", some 5⟩, ⟨TXXXIII.«s497.005», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨«s406.49», "6", some 5⟩, ⟨TXXXIII.«s497.005», "", none⟩⟩,
   ⟨⟨«s406.51», "", none⟩, ⟨«s406.50», "2", some 6⟩⟩,
   ⟨⟨«s406.53», "", none⟩, ⟨«s406.50», "1", some 0⟩⟩,
   ⟨⟨«s406.61», "1/a", some 1⟩, ⟨«s406.11», "", none⟩⟩,
@@ -234,6 +242,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s408.045», "2", some 1⟩, ⟨TXIX.«s287.057», "17", some 77⟩⟩,
   ⟨⟨«s408.045», "2", some 1⟩, ⟨«s408.035», "", none⟩⟩,
   ⟨⟨«s408.045», "4", some 3⟩, ⟨«s408.039», "", none⟩⟩,
+  ⟨⟨«s408.0455», "", none⟩, ⟨States.FL.Admin.T59.«s59C-1.044», "", none⟩⟩,
   ⟨⟨«s408.05», "2/a", some 2⟩, ⟨TXXXII.«s458.3191», "", none⟩⟩,
   ⟨⟨«s408.05», "2/a", some 2⟩, ⟨TXXXII.«s459.0081», "", none⟩⟩,
   ⟨⟨«s408.05», "3/d/1", some 16⟩, ⟨«s395.1012», "", none⟩⟩,
@@ -281,17 +290,17 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s408.07», "11", some 10⟩, ⟨«s395.002», "", none⟩⟩,
   ⟨⟨«s408.07», "11", some 10⟩, ⟨«s395.003», "4", some 10⟩⟩,
   ⟨⟨«s408.07», "20", some 19⟩, ⟨«s395.701», "", none⟩⟩,
-  ⟨⟨«s408.07», "21", some 20⟩, ⟨«s404.22», "", none⟩⟩,
+  ⟨⟨«s408.07», "21", some 20⟩, ⟨«s404.22», "", none⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
   ⟨⟨«s408.07», "27", some 26⟩, ⟨TXXXVII.«s624.031», "", none⟩⟩,
   ⟨⟨«s408.07», "33", some 32⟩, ⟨«s408.033», "", none⟩⟩,
   ⟨⟨«s408.07», "38", some 37⟩, ⟨«s400.062», "", none⟩⟩,
   ⟨⟨«s408.07», "42", some 41⟩, ⟨«s408.50», "", none⟩⟩,
   ⟨⟨«s408.07», "44", some 43⟩, ⟨TXXX.«s409.9116», "", none⟩⟩,
   ⟨⟨«s408.08», "2", some 1⟩, ⟨«s408.061», "", none⟩⟩,
-  ⟨⟨«s408.08», "2", some 1⟩, ⟨«s408.20», "", none⟩⟩]
-theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
-
-noncomputable def r2 : List Ref := [
+  ⟨⟨«s408.08», "2", some 1⟩, ⟨«s408.20», "", none⟩⟩,
   ⟨⟨«s408.08», "2", some 1⟩, ⟨«s408.061», "7", some 11⟩⟩,
   ⟨⟨«s408.08», "3", some 2⟩, ⟨«s408.061», "", none⟩⟩,
   ⟨⟨«s408.08», "3", some 2⟩, ⟨«s408.20», "", none⟩⟩,
@@ -404,17 +413,17 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s408.815», "5", some 11⟩, ⟨«s408.815», "4", some 8⟩⟩,
   ⟨⟨«s408.818», "", none⟩, ⟨«s408.16», "", none⟩⟩,
   ⟨⟨«s408.820», "1", some 0⟩, ⟨TX.«s112.0455», "", none⟩⟩,
-  ⟨⟨«s408.820», "1", some 0⟩, ⟨TXXXI.«s440.102», "", none⟩⟩,
+  ⟨⟨«s408.820», "1", some 0⟩, ⟨TXXXI.«s440.102», "", none⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
   ⟨⟨«s408.820», "1", some 0⟩, ⟨«s408.810», "5", some 10⟩⟩,
   ⟨⟨«s408.820», "2", some 1⟩, ⟨«s408.810», "7", some 17⟩⟩,
   ⟨⟨«s408.820», "3", some 2⟩, ⟨«s408.810», "7", some 17⟩⟩,
   ⟨⟨«s408.820», "4", some 3⟩, ⟨«s408.810», "8", some 18⟩⟩,
   ⟨⟨«s408.820», "5", some 4⟩, ⟨«s408.810», "8", some 18⟩⟩,
   ⟨⟨«s408.820», "6", some 5⟩, ⟨«s408.810», "8", some 18⟩⟩,
-  ⟨⟨«s408.820», "7", some 6⟩, ⟨«s408.810», "8", some 18⟩⟩]
-theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
-
-noncomputable def r3 : List Ref := [
+  ⟨⟨«s408.820», "7", some 6⟩, ⟨«s408.810», "8", some 18⟩⟩,
   ⟨⟨«s408.820», "8", some 7⟩, ⟨«s408.810», "7", some 17⟩⟩,
   ⟨⟨«s408.820», "9", some 8⟩, ⟨«s408.810», "7", some 17⟩⟩,
   ⟨⟨«s408.820», "10", some 9⟩, ⟨«s408.810», "7", some 17⟩⟩,

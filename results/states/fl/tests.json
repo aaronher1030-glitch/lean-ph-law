@@ -1,19 +1,19 @@
 {
  "structure_rederived": {
-  "sections": 25206,
-  "agree": 25093,
-  "share": 0.9955,
+  "sections": 39239,
+  "agree": 38971,
+  "share": 0.9932,
   "examples": [
    "/us/fl/code/tXIV/s212.08",
+   "/us/fl/admin/t69/s69A-60.005",
+   "/us/fl/admin/t69/s69A-3.012",
    "/us/fl/code/tXXXIX/s679.1021",
    "/us/fl/code/tXLVI/s893.03",
-   "/us/fl/code/tXXXI/s435.04",
-   "/us/fl/code/tXLVII/s947.1405",
-   "/us/fl/code/tXI/s163.3177",
-   "/us/fl/code/tXL/s721.07",
-   "/us/fl/code/tXXXVIII/s660.33",
-   "/us/fl/code/tXXXVII/s629.401",
-   "/us/fl/code/tXXXVII/s626.9541"
+   "/us/fl/admin/t40/s40C-8.031",
+   "/us/fl/admin/t5/s5B-57.007",
+   "/us/fl/admin/t5/s5J-18.001",
+   "/us/fl/admin/t69/s69V-85.111",
+   "/us/fl/admin/t69/s69L-6.021"
   ]
  },
  "quote_fidelity": {
@@ -21,64 +21,70 @@
  },
  "broken_references": {
   "dangling-ref": {
-   "candidates": 134,
-   "judged_fault": 0
+   "candidates": 1651,
+   "judged_fault": 1115
+  },
+  "ref-to-inactive": {
+   "candidates": 433,
+   "judged_fault": 385
   }
  },
  "deadlines_passed": {
-  "candidates": 224,
+  "candidates": 299,
   "judged": {
-   "not judged": 224
+   "fault": 206,
+   "intended": 74,
+   "misread": 19
   }
  },
  "reference_cycles": {
-  "mutual_pairs": 2316,
+  "mutual_pairs": 3306,
   "examples": [
    [
-    "/us/fl/code/tIII/s11.02",
-    "/us/fl/code/tIII/s11.065"
+    "/us/fl/admin/t1/s1-1.010",
+    "/us/fl/admin/t1/s1-1.013"
    ],
    [
-    "/us/fl/code/tIII/s11.045",
-    "/us/fl/code/tIII/s11.0455"
+    "/us/fl/admin/t1/s1-1.011",
+    "/us/fl/admin/t1/s1-1.013"
    ],
    [
-    "/us/fl/code/tIII/s11.045",
-    "/us/fl/code/tX/s112.3148"
+    "/us/fl/admin/t1/s1A-31.065",
+    "/us/fl/admin/t1/s1A-31.090"
    ],
    [
-    "/us/fl/code/tIII/s11.045",
-    "/us/fl/code/tX/s112.3149"
+    "/us/fl/admin/t1/s1A-36.005",
+    "/us/fl/admin/t1/s1A-36.008"
    ],
    [
-    "/us/fl/code/tIII/s11.40",
-    "/us/fl/code/tX/s112.3215"
+    "/us/fl/admin/t1/s1A-38.003",
+    "/us/fl/admin/t1/s1A-38.007"
    ],
    [
-    "/us/fl/code/tIII/s11.40",
-    "/us/fl/code/tXIII/s189.067"
+    "/us/fl/admin/t1/s1S-2.009",
+    "/us/fl/admin/t1/s1S-2.0091"
    ],
    [
-    "/us/fl/code/tIII/s11.40",
-    "/us/fl/code/tXIV/s218.32"
+    "/us/fl/admin/t11/s11B-14.001",
+    "/us/fl/admin/t11/s11B-14.002"
    ],
    [
-    "/us/fl/code/tIII/s11.40",
-    "/us/fl/code/tXIV/s218.503"
+    "/us/fl/admin/t11/s11B-20.0014",
+    "/us/fl/admin/t11/s11B-35.0024"
    ],
    [
-    "/us/fl/code/tIII/s11.45",
-    "/us/fl/code/tIV/s20.055"
+    "/us/fl/admin/t11/s11B-20.0017",
+    "/us/fl/admin/t11/s11B-35.0024"
    ],
    [
-    "/us/fl/code/tIII/s11.45",
-    "/us/fl/code/tXIV/s215.97"
+    "/us/fl/admin/t11/s11B-21.0051",
+    "/us/fl/admin/t11/s11B-21.019"
    ]
   ]
  },
  "uncited": {
-  "sections": 14999,
-  "share": 0.5951
+  "sections": 21239,
+  "share": 0.5413
  },
  "proof_mutations": {
   "written": 40,
@@ -88,6 +94,6 @@
   "rejected": 40,
   "of": 40,
   "when": "2026-12-07",
-  "where": "lake env lean Mutations.lean after lake build States.FL States.FL.Faults in RAM (376 jobs, 136 s)"
+  "where": "lake env lean Mutations.lean after lake build States.FL with Faults and Rules in RAM (1316 jobs)"
  }
 }
