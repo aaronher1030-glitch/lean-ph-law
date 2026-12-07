@@ -1,0 +1,194 @@
+{
+ "state": "tx",
+ "name": "Texas",
+ "sections": 122866,
+ "sections_in_force": 122516,
+ "subdivisions": 547199,
+ "references_proved": 129241,
+ "references_section_level": 730,
+ "rules": 518672,
+ "faults": 752,
+ "by_family": {
+  "reference": 280,
+  "structure": 68,
+  "text": 252,
+  "logic": 81,
+  "currency": 71
+ },
+ "by_basis": {
+  "proved": 262,
+  "mechanical": 78,
+  "reading": 412
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 62
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 9
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 38
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 19
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 17
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 192
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "mechanical",
+   "count": 9
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 39
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 16
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 7
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 30
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 28
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 42
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 31
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 176
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://statutes.capitol.texas.gov/",
+   "format": "html (zip per code)",
+   "fetched": "2026-12-07",
+   "notes": "Texas Constitution and Statutes, Texas Legislative Council: https://tcss.legis.texas.gov/resources/Zips/<CODE>.htm.zip, one HTML file per chapter"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "the Texas Administrative Code is served by the Secretary of State one rule per page through a script-driven viewer; no bulk file"
+  },
+  {
+   "corpus": "const",
+   "why": "the Texas Constitution is fetched (raw/tx/CN.htm.zip) but not parsed: statutes first"
+  }
+ ]
+}

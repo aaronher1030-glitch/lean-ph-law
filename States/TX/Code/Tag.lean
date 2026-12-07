@@ -1,0 +1,12 @@
+import States.TX.Code.Tag.C0
+import States.TX.Code.Tag.Index
+import States.TX.Code.Tag.R0
+import States.TX.Code.Tag.R1
+import States.TX.Code.Tag.S0
+import States.TX.Code.Tag.S1
+import States.TX.Code.Tag.S2
+import States.TX.Code.Tag.S3
+import States.TX.Code.Tag.S4
+import States.TX.Code.Tag.S5
+import States.TX.Code.Tag.S6
+import States.TX.Code.Tag.S7

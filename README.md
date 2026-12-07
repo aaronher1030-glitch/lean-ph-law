@@ -126,5 +126,6 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | South Dakota | 84,350 | 78,875 | 160,443 (partial) | 1,236 | 241 | 22 | 0 | 0 | [sd](results/states/sd/) |
 | Virginia | 33,702 | 58,745 | 187,317 | 301 | 20 | 631 | 48 | 150 | [va](results/states/va/) |
+| Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
 
 <!-- states:end -->

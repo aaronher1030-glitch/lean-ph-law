@@ -1,0 +1,12 @@
+import States.TX.Code.Tbc.C0
+import States.TX.Code.Tbc.Index
+import States.TX.Code.Tbc.R0
+import States.TX.Code.Tbc.R1
+import States.TX.Code.Tbc.R2
+import States.TX.Code.Tbc.S0
+import States.TX.Code.Tbc.S1
+import States.TX.Code.Tbc.S2
+import States.TX.Code.Tbc.S3
+import States.TX.Code.Tbc.S4
+import States.TX.Code.Tbc.S5
+import States.TX.Code.Tbc.S6

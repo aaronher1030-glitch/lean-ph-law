@@ -1,0 +1,11 @@
+import States.TX.Code.Ths_2.C0
+import States.TX.Code.Ths_2.Index
+import States.TX.Code.Ths_2.R0
+import States.TX.Code.Ths_2.R1
+import States.TX.Code.Ths_2.S0
+import States.TX.Code.Ths_2.S1
+import States.TX.Code.Ths_2.S2
+import States.TX.Code.Ths_2.S3
+import States.TX.Code.Ths_2.S4
+import States.TX.Code.Ths_2.S5
+import States.TX.Code.Ths_2.S6

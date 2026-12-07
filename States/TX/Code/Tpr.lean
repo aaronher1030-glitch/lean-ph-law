@@ -1,0 +1,11 @@
+import States.TX.Code.Tpr.C0
+import States.TX.Code.Tpr.Index
+import States.TX.Code.Tpr.R0
+import States.TX.Code.Tpr.R1
+import States.TX.Code.Tpr.R2
+import States.TX.Code.Tpr.S0
+import States.TX.Code.Tpr.S1
+import States.TX.Code.Tpr.S2
+import States.TX.Code.Tpr.S3
+import States.TX.Code.Tpr.S4
+import States.TX.Code.Tpr.S5

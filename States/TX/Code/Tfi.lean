@@ -1,0 +1,15 @@
+import States.TX.Code.Tfi.C0
+import States.TX.Code.Tfi.Index
+import States.TX.Code.Tfi.R0
+import States.TX.Code.Tfi.R1
+import States.TX.Code.Tfi.R2
+import States.TX.Code.Tfi.S0
+import States.TX.Code.Tfi.S1
+import States.TX.Code.Tfi.S2
+import States.TX.Code.Tfi.S3
+import States.TX.Code.Tfi.S4
+import States.TX.Code.Tfi.S5
+import States.TX.Code.Tfi.S6
+import States.TX.Code.Tfi.S7
+import States.TX.Code.Tfi.S8
+import States.TX.Code.Tfi.S9
