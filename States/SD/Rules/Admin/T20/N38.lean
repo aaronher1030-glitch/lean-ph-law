@@ -405,7 +405,8 @@ noncomputable def c_s20_69_18_01 : Coverage :=
 
 noncomputable def c_s20_70_01_01 : Coverage :=
   ⟨x42, [
-    ⟨⟨x42, "", none⟩, [], false⟩],
+    ⟨⟨x42, "", none⟩, [⟨.effect, "license to practice respiratory care", "initial fee $75; biennial renewal $60", [], [], "", "$75; $60", "", [], ""⟩,
+        ⟨.effect, "license to practice respiratory care", "late renewal fee $95; temporary permit $40", [], [], "", "$95; $40", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_70_02_01 : Coverage :=

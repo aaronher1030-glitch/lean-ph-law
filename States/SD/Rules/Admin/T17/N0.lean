@@ -360,7 +360,9 @@ noncomputable def c_s17_50_13_05 : Coverage :=
 
 noncomputable def c_s17_50_13_06 : Coverage :=
   ⟨x40, [
-    ⟨⟨x40, "", none⟩, [], false⟩],
+    ⟨⟨x40, "", none⟩, [⟨.effect, "sentence commence date", "date inmate is sentenced", [], ["judgment specifies different date", "released pending arrival"], "", "", "", [], ""⟩,
+        ⟨.effect, "sentence commence date", "date received at facility", ["released pending arrival at department facility"], [], "", "", "", [], ""⟩,
+        ⟨.effect, "court-ordered jail time credit", "subtracted from sentence commence date", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s17_50_13_07 : Coverage :=
@@ -462,7 +464,7 @@ noncomputable def c_s17_60_02_09 : Coverage :=
 
 noncomputable def c_s17_60_03_01 : Coverage :=
   ⟨x56, [
-    ⟨⟨x56, "", none⟩, [], false⟩],
+    ⟨⟨x56, "", none⟩, [⟨.power, "executive director", "issue or refuse warrant of arrest", ["report of reasonable grounds of violation"], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s17_60_03_02 : Coverage :=
@@ -543,7 +545,9 @@ noncomputable def c_s17_60_03_13 : Coverage :=
 
 noncomputable def c_s17_60_05_01 : Coverage :=
   ⟨x69, [
-    ⟨⟨x69, "", none⟩, [], false⟩],
+    ⟨⟨x69, "", none⟩, [⟨.duty, "applicant for executive clemency", "accompany application with signed written statement", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "applicant for executive clemency", "include plea in support of application", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "board", "require personal appearance", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s17_60_05_02 : Coverage :=

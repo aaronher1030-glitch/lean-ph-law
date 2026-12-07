@@ -142,7 +142,8 @@ noncomputable def c_s20_74_01_01 : Coverage :=
 
 noncomputable def c_s20_74_01_02 : Coverage :=
   ⟨x2, [
-    ⟨⟨x2, "", none⟩, [], false⟩],
+    ⟨⟨x2, "", none⟩, [⟨.power, "commission", "request required information from petitioner", ["receipt of declaratory ruling petition"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "commission", "issue declaratory ruling and serve by mail", [], [], "following receipt of petition", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_74_01_03 : Coverage :=

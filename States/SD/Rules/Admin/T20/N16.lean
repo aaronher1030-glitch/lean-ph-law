@@ -249,7 +249,7 @@ noncomputable def c_s20_10_37_02 : Coverage :=
 
 noncomputable def c_s20_10_37_03 : Coverage :=
   ⟨x15, [
-    ⟨⟨x15, "", none⟩, [], false⟩],
+    ⟨⟨x15, "", none⟩, [⟨.effect, "commission procedural rules", "govern proceedings under this chapter", [], ["otherwise provided in this chapter"], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_10_37_04 : Coverage :=

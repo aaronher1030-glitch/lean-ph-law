@@ -828,7 +828,7 @@ noncomputable def c_s12_68_05_01 : Coverage :=
 
 noncomputable def c_s12_68_05_02_01 : Coverage :=
   ⟨x82, [
-    ⟨⟨x82, "", none⟩, [], false⟩],
+    ⟨⟨x82, "", none⟩, [⟨.duty, "importer of cattle or bison", "test negative to brucellosis test", [], [], "within 30 days before importation", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s12_68_05_02_02 : Coverage :=

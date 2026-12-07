@@ -217,7 +217,7 @@ noncomputable def c_s20_06_06_01 : Coverage :=
 
 noncomputable def c_s20_06_06_02 : Coverage :=
   ⟨x13, [
-    ⟨⟨x13, "", none⟩, [], false⟩],
+    ⟨⟨x13, "", none⟩, [⟨.effect, "credit insurance premium rates", "presumed not excessive", ["rates do not exceed specified rates"], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_06_06_03 : Coverage :=

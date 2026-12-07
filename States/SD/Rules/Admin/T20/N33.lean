@@ -790,7 +790,13 @@ noncomputable def c_s20_53_08_06 : Coverage :=
 
 noncomputable def c_s20_53_08_08 : Coverage :=
   ⟨x80, [
-    ⟨⟨x80, "", none⟩, [], false⟩],
+    ⟨⟨x80, "", none⟩, [⟨.effect, "examination for license", "consist of questions based on code", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "applicant", "use code to answer questions", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "contractor and installer questions", "need not be the same", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "passing grade", "80 percent for contractor; 70 percent installer", [], [], "", "80%; 70%", "", [], ""⟩,
+        ⟨.exemption, "underground irrigation installer", "not required to write contractor examination", ["scored 80 percent or above"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "underground irrigation installer", "pay fee; meet contractor experience requirements", ["applying for contractor's license"], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "applicant", "sit for exam more than once quarterly", [], [], "once every three months", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_53_09_01 : Coverage :=

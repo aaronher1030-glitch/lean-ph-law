@@ -207,7 +207,7 @@ noncomputable def c_s10_01_02_06 : Coverage :=
 
 noncomputable def c_s10_01_02_07 : Coverage :=
   ⟨x7, [
-    ⟨⟨x7, "", none⟩, [], false⟩],
+    ⟨⟨x7, "", none⟩, [⟨.prohibition, "any person", "drive vehicle on state-owned Hilger's Gulch lands", [], [], "", "", "Hilger's Gulch", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s10_01_03_01 : Coverage :=
@@ -588,10 +588,10 @@ noncomputable def c_s10_03_02_03 : Coverage :=
 
 noncomputable def c_s10_03_02_04 : Coverage :=
   ⟨x44, [
-    ⟨⟨x44, "", none⟩, [], false⟩,
-    ⟨⟨x44, "1", some 0⟩, [], false⟩,
-    ⟨⟨x44, "2", some 1⟩, [], false⟩,
-    ⟨⟨x44, "3", some 2⟩, [], false⟩],
+    ⟨⟨x44, "", none⟩, [], true⟩,
+    ⟨⟨x44, "1", some 0⟩, [⟨.duty, "board", "provide opportunity for discussion of each petition", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x44, "2", some 1⟩, [⟨.duty, "board", "vote for or against granting petition", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x44, "3", some 2⟩, [⟨.duty, "board", "transmit certified copy of action through manager", [], [], "", "", "", [], ""⟩], true⟩],
     [none, some 0, some 1, some 2]⟩
 
 noncomputable def c_s10_03_02_05 : Coverage :=

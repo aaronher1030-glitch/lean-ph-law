@@ -358,7 +358,8 @@ noncomputable def c_s20_38_34_02 : Coverage :=
 
 noncomputable def c_s20_38_34_03 : Coverage :=
   ⟨x26, [
-    ⟨⟨x26, "", none⟩, [], false⟩],
+    ⟨⟨x26, "", none⟩, [⟨.duty, "applicant for comity licensure", "meet experience requirement in SDCL 36-18A-35", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "applicant for comity licensure", "receive credit for non-mentored experience", ["licensed in another jurisdiction 10 years"], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_38_34_04 : Coverage :=
@@ -756,7 +757,7 @@ noncomputable def c_s20_39_03_01 : Coverage :=
 
 noncomputable def c_s20_39_03_01_01 : Coverage :=
   ⟨x65, [
-    ⟨⟨x65, "", none⟩, [], false⟩],
+    ⟨⟨x65, "", none⟩, [], true⟩],
     [none]⟩
 
 noncomputable def c_s20_39_03_02 : Coverage :=

@@ -22,17 +22,18 @@
  "broken_references": {
   "dangling-ref": {
    "candidates": 273,
-   "judged_fault": 0
+   "judged_fault": 105
   },
   "ref-to-inactive": {
    "candidates": 374,
-   "judged_fault": 0
+   "judged_fault": 171
   }
  },
  "deadlines_passed": {
   "candidates": 43,
   "judged": {
-   "not judged": 43
+   "intended": 14,
+   "fault": 29
   }
  },
  "reference_cycles": {
@@ -88,6 +89,6 @@
   "written": 40,
   "file": "build/sd/mutations/Mutations.lean",
   "expect": "every example fails to check",
-  "run": "40 of 40 rejected (lake build in RAM, 7 Dec 2026)"
+  "run": "pending the build server"
  }
 }

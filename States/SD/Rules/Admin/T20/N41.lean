@@ -354,12 +354,14 @@ noncomputable def c_s20_77_06_02 : Coverage :=
 
 noncomputable def c_s20_77_07_01 : Coverage :=
   ⟨x30, [
-    ⟨⟨x30, "", none⟩, [], false⟩],
+    ⟨⟨x30, "", none⟩, [⟨.duty, "department", "initiate investigation of registrant or applicant", ["written and signed complaint or referral"], [], "", "", "", [], ""⟩,
+        ⟨.power, "department", "initiate investigation on secretary's own motion", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_77_07_02 : Coverage :=
   ⟨x31, [
-    ⟨⟨x31, "", none⟩, [], false⟩],
+    ⟨⟨x31, "", none⟩, [⟨.power, "secretary", "discipline registration required by SDCL chapter 36-21D", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "secretary", "enter consent agreements to resolve disciplinary actions", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_77_07_03 : Coverage :=

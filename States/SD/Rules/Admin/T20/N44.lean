@@ -129,67 +129,67 @@ noncomputable abbrev x119 : Sec := States.SD.Admin.T20.«s20:04:20:20»
 
 noncomputable def c_s20_86_05_02 : Coverage :=
   ⟨x0, [
-    ⟨⟨x0, "", none⟩, [], false⟩],
+    ⟨⟨x0, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:07", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_03 : Coverage :=
   ⟨x1, [
-    ⟨⟨x1, "", none⟩, [], false⟩],
+    ⟨⟨x1, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:08", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_04 : Coverage :=
   ⟨x2, [
-    ⟨⟨x2, "", none⟩, [], false⟩],
+    ⟨⟨x2, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:09", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_06 : Coverage :=
   ⟨x3, [
-    ⟨⟨x3, "", none⟩, [], false⟩],
+    ⟨⟨x3, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:10", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_09 : Coverage :=
   ⟨x4, [
-    ⟨⟨x4, "", none⟩, [], false⟩],
+    ⟨⟨x4, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:11", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_10 : Coverage :=
   ⟨x5, [
-    ⟨⟨x5, "", none⟩, [], false⟩],
+    ⟨⟨x5, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:12", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_11 : Coverage :=
   ⟨x6, [
-    ⟨⟨x6, "", none⟩, [], false⟩],
+    ⟨⟨x6, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:13", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_12 : Coverage :=
   ⟨x7, [
-    ⟨⟨x7, "", none⟩, [], false⟩],
+    ⟨⟨x7, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:14", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_13 : Coverage :=
   ⟨x8, [
-    ⟨⟨x8, "", none⟩, [], false⟩],
+    ⟨⟨x8, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:15", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_14 : Coverage :=
   ⟨x9, [
-    ⟨⟨x9, "", none⟩, [], false⟩],
+    ⟨⟨x9, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:16", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_15 : Coverage :=
   ⟨x10, [
-    ⟨⟨x10, "", none⟩, [], false⟩],
+    ⟨⟨x10, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:17", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_16 : Coverage :=
   ⟨x11, [
-    ⟨⟨x11, "", none⟩, [], false⟩],
+    ⟨⟨x11, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:18", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_86_05_17 : Coverage :=
   ⟨x12, [
-    ⟨⟨x12, "", none⟩, [], false⟩],
+    ⟨⟨x12, "", none⟩, [⟨.other, "section", "transferred to section 20:86:02:19", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_04_13_01 : Coverage :=

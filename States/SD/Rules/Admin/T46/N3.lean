@@ -8,7 +8,8 @@ noncomputable abbrev x0 : Sec := States.SD.Admin.T46.«s46:33:02:04»
 
 noncomputable def c_s46_33_02_04 : Coverage :=
   ⟨x0, [
-    ⟨⟨x0, "", none⟩, [], false⟩],
+    ⟨⟨x0, "", none⟩, [⟨.duty, "facility and center", "post ombudsman notice in conspicuous location", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "facility and center", "distribute ombudsman information to resident and representatives", [], [], "upon admission", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def all : List Coverage := [c_s46_33_02_04]

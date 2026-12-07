@@ -621,7 +621,9 @@ noncomputable def c_s20_10_32_03 : Coverage :=
 
 noncomputable def c_s20_10_32_04 : Coverage :=
   ⟨x64, [
-    ⟨⟨x64, "", none⟩, [], false⟩],
+    ⟨⟨x64, "", none⟩, [⟨.duty, "applicant", "give notice of application to certified carriers", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "commission", "grant certified carrier intervener status upon request", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "request for intervention", "need not meet chapter 20:10:01 petition requirements", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_10_32_05 : Coverage :=

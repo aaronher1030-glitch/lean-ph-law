@@ -309,7 +309,7 @@ noncomputable def c_s20_06_37_31 : Coverage :=
 
 noncomputable def c_s20_06_37_32 : Coverage :=
   ⟨x21, [
-    ⟨⟨x21, "", none⟩, [], false⟩],
+    ⟨⟨x21, "", none⟩, [⟨.duty, "scope paragraph", "indicate required statement on reserves and analysis", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_06_37_33 : Coverage :=

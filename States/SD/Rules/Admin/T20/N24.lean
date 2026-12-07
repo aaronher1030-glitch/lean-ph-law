@@ -831,7 +831,7 @@ noncomputable def c_s20_36_08_01 : Coverage :=
 
 noncomputable def c_s20_36_08_02 : Coverage :=
   ⟨x83, [
-    ⟨⟨x83, "", none⟩, [], false⟩],
+    ⟨⟨x83, "", none⟩, [⟨.effect, "maximum countersignature fee", "stated maximum fee plus $5", [], [], "", "$5", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_38_13_01 : Coverage :=

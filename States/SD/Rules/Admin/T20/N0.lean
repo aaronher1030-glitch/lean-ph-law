@@ -276,7 +276,7 @@ noncomputable def c_s20_01_07_04 : Coverage :=
 
 noncomputable def c_s20_01_07_05 : Coverage :=
   ⟨x27, [
-    ⟨⟨x27, "", none⟩, [], false⟩],
+    ⟨⟨x27, "", none⟩, [⟨.duty, "service agent measuring devices", "show approval date and issuing jurisdiction", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s20_01_07_06 : Coverage :=
