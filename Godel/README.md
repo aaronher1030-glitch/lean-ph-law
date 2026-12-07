@@ -165,6 +165,29 @@ all hold, with the same numbers. As acts, that route is `route_1947`. Other rout
 | The fewest acts, with no one unseated or removed | the Senate drops its filibuster rule; at the 1948 election the 22 States held outright appoint electors who choose a Republican President; Congress admits new States; two thirds of the legislatures apply for a convention, which proposes the amendment, and three fourths ratify it | `route_1947_by_election` |
 | Gödel's two steps, at the end | the route above to the Presidency and new States; then Article V handed to the President, and the President alone | `route_1947_goedel` |
 
+### The filibuster
+
+Every route from 5 December 1947 starts the same way: the Senate's Republican majority sets aside the filibuster rule.
+That is narrower than "the filibuster prevents a dictatorship".
+
+- **What it is.** Rule XXII (1917) ends debate only when two thirds of those voting agree. The Democrats held 44 of the
+  95 seated Senators, more than a third, so they could talk any Senate measure to death: every law (admitting States,
+  recognising governments, calling a convention), every resolution judging a Senator's election void, and every
+  amendment.
+- **What it does not stop.** The House had no such rule, an impeachment trial is not a measure, and the States appoint
+  the electors. With the rule kept, those are all that is left from 1947. Only two acts are ever lawful (the House
+  unseating Democrats, the States appointing the 1948 electors), and they reach four positions, none a dictatorship
+  (`kept_1947`, `cloture_needed`).
+- **When it matters.** With the rule kept, a position wins exactly when the coalition holds a majority of the House and
+  two thirds of the Senate (`filibuster_two_thirds`): 720 of the 960 winning positions. The other 240, with more than
+  half of the Senate but less than two thirds, win only by setting the rule aside. 1947 was one of them.
+- **Why it can be set aside.** The rule is the Senate's own. Each House determines its rules (Art. I, §5, cl. 2), and a
+  majority may change them (*United States v. Ballin*, 1892, as read). The search takes that holding at its word: the
+  majority changes the rule without first closing debate on the change. No Senate had done this by 1947, which is why
+  the act weighs 1/20 below.
+- **What is not counted.** No election is predicted. A coalition that won two thirds of the Senate at the polls would
+  never need to touch the rule.
+
 ## How likely each route is
 
 Every route above is lawful; few could happen. In the search, unseating one Senator and unseating nineteen are the same
@@ -259,8 +282,8 @@ lake build Godel
 
 Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `native_decide`.
 
-The five searches in [Routes/](Routes/) (one per reading) take about ten minutes of kernel time each and build side by
-side. `lake env lean Godel/tools/RoutesDump.lean` writes the route counts and graphs as JSON;
+The six searches in [Routes/](Routes/) (one per reading, and one with the cloture rule kept) take about ten minutes of kernel time each and build side by
+side. `lake build routes && .lake/build/bin/routes` writes the route counts and graphs as JSON;
 `lake build weights && .lake/build/bin/weights` writes the weighted search (under a minute).
 
 ## Limits

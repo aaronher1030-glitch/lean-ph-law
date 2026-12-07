@@ -13,3 +13,7 @@ name = "Godel"
 [[lean_exe]]
 name = "weights"
 root = "Godel.tools.Weights"
+
+[[lean_exe]]
+name = "routes"
+root = "Godel.tools.RoutesDump"

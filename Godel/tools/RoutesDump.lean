@@ -6,7 +6,7 @@ Writes the search of `Godel/Routes.lean` as JSON, for the README's figures: ever
 verdict, a route and the number of routes; and, for the position of 5 December 1947 and the weakest winning position,
 every position reachable, every act between them, and the routes grouped by the acts they use.
 
-    lake env lean Godel/tools/RoutesDump.lean > routes.json
+    lake build routes && .lake/build/bin/routes > routes.json
 
 Counts here are computed by Lean's evaluator from the same definitions the theorems use; the theorems are in
 `Godel/Routes.lean`.
@@ -17,6 +17,8 @@ open Godel Godel.Routes
 instance : Inhabited Law := ⟨factsAt .literal hearing [] [] [] 0⟩
 def tab : List Law := (List.range 4).map (law .literal)
 def T (k : Nat) : Law := tab[k]!
+def tabK : List Law := (List.range 4).map keptCloture
+def TK (k : Nat) : Law := tabK[k]!
 
 def q (s : String) : String := "\"" ++ s ++ "\""
 
@@ -160,12 +162,25 @@ def provisionsJ : String :=
       | .office o => o.actor == .electors | _ => false)).map (·.loc)),
     row "amend" (grants [.amend])] ++ "}"
 
+/-- With the Senate's cloture rule kept: how many starts still win, and what can be done from 5 December 1947. -/
+def filibusterJ : String :=
+  let wins := starts.filter (fun p => (witness TK p).isSome)
+  let R := reach TK p1947
+  "{" ++ ", ".intercalate [
+    q "wins" ++ ": " ++ toString wins.length,
+    q "winsHoldTwoThirdsOfSenate" ++ ": " ++ toString (wins.all (fun p => majorities p && senateTwoThirds p)),
+    q "starts" ++ ": [" ++ ", ".intercalate (starts.map (fun p => toString (witness TK p).isSome)) ++ "]",
+    q "from1947" ++ ": {" ++ q "positions" ++ ": " ++ toString R.length ++ ", " ++ q "acts" ++ ": " ++
+      actsJ ((R.flatMap (fun e => Action.every.filter (fun a => (step TK e.1 a).isSome))).eraseDups) ++ ", " ++
+      q "dictatorship" ++ ": " ++ toString (R.any (·.1.dictatorship TK)) ++ "}"] ++ "}"
+
 def main' : IO Unit := do
   let ss := starts
   IO.println ("{" ++ q "starts" ++ ": [" ++ ",\n".intercalate (ss.map startJ) ++ "],")
   IO.println (q "provisions" ++ ": " ++ provisionsJ ++ ",")
   IO.println (q "amendRoutes" ++ ": [" ++ ", ".intercalate ((T 0).amend.map (fun (t, v, ns) =>
     "[" ++ toString t ++ ", " ++ toString v ++ ", " ++ q ((toString (repr ns)).replace "\n" " ") ++ "]")) ++ "],")
+  IO.println (q "filibuster" ++ ": " ++ filibusterJ ++ ",")
   IO.println (q "featured" ++ ": {" ++ graphJ "1947" p1947 ++ ",\n" ++ graphJ "weakest" weakest ++ "}}")
 
-#eval main'
+def main : IO Unit := main'

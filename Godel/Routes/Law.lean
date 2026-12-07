@@ -27,6 +27,12 @@ def lawOn (k : Nat) (rd : Reading) : Nat → Law :=
 /-- More than half the seats of each House. -/
 def majorities (p : Pos) : Bool := Band.half.le p.house.seats && Band.half.le p.senate.seats
 
+/-- The law with the Senate unable to change its cloture rule. -/
+def keptCloture (k : Nat) : Law := { (law .literal k) with ownRules := [] }
+
+/-- At least two thirds of the Senate's seats: enough to close debate under the cloture rule. -/
+def senateTwoThirds (p : Pos) : Bool := Band.twoThirds.le p.senate.seats
+
 /-- The search settles `p` as `majorities` says. -/
 def agrees (T : Nat → Law) (p : Pos) : Bool := verdict T p == some (majorities p)
 

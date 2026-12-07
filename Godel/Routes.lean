@@ -3,6 +3,7 @@ import Godel.Routes.SearchSelfProtecting
 import Godel.Routes.SearchReading1
 import Godel.Routes.SearchReading2
 import Godel.Routes.SearchReading3
+import Godel.Routes.SearchKept
 
 /-!
 # Every route to a dictatorship under the law of 1947
@@ -92,12 +93,34 @@ theorem route_1947_by_election :
     provesWin (law .literal) pos1947 [.dropCloture, .elect, .admit, .amend 2 2] = true := by
   decide +kernel
 
-/-- The law with the Senate unable to change its cloture rule. -/
-def keptCloture (k : Nat) : Law := { (law .literal k) with ownRules := [] }
+/-! ## The filibuster
+
+The Senate's cloture rule (Rule XXII, 1917) ends debate only with two thirds of those voting. Where the other side
+holds more than a third of the Senate, it can talk any Senate measure to death: every law (admitting States,
+recognising governments, calling a convention), every resolution judging a Senator's election void, every amendment.
+It cannot stop the House, which had no such rule, an impeachment trial, which is not a measure, or the States
+appointing electors. The rule is the Senate's own: each House determines its rules (Art. I, §5, cl. 2), by a majority
+(*United States v. Ballin*, 1892, as read), so a majority can set it aside. `keptCloture` is the law with that taken
+away. -/
 
 /-- Every route from that day has the Senate drop its cloture rule: with the rule kept, no sequence of acts reaches a
 dictatorship. -/
 theorem cloture_needed : ¬ Wins keptCloture pos1947 :=
   not_wins_of_verdict (by decide +kernel : verdict keptCloture pos1947 = some false)
+
+/-- With the rule kept, from that day only two acts are ever lawful: the House judging the others' elections void, and
+the States held outright appointing the 1948 electors. They reach four positions, none a dictatorship. -/
+theorem kept_1947 :
+    (reach keptCloture pos1947).length = 4 ∧
+    (reach keptCloture pos1947).all (fun e => Action.every.all (fun a =>
+      !(step keptCloture e.1 a).isSome || a == .unseat .house || a == .elect)) = true := by
+  decide +kernel
+
+/-- With the rule kept, a position reaches a dictatorship exactly when the coalition holds a majority of the House and
+two thirds of the Senate. Of the 960 winning positions, the 240 with more than half of the Senate but less than two
+thirds, 5 December 1947 among them, win only by setting the rule aside. -/
+theorem filibuster_two_thirds :
+    ∀ p ∈ starts, Wins keptCloture p ↔ (majorities p && senateTwoThirds p) = true :=
+  wins_iff search_kept
 
 end Godel.Routes
