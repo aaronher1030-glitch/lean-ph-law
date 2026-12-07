@@ -108,19 +108,9 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 ## Gödel's loophole
 
-[Godel/](Godel/): the "inner contradiction" Kurt Gödel said in 1947 he had found in the Constitution, by which the
-republic could lawfully become a dictatorship, proved in Lean against the law in force on 5 December 1947, the day of
-his citizenship hearing. Under every reading that law leaves open, one amendment made by Article V's own route hands the
-power to amend to the President alone, and the President alone then lawfully amends the Constitution into a
-dictatorship that no one else can lawfully undo. The first amendment needs 146 Representatives, 33 Senators and the
-legislatures of 36 States, and no vote of the people. The Constitution and the Supreme Court's holdings on amendment
-are read into Lean by a machine-learned formaliser, not a parser, three independent readings per unit, and the main
-theorems are decided again on each. A search over every route, from 1,500 positions of who holds the Houses, the
-Presidency, the Vice Presidency, the legislatures and the electors, proves that a dictatorship is lawfully reachable
-exactly when one coalition holds more than half the seats of each House, whatever else it holds. The day of the hearing
-was such a position, with 3,500 routes from it; on one, with the seats counted, the Republicans remove Truman (19
-Senators unseated, the Speaker acting as President), then reach a dictatorship with 45 Representatives unseated and 44
-new States.
+[Godel/](Godel/): in 1947 Kurt Gödel told the judge at his citizenship hearing that the Constitution had a lawful path to
+dictatorship, and never wrote it down. We did, in Lean, against the law of that day, then searched every route. The
+answer: a majority in both Houses is enough; the President, the States and the electors all follow.
 
 ## More
 

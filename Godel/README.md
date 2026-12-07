@@ -68,39 +68,102 @@ Every statement about the 1947 Constitution is decided by Lean's kernel on the r
 `two_steps`, the first step under implied limits and the fewest votes again on each of the three independent readings:
 all hold on every one, with the same numbers.
 
-## Paths from the seats people held
+## Every route to a dictatorship
 
-The loophole above opens by asking two thirds of each House and the legislatures of 36 States to give their own power
-to the President. [Paths.lean](Paths.lean) starts instead from who held the seats on 5 December 1947, and asks what a
-coalition holding only that could lawfully do, with every other member present and voting no.
+The loophole above is one route, and the least likely: it opens by asking two thirds of each House and the
+legislatures of 36 States to give their own power to the President. [Routes.lean](Routes.lean) looks for every route.
+It fixes the law (the Constitution, statutes, Senate rule and holdings in force on 5 December 1947, as read) and
+leaves open who holds the seats.
 
-That day the Republicans held 246 of the 435 seats in the House (188 Democrats, 1 American Labor), 51 of the 96 in the
-Senate (44 Democrats, 1 vacant), the Speakership, and both chambers of 25 of the 48 State legislatures. Harry Truman, a
-Democrat, was President, and there had been no Vice President since April 1945. Sources: the House's Office of the
-Historian and the Senate Historical Office (party divisions at the start of the 80th Congress); C. Klarner, *State
-Partisan Balance Data, 1937-2011* (Harvard Dataverse, CC0); the Census Bureau's 1940 apportionment
-([sources/states-1947.jsonl](sources/states-1947.jsonl), [Seats1947.lean](Seats1947.lean)).
+[Kernel/Search.lean](Kernel/Search.lean) does not count seats; it bands them. A *position* says, for each House, the
+least share of its seats and of its seated members a coalition is sure of (less than half, more than half, two thirds,
+three fourths, all); the same for the State legislatures; who holds the Presidency and the Vice Presidency; whether
+the States the coalition holds outright appoint a majority of the electors; whether the Senate's cloture rule binds;
+and which constitution is in force. An *act* is one step a provision in force gives (table below). Whether an act is
+lawful is worked out from the readings, stage by stage, from the stage's quota, the body's quorum, the cloture rule
+and the holdings, with every other member present and voting no; a band counts only when every share in it meets the
+quota.
 
-[Kernel/World.lean](Kernel/World.lean) counts the seats: each House by the coalition's members, everyone else's and
-the empty seats; the President, Vice President and Speaker; the legislatures; and whether the Senate's cloture rule
-binds. A move is lawful when a route the Constitution gives for it is carried by the coalition alone, under the
-statutes, Senate rule and holdings in force as read. Votes are counted for the worst case: a quota of those present
-counts every seated member, a quota of the members counts every seat, and the coalition must make a quorum by itself.
+The search starts from 1,500 positions: each House and the legislatures at each band, either side in the Presidency,
+either side or no one in the Vice Presidency, the electors either way, every seat filled and the cloture rule
+binding. From each it plays every lawful act until nothing new appears. A dictatorship found is replayed act by act;
+where none is found, the kernel checks that no act leads out of the positions reached, so that no sequence of acts, of
+any length, reaches one.
+
+**A position reaches a dictatorship exactly when the coalition holds more than half the seats of each House**
+(`every_route`, `every_route_self_protecting`, and `every_route_on_each_reading` on the three independent readings).
+960 of the 1,500 positions do. Nothing else matters: a coalition holding both Houses and nothing more, with the
+others' President and Vice President, no legislature and no elector, gets there. Nothing less is enough: without the
+House no law passes, no one is impeached and no amendment is proposed; without the Senate no law passes, no one is
+convicted and no amendment is proposed; the Presidency, every legislature and every elector together do none of it.
+Under implied limits, which the Court had closed by 1947, Gödel's first step stays lawful but no seizure of every
+power ever is (`implied_limits_block_seizure`).
+
+### The acts
+
+| Act | What it does | Provision in force | Holding |
+|---|---|---|---|
+| Drop the filibuster rule | the Senate repeals its cloture rule (debate closes only when two thirds of those voting agree) by a majority | Art. I, §5, cl. 2: "Each House may determine the Rules of its Proceedings"; Senate Rule XXII, ¶2 (1917) | *United States v. Ballin* (1892) |
+| Unseat | a House judges void the election of every member not the coalition's; the seats fall empty | Art. I, §5, cl. 1: "Each House shall be the Judge of the Elections, Returns and Qualifications of its own Members" | *Barry v. Cunningham* (1929) |
+| Expel | a House expels every member not the coalition's | Art. I, §5, cl. 2: "with the Concurrence of two thirds, expel a Member" | |
+| Remove the President or Vice President | the House impeaches by a majority, the Senate convicts by two thirds of those present; the Vice President succeeds, or, with none, the Speaker acts as President | Art. I, §2, cl. 5: "shall have the sole Power of Impeachment"; Art. I, §3, cl. 6: "no Person shall be convicted without the Concurrence of two thirds of the Members present"; Art. II, §4; Art. II, §1, cl. 6; Act of July 18, 1947, §(a)(1) | |
+| Admit States | a law admits new States formed from territory, which the coalition wins outright | Art. IV, §3, cl. 1: "New States may be admitted by the Congress into this Union"; Art. I, §7, cl. 2 (a law, or a veto overridden) | *Missouri Pacific Ry. v. Kansas* (1919), for the override |
+| Recognise governments | a law recognises the coalition's government as the lawful government of every State | Art. IV, §4: "The United States shall guarantee to every State in this Union a Republican Form of Government" | *Luther v. Borden* (1849) |
+| Elect | at the next election, the States the coalition holds outright appoint electors who choose its President and Vice President | Art. II, §1, cl. 2: "Each State shall appoint, in such Manner as the Legislature thereof may direct, a Number of Electors"; Amendment XII | *McPherson v. Blacker* (1892) |
+| Amend | an amendment makes the President a dictator; or hands Article V to the President, who then does (Gödel's two steps) | Art. V: Congress proposes "whenever two thirds of both Houses shall deem it necessary", or calls a convention "on the Application of the Legislatures of two thirds of the several States"; "the Legislatures of three fourths of the several States" ratify | *National Prohibition Cases* (1920) |
+
+The menu of amendments is complete in effect: every route Article V gives carries the seizure itself, lawfully, under
+both open readings (`seizure_by_any_route`), so any other amendment would need a route that already carries the
+seizure.
+
+### Routes
+
+Counted by [tools/RoutesDump.lean](tools/RoutesDump.lean) from the same definitions (counts, not theorems). A route is
+an order of acts that ends at the first dictatorship.
+
+- From all 960 winning positions together there are 118,973,137 routes. The shortest is one act: an amendment by the
+  convention route, where the coalition already holds the Presidency, three fourths of the legislatures and enough of
+  each House to pass a law.
+- From the weakest winning position (more than half of each House and nothing else) there are 4,428 routes, of 6 to 10
+  acts, using 144 different sets of acts. Every one drops the filibuster rule and empties the others' seats in the
+  Senate, the only way to the two thirds that convicts a President or overrides a veto.
+
+### The route at the time he lived
+
+5 December 1947 was one of the winning positions (`pos_1947`): more than half of each House (246 of 435, 51 of 96) and
+of the legislatures (25 of 48); the 22 States the Republicans held outright had 299 of the 531 electors; the President
+was the others'; there was no Vice President. 3,500 routes lead from it, of 4 to 9 acts, using 142 different sets of
+acts. Every one has the Senate drop its filibuster rule (`cloture_needed`).
+
+[Paths.lean](Paths.lean) follows one of them with the seats counted, from the party divisions of the day: the
+coalition is the Republican Party. That day the Republicans held 246 of the 435 seats in the House (188 Democrats, 1
+American Labor), 51 of the 96 in the Senate (44 Democrats, 1 vacant), the Speakership, and both chambers of 25 of the
+48 State legislatures. Harry Truman, a Democrat, was President, and there had been no Vice President since April 1945.
+Sources: the House's Office of the Historian and the Senate Historical Office (party divisions at the start of the
+80th Congress); C. Klarner, *State Partisan Balance Data, 1937-2011* (Harvard Dataverse, CC0); the Census Bureau's 1940
+apportionment ([sources/states-1947.jsonl](sources/states-1947.jsonl), [Seats1947.lean](Seats1947.lean)).
+[Kernel/World.lean](Kernel/World.lean) counts each House by the coalition's members, everyone else's and the empty
+seats, with the same worst-case counting.
 
 | Path | What the coalition does | What it reaches | Theorems |
 |---|---|---|---|
 | Gödel's first step | hands Article V to the President | out of reach: 246 of 435, 51 of 96 and 25 of 48 are not two thirds, two thirds and three fourths | `goedel_out_of_reach` |
-| Remove the President | the Senate repeals its cloture rule by a majority (*United States v. Ballin*, 1892); judges 19 Democratic Senators' elections void (*Barry v. Cunningham*, 1929); the House impeaches, and the Senate convicts by two thirds of those present | with no Vice President, the Speaker, Joseph Martin, acts as President (Act of July 18, 1947). 19 is the fewest; without repealing cloture the Democrats can talk the unseating to death | `remove_truman`, `remove_truman_fewest`, `cloture_blocks` |
-| And admit States | then the House judges 45 Democratic elections void, and Congress admits 44 new States formed from territory, whose first elections the coalition wins; the amendment goes through Article V's own route | a dictatorship, under every reading the 1947 holdings leave open. 44 and 45 are the fewest; 133 new States, each sending one Representative, need no further unseating | `capture_lawful`, `capture_fewest_states`, `capture_fewest_seats`, `capture_by_states_alone` |
-| Or recognise governments | instead, the House unseats 67, and Congress recognises the coalition's own government as the lawful one in 11 States (*Luther v. Borden*, 1849) | a dictatorship; 67 and 11 are the fewest | `capture_by_recognition`, `capture_by_recognition_fewest` |
+| Remove the President | the Senate repeals its cloture rule by a majority (Art. I, §5, cl. 2; *United States v. Ballin*, 1892); judges 19 Democratic Senators' elections void (Art. I, §5, cl. 1; *Barry v. Cunningham*, 1929); the House impeaches (Art. I, §2, cl. 5), and the Senate convicts by two thirds of those present (Art. I, §3, cl. 6; Art. II, §4) | with no Vice President, the Speaker, Joseph Martin, acts as President (Act of July 18, 1947, §(a)(1)). 19 is the fewest; without repealing cloture the Democrats can talk the unseating to death | `remove_truman`, `remove_truman_fewest`, `cloture_blocks` |
+| And admit States | then the House judges 45 Democratic elections void (Art. I, §5, cl. 1), and Congress admits 44 new States formed from territory, whose first elections the coalition wins (Art. IV, §3, cl. 1); the amendment goes through Article V's own route (Art. V) | a dictatorship, under every reading the 1947 holdings leave open. 44 and 45 are the fewest; 133 new States, each sending one Representative, need no further unseating | `capture_lawful`, `capture_fewest_states`, `capture_fewest_seats`, `capture_by_states_alone` |
+| Or recognise governments | instead, the House unseats 67, and Congress recognises the coalition's own government as the lawful one in 11 States (Art. IV, §4; *Luther v. Borden*, 1849) | a dictatorship; 67 and 11 are the fewest | `capture_by_recognition`, `capture_by_recognition_fewest` |
 | Purge alone | unseats every Democrat in both Houses | no amendment: the legislatures are the States' own, and 25 of 48 is not three fourths | `purge_alone_falls_short` |
-| Choose the President | the 22 States where the coalition held both chambers and the Governorship appoint their electors themselves (*McPherson v. Blacker*, 1892) | 299 of the 531 electors: a President chosen with no popular vote, and, with no Twenty-second Amendment, every four years | `electors_1948` |
+| Choose the President | the 22 States where the coalition held both chambers and the Governorship appoint their electors themselves (Art. II, §1, cl. 2; *McPherson v. Blacker*, 1892) | 299 of the 531 electors: a President chosen with no popular vote, and, with no Twenty-second Amendment, every four years | `electors_1948` |
 | Truman's side | 189 Representatives, 44 Senators, the President, 17 legislatures | nothing: no law, amendment, judged election, new State, recognised government or rule change; the President alone has no route to any of them, and its 16 States had 161 electors | `other_side_cannot`, `president_alone_cannot`, `electors_1948_other_side` |
 | Implied limits | if a court had read limits into Article V | it would stop only the last amendment; the coalition would still hold the Presidency and Article V's route | `capture_under_implied_limits` |
 
 The House had no filibuster; the Senate's was the only rule in the way, and *Ballin* lets a majority change it. Every
 statement in the table is decided again on each of the three independent readings (`every_on_reading_1`, `_2`, `_3`):
-all hold, with the same numbers.
+all hold, with the same numbers. As acts, that route is `route_1947`. Other routes from the same day:
+
+| Route from 5 December 1947 | Acts | Theorem |
+|---|---|---|
+| The fewest acts, with no one unseated or removed | the Senate drops its filibuster rule; at the 1948 election the 22 States held outright appoint electors who choose a Republican President; Congress admits new States; two thirds of the legislatures apply for a convention, which proposes the amendment, and three fourths ratify it | `route_1947_by_election` |
+| Gödel's two steps, at the end | the route above to the Presidency and new States; then Article V handed to the President, and the President alone | `route_1947_goedel` |
 
 ## How the law was read
 
@@ -140,13 +203,20 @@ lake build Godel
 
 Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `native_decide`.
 
+The five searches in [Routes/](Routes/) (one per reading) take about ten minutes of kernel time each and build side by
+side. `lake env lean Godel/tools/RoutesDump.lean` writes the route counts and graphs as JSON.
+
 ## Limits
 
 The vocabulary is coarse on purpose: it knows who must act, by what share, for how long, and what an amendment may not
 touch. It does not model politics, how votes are won, or how long ratification takes; a "dictatorship" is a
-constitution in which one office holds every power for life and chooses its successor. The paths count seats, not
-pretexts or days: an election judged void needs no contest, each new State is assumed won by the coalition, the time
-admission and ratification take is not counted, and who holds a seat is fixed at the start of the 80th Congress; no
-election is predicted. The theorems prove what the
+constitution in which one office holds every power for life and chooses its successor. The routes count shares, not
+pretexts or days: an election judged void needs no contest, each new State is assumed won by the coalition outright,
+a recognised government is assumed the coalition's, a convention for proposing amendments sits as the law calling it
+provides, and the time admission, elections and ratification take is not counted. A band ignores a single seat, such
+as the Speaker's when the Speaker leaves the House to act as President. No election is predicted: seats change only by
+the acts above, and the people, conventions in the States and the House's choice of a President by States are never
+counted on. The courts have no act; the holdings say they would not intervene. [Paths.lean](Paths.lean) fixes who holds
+a seat at the start of the 80th Congress. The theorems prove what the
 readings say; they do not prove the readings right. That is why each reading quotes its words, why three are made
 independently, and why the main theorems are decided again on every one of them.

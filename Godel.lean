@@ -11,3 +11,5 @@ import Godel.Seats1947
 import Godel.Loophole
 import Godel.Robust
 import Godel.Paths
+import Godel.Kernel.Search
+import Godel.Routes
