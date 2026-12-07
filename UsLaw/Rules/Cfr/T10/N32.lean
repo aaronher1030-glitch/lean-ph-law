@@ -834,8 +834,8 @@ noncomputable def c_s25_17 : Coverage :=
         { kind := .effect, who := "NRC access authorization fee change", what := "applies to requests received on or after DCSA schedule effective date", quote := "Any change in the NRC's access" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s25.17», "f/4", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "accept certification of access authorization and investigative data from other agencies", quote := "accept the certification of access authorization" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s25.17», "f/4/i", some 16⟩, rules := [{ kind := .effect, who := "reciprocity application", what := "processed at NRC flat fee rate of $95 per request", amt := "$95", quote := "processed at the NRC flat fee" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s25.17», "f/4/ii", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee per appendix A and formula if reciprocity not acceptable", amt := "DCSA rate * 90.2 percent", quote := "charged the appropriate fee referenced in" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T10.«s25.17», "f/4/ii", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee per appendix A and formula if reciprocity not acceptable", amt := "DCSA rate * 90.2 percent", quote := "charged the appropriate fee referenced in" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 19] }
 
 noncomputable def c_s25_19 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s25.19»,

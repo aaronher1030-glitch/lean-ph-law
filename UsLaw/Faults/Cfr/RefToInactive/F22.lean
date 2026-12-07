@@ -151,10 +151,10 @@ noncomputable def f_99874b3883f1 : Fault := { id := "99874b3883f1", kind := .ref
 noncomputable def f_8f8ef29f02ff : Fault := { id := "8f8ef29f02ff", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.001», "", none⟩, words := "25 U.S.C. 380, 393, 393a, 394, 395, 397, 402, 402a, 403, 403a, 403b, 403c, 409a, 413, 415, 415a, 415b, 415c, 415d, 416,", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "authority cites a statute section the Code marks transferred", authorityNote := true }
 /-- /us/cfr/t25/s162.003/3: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/
 noncomputable def f_afcff47fbca2 : Fault := { id := "afcff47fbca2", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.003», "3", some 2⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
-/-- /us/cfr/t25/s162.005/b/2: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/
-noncomputable def f_b4faf5a3ce62 : Fault := { id := "b4faf5a3ce62", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.005», "b/2", some 3⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
+/-- /us/cfr/t25/s162.005/b/2/ii: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/
+noncomputable def f_b4faf5a3ce62 : Fault := { id := "b4faf5a3ce62", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.005», "b/2/ii", some 7⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
 /-- /us/cfr/t25/s162.006/b/3/i: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/
-noncomputable def f_07993d599411 : Fault := { id := "07993d599411", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 5⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
+noncomputable def f_07993d599411 : Fault := { id := "07993d599411", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 12⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
 /-- /us/cfr/t25/s162.343/b/1: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/
 noncomputable def f_71efde690e20 : Fault := { id := "71efde690e20", kind := .refToInactive, site := ⟨UsLaw.Cfr.T25.«s162.343», "b/1", some 4⟩, words := "25 U.S.C. 477", evidence := .inactive UsLaw.Usc.T25.«s477» "", note := "25 U.S.C. 477 was transferred to 25 U.S.C. 5124." }
 /-- /us/cfr/t25/s162.443/b/1: 25 U.S.C. 477 was transferred to 25 U.S.C. 5124. -/

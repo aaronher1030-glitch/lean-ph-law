@@ -183,7 +183,7 @@ noncomputable def f_92c9b9e37568 : Fault := { id := "92c9b9e37568", kind := .ref
 /-- /us/usc/t45/s1113/b: Live definitions of compensation cite repealed 45 U.S.C. 797. -/
 noncomputable def f_4cbc47c9c2a0 : Fault := { id := "4cbc47c9c2a0", kind := .refToInactive, site := ⟨UsLaw.Usc.T45.«s1113», "b", some 1⟩, words := "section 797 of this title", evidence := .inactive UsLaw.Usc.T45.«s797» "", note := "Live definitions of compensation cite repealed 45 U.S.C. 797." }
 /-- /us/usc/t45/s231/h/7: Live definitions of compensation cite repealed 45 U.S.C. 797. -/
-noncomputable def f_8128362706a7 : Fault := { id := "8128362706a7", kind := .refToInactive, site := ⟨UsLaw.Usc.T45.«s231», "h/7", some 57⟩, words := "45 U.S.C. 797", evidence := .inactive UsLaw.Usc.T45.«s797» "", note := "Live definitions of compensation cite repealed 45 U.S.C. 797." }
+noncomputable def f_8128362706a7 : Fault := { id := "8128362706a7", kind := .refToInactive, site := ⟨UsLaw.Usc.T45.«s231», "h/7", some 58⟩, words := "45 U.S.C. 797", evidence := .inactive UsLaw.Usc.T45.«s797» "", note := "Live definitions of compensation cite repealed 45 U.S.C. 797." }
 /-- /us/usc/t45/s351/i/1: Live definitions of compensation cite repealed 45 U.S.C. 797. -/
 noncomputable def f_268314b14dda : Fault := { id := "268314b14dda", kind := .refToInactive, site := ⟨UsLaw.Usc.T45.«s351», "i/1", some 9⟩, words := "45 U.S.C. 797", evidence := .inactive UsLaw.Usc.T45.«s797» "", note := "Live definitions of compensation cite repealed 45 U.S.C. 797." }
 /-- /us/usc/t45/s745/f/4/A: Live definitions of compensation cite repealed 45 U.S.C. 797. -/

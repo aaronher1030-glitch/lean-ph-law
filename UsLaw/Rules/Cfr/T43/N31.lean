@@ -881,14 +881,14 @@ noncomputable def c_s30_100 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s30.100»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s30.100», "a", some 0⟩, rules := [{ kind := .other, who := "interested person", what := "consult specified sections for listed probate subjects", quote := "(a) The following table is a guide" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 4 regulations", what := "apply to these proceedings except as limited by this part", quote := "regulations in part 4, subparts A" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "§ 30.151", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.151», "", none⟩], quote := "The following provisions do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "§§ 30.400 through 30.424", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.400», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.424», "", none⟩], quote := "§§ 30.400 through 30.424 (purchases at" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "§§ 30.183 through 30.189", what := "do not apply to Alaska property interests", exc := ["interest under §§ 30.186(a), (b)(2), (c), 30.187"], refs := [⟨UsLaw.Cfr.T43.«s30.183», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.189», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.186», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s30.186», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s30.186», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s30.187», "", none⟩], quote := "§§ 30.183 through 30.189, except for" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/4", some 6⟩, rules := [{ kind := .exemption, who := "§ 30.213", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.213», "", none⟩], quote := "(4) § 30.213; and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/5", some 7⟩, rules := [{ kind := .exemption, who := "§ 30.214(f) and (g)", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.214», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s30.214», "g", some 6⟩], quote := "(5) § 30.214(f) and (g)." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "b", some 11⟩, rules := [{ kind := .effect, who := "Part 4 regulations", what := "apply to these proceedings except as limited by this part", quote := "regulations in part 4, subparts A" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/1", some 13⟩, rules := [{ kind := .exemption, who := "§ 30.151", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.151», "", none⟩], quote := "The following provisions do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/2", some 14⟩, rules := [{ kind := .exemption, who := "§§ 30.400 through 30.424", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.400», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.424», "", none⟩], quote := "§§ 30.400 through 30.424 (purchases at" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/3", some 15⟩, rules := [{ kind := .exemption, who := "§§ 30.183 through 30.189", what := "do not apply to Alaska property interests", exc := ["interest under §§ 30.186(a), (b)(2), (c), 30.187"], refs := [⟨UsLaw.Cfr.T43.«s30.183», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.189», "", none⟩, ⟨UsLaw.Cfr.T43.«s30.186», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s30.186», "b/2", some 3⟩, ⟨UsLaw.Cfr.T43.«s30.186», "c", some 4⟩, ⟨UsLaw.Cfr.T43.«s30.187», "", none⟩], quote := "§§ 30.183 through 30.189, except for" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/4", some 16⟩, rules := [{ kind := .exemption, who := "§ 30.213", what := "does not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.213», "", none⟩], quote := "(4) § 30.213; and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.100», "c/5", some 17⟩, rules := [{ kind := .exemption, who := "§ 30.214(f) and (g)", what := "do not apply to Alaska property interests", refs := [⟨UsLaw.Cfr.T43.«s30.214», "f", some 5⟩, ⟨UsLaw.Cfr.T43.«s30.214», "g", some 6⟩], quote := "(5) § 30.214(f) and (g)." }] }],
+    worded := [some 0, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s30_101 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s30.101»,

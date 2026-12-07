@@ -863,14 +863,14 @@ noncomputable def c_s177_1830 : Coverage :=
 noncomputable def c_s177_1850 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s177.1850»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use textryls in articles intended for food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use textryls in articles intended for food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 6⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "a", some 0⟩, rules := [{ kind := .definition, who := "textryls", what := "nonwoven sheets from natural/synthetic fibers bonded with heat-cured fibryl", quote := "Textryls are nonwoven sheets prepared from" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prepare textryls from permitted substances conforming to applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Textryls are prepared from the fibers" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, rules := [{ kind := .effect, who := "permitted fibers, fibryls, adjuvants", what := "conforms to specified limitations per listed substance", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩], quote := "The fibers, fibryls, and adjuvants" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 4⟩, rules := [{ kind := .effect, who := "textryls", what := "yields total extractives not exceeding 1 percent at reflux", amt := "1 percent", quote := "yield total extractives not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use qualified textryls for packaging, holding, or hot beverage brewing", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 4⟩], quote := "Textryls are used for packaging or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 7⟩, rules := [{ kind := .effect, who := "textryls", what := "yields total extractives not exceeding 1 percent at reflux", amt := "1 percent", quote := "yield total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/2", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use qualified textryls for packaging, holding, or hot beverage brewing", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 7⟩], quote := "Textryls are used for packaging or" }] }],
+    worded := [none, some 0, some 1, some 2, some 6, some 7, some 8] }
 
 noncomputable def c_s177_1900 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s177.1900»,
@@ -1328,7 +1328,7 @@ noncomputable def c_s177_2710 : Coverage :=
 noncomputable def c_s177_2800 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s177.2800»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use textiles and textile fibers in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2800», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 10⟩], quote := "Textiles and textile fibers may safely be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use textiles and textile fibers in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2800», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 12⟩], quote := "Textiles and textile fibers may safely be used" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prepare textiles from permitted fibers and adjuvant substances", refs := [⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩], quote := "textiles and textile fibers are prepared from" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "b", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed reasonably required amount of adjuvant substance", quote := "does not exceed the amount reasonably required" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform substance with specifications of applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such regulation" }] },
@@ -1338,9 +1338,9 @@ noncomputable def c_s177_2800 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/3", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ GRAS substances for cotton dry-food packaging", quote := "generally recognized as safe for use" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/4", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ substances permitted by regulation in this part", quote := "by regulation in this part may safely" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/5", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed substances subject to stated limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "e/4/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3740», "b", some 1⟩], quote := "Substances identified in this paragraph (d)(5)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 9⟩, rules := [{ kind := .duty, who := "user", what := "use textiles and textile fibers with dry food only", quote := "contact dry food only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 10⟩, rules := [{ kind := .exemption, who := "jute fibers", what := "exempt jute fibers used per § 178.3620(d)(2)", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/2", some 19⟩], quote := "not applicable to jute fibers used as prescribed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 11⟩, rules := [{ kind := .duty, who := "user", what := "use textiles and textile fibers with dry food only", quote := "contact dry food only" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 12⟩, rules := [{ kind := .exemption, who := "jute fibers", what := "exempt jute fibers used per § 178.3620(d)(2)", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/2", some 19⟩], quote := "not applicable to jute fibers used as prescribed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 12] }
 
 noncomputable def c_s177_2910 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s177.2910»,

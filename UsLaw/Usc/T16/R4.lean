@@ -50,6 +50,7 @@ namespace UsLaw.Usc.T16.Refs4
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s831c–2», "b/4", some 7⟩, ⟨UsLaw.Usc.T16.«s831c–2», "b/2", some 5⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s831c–2», "b/4", some 7⟩, ⟨UsLaw.Usc.T16.«s831c–2», "b/3", some 6⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s831c–3», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s831c–3», "c", some 8⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s831c–3», "b/1", some 2⟩, ⟨UsLaw.Usc.T16.«s831c–3», "a", some 0⟩⟩,
@@ -168,11 +169,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s838l», "i/3", some 45⟩, ⟨UsLaw.Usc.T31.«s1304», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s838l», "i/4/B", some 48⟩, ⟨UsLaw.Usc.T16.«s839e», "g", some 38⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s838l», "j/1", some 52⟩, ⟨UsLaw.Usc.T16.«s838k», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s838l», "j/2", some 53⟩, ⟨UsLaw.Usc.T16.«s838l», "e", some 29⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s838m», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s839», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s838l», "j/2", some 53⟩, ⟨UsLaw.Usc.T16.«s838l», "e", some 29⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s838m», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s839», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s838m», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s838», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s838m», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s838m», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s838m», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s838m», "a/1", some 1⟩⟩,
@@ -291,11 +292,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s839d», "a/2/B", some 8⟩, ⟨UsLaw.Usc.T16.«s839b», "h", some 63⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839d», "b/2", some 11⟩, ⟨UsLaw.Usc.T16.«s839b», "e/1", some 39⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839d», "b/2", some 11⟩, ⟨UsLaw.Usc.T16.«s839b», "e/2", some 40⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s839d», "b/3", some 12⟩, ⟨UsLaw.Usc.T16.«s839b», "e/1", some 39⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s839d», "b/3", some 12⟩, ⟨UsLaw.Usc.T16.«s839b», "e/2", some 40⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s839d», "b/3", some 12⟩, ⟨UsLaw.Usc.T16.«s839b», "e/1", some 39⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s839d», "b/3", some 12⟩, ⟨UsLaw.Usc.T16.«s839b», "e/2", some 40⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839d», "b/4", some 13⟩, ⟨UsLaw.Usc.T16.«s839b», "e/2", some 40⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839d», "b/5", some 14⟩, ⟨UsLaw.Usc.T16.«s839d», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839d», "c/1", some 16⟩, ⟨UsLaw.Usc.T16.«s839d», "a", some 0⟩⟩,
@@ -414,11 +415,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s839f», "f/1", some 26⟩, ⟨UsLaw.Usc.T16.«s839c», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839f», "f/1", some 26⟩, ⟨UsLaw.Usc.T26.«s103», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839f», "f/2", some 27⟩, ⟨UsLaw.Usc.T26.«s103», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s839f», "g", some 28⟩, ⟨UsLaw.Usc.T16.«s824h», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s839f», "g", some 28⟩, ⟨UsLaw.Usc.T16.«s839c», "c", some 17⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s839f», "g", some 28⟩, ⟨UsLaw.Usc.T16.«s824h», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s839f», "g", some 28⟩, ⟨UsLaw.Usc.T16.«s839c», "c", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839f», "h/1", some 32⟩, ⟨UsLaw.Usc.T16.«s839d», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839f», "h/1/B", some 34⟩, ⟨UsLaw.Usc.T16.«s839d», "m", some 76⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s839f», "h/3", some 36⟩, ⟨UsLaw.Usc.T16.«s839f», "h/1", some 32⟩⟩,
@@ -537,11 +538,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/2/B", some 9⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/2/B", some 9⟩, ⟨UsLaw.Usc.T16.«s971d», "c/2/A", some 8⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/2/B", some 9⟩, ⟨UsLaw.Usc.T16.«s971d», "c/1", some 3⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s971d», "c/3", some 10⟩, ⟨UsLaw.Usc.T16.«s971d», "c/1", some 3⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s971d», "c/4", some 22⟩, ⟨UsLaw.Usc.T16.«s971d», "c/3", some 10⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s971d», "c/3", some 10⟩, ⟨UsLaw.Usc.T16.«s971d», "c/1", some 3⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s971d», "c/4", some 22⟩, ⟨UsLaw.Usc.T16.«s971d», "c/3", some 10⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/4", some 22⟩, ⟨UsLaw.Usc.T16.«s971d», "c/2", some 7⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/5", some 25⟩, ⟨UsLaw.Usc.T16.«s971d», "c/2", some 7⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s971d», "c/6/A/iii", some 30⟩, ⟨UsLaw.Usc.T16.«s971d», "c/6/A/i", some 28⟩⟩,
@@ -660,11 +661,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1166», "b/2", some 11⟩, ⟨UsLaw.Usc.T33.«s1263a», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1166», "b/2", some 11⟩, ⟨UsLaw.Usc.T16.«s1166», "b/1", some 10⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1166», "c/1", some 14⟩, ⟨UsLaw.Usc.T16.«s1166», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1166», "c/2", some 21⟩, ⟨UsLaw.Usc.T16.«s1166», "b", some 9⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1166», "e/1", some 26⟩, ⟨UsLaw.Usc.T16.«s1166», "b", some 9⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1166», "c/2", some 21⟩, ⟨UsLaw.Usc.T16.«s1166», "b", some 9⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1166», "e/1", some 26⟩, ⟨UsLaw.Usc.T16.«s1166», "b", some 9⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1166», "e/2", some 27⟩, ⟨UsLaw.Usc.T16.«s1166», "b", some 9⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1166», "f", some 28⟩, ⟨UsLaw.Usc.T16.«s1166», "c", some 13⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1166», "g", some 29⟩, ⟨UsLaw.Usc.T16.«s1166», "c", some 13⟩⟩,
@@ -774,94 +775,94 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/5/B", some 7⟩, ⟨UsLaw.Usc.T16.«s1274», "a/5/A", some 6⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/6", some 78⟩, ⟨UsLaw.Usc.T16.«s1281», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/6", some 78⟩, ⟨UsLaw.Usc.T16.«s1277», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/6", some 78⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/10", some 82⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/13", some 85⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/15", some 87⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/16", some 88⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/17", some 89⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/18", some 92⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/19", some 93⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/6", some 78⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/10", some 82⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/13", some 85⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/15", some 87⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/16", some 88⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/17", some 89⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/18", some 92⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/19", some 93⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/20", some 94⟩, ⟨UsLaw.Usc.T16.«s460», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/20", some 94⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/21", some 95⟩, ⟨UsLaw.Usc.T16.«s1277», "g/3", some 11⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/20", some 94⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/21", some 95⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/21", some 95⟩, ⟨UsLaw.Usc.T16.«s1277», "g/3", some 11⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/21", some 95⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/22", some 96⟩, ⟨UsLaw.Usc.T16.«s1277», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/22", some 96⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/22", some 96⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/22", some 96⟩, ⟨UsLaw.Usc.T16.«s1274», "a/22/A", some 97⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/23", some 99⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/24/B", some 104⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/23", some 99⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/24/B", some 104⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/24/F", some 108⟩, ⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/51", some 136⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/53", some 138⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/54", some 139⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/55", some 140⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/51", some 136⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/53", some 138⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/54", some 139⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/55", some 140⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/56", some 141⟩, ⟨UsLaw.Usc.T16.«s1277», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/57", some 142⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/57", some 142⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/59", some 149⟩, ⟨UsLaw.Usc.T16.«s1273», "b/2", some 3⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/A", some 153⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/B/i", some 155⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/A", some 153⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/B/i", some 155⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/B/ii", some 156⟩, ⟨UsLaw.Usc.T16.«s1278», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/C", some 157⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/63", some 158⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/64/A", some 160⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/65", some 164⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/A", some 169⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/A", some 169⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/B/vii", some 177⟩, ⟨UsLaw.Usc.T5.«s1013», "b", some 7⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/C", some 178⟩, ⟨UsLaw.Usc.T16.«s1277», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/69/B", some 186⟩, ⟨UsLaw.Usc.T16.«s1274», "a/69/A", some 182⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/72/B/ii", some 204⟩, ⟨UsLaw.Usc.T16.«s1274», "a/72/B/i", some 203⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/73/E", some 211⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/79", some 278⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/85/B", some 293⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/100/C", some 337⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/102/B", some 343⟩, ⟨UsLaw.Usc.T16.«s1274», "a/102/A", some 340⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/108", some 367⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/109", some 368⟩, ⟨UsLaw.Usc.T16.«s1280», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/110", some 372⟩, ⟨UsLaw.Usc.T16.«s1280», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/116/A", some 435⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/116/D", some 438⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/117/B", some 441⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/133", some 500⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/155", some 564⟩, ⟨UsLaw.Usc.T16.«s1274», "a/4", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/156", some 565⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/156", some 565⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/158", some 571⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/158", some 571⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/159/B", some 576⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 583⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 583⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/A", some 578⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 583⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 584⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 584⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/A", some 578⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 584⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 940⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/165/B", some 639⟩, ⟨UsLaw.Usc.T16.«s1281», "c", some 2⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/165/B", some 639⟩, ⟨UsLaw.Usc.T16.«s1274», "a/165/A", some 630⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/169/B", some 662⟩, ⟨UsLaw.Usc.T16.«s1281», "c", some 2⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/169/B", some 662⟩, ⟨UsLaw.Usc.T16.«s1274», "a/169/A", some 659⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/176/B", some 680⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/182/A", some 689⟩, ⟨UsLaw.Usc.T16.«s1274», "a/182/B", some 690⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/182/B", some 690⟩, ⟨UsLaw.Usc.T16.«s1274», "a/182/A", some 689⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/191/A", some 702⟩, ⟨UsLaw.Usc.T16.«s1274», "a/191/B", some 703⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/194/A", some 707⟩, ⟨UsLaw.Usc.T16.«s1274», "a/194/B", some 708⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/194/B", some 708⟩, ⟨UsLaw.Usc.T16.«s1274», "a/194/A", some 707⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/211/B", some 833⟩, ⟨UsLaw.Usc.T16.«s1274», "d/1", some 941⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/216/B", some 849⟩, ⟨UsLaw.Usc.T16.«s1274», "a/216/A", some 846⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/A/i", some 886⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 889⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/A/ii", some 887⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 889⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 889⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/A", some 885⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/232/B", some 933⟩, ⟨UsLaw.Usc.T16.«s1274», "a/232/A", some 928⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "a/232/B/ii", some 937⟩, ⟨UsLaw.Usc.T16.«s1274», "a/232/B/i", some 934⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩, ⟨UsLaw.Usc.T16.«s1273», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩, ⟨UsLaw.Usc.T16.«s1274», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/62/C", some 157⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/63", some 158⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/64/A", some 160⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/65", some 164⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/A", some 182⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/A", some 182⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/B/vii", some 190⟩, ⟨UsLaw.Usc.T5.«s1013», "b", some 7⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/67/C", some 191⟩, ⟨UsLaw.Usc.T16.«s1277», "", none⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/69/B", some 199⟩, ⟨UsLaw.Usc.T16.«s1274», "a/69/A", some 195⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/72/B/ii", some 217⟩, ⟨UsLaw.Usc.T16.«s1274», "a/72/B/i", some 216⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/73/E", some 224⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/79", some 291⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/85/B", some 306⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/100/C", some 350⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/102/B", some 356⟩, ⟨UsLaw.Usc.T16.«s1274», "a/102/A", some 353⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/108", some 380⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/109", some 381⟩, ⟨UsLaw.Usc.T16.«s1280», "", none⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/110", some 385⟩, ⟨UsLaw.Usc.T16.«s1280», "", none⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/116/A", some 448⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/116/D", some 451⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/117/B", some 454⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/133", some 513⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/155", some 577⟩, ⟨UsLaw.Usc.T16.«s1274», "a/4", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/156", some 578⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/156", some 578⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/158", some 584⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/158", some 584⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/159/B", some 589⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 596⟩, ⟨UsLaw.Usc.T16.«s1281», "e", some 4⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 596⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/A", some 591⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/B", some 596⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 597⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 597⟩, ⟨UsLaw.Usc.T16.«s1274», "a/160/A", some 591⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/160/C", some 597⟩, ⟨UsLaw.Usc.T16.«s1274», "d", some 953⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/165/B", some 652⟩, ⟨UsLaw.Usc.T16.«s1281», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/165/B", some 652⟩, ⟨UsLaw.Usc.T16.«s1274», "a/165/A", some 643⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/169/B", some 675⟩, ⟨UsLaw.Usc.T16.«s1281», "c", some 2⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/169/B", some 675⟩, ⟨UsLaw.Usc.T16.«s1274», "a/169/A", some 672⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/176/B", some 693⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/182/A", some 702⟩, ⟨UsLaw.Usc.T16.«s1274», "a/182/B", some 703⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/182/B", some 703⟩, ⟨UsLaw.Usc.T16.«s1274», "a/182/A", some 702⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/191/A", some 715⟩, ⟨UsLaw.Usc.T16.«s1274», "a/191/B", some 716⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/194/A", some 720⟩, ⟨UsLaw.Usc.T16.«s1274», "a/194/B", some 721⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/194/B", some 721⟩, ⟨UsLaw.Usc.T16.«s1274», "a/194/A", some 720⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/211/B", some 846⟩, ⟨UsLaw.Usc.T16.«s1274», "d/1", some 954⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/216/B", some 862⟩, ⟨UsLaw.Usc.T16.«s1274», "a/216/A", some 859⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/A/i", some 899⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 902⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/A/ii", some 900⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 902⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/227/B", some 902⟩, ⟨UsLaw.Usc.T16.«s1274», "a/227/A", some 898⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/232/B", some 946⟩, ⟨UsLaw.Usc.T16.«s1274», "a/232/A", some 941⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "a/232/B/ii", some 950⟩, ⟨UsLaw.Usc.T16.«s1274», "a/232/B/i", some 947⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩, ⟨UsLaw.Usc.T16.«s1273», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩, ⟨UsLaw.Usc.T16.«s1274», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1275», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1962», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1275», "d", some 3⟩, ⟨UsLaw.Usc.T16.«s1276», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1275», "d", some 3⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 938⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1275», "d", some 3⟩, ⟨UsLaw.Usc.T16.«s1274», "b", some 951⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1276», "a/91", some 91⟩, ⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1276», "a/139", some 163⟩, ⟨UsLaw.Usc.T16.«s1274», "a/156", some 565⟩⟩,
+  ⟨⟨UsLaw.Usc.T16.«s1276», "a/139", some 163⟩, ⟨UsLaw.Usc.T16.«s1274», "a/156", some 578⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1276», "b/1", some 190⟩, ⟨UsLaw.Usc.T16.«s1276», "a/28", some 28⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1276», "b/1", some 190⟩, ⟨UsLaw.Usc.T16.«s1276», "a/55", some 55⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1276», "b/1", some 190⟩, ⟨UsLaw.Usc.T16.«s1276», "a/33", some 33⟩⟩,
@@ -906,11 +907,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1277», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s1274», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1277», "e", some 6⟩, ⟨UsLaw.Usc.T16.«s1274», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s791a», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1274», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1273», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1274», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1278», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s1273», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1278», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s791a», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1278», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s1276», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1278», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s1276», "", none⟩⟩,
@@ -1029,11 +1030,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/iv", some 59⟩, ⟨UsLaw.Usc.T16.«s1371», "a/5/D/ii", some 54⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vi", some 61⟩, ⟨UsLaw.Usc.T16.«s703», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vi", some 61⟩, ⟨UsLaw.Usc.T16.«s1371», "a/5/D/i/I", some 52⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vii", some 62⟩, ⟨UsLaw.Usc.T16.«s703», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vii", some 62⟩, ⟨UsLaw.Usc.T16.«s1371», "a/5/D/iii", some 58⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vii", some 62⟩, ⟨UsLaw.Usc.T16.«s703», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/D/vii", some 62⟩, ⟨UsLaw.Usc.T16.«s1371», "a/5/D/iii", some 58⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/E/i", some 64⟩, ⟨UsLaw.Usc.T16.«s1824», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/E/i", some 64⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1371», "a/5/E/i/III", some 67⟩, ⟨UsLaw.Usc.T16.«s1387», "", none⟩⟩,
@@ -1152,11 +1153,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1374», "h/1", some 103⟩, ⟨UsLaw.Usc.T16.«s1373», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1374», "h/1", some 103⟩, ⟨UsLaw.Usc.T16.«s1371», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1374», "h/2", some 104⟩, ⟨UsLaw.Usc.T16.«s1416», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1374», "h/2", some 104⟩, ⟨UsLaw.Usc.T16.«s1413», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1375», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s1387», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1374», "h/2", some 104⟩, ⟨UsLaw.Usc.T16.«s1413», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1375», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s1387», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1375», "a/2", some 2⟩, ⟨UsLaw.Usc.T16.«s1375», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1375», "b", some 3⟩, ⟨UsLaw.Usc.T16.«s1387», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1377», "e/3/A", some 12⟩, ⟨UsLaw.Usc.T16.«s1375», "a", some 0⟩⟩,
@@ -1275,8 +1276,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1383a», "e/5", some 57⟩, ⟨UsLaw.Usc.T16.«s1383a», "e/4", some 56⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1383a», "e/7/A", some 63⟩, ⟨UsLaw.Usc.T16.«s1374», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1383a», "f/1", some 67⟩, ⟨UsLaw.Usc.T16.«s1383a», "b/1/A/i", some 6⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1383a», "f/2", some 68⟩, ⟨UsLaw.Usc.T16.«s1383a», "f/1", some 67⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1383a», "f/2", some 68⟩, ⟨UsLaw.Usc.T16.«s1383a», "e/4", some 56⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1383a», "f/2", some 68⟩, ⟨UsLaw.Usc.T16.«s1383a», "f/1", some 67⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Usc.T16.Refs4

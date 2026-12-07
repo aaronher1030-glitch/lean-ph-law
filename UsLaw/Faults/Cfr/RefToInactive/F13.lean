@@ -49,8 +49,8 @@ noncomputable def f_22e68148db3f : Fault := { id := "22e68148db3f", kind := .ref
 noncomputable def f_2984aed9cfb6 : Fault := { id := "2984aed9cfb6", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s944.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
 /-- /us/cfr/t30/s946.30: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
 noncomputable def f_1137d45563db : Fault := { id := "1137d45563db", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s946.30», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s947.773/d: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
-noncomputable def f_7ed6f451b0ba : Fault := { id := "7ed6f451b0ba", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s947.773», "d", some 11⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
+/-- /us/cfr/t30/s947.773/d/5: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
+noncomputable def f_7ed6f451b0ba : Fault := { id := "7ed6f451b0ba", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s947.773», "d/5", some 16⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
 /-- /us/cfr/t30/s950.20: 16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq. -/
 noncomputable def f_6e08b9ef1c5a : Fault := { id := "6e08b9ef1c5a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s950.20», "", none⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
 /-- /us/cfr/t32/s229.1: authority cites a statute section the Code marks omitted -/
@@ -83,8 +83,8 @@ noncomputable def f_eddc51edb518 : Fault := { id := "eddc51edb518", kind := .ref
 noncomputable def f_02d124437c37 : Fault := { id := "02d124437c37", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s656.2», "a", some 0⟩, words := "16 U.S.C. 469", evidence := .inactive UsLaw.Usc.T16.«s469» "", note := "16 U.S.C. 469 was recodified at 54 U.S.C. 312501 et seq." }
 /-- /us/cfr/t30/s736.22/a/2: 16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq. -/
 noncomputable def f_a0a950464c25 : Fault := { id := "a0a950464c25", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s736.22», "a/2", some 2⟩, words := "16 U.S.C. 469a", evidence := .inactive UsLaw.Usc.T16.«s469a» "", note := "16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq." }
-/-- /us/cfr/t30/s905.773/b: 16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq. -/
-noncomputable def f_2c2de0c1565e : Fault := { id := "2c2de0c1565e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "b", some 1⟩, words := "16 U.S.C. 469a", evidence := .inactive UsLaw.Usc.T16.«s469a» "", note := "16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq." }
+/-- /us/cfr/t30/s905.773/b/5: 16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq. -/
+noncomputable def f_2c2de0c1565e : Fault := { id := "2c2de0c1565e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "b/5", some 6⟩, words := "16 U.S.C. 469a", evidence := .inactive UsLaw.Usc.T16.«s469a» "", note := "16 U.S.C. 469a was repealed and restated in 54 U.S.C. 312501 et seq." }
 /-- /us/cfr/t24/s58.5/a/4: 16 U.S.C. 469a-1 was repealed and recodified at 54 U.S.C. 312502. -/
 noncomputable def f_f48595199318 : Fault := { id := "f48595199318", kind := .refToInactive, site := ⟨UsLaw.Cfr.T24.«s58.5», "a/4", some 6⟩, words := "16 U.S.C. 469a-1", evidence := .inactive UsLaw.Usc.T16.«s469a–1» "", note := "16 U.S.C. 469a-1 was repealed and recodified at 54 U.S.C. 312502." }
 /-- /us/cfr/t25/s900.125/c/8: 16 U.S.C. 469a-1 was repealed and recodified at 54 U.S.C. 312502. -/
@@ -159,12 +159,12 @@ noncomputable def f_e251447f7d9f : Fault := { id := "e251447f7d9f", kind := .ref
 noncomputable def f_6a03d259e53e : Fault := { id := "6a03d259e53e", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s784.1», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "authority cites a statute section the Code marks transferred", authorityNote := true }
 /-- /us/cfr/t30/s901.30: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
 noncomputable def f_8c6c076fc38f : Fault := { id := "8c6c076fc38f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s901.30», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
-/-- /us/cfr/t30/s903.773/b: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
-noncomputable def f_e9840fe0ca17 : Fault := { id := "e9840fe0ca17", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s903.773», "b", some 1⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
-/-- /us/cfr/t30/s905.773/b: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
-noncomputable def f_7d1bb1ccec60 : Fault := { id := "7d1bb1ccec60", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "b", some 1⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
+/-- /us/cfr/t30/s903.773/b/6: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
+noncomputable def f_e9840fe0ca17 : Fault := { id := "e9840fe0ca17", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s903.773», "b/6", some 7⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
+/-- /us/cfr/t30/s905.773/b/6: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
+noncomputable def f_7d1bb1ccec60 : Fault := { id := "7d1bb1ccec60", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "b/6", some 7⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t30/s905.773/d/5: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
-noncomputable def f_300b198bfcae : Fault := { id := "300b198bfcae", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "d/5", some 11⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
+noncomputable def f_300b198bfcae : Fault := { id := "300b198bfcae", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s905.773», "d/5", some 23⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t30/s906.30: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
 noncomputable def f_a7700188e39c : Fault := { id := "a7700188e39c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s906.30», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t30/s913.30: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
@@ -185,8 +185,8 @@ noncomputable def f_172f9e05bf0e : Fault := { id := "172f9e05bf0e", kind := .ref
 noncomputable def f_00e02796185b : Fault := { id := "00e02796185b", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s944.30», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t30/s946.30: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
 noncomputable def f_8625556e09fe : Fault := { id := "8625556e09fe", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s946.30», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
-/-- /us/cfr/t30/s947.773/d: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
-noncomputable def f_df3b08e2c705 : Fault := { id := "df3b08e2c705", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s947.773», "d", some 11⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
+/-- /us/cfr/t30/s947.773/d/4: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
+noncomputable def f_df3b08e2c705 : Fault := { id := "df3b08e2c705", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s947.773», "d/4", some 15⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t30/s950.20: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/
 noncomputable def f_d22d5edd52fc : Fault := { id := "d22d5edd52fc", kind := .refToInactive, site := ⟨UsLaw.Cfr.T30.«s950.20», "", none⟩, words := "16 U.S.C. 470", evidence := .inactive UsLaw.Usc.T16.«s470» "", note := "16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq." }
 /-- /us/cfr/t32/s229.21/a: 16 U.S.C. 470 was transferred to 54 U.S.C. 300101 et seq. -/

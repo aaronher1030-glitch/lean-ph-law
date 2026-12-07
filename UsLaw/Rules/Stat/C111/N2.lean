@@ -880,7 +880,7 @@ noncomputable def c_11_s1976 : Coverage :=
   { sec := UsLaw.Stat.C111.«11_s1976»,
     items := [
       { loc := ⟨UsLaw.Stat.C111.«11_s1976», "c", some 0⟩, rules := [{ kind := .effect, who := "amendment made by subsection (a)", what := "does not affect Zion National Park Water Rights Settlement Agreement", quote := "does not affect the agreement among" }] },
-      { loc := ⟨UsLaw.Stat.C111.«11_s1976», "b", some 1⟩, rules := [{ kind := .effect, who := "acquired river segment", what := "incorporated in and administered as part of applicable wild, scenic, recreational river", cond := ["US acquires non-Federal land with contiguous river segment"], refs := [⟨UsLaw.Usc.T16.«s1274», "a/204", some 744⟩], quote := "acquired river segment shall be incorporated" }] }],
+      { loc := ⟨UsLaw.Stat.C111.«11_s1976», "b", some 1⟩, rules := [{ kind := .effect, who := "acquired river segment", what := "incorporated in and administered as part of applicable wild, scenic, recreational river", cond := ["US acquires non-Federal land with contiguous river segment"], refs := [⟨UsLaw.Usc.T16.«s1274», "a/204", some 757⟩], quote := "acquired river segment shall be incorporated" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_11_s5002 : Coverage :=

@@ -193,7 +193,7 @@ noncomputable def f_573061abcdb3 : Fault := { id := "573061abcdb3", kind := .dup
 /-- /us/usc/t42/s1397hh/e: Two in-force subsections designated (e) exist under 42 U.S.C. 1397hh. -/
 noncomputable def f_8b530122ed04 : Fault := { id := "8b530122ed04", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1397hh», "e", some 37⟩, words := "e", evidence := .duplicate UsLaw.Usc.T42.«s1397hh» "e", note := "Two in-force subsections designated (e) exist under 42 U.S.C. 1397hh." }
 /-- /us/usc/t42/s1437d/l/7: Two in-force paragraphs designated (7) exist under 42 U.S.C. 1437d(l). -/
-noncomputable def f_3601e9e39faf : Fault := { id := "3601e9e39faf", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1437d», "l/7", some 143⟩, words := "7", evidence := .duplicate UsLaw.Usc.T42.«s1437d» "l/7", note := "Two in-force paragraphs designated (7) exist under 42 U.S.C. 1437d(l)." }
+noncomputable def f_3601e9e39faf : Fault := { id := "3601e9e39faf", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1437d», "l/7", some 146⟩, words := "7", evidence := .duplicate UsLaw.Usc.T42.«s1437d» "l/7", note := "Two in-force paragraphs designated (7) exist under 42 U.S.C. 1437d(l)." }
 /-- /us/usc/t42/s1472/h/17: Two in-force paragraphs designated (17) exist under 42 U.S.C. 1472(h). -/
 noncomputable def f_046d7548af6a : Fault := { id := "046d7548af6a", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1472», "h/17", some 159⟩, words := "17", evidence := .duplicate UsLaw.Usc.T42.«s1472» "h/17", note := "Two in-force paragraphs designated (17) exist under 42 U.S.C. 1472(h)." }
 /-- /us/usc/t42/s16274/b/2/A: 42 U.S.C. 16274(b)(2) contains two in-force subparagraphs designated (A). -/
@@ -255,7 +255,7 @@ noncomputable def f_e4ab8f462c99 : Fault := { id := "e4ab8f462c99", kind := .dup
 /-- /us/usc/t47/s615b/8: 47 U.S.C. 615b contains two in-force paragraphs designated (8). -/
 noncomputable def f_0018a177b64a : Fault := { id := "0018a177b64a", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T47.«s615b», "8", some 7⟩, words := "8", evidence := .duplicate UsLaw.Usc.T47.«s615b» "8", note := "47 U.S.C. 615b contains two in-force paragraphs designated (8)." }
 /-- /us/usc/t48/s1905/h/5: 48 U.S.C. 1905(h) contains two in-force paragraphs designated (5). -/
-noncomputable def f_819f66fb3669 : Fault := { id := "819f66fb3669", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T48.«s1905», "h/5", some 35⟩, words := "5", evidence := .duplicate UsLaw.Usc.T48.«s1905» "h/5", note := "48 U.S.C. 1905(h) contains two in-force paragraphs designated (5)." }
+noncomputable def f_819f66fb3669 : Fault := { id := "819f66fb3669", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T48.«s1905», "h/5", some 38⟩, words := "5", evidence := .duplicate UsLaw.Usc.T48.«s1905» "h/5", note := "48 U.S.C. 1905(h) contains two in-force paragraphs designated (5)." }
 /-- /us/usc/t49/s44920/i: 49 U.S.C. 44920 contains two in-force subsections designated (i). -/
 noncomputable def f_dc01404f82b4 : Fault := { id := "dc01404f82b4", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T49.«s44920», "i", some 31⟩, words := "i", evidence := .duplicate UsLaw.Usc.T49.«s44920» "i", note := "49 U.S.C. 44920 contains two in-force subsections designated (i)." }
 /-- /us/usc/t49/s44935/l: 49 U.S.C. 44935 contains two in-force subsections designated (l). -/

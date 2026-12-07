@@ -309,7 +309,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Usc.T42.«s280j–2», "c/2", some 4⟩, ⟨UsLaw.Usc.T42.«s280j–2», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s280j–2», "d", some 5⟩, ⟨UsLaw.Usc.T42.«s1395», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s280j–3», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s299b–21», "4", some 6⟩⟩,
-  ⟨⟨UsLaw.Usc.T42.«s280j–3», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1395ww», "q/8/A", some 1505⟩⟩,
+  ⟨⟨UsLaw.Usc.T42.«s280j–3», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1395ww», "q/8/A", some 1512⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s280k», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s280k», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s280k–1», "b/1", some 2⟩, ⟨UsLaw.Usc.T25.«s1603», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s280k–1», "d", some 5⟩, ⟨UsLaw.Usc.T42.«s280k», "", none⟩⟩,

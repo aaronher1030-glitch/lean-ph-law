@@ -16,11 +16,11 @@ noncomputable def c_s41_121 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s41.121»,
     items := [
       { loc := ⟨UsLaw.Cfr.T27.«s41.121», "a", some 0⟩, rules := [{ kind := .duty, who := "bonded manufacturer", what := "maintain bond not less than unpaid tax chargeable", amt := "$1,000 to $250,000", quote := "must be in an amount not" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s41.121», "b", some 1⟩, rules := [{ kind := .duty, who := "bonded manufacturer", what := "maintain account reflecting outstanding taxes", cond := ["bond amount is less than maximum"], refs := [⟨UsLaw.Cfr.T27.«s41.121», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s41.111», "", none⟩], quote := "bonded manufacturer must maintain an account" },
+      { loc := ⟨UsLaw.Cfr.T27.«s41.121», "b", some 4⟩, rules := [{ kind := .duty, who := "bonded manufacturer", what := "maintain account reflecting outstanding taxes", cond := ["bond amount is less than maximum"], refs := [⟨UsLaw.Cfr.T27.«s41.121», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s41.111», "", none⟩], quote := "bonded manufacturer must maintain an account" },
         { kind := .duty, who := "bonded manufacturer", what := "debit account for tax agreed or chargeable", refs := [⟨UsLaw.Cfr.T27.«s41.111», "", none⟩], quote := "manufacturer must debit that account with" },
         { kind := .duty, who := "bonded manufacturer", what := "credit account for amount paid", quote := "credit the account for the amount" },
         { kind := .duty, who := "bonded manufacturer", what := "have sufficient credit in account prior to shipment", cond := ["deferring payment of tax"], quote := "must have sufficient credit in this" }] }],
-    worded := [some 0, some 1] }
+    worded := [some 0, some 4] }
 
 noncomputable def c_s41_122 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s41.122»,

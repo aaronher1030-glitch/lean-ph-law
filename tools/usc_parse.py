@@ -21,6 +21,11 @@ NS = "{http://xml.house.gov/schemas/uslm/1.0}"
 LEVELS = ["section", "subsection", "paragraph", "subparagraph", "clause", "subclause", "item", "subitem", "subsubitem"]
 CONTAINERS = ["title", "subtitle", "chapter", "subchapter", "part", "subpart", "division", "subdivision"]
 STRUCT = set(LEVELS) | set(CONTAINERS)
+# a generic <level> whose identifier is below a section ("/us/usc/t30/s922/a/5/1/A", in a paragraph whose (1) has no
+# words of its own) is a provision too, at the level below its parent's; one outside the sections (the forms of the court
+# rules in Title 28's appendix) is not
+LEVEL = "level"
+SECLEVEL = re.compile(r"^/us/usc/t[^/ ]+/s[^/ ]+/[^ ]+$")
 SKIP = {"notes", "note", "sourceCredit", "quotedContent", "toc", "layout", "meta", "table"}
 TEXT = {"content", "chapeau", "continuation", "p", "heading"}
 REFMARK = "⟦REF⟧"
@@ -78,6 +83,12 @@ def local(tag):
     return tag[len(NS):] if tag.startswith(NS) else tag
 
 
+def structural(c):
+    """A provision element: one of the levels or containers, or a generic <level> below a section."""
+    n = local(c.tag)
+    return n in STRUCT or (n == LEVEL and bool(SECLEVEL.match(c.get("identifier") or "")))
+
+
 def own_text(el):
     """The element's own words (not its child provisions), with each <ref> replaced by a marker; its hrefs; and the
     words of each <ref> the markers stand for, in order ([href, words]), so a quote can be given in the official words."""
@@ -118,7 +129,7 @@ def own_text(el):
         if inside and e.text:
             parts.append(e.text)
         for c in e:
-            if local(c.tag) in STRUCT:
+            if structural(c):
                 continue
             walk(c, inside or local(c.tag) in TEXT)
         if inside and e.tail and name not in TEXT:
@@ -130,7 +141,7 @@ def own_text(el):
         if local(c.tag) in TEXT - {"heading"}:
             walk(c, True)
             parts.append(" ")
-        elif local(c.tag) not in STRUCT and local(c.tag) not in SKIP and local(c.tag) not in {"num", "heading"}:
+        elif not structural(c) and local(c.tag) not in SKIP and local(c.tag) not in {"num", "heading"}:
             walk(c, False)
     text = re.sub(r"\s+", " ", "".join(parts)).strip()
     return text, hrefs, footnotes, refwords
@@ -461,7 +472,7 @@ def parse_title(path, collect):
             if name in SKIP:
                 continue
             num = c.find(NS + "num")
-            if name in STRUCT and num is not None and "".join(num.itertext()).lstrip().startswith("“") \
+            if structural(c) and num is not None and "".join(num.itertext()).lstrip().startswith("“") \
                     and (quoting or re.search(r"(:|reading|follows)\s*$", re.sub(r"\s+", " ", "".join("".join(b.itertext()) for b in before)).strip())):
                 # “(2) Brother-sister controlled group ...”: a provision quoted in the text ("as if it read as
                 # follows:", "shall be treated as reading:"), marked up as structure but not part of the Code's own
@@ -471,7 +482,10 @@ def parse_title(path, collect):
                 before.append(c)
                 continue
             before.append(c)
-            if name in STRUCT and c.get("identifier"):
+            if structural(c) and c.get("identifier"):
+                if name == LEVEL:   # the level below the nearest level above it
+                    up = next((n["kind"] for n in reversed(chain) if n["kind"] in LEVELS), "section")
+                    name = LEVELS[min(LEVELS.index(up) + 1, len(LEVELS) - 1)]
                 node = {"id": c.get("identifier"), "kind": name, "xid": c.get("id")}
                 collect(c, name, chain, node)
                 walk(c, chain + [node])

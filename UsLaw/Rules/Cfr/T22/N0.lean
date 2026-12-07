@@ -431,9 +431,9 @@ noncomputable def c_s1002_7 : Coverage :=
         { kind := .duty, who := "General Counsel", what := "determine full fee and require balance or refund overpayment", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s1002.7», "b", some 1⟩, rules := [{ kind := .effect, who := "public", what := "pay $5.00 per hour searching and $0.40 per page copying", amt := "$5.00 per hour, $0.40 per page", quote := "" },
         { kind := .power, who := "A&F Director", what := "determine fee for situation not covered by schedule and contractor printing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s1002.7», "c", some 2⟩, rules := [{ kind := .power, who := "Foundation", what := "revise fee schedule without notice to assure cost recovery", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T22.«s1002.7», "c", some 4⟩, rules := [{ kind := .power, who := "Foundation", what := "revise fee schedule without notice to assure cost recovery", quote := "" },
         { kind := .duty, who := "Foundation", what := "make revised fee schedule available without charge", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
+    worded := [none, some 0, some 1, some 4] }
 
 noncomputable def c_s1002_8 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s1002.8»,

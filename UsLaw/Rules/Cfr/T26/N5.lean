@@ -292,10 +292,10 @@ noncomputable def c_s1_704_1T : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(1) for guidance", refs := [⟨UsLaw.Cfr.T26.«s1.704-1», "b/1", some 2⟩], quote := "For further guidance, see § 1.704-1(b)(1)." }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(2)(i) through (b)(2)(iv)(f)(5) for guidance", refs := [⟨UsLaw.Cfr.T26.«s1.704-1», "v", some 14⟩], quote := "see § 1.704-1(b)(2)(i) through (b)(2)(iv)(f)(5)." }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/f/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/g", some 11⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(2)(iv)(g) through (s) for guidance", quote := "see § 1.704-1(b)(2)(iv)(g) through (s)." }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/h", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(3) through (6) and (c) through (e)", refs := [⟨UsLaw.Cfr.T26.«s1.704-1», "b/3", some 8⟩], quote := "see § 1.704-1(b)(3) through (6)." }] }],
-    worded := [some 0, some 2, some 3, some 4, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/f/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/g", some 19⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(2)(iv)(g) through (s) for guidance", quote := "see § 1.704-1(b)(2)(iv)(g) through (s)." }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.704-1T», "b/2/iv/h", some 20⟩, rules := [{ kind := .procedure, who := "person", what := "consult § 1.704-1(b)(3) through (6) and (c) through (e)", refs := [⟨UsLaw.Cfr.T26.«s1.704-1», "b/3", some 8⟩], quote := "see § 1.704-1(b)(3) through (6)." }] }],
+    worded := [some 0, some 2, some 3, some 4, some 14, some 19, some 20] }
 
 noncomputable def c_s1_704_2 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.704-2»,
@@ -2449,12 +2449,12 @@ noncomputable def c_s1_752_2T : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 4⟩, rules := [{ kind := .other, who := "partner", what := "consult cross-reference for allocation of partnership liability", quote := "see § 1.385-3T(f)(4)(vi)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/4", some 15⟩, rules := [{ kind := .effect, who := "paragraph (c)(3)", what := "applies on or after January 19, 2017", when := "on or after January 19, 2017", refs := [⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 4⟩], quote := "applies on or after January 19, 2017" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "m", some 16⟩, rules := [{ kind := .effect, who := "paragraphs (c)(3) and (l)(4)", what := "expire on October 13, 2019", when := "on October 13, 2019", refs := [⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 4⟩, ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/4", some 15⟩], quote := "expire on October 13, 2019" }] }],
-    worded := [some 0, some 3, some 4, some 5, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 5⟩, rules := [{ kind := .other, who := "partner", what := "consult cross-reference for allocation of partnership liability", quote := "see § 1.385-3T(f)(4)(vi)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/4", some 18⟩, rules := [{ kind := .effect, who := "paragraph (c)(3)", what := "applies on or after January 19, 2017", when := "on or after January 19, 2017", refs := [⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 5⟩], quote := "applies on or after January 19, 2017" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.752-2T», "m", some 19⟩, rules := [{ kind := .effect, who := "paragraphs (c)(3) and (l)(4)", what := "expire on October 13, 2019", when := "on October 13, 2019", refs := [⟨UsLaw.Cfr.T26.«s1.752-2T», "c/3", some 5⟩, ⟨UsLaw.Cfr.T26.«s1.752-2T», "l/4", some 18⟩], quote := "expire on October 13, 2019" }] }],
+    worded := [some 0, some 3, some 5, some 6, some 15, some 18, some 19] }
 
 noncomputable def c_s1_752_3 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.752-3»,

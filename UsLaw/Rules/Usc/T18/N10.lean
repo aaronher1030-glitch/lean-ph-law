@@ -403,7 +403,7 @@ noncomputable def c_s922 : Coverage :=
       { loc := ⟨UsLaw.Usc.T18.«s922», "y", some 255⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s922», "y/1", some 256⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s922», "y/1/A", some 257⟩, rules := [{ kind := .definition, who := "alien", what := "has meaning in section 101(a)(3) INA", scope := "/us/usc/t18/s922/y", refs := [⟨UsLaw.Usc.T8.«s1101», "a/3", some 3⟩], quote := "term “alien” has the same meaning" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s922», "y/1/B", some 258⟩, rules := [{ kind := .definition, who := "nonimmigrant visa", what := "has meaning in section 101(a)(26) INA", scope := "/us/usc/t18/s922/y", refs := [⟨UsLaw.Usc.T8.«s1101», "a/26", some 129⟩], quote := "term “nonimmigrant visa” has the same" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s922», "y/1/B", some 258⟩, rules := [{ kind := .definition, who := "nonimmigrant visa", what := "has meaning in section 101(a)(26) INA", scope := "/us/usc/t18/s922/y", refs := [⟨UsLaw.Usc.T8.«s1101», "a/26", some 131⟩], quote := "term “nonimmigrant visa” has the same" }] },
       { loc := ⟨UsLaw.Usc.T18.«s922», "y/2", some 259⟩, rules := [{ kind := .exemption, who := "lawfully admitted nonimmigrant alien", what := "subsections (d)(5)(B), (g)(5)(B), and (s)(3)(B)(v)(II) do not apply", cond := ["y/2/A", "y/2/B", "y/2/C", "y/2/D"], refs := [⟨UsLaw.Usc.T18.«s922», "y/2/A", some 260⟩, ⟨UsLaw.Usc.T18.«s922», "y/2/B", some 261⟩, ⟨UsLaw.Usc.T18.«s922», "y/2/C", some 264⟩, ⟨UsLaw.Usc.T18.«s922», "y/2/D", some 265⟩], quote := "do not apply to any alien" }] },
       { loc := ⟨UsLaw.Usc.T18.«s922», "y/2/A", some 260⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s922», "y/2/B", some 261⟩, rules := [] },

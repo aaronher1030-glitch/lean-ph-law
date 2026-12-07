@@ -821,7 +821,7 @@ noncomputable def c_s282_3 : Coverage :=
         { kind := .definition, who := "OCS mineral", what := "mineral deposit/accretion on/below seabed excluding oil, gas, and sulphur", quote := "" },
         { kind := .definition, who := "Operator", what := "entity having control or management of lease operations", quote := "" },
         { kind := .definition, who := "Outer Continental Shelf", what := "submerged lands seaward of navigable waters subject to US control", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "" },
-        { kind := .definition, who := "Person", what := "citizens, nationals, permanent resident aliens, corporations, associations, non-federal entities", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "citizens, nationals, permanent resident aliens, corporations, associations, non-federal entities", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized acting official", quote := "" },
         { kind := .definition, who := "Testing", what := "removing bulk samples for tests or testing mining equipment", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s282.3», "1", some 0⟩, rules := [] },
@@ -1066,11 +1066,11 @@ noncomputable def c_s285_113 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s285.113», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE", what := "make data and information available under FOIA and 43 CFR 2", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.113», "b", some 1⟩, rules := [{ kind := .prohibition, who := "BSEE", what := "release data and information exempt under FOIA exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" },
         { kind := .procedure, who := "BSEE", what := "review submitter objections and data per schedule for competitive harm", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c/1", some 3⟩, rules := [{ kind := .duty, who := "BSEE", what := "release data and information", cond := ["release results in no substantial competitive harm or trade secret disclosure"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "BSEE", what := "release data and information", cond := ["release results in substantial competitive harm or trade secret disclosure"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c/1", some 6⟩, rules := [{ kind := .duty, who := "BSEE", what := "release data and information", cond := ["release results in no substantial competitive harm or trade secret disclosure"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.113», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "BSEE", what := "release data and information", cond := ["release results in substantial competitive harm or trade secret disclosure"], quote := "" },
         { kind := .duty, who := "BSEE", what := "conduct further review every 3 years", cond := ["release results in substantial competitive harm or trade secret disclosure"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+    worded := [some 0, some 1, some 5, some 6, some 7] }
 
 noncomputable def c_s285_114 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.114»,

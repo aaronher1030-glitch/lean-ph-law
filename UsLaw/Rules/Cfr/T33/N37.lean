@@ -190,11 +190,11 @@ noncomputable def c_s167_350 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s167.350»,
     items := [
       { loc := ⟨UsLaw.Cfr.T33.«s167.350», "a", some 0⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "inshore precautionary area bounded by specified coordinates", quote := "An inshore precautionary area bounded" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "b", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic separation zone bounded by specified coordinates", quote := "A traffic separation zone bounded" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "c", some 2⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic lane for inbound traffic established", quote := "A traffic lane for inbound" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "d", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic lane for outbound traffic established", quote := "A traffic lane for outbound" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "e", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "offshore precautionary area bounded by specified coordinates", quote := "An offshore precautionary area bounded" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "b", some 6⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic separation zone bounded by specified coordinates", quote := "A traffic separation zone bounded" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "c", some 7⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic lane for inbound traffic established", quote := "A traffic lane for inbound" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "d", some 8⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "traffic lane for outbound traffic established", quote := "A traffic lane for outbound" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s167.350», "e", some 9⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "offshore precautionary area bounded by specified coordinates", quote := "An offshore precautionary area bounded" }] }],
+    worded := [some 0, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s167_400 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s167.400»,

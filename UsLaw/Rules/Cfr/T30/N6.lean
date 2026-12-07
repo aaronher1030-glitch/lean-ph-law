@@ -184,7 +184,7 @@ noncomputable def c_s580_1 : Coverage :=
         { kind := .definition, who := "Outer Continental Shelf (OCS)", what := "submerged lands outside state waters under US jurisdiction", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "" },
         { kind := .definition, who := "Permit", what := "contract or agreement authorizing prospecting or research", refs := [⟨UsLaw.Cfr.T30.«s580.1», "3", some 2⟩, ⟨UsLaw.Cfr.T30.«s580.1», "4", some 3⟩], quote := "" },
         { kind := .definition, who := "Permittee", what := "person authorized by permit to conduct OCS activities", quote := "" },
-        { kind := .definition, who := "Person", what := "citizen, permanent resident, entity, or treaty operator", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "citizen, permanent resident, entity, or treaty operator", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" },
         { kind := .definition, who := "Processed geological or geophysical information", what := "permit data processed or reprocessed to facilitate interpretation", refs := [⟨UsLaw.Cfr.T30.«s580.1», "4/i", some 4⟩, ⟨UsLaw.Cfr.T30.«s580.1», "4/ii", some 5⟩, ⟨UsLaw.Cfr.T30.«s580.1», "4/iii", some 6⟩], quote := "" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized subordinate", quote := "" },
         { kind := .definition, who := "Shallow test drilling", what := "drilling into sea bottom shallower than deep test", quote := "" },
@@ -517,12 +517,12 @@ noncomputable def c_s580_70 : Coverage :=
 noncomputable def c_s580_71 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s580.71»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "", none⟩, rules := [{ kind := .procedure, who := "BOEM", what := "release retained data and information according to timetable", refs := [⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s580.71», "b", some 1⟩], quote := "We will release data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩, rules := [{ kind := .procedure, who := "Regional Director", what := "release non-deep stratigraphic test data according to specified timetable", refs := [⟨UsLaw.Cfr.T30.«s580.71», "b", some 1⟩], quote := "Regional Director will disclose them to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b", some 1⟩, rules := [{ kind := .procedure, who := "BOEM", what := "release deep test data at earlier of 25yr or 60d", cond := ["paragraph (a)(4) applies", "lease sale or agreement occurs"], refs := [⟨UsLaw.Cfr.T30.«s580.71», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s580.71», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩], quote := "release the data and information related" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b/2", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "", none⟩, rules := [{ kind := .procedure, who := "BOEM", what := "release retained data and information according to timetable", refs := [⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s580.71», "b", some 5⟩], quote := "We will release data and information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩, rules := [{ kind := .procedure, who := "Regional Director", what := "release non-deep stratigraphic test data according to specified timetable", refs := [⟨UsLaw.Cfr.T30.«s580.71», "b", some 5⟩], quote := "Regional Director will disclose them to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b", some 5⟩, rules := [{ kind := .procedure, who := "BOEM", what := "release deep test data at earlier of 25yr or 60d", cond := ["paragraph (a)(4) applies", "lease sale or agreement occurs"], refs := [⟨UsLaw.Cfr.T30.«s580.71», "b/1", some 6⟩, ⟨UsLaw.Cfr.T30.«s580.71», "b/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s580.71», "a", some 0⟩], quote := "release the data and information related" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s580.71», "b/2", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 5, some 6, some 7] }
 
 noncomputable def c_s580_72 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s580.72»,
@@ -810,7 +810,7 @@ noncomputable def c_s581_3 : Coverage :=
         { kind := .definition, who := "OCS mineral", what := "seabed mineral deposit excluding oil, gas, sulphur, certain sand/gravel, fissionables", refs := [⟨UsLaw.Usc.T43.«s1341», "e", some 4⟩], quote := "" },
         { kind := .definition, who := "Outer Continental Shelf", what := "submerged lands seaward of Submerged Lands Act boundaries appertaining to US", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "" },
         { kind := .definition, who := "Overriding royalty", what := "royalty created out of lessee's interest above lessor's reserved royalty", quote := "" },
-        { kind := .definition, who := "Person", what := "citizen, national, resident alien, corporation, association, or treaty operator, excluding agencies", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "citizen, national, resident alien, corporation, association, or treaty operator, excluding agencies", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized official", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Adjacent State", what := "coastal State receiving commercially recovered OCS mineral resources for processing", quote := "That is, or is proposed to" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.3», "2", some 1⟩, rules := [{ kind := .definition, who := "Adjacent State", what := "coastal State used or scheduled as support base for mineral activities", quote := "used, or is scheduled to be" }] },
@@ -865,7 +865,7 @@ noncomputable def c_s581_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s581.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "award leases only to qualified persons offering highest cash bonus bid", refs := [⟨UsLaw.Usc.T43.«s1337», "k", some 96⟩], quote := "leases shall be awarded only to" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b/1", some 2⟩, rules := [{ kind := .right, who := "citizen or national of the United States", what := "hold mineral leases issued pursuant to section 8 of the Act", refs := [⟨UsLaw.Usc.T43.«s1337», "", none⟩], quote := "Citizens and nationals of the United" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b/2", some 3⟩, rules := [{ kind := .right, who := "alien lawfully admitted for permanent residence", what := "hold mineral leases issued pursuant to section 8 of the Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T43.«s1337», "", none⟩], quote := "Aliens lawfully admitted for permanent residence" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b/2", some 3⟩, rules := [{ kind := .right, who := "alien lawfully admitted for permanent residence", what := "hold mineral leases issued pursuant to section 8 of the Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩, ⟨UsLaw.Usc.T43.«s1337», "", none⟩], quote := "Aliens lawfully admitted for permanent residence" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b/3", some 4⟩, rules := [{ kind := .right, who := "qualifying corporation", what := "hold mineral leases issued pursuant to section 8 of the Act", refs := [⟨UsLaw.Usc.T43.«s1337», "", none⟩], quote := "Private, public, or municipal corporations" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s581.4», "b/4", some 5⟩, rules := [{ kind := .right, who := "qualifying association", what := "hold mineral leases issued pursuant to section 8 of the Act", refs := [⟨UsLaw.Usc.T43.«s1337», "", none⟩], quote := "Associations of such citizens, nationals, resident" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -1308,7 +1308,7 @@ noncomputable def c_s582_3 : Coverage :=
         { kind := .definition, who := "OCS mineral", what := "mineral deposit on or below seabed", exc := ["oil, gas, sulphur, certain sand/gravel, fissionable"], refs := [⟨UsLaw.Usc.T43.«s1341», "e", some 4⟩], quote := "" },
         { kind := .definition, who := "Operator", what := "entity having control or management of lease operations", quote := "" },
         { kind := .definition, who := "Outer Continental Shelf", what := "submerged lands outside lands beneath navigable waters", refs := [⟨UsLaw.Usc.T43.«s1301», "", none⟩], quote := "" },
-        { kind := .definition, who := "Person", what := "citizen, national, resident alien, corporation, or association", exc := ["Federal Agencies"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "citizen, national, resident alien, corporation, or association", exc := ["Federal Agencies"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized official", quote := "" },
         { kind := .definition, who := "Testing", what := "removing bulk samples or testing mining equipment", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s582.3», "1", some 0⟩, rules := [] },

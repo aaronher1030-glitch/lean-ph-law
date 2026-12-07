@@ -226,9 +226,9 @@ noncomputable def c_s81_2 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s81.2»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s81.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Secretarial election rules", what := "apply to federally recognized tribes in specified reorganization circumstances", quote := "This part applies only to federally" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s81.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretarial Election Board", what := "conduct elections under part unless tribe's amendment article provides otherwise", exc := ["contrary to Federal voting qualifications"], quote := "Secretarial elections will be conducted in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s81.2», "c", some 2⟩, rules := [{ kind := .power, who := "Bureau of Indian Affairs", what := "authorize Secretarial election to amend outdated tribal governing document", cond := ["tribal governing body requests election"], quote := "the Bureau may authorize a Secretarial" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s81.2», "b", some 9⟩, rules := [{ kind := .procedure, who := "Secretarial Election Board", what := "conduct elections under part unless tribe's amendment article provides otherwise", exc := ["contrary to Federal voting qualifications"], quote := "Secretarial elections will be conducted in" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s81.2», "c", some 10⟩, rules := [{ kind := .power, who := "Bureau of Indian Affairs", what := "authorize Secretarial election to amend outdated tribal governing document", cond := ["tribal governing body requests election"], quote := "the Bureau may authorize a Secretarial" }] }],
+    worded := [some 0, some 9, some 10] }
 
 noncomputable def c_s81_20 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s81.20»,
@@ -1019,9 +1019,9 @@ noncomputable def c_s83_32 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s83.32», "a", some 0⟩, rules := [{ kind := .duty, who := "OFA", what := "complete Phase I review within six months of notice", amt := "6 months", refs := [⟨UsLaw.Cfr.T25.«s83.25», "", none⟩], quote := "Complete its review under Phase I" },
         { kind := .duty, who := "OFA", what := "complete Phase II review within six months after Phase I", amt := "6 months", refs := [⟨UsLaw.Cfr.T25.«s83.32», "a", some 0⟩], quote := "Complete its review under Phase II" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s83.32», "b", some 1⟩, rules := [{ kind := .effect, who := "deadlines in paragraph (a)", what := "suspended while Department awaits petitioner response or information", refs := [⟨UsLaw.Cfr.T25.«s83.32», "a", some 0⟩], quote := "The times set out in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s83.32», "c", some 2⟩, rules := [{ kind := .duty, who := "OFA", what := "strive to limit proposed finding and reports to 100 pages", amt := "100 pages", quote := "OFA will strive to limit the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s83.32», "b", some 3⟩, rules := [{ kind := .effect, who := "deadlines in paragraph (a)", what := "suspended while Department awaits petitioner response or information", refs := [⟨UsLaw.Cfr.T25.«s83.32», "a", some 0⟩], quote := "The times set out in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s83.32», "c", some 4⟩, rules := [{ kind := .duty, who := "OFA", what := "strive to limit proposed finding and reports to 100 pages", amt := "100 pages", quote := "OFA will strive to limit the" }] }],
+    worded := [some 0, some 3, some 4] }
 
 noncomputable def c_s83_33 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s83.33»,
@@ -1103,8 +1103,8 @@ noncomputable def c_s83_40 : Coverage :=
         { kind := .duty, who := "AS-IA", what := "begin review upon receipt of ALJ recommended decision", cond := ["negative proposed finding and petitioner elected hearing"], refs := [⟨UsLaw.Cfr.T25.«s83.39», "d", some 5⟩], quote := "Negative The petitioner elected a hearing" },
         { kind := .duty, who := "AS-IA", what := "begin review upon expiration of comment period", cond := ["positive proposed finding and no objections received"], refs := [⟨UsLaw.Cfr.T25.«s83.35», "a", some 0⟩], quote := "Positive No objections with evidence were" },
         { kind := .duty, who := "AS-IA", what := "begin review upon expiration of response period", cond := ["positive proposed finding and objections received"], refs := [⟨UsLaw.Cfr.T25.«s83.36», "b", some 1⟩], quote := "Positive Objections with evidence were received" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s83.40», "b", some 1⟩, rules := [{ kind := .duty, who := "AS-IA", what := "notify petitioner and listed persons of start of review", refs := [⟨UsLaw.Cfr.T25.«s83.22», "d", some 19⟩], quote := "AS-IA will notify the petitioner" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T25.«s83.40», "b", some 5⟩, rules := [{ kind := .duty, who := "AS-IA", what := "notify petitioner and listed persons of start of review", refs := [⟨UsLaw.Cfr.T25.«s83.22», "d", some 19⟩], quote := "AS-IA will notify the petitioner" }] }],
+    worded := [some 0, some 5] }
 
 noncomputable def c_s83_41 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s83.41»,

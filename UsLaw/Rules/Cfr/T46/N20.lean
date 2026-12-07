@@ -386,10 +386,10 @@ noncomputable def c_s221_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s221.7», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "file application on Form MA-29 or MA-29B with Vessel Transfer Officer", when := "approval required for transfer or under contract", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T46.«s221.7», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s221.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pay specified fee for approval of transfer transactions", amt := "$170 to $325", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "pay specified fee for approval under contract or Order", amt := "$235 to $260", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee established for original application with modification application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "d", some 5⟩, rules := [{ kind := .power, who := "Maritime Administrator", what := "reduce or waive application fees upon written finding", refs := [⟨UsLaw.Cfr.T46.«s221.7», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s221.7», "c", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "b/2", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "pay specified fee for approval under contract or Order", amt := "$235 to $260", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "c", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "pay fee established for original application with modification application", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s221.7», "d", some 14⟩, rules := [{ kind := .power, who := "Maritime Administrator", what := "reduce or waive application fees upon written finding", refs := [⟨UsLaw.Cfr.T46.«s221.7», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s221.7», "c", some 13⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 9, some 13, some 14] }
 
 noncomputable def c_s221_71 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s221.71»,

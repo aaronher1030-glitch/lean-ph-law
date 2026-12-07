@@ -65,7 +65,7 @@ noncomputable def c_s122b : Coverage :=
       { loc := ⟨UsLaw.Usc.T27.«s122b», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "does not modify or supersede Internet Tax Freedom Act", quote := "modify or supersede the operation of the" }] },
       { loc := ⟨UsLaw.Usc.T27.«s122b», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T27.«s122b», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "court", what := "may not enjoin interactive computer service used by another for covered activity", refs := [⟨UsLaw.Usc.T47.«s230», "f/2", some 29⟩], quote := "authorize any injunction against an interactive computer" }] },
-      { loc := ⟨UsLaw.Usc.T27.«s122b», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "court", what := "may not enjoin electronic communication service used by another for covered activity", refs := [⟨UsLaw.Usc.T18.«s2510», "15", some 20⟩], quote := "authorize any injunction against an electronic communication" }] },
+      { loc := ⟨UsLaw.Usc.T27.«s122b», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "court", what := "may not enjoin electronic communication service used by another for covered activity", refs := [⟨UsLaw.Usc.T18.«s2510», "15", some 24⟩], quote := "authorize any injunction against an electronic communication" }] },
       { loc := ⟨UsLaw.Usc.T27.«s122b», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "court", what := "may not enjoin advertising or marketing lawful where originating conduct occurs", quote := "authorize an injunction prohibiting the advertising or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 

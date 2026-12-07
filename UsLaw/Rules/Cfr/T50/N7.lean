@@ -205,7 +205,7 @@ noncomputable def c_s86_92 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T50.«s86.92», "a", some 0⟩, rules := [{ kind := .definition, who := "public access", what := "access by eligible users or supporting/non-interfering activities", scope := "this part", quote := "Public access in this part means access" },
         { kind := .prohibition, who := "operator of a BIG-funded facility", what := "not allow activities that interfere with project purpose", quote := "must not allow activities that interfere" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s86.92», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of a BIG-funded facility", what := "allow public access to any part during useful life", exc := ["described at paragraphs (e) and (f)"], refs := [⟨UsLaw.Cfr.T50.«s86.92», "e", some 6⟩], quote := "must allow public access to any part" }] },
+      { loc := ⟨UsLaw.Cfr.T50.«s86.92», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of a BIG-funded facility", what := "allow public access to any part during useful life", exc := ["described at paragraphs (e) and (f)"], refs := [⟨UsLaw.Cfr.T50.«s86.92», "e", some 6⟩, ⟨UsLaw.Cfr.T50.«s86.92», "f", some 7⟩], quote := "must allow public access to any part" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s86.92», "c", some 2⟩, rules := [{ kind := .duty, who := "operator of a BIG-funded facility", what := "allow reasonable public access to normally open parts", quote := "must allow reasonable public access" },
         { kind := .prohibition, who := "operator of a BIG-funded facility", what := "not limit access in any discriminating way", quote := "must not limit access in any way" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s86.92», "d", some 3⟩, rules := [] },

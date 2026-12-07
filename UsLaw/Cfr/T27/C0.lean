@@ -13,18 +13,10 @@ namespace UsLaw.Cfr.T27.Coarse0
 open UsLaw
 
 noncomputable def c0 : List Ref := [
-  ⟨⟨UsLaw.Cfr.T27.«s5.30», "e", some 10⟩, ⟨UsLaw.Cfr.T27.«s5.143», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.63», "c/4", some 11⟩, ⟨UsLaw.Cfr.T27.«s5.143», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.66», "f/1", some 18⟩, ⟨UsLaw.Cfr.T27.«s5.143», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s5.66», "f/3", some 24⟩, ⟨UsLaw.Cfr.T27.«s5.66», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s5.67», "d", some 6⟩, ⟨UsLaw.Cfr.T27.«s5.67», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.143», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s5.143», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.145», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s5.145», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.145», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s5.145», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.147», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s5.147», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.148», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s5.148», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.150», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s5.150», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T27.«s5.154», "b/1", some 7⟩, ⟨UsLaw.Cfr.T27.«s5.143», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T27.«s5.145», "c/11", some 13⟩, ⟨UsLaw.Cfr.T27.«s5.145», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T27.«s5.150», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s5.150», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s19.166», "", none⟩, ⟨UsLaw.Cfr.T27.«s19.166», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s25.164», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s25.164», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T27.«s30.43», "", none⟩, ⟨UsLaw.Cfr.T27.«s30.43», "", none⟩⟩,

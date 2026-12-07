@@ -91,8 +91,8 @@ noncomputable def c_s432_103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s432.103», "e", some 4⟩, rules := [{ kind := .definition, who := "reduction in grade", what := "involuntary assignment of employee to position at lower classification level", quote := "the involuntary assignment of an employee to" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s432.103», "f", some 5⟩, rules := [{ kind := .definition, who := "removal", what := "involuntary separation of employee from employment with agency", quote := "the involuntary separation of an employee from" },
         { kind := .definition, who := "similar positions", what := "positions with similar duties and substantially same qualifications permitting interchange", quote := "positions in which the duties performed are" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s432.103», "h", some 6⟩, rules := [{ kind := .definition, who := "unacceptable performance", what := "employee performance failing to meet established standards in critical elements", quote := "performance of an employee that fails to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T5.«s432.103», "h", some 7⟩, rules := [{ kind := .definition, who := "unacceptable performance", what := "employee performance failing to meet established standards in critical elements", quote := "performance of an employee that fails to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7] }
 
 noncomputable def c_s432_104 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s432.104»,

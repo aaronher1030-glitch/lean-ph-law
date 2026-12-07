@@ -6,6 +6,7 @@ import UsLaw.Usc.T15.S9
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T42.S14
 import UsLaw.Usc.T7.S3
 import UsLaw.Usc.T7.S5
@@ -14,6 +15,8 @@ namespace UsLaw.Usc.T15.Refs13
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Usc.T15.«s9543», "b/5", some 25⟩, ⟨UsLaw.Usc.T31.«s1105», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Usc.T15.«s9551», "5", some 8⟩, ⟨UsLaw.Usc.T20.«s1067q», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T15.«s9551», "6", some 9⟩, ⟨UsLaw.Usc.T7.«s1991», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T15.«s9552», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s9552», "b/2", some 3⟩⟩,
   ⟨⟨UsLaw.Usc.T15.«s9552», "b/2/A/iii", some 7⟩, ⟨UsLaw.Usc.T15.«s9552», "b/2/B", some 8⟩⟩,

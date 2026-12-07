@@ -1856,8 +1856,8 @@ noncomputable def c_s221_4 : Coverage :=
   { sec := UsLaw.Cfr.T50.«s221.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T50.«s221.4», "a", some 0⟩, rules := [{ kind := .effect, who := "deadline in table", what := "other sections or ALJ deadlines control", cond := ["inconsistent with other sections or ALJ"], refs := [⟨UsLaw.Cfr.T50.«s221.4», "a", some 0⟩], quote := "deadlines as set by those other" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s221.4», "b", some 1⟩, rules := [{ kind := .effect, who := "deadline in table", what := "other sections deadlines control", cond := ["inconsistent with other sections"], refs := [⟨UsLaw.Cfr.T50.«s221.4», "b", some 1⟩], quote := "deadlines as set by those other" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T50.«s221.4», "b", some 22⟩, rules := [{ kind := .effect, who := "deadline in table", what := "other sections deadlines control", cond := ["inconsistent with other sections"], refs := [⟨UsLaw.Cfr.T50.«s221.4», "b", some 22⟩], quote := "deadlines as set by those other" }] }],
+    worded := [some 0, some 22] }
 
 noncomputable def c_s221_40 : Coverage :=
   { sec := UsLaw.Cfr.T50.«s221.40»,

@@ -645,13 +645,13 @@ noncomputable def c_16_54 : Coverage :=
   { sec := UsLaw.Scotus.OT2016.«16-54»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "generic sexual abuse of a minor requires victim age under 16", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/A", some 186⟩, ⟨UsLaw.Usc.T8.«s1227», "a/2/A/iii", some 29⟩], quote := "generic federal defnition of “sexual abuse" }] },
-      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/a", some 2⟩, rules := [{ kind := .effect, who := "federal courts", what := "alien conviction qualifies only if least criminalized acts meet generic definition", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 185⟩], quote := "least of the acts criminalized by" }] },
+      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "generic sexual abuse of a minor requires victim age under 16", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/A", some 188⟩, ⟨UsLaw.Usc.T8.«s1227», "a/2/A/iii", some 29⟩], quote := "generic federal defnition of “sexual abuse" }] },
+      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/a", some 2⟩, rules := [{ kind := .effect, who := "federal courts", what := "alien conviction qualifies only if least criminalized acts meet generic definition", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 187⟩], quote := "least of the acts criminalized by" }] },
       { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/d", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/f", some 7⟩, rules := [{ kind := .effect, who := "federal courts", what := "neither rule of lenity nor Chevron deference applies when statute unambiguous", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/A", some 186⟩], quote := "neither the rule of lenity nor" }] }],
+      { loc := ⟨UsLaw.Scotus.OT2016.«16-54», "held/f", some 7⟩, rules := [{ kind := .effect, who := "federal courts", what := "neither rule of lenity nor Chevron deference applies when statute unambiguous", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/A", some 188⟩], quote := "neither the rule of lenity nor" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_16_605 : Coverage :=

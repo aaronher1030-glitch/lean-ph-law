@@ -409,7 +409,7 @@ noncomputable def c_273_dC_s11030A : Coverage :=
   { sec := UsLaw.Stat.C107.«273_dC_s11030A»,
     items := [
       { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "alien", what := "limitation on duration of stay inapplicable", cond := ["365 days elapsed since filing certification"], refs := [⟨UsLaw.Usc.T8.«s1184», "g/4", some 156⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩, ⟨UsLaw.Usc.T8.«s1153», "b", some 7⟩], quote := "limitation contained in section 214(g)(4) of" }] },
+      { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "alien", what := "limitation on duration of stay inapplicable", cond := ["365 days elapsed since filing certification"], refs := [⟨UsLaw.Usc.T8.«s1184», "g/4", some 156⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩, ⟨UsLaw.Usc.T8.«s1153», "b", some 7⟩], quote := "limitation contained in section 214(g)(4) of" }] },
       { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "alien", what := "limitation on duration of stay inapplicable", cond := ["365 days elapsed since filing petition"], refs := [⟨UsLaw.Usc.T8.«s1184», "g/4", some 156⟩, ⟨UsLaw.Usc.T8.«s1154», "b", some 101⟩, ⟨UsLaw.Usc.T8.«s1153», "b", some 7⟩], quote := "limitation contained in section 214(g)(4) of" }] },
       { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C107.«273_dC_s11030A», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Attorney General", what := "extend stay in one-year increments | until: final decision to deny application or petition", refs := [⟨UsLaw.Stat.C107.«273_dC_s11030A», "a", some 0⟩, ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a/1", some 1⟩, ⟨UsLaw.Stat.C107.«273_dC_s11030A», "a/2", some 2⟩], quote := "Attorney General shall extend the stay" }] },
@@ -520,7 +520,7 @@ noncomputable def c_273_dC_s11033 : Coverage :=
 noncomputable def c_273_dC_s11034 : Coverage :=
   { sec := UsLaw.Stat.C107.«273_dC_s11034»,
     items := [
-      { loc := ⟨UsLaw.Stat.C107.«273_dC_s11034», "", none⟩, rules := [{ kind := .definition, who := "terms used in this chapter", what := "meanings given in section 101(b) of INA", refs := [⟨UsLaw.Usc.T8.«s1101», "b", some 253⟩], quote := "terms used in this chapter shall" }] }],
+      { loc := ⟨UsLaw.Stat.C107.«273_dC_s11034», "", none⟩, rules := [{ kind := .definition, who := "terms used in this chapter", what := "meanings given in section 101(b) of INA", refs := [⟨UsLaw.Usc.T8.«s1101», "b", some 255⟩], quote := "terms used in this chapter shall" }] }],
     worded := [none] }
 
 noncomputable def c_273_dC_s11036 : Coverage :=

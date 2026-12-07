@@ -442,7 +442,7 @@ noncomputable def c_s302_3_501 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "establish actual residence at appointment and state in agreement", when := "appointing employee to overseas assignment", quote := "Establish the employee's actual place of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "use 8 U.S.C. 1101(a)(33) guidance for establishing residence", refs := [⟨UsLaw.Usc.T8.«s1101», "a/33", some 175⟩], quote := "Use guidance in 8 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "use 8 U.S.C. 1101(a)(33) guidance for establishing residence", refs := [⟨UsLaw.Usc.T8.«s1101», "a/33", some 177⟩], quote := "Use guidance in 8 U.S.C." }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "require employee to sign service agreement prior to relocation", quote := "Require the employee to sign the" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "pay one-way return transportation for family upon completed service", quote := "Pay transportation expenses for one-way return" }] },
       { loc := ⟨UsLaw.Cfr.T41.«s302-3.501», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "determine when public interest requires family return for humanitarian reasons", quote := "Determine when the public interest requires" }] },

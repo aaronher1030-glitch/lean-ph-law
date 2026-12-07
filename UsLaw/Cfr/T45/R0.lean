@@ -327,7 +327,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1395cc», "h", some 110⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1395oo», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1396i», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1395i–3», "h/2/B/ii", some 286⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1395i–3», "h/2/B/ii", some 289⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T42.«s1395l», "q/2/B/ii", some 329⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«p13/app-Appendix-A-to-Part-13», "", none⟩, ⟨UsLaw.Usc.T21.«s355», "e", some 123⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
@@ -926,8 +926,8 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s77.4», "", none⟩, ⟨UsLaw.Cfr.T45.«s77.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s77.5», "", none⟩, ⟨UsLaw.Cfr.T45.«s77.6», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s77.5», "", none⟩, ⟨UsLaw.Cfr.T45.«s77.4», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s77.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s77.5», "c", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s77.5», "c", some 3⟩, ⟨UsLaw.Cfr.T45.«s77.5», "d", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s77.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T45.«s77.5», "c", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s77.5», "c", some 4⟩, ⟨UsLaw.Cfr.T45.«s77.5», "d", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s77.6», "a", some 0⟩, ⟨UsLaw.Cfr.T45.«s77.5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s77.6», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s77.5», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s77.6», "b", some 1⟩, ⟨UsLaw.Cfr.T45.«s77.6», "a", some 0⟩⟩,

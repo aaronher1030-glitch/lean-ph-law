@@ -1224,8 +1224,8 @@ noncomputable def c_s872_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s872.15», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "State", what := "must not be certified to receive funds", refs := [⟨UsLaw.Cfr.T30.«s872.15», "a", some 0⟩], quote := "cannot be certified under section 411(a)" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.15», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.15», "b/1", some 4⟩, rules := [{ kind := .duty, who := "OSM", what := "annually distribute State share funds by schedule", refs := [⟨UsLaw.Cfr.T30.«s872.15», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s872.15», "a", some 0⟩], quote := "We annually distribute State share funds" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.15», "b/2", some 5⟩, rules := [{ kind := .duty, who := "OSM", what := "award State share funds in grants", refs := [⟨UsLaw.Cfr.T30.«s872.15», "b", some 3⟩], quote := "We award these funds to you in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T30.«s872.15», "b/2", some 9⟩, rules := [{ kind := .duty, who := "OSM", what := "award State share funds in grants", refs := [⟨UsLaw.Cfr.T30.«s872.15», "b", some 3⟩], quote := "We award these funds to you in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9] }
 
 noncomputable def c_s872_16 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s872.16»,
@@ -1253,8 +1253,8 @@ noncomputable def c_s872_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s872.18», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Indian tribe", what := "must not be certified to receive funds", refs := [⟨UsLaw.Cfr.T30.«s872.18», "a", some 0⟩], quote := "cannot be certified under section 411(a)" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.18», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.18», "b/1", some 4⟩, rules := [{ kind := .duty, who := "OSM", what := "annually distribute Tribal share funds by schedule", refs := [⟨UsLaw.Cfr.T30.«s872.18», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s872.18», "a", some 0⟩], quote := "We annually distribute Tribal share funds" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.18», "b/2", some 5⟩, rules := [{ kind := .duty, who := "OSM", what := "award Tribal share funds in grants", refs := [⟨UsLaw.Cfr.T30.«s872.18», "b", some 3⟩], quote := "We award these funds to you in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T30.«s872.18», "b/2", some 9⟩, rules := [{ kind := .duty, who := "OSM", what := "award Tribal share funds in grants", refs := [⟨UsLaw.Cfr.T30.«s872.18», "b", some 3⟩], quote := "We award these funds to you in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9] }
 
 noncomputable def c_s872_19 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s872.19»,
@@ -1292,9 +1292,9 @@ noncomputable def c_s872_22 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s872.22», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State or Indian tribe", what := "have unfunded Priority 1 and 2 coal problems", refs := [⟨UsLaw.Cfr.T30.«s872.22», "a", some 0⟩], quote := "have unfunded Priority 1 and 2" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.22», "b", some 4⟩, rules := [{ kind := .duty, who := "OSM", what := "distribute moneys using historical production formula", refs := [⟨UsLaw.Cfr.T30.«s872.22», "a", some 0⟩], quote := "distribute these moneys to you using a" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.22», "c", some 5⟩, rules := [{ kind := .duty, who := "OSM", what := "distribute historic coal funds according to schedule", refs := [⟨UsLaw.Cfr.T30.«s872.22», "b", some 4⟩], quote := "We annually distribute historic coal funds" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.22», "d", some 6⟩, rules := [{ kind := .duty, who := "OSM", what := "cap historic coal fund distribution to needed amount", refs := [⟨UsLaw.Cfr.T30.«s872.14», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.17», "", none⟩], quote := "reduce the historic coal funds we distribute" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.22», "e", some 7⟩, rules := [{ kind := .duty, who := "OSM", what := "award historic coal funds in grants", quote := "We award these funds to you in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T30.«s872.22», "d", some 10⟩, rules := [{ kind := .duty, who := "OSM", what := "cap historic coal fund distribution to needed amount", refs := [⟨UsLaw.Cfr.T30.«s872.14», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.17», "", none⟩], quote := "reduce the historic coal funds we distribute" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s872.22», "e", some 11⟩, rules := [{ kind := .duty, who := "OSM", what := "award historic coal funds in grants", quote := "We award these funds to you in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 10, some 11] }
 
 noncomputable def c_s872_23 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s872.23»,
@@ -1345,8 +1345,8 @@ noncomputable def c_s872_27 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s872.27», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.27», "a/1", some 1⟩, rules := [{ kind := .duty, who := "OSM", what := "calculate total distribution and needed minimum program make up funds", amt := "$3 million", refs := [⟨UsLaw.Cfr.T30.«s872.14», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.17», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.21», "", none⟩], quote := "We calculate your total distribution under this" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.27», "a/2", some 2⟩, rules := [{ kind := .duty, who := "OSM", what := "add calculated minimum program make up funds to combined distribution", refs := [⟨UsLaw.Cfr.T30.«s872.27», "a/1", some 1⟩], quote := "For each Federal fiscal year, we add" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.27», "b", some 3⟩, rules := [{ kind := .duty, who := "OSM", what := "award funds in grants according to part 886", quote := "We award these funds to you in" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s872.27», "b", some 5⟩, rules := [{ kind := .duty, who := "OSM", what := "award funds in grants according to part 886", quote := "We award these funds to you in" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
 
 noncomputable def c_s872_28 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s872.28»,
@@ -1370,10 +1370,10 @@ noncomputable def c_s872_33 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s872.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OSM", what := "distribute funds based on 50 percent of prior year reclamation fees", when := "starting Federal fiscal year beginning October 1, 2008", quote := "Starting in the Federal fiscal year that" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.33», "b/2", some 3⟩, rules := [{ kind := .effect, who := "certified in lieu funds", what := "are in lieu of State share or Tribal share funds", refs := [⟨UsLaw.Cfr.T30.«s872.14», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.17», "", none⟩], quote := "The funds we annually distribute to you" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s872.33», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OSM", what := "annually distribute certified in lieu funds pursuant to schedule", refs := [⟨UsLaw.Cfr.T30.«s872.35», "", none⟩], quote := "Subject to § 872.35, we annually distribute" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "c", some 5⟩, rules := [{ kind := .duty, who := "OSM", what := "award funds in grants according to part 885", quote := "We award these funds to you in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "d", some 6⟩, rules := [{ kind := .duty, who := "OSM", what := "transfer matching amount to historic coal funds for annual grants", refs := [⟨UsLaw.Cfr.T30.«s872.21», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.22», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.23», "", none⟩], quote := "At the same time we distribute certified" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "e", some 7⟩, rules := [{ kind := .duty, who := "OSM", what := "distribute withheld amounts in two equal installments", when := "Federal fiscal years 2018 and 2019", refs := [⟨UsLaw.Cfr.T30.«s872.33», "b", some 1⟩], quote := "We will distribute to you the amounts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "c", some 9⟩, rules := [{ kind := .duty, who := "OSM", what := "award funds in grants according to part 885", quote := "We award these funds to you in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "d", some 10⟩, rules := [{ kind := .duty, who := "OSM", what := "transfer matching amount to historic coal funds for annual grants", refs := [⟨UsLaw.Cfr.T30.«s872.21», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.22», "", none⟩, ⟨UsLaw.Cfr.T30.«s872.23», "", none⟩], quote := "At the same time we distribute certified" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s872.33», "e", some 11⟩, rules := [{ kind := .duty, who := "OSM", what := "distribute withheld amounts in two equal installments", when := "Federal fiscal years 2018 and 2019", refs := [⟨UsLaw.Cfr.T30.«s872.33», "b", some 1⟩], quote := "We will distribute to you the amounts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9, some 10, some 11] }
 
 noncomputable def c_s872_34 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s872.34»,

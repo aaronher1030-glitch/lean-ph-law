@@ -710,7 +710,7 @@ noncomputable def c_s385_603 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b/1", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "complete application in English", quote := "application must be completed in English" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b/2", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "supply accurate, complete information, documents, and certifications", quote := "information supplied must be accurate, complete" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include filing fee payable to FMCSA", quote := "application must include the filing fee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b/3", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include filing fee payable to FMCSA", refs := [⟨UsLaw.Cfr.T49.«s360.3», "f/1", some 25⟩], quote := "application must include the filing fee" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "b/4", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "sign application", quote := "application must be signed by the" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "c", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "electronically file Form MCSA-1", quote := "applicant must electronically file Form MCSA-1" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s385.603», "d", some 9⟩, rules := [{ kind := .other, who := "Form MCSA-1", what := "is URS online application available at specified website", quote := "Form MCSA-1 is the URS online" }] }],

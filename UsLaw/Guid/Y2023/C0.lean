@@ -5,7 +5,6 @@ import UsLaw.Cfr.T12.S8
 import UsLaw.Cfr.T12.S9
 import UsLaw.Cfr.T17.S5
 import UsLaw.Cfr.T2.S2
-import UsLaw.Cfr.T37.S2
 import UsLaw.Guid.Y2023.S0
 import UsLaw.Usc.T15.S1
 import UsLaw.Usc.T5.S1
@@ -17,7 +16,6 @@ namespace UsLaw.Guid.Y2023.C0
 open UsLaw
 
 noncomputable def r0 : List Ref := [
-  ⟨⟨UsLaw.Guid.Y2023.«2023-05321», "h7/p5", some 71⟩, ⟨UsLaw.Cfr.T37.«s201.3», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2023.«2023-07233», "h3/p3", some 6⟩, ⟨UsLaw.Usc.T15.«s1692d», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2023.«2023-07233», "h3/p3", some 6⟩, ⟨UsLaw.Usc.T15.«s1639», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2023.«2023-11897», "h5/p1", some 8⟩, ⟨UsLaw.Cfr.T2.«s200.332», "", none⟩⟩,

@@ -1095,7 +1095,7 @@ noncomputable def c_s365_503 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s365.503», "b", some 4⟩, rules := [{ kind := .duty, who := "FMCSA", what := "only process application meeting English, accuracy, fee, and signature conditions", refs := [⟨UsLaw.Cfr.T49.«s365.503», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/4", some 8⟩], quote := "will only process your application if" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s365.503», "b", some 4⟩, rules := [{ kind := .duty, who := "FMCSA", what := "only process application meeting English, accuracy, fee, and signature conditions", refs := [⟨UsLaw.Cfr.T49.«s360.3», "f/1", some 25⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/2", some 6⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/3", some 7⟩, ⟨UsLaw.Cfr.T49.«s365.503», "b/4", some 8⟩], quote := "will only process your application if" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "b/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "b/2", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T49.«s365.503», "b/3", some 7⟩, rules := [] },

@@ -379,13 +379,13 @@ noncomputable def c_148_s5209 : Coverage :=
 noncomputable def c_148_s5503 : Coverage :=
   { sec := UsLaw.Stat.C111.«148_s5503»,
     items := [
-      { loc := ⟨UsLaw.Stat.C111.«148_s5503», "c", some 0⟩, rules := [{ kind := .exemption, who := "chapter 35 of title 44", what := "not apply to applications under 42 U.S.C. 1395ww(h)(7), (8)", refs := [⟨UsLaw.Usc.T42.«s1395ww», "h/7", some 945⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h/8", some 972⟩], quote := "Chapter 35 of title 44, United" }] }],
+      { loc := ⟨UsLaw.Stat.C111.«148_s5503», "c", some 0⟩, rules := [{ kind := .exemption, who := "chapter 35 of title 44", what := "not apply to applications under 42 U.S.C. 1395ww(h)(7), (8)", refs := [⟨UsLaw.Usc.T42.«s1395ww», "h/7", some 952⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h/8", some 979⟩], quote := "Chapter 35 of title 44, United" }] }],
     worded := [some 0] }
 
 noncomputable def c_148_s5504 : Coverage :=
   { sec := UsLaw.Stat.C111.«148_s5504»,
     items := [
-      { loc := ⟨UsLaw.Stat.C111.«148_s5504», "c", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "apply amendments to require reopening settled cost reports lacking pending appeal", refs := [⟨UsLaw.Stat.C111.«148_s5504», "", none⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 763⟩], quote := "shall not be applied in a" }] }],
+      { loc := ⟨UsLaw.Stat.C111.«148_s5504», "c", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "apply amendments to require reopening settled cost reports lacking pending appeal", refs := [⟨UsLaw.Stat.C111.«148_s5504», "", none⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 770⟩], quote := "shall not be applied in a" }] }],
     worded := [some 0] }
 
 noncomputable def c_148_s5505 : Coverage :=
@@ -400,8 +400,8 @@ noncomputable def c_148_s5505 : Coverage :=
 noncomputable def c_148_s5506 : Coverage :=
   { sec := UsLaw.Stat.C111.«148_s5506»,
     items := [
-      { loc := ⟨UsLaw.Stat.C111.«148_s5506», "c", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "apply amendments to require reopening settled cost reports lacking pending appeal", refs := [⟨UsLaw.Stat.C111.«148_s5506», "", none⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 763⟩], quote := "shall not be applied in a" }] },
-      { loc := ⟨UsLaw.Stat.C111.«148_s5506», "d", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "consider effect on temporary FTE cap adjustments to ensure no slot duplication", refs := [⟨UsLaw.Stat.C111.«148_s5506», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.79», "h", some 117⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h/4/H/v", some 857⟩], quote := "Secretary of Health and Human Services shall give" }] }],
+      { loc := ⟨UsLaw.Stat.C111.«148_s5506», "c", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of Health and Human Services", what := "apply amendments to require reopening settled cost reports lacking pending appeal", refs := [⟨UsLaw.Stat.C111.«148_s5506», "", none⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 770⟩], quote := "shall not be applied in a" }] },
+      { loc := ⟨UsLaw.Stat.C111.«148_s5506», "d", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "consider effect on temporary FTE cap adjustments to ensure no slot duplication", refs := [⟨UsLaw.Stat.C111.«148_s5506», "", none⟩, ⟨UsLaw.Cfr.T42.«s413.79», "h", some 117⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h/4/H/v", some 864⟩], quote := "Secretary of Health and Human Services shall give" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_148_s5509 : Coverage :=

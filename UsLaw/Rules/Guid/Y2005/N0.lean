@@ -510,7 +510,7 @@ noncomputable def c_05_1620 : Coverage :=
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p5", some 66⟩, rules := [] },
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p6", some 67⟩, rules := [] },
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p7", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p8", some 69⟩, rules := [{ kind := .effect, who := "hospital", what := "hospital receives per diem transfer payment instead of full DRG", cond := ["patient discharged to designated post-acute care setting"], refs := [⟨UsLaw.Cfr.T42.«s412.4», "c", some 8⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/J", some 512⟩], quote := "receive a per diem transfer payment, rather than" }] },
+      { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p8", some 69⟩, rules := [{ kind := .effect, who := "hospital", what := "hospital receives per diem transfer payment instead of full DRG", cond := ["patient discharged to designated post-acute care setting"], refs := [⟨UsLaw.Cfr.T42.«s412.4», "c", some 8⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/5/J", some 519⟩], quote := "receive a per diem transfer payment, rather than" }] },
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p9", some 70⟩, rules := [] },
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p10", some 71⟩, rules := [] },
       { loc := ⟨UsLaw.Guid.Y2005.«05-1620», "h12/p11", some 72⟩, rules := [{ kind := .prohibition, who := "hospitals", what := "churn or inappropriately transfer patients between co-located hospitals", refs := [⟨UsLaw.Cfr.T42.«s412.22», "e", some 8⟩], quote := "should not engage in the practice of churning" }] },

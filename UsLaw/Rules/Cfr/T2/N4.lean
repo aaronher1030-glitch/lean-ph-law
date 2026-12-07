@@ -434,7 +434,7 @@ noncomputable def c_s1500_11 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/1", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "retain architect or engineer during construction without notice and evaluation", cond := ["recipient satisfied with qualifications", "firm selected per regulations when grant awarded"], refs := [⟨UsLaw.Cfr.T2.«s1500.11», "a", some 0⟩], quote := "it may do so without further" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/2", some 2⟩, rules := [{ kind := .permission, who := "recipient", what := "retain architect or engineer during construction without notice and evaluation", cond := ["recipient satisfied with qualifications", "award official approves noncompetitive procurement"], refs := [⟨UsLaw.Cfr.T2.«s1500.11», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s200.320», "c/4", some 33⟩], quote := "award official approves noncompetitive procurement under" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/2", some 2⟩, rules := [{ kind := .permission, who := "recipient", what := "retain architect or engineer during construction without notice and evaluation", cond := ["recipient satisfied with qualifications", "award official approves noncompetitive procurement"], refs := [⟨UsLaw.Cfr.T2.«s1500.11», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s200.320», "c/4", some 34⟩], quote := "award official approves noncompetitive procurement under" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/3/i", some 4⟩, rules := [{ kind := .permission, who := "recipient", what := "retain architect or engineer during construction without notice and evaluation", cond := ["recipient satisfied", "attests RFP stated construction award possibility", "a/3/ii-iv met"], refs := [⟨UsLaw.Cfr.T2.«s1500.11», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s1500.11», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T2.«s1500.11», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T2.«s1500.11», "a/3/iv", some 7⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1500.11», "a/3/ii", some 5⟩, rules := [] },
@@ -855,8 +855,8 @@ noncomputable def c_s1536_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s1536.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow policies and procedures in 2 CFR part 182", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1536.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance as supplemented by this part", refs := [⟨UsLaw.Cfr.T2.«s1536.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s1536.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s1536.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s1536.505», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1536.30», "c", some 2⟩, rules := [{ kind := .effect, who := "EPA", what := "unsupplemented OMB guidance policies apply identically", refs := [⟨UsLaw.Cfr.T2.«s1536.30», "b", some 1⟩], quote := "policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s1536.30», "c", some 6⟩, rules := [{ kind := .effect, who := "EPA", what := "unsupplemented OMB guidance policies apply identically", refs := [⟨UsLaw.Cfr.T2.«s1536.30», "b", some 1⟩], quote := "policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s1536_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s1536.300»,

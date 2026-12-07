@@ -186,8 +186,8 @@ noncomputable def c_s27_1218 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues up to $15M", amt := "$15 million", quote := "very small business is an entity that" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "a/3", some 3⟩, rules := [{ kind := .definition, who := "entrepreneur", what := "entity with average gross revenues up to $3M", amt := "$3 million", quote := "entrepreneur is an entity that, together with" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "b/1", some 5⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", quote := "may use a bidding credit of 15" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "b/2", some 6⟩, rules := [{ kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use a bidding credit of 25" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "b/3", some 7⟩, rules := [{ kind := .permission, who := "entrepreneur winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 91⟩], quote := "may use a bidding credit of 15 percent, as specified in § 1.2110(f)(2)(i)" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "b/2", some 6⟩, rules := [{ kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use a bidding credit of 25" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1218», "b/3", some 7⟩, rules := [{ kind := .permission, who := "entrepreneur winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 93⟩], quote := "may use a bidding credit of 15 percent, as specified in § 1.2110(f)(2)(i)" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7] }
 
 noncomputable def c_s27_1219 : Coverage :=
@@ -195,9 +195,9 @@ noncomputable def c_s27_1219 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "a/1", some 1⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues up to $55M", amt := "$55 million", quote := "small business is an entity that, together" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues up to $20M", amt := "$20 million", quote := "very small business is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "b", some 3⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 94⟩], quote := "may use a bidding credit of 15 percent, as specified in § 1.2110(f)(2)(i)(C)" },
-        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 93⟩], quote := "may use a bidding credit of 25 percent, as specified in § 1.2110(f)(2)(i)(B)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "c", some 4⟩, rules := [{ kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", exc := ["claimed small business bidding credit"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 112⟩], quote := "may use a bidding credit of 15 percent bidding credit" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "b", some 3⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 96⟩], quote := "may use a bidding credit of 15 percent, as specified in § 1.2110(f)(2)(i)(C)" },
+        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 95⟩], quote := "may use a bidding credit of 25 percent, as specified in § 1.2110(f)(2)(i)(B)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1219», "c", some 4⟩, rules := [{ kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", exc := ["claimed small business bidding credit"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 114⟩], quote := "may use a bidding credit of 15 percent bidding credit" }] }],
     worded := [some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s27_1220 : Coverage :=
@@ -272,10 +272,10 @@ noncomputable def c_s27_1301 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "a/1", some 1⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues up to $55M", amt := "$55 million", quote := "small business is an entity that, together" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues up to $20M", amt := "$20 million", quote := "very small business is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "b", some 3⟩, rules := [{ kind := .definition, who := "eligible rural service provider", what := "entity meeting criteria in § 1.2110(f)(4)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩], quote := "eligible rural service provider is an entity" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "c/1", some 5⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit in § 1.2110(f)(2)(i)(C)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 94⟩], quote := "small business as defined in this section" },
-        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit in § 1.2110(f)(2)(i)(B)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 93⟩], quote := "very small business as defined in this" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "c/2", some 6⟩, rules := [{ kind := .permission, who := "eligible rural service provider", what := "use bidding credit in § 1.2110(f)(4)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩], quote := "may use the bidding credit specified in" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "b", some 3⟩, rules := [{ kind := .definition, who := "eligible rural service provider", what := "entity meeting criteria in § 1.2110(f)(4)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩], quote := "eligible rural service provider is an entity" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "c/1", some 5⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit in § 1.2110(f)(2)(i)(C)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 96⟩], quote := "small business as defined in this section" },
+        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit in § 1.2110(f)(2)(i)(B)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 95⟩], quote := "very small business as defined in this" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.1301», "c/2", some 6⟩, rules := [{ kind := .permission, who := "eligible rural service provider", what := "use bidding credit in § 1.2110(f)(4)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩], quote := "may use the bidding credit specified in" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6] }
 
 noncomputable def c_s27_1320 : Coverage :=
@@ -460,9 +460,9 @@ noncomputable def c_s27_1402 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s27.1402», "a", some 0⟩, rules := [{ kind := .definition, who := "Small business", what := "entity with average gross revenues up to $55M", amt := "$55 million", quote := "Small business is an entity that, together" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1402», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Very small business", what := "entity with average gross revenues up to $20M", amt := "$20 million", quote := "Very small business is an entity that" },
-        { kind := .permission, who := "small business winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 85⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "small business, as defined in this section" },
-        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 85⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "very small business, as defined in this" },
-        { kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", exc := ["claimed small business bidding credit"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 112⟩], quote := "rural service provider, as defined in § 1.2110(f)(4)(i)" }] }],
+        { kind := .permission, who := "small business winning bidder", what := "use bidding credit of 15 percent", amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 87⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "small business, as defined in this section" },
+        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit of 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 87⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "very small business, as defined in this" },
+        { kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", exc := ["claimed small business bidding credit"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 114⟩], quote := "rural service provider, as defined in § 1.2110(f)(4)(i)" }] }],
     worded := [some 0, some 3] }
 
 noncomputable def c_s27_1411 : Coverage :=
@@ -897,8 +897,8 @@ noncomputable def c_s27_1601 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s27.1601», "a", some 0⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues not exceeding $55 million for 5 years", amt := "$55 million", quote := "A small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.1601», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues not exceeding $20 million for 5 years", amt := "$20 million", quote := "A very small business is an" },
-        { kind := .permission, who := "winning bidder", what := "use bidding credit of 15% or 25%", cond := ["qualifies as small business or very small business"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 85⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 93⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 94⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "A winning bidder that qualifies as" },
-        { kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", cond := ["qualified and not claiming small business bidding credit"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 85⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 112⟩], quote := "A rural service provider, as defined" }] }],
+        { kind := .permission, who := "winning bidder", what := "use bidding credit of 15% or 25%", cond := ["qualifies as small business or very small business"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 87⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 95⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 96⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "A winning bidder that qualifies as" },
+        { kind := .permission, who := "rural service provider", what := "use bidding credit of 15 percent", cond := ["qualified and not claiming small business bidding credit"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/6", some 87⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 114⟩], quote := "A rural service provider, as defined" }] }],
     worded := [some 0, some 3] }
 
 noncomputable def c_s27_1602 : Coverage :=
@@ -1232,7 +1232,7 @@ noncomputable def c_s27_502 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s27.502», "a/1", some 1⟩, rules := [{ kind := .definition, who := "small business", what := "entity having average gross revenues not exceeding $40 million", amt := "$40 million", quote := "A small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.502», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity having average gross revenues not exceeding $15 million", amt := "$15 million", quote := "A very small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.502», "b", some 3⟩, rules := [{ kind := .right, who := "winning bidder qualifying as small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(iii)", quote := "may use the bidding credit specified in § 1.2110(f)(2)(iii)" },
-        { kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" }] }],
+        { kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" }] }],
     worded := [none, some 1, some 2, some 3] }
 
 noncomputable def c_s27_51 : Coverage :=
@@ -1539,8 +1539,8 @@ noncomputable def c_s27_702 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s27.702», "a/1", some 1⟩, rules := [{ kind := .definition, who := "entrepreneur", what := "entity having average gross revenues not exceeding $3 million", amt := "$3 million", scope := "Block C (710-716 MHz and 740-746 MHz)", refs := [⟨UsLaw.Cfr.T47.«s27.5», "c/1", some 10⟩], quote := "An entrepreneur is an entity that" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.702», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity having average gross revenues not exceeding $15 million", amt := "$15 million", quote := "A very small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.702», "a/3", some 3⟩, rules := [{ kind := .definition, who := "small business", what := "entity having average gross revenues not exceeding $40 million", amt := "$40 million", quote := "A small business is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.702», "b", some 4⟩, rules := [{ kind := .right, who := "winning bidder qualifying as entrepreneur or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(i)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 91⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(i)" },
-        { kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.702», "b", some 4⟩, rules := [{ kind := .right, who := "winning bidder qualifying as entrepreneur or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(i)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 93⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(i)" },
+        { kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
         { kind := .right, who := "winning bidder qualifying as small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(iii)", quote := "may use the bidding credit specified in § 1.2110(f)(2)(iii)" }] }],
     worded := [some 1, some 2, some 3, some 4] }
 
@@ -1650,7 +1650,7 @@ noncomputable def c_s27_807 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s27.807», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.807», "a/1", some 1⟩, rules := [{ kind := .definition, who := "very small business", what := "entity having average annual gross revenues not exceeding $15 million", amt := "$15 million", quote := "A very small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.807», "a/2", some 2⟩, rules := [{ kind := .definition, who := "small business", what := "entity having average annual gross revenues not exceeding $40 million", amt := "$40 million", quote := "A small business is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.807», "b", some 3⟩, rules := [{ kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.807», "b", some 3⟩, rules := [{ kind := .right, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
         { kind := .right, who := "winning bidder qualifying as small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(iii)", quote := "may use the bidding credit specified in § 1.2110(f)(2)(iii)" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
@@ -1698,7 +1698,7 @@ noncomputable def c_s27_906 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s27.906», "a/1", some 1⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average annual gross revenues not exceeding $15 million", amt := "$15,000,000", quote := "average annual gross revenues not exceeding $15 million" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s27.906», "a/2", some 2⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average annual gross revenues not exceeding $40 million", amt := "$40,000,000", quote := "average annual gross revenues not exceeding $40 million" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s27.906», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
+      { loc := ⟨UsLaw.Cfr.T47.«s27.906», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as very small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use the bidding credit specified in § 1.2110(f)(2)(ii)" },
         { kind := .permission, who := "winning bidder qualifying as small business or consortium", what := "use bidding credit specified in § 1.2110(f)(2)(iii)", quote := "may use the bidding credit specified in § 1.2110(f)(2)(iii)" }] }],
     worded := [some 1, some 2, some 3] }
 

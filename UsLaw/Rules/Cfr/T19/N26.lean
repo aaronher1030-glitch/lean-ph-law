@@ -94,8 +94,8 @@ noncomputable def c_s351_519 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T19.«s351.519», "b/2", some 17⟩, rules := [{ kind := .effect, who := "Secretary", what := "considers exemption benefit received on date of exportation", quote := "as of the date of the" }] },
       { loc := ⟨UsLaw.Cfr.T19.«s351.519», "b/3", some 18⟩, rules := [{ kind := .effect, who := "Secretary", what := "considers deferral of one year or less received when charges due", quote := "on the date the import charges" },
         { kind := .effect, who := "Secretary", what := "considers multi-year deferral benefit received on anniversary dates", quote := "on the anniversary date(s) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T19.«s351.519», "c", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate benefit to year considered received under paragraph (b)", refs := [⟨UsLaw.Cfr.T19.«s351.519», "b/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s351.519», "b/2", some 17⟩, ⟨UsLaw.Cfr.T19.«s351.519», "b/3", some 18⟩], quote := "allocate (expense) the benefit from the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 13, some 14, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T19.«s351.519», "c", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "allocate benefit to year considered received under paragraph (b)", refs := [⟨UsLaw.Cfr.T19.«s351.519», "b/1", some 16⟩, ⟨UsLaw.Cfr.T19.«s351.519», "b/2", some 17⟩, ⟨UsLaw.Cfr.T19.«s351.519», "b/3", some 18⟩], quote := "allocate (expense) the benefit from the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 13, some 14, some 16, some 17, some 18, some 20] }
 
 noncomputable def c_s351_520 : Coverage :=
   { sec := UsLaw.Cfr.T19.«s351.520»,

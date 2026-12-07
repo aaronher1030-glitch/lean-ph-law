@@ -6,7 +6,7 @@ open UsLaw
 
 noncomputable def «s604.1303» : Sec := ⟨"/us/cfr/t48/s604.1303", .inForce, []⟩
 noncomputable def «s604.1303-70» : Sec := ⟨"/us/cfr/t48/s604.1303-70", .inForce, []⟩
-noncomputable def «s604.1601» : Sec := ⟨"/us/cfr/t48/s604.1601", .inForce, [("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce)]⟩
+noncomputable def «s604.1601» : Sec := ⟨"/us/cfr/t48/s604.1601", .inForce, [("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/3/A", .inForce), ("c/3/B", .inForce), ("c/3/C", .inForce), ("c/3/D", .inForce), ("c/3/E", .inForce), ("c/3/F", .inForce), ("c/3/G", .inForce), ("c/3/H", .inForce), ("c/3/I", .inForce), ("c/3/J", .inForce), ("c/3/K", .inForce), ("c/3/L", .inForce), ("c/3/M", .inForce), ("c/3/N", .inForce), ("c/3/O", .inForce), ("c/3/P", .inForce), ("c/3/Q", .inForce), ("c/3/R", .inForce), ("c/4", .inForce)]⟩
 noncomputable def «s604.202» : Sec := ⟨"/us/cfr/t48/s604.202", .inForce, []⟩
 noncomputable def «s604.502» : Sec := ⟨"/us/cfr/t48/s604.502", .inForce, [("b", .inForce), ("b/1", .inForce), ("b/1/i", .inForce), ("b/1/i/A", .inForce), ("b/1/i/B", .inForce), ("b/1/ii", .inForce)]⟩
 noncomputable def «s604.7001» : Sec := ⟨"/us/cfr/t48/s604.7001", .inForce, []⟩

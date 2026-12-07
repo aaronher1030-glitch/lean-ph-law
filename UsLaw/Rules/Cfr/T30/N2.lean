@@ -33,7 +33,7 @@ noncomputable def c_s1210_204 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s1210.204», "a/5", some 11⟩, rules := [{ kind := .permission, who := "operator", what := "submit internally generated documents without reformatting", quote := "Your submitted facility data may be" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1210.204», "b", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "submit facility data monthly with Form ONRR-4430", when := "monthly at same time", refs := [⟨UsLaw.Cfr.T30.«s1210.201», "", none⟩], quote := "You must submit your facility data" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s1210.204», "c/1", some 14⟩, rules := [{ kind := .procedure, who := "operator", what := "submit facility data via email where possible", quote := "You should provide the facility data" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1210.204», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "operator", what := "send paper facility data to address in § 1210.202(c)(2)", refs := [⟨UsLaw.Cfr.T30.«s1210.202», "c/2", some 9⟩], quote := "send it to the applicable address" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s1210.204», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "operator", what := "send paper facility data to address in § 1210.202(c)(2)", refs := [⟨UsLaw.Cfr.T30.«s1210.202», "c/2", some 25⟩], quote := "send it to the applicable address" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15] }
 
 noncomputable def c_s1210_205 : Coverage :=
@@ -397,13 +397,13 @@ noncomputable def c_s1218_151 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s1218.151»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "", none⟩, rules := [{ kind := .effect, who := "annual rental", what := "rental is additional and not credited against royalties", quote := "annual rental paid in any year" },
-        { kind := .duty, who := "lessee", what := "pay annual rental under paragraphs (a) through (c)", refs := [⟨UsLaw.Cfr.T30.«s1218.151», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 2⟩], quote := "lessee must pay an annual rental" },
+        { kind := .duty, who := "lessee", what := "pay annual rental under paragraphs (a) through (c)", refs := [⟨UsLaw.Cfr.T30.«s1218.151», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "b", some 5⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 8⟩], quote := "lessee must pay an annual rental" },
         { kind := .definition, who := "Discovery", what := "wells meeting part 250 subpart A requirements", quote := "Discovery means one or more wells" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "pay rental on or before specified annual deadline", exc := ["covered by paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T30.«s1218.151», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 2⟩], quote := "lessee must pay rental—" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "pay rental for segregated lease at specified rate", scope := "segregated portion without production", quote := "lessee must pay an annual rental" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "pay net profit sharing rental in advance annually", quote := "annual rental payments shall be due" },
+      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "pay rental on or before specified annual deadline", exc := ["covered by paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T30.«s1218.151», "b", some 5⟩, ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 8⟩], quote := "lessee must pay rental—" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "b", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "pay rental for segregated lease at specified rate", scope := "segregated portion without production", quote := "lessee must pay an annual rental" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s1218.151», "c", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "pay net profit sharing rental in advance annually", quote := "annual rental payments shall be due" },
         { kind := .duty, who := "lessee", what := "pay segregated net profit share rental in advance", quote := "owner of any lease created by" }] }],
-    worded := [none, some 0, some 1, some 2] }
+    worded := [none, some 0, some 5, some 8] }
 
 noncomputable def c_s1218_152 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s1218.152»,

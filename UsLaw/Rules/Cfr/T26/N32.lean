@@ -943,7 +943,7 @@ noncomputable def c_s57_6 : Coverage :=
 noncomputable def c_s57_6302_1 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s57.6302-1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s57.6302-1», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "pay health insurance providers fee by EFT", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h/4/i", some 68⟩, ⟨UsLaw.Cfr.T26.«s57.4», "", none⟩, ⟨UsLaw.Cfr.T26.«s57.7», "", none⟩, ⟨UsLaw.Usc.T26.«s6302», "a", some 0⟩], quote := "fee imposed on covered entities engaged" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s57.6302-1», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "pay health insurance providers fee by EFT", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h/4/i", some 70⟩, ⟨UsLaw.Cfr.T26.«s57.4», "", none⟩, ⟨UsLaw.Cfr.T26.«s57.7», "", none⟩, ⟨UsLaw.Usc.T26.«s6302», "a", some 0⟩], quote := "fee imposed on covered entities engaged" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s57.6302-1», "b", some 1⟩, rules := [{ kind := .effect, who := "§ 57.6302-1", what := "applies to fee due on or after September 30, 2014", quote := "section applies with respect to any" }] }],
     worded := [some 0, some 1] }
 

@@ -671,11 +671,11 @@ noncomputable def c_238_s3 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "d", some 0⟩, rules := [{ kind := .effect, who := "/us/pl/101/238/s3", what := "apply to classification petitions filed only during specified 5-year period", quote := "amendments made by the previous provisions of" }] },
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "c", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "publish final regulations to carry out section 212(m) of INA", refs := [⟨UsLaw.Usc.T8.«s1182», "m", some 339⟩], quote := "first publish final regulations to carry out" }] },
+      { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "publish final regulations to carry out section 212(m) of INA", refs := [⟨UsLaw.Usc.T8.«s1182», "m", some 344⟩], quote := "first publish final regulations to carry out" }] },
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2/A", some 4⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "appoint advisory group to advise concerning impact on nursing shortage", quote := "concerning the impact of this section on" }] },
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2/B", some 5⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "appoint advisory group to advise on nurse recruitment and retention programs", quote := "on programs that medical institutions may implement" }] },
-      { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2/C", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "appoint advisory group to advise on State recruitment and retention plans", refs := [⟨UsLaw.Usc.T8.«s1182», "m/3", some 377⟩], quote := "on the formulation of State recruitment" }] },
+      { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2/C", some 6⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "appoint advisory group to advise on State recruitment and retention plans", refs := [⟨UsLaw.Usc.T8.«s1182», "m/3", some 382⟩], quote := "on the formulation of State recruitment" }] },
       { loc := ⟨UsLaw.Stat.C101.«238_s3», "c/2/D", some 7⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "appoint advisory group to advise on extending amendments beyond 5-year period", refs := [⟨UsLaw.Stat.C101.«238_s3», "d", some 0⟩], quote := "on the advisability of extending the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 

@@ -1223,8 +1223,8 @@ noncomputable def c_s73_90 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s73.90», "c", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "allocate allowances to eligible refinery", cond := ["satisfactory submittal of information"], refs := [⟨UsLaw.Cfr.T40.«s73.90», "a", some 0⟩, ⟨UsLaw.Cfr.T40.«s73.90», "b", some 4⟩], quote := "The Administrator will allocate allowances to the eligible" },
         { kind := .effect, who := "allowances", what := "allocated to refinery non-unit subaccount", quote := "Such allowances will be allocated to the refinery's" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s73.90», "c/1", some 13⟩, rules := [{ kind := .effect, who := "allowances allocated under section", what := "limited to SO2 tons attributable to diesel desulfurization", amt := "max 1500 per year", quote := "Allowances allocated under this section to any eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s73.90», "c/3", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "allocate lesser of 1500 or formula amount", cond := ["aggregate requests exceed 35000 allowances"], amt := "max 1500", quote := "the Administrator will allocate allowances to each refinery" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T40.«s73.90», "c/3", some 15⟩, rules := [{ kind := .duty, who := "Administrator", what := "allocate lesser of 1500 or formula amount", cond := ["aggregate requests exceed 35000 allowances"], amt := "max 1500", quote := "the Administrator will allocate allowances to each refinery" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15] }
 
 noncomputable def c_s74_1 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s74.1»,

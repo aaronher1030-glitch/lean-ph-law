@@ -644,7 +644,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Cfr.T20.«s350.1», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s350.1», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, ⟨UsLaw.Cfr.T31.«s212.3», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, ⟨UsLaw.Usc.T45.«s231m», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "e", some 50⟩⟩,
+  ⟨⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "e", some 52⟩⟩,
   ⟨⟨UsLaw.Cfr.T20.«s355.1», "a", some 0⟩, ⟨UsLaw.Usc.T31.«s3809», "", none⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 

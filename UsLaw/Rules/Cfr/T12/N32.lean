@@ -101,11 +101,11 @@ noncomputable def c_s1102_401 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "a", some 0⟩, rules := [{ kind := .definition, who := "AMC Registry", what := "national registry maintained by ASC of eligible AMCs", refs := [⟨UsLaw.Usc.T12.«s3350», "11", some 15⟩], quote := "" },
         { kind := .definition, who := "AMC Rule", what := "interagency final rule on minimum requirements for AMCs", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "c", some 1⟩, rules := [{ kind := .definition, who := "ASC", what := "Appraisal Subcommittee of FFIEC established under Title XI", refs := [⟨UsLaw.Usc.T12.«s3310», "", none⟩, ⟨UsLaw.Usc.T12.«s3301», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "d", some 2⟩, rules := [{ kind := .definition, who := "Performed an appraisal", what := "appraisal service requested was provided to AMC", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "e", some 3⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, PR, MP, GU, VI, AS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "f", some 4⟩, rules := [{ kind := .definition, who := "Other terms", what := "AMC definitions incorporated from AMC Rule by reference", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "c", some 2⟩, rules := [{ kind := .definition, who := "ASC", what := "Appraisal Subcommittee of FFIEC established under Title XI", refs := [⟨UsLaw.Usc.T12.«s3310», "", none⟩, ⟨UsLaw.Usc.T12.«s3301», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "d", some 3⟩, rules := [{ kind := .definition, who := "Performed an appraisal", what := "appraisal service requested was provided to AMC", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "e", some 4⟩, rules := [{ kind := .definition, who := "State", what := "any State, DC, PR, MP, GU, VI, AS", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1102.401», "f", some 5⟩, rules := [{ kind := .definition, who := "Other terms", what := "AMC definitions incorporated from AMC Rule by reference", quote := "" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s1102_402 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s1102.402»,

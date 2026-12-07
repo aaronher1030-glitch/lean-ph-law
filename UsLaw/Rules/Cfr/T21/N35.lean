@@ -1243,12 +1243,12 @@ noncomputable def c_s864_7293 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii/B", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct clinical comparison study at minimum three external sites", refs := [⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii", some 4⟩], quote := "study must be conducted at" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii/C", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "study pediatric patient populations in clinical outcome validation studies", refs := [⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii/A", some 5⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii/B", some 6⟩], quote := "clinical outcome validation studies must" },
         { kind := .duty, who := "manufacturer", what := "demonstrate expected values by testing appropriate normal samples", refs := [⟨UsLaw.Cfr.T21.«s864.7293», "b/1/ii", some 4⟩], quote := "Expected (reference) values for test" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i/A", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that device should be used with medical history", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 8⟩], quote := "This device should always be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i/B", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify known interferents and concentration levels in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 8⟩], quote := "Identification of any known interferents," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of performance testing results in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 8⟩], quote := "detailed summary of the performance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i/A", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement that device should be used with medical history", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 9⟩], quote := "This device should always be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/i/B", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify known interferents and concentration levels in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 9⟩], quote := "Identification of any known interferents," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s864.7293», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include detailed summary of performance testing results in labeling", refs := [⟨UsLaw.Cfr.T21.«s809.10», "b", some 17⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s864.7293», "b/2", some 9⟩], quote := "detailed summary of the performance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s864_7295 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s864.7295»,

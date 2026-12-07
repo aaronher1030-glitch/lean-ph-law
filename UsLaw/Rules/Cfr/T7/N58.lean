@@ -1447,7 +1447,7 @@ noncomputable def c_s3402_19 : Coverage :=
 noncomputable def c_s3402_2 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s3402.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s3402.2», "", none⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "citizen, native resident, or non-citizen national owing permanent allegiance", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "Citizen or national of the United States" },
+      { loc := ⟨UsLaw.Cfr.T7.«s3402.2», "", none⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "citizen, native resident, or non-citizen national owing permanent allegiance", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩], quote := "Citizen or national of the United States" },
         { kind := .definition, who := "College and university", what := "postsecondary educational institution satisfying enumerated admission, degree, and accreditation criteria", refs := [⟨UsLaw.Cfr.T7.«s3402.2», "", none⟩], quote := "" },
         { kind := .definition, who := "Food and agricultural sciences", what := "research, extension, and teaching activities in food, agriculture, and related fields", refs := [⟨UsLaw.Cfr.T7.«s3402.2», "", none⟩], quote := "" },
         { kind := .definition, who := "Graduate degree", what := "master's or doctoral degree", refs := [⟨UsLaw.Cfr.T7.«s3402.2», "", none⟩], quote := "" },

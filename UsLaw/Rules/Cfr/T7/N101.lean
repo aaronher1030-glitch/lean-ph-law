@@ -1356,9 +1356,9 @@ noncomputable def c_s800_152 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s800.152», "a", some 0⟩, rules := [{ kind := .duty, who := "Service and agencies", what := "maintain complete file samples for minimum retention period", quote := "Service and agencies shall maintain" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s800.152», "b", some 1⟩, rules := [{ kind := .power, who := "Service", what := "approve shorter file sample retention periods upon agency request", quote := "with the approval of the" },
         { kind := .effect, who := "carrier file samples", what := "retain file samples for prescribed days by carrier", quote := "Carrier In Out Export Other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s800.152», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "require file samples retained for not over 90 days", amt := "90 calendar days", quote := "Administrator may require that file" },
+      { loc := ⟨UsLaw.Cfr.T7.«s800.152», "c", some 9⟩, rules := [{ kind := .power, who := "Administrator", what := "require file samples retained for not over 90 days", amt := "90 calendar days", quote := "Administrator may require that file" },
         { kind := .permission, who := "Service, agencies, and record keepers", what := "keep file samples longer than regular retention period", quote := "File samples may be kept" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 9] }
 
 noncomputable def c_s800_153 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s800.153»,

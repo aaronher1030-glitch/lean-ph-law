@@ -1099,13 +1099,13 @@ noncomputable def c_s551_514 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T5.«s551.514», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "take nondiscretionary bonus into account when determining overtime pay", cond := ["employee earns nondiscretionary cash award or bonus"], refs := [⟨UsLaw.Cfr.T5.«s551.511», "b/3", some 4⟩, ⟨UsLaw.Cfr.T5.«s551.514», "b", some 1⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c", some 5⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s551.514», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "compute additional overtime pay using week-by-week, hourly rate, or percentage method", refs := [⟨UsLaw.Cfr.T5.«s551.512», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s451.104», "g", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/1", some 6⟩, rules := [{ kind := .effect, who := "group bonus payment under designated methods", what := "deemed in full compliance with overtime pay requirements", refs := [⟨UsLaw.Cfr.T5.«s551.514», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c/3/i", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/1", some 6⟩, rules := [{ kind := .effect, who := "group bonus payment under designated methods", what := "deemed in full compliance with overtime pay requirements", refs := [⟨UsLaw.Cfr.T5.«s551.514», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c/3/i", some 12⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "agency", what := "distribute group bonus using percentage method", refs := [⟨UsLaw.Cfr.T5.«s551.512», "a/2", some 2⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c/2/ii", some 9⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/i", some 11⟩, rules := [{ kind := .procedure, who := "agency", what := "distribute group bonus using boosted hour method", refs := [⟨UsLaw.Cfr.T5.«s551.514», "c/3/ii", some 12⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c/3/iii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/iii", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 6, some 8, some 9, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/i", some 12⟩, rules := [{ kind := .procedure, who := "agency", what := "distribute group bonus using boosted hour method", refs := [⟨UsLaw.Cfr.T5.«s551.514», "c/3/ii", some 13⟩, ⟨UsLaw.Cfr.T5.«s551.514», "c/3/iii", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T5.«s551.514», "c/3/iii", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 6, some 8, some 9, some 12, some 13, some 14] }
 
 noncomputable def c_s551_521 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s551.521»,

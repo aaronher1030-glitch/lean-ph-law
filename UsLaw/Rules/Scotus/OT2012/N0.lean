@@ -377,8 +377,8 @@ noncomputable def c_11_702 : Coverage :=
   { sec := UsLaw.Scotus.OT2012.«11-702»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held", some 1⟩, rules := [{ kind := .effect, who := "federal courts", what := "a marijuana distribution conviction is not an aggravated felony", exc := ["offense involved remuneration", "offense involved more than small amount"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/B", some 187⟩, ⟨UsLaw.Usc.T21.«s841», "b/4", some 39⟩], quote := "is not an aggravated felony under" }] },
-      { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held/a", some 2⟩, rules := [{ kind := .procedure, who := "federal courts", what := "presume the state conviction rested upon the least criminalized acts", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 185⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held", some 1⟩, rules := [{ kind := .effect, who := "federal courts", what := "a marijuana distribution conviction is not an aggravated felony", exc := ["offense involved remuneration", "offense involved more than small amount"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/B", some 189⟩, ⟨UsLaw.Usc.T21.«s841», "b/4", some 39⟩], quote := "is not an aggravated felony under" }] },
+      { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held/a", some 2⟩, rules := [{ kind := .procedure, who := "federal courts", what := "presume the state conviction rested upon the least criminalized acts", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 187⟩], quote := "" }] },
       { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held/b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2012.«11-702», "held/c", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }

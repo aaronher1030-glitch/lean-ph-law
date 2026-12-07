@@ -371,7 +371,7 @@ noncomputable def c_75_dA_s8092 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Stat.C119.«75_dA_s8092», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C119.«75_dA_s8092», "1", some 0⟩, rules := [{ kind := .prohibition, who := "National Security Agency", what := "conduct FISA section 702 acquisition targeting US person", refs := [⟨UsLaw.Usc.T50.«s1881a», "", none⟩], quote := "conduct an acquisition pursuant to section 702" }] },
-      { loc := ⟨UsLaw.Stat.C119.«75_dA_s8092», "2", some 1⟩, rules := [{ kind := .prohibition, who := "National Security Agency", what := "acquire electronic communication contents of US person under FISA section 501", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 7⟩, ⟨UsLaw.Usc.T50.«s1861», "", none⟩], quote := "acquire, monitor, or store the contents (as" }] }],
+      { loc := ⟨UsLaw.Stat.C119.«75_dA_s8092», "2", some 1⟩, rules := [{ kind := .prohibition, who := "National Security Agency", what := "acquire electronic communication contents of US person under FISA section 501", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 9⟩, ⟨UsLaw.Usc.T50.«s1861», "", none⟩], quote := "acquire, monitor, or store the contents (as" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_75_dA_s8093 : Coverage :=

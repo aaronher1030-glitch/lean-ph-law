@@ -13,6 +13,7 @@ import UsLaw.Cfr.T43.S14
 import UsLaw.Usc.T16.S0
 import UsLaw.Usc.T16.S1
 import UsLaw.Usc.T33.S0
+import UsLaw.Usc.T42.S29
 import UsLaw.Usc.T43.S0
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S1
@@ -153,10 +154,10 @@ noncomputable def c_s585_534 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.534»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.534», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "cancel financial assurance per table", when := "when lease or grant ends", refs := [⟨UsLaw.Cfr.T30.«s585.516», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.520», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.521», "", none⟩], quote := "BOEM will cancel your financial assurance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b/1", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "require reinstatement of financial assurance", cond := ["payment is rescinded or repaid in insolvency"], refs := [⟨UsLaw.Cfr.T30.«s585.534», "b", some 1⟩], quote := "BOEM may require reinstatement of your" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b/2", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "require reinstatement of financial assurance", cond := ["representation of discharged obligations was materially false"], refs := [⟨UsLaw.Cfr.T30.«s585.534», "b", some 1⟩], quote := "the representation was materially false when" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b/1", some 4⟩, rules := [{ kind := .power, who := "BOEM", what := "require reinstatement of financial assurance", cond := ["payment is rescinded or repaid in insolvency"], refs := [⟨UsLaw.Cfr.T30.«s585.534», "b", some 3⟩], quote := "BOEM may require reinstatement of your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.534», "b/2", some 5⟩, rules := [{ kind := .power, who := "BOEM", what := "require reinstatement of financial assurance", cond := ["representation of discharged obligations was materially false"], refs := [⟨UsLaw.Cfr.T30.«s585.534», "b", some 3⟩], quote := "the representation was materially false when" }] }],
+    worded := [some 0, some 3, some 4, some 5] }
 
 noncomputable def c_s585_535 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.535»,
@@ -220,18 +221,21 @@ noncomputable def c_s585_600 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.600»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.600», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/1", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["sufficient information or analysis is readily available"], quote := "BOEM may waive certain types" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/2", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["coastal or marine resources not present or affected"], quote := "BOEM may waive certain types" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/3", some 4⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["factors affect ability to obtain or BOEM's need"], quote := "BOEM may waive certain types" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/4", some 5⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["information unnecessary for State consistency determination"], quote := "BOEM may waive certain types" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/1", some 5⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["sufficient information or analysis is readily available"], quote := "BOEM may waive certain types" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/2", some 6⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["coastal or marine resources not present or affected"], quote := "BOEM may waive certain types" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/3", some 7⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["factors affect ability to obtain or BOEM's need"], quote := "BOEM may waive certain types" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "b/4", some 8⟩, rules := [{ kind := .power, who := "BOEM", what := "waive required information or analyses", cond := ["information unnecessary for State consistency determination"], quote := "BOEM may waive certain types" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "submit and obtain BOEM approval for SAP", refs := [⟨UsLaw.Cfr.T30.«s585.605», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.613», "", none⟩], quote := "You must submit and obtain approval" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "a/2", some 2⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "submit and obtain BOEM approval for COP", refs := [⟨UsLaw.Cfr.T30.«s585.620», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.628», "", none⟩], quote := "You must submit and obtain approval" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.600», "a/3", some 3⟩, rules := [{ kind := .duty, who := "limited lease or grant holder", what := "submit and obtain BOEM approval for GAP", refs := [⟨UsLaw.Cfr.T30.«s585.640», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.648», "", none⟩], quote := "You must submit and obtain approval" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s585_601 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.601»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.601», "a", some 0⟩, rules := [{ kind := .permission, who := "commercial lease holder", what := "submit SAP anytime", quote := "You may submit your SAP anytime" },
-        { kind := .duty, who := "commercial lease holder", what := "submit and obtain approval for SAP", when := "before conducting activities requiring a SAP", quote := "SAP must be submitted to and approved" }] },
+        { kind := .duty, who := "commercial lease holder", what := "submit and obtain approval for SAP", when := "before conducting activities requiring a SAP", refs := [⟨UsLaw.Cfr.T30.«s585.600», "a/1", some 1⟩], quote := "SAP must be submitted to and approved" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.601», "b", some 1⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "submit COP by end of preliminary period", refs := [⟨UsLaw.Cfr.T30.«s585.235», "", none⟩], quote := "You must submit your COP by the end" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.601», "b/1", some 2⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "include sufficient data for reviews and NEPA", quote := "Your COP must contain sufficient data" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.601», "b/2", some 3⟩, rules := [{ kind := .power, who := "BOEM", what := "conduct additional reviews of COP", cond := ["significant new info arises or COP substantially revised"], quote := "BOEM may need to conduct additional reviews" },
@@ -243,7 +247,7 @@ noncomputable def c_s585_601 : Coverage :=
 noncomputable def c_s585_605 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.605»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s585.605», "a", some 0⟩, rules := [{ kind := .definition, who := "SAP", what := "plan describing commercial lease site assessment activities", quote := "A SAP describes the site assessment activities" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.605», "a", some 0⟩, rules := [{ kind := .definition, who := "SAP", what := "plan describing commercial lease site assessment activities", refs := [⟨UsLaw.Cfr.T30.«s585.600», "a/1", some 1⟩], quote := "A SAP describes the site assessment activities" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.605», "b", some 1⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "receive BOEM approval of SAP", when := "before beginning proposed site assessment activities", refs := [⟨UsLaw.Cfr.T30.«s585.613», "", none⟩], quote := "You must receive BOEM approval of your SAP" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.605», "c", some 2⟩, rules := [{ kind := .duty, who := "commercial lease holder", what := "comply with subpart G and submit SMS", cond := ["proposed facility determined complex or significant"], refs := [⟨UsLaw.Cfr.T30.«s585.613», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "you must comply with the requirements in 30 CFR part 285" }] }],
     worded := [some 0, some 1, some 2] }
@@ -274,19 +278,19 @@ noncomputable def c_s585_610 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s585.610», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "provide project information using a PDE", quote := "Project information may be provided using a PDE" },
         { kind := .power, who := "BOEM", what := "determine acceptable range of values for parameter", when := "information provided using a PDE", quote := "BOEM reserves the right to determine" },
         { kind := .duty, who := "applicant", what := "include project-specific information in SAP", refs := [⟨UsLaw.Cfr.T30.«s585.405», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.700», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.703», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.705», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.516», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.525», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.529», "", none⟩], quote := "Your SAP must include the following project-specific information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.610», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include reports characterizing and modeling site", quote := "You must include reports that document the results" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.610», "b", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "include reports characterizing and modeling site", quote := "You must include reports that document the results" }] }],
+    worded := [some 0, some 18] }
 
 noncomputable def c_s585_611 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.611»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.611», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed information and analysis in SAP", quote := "Your SAP must contain detailed information" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.611», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include listed resource information in SAP", when := "proposing activities where BOEM has no experience", quote := "your SAP must contain information about resources" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.611», "c", some 2⟩, rules := [{ kind := .duty, who := "BOEM", what := "review SAP to determine consistency with prior evaluations", when := "activities proposed where previously considered", quote := "BOEM will review your SAP to determine" },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.611», "c", some 12⟩, rules := [{ kind := .duty, who := "BOEM", what := "review SAP to determine consistency with prior evaluations", when := "activities proposed where previously considered", quote := "BOEM will review your SAP to determine" },
         { kind := .power, who := "BOEM", what := "determine additional NEPA and Federal reviews are required", cond := ["anticipated effects significantly different than previously anticipated"], quote := "we may determine that additional NEPA and other" },
         { kind := .duty, who := "BOEM", what := "notify applicant if additional reviews required", cond := ["determination made under this paragraph"], quote := "BOEM will notify you of such determination" },
         { kind := .duty, who := "applicant", what := "submit required paragraph (b) information", when := "notified by BOEM", refs := [⟨UsLaw.Cfr.T30.«s585.611», "b", some 1⟩], quote := "you must submit information required in paragraph (b)" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 1, some 12] }
 
 noncomputable def c_s585_612 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.612»,
@@ -400,19 +404,19 @@ noncomputable def c_s585_626 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s585.626», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "provide project information using a PDE", quote := "may be provided using a PDE" },
         { kind := .power, who := "BOEM", what := "determine acceptable range of values for given parameter", when := "information provided using a PDE", quote := "reserves the right to determine" },
         { kind := .duty, who := "applicant", what := "include specified project-specific information in COP", quote := "Your COP must include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.626», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include reports documenting site surveys and investigations in COP", quote := "You must include reports that document" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.626», "b", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "include reports documenting site surveys and investigations in COP", quote := "You must include reports that document" }] }],
+    worded := [some 0, some 22] }
 
 noncomputable def c_s585_627 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.627»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.627», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed information and analysis for NEPA compliance", quote := "Your COP must contain detailed information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit one copy of consistency certification meeting specified requirements", quote := "You must submit one copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit consistency certification copy under CZMA section 307(c)(3)", refs := [⟨UsLaw.Cfr.T30.«s585.627», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s1456», "c/3/A", some 9⟩, ⟨UsLaw.Usc.T16.«s1456», "c/3/B", some 10⟩, ⟨UsLaw.Cfr.T15.«s930.57», "", none⟩, ⟨UsLaw.Cfr.T15.«s930.76», "", none⟩], quote := "One copy of your consistency certification" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit necessary data and information under 15 CFR 930.58", refs := [⟨UsLaw.Cfr.T30.«s585.627», "b", some 1⟩, ⟨UsLaw.Cfr.T15.«s930.58», "", none⟩], quote := "“Necessary data and information,” as required" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit detailed oil spill response plan description to BSEE", refs := [⟨UsLaw.Usc.T33.«s1321», "", none⟩], quote := "must submit a detailed description of an oil" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "d", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit detailed safety management system description to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "must submit a detailed description of your safety" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit one copy of consistency certification meeting specified requirements", quote := "You must submit one copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b/1", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "submit consistency certification copy under CZMA section 307(c)(3)", refs := [⟨UsLaw.Cfr.T30.«s585.627», "b", some 11⟩, ⟨UsLaw.Usc.T16.«s1456», "c/3/A", some 9⟩, ⟨UsLaw.Usc.T16.«s1456», "c/3/B", some 10⟩, ⟨UsLaw.Cfr.T15.«s930.57», "", none⟩, ⟨UsLaw.Cfr.T15.«s930.76», "", none⟩], quote := "One copy of your consistency certification" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "b/2", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "submit necessary data and information under 15 CFR 930.58", refs := [⟨UsLaw.Cfr.T30.«s585.627», "b", some 11⟩, ⟨UsLaw.Cfr.T15.«s930.58», "", none⟩], quote := "“Necessary data and information,” as required" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "c", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "submit detailed oil spill response plan description to BSEE", refs := [⟨UsLaw.Usc.T33.«s1321», "", none⟩], quote := "must submit a detailed description of an oil" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.627», "d", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "submit detailed safety management system description to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "must submit a detailed description of your safety" }] }],
+    worded := [some 0, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s585_628 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.628»,
@@ -449,10 +453,10 @@ noncomputable def c_s585_632 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.632»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.632», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Facility Design and Fabrication and Installation Reports to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.702», "", none⟩], quote := "You must submit to BSEE the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.632», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Safety Management System as required by 30 CFR 285.810", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "submit your Safety Management System, as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.632», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct activities within scope of approved COP", quote := "activities must fall within the scope" },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.632», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Safety Management System as required by 30 CFR 285.810", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "submit your Safety Management System, as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.632», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "conduct activities within scope of approved COP", quote := "activities must fall within the scope" },
         { kind := .duty, who := "applicant", what := "submit revision to COP for approval before commencing out-of-scope activity", cond := ["activities do not fall within COP scope"], refs := [⟨UsLaw.Cfr.T30.«s585.634», "", none⟩], quote := "will be required to submit a" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 3, some 4] }
 
 noncomputable def c_s585_634 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.634»,
@@ -519,20 +523,60 @@ noncomputable def c_s585_645 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "provide project information using a PDE", quote := "Project information may be provided using" },
         { kind := .power, who := "BOEM", what := "determine acceptable range of values for parameter", cond := ["range provided using PDE"], quote := "BOEM reserves the right to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "provide additional information and comply with subpart G", cond := ["applying for easement or complex facility"], quote := "you must provide the following additional" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "d", some 3⟩, rules := [{ kind := .duty, who := "BOEM", what := "withhold privileged or confidential information from disclosure", refs := [⟨UsLaw.Cfr.T30.«s585.114», "", none⟩], quote := "BOEM will withhold trade secrets and" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "b", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "provide additional information and comply with subpart G", cond := ["applying for easement or complex facility"], quote := "you must provide the following additional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "d", some 32⟩, rules := [{ kind := .duty, who := "BOEM", what := "withhold privileged or confidential information from disclosure", refs := [⟨UsLaw.Cfr.T30.«s585.114», "", none⟩], quote := "BOEM will withhold trade secrets and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include contact information of authorized representative", scope := "GAP", quote := "The name, address, email address," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include designation of operator", cond := ["applicable"], scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s585.405», "", none⟩], quote := "As provided in § 585.405." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include objectives, activities, technology, and schedule", scope := "GAP", quote := "A discussion of the objectives; description" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "describe measures satisfying grant or lease stipulations", cond := ["known"], scope := "GAP", quote := "A description of the measures you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include surface locations, water depths, and layout", scope := "GAP", quote := "The range of surface locations and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include preliminary design information for each facility", scope := "GAP", quote := "Preliminary design information for each facility" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/7", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "describe safety, prevention, and environmental protection features", scope := "GAP", quote := "A description of the safety, prevention," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/8", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "describe measures avoiding, minimizing, and mitigating impacts", scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s585.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.702», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.703», "", none⟩], quote := "A description of the measures you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/9", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "list solid and liquid waste disposal methods", scope := "GAP", quote := "Disposal methods and locations." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/10", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "list chemicals used, volumes, transfers, and disposal", cond := ["stored volume exceeds EPA reportable quantities"], scope := "GAP", quote := "A list of chemical products used;" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/11", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "estimate frequency and duration of support traffic", scope := "GAP", quote := "An estimate of the frequency and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/12", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "provide bibliographic list of cited sources", scope := "GAP", quote := "A bibliographic list of any document" },
+        { kind := .permission, who := "applicant", what := "reference previously submitted or readily available information", scope := "GAP", quote := "You may reference information and data" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/13", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "discuss decommissioning and site clearance concepts", scope := "GAP", quote := "A discussion of general concepts and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/14", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "include air quality information", scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s585.700», "", none⟩], quote := "As described in § 585.700." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/15", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "state status of required authorizations or approvals", scope := "GAP", quote := "A statement indicating whether you have" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/16", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "list contacted agencies, persons, and issues discussed", scope := "GAP", quote := "Contact information and issues discussed." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/17", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "provide financial assurance statements or explanation", scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s585.520», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.521», "", none⟩], quote := "Statements attesting that the activities and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/18", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "describe project verification strategy", scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s285.705», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "", none⟩], quote := "You must describe your strategy for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/19", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "list incorporated documents and public access locations", scope := "GAP", quote := "A list of the documents you" },
+        { kind := .permission, who := "applicant", what := "reference previously submitted or readily available confidential information", scope := "GAP", quote := "you may reference information and data" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "a/20", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "provide additional information required by BOEM", scope := "GAP", quote := "Additional information as required by BOEM." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "b/2", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "describe results of biological surveys", scope := "GAP", quote := "A description of the results of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "b/3", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "include archaeological and historic property surveys", scope := "GAP", quote := "Archaeological resource and other historic property" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "b/4", some 25⟩, rules := [{ kind := .duty, who := "applicant", what := "include metocean desktop studies and field measurements", scope := "GAP", quote := "Desktop studies to collect available data" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c/1", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "describe construction and operation concept", cond := ["applying for easement or complex facility"], scope := "GAP", quote := "A discussion of the objectives, description" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c/2", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "describe location, design, and operations of cables", cond := ["applying for easement or complex facility"], scope := "GAP", quote := "The location, design, installation methods," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c/3", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "describe operating procedures for normal and emergency conditions", cond := ["applying for easement or complex facility"], scope := "GAP", quote := "A general description of the operating" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c/4", some 30⟩, rules := [{ kind := .duty, who := "applicant", what := "provide reasonable construction schedule showing significant milestones", cond := ["applying for easement or complex facility"], scope := "GAP", quote := "A reasonable schedule of construction activity" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.645», "c/5", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "provide additional information requested by BOEM", cond := ["applying for easement or complex facility"], scope := "GAP", quote := "Additional information as requested by BOEM." }] }],
+    worded := [some 0, some 21, some 26, some 32] }
 
 noncomputable def c_s585_646 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.646»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.646», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "submit information and analysis assisting statutory compliance", scope := "GAP", quote := "You must submit, with your GAP," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "describe potentially affected resources and conditions", cond := ["GAP area not previously reviewed"], scope := "GAP", quote := "must describe those resources, conditions, and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "describe potentially affected resources and conditions", cond := ["GAP area not previously reviewed"], scope := "GAP", refs := [⟨UsLaw.Cfr.T30.«s585.646», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/5", some 6⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/6", some 7⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/7", some 8⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/8", some 9⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/9", some 10⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/10", some 11⟩], quote := "must describe those resources, conditions, and" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "review GAP impacts against previously considered impacts", cond := ["GAP area previously considered"], quote := "BOEM will review the GAP to" },
         { kind := .power, who := "BOEM", what := "require additional NEPA and Federal reviews", cond := ["anticipated effects significantly different"], quote := "we may determine that additional NEPA" },
         { kind := .duty, who := "BOEM", what := "notify applicant of additional review determination", cond := ["anticipated effects significantly different"], quote := "BOEM will notify you of such" },
-        { kind := .duty, who := "applicant", what := "submit GAP describing listed resources and conditions", cond := ["notified of additional review determination"], quote := "you must submit a GAP that" }] }],
+        { kind := .duty, who := "applicant", what := "submit GAP describing listed resources and conditions", cond := ["notified of additional review determination"], refs := [⟨UsLaw.Cfr.T30.«s585.646», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/5", some 6⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/6", some 7⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/7", some 8⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/8", some 9⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/9", some 10⟩, ⟨UsLaw.Cfr.T30.«s585.646», "b/10", some 11⟩], quote := "you must submit a GAP that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include hazard information", scope := "GAP", quote := "Meteorology, oceanography, sediment transport, geology," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include water quality information", scope := "GAP", quote := "Turbidity and total suspended solids from" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include biological resources information", scope := "GAP", quote := "Benthic communities, marine mammals, sea turtles," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include threatened or endangered species information", scope := "GAP", refs := [⟨UsLaw.Usc.T16.«s1531», "", none⟩], quote := "As required by the ESA (16" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include sensitive biological resources or habitats information", scope := "GAP", quote := "Essential fish habitat, refuges, preserves, special" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/6", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include archaeological, historic, and Indigenous cultural information", scope := "GAP", quote := "Required information to conduct review of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/7", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include social and economic conditions information", scope := "GAP", quote := "Employment, existing offshore and coastal infrastructure" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/8", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include coastal and marine uses information and assessment", scope := "GAP", quote := "Military activities, vessel traffic, fisheries, and" },
+        { kind := .duty, who := "applicant", what := "submit navigational safety risk assessment to Coast Guard", cond := ["proposal identifies safe navigation impediments"], quote := "This document also must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.646», "b/10", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include other resources, conditions, and activities", scope := "GAP", quote := "As required by BOEM." }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_s585_647 : Coverage :=
@@ -575,7 +619,7 @@ noncomputable def c_s585_652 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.652»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.652», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.652», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "conduct activities for period established under § 585.236(a)(2)", exc := ["BOEM renews operations period"], when := "after BOEM approves GAP", scope := "limited lease", refs := [⟨UsLaw.Cfr.T30.«s585.425», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.429», "", none⟩], quote := "the time period established under §" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.652», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "conduct activities for period established under § 585.236(a)(2)", exc := ["BOEM renews operations period"], when := "after BOEM approves GAP", scope := "limited lease", refs := [⟨UsLaw.Cfr.T30.«s585.236», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s585.425», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.429», "", none⟩], quote := "the time period established under §" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.652», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "conduct activities for time provided in grant terms", when := "after BOEM approves GAP", scope := "ROW grant or RUE grant", quote := "the time provided in the terms" }] }],
     worded := [none, some 0, some 1] }
 
@@ -645,9 +689,11 @@ noncomputable def c_s585_700 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.700»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.700», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.700», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit three copies of modeling report and digital files", amt := "3 copies", scope := "western Gulf and North Slope Borough", quote := "you must submit to BOEM three" },
-        { kind := .effect, who := "digital files", what := "must contain formatted meteorological, input, and output files", scope := "western Gulf and North Slope Borough", quote := "The digital files must contain the" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.700», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit three copies of modeling report and digital files", amt := "3 copies", scope := "western Gulf and North Slope Borough", quote := "you must submit to BOEM three" },
+        { kind := .effect, who := "digital files", what := "must contain formatted meteorological, input, and output files", scope := "western Gulf and North Slope Borough", quote := "The digital files must contain the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.700», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include required air quality determination information", cond := ["project in western Gulf or Alaska North Slope"], refs := [⟨UsLaw.Usc.T42.«s7409», "", none⟩], quote := "Include in your plan any information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.700», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "follow EPA implementing regulations under 40 CFR part 55", cond := ["project anywhere else on OCS"], refs := [⟨UsLaw.Usc.T42.«s7409», "", none⟩], quote := "Follow the appropriate implementing regulations as" }] }],
+    worded := [some 0, some 3] }
 
 noncomputable def c_s585_701 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.701»,
@@ -821,11 +867,11 @@ noncomputable def c_s586_108 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s586.108», "c/3", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s586.108», "c/4", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s586.108», "d", some 9⟩, rules := [{ kind := .effect, who := "evidence to qualify", what := "acceptable qualification evidence includes specified certificates, statements, and resolutions", quote := "Acceptable evidence under paragraph (c) of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e", some 10⟩, rules := [{ kind := .duty, who := "government executive entity", what := "submit written statement of qualification and authority to bind", refs := [⟨UsLaw.Cfr.T30.«s586.108», "e/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s586.108», "e/2", some 12⟩], quote := "A local, State, or Federal executive" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "f", some 13⟩, rules := [{ kind := .power, who := "BOEM", what := "require submission of additional information at any time", quote := "BOEM may require you to submit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e", some 29⟩, rules := [{ kind := .duty, who := "government executive entity", what := "submit written statement of qualification and authority to bind", refs := [⟨UsLaw.Cfr.T30.«s586.108», "e/1", some 30⟩, ⟨UsLaw.Cfr.T30.«s586.108», "e/2", some 31⟩], quote := "A local, State, or Federal executive" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e/1", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "e/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s586.108», "f", some 32⟩, rules := [{ kind := .power, who := "BOEM", what := "require submission of additional information at any time", quote := "BOEM may require you to submit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s586_109 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s586.109»,
@@ -1436,8 +1482,8 @@ noncomputable def c_s62_160 : Coverage :=
 
 noncomputable def all : List Coverage := [c_s585_525, c_s585_526, c_s585_527, c_s585_528, c_s585_529, c_s585_530, c_s585_531, c_s585_532, c_s585_533, c_s585_534, c_s585_535, c_s585_536, c_s585_537, c_s585_540, c_s585_541, c_s585_542, c_s585_543, c_s585_600, c_s585_601, c_s585_605, c_s585_606, c_s585_607, c_s585_610, c_s585_611, c_s585_612, c_s585_613, c_s585_614, c_s585_615, c_s585_617, c_s585_618, c_s585_620, c_s585_621, c_s585_622, c_s585_626, c_s585_627, c_s585_628, c_s585_631, c_s585_632, c_s585_634, c_s585_635, c_s585_640, c_s585_641, c_s585_642, c_s585_645, c_s585_646, c_s585_647, c_s585_648, c_s585_650, c_s585_651, c_s585_652, c_s585_653, c_s585_655, c_s585_656, c_s585_657, c_s585_658, c_s585_700, c_s585_701, c_s585_702, c_s585_703, c_s586_100, c_s586_101, c_s586_102, c_s586_103, c_s586_104, c_s586_105, c_s586_106, c_s586_107, c_s586_108, c_s586_109, c_s586_110, c_s586_111, c_s586_112, c_s586_113, c_s586_114, c_s586_115, c_s586_118, c_s586_200, c_s586_201, c_s586_202, c_s586_203, c_s586_210, c_s586_211, c_s586_212, c_s586_213, c_s586_214, c_s586_215, c_s586_216, c_s586_218, c_s586_219, c_s590_1, c_s590_2, c_s590_3, c_s590_4, c_s590_5, c_s590_6, c_s590_7, c_s590_8, c_s6_1, c_s6_10, c_s6_2, c_s6_20, c_s6_30, c_s60_1, c_s60_10, c_s60_11, c_s60_12, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_2, c_s62_100, c_s62_101, c_s62_110, c_s62_120, c_s62_130, c_s62_140, c_s62_150, c_s62_160]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s585_525, c_s585_526, c_s585_527, c_s585_528, c_s585_529, c_s585_530, c_s585_531, c_s585_532, c_s585_533, c_s585_534, c_s585_535, c_s585_536, c_s585_537, c_s585_540, c_s585_541, c_s585_542, c_s585_543, c_s585_600, c_s585_601, c_s585_605, c_s585_606, c_s585_607, c_s585_610, c_s585_611, c_s585_612, c_s585_613, c_s585_614, c_s585_615, c_s585_617, c_s585_618, c_s585_620, c_s585_621, c_s585_622, c_s585_626, c_s585_627, c_s585_628, c_s585_631, c_s585_632, c_s585_634, c_s585_635, c_s585_640, c_s585_641, c_s585_642, c_s585_645, c_s585_646, c_s585_647, c_s585_648, c_s585_650, c_s585_651, c_s585_652, c_s585_653, c_s585_655, c_s585_656, c_s585_657, c_s585_658, c_s585_700, c_s585_701].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s585_702, c_s585_703, c_s586_100, c_s586_101, c_s586_102, c_s586_103, c_s586_104, c_s586_105, c_s586_106, c_s586_107, c_s586_108, c_s586_109, c_s586_110, c_s586_111, c_s586_112, c_s586_113, c_s586_114, c_s586_115, c_s586_118, c_s586_200, c_s586_201, c_s586_202, c_s586_203, c_s586_210, c_s586_211, c_s586_212, c_s586_213, c_s586_214, c_s586_215, c_s586_216, c_s586_218, c_s586_219, c_s590_1, c_s590_2, c_s590_3, c_s590_4, c_s590_5, c_s590_6, c_s590_7, c_s590_8, c_s6_1, c_s6_10, c_s6_2, c_s6_20, c_s6_30, c_s60_1, c_s60_10, c_s60_11, c_s60_12, c_s60_13, c_s60_14, c_s60_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s60_16, c_s60_17, c_s60_2, c_s62_100, c_s62_101, c_s62_110, c_s62_120, c_s62_130, c_s62_140, c_s62_150, c_s62_160].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s585_525, c_s585_526, c_s585_527, c_s585_528, c_s585_529, c_s585_530, c_s585_531, c_s585_532, c_s585_533, c_s585_534, c_s585_535, c_s585_536, c_s585_537, c_s585_540, c_s585_541, c_s585_542, c_s585_543, c_s585_600, c_s585_601, c_s585_605, c_s585_606, c_s585_607, c_s585_610, c_s585_611, c_s585_612, c_s585_613, c_s585_614, c_s585_615, c_s585_617, c_s585_618, c_s585_620, c_s585_621, c_s585_622, c_s585_626, c_s585_627, c_s585_628, c_s585_631, c_s585_632, c_s585_634, c_s585_635, c_s585_640, c_s585_641, c_s585_642, c_s585_645, c_s585_646, c_s585_647, c_s585_648, c_s585_650].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s585_651, c_s585_652, c_s585_653, c_s585_655, c_s585_656, c_s585_657, c_s585_658, c_s585_700, c_s585_701, c_s585_702, c_s585_703, c_s586_100, c_s586_101, c_s586_102, c_s586_103, c_s586_104, c_s586_105, c_s586_106, c_s586_107, c_s586_108, c_s586_109, c_s586_110, c_s586_111, c_s586_112, c_s586_113, c_s586_114, c_s586_115, c_s586_118, c_s586_200, c_s586_201, c_s586_202, c_s586_203, c_s586_210, c_s586_211, c_s586_212, c_s586_213, c_s586_214, c_s586_215, c_s586_216, c_s586_218, c_s586_219, c_s590_1, c_s590_2, c_s590_3, c_s590_4, c_s590_5, c_s590_6, c_s590_7, c_s590_8, c_s6_1, c_s6_10, c_s6_2, c_s6_20].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s6_30, c_s60_1, c_s60_10, c_s60_11, c_s60_12, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_2, c_s62_100, c_s62_101, c_s62_110, c_s62_120, c_s62_130, c_s62_140, c_s62_150, c_s62_160].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T30.N8

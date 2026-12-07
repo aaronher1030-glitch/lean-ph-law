@@ -1090,7 +1090,7 @@ noncomputable def c_s200_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s200.7», "d/2", some 14⟩, rules := [{ kind := .definition, who := "administrative costs", what := "costs of obtaining credit report and using private debt collector", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s200.7», "e", some 15⟩, rules := [{ kind := .procedure, who := "Board", what := "apply partial debt payments to penalties/costs, then interest, then principal", quote := "" },
         { kind := .duty, who := "Board", what := "add accrued unpaid interest, penalties, and costs to new principal", cond := ["debtor in default enters new installment agreement"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s200.7», "f", some 16⟩, rules := [{ kind := .exemption, who := "RUIA debts", what := "interest, penalties, and administrative costs do not apply", refs := [⟨UsLaw.Usc.T45.«s352», "f", some 51⟩, ⟨UsLaw.Usc.T45.«s358», "g", some 137⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s200.7», "f", some 16⟩, rules := [{ kind := .exemption, who := "RUIA debts", what := "interest, penalties, and administrative costs do not apply", refs := [⟨UsLaw.Usc.T45.«s352», "f", some 53⟩, ⟨UsLaw.Usc.T45.«s358», "g", some 137⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s200.7», "g/1", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s200.7», "g/1/i", some 19⟩, rules := [{ kind := .duty, who := "Board", what := "waive collection of interest", cond := ["debt paid within 30 days after notice"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s200.7», "g/1/ii", some 20⟩, rules := [] },

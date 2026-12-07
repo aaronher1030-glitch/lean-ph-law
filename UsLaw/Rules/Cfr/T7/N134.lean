@@ -1808,13 +1808,13 @@ noncomputable def c_s1421_6 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "g", some 16⟩, rules := [{ kind := .effect, who := "producer", what := "loses beneficial interest upon receiving payment under contract giving payee title/control", exc := ["authorized under part 1425 or qualifying purchase option"], refs := [⟨UsLaw.Cfr.T7.«s1421.6», "g/1", some 17⟩, ⟨UsLaw.Cfr.T7.«s1421.6», "g/2", some 18⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "g/1", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "g/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1", some 20⟩, rules := [{ kind := .effect, who := "price selection contract provision", what := "does not cause loss of beneficial interest", refs := [⟨UsLaw.Cfr.T7.«s1421.6», "h/1/i", some 21⟩, ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/ii", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/i", some 21⟩, rules := [{ kind := .effect, who := "producer under deferred-price or forward contract", what := "loses beneficial interest upon earlier of payment receipt or contract delivery", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/ii", some 22⟩, rules := [{ kind := .effect, who := "producer", what := "retains beneficial interest if contract lacks restrictive or contradictory clauses", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/2", some 23⟩, rules := [{ kind := .effect, who := "authorized warehouse election storage provision", what := "does not result in loss of beneficial interest", refs := [⟨UsLaw.Cfr.T7.«s1421.103», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "i", some 24⟩, rules := [{ kind := .effect, who := "seed contract production with retained seed title", what := "eligible for MAL or LDP", cond := ["producer received no payment and did not deliver commodity"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1", some 21⟩, rules := [{ kind := .effect, who := "price selection contract provision", what := "does not cause loss of beneficial interest", refs := [⟨UsLaw.Cfr.T7.«s1421.6», "h/1/i", some 22⟩, ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/ii", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/i", some 22⟩, rules := [{ kind := .effect, who := "producer under deferred-price or forward contract", what := "loses beneficial interest upon earlier of payment receipt or contract delivery", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/1/ii", some 23⟩, rules := [{ kind := .effect, who := "producer", what := "retains beneficial interest if contract lacks restrictive or contradictory clauses", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "h/2", some 24⟩, rules := [{ kind := .effect, who := "authorized warehouse election storage provision", what := "does not result in loss of beneficial interest", refs := [⟨UsLaw.Cfr.T7.«s1421.103», "c", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s1421.6», "i", some 25⟩, rules := [{ kind := .effect, who := "seed contract production with retained seed title", what := "eligible for MAL or LDP", cond := ["producer received no payment and did not deliver commodity"], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s1421_7 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s1421.7»,

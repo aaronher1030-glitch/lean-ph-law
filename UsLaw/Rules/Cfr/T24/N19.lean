@@ -129,9 +129,9 @@ noncomputable def c_s982_613 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s982.613», "c", some 4⟩, rules := [{ kind := .effect, who := "family unit size", what := "zero or one bedroom", exc := ["there is a live-in aide"], quote := "family unit size is zero or" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s982.613», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "PHA", what := "count live-in aide in determining family unit size", cond := ["there is a live-in aide"], quote := "live-in aide must be counted in determining the family unit size. (2)" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s982.613», "c/2/i", some 9⟩, rules := [{ kind := .effect, who := "payment standard", what := "lower of schedule amount or pro-rata schedule amount", quote := "payment standard for a person who" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s982.613», "c/2/iii", some 10⟩, rules := [{ kind := .duty, who := "PHA", what := "count live-in aide in determining family unit size", cond := ["there is a live-in aide"], quote := "live-in aide must be counted in determining the family unit size." }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s982.613», "d", some 11⟩, rules := [{ kind := .effect, who := "utility allowance", what := "pro-rata portion of utility allowance for unit size", quote := "utility allowance for each assisted person" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 7, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T24.«s982.613», "c/2/iii", some 11⟩, rules := [{ kind := .duty, who := "PHA", what := "count live-in aide in determining family unit size", cond := ["there is a live-in aide"], quote := "live-in aide must be counted in determining the family unit size." }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s982.613», "d", some 12⟩, rules := [{ kind := .effect, who := "utility allowance", what := "pro-rata portion of utility allowance for unit size", quote := "utility allowance for each assisted person" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 7, some 9, some 11, some 12] }
 
 noncomputable def c_s982_614 : Coverage :=
   { sec := UsLaw.Cfr.T24.«s982.614»,

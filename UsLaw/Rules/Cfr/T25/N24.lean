@@ -951,14 +951,14 @@ noncomputable def c_s162_005 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s162.005», "a", some 0⟩, rules := [{ kind := .duty, who := "non-owner", what := "obtain lease before taking possession of Indian land", exc := ["authorized by agreement under § 162.006(b) or permit"], refs := [⟨UsLaw.Cfr.T25.«s162.006», "b", some 1⟩], quote := "must obtain a lease under this" },
         { kind := .duty, who := "fractional owner", what := "obtain lease from other trust or restricted owners", exc := ["all owners permitted possession without lease"], quote := "An Indian landowner of a fractional" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "sole owner", what := "not required to obtain lease to possess", cond := ["owns 100 percent of interests"], quote := "You do not need a lease" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "parent or guardian", what := "not required to obtain lease to possess", cond := ["child owns 100 percent of interests"], quote := "parent or guardian of a minor" },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "sole owner", what := "not required to obtain lease to possess", cond := ["owns 100 percent of interests"], quote := "You do not need a lease" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.005», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "parent or guardian", what := "not required to obtain lease to possess", cond := ["child owns 100 percent of interests"], quote := "parent or guardian of a minor" },
         { kind := .duty, who := "parent or guardian", what := "obtain lease to authorize continued possession", when := "child is no longer a minor", quote := "you must obtain a lease to" },
         { kind := .power, who := "BIA", what := "require evidence of direct benefit to minor", quote := "We may require you to provide" },
         { kind := .exemption, who := "Section 477 corporate entity", what := "not required to obtain lease to possess", cond := ["manages land under charter or tribal authorization"], refs := [⟨UsLaw.Usc.T25.«s477», "", none⟩], quote := "A 25 U.S.C. 477 corporate" },
         { kind := .duty, who := "Section 477 corporate entity", what := "record documents under §§ 162.343, 162.443, and 162.568", refs := [⟨UsLaw.Cfr.T25.«s162.343», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.443», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.568», "", none⟩], quote := "You must record documents in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+    worded := [some 0, some 3, some 4, some 5] }
 
 noncomputable def c_s162_006 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s162.006»,
@@ -966,12 +966,12 @@ noncomputable def c_s162_006 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s162.006», "a", some 0⟩, rules := [{ kind := .other, who := "part 162", what := "applies to leases under listed statutes", refs := [⟨UsLaw.Usc.T25.«s380», "", none⟩, ⟨UsLaw.Usc.T25.«s415», "a", some 0⟩, ⟨UsLaw.Usc.T25.«s4211», "", none⟩], quote := "This part applies to leases of" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "land use agreements under other authorities", what := "part 162 does not apply", quote := "This part does not apply to:" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "leases of water rights", what := "part 162 does not apply", exc := ["incorporated in lease of land itself"], quote := "Leases of water rights associated with" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "Section 477 and special act leases", what := "exempt from BIA approval requirement", refs := [⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T25.«s162.006», "b/3/ii", some 6⟩], quote := "following leases, which do not require" },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "leases of water rights", what := "part 162 does not apply", exc := ["incorporated in lease of land itself"], quote := "Leases of water rights associated with" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "Section 477 and special act leases", what := "exempt from BIA approval requirement", refs := [⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 12⟩, ⟨UsLaw.Cfr.T25.«s162.006», "b/3/ii", some 13⟩], quote := "following leases, which do not require" },
         { kind := .duty, who := "lessee", what := "record leases under §§ 162.343, 162.443, 162.568", refs := [⟨UsLaw.Cfr.T25.«s162.343», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.443», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.568», "", none⟩], quote := "you must record these leases in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/ii", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.006», "b/3/ii", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s162_007 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s162.007»,
@@ -1033,14 +1033,14 @@ noncomputable def c_s162_012 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩, rules := [{ kind := .duty, who := "prospective lessees", what := "obtain consent of required percentage of undivided interest", exc := ["in Alaska"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "Except in Alaska, the owners of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prospective lessees", what := "obtain consent of all Indian landowners in tract", scope := "Alaska", quote := "Leases in Alaska require consent of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/3", some 3⟩, rules := [{ kind := .effect, who := "prospective lessee consent", what := "included in required percentages if lessee is landowner", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.012», "a/2", some 2⟩], quote := "consent will be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4/i", some 5⟩, rules := [{ kind := .effect, who := "lease document", what := "binds all non-consenting owners if applicable percentage consented", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "binds all non-consenting owners to the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4/ii", some 6⟩, rules := [{ kind := .effect, who := "lease document", what := "does not bind non-consenting tribe except for fractional interest", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "will not bind a non-consenting Indian" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/5", some 7⟩, rules := [{ kind := .duty, who := "BIA", what := "determine tract owners and interests using records at submission date", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "determine the number of owners of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "b", some 8⟩, rules := [{ kind := .prohibition, who := "prospective lessees", what := "lease tribal land under assignment without tribal consent", quote := "may only be leased with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/2", some 6⟩, rules := [{ kind := .duty, who := "prospective lessees", what := "obtain consent of all Indian landowners in tract", scope := "Alaska", quote := "Leases in Alaska require consent of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/3", some 7⟩, rules := [{ kind := .effect, who := "prospective lessee consent", what := "included in required percentages if lessee is landowner", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.012», "a/2", some 6⟩], quote := "consent will be included in the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4/i", some 9⟩, rules := [{ kind := .effect, who := "lease document", what := "binds all non-consenting owners if applicable percentage consented", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "binds all non-consenting owners to the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/4/ii", some 10⟩, rules := [{ kind := .effect, who := "lease document", what := "does not bind non-consenting tribe except for fractional interest", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "will not bind a non-consenting Indian" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "a/5", some 11⟩, rules := [{ kind := .duty, who := "BIA", what := "determine tract owners and interests using records at submission date", refs := [⟨UsLaw.Cfr.T25.«s162.012», "a/1", some 1⟩], quote := "determine the number of owners of" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.012», "b", some 12⟩, rules := [{ kind := .prohibition, who := "prospective lessees", what := "lease tribal land under assignment without tribal consent", quote := "may only be leased with the" }] }],
+    worded := [some 0, some 1, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s162_013 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s162.013»,
@@ -1061,7 +1061,7 @@ noncomputable def c_s162_013 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/3", some 13⟩, rules := [{ kind := .power, who := "BIA", what := "give written consent for incapacitated individual lacking court-appointed guardian", refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩], quote := "found to be non compos mentis" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/4", some 14⟩, rules := [{ kind := .power, who := "BIA", what := "give written consent for orphaned minor lacking court-appointed guardian", refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩], quote := "orphaned minor who does not have" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/5", some 15⟩, rules := [{ kind := .power, who := "BIA", what := "give written consent for individual granting written power of attorney", refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩], quote := "given us a written power of" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/6", some 16⟩, rules := [{ kind := .power, who := "BIA", what := "give written consent for fractionated tract landowners", cond := ["notice given", "landowners fail to agree in 3 months", "land not used under section 162.005(b)(1)"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.005», "b/1", some 2⟩], quote := "consent to a lease on their" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/6", some 16⟩, rules := [{ kind := .power, who := "BIA", what := "give written consent for fractionated tract landowners", cond := ["notice given", "landowners fail to agree in 3 months", "land not used under section 162.005(b)(1)"], refs := [⟨UsLaw.Cfr.T25.«s162.012», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.005», "b/1", some 4⟩], quote := "consent to a lease on their" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/6/i", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/6/ii", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.013», "c/6/iii", some 19⟩, rules := [] }],

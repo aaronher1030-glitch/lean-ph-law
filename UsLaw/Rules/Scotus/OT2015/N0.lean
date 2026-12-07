@@ -66,7 +66,7 @@ noncomputable def c_14_1096 : Coverage :=
   { sec := UsLaw.Scotus.OT2015.«14-1096»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2015.«14-1096», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2015.«14-1096», "held", some 1⟩, rules := [{ kind := .definition, who := "immigration courts", what := "state offense missing only federal interstate commerce element is aggravated felony", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 185⟩], quote := "counts as a § 1101(a)(43) “aggravated felony”" }] },
+      { loc := ⟨UsLaw.Scotus.OT2015.«14-1096», "held", some 1⟩, rules := [{ kind := .definition, who := "immigration courts", what := "state offense missing only federal interstate commerce element is aggravated felony", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 187⟩], quote := "counts as a § 1101(a)(43) “aggravated felony”" }] },
       { loc := ⟨UsLaw.Scotus.OT2015.«14-1096», "held/a", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2015.«14-1096», "held/b", some 3⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3] }

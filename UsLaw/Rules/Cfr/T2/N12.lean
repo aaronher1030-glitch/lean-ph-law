@@ -161,8 +161,8 @@ noncomputable def c_s782_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s782.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow policies and procedures in 2 CFR part 182 subparts A-F", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s782.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow policies in 2 CFR part 182 as supplemented by this part", refs := [⟨UsLaw.Cfr.T2.«s782.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s782.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s782.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s782.505», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s782.30», "c", some 2⟩, rules := [{ kind := .effect, who := "unsupplemented OMB guidance in 2 CFR part 182", what := "USAID policies and procedures are same as OMB guidance", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s782.30», "c", some 6⟩, rules := [{ kind := .effect, who := "unsupplemented OMB guidance in 2 CFR part 182", what := "USAID policies and procedures are same as OMB guidance", quote := "" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s782_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s782.300»,
@@ -463,8 +463,8 @@ noncomputable def c_s902_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s902.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance in 2 CFR part 182 as implemented", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s902.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow supplemented guidance for specified sections in table", refs := [⟨UsLaw.Cfr.T2.«s902.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.505», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.605», "", none⟩, ⟨UsLaw.Cfr.T2.«s902.645», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s902.30», "c", some 2⟩, rules := [{ kind := .effect, who := "DOE", what := "applies unsupplemented OMB guidance for remaining sections of part 182", quote := "DOE policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s902.30», "c", some 8⟩, rules := [{ kind := .effect, who := "DOE", what := "applies unsupplemented OMB guidance for remaining sections of part 182", quote := "DOE policies and procedures are the" }] }],
+    worded := [some 0, some 1, some 8] }
 
 noncomputable def c_s902_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s902.300»,

@@ -719,14 +719,14 @@ noncomputable def c_s282_81 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1", some 4⟩, rules := [{ kind := .effect, who := "New Mexico provisions cited", what := "incorporated by reference into underground storage tank program", refs := [⟨UsLaw.Cfr.T40.«s282.81», "d/1/i/A", some 6⟩, ⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "New Mexico provisions cited in this paragraph" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/i/A", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/i/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii", some 8⟩, rules := [{ kind := .effect, who := "listed statutes and regulations", what := "legal basis for program implementation but not incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii/A", some 9⟩, ⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii/B", some 10⟩], quote := "not being incorporated by reference and" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii", some 8⟩, rules := [{ kind := .effect, who := "listed statutes and regulations", what := "legal basis for program implementation but not incorporated by reference", refs := [⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii/A", some 9⟩, ⟨UsLaw.Cfr.T40.«s282.81», "d/8", some 17⟩], quote := "not being incorporated by reference and" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/1/ii/B", some 10⟩, rules := [{ kind := .effect, who := "identified sections and rules", what := "not part of approved program and not incorporated by reference", quote := "broader in scope than the Federal program" },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.81», "d/8", some 17⟩, rules := [{ kind := .effect, who := "identified sections and rules", what := "not part of approved program and not incorporated by reference", quote := "broader in scope than the Federal program" },
         { kind := .effect, who := "Attorney General's Statement and revisions", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "referenced as part of the approved underground" },
         { kind := .effect, who := "Adequate Enforcement of Compliance", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "Adequate Enforcement of Compliance” submitted as" },
         { kind := .effect, who := "program description and submitted material", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "Program description. The program description" },
         { kind := .effect, who := "Memorandum of Agreement", what := "referenced as part of approved program though not incorporated", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "Memorandum of Agreement between EPA Region 6" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 17] }
 
 noncomputable def c_s282_83 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s282.83»,
@@ -872,17 +872,17 @@ noncomputable def c_s282_88 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii", some 8⟩, rules := [{ kind := .effect, who := "specified statutes and regulations", what := "are not incorporated by reference for enforcement purposes", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/3", some 16⟩, rules := [{ kind := .effect, who := "specified provisions", what := "are not part of approved program nor incorporated", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/A/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s282.88», "d/1/ii/B/3", some 17⟩, rules := [{ kind := .effect, who := "specified provisions", what := "are not part of approved program nor incorporated", quote := "" },
         { kind := .effect, who := "Attorney General's Statement", what := "is referenced as part of approved program", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "" },
         { kind := .effect, who := "Demonstration of Adequate Enforcement Procedures", what := "is referenced as part of approved program", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "" },
         { kind := .effect, who := "program description and other material", what := "are referenced as part of approved program", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "" },
         { kind := .effect, who := "Memorandum of Agreement", what := "is referenced as part of approved program", refs := [⟨UsLaw.Usc.T42.«s6991», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s282_89 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s282.89»,

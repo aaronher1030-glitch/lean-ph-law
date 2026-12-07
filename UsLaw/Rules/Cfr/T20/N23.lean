@@ -171,8 +171,8 @@ noncomputable def c_s703_2 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s703.2»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s703.2», "a", some 0⟩, rules := [{ kind := .duty, who := "submitting person", what := "submit required information on authorized forms without unapproved modifications", quote := "must be submitted on forms the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s703.2», "b", some 1⟩, rules := [{ kind := .other, who := "OWCP", what := "forms are available for public inspection, at district offices, online", quote := "Copies of the forms listed in" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s703.2», "b", some 8⟩, rules := [{ kind := .other, who := "OWCP", what := "forms are available for public inspection, at district offices, online", quote := "Copies of the forms listed in" }] }],
+    worded := [some 0, some 8] }
 
 noncomputable def c_s703_201 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s703.201»,

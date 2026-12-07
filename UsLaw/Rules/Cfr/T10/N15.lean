@@ -1234,14 +1234,14 @@ noncomputable def c_s71_99 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T10.«s71.99», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "obtain injunction or court order to prevent statutory/regulatory violation", refs := [⟨UsLaw.Cfr.T10.«s71.99», "a/1", some 1⟩, ⟨UsLaw.Cfr.T10.«s71.99», "a/2", some 2⟩], quote := "The Commission may obtain an injunction or other" }] },
       { loc := ⟨UsLaw.Cfr.T10.«s71.99», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T10.«s71.99», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "obtain court order for payment of civil penalty under section 234", refs := [⟨UsLaw.Cfr.T10.«s71.99», "b/1", some 4⟩, ⟨UsLaw.Cfr.T10.«s71.99», "b/2", some 9⟩], quote := "The Commission may obtain a court order for" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/2", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "obtain court order for payment of civil penalty under section 234", refs := [⟨UsLaw.Cfr.T10.«s71.99», "b/1", some 5⟩, ⟨UsLaw.Cfr.T10.«s71.99», "b/2", some 10⟩], quote := "The Commission may obtain a court order for" }] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/1/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T10.«s71.99», "b/2", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s710_1 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s710.1»,

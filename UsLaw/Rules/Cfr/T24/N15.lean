@@ -124,7 +124,7 @@ noncomputable def c_s906_9 : Coverage :=
 noncomputable def c_s907_1 : Coverage :=
   { sec := UsLaw.Cfr.T24.«s907.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T24.«s907.1», "", none⟩, rules := [{ kind := .purpose, who := "HUD", what := "provide criteria and procedures for default", refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A", some 65⟩], quote := "This part provides the criteria" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s907.1», "", none⟩, rules := [{ kind := .purpose, who := "HUD", what := "provide criteria and procedures for default", refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A", some 68⟩], quote := "This part provides the criteria" }] }],
     worded := [none] }
 
 noncomputable def c_s907_3 : Coverage :=
@@ -164,14 +164,14 @@ noncomputable def c_s907_5 : Coverage :=
 noncomputable def c_s907_7 : Coverage :=
   { sec := UsLaw.Cfr.T24.«s907.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "a", some 0⟩, rules := [{ kind := .power, who := "HUD", what := "take actions or provide technical assistance", exc := ["default by troubled under (c)"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3", some 64⟩, ⟨UsLaw.Cfr.T24.«s907.7», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "a", some 0⟩, rules := [{ kind := .power, who := "HUD", what := "take actions or provide technical assistance", exc := ["default by troubled under (c)"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3", some 67⟩, ⟨UsLaw.Cfr.T24.«s907.7», "c", some 5⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "a/3", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "b", some 4⟩, rules := [{ kind := .power, who := "HUD", what := "take remedies sequentially or simultaneously combined", refs := [⟨UsLaw.Cfr.T24.«s907.7», "a", some 0⟩], quote := "HUD may take any of" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "c/1", some 6⟩, rules := [{ kind := .duty, who := "HUD", what := "petition for receiver", cond := ["troubled PHA has >= 1250 units"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A/ii", some 67⟩, ⟨UsLaw.Cfr.T24.«s902.83», "b", some 4⟩], quote := "HUD shall petition for the" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "c/2", some 7⟩, rules := [{ kind := .duty, who := "HUD", what := "petition for receiver or take possession", cond := ["troubled PHA has < 1250 units"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A/ii", some 67⟩, ⟨UsLaw.Usc.T42.«s1437d», "j/3/A/iv", some 69⟩, ⟨UsLaw.Cfr.T24.«s902.83», "b", some 4⟩], quote := "HUD shall either petition for" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "c/1", some 6⟩, rules := [{ kind := .duty, who := "HUD", what := "petition for receiver", cond := ["troubled PHA has >= 1250 units"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A/ii", some 70⟩, ⟨UsLaw.Cfr.T24.«s902.83», "b", some 4⟩], quote := "HUD shall petition for the" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s907.7», "c/2", some 7⟩, rules := [{ kind := .duty, who := "HUD", what := "petition for receiver or take possession", cond := ["troubled PHA has < 1250 units"], refs := [⟨UsLaw.Usc.T42.«s1437d», "j/3/A/ii", some 70⟩, ⟨UsLaw.Usc.T42.«s1437d», "j/3/A/iv", some 72⟩, ⟨UsLaw.Cfr.T24.«s902.83», "b", some 4⟩], quote := "HUD shall either petition for" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "d", some 8⟩, rules := [{ kind := .duty, who := "HUD", what := "continue resident services uninterrupted to extent feasible", refs := [⟨UsLaw.Cfr.T24.«s907.7», "d", some 8⟩], quote := "all services to residents will" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s907.7», "e", some 9⟩, rules := [{ kind := .power, who := "HUD", what := "limit remedies to specific operational areas", refs := [⟨UsLaw.Cfr.T24.«s907.7», "e", some 9⟩], quote := "HUD may limit remedies under" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }

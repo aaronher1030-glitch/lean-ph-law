@@ -2020,8 +2020,12 @@ noncomputable def c_s831c : Coverage :=
       { loc := ⟨UsLaw.Usc.T16.«s831c», "i", some 8⟩, rules := [{ kind := .power, who := "Corporation", what := "acquire real estate for dams, power houses, and structures", quote := "acquire real estate for the construction" }] },
       { loc := ⟨UsLaw.Usc.T16.«s831c», "j", some 9⟩, rules := [{ kind := .power, who := "Corporation", what := "construct dams, reservoirs, and power installations in Tennessee River", quote := "construct such dams, and reservoirs, in" }] },
       { loc := ⟨UsLaw.Usc.T16.«s831c», "k", some 10⟩, rules := [{ kind := .power, who := "Corporation", what := "convey real property interests in name of United States", quote := "power in the name of the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s831c», "l", some 11⟩, rules := [{ kind := .power, who := "Corporation", what := "advise and cooperate in readjustment of displaced population", quote := "advise and cooperate in the readjustment" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Usc.T16.«s831c», "k/a", some 11⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s831c», "k/b", some 12⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s831c», "k/c", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s831c», "k/d", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s831c», "l", some 15⟩, rules := [{ kind := .power, who := "Corporation", what := "advise and cooperate in readjustment of displaced population", quote := "advise and cooperate in the readjustment" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s831c_1 : Coverage :=
   { sec := UsLaw.Usc.T16.«s831c–1»,

@@ -898,13 +898,13 @@ noncomputable def c_s150_940 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s150.940»,
     items := [
       { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "safety zone for LOOP established", quote := "safety zone for LOOP is as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2/i", some 3⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "area to be avoided within LOOP safety zone", scope := "around pumping platform complex", quote := "area encompassed within a circle having" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2/ii", some 4⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "six areas to be avoided around SPMs", scope := "around each SPM", quote := "six areas encompassed within a circle" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/3", some 5⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "anchorage area within LOOP safety zone", quote := "anchorage area within the safety zone" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "b", some 6⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "safety zones, NAAs, and ATBA for NEGDWP", quote := "safety zones for the NEGDWP consist" },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2/i", some 16⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "area to be avoided within LOOP safety zone", scope := "around pumping platform complex", quote := "area encompassed within a circle having" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/2/ii", some 17⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "six areas to be avoided around SPMs", scope := "around each SPM", quote := "six areas encompassed within a circle" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "a/3", some 18⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "anchorage area within LOOP safety zone", quote := "anchorage area within the safety zone" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "b", some 19⟩, rules := [{ kind := .establishment, who := "Coast Guard", what := "safety zones, NAAs, and ATBA for NEGDWP", quote := "safety zones for the NEGDWP consist" },
         { kind := .prohibition, who := "any person or vessel", what := "not enter NEGDWP safety zones", exc := ["authorized by COTP Boston"], refs := [⟨UsLaw.Cfr.T33.«s165.23», "", none⟩], quote := "no person or vessel may enter" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "b/4/ii", some 12⟩, rules := [{ kind := .permission, who := "tankers and support vessels", what := "enter and move within NEGDWP safety zones", refs := [⟨UsLaw.Cfr.T33.«s148.5», "", none⟩, ⟨UsLaw.Cfr.T33.«s150.340», "", none⟩, ⟨UsLaw.Cfr.T33.«s150.345», "", none⟩], quote := "authorized to enter and move within" },
+      { loc := ⟨UsLaw.Cfr.T33.«s150.940», "b/4/ii", some 32⟩, rules := [{ kind := .permission, who := "tankers and support vessels", what := "enter and move within NEGDWP safety zones", refs := [⟨UsLaw.Cfr.T33.«s148.5», "", none⟩, ⟨UsLaw.Cfr.T33.«s150.340», "", none⟩, ⟨UsLaw.Cfr.T33.«s150.345», "", none⟩], quote := "authorized to enter and move within" },
         { kind := .duty, who := "vessel operator", what := "contact COTP to obtain permission before entering zone", scope := "NEGDWP safety zone", quote := "must contact the COTP" },
         { kind := .duty, who := "vessel operator", what := "comply with all directions given by COTP", scope := "NEGDWP safety zone", quote := "must comply with all directions given" },
         { kind := .prohibition, who := "vessel other than support vessel or tanker", what := "not anchor in NEGDWP no anchoring areas", scope := "NEGDWP no anchoring area", quote := "No vessel, other than a support" },
@@ -914,7 +914,7 @@ noncomputable def c_s150_940 : Coverage :=
         { kind := .duty, who := "vessel operator", what := "contact COTP to obtain permission before entering zone", scope := "Neptune safety zone", quote := "must contact the COTP or the" },
         { kind := .duty, who := "vessel operator", what := "comply with all directions given by COTP", scope := "Neptune safety zone", quote := "must comply with all directions given" },
         { kind := .prohibition, who := "vessel other than LNGC or support vessel", what := "not anchor in Neptune no anchoring areas", scope := "Neptune no anchoring area", quote := "No vessel, other than an LNGC" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 12] }
+    worded := [some 1, some 15, some 16, some 17, some 18, some 19, some 32] }
 
 noncomputable def c_s151_01 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s151.01»,

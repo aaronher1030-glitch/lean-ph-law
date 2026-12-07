@@ -775,9 +775,9 @@ noncomputable def c_s1600_23 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Foundation", what := "respond to request after consultation", cond := ["Foundation not best able to process record"], quote := "" },
         { kind := .procedure, who := "Foundation", what := "refer responsibility for responding to originating agency", cond := ["Foundation not best able to process record", "originating agency subject to Privacy Act"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "d", some 4⟩, rules := [{ kind := .duty, who := "Foundation", what := "notify requester of referral and agencies involved", cond := ["Foundation refers responsibility to another agency"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "e", some 5⟩, rules := [{ kind := .procedure, who := "Foundation", what := "handle consultations and referrals by initial receipt date", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "d", some 5⟩, rules := [{ kind := .duty, who := "Foundation", what := "notify requester of referral and agencies involved", cond := ["Foundation refers responsibility to another agency"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1600.23», "e", some 6⟩, rules := [{ kind := .procedure, who := "Foundation", what := "handle consultations and referrals by initial receipt date", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
 
 noncomputable def c_s1600_24 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1600.24»,

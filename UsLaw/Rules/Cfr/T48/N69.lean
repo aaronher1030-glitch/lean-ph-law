@@ -1810,9 +1810,9 @@ noncomputable def c_s9903_302_3 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s9903.302-3»,
     items := [
       { loc := ⟨UsLaw.Cfr.T48.«s9903.302-3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s9903.302-3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s9903.302-3», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T48.«s9903.302-3», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s9903.302-3», "c", some 7⟩, rules := [] }],
+    worded := [some 0, some 3, some 7] }
 
 noncomputable def c_s9903_302_4 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s9903.302-4»,

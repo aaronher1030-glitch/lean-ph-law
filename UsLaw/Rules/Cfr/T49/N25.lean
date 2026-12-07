@@ -315,7 +315,7 @@ noncomputable def c_s271_109 : Coverage :=
         { kind := .duty, who := "voluntarily-compliant railroad", what := "adopt technology implementation plan", when := "within 3 years after plan approval", quote := "voluntarily-compliant railroad shall conduct a" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s271.109», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "conduct technology analysis evaluating safety, feasibility, costs, and benefits", quote := "evaluate current, new, or novel technologies" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s271.109», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "develop and update 10-year technology implementation plan", quote := "develop, and periodically update as necessary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s271.109», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with PTC implementation schedule if electing PTC", exc := ["required by part 236 subpart I"], refs := [⟨UsLaw.Cfr.T49.«s236.1005», "b/7", some 46⟩], quote := "comply with a schedule for implementation" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s271.109», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with PTC implementation schedule if electing PTC", exc := ["required by part 236 subpart I"], refs := [⟨UsLaw.Cfr.T49.«s236.1005», "b/7", some 49⟩], quote := "comply with a schedule for implementation" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
 noncomputable def c_s271_11 : Coverage :=

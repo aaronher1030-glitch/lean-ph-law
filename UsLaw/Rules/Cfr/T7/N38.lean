@@ -2186,13 +2186,13 @@ noncomputable def c_s250_39 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s250.39»,
     items := [
       { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩, rules := [{ kind := .power, who := "Food and Nutrition Service", what := "waive part 250 requirements for demonstration projects", quote := "may waive any of the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a/1", some 1⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include contract approval policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Contract approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a/2", some 2⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include monitoring and review policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Monitoring and review of processing activities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a/3", some 3⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include recordkeeping and reporting policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Recordkeeping and reporting requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a/4", some 4⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include inventory control policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Inventory controls" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "a/5", some 5⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include refund application policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Refund applications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "c", some 6⟩, rules := [{ kind := .other, who := "public", what := "guidance or information relating to processing is on FNS website or FNS", quote := "Guidance or information relating to the processing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "b/1", some 2⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include contract approval policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Contract approval" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "b/2", some 3⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include monitoring and review policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Monitoring and review of processing activities" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "b/3", some 4⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include recordkeeping and reporting policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Recordkeeping and reporting requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "b/4", some 5⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include inventory control policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Inventory controls" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "b/5", some 6⟩, rules := [{ kind := .duty, who := "distributing agencies", what := "include refund application policies in processing manual", refs := [⟨UsLaw.Cfr.T7.«s250.39», "a", some 0⟩], quote := "Refund applications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s250.39», "c", some 7⟩, rules := [{ kind := .other, who := "public", what := "guidance or information relating to processing is on FNS website or FNS", quote := "Guidance or information relating to the processing" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s250_4 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s250.4»,

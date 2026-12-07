@@ -248,7 +248,7 @@ noncomputable def c_s1_108_i__0 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/1", some 1⟩, rules := [{ kind := .definition, who := "acquisition", what := "transactions including cash purchase, debt exchange, contribution, forgiveness", refs := [⟨UsLaw.Cfr.T26.«s1.108-2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/2", some 2⟩, rules := [{ kind := .definition, who := "applicable debt instrument", what := "debt instrument issued by C corporation or in business", refs := [⟨UsLaw.Cfr.T26.«s1.1502-13», "g/2/ii", some 335⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/2", some 2⟩, rules := [{ kind := .definition, who := "applicable debt instrument", what := "debt instrument issued by C corporation or in business", refs := [⟨UsLaw.Cfr.T26.«s1.1502-13», "g/2/ii", some 342⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/3", some 3⟩, rules := [{ kind := .definition, who := "C corporation issuer", what := "C corporation issuing debt with deferred OID deduction", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/4", some 4⟩, rules := [{ kind := .definition, who := "C corporation partner", what := "C corporation partner of electing or related partnership", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.108(i)-0», "a/5", some 5⟩, rules := [{ kind := .definition, who := "COD income", what := "discharge of indebtedness income under section 61 or 108", refs := [⟨UsLaw.Usc.T26.«s61», "a/12", some 12⟩, ⟨UsLaw.Usc.T26.«s108», "a", some 0⟩], quote := "" }] },

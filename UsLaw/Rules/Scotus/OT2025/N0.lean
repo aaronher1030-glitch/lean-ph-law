@@ -350,7 +350,7 @@ noncomputable def c_24_777 : Coverage :=
       { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "facts", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "held", some 1⟩, rules := [{ kind := .procedure, who := "courts of appeals", what := "apply substantial-evidence review to agency persecution determinations", refs := [⟨UsLaw.Usc.T8.«s1252», "b/4/B", some 25⟩], quote := "requires application of the substantial-evidence standard" }] },
       { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "held/a", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "held/b", some 3⟩, rules := [{ kind := .procedure, who := "courts of appeals", what := "review agency persecution determinations under substantial-evidence standard", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 184⟩, ⟨UsLaw.Usc.T8.«s1252», "b/4/B", some 25⟩], quote := "receives substantial-evidence review" }] },
+      { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "held/b", some 3⟩, rules := [{ kind := .procedure, who := "courts of appeals", what := "review agency persecution determinations under substantial-evidence standard", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 186⟩, ⟨UsLaw.Usc.T8.«s1252», "b/4/B", some 25⟩], quote := "receives substantial-evidence review" }] },
       { loc := ⟨UsLaw.Scotus.OT2025.«24-777», "held/c", some 4⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 

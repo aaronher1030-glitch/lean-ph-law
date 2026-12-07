@@ -1439,7 +1439,7 @@ noncomputable def c_s2310_3_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "b/1", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw lands for desirable time for resource use", amt := "less than 5,000 acres", refs := [⟨UsLaw.Usc.T43.«s1714», "", none⟩], quote := "For such time as the Secretary" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "b/2", some 5⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw lands for up to 20 years for non-resource uses", amt := "less than 5,000 acres; max 20 years", refs := [⟨UsLaw.Usc.T43.«s1714», "", none⟩], quote := "not more than 20 years for" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "b/3", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "withdraw lands for up to 5 years for congressional consideration", amt := "less than 5,000 acres; max 5 years", refs := [⟨UsLaw.Usc.T43.«s1714», "", none⟩], quote := "not more than 5 years to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "make emergency withdrawal for not more than 3 years", amt := "max 3 years", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 11⟩], quote := "may be made for not more" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "make emergency withdrawal for not more than 3 years", amt := "max 3 years", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 23⟩], quote := "may be made for not more" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2310.3-4», "d", some 8⟩, rules := [{ kind := .permission, who := "Secretary", what := "extend specific duration withdrawals", exc := ["emergency withdrawals"], refs := [⟨UsLaw.Cfr.T43.«s2310.4», "", none⟩], quote := "withdrawals of specific duration may be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
@@ -1461,23 +1461,23 @@ noncomputable def c_s2310_3_6 : Coverage :=
 noncomputable def c_s2310_4 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s2310.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2310.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "review discretionary withdrawals of specific duration", when := "at least 2 years before expiration", refs := [⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 7⟩, ⟨UsLaw.Usc.T43.«s1714», "f", some 12⟩, ⟨UsLaw.Cfr.T43.«s2310.1-2», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2310.3-2», "b", some 1⟩], quote := "shall be reviewed by the Secretary" },
+      { loc := ⟨UsLaw.Cfr.T43.«s2310.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "review discretionary withdrawals of specific duration", when := "at least 2 years before expiration", refs := [⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 19⟩, ⟨UsLaw.Usc.T43.«s1714», "f", some 24⟩, ⟨UsLaw.Cfr.T43.«s2310.1-2», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2310.3-2», "b", some 1⟩], quote := "shall be reviewed by the Secretary" },
         { kind := .duty, who := "benefitting department, agency, or office", what := "provide Secretary required information in withdrawal extension application", when := "when requested", refs := [⟨UsLaw.Cfr.T43.«s2310.1-2», "c", some 2⟩, ⟨UsLaw.Cfr.T43.«s2310.3-2», "b", some 1⟩], quote := "shall promptly provide the Secretary" },
         { kind := .effect, who := "delinquency in responding to request", what := "constitute ground for not extending the withdrawal", quote := "shall constitute a ground for not" },
         { kind := .power, who := "Secretary", what := "extend or further extend discretionary withdrawals", cond := ["compliant", "purpose requires extension", "duration within original"], quote := "withdrawals may be extended or further" },
-        { kind := .duty, who := "Secretary", what := "comply with statutory provisions in allowing extension", refs := [⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 7⟩], quote := "the Secretary shall comply with the" },
-        { kind := .duty, who := "Secretary", what := "report promptly on extension decision to specified congressional committees", refs := [⟨UsLaw.Usc.T43.«s1714», "f", some 12⟩], quote := "the Secretary shall report promptly on" }] },
+        { kind := .duty, who := "Secretary", what := "comply with statutory provisions in allowing extension", refs := [⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 19⟩], quote := "the Secretary shall comply with the" },
+        { kind := .duty, who := "Secretary", what := "report promptly on extension decision to specified congressional committees", refs := [⟨UsLaw.Usc.T43.«s1714», "f", some 24⟩], quote := "the Secretary shall report promptly on" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2310.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "extend or reextend National Wildlife Refuge System withdrawal", cond := ["Secretary determines not to extend"], when := "until terminated by Act of Congress", quote := "the Secretary shall nevertheless extend or" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s2310_5 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s2310.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s2310.5», "a", some 0⟩, rules := [{ kind := .effect, who := "emergency withdrawal under 43 U.S.C. 1714(e)", what := "is made immediately and limited in scope and duration", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 11⟩], quote := "will be made immediately and will" },
+      { loc := ⟨UsLaw.Cfr.T43.«s2310.5», "a", some 0⟩, rules := [{ kind := .effect, who := "emergency withdrawal under 43 U.S.C. 1714(e)", what := "is made immediately and limited in scope and duration", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 23⟩], quote := "will be made immediately and will" },
         { kind := .effect, who := "emergency withdrawal", what := "is effective when signed and capped at 3 years", quote := "will be effective when signed" },
         { kind := .prohibition, who := "Secretary", what := "extend an emergency withdrawal", quote := "may not be extended by the" },
-        { kind := .effect, who := "application to continue emergency withdrawal lands", what := "subject to specified sections of 43 U.S.C. 1714", refs := [⟨UsLaw.Usc.T43.«s1714», "b/1", some 2⟩, ⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 7⟩], quote := "Such applications will be subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s2310.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "send withdrawal notice to specified congressional committees", when := "same day withdrawal is signed", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 11⟩], quote := "the Secretary must, on the same" }] },
+        { kind := .effect, who := "application to continue emergency withdrawal lands", what := "subject to specified sections of 43 U.S.C. 1714", refs := [⟨UsLaw.Usc.T43.«s1714», "b/1", some 2⟩, ⟨UsLaw.Usc.T43.«s1714», "c", some 4⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 19⟩], quote := "Such applications will be subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s2310.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "send withdrawal notice to specified congressional committees", when := "same day withdrawal is signed", refs := [⟨UsLaw.Usc.T43.«s1714», "e", some 23⟩], quote := "the Secretary must, on the same" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s2310.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "forward report to specified congressional committees", when := "within 90 days after filing notice", refs := [⟨UsLaw.Usc.T43.«s1714», "c/2", some 6⟩], quote := "The Secretary must forward a report" }] }],
     worded := [some 0, some 1, some 2] }
 

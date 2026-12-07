@@ -1792,9 +1792,9 @@ noncomputable def c_s891_202 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s891.202»,
     items := [
       { loc := ⟨UsLaw.Cfr.T5.«s891.202», "a", some 0⟩, rules := [{ kind := .definition, who := "month", what := "includes 4-week period for which non-survivor receives compensation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s891.202», "b", some 1⟩, rules := [{ kind := .duty, who := "retired employee", what := "change election in accordance with table of required changes", refs := [⟨UsLaw.Cfr.T5.«s891.202», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T5.«s891.202», "c", some 2⟩, rules := [{ kind := .permission, who := "annuitant", what := "change election at any time in accordance with table", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T5.«s891.202», "b", some 1⟩, rules := [{ kind := .duty, who := "retired employee", what := "change election in accordance with table of required changes", refs := [⟨UsLaw.Cfr.T5.«s891.202», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s891.202», "c", some 5⟩, rules := [{ kind := .permission, who := "annuitant", what := "change election at any time in accordance with table", quote := "" }] }],
+    worded := [some 0, some 1, some 5] }
 
 noncomputable def c_s891_301 : Coverage :=
   { sec := UsLaw.Cfr.T5.«s891.301»,

@@ -75,23 +75,23 @@ noncomputable def c_s356_13 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s356.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "competitive bidder", what := "report net long position", cond := ["total bids plus net long position equals or exceeds threshold"], refs := [⟨UsLaw.Cfr.T31.«s356.10», "", none⟩], quote := "must report your net long position when" },
         { kind := .duty, who := "competitive bidder", what := "report zero", cond := ["total bids reach threshold", "no position or net short position held"], quote := "you must report a zero" },
         { kind := .permission, who := "competitive bidder", what := "report nothing or report net long position", cond := ["total bids plus net long position is below threshold"], quote := "may either report nothing (leave the" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bidder", what := "report net long position figure only once", cond := ["bidder has more than one bid"], quote := "must report that figure only once" },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "a/2", some 5⟩, rules := [{ kind := .duty, who := "bidder", what := "report net long position figure only once", cond := ["bidder has more than one bid"], quote := "must report that figure only once" },
         { kind := .duty, who := "customer", what := "report net long position figure through only one institution or dealer", refs := [⟨UsLaw.Cfr.T31.«s356.14», "d", some 6⟩], quote := "report that figure through only one" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "b", some 3⟩, rules := [{ kind := .duty, who := "bidder", what := "calculate net long position as of one half-hour prior to closing", quote := "must calculate your net long position" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c", some 4⟩, rules := [{ kind := .effect, who := "net long position", what := "sum total of par amounts of specified holdings and positions", refs := [⟨UsLaw.Cfr.T31.«s356.13», "c/1", some 5⟩, ⟨UsLaw.Cfr.T31.«s356.13», "c/2", some 6⟩, ⟨UsLaw.Cfr.T31.«s356.13», "c/3", some 7⟩, ⟨UsLaw.Cfr.T31.«s356.13», "d", some 11⟩], quote := "net long position is the sum" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d", some 11⟩, rules := [{ kind := .permission, who := "bidder", what := "subtract exclusion amount from holdings of outstanding securities and STRIPS", cond := ["in a reopening of outstanding security"], refs := [⟨UsLaw.Cfr.T31.«s356.13», "d/1", some 12⟩, ⟨UsLaw.Cfr.T31.«s356.13», "d/2", some 13⟩], quote := "may subtract the exclusion amount stated" },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "b", some 6⟩, rules := [{ kind := .duty, who := "bidder", what := "calculate net long position as of one half-hour prior to closing", quote := "must calculate your net long position" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c", some 7⟩, rules := [{ kind := .effect, who := "net long position", what := "sum total of par amounts of specified holdings and positions", refs := [⟨UsLaw.Cfr.T31.«s356.13», "c/1", some 8⟩, ⟨UsLaw.Cfr.T31.«s356.13», "c/2", some 9⟩, ⟨UsLaw.Cfr.T31.«s356.13», "c/3", some 10⟩, ⟨UsLaw.Cfr.T31.«s356.13», "d", some 14⟩], quote := "net long position is the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "c/3/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d", some 14⟩, rules := [{ kind := .permission, who := "bidder", what := "subtract exclusion amount from holdings of outstanding securities and STRIPS", cond := ["in a reopening of outstanding security"], refs := [⟨UsLaw.Cfr.T31.«s356.13», "d/1", some 15⟩, ⟨UsLaw.Cfr.T31.«s356.13», "d/2", some 16⟩], quote := "may subtract the exclusion amount stated" },
         { kind := .prohibition, who := "bidder", what := "take exclusion if combined holdings are zero or less", cond := ["combined holdings are zero or less"], quote := "You may not take the exclusion" },
         { kind := .duty, who := "bidder", what := "include holdings exceeding exclusion amount in net long position calculation", cond := ["bidder takes optional exclusion"], quote := "must include any holdings that exceed" },
         { kind := .prohibition, who := "bidder", what := "include combined holdings in calculation as a negative number", quote := "cannot be included in the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d/2", some 13⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.13», "d/2", some 16⟩, rules := [] }],
+    worded := [some 1, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s356_14 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s356.14»,
@@ -117,19 +117,19 @@ noncomputable def c_s356_15 : Coverage :=
         { kind := .definition, who := "investment discretion", what := "determining what, how many, and when securities are purchased or sold", quote := "investment discretion if it determines what" },
         { kind := .effect, who := "employee or supervisee", what := "deemed part of the investment adviser", quote := "consider a person that is employed" },
         { kind := .effect, who := "bids or positions of controlled accounts", what := "deemed separate from associated person or entity under bidder categories", quote := "bids or positions of controlled accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "b/1", some 2⟩, rules := [{ kind := .permission, who := "investment adviser", what := "bid in own name or name of controlled account", quote := "two options for whose name to" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "investment adviser", what := "bid for controlled account noncompetitively and competitively in same auction", quote := "may not bid for a controlled" },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "b/1", some 2⟩, rules := [{ kind := .permission, who := "investment adviser", what := "bid in own name or name of controlled account", refs := [⟨UsLaw.Cfr.T31.«s356.15», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T31.«s356.15», "b/1/ii", some 4⟩], quote := "two options for whose name to" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "investment adviser", what := "bid for controlled account noncompetitively and competitively in same auction", quote := "may not bid for a controlled" },
         { kind := .effect, who := "controlled account", what := "be subject to award limitations", cond := ["investment adviser bids competitively in controlled account name"], refs := [⟨UsLaw.Cfr.T31.«s356.22», "b", some 1⟩], quote := "subject to the award limitations of" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "c", some 4⟩, rules := [{ kind := .duty, who := "investment adviser", what := "calculate bids and positions for net long position reporting", cond := ["bidding competitively"], refs := [⟨UsLaw.Cfr.T31.«s356.13», "a", some 0⟩], quote := "must calculate the amount of its" },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "c", some 6⟩, rules := [{ kind := .duty, who := "investment adviser", what := "calculate bids and positions for net long position reporting", cond := ["bidding competitively"], refs := [⟨UsLaw.Cfr.T31.«s356.13», "a", some 0⟩], quote := "must calculate the amount of its" },
         { kind := .duty, who := "investment adviser", what := "report reportable net long position in connection with only one bid", refs := [⟨UsLaw.Cfr.T31.«s356.13», "a", some 0⟩], quote := "report it as a total in" },
-        { kind := .duty, who := "investment adviser", what := "include net long position for own account in calculation", quote := "that position must be included in" },
-        { kind := .duty, who := "investment adviser", what := "include controlled account net long position in calculation", cond := ["competitive bid is for controlled account"], quote := "any net long position of that" },
-        { kind := .duty, who := "investment adviser", what := "include controlled account net long position of $100 million or more", cond := ["not bidding competitively for controlled account"], amt := "$100,000,000", quote := "that position must be included in" },
-        { kind := .permission, who := "investment adviser", what := "exclude controlled account net long position under $100 million", cond := ["not bidding competitively for controlled account"], amt := "$100,000,000", quote := "that position may be excluded from" },
-        { kind := .duty, who := "investment adviser", what := "exclude all net short positions of controlled accounts under $100 million", cond := ["any net long position is excluded"], amt := "$100,000,000", quote := "all net short positions of controlled" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "d", some 5⟩, rules := [{ kind := .effect, who := "investment adviser", what := "deemed to certify compliance and accuracy of controlled account bids", when := "bidding for a controlled account", quote := "deem the investment adviser to have" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "e", some 6⟩, rules := [{ kind := .duty, who := "investment adviser", what := "prorate awards at high yield, discount rate, or discount margin", cond := ["submitting competitive bids for controlled accounts"], refs := [⟨UsLaw.Cfr.T31.«s356.21», "", none⟩], quote := "responsible for prorating any awards at" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+        { kind := .duty, who := "investment adviser", what := "include net long position for own account in calculation", refs := [⟨UsLaw.Cfr.T31.«s356.15», "c/1", some 7⟩], quote := "that position must be included in" },
+        { kind := .duty, who := "investment adviser", what := "include controlled account net long position in calculation", cond := ["competitive bid is for controlled account"], refs := [⟨UsLaw.Cfr.T31.«s356.15», "c/2", some 8⟩], quote := "any net long position of that" },
+        { kind := .duty, who := "investment adviser", what := "include controlled account net long position of $100 million or more", cond := ["not bidding competitively for controlled account"], amt := "$100,000,000", refs := [⟨UsLaw.Cfr.T31.«s356.15», "c/3/i", some 10⟩], quote := "that position must be included in" },
+        { kind := .permission, who := "investment adviser", what := "exclude controlled account net long position under $100 million", cond := ["not bidding competitively for controlled account"], amt := "$100,000,000", refs := [⟨UsLaw.Cfr.T31.«s356.15», "c/3/ii", some 11⟩], quote := "that position may be excluded from" },
+        { kind := .duty, who := "investment adviser", what := "exclude all net short positions of controlled accounts under $100 million", cond := ["any net long position is excluded"], amt := "$100,000,000", refs := [⟨UsLaw.Cfr.T31.«s356.15», "c/3/iii", some 12⟩], quote := "all net short positions of controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "d", some 13⟩, rules := [{ kind := .effect, who := "investment adviser", what := "deemed to certify compliance and accuracy of controlled account bids", when := "bidding for a controlled account", quote := "deem the investment adviser to have" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.15», "e", some 14⟩, rules := [{ kind := .duty, who := "investment adviser", what := "prorate awards at high yield, discount rate, or discount margin", cond := ["submitting competitive bids for controlled accounts"], refs := [⟨UsLaw.Cfr.T31.«s356.21», "", none⟩], quote := "responsible for prorating any awards at" }] }],
+    worded := [some 0, some 2, some 5, some 6, some 13, some 14] }
 
 noncomputable def c_s356_16 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s356.16»,
@@ -258,7 +258,7 @@ noncomputable def c_s356_22 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s356.22»,
     items := [
       { loc := ⟨UsLaw.Cfr.T31.«s356.22», "a", some 0⟩, rules := [{ kind := .effect, who := "noncompetitive bidder", what := "award is at most $10 million", exc := ["bidder bids solely to reinvest maturing proceeds directly"], amt := "$10,000,000", quote := "The maximum award to any noncompetitive bidder" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.22», "b", some 1⟩, rules := [{ kind := .effect, who := "competitive bidder", what := "award is at most 35 percent offering less net long position", refs := [⟨UsLaw.Cfr.T31.«s356.13», "", none⟩, ⟨UsLaw.Cfr.T31.«s356.15», "c", some 4⟩], quote := "The maximum award is 35 percent of" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s356.22», "b", some 1⟩, rules := [{ kind := .effect, who := "competitive bidder", what := "award is at most 35 percent offering less net long position", refs := [⟨UsLaw.Cfr.T31.«s356.13», "", none⟩, ⟨UsLaw.Cfr.T31.«s356.15», "c", some 6⟩], quote := "The maximum award is 35 percent of" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s356_23 : Coverage :=
@@ -307,12 +307,12 @@ noncomputable def c_s356_30 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s356.30»,
     items := [
       { loc := ⟨UsLaw.Cfr.T31.«s356.30», "a", some 0⟩, rules := [{ kind := .duty, who := "Treasury", what := "pay principal and interest on securities per specified dates", quote := "We will pay principal on bills, notes," }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Treasury", what := "pay principal on inflation-protected securities at maturity per schedule", refs := [⟨UsLaw.Cfr.T31.«s356.30», "b/2", some 3⟩], quote := "This table explains the amount that we" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Treasury", what := "base final interest payment on inflation-adjusted principal at maturity", quote := "we will base the final interest payment" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c", some 4⟩, rules := [{ kind := .effect, who := "Treasury", what := "discharge payment obligations upon credit or payment as specified", refs := [⟨UsLaw.Cfr.T31.«s356.30», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T31.«s356.30», "c/1/ii", some 7⟩], quote := "We discharge our payment obligations when we" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c/1/ii", some 7⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Treasury", what := "pay principal on inflation-protected securities at maturity per schedule", refs := [⟨UsLaw.Cfr.T31.«s356.30», "b/2", some 6⟩], quote := "This table explains the amount that we" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Treasury", what := "base final interest payment on inflation-adjusted principal at maturity", quote := "we will base the final interest payment" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c", some 7⟩, rules := [{ kind := .effect, who := "Treasury", what := "discharge payment obligations upon credit or payment as specified", refs := [⟨UsLaw.Cfr.T31.«s356.30», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T31.«s356.30», "c/1/ii", some 10⟩], quote := "We discharge our payment obligations when we" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T31.«s356.30», "c/1/ii", some 10⟩, rules := [] }],
+    worded := [some 0, some 2, some 6, some 7, some 9, some 10] }
 
 noncomputable def c_s356_31 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s356.31»,
@@ -423,8 +423,8 @@ noncomputable def c_s357_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s357.10», "a/1", some 1⟩, rules := [{ kind := .effect, who := "United States and Federal Reserve Banks rights and obligations", what := "governed solely by Treasury regulations, offering circulars, announcements, and operating circulars", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s357.10», "b", some 3⟩], quote := "governed solely by Treasury regulations" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s357.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "rights of any Person", what := "governed solely by Treasury regulations, offering circulars, announcements, and operating circulars", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T31.«s357.10», "b", some 3⟩], quote := "The rights of any Person" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s357.10», "b", some 3⟩, rules := [{ kind := .effect, who := "security interest in Security Entitlements not recorded on FRB books", what := "governed by jurisdiction law of FRB head office or specified in 357.11", refs := [⟨UsLaw.Cfr.T31.«s357.11», "", none⟩, ⟨UsLaw.Cfr.T31.«s357.12», "e/2", some 8⟩], quote := "governed by— (1) in favor" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.10», "c", some 4⟩, rules := [{ kind := .effect, who := "applicable State law", what := "deemed to have adopted Revised Article 8", cond := ["jurisdiction in (b)(1) did not adopt Revised Article 8"], refs := [⟨UsLaw.Cfr.T31.«s357.10», "b", some 3⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "as though that State adopted Revised Article 8" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T31.«s357.10», "c", some 6⟩, rules := [{ kind := .effect, who := "applicable State law", what := "deemed to have adopted Revised Article 8", cond := ["jurisdiction in (b)(1) did not adopt Revised Article 8"], refs := [⟨UsLaw.Cfr.T31.«s357.10», "b", some 3⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "as though that State adopted Revised Article 8" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
 
 noncomputable def c_s357_11 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s357.11»,
@@ -434,13 +434,13 @@ noncomputable def c_s357_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T31.«s357.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "law of Securities Intermediary jurisdiction", what := "governs rights and duties arising out of Security Entitlement", quote := "The rights and duties of the Securities" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s357.11», "a/3", some 3⟩, rules := [{ kind := .effect, who := "law of Securities Intermediary jurisdiction", what := "governs whether Securities Intermediary owes duties to adverse claimant", quote := "owes any duties to an adverse claimant" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s357.11», "a/4", some 4⟩, rules := [{ kind := .effect, who := "law of Securities Intermediary jurisdiction", what := "governs whether Person may assert Adverse Claim against acquirer", quote := "assert an Adverse Claim against a Person" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "a/5", some 5⟩, rules := [{ kind := .effect, who := "law of Securities Intermediary jurisdiction", what := "governs perfection, effect, and priority of security interest", exc := ["otherwise provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s357.11», "c", some 7⟩], quote := "perfection, effect of perfection or non-perfection" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "a/5", some 5⟩, rules := [{ kind := .effect, who := "law of Securities Intermediary jurisdiction", what := "governs perfection, effect, and priority of security interest", exc := ["otherwise provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T31.«s357.11», "c", some 12⟩], quote := "perfection, effect of perfection or non-perfection" }] },
       { loc := ⟨UsLaw.Cfr.T31.«s357.11», "b", some 6⟩, rules := [{ kind := .definition, who := "Securities Intermediary's jurisdiction", what := "jurisdiction agreed upon, where office located, or chief executive office", quote := "What is the “Securities Intermediary's jurisdiction”" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "c", some 7⟩, rules := [{ kind := .effect, who := "law of jurisdiction where debtor located", what := "governs perfection of security interest automatically or by filing", refs := [⟨UsLaw.Cfr.T31.«s357.11», "a/5", some 5⟩], quote := "governs whether and how the security interest" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "d", some 8⟩, rules := [{ kind := .effect, who := "Person's location", what := "determined under state law including Revised Article 9", refs := [⟨UsLaw.Cfr.T31.«s357.11», "c", some 7⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "determined under state law, including Revised Article" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "e", some 9⟩, rules := [{ kind := .effect, who := "law for paragraph (a) matters", what := "deemed to be State law as though State adopted Revised Article 8", cond := ["table (b) jurisdiction did not adopt Revised Article 8"], refs := [⟨UsLaw.Cfr.T31.«s357.11», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s357.11», "b", some 6⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "as though the State adopted Revised Article" }] },
-      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "f", some 10⟩, rules := [{ kind := .effect, who := "Federal Reserve Bank and Participant interest", what := "treated as clearing corporation and Security Entitlement respectively", scope := "matters specified in paragraph (a)", refs := [⟨UsLaw.Cfr.T31.«s357.11», "a", some 0⟩], quote := "maintaining the Securities Account is a clearing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "c", some 12⟩, rules := [{ kind := .effect, who := "law of jurisdiction where debtor located", what := "governs perfection of security interest automatically or by filing", refs := [⟨UsLaw.Cfr.T31.«s357.11», "a/5", some 5⟩], quote := "governs whether and how the security interest" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "d", some 13⟩, rules := [{ kind := .effect, who := "Person's location", what := "determined under state law including Revised Article 9", refs := [⟨UsLaw.Cfr.T31.«s357.11», "c", some 12⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "determined under state law, including Revised Article" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "e", some 14⟩, rules := [{ kind := .effect, who := "law for paragraph (a) matters", what := "deemed to be State law as though State adopted Revised Article 8", cond := ["table (b) jurisdiction did not adopt Revised Article 8"], refs := [⟨UsLaw.Cfr.T31.«s357.11», "a", some 0⟩, ⟨UsLaw.Cfr.T31.«s357.11», "b", some 6⟩, ⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "as though the State adopted Revised Article" }] },
+      { loc := ⟨UsLaw.Cfr.T31.«s357.11», "f", some 15⟩, rules := [{ kind := .effect, who := "Federal Reserve Bank and Participant interest", what := "treated as clearing corporation and Security Entitlement respectively", scope := "matters specified in paragraph (a)", refs := [⟨UsLaw.Cfr.T31.«s357.11», "a", some 0⟩], quote := "maintaining the Securities Account is a clearing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s357_12 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s357.12»,

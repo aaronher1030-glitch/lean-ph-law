@@ -30,7 +30,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T9.«s96.2», "b", some 10⟩, ⟨UsLaw.Cfr.T9.«s95.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T9.«s96.10», "c/2", some 6⟩, ⟨UsLaw.Cfr.T9.«s96.10», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T9.«s98.3», "e", some 4⟩, ⟨UsLaw.Cfr.T9.«s98.10», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T9.«s98.36», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s98.36», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T9.«s101.5», "q/2", some 27⟩, ⟨UsLaw.Cfr.T9.«s101.5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T9.«s113.8», "c/4/ii", some 22⟩, ⟨UsLaw.Cfr.T9.«s113.8», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T9.«s113.312», "b/3/iv", some 22⟩, ⟨UsLaw.Cfr.T9.«s113.312», "", none⟩⟩,

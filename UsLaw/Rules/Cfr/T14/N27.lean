@@ -2329,12 +2329,12 @@ noncomputable def c_s61_303 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s61.303»,
     items := [
       { loc := ⟨UsLaw.Cfr.T14.«s61.303», "a", some 0⟩, rules := [{ kind := .duty, who := "pilot operating § 61.316 aircraft", what := "comply with table operating limits and endorsement requirements", refs := [⟨UsLaw.Cfr.T14.«s61.316», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.2», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.101», "c", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.315», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩], quote := "Use the following table to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/1", some 2⟩, rules := [{ kind := .duty, who := "driver's license user", what := "comply with driver's license restrictions and vehicle orders", quote := "Comply with each restriction and limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/2", some 3⟩, rules := [{ kind := .duty, who := "driver's license user", what := "have been found eligible for third-class medical", cond := ["person has applied for medical certificate"], quote := "Have been found eligible for the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/3", some 4⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not have medical suspended, revoked, or Authorization withdrawn", cond := ["person has held medical certificate"], quote := "Not have had his or her" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/4", some 5⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not know of medical condition preventing safe operation", quote := "Not know or have reason to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/1", some 5⟩, rules := [{ kind := .duty, who := "driver's license user", what := "comply with driver's license restrictions and vehicle orders", quote := "Comply with each restriction and limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/2", some 6⟩, rules := [{ kind := .duty, who := "driver's license user", what := "have been found eligible for third-class medical", cond := ["person has applied for medical certificate"], quote := "Have been found eligible for the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/3", some 7⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not have medical suspended, revoked, or Authorization withdrawn", cond := ["person has held medical certificate"], quote := "Not have had his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/4", some 8⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not know of medical condition preventing safe operation", quote := "Not know or have reason to" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s61_305 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s61.305»,
@@ -2473,9 +2473,9 @@ noncomputable def c_s61_313 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s61.313»,
     items := [
       { loc := ⟨UsLaw.Cfr.T14.«s61.313», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "log table aeronautical experience for category and class", refs := [⟨UsLaw.Cfr.T14.«s61.311», "", none⟩], quote := "Use the following table to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 2⟩, rules := [{ kind := .permission, who := "sport pilot applicant", what := "credit up to 2.5 hours flight training device", amt := "2.5 hours", quote := "can use up to 2.5 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/2", some 3⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "possess appropriate aircraft rating or privilege sought", when := "providing flight simulation training device training", refs := [⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 2⟩], quote := "must be provided by an authorized" }] }],
-    worded := [some 0, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 11⟩, rules := [{ kind := .permission, who := "sport pilot applicant", what := "credit up to 2.5 hours flight training device", amt := "2.5 hours", quote := "can use up to 2.5 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/2", some 12⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "possess appropriate aircraft rating or privilege sought", when := "providing flight simulation training device training", refs := [⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 11⟩], quote := "must be provided by an authorized" }] }],
+    worded := [some 0, some 11, some 12] }
 
 noncomputable def c_s61_315 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s61.315»,

@@ -1768,8 +1768,15 @@ noncomputable def c_s10710 : Coverage :=
       { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/A", some 11⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "assess supporting networks, entities, and individuals of Russia or China", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B", some 12⟩, rules := [{ kind := .duty, who := "Secretary of State", what := "assess supporting roles, tactics, effects, target countries, capacities, and countermeasures", quote := "the role of each such entity" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s10710», "c", some 13⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "submit report in unclassified form with optional classified annex", quote := "submitted in unclassified form, but may" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/4", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/5", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/6", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/7", some 16⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/8", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/9", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "b/3/B/10", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s10710», "c", some 20⟩, rules := [{ kind := .procedure, who := "Secretary of State", what := "submit report in unclassified form with optional classified annex", quote := "submitted in unclassified form, but may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s10801 : Coverage :=
   { sec := UsLaw.Usc.T22.«s10801»,
@@ -2486,7 +2493,7 @@ theorem ok0 : [c_s10001, c_s10002, c_s10003, c_s10004, c_s10005, c_s10006, c_s10
 theorem ok1 : [c_s10223, c_s10224, c_s10225, c_s10241, c_s10242, c_s10243, c_s10251, c_s10261, c_s10301, c_s10302, c_s10303, c_s10304, c_s10305, c_s10306, c_s10307, c_s10308, c_s10309, c_s10401, c_s10411].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok2 : [c_s10412, c_s10413, c_s10421, c_s10422, c_s10423, c_s10431, c_s10432, c_s10433, c_s10501, c_s10502, c_s10503, c_s10504, c_s10505, c_s10601, c_s10602, c_s10603].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok3 : [c_s10604, c_s10605, c_s10606, c_s10607, c_s10608, c_s10609, c_s10701, c_s10702, c_s10703, c_s10704, c_s10705].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s10706, c_s10707, c_s10708, c_s10709, c_s10710, c_s10801, c_s10802, c_s10803, c_s10804, c_s10805, c_s10806, c_s10807, c_s10808, c_s10809, c_s10810, c_s10811].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s10812, c_s10813, c_s10814, c_s10815, c_s10816, c_s10817, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1360, c_s1373, c_s1381, c_s1382, c_s1383, c_s1384, c_s1385, c_s1386, c_s1391, c_s1392, c_s1393, c_s1394, c_s1395, c_s1431, c_s1432, c_s1433, c_s1435, c_s1436, c_s1437, c_s1438, c_s1442, c_s1442a, c_s1447, c_s1448, c_s1451, c_s1452, c_s1453, c_s1456].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s10706, c_s10707, c_s10708, c_s10709, c_s10710, c_s10801, c_s10802, c_s10803, c_s10804, c_s10805, c_s10806, c_s10807, c_s10808, c_s10809, c_s10810].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s10811, c_s10812, c_s10813, c_s10814, c_s10815, c_s10816, c_s10817, c_s1354, c_s1355, c_s1356, c_s1357, c_s1358, c_s1360, c_s1373, c_s1381, c_s1382, c_s1383, c_s1384, c_s1385, c_s1386, c_s1391, c_s1392, c_s1393, c_s1394, c_s1395, c_s1431, c_s1432, c_s1433, c_s1435, c_s1436, c_s1437, c_s1438, c_s1442, c_s1442a, c_s1447, c_s1448, c_s1451, c_s1452, c_s1453, c_s1456].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T22.N0

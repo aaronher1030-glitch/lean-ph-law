@@ -1139,8 +1139,8 @@ noncomputable def c_s1465_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s1465.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief", what := "identify national priorities to achieve AMA conservation objectives", quote := "Chief, with advice from State Conservationists" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s1465.4», "b", some 1⟩, rules := [{ kind := .duty, who := "NRCS", what := "use national priorities to guide annual funding allocations to States", quote := "National priorities will be used to" },
         { kind := .duty, who := "State Conservationists", what := "prioritize and select AMA applications using national, State, local priorities", quote := "State Conservationists will use national priorities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1465.4», "d", some 2⟩, rules := [{ kind := .duty, who := "NRCS", what := "undertake periodic reviews of national priorities and program delivery effects", quote := "NRCS will undertake periodic reviews of" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1465.4», "d", some 3⟩, rules := [{ kind := .duty, who := "NRCS", what := "undertake periodic reviews of national priorities and program delivery effects", quote := "NRCS will undertake periodic reviews of" }] }],
+    worded := [some 0, some 1, some 3] }
 
 noncomputable def c_s1465_5 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s1465.5»,

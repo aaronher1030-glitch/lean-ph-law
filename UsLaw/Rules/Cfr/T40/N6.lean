@@ -354,7 +354,7 @@ noncomputable def c_p63_app_Table_5_to_Subpart_HHHHH_of_Part_63 : Coverage :=
 noncomputable def c_p63_app_Table_5_to_Subpart_IIIII_of_Part_63 : Coverage :=
   { sec := UsLaw.Cfr.T40.«p63/app-Table-5-to-Subpart-IIIII-of-Part-63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-5-to-Subpart-IIIII-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include required elements in measurement and monitoring plans", refs := [⟨UsLaw.Cfr.T40.«s63.8192», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.8192», "g", some 16⟩, ⟨UsLaw.Cfr.T40.«s63.8186», "a/2", some 2⟩], quote := "must contain the elements listed in the following" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«p63/app-Table-5-to-Subpart-IIIII-of-Part-63», "", none⟩, rules := [{ kind := .duty, who := "owner or operator", what := "include required elements in measurement and monitoring plans", refs := [⟨UsLaw.Cfr.T40.«s63.8192», "d", some 3⟩, ⟨UsLaw.Cfr.T40.«s63.8192», "g", some 17⟩, ⟨UsLaw.Cfr.T40.«s63.8186», "a/2", some 2⟩], quote := "must contain the elements listed in the following" }] }],
     worded := [none] }
 
 noncomputable def c_p63_app_Table_5_to_Subpart_JJJJJ_of_Part_63 : Coverage :=

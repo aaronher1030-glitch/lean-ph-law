@@ -948,7 +948,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Usc.T22.«s10705», "c/4", some 60⟩, ⟨UsLaw.Usc.T22.«s10705», "c/1", some 28⟩⟩,
   ⟨⟨UsLaw.Usc.T22.«s10709», "a/2", some 2⟩, ⟨UsLaw.Usc.T22.«s10709», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T22.«s10710», "b", some 4⟩, ⟨UsLaw.Usc.T22.«s10710», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T22.«s10710», "c", some 13⟩, ⟨UsLaw.Usc.T22.«s10710», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Usc.T22.«s10710», "c", some 20⟩, ⟨UsLaw.Usc.T22.«s10710», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T22.«s10801», "1", some 0⟩, ⟨UsLaw.Usc.T31.«s5318A», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T22.«s10801», "3", some 4⟩, ⟨UsLaw.Usc.T8.«s1101», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T22.«s10801», "4/L", some 17⟩, ⟨UsLaw.Usc.T22.«s10801», "4/A", some 6⟩⟩,

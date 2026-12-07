@@ -450,8 +450,8 @@ noncomputable def c_s52_1420 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s52.1420», "b/3", some 4⟩, rules := [{ kind := .right, who := "public", what := "inspect incorporated materials at EPA Region 7, EPA HQ, or NARA", refs := [⟨UsLaw.Cfr.T40.«s52.1420», "b/3", some 4⟩], quote := "Copies of the materials incorporated by reference" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.1420», "c", some 5⟩, rules := [{ kind := .effect, who := "EPA", what := "approve identified Nebraska regulations into Nebraska SIP", scope := "Nebraska", refs := [⟨UsLaw.Cfr.T40.«s52.1420», "c", some 5⟩], quote := "EPA-Approved Nebraska Regulations" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s52.1420», "d", some 6⟩, rules := [{ kind := .effect, who := "EPA", what := "approve identified state source-specific permits into Nebraska SIP", scope := "Nebraska", refs := [⟨UsLaw.Cfr.T40.«s52.1420», "d", some 6⟩], quote := "EPA-Approved Nebraska Source-Specific Permits" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s52.1420», "e", some 7⟩, rules := [{ kind := .effect, who := "EPA", what := "approve identified nonregulatory and quasi-regulatory provisions into Nebraska SIP", scope := "Nebraska", refs := [⟨UsLaw.Cfr.T40.«s52.1420», "e", some 7⟩], quote := "EPA-Approved Nebraska Nonregulatory Provisions" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T40.«s52.1420», "e", some 11⟩, rules := [{ kind := .effect, who := "EPA", what := "approve identified nonregulatory and quasi-regulatory provisions into Nebraska SIP", scope := "Nebraska", refs := [⟨UsLaw.Cfr.T40.«s52.1420», "e", some 11⟩], quote := "EPA-Approved Nebraska Nonregulatory Provisions" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 11] }
 
 noncomputable def c_s52_1421 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s52.1421»,

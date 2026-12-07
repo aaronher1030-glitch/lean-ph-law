@@ -12,6 +12,10 @@ from collections import defaultdict, Counter
 from pathlib import Path
 
 B = Path(sys.argv[1])
+# the words before a "(c)" that make it a citation, not a designation set out (CFR designation gaps)
+CITED = re.compile(r"(?:[A-Za-z0-9)\]]|\d\s|\b(?:paragraphs?|subsections?|sections?|clauses?)\s|§\s?)$", re.I)
+# a designation that ends a range or list ("(2) through (5)", "(1)-(2)", "(d)(1) and (d)(2)"): group 1 is its start
+RANGE_END = re.compile(r"(\([0-9A-Za-z]{1,4}\)(?:\([0-9A-Za-z]{1,4}\))*)\s*(?:-|–|—|through|and|or|to)\s*$")
 KINDS = {
     "dangling-ref": "points to a provision that does not exist",
     "ref-to-inactive": "points to a provision that is repealed, omitted, transferred, reserved or renumbered",
@@ -249,21 +253,47 @@ def cfr_full_other(sid):
     return _other[t].get(sid)
 
 
+def paren_balance(text):
+    """(open-close balance, lowest) of the words, quoted words left out (not the provision's own punctuation)."""
+    depth, low = 0, 0
+    for ch in re.sub(r"“[^”]*”|\"[^\"]*\"", "", text):
+        depth += (ch == "(") - (ch == ")")
+        low = min(low, depth)
+    return depth, low
+
+
 for f in sorted((B / "cfr").glob("c*.json")):
     d = json.load(open(f, encoding="utf-8"))
     T = d["title"]
     full = {p["id"]: p for p in d["provisions"]}
+    # a paragraph opening a parenthetical that the paragraphs under it close ("(... : (i) ...; (ii) ...)"): the parser
+    # split one parenthetical over several units; the words balance, so none of them is counted
+    spanned = set()
+    for j, p in enumerate(d["provisions"]):
+        depth, low = paren_balance(p.get("text", ""))
+        if depth > 0 and low == 0:
+            k = j + 1
+            while k < len(d["provisions"]) and d["provisions"][k]["id"].startswith(p["id"] + "/"):
+                k += 1
+            if k > j + 1 and paren_balance("\n".join(q.get("text", "") for q in d["provisions"][j:k])) == (0, 0):
+                spanned.update(q["id"] for q in d["provisions"][j:k])
     for p in d["provisions"]:
         if p.get("dup"):
             emit("cfr", "duplicate-designation", p["id"], p["id"], p.get("num", ""), "designation printed twice in one section or part", None, p.get("text", ""))
-        if p.get("reserved"):
-            continue
         text = p.get("text", "")
+        refs = p.get("refs", [])
+        if p.get("reserved"):
+            # a reserved paragraph is checked only for the references it prints itself ("[Reserved]. For guidance see
+            # § 86.096-21."), not those of a paragraph run in after it ("(i)-(l) [Reserved] (m) Commuter highway ...")
+            m = re.search(r"\[Reserved\][.;]?\s*(?=\(?[0-9A-Za-z]{1,6}\)\s)", text)
+            refs = [r for r in refs if r.get("pos", 0) < (m.end() if m else len(text))]
+            if not refs:
+                continue
         sec_id = re.match(r"(/us/cfr/t\d+/s[^/]+)", p["id"])
         sec_text = ""
         if sec_id and sec_id.group(1) in full:
             sec_text = full[sec_id.group(1)].get("full", "")
-        for r in p.get("refs", []):
+        for r in refs:
             t, k = r["target"], r["k"]
             if k in ("usc", "auth"):
                 t = canon(t)
@@ -325,16 +355,49 @@ for f in sorted((B / "cfr").glob("c*.json")):
                     emit("cfr", "dangling-ref", p["id"], t, r["phrase"], f"nearest existing {anc}, {miss} level(s) missing",
                          {"nearest": anc, "children": cfr_kids.get(anc, [])[:200]}, text)
         # parentheses (paragraph text and section own text)
-        if p["kind"] in ("paragraph", "section") and text:
-            scan = re.sub(r"“[^”]*”|\"[^\"]*\"", "", text)
-            depth, low = 0, 0
-            for ch in scan:
-                depth += (ch == "(") - (ch == ")")
-                low = min(low, depth)
-            if (depth != 0 or low < 0) and not re.search(r"\b\d+\)\s", scan[:6]):
+        if p["kind"] in ("paragraph", "section") and text and not p.get("reserved"):
+            depth, low = paren_balance(text)
+            if (depth != 0 or low < 0) and p["id"] in spanned:
+                counts[("cfr", "unbalanced-parens: one parenthetical over the paragraphs under it (not a candidate)")] += 1
+            # not a paragraph printed "1) ..." (its designation without the opening parenthesis); "(1) ..." is checked
+            elif (depth != 0 or low < 0) and not re.match(r"\d+\)\s", text.lstrip()):
                 emit("cfr", "unbalanced-parens", p["id"], p["id"], "", f"open-close balance {depth}, lowest {low}", {"balance": depth, "low": low}, text)
-    # designation gaps within one parent: (a) (b) (d) with no (c)
+    # designation gaps within one parent: (a) (b) (d) with no (c). Not where the words from (b) to (d) print "(c)" after
+    # all (run into (b)'s paragraph, in a reserved range, or set out where the parser did not place it): that is the
+    # parse's gap, not the text's. A citation of a "(c)" does not count, and a misprinted "(C)" or "c)" is kept: the
+    # words show the slip.
     from_parent = defaultdict(list)
+    order = {p["id"]: i for i, p in enumerate(d["provisions"])}
+    provs = d["provisions"]
+
+    def cited_at(t, k, start=False):
+        """Whether the designation at t[k] is cited: right after a word, figure or ")" ("1212(b)", "27.404-2(c)"), after
+        "paragraph", "section", "clause" or "§" ("paragraph (d) of this section"), or the end of a range or list whose
+        start is cited ("subsection (f) (2) through (5)": a start may also follow a cited designation and a space)."""
+        before = t[max(0, k - 12):k]
+        if CITED.search(before):
+            return True
+        if start and before.endswith(") "):
+            j = t.rfind("(", 0, k - 2)
+            return j >= 0 and cited_at(t, j, True)
+        m = RANGE_END.search(t[max(0, k - 40):k])
+        return bool(m) and cited_at(t, max(0, k - 40) + m.start(1), True)
+
+    def set_out(t, x):
+        """(x) printed in t other than as a citation (cited_at)."""
+        d, k = f"({x})", -1
+        while True:
+            k = t.find(d, k + 1)
+            if k < 0:
+                return False
+            if not cited_at(t, k):
+                return True
+
+    def printed_between(par, a, b, x):
+        ia, ib = order.get(f"{par}/{a}"), order.get(f"{par}/{b}")
+        if ia is None or ib is None:
+            return False
+        return any(set_out(q.get("text") or "", x) for q in provs[ia:ib + 1])
     for p in d["provisions"]:
         if p["kind"] == "paragraph":
             from_parent[p["parent"]].append(p["num"])
@@ -345,6 +408,11 @@ for f in sorted((B / "cfr").glob("c*.json")):
                 continue
             seen.append(n)
         for a, b in zip(seen, seen[1:]):
+            gap = ((re.fullmatch(r"[a-y]", a) and re.fullmatch(r"[a-z]", b) and ord(b) - ord(a) == 2) or
+                   (re.fullmatch(r"\d+", a) and re.fullmatch(r"\d+", b) and int(b) - int(a) == 2))
+            if gap and printed_between(par, a, b, chr(ord(a) + 1) if a.isalpha() else str(int(a) + 1)):
+                counts[("cfr", "designation-gap printed between (not a candidate)")] += 1
+                continue
             if re.fullmatch(r"[a-y]", a) and re.fullmatch(r"[a-z]", b) and ord(b) - ord(a) == 2:
                 emit("cfr", "designation-gap", par, f"{par}/{chr(ord(a) + 1)}", f"({a}) then ({b})", "no paragraph between them", {"sequence": seen}, full.get(par, {}).get("full", "")[:1500] if par in full else "")
             elif re.fullmatch(r"\d+", a) and re.fullmatch(r"\d+", b) and int(b) - int(a) == 2:

@@ -98,7 +98,7 @@ noncomputable def c_s408_204 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s408.204»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual removed from US", what := "not qualified or entitled to SVB", refs := [⟨UsLaw.Usc.T8.«s1227», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "a/6/A", some 163⟩], quote := "not be qualified for SVB for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual removed from US", what := "not qualified or entitled to SVB", refs := [⟨UsLaw.Usc.T8.«s1227», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "a/6/A", some 167⟩], quote := "not be qualified for SVB for" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a/2", some 2⟩, rules := [{ kind := .effect, who := "fleeing felon", what := "not qualified or entitled to SVB", quote := "Any month during any part of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a/3", some 3⟩, rules := [{ kind := .effect, who := "parole violator", what := "not qualified or entitled to SVB", quote := "violate a condition of probation or parole" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s408.204», "a/4", some 4⟩, rules := [{ kind := .effect, who := "noncitizen in 31 USC 3329 country", what := "not qualified or entitled to SVB", refs := [⟨UsLaw.Usc.T31.«s3329», "", none⟩], quote := "not a citizen or national of the" }] },

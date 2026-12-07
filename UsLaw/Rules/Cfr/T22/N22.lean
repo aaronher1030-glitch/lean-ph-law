@@ -1130,19 +1130,19 @@ noncomputable def c_s40_1 : Coverage :=
 noncomputable def c_s40_101 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.101», "", none⟩, rules := [{ kind := .effect, who := "immigrant alien", what := "ineligible under INA 212(a)(10)(A) only to practice polygamy", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/A", some 233⟩], quote := "ineligible under INA 212(a)(9)(A) only if" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.101», "", none⟩, rules := [{ kind := .effect, who := "immigrant alien", what := "ineligible under INA 212(a)(10)(A) only to practice polygamy", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/A", some 238⟩], quote := "ineligible under INA 212(a)(9)(A) only if" }] }],
     worded := [none] }
 
 noncomputable def c_s40_102 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.102», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(10)(B) not applicable at visa application", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/B", some 234⟩], quote := "INA 212(a)(9)(B) is not applicable at" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.102», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(10)(B) not applicable at visa application", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/B", some 239⟩], quote := "INA 212(a)(9)(B) is not applicable at" }] }],
     worded := [none] }
 
 noncomputable def c_s40_103 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.103», "", none⟩, rules := [{ kind := .exemption, who := "alien otherwise ineligible under INA 212(a)(10)(C)(i)", what := "not ineligible if child in Hague Convention party state", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/C/i", some 238⟩], quote := "ineligible under INA 212(a)(9)(C)(i) shall not" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.103», "", none⟩, rules := [{ kind := .exemption, who := "alien otherwise ineligible under INA 212(a)(10)(C)(i)", what := "not ineligible if child in Hague Convention party state", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/C/i", some 243⟩], quote := "ineligible under INA 212(a)(9)(C)(i) shall not" }] }],
     worded := [none] }
 
 noncomputable def c_s40_104 : Coverage :=
@@ -1155,7 +1155,7 @@ noncomputable def c_s40_104 : Coverage :=
 noncomputable def c_s40_105 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.105», "", none⟩, rules := [{ kind := .effect, who := "former citizen renouncing citizenship to avoid taxation", what := "ineligible for visa under INA 212(a)(10)(E)", when := "renounced on or after September 30, 1996", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/E", some 250⟩], quote := "ineligible for a visa under INA 212(a)(10)(E)" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.105», "", none⟩, rules := [{ kind := .effect, who := "former citizen renouncing citizenship to avoid taxation", what := "ineligible for visa under INA 212(a)(10)(E)", when := "renounced on or after September 30, 1996", refs := [⟨UsLaw.Usc.T8.«s1182», "a/10/E", some 255⟩], quote := "ineligible for a visa under INA 212(a)(10)(E)" }] }],
     worded := [none] }
 
 noncomputable def c_s40_11 : Coverage :=
@@ -1178,7 +1178,7 @@ noncomputable def c_s40_201 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/1", some 1⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["applicant fails to furnish required information"], quote := "refuse an alien's visa application under INA" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/2", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["application contains false or incorrect statement"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 170⟩], quote := "refuse an alien's visa application under INA" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/2", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["application contains false or incorrect statement"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 175⟩], quote := "refuse an alien's visa application under INA" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/3", some 3⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["application not supported by required documents"], quote := "refuse an alien's visa application under INA" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/4", some 4⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["applicant refuses to be fingerprinted"], quote := "refuse an alien's visa application under INA" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.201», "a/5", some 5⟩, rules := [{ kind := .duty, who := "consular officer", what := "refuse alien visa application under INA 221(g)(2)", cond := ["necessary fee is not paid"], quote := "refuse an alien's visa application under INA" }] },
@@ -1190,7 +1190,7 @@ noncomputable def c_s40_201 : Coverage :=
 noncomputable def c_s40_202 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.202», "", none⟩, rules := [{ kind := .effect, who := "former exchange visitor within INA 212(e)", what := "ineligible for immigrant or H, K, L visa", exc := ["2 years residence abroad established or waiver granted"], refs := [⟨UsLaw.Cfr.T22.«s40.202», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s40.202», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/H", some 47⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/K", some 50⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/L", some 54⟩, ⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "not eligible to apply for or receive" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.202», "", none⟩, rules := [{ kind := .effect, who := "former exchange visitor within INA 212(e)", what := "ineligible for immigrant or H, K, L visa", exc := ["2 years residence abroad established or waiver granted"], refs := [⟨UsLaw.Cfr.T22.«s40.202», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s40.202», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/H", some 47⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/K", some 50⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/L", some 54⟩, ⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "not eligible to apply for or receive" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.202», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.202», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
@@ -1254,15 +1254,15 @@ noncomputable def c_s40_301 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.301»,
     items := [
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/1", some 1⟩, rules := [{ kind := .power, who := "consular officer", what := "submit report to Department for transmission to DHS", cond := ["officer believes alien meets specified criteria", "inadmissible nonimmigrant"], refs := [⟨UsLaw.Cfr.T22.«s40.301», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/v", some 7⟩, ⟨UsLaw.Usc.T8.«s1182», "a", some 0⟩], quote := "may submit a report to the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "submit report to Department for transmission to DHS", cond := ["requested by Secretary of State or visa applicant"], refs := [⟨UsLaw.Cfr.T22.«s40.301», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/v", some 7⟩, ⟨UsLaw.Usc.T8.«s1182», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "d/3/A", some 262⟩], quote := "consular officers are required to submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "submit report to Department for transmission to DHS", cond := ["requested by Secretary of State or visa applicant"], refs := [⟨UsLaw.Cfr.T22.«s40.301», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T22.«s40.301», "a/2/v", some 7⟩, ⟨UsLaw.Usc.T8.«s1182», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "d/3/A", some 267⟩], quote := "consular officers are required to submit a" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2/i", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2/ii", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iii", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2/iv", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "a/2/v", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.301», "b", some 8⟩, rules := [{ kind := .power, who := "consular officer", what := "recommend temporary admission directly to designated DHS office", exc := ["reason to believe applicant inadmissible under excluded security provisions"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/3", some 44⟩], quote := "may recommend directly to the designated DHS" },
-        { kind := .power, who := "Department", what := "recommend DHS waive ineligibility under INA 212(a)", exc := ["ineligibility falls under specified security grounds"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/3/A", some 45⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/C", some 94⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/E", some 106⟩], quote := "The Department may recommend that the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.301», "c", some 9⟩, rules := [{ kind := .power, who := "consular officer", what := "issue nonimmigrant visa subject to DHS conditions", when := "DHS authorizes temporary admission of inadmissible alien", refs := [⟨UsLaw.Usc.T8.«s1182», "d/3/A", some 262⟩], quote := "consular officer may proceed with the issuance" }] }],
+        { kind := .power, who := "Department", what := "recommend DHS waive ineligibility under INA 212(a)", exc := ["ineligibility falls under specified security grounds"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/3/A", some 45⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/C", some 96⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/E", some 110⟩], quote := "The Department may recommend that the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.301», "c", some 9⟩, rules := [{ kind := .power, who := "consular officer", what := "issue nonimmigrant visa subject to DHS conditions", when := "DHS authorizes temporary admission of inadmissible alien", refs := [⟨UsLaw.Usc.T8.«s1182», "d/3/A", some 267⟩], quote := "consular officer may proceed with the issuance" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s40_34 : Coverage :=
@@ -1293,13 +1293,13 @@ noncomputable def c_s40_4 : Coverage :=
 noncomputable def c_s40_41 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "a", some 0⟩, rules := [{ kind := .duty, who := "consular officer", what := "base public charge ineligibility on likelihood or affidavit failure", refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 118⟩], quote := "Any determination that an alien is ineligible" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "a", some 0⟩, rules := [{ kind := .duty, who := "consular officer", what := "base public charge ineligibility on likelihood or affidavit failure", refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 122⟩], quote := "Any determination that an alien is ineligible" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.41», "b", some 1⟩, rules := [{ kind := .duty, who := "alien seeking immigrant visa", what := "present compliant affidavit of support to consular officer", refs := [⟨UsLaw.Usc.T8.«s1151», "b/2", some 11⟩, ⟨UsLaw.Usc.T8.«s1153», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1153», "b", some 7⟩], quote := "shall be required to present to the" },
         { kind := .duty, who := "petitioner", what := "pay designated post fee for AOS review", refs := [⟨UsLaw.Cfr.T22.«s22.1», "", none⟩], quote := "will be charged a fee for such" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.41», "c", some 2⟩, rules := [{ kind := .duty, who := "immigrant applicant", what := "submit additional affidavits of support by joint sponsor", cond := ["relative sponsor and immigrant assets do not meet poverty line"], refs := [⟨UsLaw.Usc.T8.«s1183a», "", none⟩], quote := "Submission of one or more additional affidavits" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "d", some 3⟩, rules := [{ kind := .power, who := "consular officer", what := "issue visa upon notice of bond from DHS", cond := ["officer satisfied bond removes public charge likelihood", "alien otherwise eligible"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 118⟩, ⟨UsLaw.Usc.T8.«s1183», "", none⟩, ⟨UsLaw.Usc.T8.«s1201», "g", some 19⟩], quote := "A consular officer may issue a visa" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "e", some 4⟩, rules := [{ kind := .duty, who := "immigrant visa applicant", what := "provide notarized written confirmation of prearranged employment", exc := ["offer of employment certified by DOL"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 118⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩], quote := "must provide written confirmation of the relevant" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "f", some 5⟩, rules := [{ kind := .effect, who := "immigrant visa applicant", what := "presumed ineligible under INA 212(a)(4)", cond := ["not subject to INA 213A", "relying solely on personal income", "income not above poverty line and without adequate resources"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 118⟩, ⟨UsLaw.Usc.T8.«s1183a», "", none⟩], quote := "shall be presumed ineligible under INA 212(a)(4)" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "d", some 3⟩, rules := [{ kind := .power, who := "consular officer", what := "issue visa upon notice of bond from DHS", cond := ["officer satisfied bond removes public charge likelihood", "alien otherwise eligible"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 122⟩, ⟨UsLaw.Usc.T8.«s1183», "", none⟩, ⟨UsLaw.Usc.T8.«s1201», "g", some 19⟩], quote := "A consular officer may issue a visa" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "e", some 4⟩, rules := [{ kind := .duty, who := "immigrant visa applicant", what := "provide notarized written confirmation of prearranged employment", exc := ["offer of employment certified by DOL"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 122⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩], quote := "must provide written confirmation of the relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.41», "f", some 5⟩, rules := [{ kind := .effect, who := "immigrant visa applicant", what := "presumed ineligible under INA 212(a)(4)", cond := ["not subject to INA 213A", "relying solely on personal income", "income not above poverty line and without adequate resources"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/4", some 122⟩, ⟨UsLaw.Usc.T8.«s1183a», "", none⟩], quote := "shall be presumed ineligible under INA 212(a)(4)" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s40_5 : Coverage :=
@@ -1313,23 +1313,23 @@ noncomputable def c_s40_5 : Coverage :=
 noncomputable def c_s40_51 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "a", some 0⟩, rules := [{ kind := .effect, who := "INA 212(a)(5)(A)", what := "applies only to INA 203(b)(2) or (3) gainful immigrants", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩], quote := "applies only to immigrant aliens described in" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "b", some 1⟩, rules := [{ kind := .effect, who := "alien described in § 40.51(a)", what := "ineligible for visa under INA 212(a)(5)(A)", exc := ["Secretary of Labor certified insufficient workers and no adverse effect"], refs := [⟨UsLaw.Cfr.T22.«s40.51», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s40.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T22.«s40.51», "b/2", some 3⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩], quote := "shall be ineligible under INA 212(a)(5)(A)" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "a", some 0⟩, rules := [{ kind := .effect, who := "INA 212(a)(5)(A)", what := "applies only to INA 203(b)(2) or (3) gainful immigrants", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩], quote := "applies only to immigrant aliens described in" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "b", some 1⟩, rules := [{ kind := .effect, who := "alien described in § 40.51(a)", what := "ineligible for visa under INA 212(a)(5)(A)", exc := ["Secretary of Labor certified insufficient workers and no adverse effect"], refs := [⟨UsLaw.Cfr.T22.«s40.51», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s40.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T22.«s40.51», "b/2", some 3⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩], quote := "shall be ineligible under INA 212(a)(5)(A)" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.51», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.51», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "c", some 4⟩, rules := [{ kind := .exemption, who := "spouse or child accompanying or following beneficiary", what := "exempt from purview of INA 212(a)(5)", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5", some 139⟩], quote := "is not considered to be within the" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.51», "c", some 4⟩, rules := [{ kind := .exemption, who := "spouse or child accompanying or following beneficiary", what := "exempt from purview of INA 212(a)(5)", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5", some 143⟩], quote := "is not considered to be within the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s40_52 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.52», "", none⟩, rules := [{ kind := .effect, who := "INA 212(a)(5)(B)", what := "applies only to immigrant aliens under INA 203(b)(2) or (3)", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/B", some 153⟩], quote := "applies only to immigrant aliens described in" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.52», "", none⟩, rules := [{ kind := .effect, who := "INA 212(a)(5)(B)", what := "applies only to immigrant aliens under INA 203(b)(2) or (3)", refs := [⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/B", some 157⟩], quote := "applies only to immigrant aliens described in" }] }],
     worded := [none] }
 
 noncomputable def c_s40_53 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.53», "a", some 0⟩, rules := [{ kind := .prohibition, who := "consular officer", what := "must not issue visa to health care worker alien", exc := ["alien provides approved credentialing certificate complying with Act"], refs := [⟨UsLaw.Cfr.T22.«s40.53», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/C", some 154⟩, ⟨UsLaw.Usc.T8.«s1182», "r", some 525⟩, ⟨UsLaw.Cfr.T8.«s212.15», "", none⟩], quote := "a consular officer must not issue a" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.53», "a", some 0⟩, rules := [{ kind := .prohibition, who := "consular officer", what := "must not issue visa to health care worker alien", exc := ["alien provides approved credentialing certificate complying with Act"], refs := [⟨UsLaw.Cfr.T22.«s40.53», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1182», "a/5/C", some 158⟩, ⟨UsLaw.Usc.T8.«s1182», "r", some 530⟩, ⟨UsLaw.Cfr.T8.«s212.15», "", none⟩], quote := "a consular officer must not issue a" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.53», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.53», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "alien seeking non-clinical health care occupation", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T22.«s40.53», "a", some 0⟩, ⟨UsLaw.Cfr.T8.«s212.15», "b/1", some 5⟩], quote := "Paragraph (a) of this section does not" }] },
       { loc := ⟨UsLaw.Cfr.T22.«s40.53», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "derivative spouse or child of foreign health care worker", what := "paragraph (a) does not apply", refs := [⟨UsLaw.Cfr.T22.«s40.53», "a", some 0⟩], quote := "Paragraph (a) of this section does not" }] },
@@ -1345,36 +1345,36 @@ noncomputable def c_s40_6 : Coverage :=
 noncomputable def c_s40_61 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.61»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.61», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(6)(A)(i) does not apply at visa issuance", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/A/i", some 164⟩], quote := "does not apply at the time of" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.61», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(6)(A)(i) does not apply at visa issuance", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/A/i", some 168⟩], quote := "does not apply at the time of" }] }],
     worded := [none] }
 
 noncomputable def c_s40_62 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.62», "", none⟩, rules := [{ kind := .effect, who := "alien failing to attend INA 240 hearing", what := "ineligible for visa under INA 212(a)(6)(B) for five years", when := "five years following subsequent departure or removal", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/B", some 169⟩, ⟨UsLaw.Usc.T8.«s1229a», "", none⟩], quote := "shall be ineligible for a visa under" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.62», "", none⟩, rules := [{ kind := .effect, who := "alien failing to attend INA 240 hearing", what := "ineligible for visa under INA 212(a)(6)(B) for five years", when := "five years following subsequent departure or removal", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/B", some 174⟩, ⟨UsLaw.Usc.T8.«s1229a», "", none⟩], quote := "shall be ineligible for a visa under" }] }],
     worded := [none] }
 
 noncomputable def c_s40_63 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "a", some 0⟩, rules := [{ kind := .effect, who := "alien procuring visa or entry by fraud or misrepresentation", what := "ineligible under INA 212(a)(6)(C)", exc := ["committed as bona fide refugee fearing repatriation and not evading quota"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 170⟩], quote := "shall be ineligible under INA 212(a)(6)(C)" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "b", some 1⟩, rules := [{ kind := .effect, who := "alien making willful or material misrepresentation under named Acts", what := "considered ineligible under provisions of INA 212(a)(6)(C)", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 170⟩], quote := "shall be considered ineligible under the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "c", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "inform ineligible alien of DHS relief procedure", cond := ["applicant is qualified to seek INA 212(i) benefits"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 170⟩, ⟨UsLaw.Usc.T8.«s1182», "i", some 306⟩], quote := "the consular officer shall inform the alien" },
-        { kind := .prohibition, who := "consular officer", what := "issue visa to alien ineligible under INA 212(a)(6)(C)", exc := ["received notification of INA 212(i) approval from DHS"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 170⟩, ⟨UsLaw.Usc.T8.«s1182», "i", some 306⟩], quote := "A visa may not be issued to" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "a", some 0⟩, rules := [{ kind := .effect, who := "alien procuring visa or entry by fraud or misrepresentation", what := "ineligible under INA 212(a)(6)(C)", exc := ["committed as bona fide refugee fearing repatriation and not evading quota"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 175⟩], quote := "shall be ineligible under INA 212(a)(6)(C)" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "b", some 1⟩, rules := [{ kind := .effect, who := "alien making willful or material misrepresentation under named Acts", what := "considered ineligible under provisions of INA 212(a)(6)(C)", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 175⟩], quote := "shall be considered ineligible under the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.63», "c", some 2⟩, rules := [{ kind := .duty, who := "consular officer", what := "inform ineligible alien of DHS relief procedure", cond := ["applicant is qualified to seek INA 212(i) benefits"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 175⟩, ⟨UsLaw.Usc.T8.«s1182», "i", some 311⟩], quote := "the consular officer shall inform the alien" },
+        { kind := .prohibition, who := "consular officer", what := "issue visa to alien ineligible under INA 212(a)(6)(C)", exc := ["received notification of INA 212(i) approval from DHS"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/C", some 175⟩, ⟨UsLaw.Usc.T8.«s1182», "i", some 311⟩], quote := "A visa may not be issued to" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s40_64 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.64»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.64», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(6)(D) not applicable at visa application", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/D", some 176⟩], quote := "is not applicable at the time of" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.64», "", none⟩, rules := [{ kind := .exemption, who := "visa applicant", what := "INA 212(a)(6)(D) not applicable at visa application", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/D", some 181⟩], quote := "is not applicable at the time of" }] }],
     worded := [none] }
 
 noncomputable def c_s40_65 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s40.65»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s40.65», "a", some 0⟩, rules := [{ kind := .prohibition, who := "consular officer", what := "issue visa to alien who knowingly assisted unlawful entry", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 177⟩], quote := "A visa shall not be issued to" }] },
-      { loc := ⟨UsLaw.Cfr.T22.«s40.65», "b", some 1⟩, rules := [{ kind := .duty, who := "consular officer", what := "inform ineligible applicant of DHS relief procedure", cond := ["alien is qualified to seek INA 212(d)(11) benefits"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 177⟩, ⟨UsLaw.Usc.T8.«s1182», "d/11", some 275⟩], quote := "the consular officer shall inform the alien" },
-        { kind := .prohibition, who := "consular officer", what := "issue visa to alien ineligible under INA 212(a)(6)(E)", exc := ["received notification of INA 212(d)(11) approval from DHS"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 177⟩, ⟨UsLaw.Usc.T8.«s1182», "d/11", some 275⟩], quote := "A visa may not be issued to" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s40.65», "a", some 0⟩, rules := [{ kind := .prohibition, who := "consular officer", what := "issue visa to alien who knowingly assisted unlawful entry", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 182⟩], quote := "A visa shall not be issued to" }] },
+      { loc := ⟨UsLaw.Cfr.T22.«s40.65», "b", some 1⟩, rules := [{ kind := .duty, who := "consular officer", what := "inform ineligible applicant of DHS relief procedure", cond := ["alien is qualified to seek INA 212(d)(11) benefits"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 182⟩, ⟨UsLaw.Usc.T8.«s1182», "d/11", some 280⟩], quote := "the consular officer shall inform the alien" },
+        { kind := .prohibition, who := "consular officer", what := "issue visa to alien ineligible under INA 212(a)(6)(E)", exc := ["received notification of INA 212(d)(11) approval from DHS"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/E", some 182⟩, ⟨UsLaw.Usc.T8.«s1182», "d/11", some 280⟩], quote := "A visa may not be issued to" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def all : List Coverage := [c_s312_115, c_s312_200, c_s312_205, c_s312_210, c_s312_215, c_s312_220, c_s312_225, c_s312_230, c_s312_300, c_s312_400, c_s312_500, c_s312_505, c_s312_510, c_s312_515, c_s312_605, c_s312_610, c_s312_615, c_s312_620, c_s312_625, c_s312_630, c_s312_635, c_s312_640, c_s312_645, c_s312_650, c_s312_655, c_s312_660, c_s312_665, c_s312_670, c_s313_1, c_s313_2, c_s313_3, c_s313_4, c_s313_5, c_s313_6, c_s313_7, c_s313_8, c_s33_1, c_s33_10, c_s33_11, c_s33_12, c_s33_2, c_s33_3, c_s33_4, c_s33_5, c_s33_6, c_s33_7, c_s33_8, c_s33_9, c_s34_1, c_s34_10, c_s34_11, c_s34_12, c_s34_13, c_s34_14, c_s34_15, c_s34_16, c_s34_17, c_s34_18, c_s34_19, c_s34_2, c_s34_20, c_s34_21, c_s34_22, c_s34_23, c_s34_24, c_s34_3, c_s34_4, c_s34_5, c_s34_6, c_s34_7, c_s34_8, c_s34_9, c_s35_10, c_s35_11, c_s35_20, c_s35_30, c_s35_40, c_s35_50, c_s35_60, c_s3a_1, c_s3a_2, c_s3a_3, c_s3a_4, c_s3a_5, c_s3a_6, c_s3a_7, c_s3a_8, c_s4_1, c_s4_2, c_s40_1, c_s40_101, c_s40_102, c_s40_103, c_s40_104, c_s40_105, c_s40_11, c_s40_2, c_s40_201, c_s40_202, c_s40_203, c_s40_205, c_s40_21, c_s40_22, c_s40_24, c_s40_3, c_s40_301, c_s40_34, c_s40_35, c_s40_4, c_s40_41, c_s40_5, c_s40_51, c_s40_52, c_s40_53, c_s40_6, c_s40_61, c_s40_62, c_s40_63, c_s40_64, c_s40_65]

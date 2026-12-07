@@ -1806,7 +1806,8 @@ noncomputable def c_s205_203 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s205.203», "d/5", some 17⟩, rules := [{ kind := .permission, who := "producer", what := "apply chemically altered plant or animal material allowed on National List", refs := [⟨UsLaw.Cfr.T7.«s205.601», "", none⟩], quote := "chemically altered by a manufacturing process" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s205.203», "e", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s205.203», "e/1", some 19⟩, rules := [{ kind := .prohibition, who := "producer", what := "use synthetic-containing fertilizer or compost unless on National List", quote := "contains a synthetic substance not included" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s205.203», "e/2", some 20⟩, rules := [{ kind := .prohibition, who := "producer", what := "use sewage sludge as defined in 40 CFR part 503", quote := "Sewage sludge (biosolids) as defined" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s205.203», "e/2", some 20⟩, rules := [{ kind := .prohibition, who := "producer", what := "use sewage sludge as defined in 40 CFR part 503", quote := "Sewage sludge (biosolids) as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s205.203», "e/3", some 21⟩, rules := [{ kind := .prohibition, who := "producer", what := "burn crop residues on operation except for disease or germination", quote := "Burning as a means of disposal" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s205_204 : Coverage :=

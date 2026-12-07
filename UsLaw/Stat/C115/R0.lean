@@ -348,7 +348,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Stat.C115.«31_dJ_s7081», "e/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1101», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C115.«141_dM_s203», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C115.«31_dF_s541», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "", none⟩⟩,
-  ⟨⟨UsLaw.Stat.C115.«232_dA_s1291», "a/1", some 1⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/B/vi/III", some 93⟩⟩,
+  ⟨⟨UsLaw.Stat.C115.«232_dA_s1291», "a/1", some 1⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/B/vi/III", some 95⟩⟩,
   ⟨⟨UsLaw.Stat.C115.«232_dA_s1291», "b/1", some 6⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/B", some 49⟩⟩,
   ⟨⟨UsLaw.Stat.C115.«232_dA_s1291», "b/2/A/ii/I", some 13⟩, ⟨UsLaw.Usc.T18.«s2441», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C115.«141_dM_s201», "", none⟩, ⟨UsLaw.Stat.C104.«208», "", none⟩⟩,

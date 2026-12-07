@@ -126,11 +126,11 @@ noncomputable def c_s1008_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/2/i", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/2/ii", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/2/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/3", some 12⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide written response stating denial reasons, official, and appeal info", cond := ["records fall under another agency's jurisdiction"], refs := [⟨UsLaw.Cfr.T36.«s1008.12», "c/3/i", some 13⟩, ⟨UsLaw.Cfr.T36.«s1008.12», "c/3/ii", some 14⟩], quote := "the individual shall be informed in" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/3", some 12⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide written response stating denial reasons, official, and appeal info", cond := ["records fall under another agency's jurisdiction"], refs := [⟨UsLaw.Cfr.T36.«s1008.12», "c/3/i", some 13⟩, ⟨UsLaw.Cfr.T36.«s1008.12», "c/3/ii", some 14⟩, ⟨UsLaw.Cfr.T36.«s1008.12», "c/3/iii", some 15⟩], quote := "the individual shall be informed in" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/3/i", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/4", some 15⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide copy of declining decision to Privacy Act Officer", refs := [⟨UsLaw.Cfr.T36.«s1008.12», "c/2", some 8⟩, ⟨UsLaw.Cfr.T36.«s1008.12», "c/3", some 12⟩], quote := "Copies of decisions declining a request" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.12», "c/4", some 16⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide copy of declining decision to Privacy Act Officer", refs := [⟨UsLaw.Cfr.T36.«s1008.12», "c/2", some 8⟩, ⟨UsLaw.Cfr.T36.«s1008.12», "c/3", some 12⟩], quote := "Copies of decisions declining a request" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16] }
 
 noncomputable def c_s1008_13 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1008.13»,
@@ -341,21 +341,21 @@ noncomputable def c_s1008_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "c/2/ii", some 6⟩, rules := [{ kind := .other, who := "Presidio Trust", what := "practicality factor: cost from individual unreasonable compared to third party", quote := "whether the cost of collecting the" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "c/2/iii", some 7⟩, rules := [{ kind := .other, who := "Presidio Trust", what := "practicality factor: risk of adverse determination if third-party data inaccurate", quote := "whether there is a risk that" }] },
       { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "c/2/iv", some 8⟩, rules := [{ kind := .other, who := "Presidio Trust", what := "practicality factor: third-party verification requirement or individual verification provisions", quote := "Whether the information, if supplied by" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/1", some 10⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "inform individual asked for system information of basis, uses, consequences", quote := "Each individual who is asked to" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/i", some 12⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state authorizing authority and whether disclosure mandatory or voluntary", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 11⟩], quote := "authority (whether granted by statute or" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/ii", some 13⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state principal purposes intended for information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 11⟩], quote := "principal purpose or purposes for which" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/iii", some 14⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state routine uses that may be made of information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 11⟩], quote := "routine uses which may be made" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/iv", some 15⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state effects on individual of not providing requested information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 11⟩], quote := "effects on the individual, if any" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/i", some 17⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide notice on standard form, tear-off sheet, or separate sheet", quote := "notice to the individual shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/ii", some 18⟩, rules := [{ kind := .duty, who := "interviewer", what := "provide individual with written notice retainable by individual", exc := ["interview conducted by telephone"], quote := "interviewer shall provide the individual with" },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/1", some 11⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "inform individual asked for system information of basis, uses, consequences", quote := "Each individual who is asked to" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/i", some 13⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state authorizing authority and whether disclosure mandatory or voluntary", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 12⟩], quote := "authority (whether granted by statute or" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/ii", some 14⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state principal purposes intended for information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 12⟩], quote := "principal purpose or purposes for which" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/iii", some 15⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state routine uses that may be made of information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 12⟩], quote := "routine uses which may be made" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/2/iv", some 16⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "state effects on individual of not providing requested information", refs := [⟨UsLaw.Cfr.T36.«s1008.4», "d/2", some 12⟩], quote := "effects on the individual, if any" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/i", some 18⟩, rules := [{ kind := .duty, who := "Presidio Trust", what := "provide notice on standard form, tear-off sheet, or separate sheet", quote := "notice to the individual shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/ii", some 19⟩, rules := [{ kind := .duty, who := "interviewer", what := "provide individual with written notice retainable by individual", exc := ["interview conducted by telephone"], quote := "interviewer shall provide the individual with" },
         { kind := .permission, who := "interviewer", what := "summarize notice during telephone interview", quote := "interviewer may summarize the notice for" },
         { kind := .duty, who := "interviewer", what := "provide copy to telephone interviewee if requested", quote := "provide a copy to the individual" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/iii", some 19⟩, rules := [{ kind := .permission, who := "Presidio Trust", what := "ask individual to acknowledge in writing receipt of required notice", quote := "individual may be asked to acknowledge" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e", some 20⟩, rules := [{ kind := .prohibition, who := "Presidio Trust", what := "maintain record describing individual's First Amendment exercise", exc := ["authorized by statute/individual or within law enforcement scope"], refs := [⟨UsLaw.Cfr.T36.«s1008.4», "e/1", some 21⟩, ⟨UsLaw.Cfr.T36.«s1008.4», "e/2", some 22⟩], quote := "No record may be maintained describing" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e/2", some 22⟩, rules := [] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "d/3/iii", some 20⟩, rules := [{ kind := .permission, who := "Presidio Trust", what := "ask individual to acknowledge in writing receipt of required notice", quote := "individual may be asked to acknowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e", some 21⟩, rules := [{ kind := .prohibition, who := "Presidio Trust", what := "maintain record describing individual's First Amendment exercise", exc := ["authorized by statute/individual or within law enforcement scope"], refs := [⟨UsLaw.Cfr.T36.«s1008.4», "e/1", some 22⟩, ⟨UsLaw.Cfr.T36.«s1008.4», "e/2", some 23⟩], quote := "No record may be maintained describing" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1008.4», "e/2", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s1008_5 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1008.5»,

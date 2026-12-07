@@ -341,8 +341,8 @@ noncomputable def c_10_577 : Coverage :=
   { sec := UsLaw.Scotus.OT2011.«10-577»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held", some 1⟩, rules := [{ kind := .definition, who := "federal law", what := "convictions under 26 U.S.C. §§ 7206(1) and (2) qualify as aggravated felonies", cond := ["Government revenue loss exceeds $10,000"], amt := "> $10,000", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 208⟩, ⟨UsLaw.Usc.T26.«s7206», "1", some 0⟩, ⟨UsLaw.Usc.T26.«s7206», "2", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held/a", some 2⟩, rules := [{ kind := .definition, who := "federal law", what := "aggravated felony covers offenses with elements necessarily entailing fraudulent or deceitful conduct", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 208⟩], quote := "offenses with elements that necessarily entail" }] },
+      { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held", some 1⟩, rules := [{ kind := .definition, who := "federal law", what := "convictions under 26 U.S.C. §§ 7206(1) and (2) qualify as aggravated felonies", cond := ["Government revenue loss exceeds $10,000"], amt := "> $10,000", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 210⟩, ⟨UsLaw.Usc.T26.«s7206», "1", some 0⟩, ⟨UsLaw.Usc.T26.«s7206», "2", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held/a", some 2⟩, rules := [{ kind := .definition, who := "federal law", what := "aggravated felony covers offenses with elements necessarily entailing fraudulent or deceitful conduct", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 210⟩], quote := "offenses with elements that necessarily entail" }] },
       { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held/b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held/c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2011.«10-577», "held/d", some 5⟩, rules := [] }],

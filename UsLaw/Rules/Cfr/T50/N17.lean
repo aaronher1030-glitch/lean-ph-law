@@ -776,8 +776,8 @@ noncomputable def c_s452_05 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T50.«s452.05», "e", some 20⟩, rules := [{ kind := .procedure, who := "exemption applicant", what := "bear burden of going forward with exemption evidence", quote := "has the burden of going forward" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s452.05», "f", some 21⟩, rules := [{ kind := .effect, who := "hearings and hearing records", what := "be open to the public", quote := "All hearings and all hearing records shall be open" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s452.05», "g/1", some 23⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "request information and issue subpoenas on Committee's behalf", refs := [⟨UsLaw.Cfr.T50.«s452.05», "g/1", some 23⟩], quote := "authorized to exercise the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "h", some 24⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "exempt from OMB approval under 44 USC 3501", refs := [⟨UsLaw.Cfr.T50.«s452.05», "", none⟩], quote := "do not require approval by the Office" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 19, some 20, some 21, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T50.«s452.05», "h", some 25⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "exempt from OMB approval under 44 USC 3501", refs := [⟨UsLaw.Cfr.T50.«s452.05», "", none⟩], quote := "do not require approval by the Office" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 19, some 20, some 21, some 23, some 25] }
 
 noncomputable def c_s452_06 : Coverage :=
   { sec := UsLaw.Cfr.T50.«s452.06»,

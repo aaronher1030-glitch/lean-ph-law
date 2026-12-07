@@ -54,6 +54,7 @@ namespace UsLaw.Usc.T16.Refs6
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1826a», "b/3/A/i", some 20⟩, ⟨UsLaw.Usc.T16.«s1826j», "d", some 16⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1826a», "b/3/A/i", some 20⟩, ⟨UsLaw.Usc.T16.«s1826k», "c", some 13⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1826a», "b/3/A/i", some 20⟩, ⟨UsLaw.Usc.T16.«s1826a», "b/1/A", some 11⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1826a», "b/3/A/ii", some 21⟩, ⟨UsLaw.Usc.T26.«s4162», "", none⟩⟩,
@@ -172,11 +173,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s1852», "a/3", some 11⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T16.«s1852», "b/2", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s1852», "a/3", some 11⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s1852», "b/2", some 17⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T16.«s1852», "a/3", some 11⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/D", some 5⟩, ⟨UsLaw.Usc.T16.«s1852», "b/2", some 17⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T16.«s1852», "a/3", some 11⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/E", some 6⟩, ⟨UsLaw.Usc.T16.«s1852», "b/2", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T16.«s1852», "b/2", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1852», "a/1/F", some 7⟩, ⟨UsLaw.Usc.T16.«s1852», "b/5", some 36⟩⟩,
@@ -295,11 +296,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1853a», "f/3", some 96⟩, ⟨UsLaw.Usc.T16.«s1857», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1853a», "f/4", some 97⟩, ⟨UsLaw.Usc.T16.«s1853a», "f/2", some 95⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1853a», "f/4", some 97⟩, ⟨UsLaw.Usc.T16.«s1853a», "f/3", some 96⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1853a», "g/1", some 99⟩, ⟨UsLaw.Usc.T16.«s1854», "d/2", some 37⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1853a», "g/1", some 99⟩, ⟨UsLaw.Usc.T46.«s53706», "a/7", some 19⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1853a», "g/1", some 99⟩, ⟨UsLaw.Usc.T16.«s1854», "d/2", some 37⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1853a», "g/1", some 99⟩, ⟨UsLaw.Usc.T46.«s53706», "a/7", some 19⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1853a», "g/2", some 102⟩, ⟨UsLaw.Usc.T16.«s1853a», "g/1", some 99⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1853a», "g/2", some 102⟩, ⟨UsLaw.Usc.T16.«s1853a», "g/1/A", some 100⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1853a», "g/2", some 102⟩, ⟨UsLaw.Usc.T16.«s1853a», "g/1/B", some 101⟩⟩,
@@ -418,11 +419,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1857», "1/O", some 22⟩, ⟨UsLaw.Usc.T16.«s1852», "j", some 121⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1857», "1/O", some 22⟩, ⟨UsLaw.Usc.T16.«s1852», "j/7/A", some 143⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1857», "1/R", some 29⟩, ⟨UsLaw.Usc.T16.«s1861a», "b/2", some 179⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1857», "2/A/i", some 32⟩, ⟨UsLaw.Usc.T16.«s1821», "i", some 88⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1857», "2/A/ii", some 33⟩, ⟨UsLaw.Usc.T16.«s1856», "c", some 18⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1857», "2/A/i", some 32⟩, ⟨UsLaw.Usc.T16.«s1821», "i", some 88⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1857», "2/A/ii", some 33⟩, ⟨UsLaw.Usc.T16.«s1856», "c", some 18⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1857», "2/A/iii", some 34⟩, ⟨UsLaw.Usc.T16.«s1824», "d", some 40⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1857», "2/B", some 35⟩, ⟨UsLaw.Usc.T16.«s1821», "i", some 88⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1857», "2/C", some 36⟩, ⟨UsLaw.Usc.T16.«s1856», "c", some 18⟩⟩,
@@ -541,11 +542,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s1862», "j/8", some 55⟩, ⟨UsLaw.Usc.T16.«s1881a», "b/1", some 4⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1862», "j/9", some 56⟩, ⟨UsLaw.Usc.T16.«s1858», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1862», "j/9", some 56⟩, ⟨UsLaw.Usc.T16.«s1860», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1862», "j/9", some 56⟩, ⟨UsLaw.Usc.T16.«s1861», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s1863», "a/3", some 8⟩, ⟨UsLaw.Usc.T15.«s713c–3», "c", some 23⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s1862», "j/9", some 56⟩, ⟨UsLaw.Usc.T16.«s1861», "", none⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s1863», "a/3", some 8⟩, ⟨UsLaw.Usc.T15.«s713c–3», "c", some 23⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1863», "a/4", some 9⟩, ⟨UsLaw.Usc.T15.«s713c–3», "b", some 14⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1881», "a/1", some 1⟩, ⟨UsLaw.Usc.T16.«s1361», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s1881», "a/10/A", some 11⟩, ⟨UsLaw.Usc.T16.«s1881a», "b", some 3⟩⟩,
@@ -664,11 +665,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s2104a», "e/2/A", some 32⟩, ⟨UsLaw.Usc.T16.«s2104a», "e/2/B", some 33⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2104a», "e/2/B", some 33⟩, ⟨UsLaw.Usc.T16.«s2104a», "e/2/A", some 32⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2104a», "e/2/B/i", some 34⟩, ⟨UsLaw.Usc.T16.«s2104a», "e/1", some 22⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2104a», "e/2/B/ii", some 37⟩, ⟨UsLaw.Usc.T16.«s2104a», "e/1", some 22⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2105», "b/4", some 12⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s2104a», "e/2/B/ii", some 37⟩, ⟨UsLaw.Usc.T16.«s2104a», "e/1", some 22⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s2105», "b/4", some 12⟩, ⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2105», "f/1", some 34⟩, ⟨UsLaw.Usc.T16.«s2105», "g", some 36⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2105», "g/1/C", some 40⟩, ⟨UsLaw.Usc.T16.«s2105», "f", some 33⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2105», "g/2/D/i", some 56⟩, ⟨UsLaw.Usc.T16.«s2105», "g/2/D/ii", some 57⟩⟩,
@@ -787,11 +788,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s2403», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s2406», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s2407», "b", some 1⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2407», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2407», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s2407», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s2407», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2407», "c", some 2⟩, ⟨UsLaw.Usc.T16.«s2407», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2407», "d", some 3⟩, ⟨UsLaw.Usc.T16.«s1361», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2407», "d", some 3⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩⟩,
@@ -910,11 +911,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s2622», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T16.«s2634», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2622», "b/1", some 6⟩, ⟨UsLaw.Usc.T16.«s2621», "d", some 15⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2622», "b/1", some 6⟩, ⟨UsLaw.Usc.T16.«s2621», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2622», "b/2", some 7⟩, ⟨UsLaw.Usc.T16.«s2621», "d", some 15⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2622», "b/2", some 7⟩, ⟨UsLaw.Usc.T16.«s2621», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s2622», "b/2", some 7⟩, ⟨UsLaw.Usc.T16.«s2621», "d", some 15⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s2622», "b/2", some 7⟩, ⟨UsLaw.Usc.T16.«s2621», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2622», "b/3/A", some 9⟩, ⟨UsLaw.Usc.T16.«s2621», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2622», "b/3/A", some 9⟩, ⟨UsLaw.Usc.T16.«s2621», "d", some 15⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2622», "b/3/B", some 10⟩, ⟨UsLaw.Usc.T16.«s2621», "", none⟩⟩,
@@ -1033,11 +1034,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s2705», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s4321», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2705», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s661», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2705», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s1531», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s791a», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s823a», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s791a», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s823a», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s823a», "b", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2705», "d", some 5⟩, ⟨UsLaw.Usc.T16.«s2705», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s2707», "", none⟩, ⟨UsLaw.Usc.T16.«s2702», "", none⟩⟩,
@@ -1156,11 +1157,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s3115», "e/1", some 16⟩, ⟨UsLaw.Usc.T16.«s3115», "d", some 14⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3115», "e/1", some 16⟩, ⟨UsLaw.Usc.T16.«s3115», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3115», "e/2", some 17⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s3116», "", none⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s3117», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s3116», "", none⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨UsLaw.Usc.T16.«s3117», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3117», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3115», "d", some 14⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3117», "c", some 2⟩, ⟨UsLaw.Usc.T16.«s3114», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3118», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3115», "", none⟩⟩,
@@ -1279,8 +1280,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Usc.T16.«s3196», "b/3", some 6⟩, ⟨UsLaw.Usc.T16.«s3196», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3197», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s3197», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T16.«s3198», "a", some 0⟩, ⟨UsLaw.Usc.T16.«s3198», "a/3", some 3⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s3198», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s2108», "3", some 6⟩⟩,
-  ⟨⟨UsLaw.Usc.T16.«s3198», "b", some 4⟩, ⟨UsLaw.Usc.T16.«s3198», "a", some 0⟩⟩]
+  ⟨⟨UsLaw.Usc.T16.«s3198», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s2108», "3", some 6⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Usc.T16.Refs6

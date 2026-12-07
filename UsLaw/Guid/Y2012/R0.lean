@@ -502,7 +502,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h12/p6", some 172⟩, ⟨UsLaw.Usc.T15.«s78c», "a/68", some 322⟩⟩,
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p2", some 179⟩, ⟨UsLaw.Usc.T7.«s1a», "47/A/ii", some 282⟩⟩,
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p3", some 180⟩, ⟨UsLaw.Usc.T7.«s2», "e", some 265⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p3", some 180⟩, ⟨UsLaw.Usc.T15.«s78f», "l", some 129⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p3", some 180⟩, ⟨UsLaw.Usc.T15.«s78f», "l", some 131⟩⟩,
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p4", some 181⟩, ⟨UsLaw.Usc.T7.«s16», "h", some 26⟩⟩,
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p4", some 181⟩, ⟨UsLaw.Usc.T12.«s5517», "m", some 99⟩⟩,
   ⟨⟨UsLaw.Guid.Y2012.«2012-18003», "h14/p4", some 181⟩, ⟨UsLaw.Usc.T12.«s5517», "f", some 66⟩⟩,

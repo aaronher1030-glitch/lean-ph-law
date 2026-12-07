@@ -809,8 +809,8 @@ noncomputable def c_s238_143 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s238.143»,
     items := [
       { loc := ⟨UsLaw.Cfr.T12.«s238.143», "a", some 0⟩, rules := [{ kind := .duty, who := "covered company", what := "conduct stress test under this subpart", refs := [⟨UsLaw.Cfr.T12.«s238.143», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s238.143», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "the Board", what := "require stress test on more or less frequent basis", refs := [⟨UsLaw.Cfr.T12.«s238.143», "a/2/ii", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 4] }
+      { loc := ⟨UsLaw.Cfr.T12.«s238.143», "a/2/ii", some 6⟩, rules := [{ kind := .power, who := "the Board", what := "require stress test on more or less frequent basis", refs := [⟨UsLaw.Cfr.T12.«s238.143», "a/2/ii", some 6⟩], quote := "" }] }],
+    worded := [some 0, some 6] }
 
 noncomputable def c_s238_144 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s238.144»,

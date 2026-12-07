@@ -271,7 +271,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T42.«s608», "f/1/C", some 111⟩, ⟨UsLaw.Usc.T42.«s608», "f/1/A", some 103⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s608», "f/4", some 118⟩, ⟨UsLaw.Usc.T8.«s1183a», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s608», "f/6/A", some 121⟩, ⟨UsLaw.Usc.T8.«s1157», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T42.«s608», "f/6/B", some 122⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 267⟩⟩,
+  ⟨⟨UsLaw.Usc.T42.«s608», "f/6/B", some 122⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 272⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s608», "f/6/C", some 123⟩, ⟨UsLaw.Usc.T8.«s1158», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s608», "g", some 124⟩, ⟨UsLaw.Usc.T42.«s603», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s608a», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s2011», "", none⟩⟩,

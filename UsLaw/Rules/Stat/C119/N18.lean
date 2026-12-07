@@ -89,8 +89,8 @@ noncomputable def c_37_dF_s6202 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "a/1", some 1⟩, rules := [{ kind := .effect, who := "/us/usc/t42/s1395ww/d/5/G/i", what := "amended: striking \"October 1, 2025\" and inserting \"January 31, 2026\"", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/G", some 495⟩], quote := "in clause (i), by striking “October" }] },
-      { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "a/2", some 2⟩, rules := [{ kind := .effect, who := "/us/usc/t42/s1395ww/d/5/G/ii/II", what := "amended: striking \"October 1, 2025\" and inserting \"January 31, 2026\"", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/G", some 495⟩], quote := "in clause (ii)(II), by striking “October" }] },
+      { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "a/1", some 1⟩, rules := [{ kind := .effect, who := "/us/usc/t42/s1395ww/d/5/G/i", what := "amended: striking \"October 1, 2025\" and inserting \"January 31, 2026\"", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/G", some 502⟩], quote := "in clause (i), by striking “October" }] },
+      { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "a/2", some 2⟩, rules := [{ kind := .effect, who := "/us/usc/t42/s1395ww/d/5/G/ii/II", what := "amended: striking \"October 1, 2025\" and inserting \"January 31, 2026\"", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/G", some 502⟩], quote := "in clause (ii)(II), by striking “October" }] },
       { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "b/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C119.«37_dF_s6202», "b/1/A", some 5⟩, rules := [{ kind := .effect, who := "/us/usc/t42/s1395ww/b/3/D", what := "amended: striking \"October 1, 2025\" and inserting \"January 31, 2026\"", quote := "in the matter preceding clause (i)," }] },

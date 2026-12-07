@@ -492,8 +492,12 @@ noncomputable def c_s372a : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T25.«s372a», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T25.«s372a», "1", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of the Interior", what := "recognize person as heir by adoption", exc := ["adoption complies with specified judicial, agency, or tribal procedures"], quote := "no person shall be recognized as an" }] },
-      { loc := ⟨UsLaw.Usc.T25.«s372a», "2", some 1⟩, rules := [{ kind := .exemption, who := "person adopted prior to effective date", what := "recognized as heir if previously recognized or properly recorded", quote := "recognized by the Department of the Interior" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T25.«s372a», "1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s372a», "1/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s372a», "1/c", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s372a», "1/d", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T25.«s372a», "2", some 5⟩, rules := [{ kind := .exemption, who := "person adopted prior to effective date", what := "recognized as heir if previously recognized or properly recorded", quote := "recognized by the Department of the Interior" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s373 : Coverage :=
   { sec := UsLaw.Usc.T25.«s373»,

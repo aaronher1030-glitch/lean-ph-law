@@ -1325,10 +1325,14 @@ noncomputable def c_s922 : Coverage :=
       { loc := ⟨UsLaw.Usc.T30.«s922», "a/5", some 5⟩, rules := [{ kind := .right, who := "parent, brother, or sister", what := "benefits at child rate if miner left no higher priority survivor", refs := [⟨UsLaw.Usc.T30.«s922», "a/3", some 3⟩], quote := "benefits shall be paid under this part" },
         { kind := .procedure, who := "parent, brother, or sister", what := "file proof of support within two years of death or specified date", quote := "Proof of such support shall be filed" },
         { kind := .effect, who := "benefit amount", what := "reduces benefit payments by excess earnings formula under Social Security Act", refs := [⟨UsLaw.Usc.T42.«s403», "b", some 48⟩], quote := "Benefit payments under this paragraph to a" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s922», "a/6", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "certify dependent benefit increase directly to dependent or representative payee", refs := [⟨UsLaw.Usc.T30.«s922», "a/4", some 4⟩], quote := "Secretary may, under regulations prescribed by him," }] },
-      { loc := ⟨UsLaw.Usc.T30.«s922», "b", some 7⟩, rules := [{ kind := .effect, who := "benefit amount", what := "reduces benefits by State workmen's compensation, unemployment, or disability payments", refs := [⟨UsLaw.Usc.T42.«s403», "b", some 48⟩], quote := "benefit payments under this section to a" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s922», "c", some 8⟩, rules := [{ kind := .effect, who := "benefit taxation", what := "benefits payable under this part deemed not income under IRC", quote := "Benefits payable under this part shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Usc.T30.«s922», "a/5/1/A", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "a/5/1/B", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "a/5/1/C", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "a/5/2", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "a/6", some 11⟩, rules := [{ kind := .power, who := "Secretary", what := "certify dependent benefit increase directly to dependent or representative payee", refs := [⟨UsLaw.Usc.T30.«s922», "a/4", some 4⟩], quote := "Secretary may, under regulations prescribed by him," }] },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "b", some 12⟩, rules := [{ kind := .effect, who := "benefit amount", what := "reduces benefits by State workmen's compensation, unemployment, or disability payments", refs := [⟨UsLaw.Usc.T42.«s403», "b", some 48⟩], quote := "benefit payments under this section to a" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s922», "c", some 13⟩, rules := [{ kind := .effect, who := "benefit taxation", what := "benefits payable under this part deemed not income under IRC", quote := "Benefits payable under this part shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s923 : Coverage :=
   { sec := UsLaw.Usc.T30.«s923»,

@@ -1837,16 +1837,16 @@ noncomputable def c_s93_163 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s93.163»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s93.163», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agency", what := "ensure offset or mitigation reductions occur in same calendar year", exc := ["approved under paragraph b"], refs := [⟨UsLaw.Cfr.T40.«s93.163», "b", some 1⟩], quote := "must occur during the same calendar year" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b", some 1⟩, rules := [{ kind := .power, who := "State or Tribe", what := "approve emissions reductions in other years meeting specified criteria", refs := [⟨UsLaw.Cfr.T40.«s93.163», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s93.163», "b/2", some 3⟩, ⟨UsLaw.Cfr.T40.«s93.163», "b/3", some 4⟩], quote := "State or Tribe may approve emissions reductions in other years" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b", some 1⟩, rules := [{ kind := .power, who := "State or Tribe", what := "approve emissions reductions in other years meeting specified criteria", refs := [⟨UsLaw.Cfr.T40.«s93.163», "b/1", some 2⟩, ⟨UsLaw.Cfr.T40.«s93.163», "b/2", some 8⟩, ⟨UsLaw.Cfr.T40.«s93.163», "b/3", some 9⟩], quote := "State or Tribe may approve emissions reductions in other years" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "mitigation completion period must not exceed twice emissions period", quote := "must not exceed twice the period of the emissions" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "c", some 8⟩, rules := [{ kind := .effect, who := "State or Tribe", what := "approval of alternate schedule does not relieve CAA milestones", quote := "does not relieve the State or Tribe of any obligation" },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/2", some 8⟩, rules := [{ kind := .prohibition, who := "Federal agency", what := "mitigation completion period must not exceed twice emissions period", quote := "must not exceed twice the period of the emissions" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "b/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T40.«s93.163», "c", some 13⟩, rules := [{ kind := .effect, who := "State or Tribe", what := "approval of alternate schedule does not relieve CAA milestones", quote := "does not relieve the State or Tribe of any obligation" },
         { kind := .effect, who := "State or Tribe", what := "approval of alternate mitigation schedule is discretionary", quote := "approval of an alternate schedule for mitigation measures is at the discretion" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+    worded := [some 0, some 1, some 2, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s93_164 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s93.164»,

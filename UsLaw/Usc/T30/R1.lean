@@ -37,6 +37,7 @@ namespace UsLaw.Usc.T30.Refs1
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Usc.T30.«s1271», "a/3", some 3⟩, ⟨UsLaw.Usc.T30.«s1271», "b", some 6⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1271», "a/3", some 3⟩, ⟨UsLaw.Usc.T30.«s1271», "a/5", some 5⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1271», "a/4", some 4⟩, ⟨UsLaw.Usc.T30.«s1254», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1271», "a/4", some 4⟩, ⟨UsLaw.Usc.T30.«s1271», "b", some 6⟩⟩,
@@ -155,11 +156,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T30.«s1301», "", none⟩, ⟨UsLaw.Usc.T30.«s1266», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1302», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1252», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1302», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1273», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1302», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1300», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1302», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1257», "c", some 19⟩⟩]
+  ⟨⟨UsLaw.Usc.T30.«s1302», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1300», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Usc.T30.«s1302», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1257», "c", some 19⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1302», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1231», "c/9", some 16⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1302», "c", some 2⟩, ⟨UsLaw.Usc.T30.«s1295», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1303», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s7401», "", none⟩⟩,
@@ -278,11 +279,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T30.«s1461», "6", some 5⟩, ⟨UsLaw.Usc.T30.«s1461», "1", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1462», "a", some 0⟩, ⟨UsLaw.Usc.T30.«s1461», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1462», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1461», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s2112», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1461», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T28.«s2112», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s706», "2/E", some 6⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1462», "b", some 1⟩, ⟨UsLaw.Usc.T30.«s1462», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1462», "c", some 2⟩, ⟨UsLaw.Usc.T30.«s1461», "", none⟩⟩,
@@ -401,11 +402,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Usc.T30.«s1607», "g", some 33⟩, ⟨UsLaw.Usc.T30.«s1607», "f", some 29⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1702», "3", some 2⟩, ⟨UsLaw.Usc.T43.«s1613», "g", some 49⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1702», "4", some 3⟩, ⟨UsLaw.Usc.T43.«s1613», "g", some 49⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1702», "20/A", some 23⟩, ⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s1702», "22", some 26⟩, ⟨UsLaw.Usc.T30.«s1735», "", none⟩⟩]
+  ⟨⟨UsLaw.Usc.T30.«s1702», "20/A", some 23⟩, ⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨UsLaw.Usc.T30.«s1702», "22", some 26⟩, ⟨UsLaw.Usc.T30.«s1735», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1702», "24", some 30⟩, ⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1702», "25/B", some 37⟩, ⟨UsLaw.Usc.T30.«s1712», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s1711», "c/2", some 6⟩, ⟨UsLaw.Usc.T41.«s3302», "", none⟩⟩,
@@ -524,11 +525,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T30.«s2003», "a/4", some 4⟩, ⟨UsLaw.Usc.T30.«s2003», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s2003», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T30.«s2003», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s2003», "b/2", some 17⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s2003», "c/1/A", some 20⟩, ⟨UsLaw.Usc.T30.«s2003», "a/1", some 1⟩⟩,
-  ⟨⟨UsLaw.Usc.T30.«s2003», "c/2", some 25⟩, ⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩⟩]
+  ⟨⟨UsLaw.Usc.T30.«s2003», "c/1/A", some 20⟩, ⟨UsLaw.Usc.T30.«s2003», "a/1", some 1⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨UsLaw.Usc.T30.«s2003», "c/2", some 25⟩, ⟨UsLaw.Usc.T30.«s2003», "c/1", some 19⟩⟩,
   ⟨⟨UsLaw.Usc.T30.«s2003», "e", some 31⟩, ⟨UsLaw.Usc.T30.«s2003», "b/1", some 8⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 

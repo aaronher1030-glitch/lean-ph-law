@@ -455,7 +455,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/1/B/i", some 17⟩, ⟨UsLaw.Usc.T42.«s1396u–2», "d/6", some 146⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/1/B/i", some 17⟩, ⟨UsLaw.Usc.T42.«s1397gg», "e/1", some 17⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/5/A/i", some 25⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/2/D", some 308⟩⟩,
-  ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/5/A/ii", some 26⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/8/E", some 583⟩⟩,
+  ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/5/A/ii", some 26⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/8/E", some 590⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/5/C", some 28⟩, ⟨UsLaw.Usc.T42.«s1395x», "aa/2", some 331⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s1320b–26», "e/5/D", some 29⟩, ⟨UsLaw.Usc.T42.«s1395ww», "d/2/D", some 308⟩⟩,
   ⟨⟨UsLaw.Usc.T42.«s1320c», "", none⟩, ⟨UsLaw.Usc.T42.«s1395y», "g", some 190⟩⟩,

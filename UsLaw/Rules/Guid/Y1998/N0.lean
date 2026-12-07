@@ -2318,7 +2318,7 @@ noncomputable def c_98_21025 : Coverage :=
       { loc := ⟨UsLaw.Guid.Y1998.«98-21025», "p95", some 94⟩, rules := [{ kind := .power, who := "Massachusetts Department of Environmental Protection", what := "request copy of storm water pollution prevention plan", scope := "Massachusetts", quote := "may request a copy of the" },
         { kind := .power, who := "Massachusetts Department of Environmental Protection", what := "inspect any covered facility to ensure compliance with State law", scope := "Massachusetts", quote := "may conduct an inspection of any" }] },
       { loc := ⟨UsLaw.Guid.Y1998.«98-21025», "p96", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Guid.Y1998.«98-21025», "p97", some 96⟩, rules := [{ kind := .prohibition, who := "discharger", what := "must not discharge under permit if contributing to water quality violation", scope := "New Mexico", refs := [⟨UsLaw.Cfr.T40.«s122.28», "b/3", some 29⟩], quote := "are not authorized by this permit" },
+      { loc := ⟨UsLaw.Guid.Y1998.«98-21025», "p97", some 96⟩, rules := [{ kind := .prohibition, who := "discharger", what := "must not discharge under permit if contributing to water quality violation", scope := "New Mexico", refs := [⟨UsLaw.Cfr.T40.«s122.28», "b/3", some 31⟩], quote := "are not authorized by this permit" },
         { kind := .duty, who := "permittee in Pueblo of Isleta", what := "submit copy of NOI concurrently to Isleta Water Quality Program", scope := "Pueblo of Isleta", quote := "Copies of NOIs shall also be" },
         { kind := .duty, who := "permittee in Pueblo of Isleta", what := "submit copy of NOT concurrently to Isleta Water Quality Program", scope := "Pueblo of Isleta", quote := "Copies NOTs shall also be submitted" },
         { kind := .duty, who := "permittee in Pueblo of Isleta", what := "submit SWPPP to Isleta Water Quality Program within 30 days", when := "within 30 days of development", scope := "Pueblo of Isleta", quote := "must be submitted to the Pueblo" },
@@ -2442,14 +2442,14 @@ noncomputable def c_98_21032 : Coverage :=
 noncomputable def c_98_21137 : Coverage :=
   { sec := UsLaw.Guid.Y1998.«98-21137»,
     items := [
-      { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p1", some 0⟩, rules := [{ kind := .purpose, who := "USIA", what := "announce policy on waiver requests based on loss of citizenship", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "announces its policy regarding requests" }] },
+      { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p1", some 0⟩, rules := [{ kind := .purpose, who := "USIA", what := "announce policy on waiver requests based on loss of citizenship", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "announces its policy regarding requests" }] },
       { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p2", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p4", some 3⟩, rules := [{ kind := .duty, who := "Director of USIA", what := "make recommendations to Attorney General regarding waiver requests", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "required by Section 1182(e) of" },
-        { kind := .duty, who := "alien subject to requirement", what := "reside two years in home country before adjusting status", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "must fulfill this requirement or have" },
-        { kind := .prohibition, who := "USIA", what := "recommend waiver grant based solely upon loss of home citizenship", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "will not recommend the grant of" },
-        { kind := .power, who := "USIA", what := "review case-by-case where fulfillment is impossible beyond applicant control", cond := ["alien furnishes compelling probative evidence of impossibility"], refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "will review, on a case by" },
-        { kind := .duty, who := "alien applicant", what := "furnish compelling and probative evidence of impossibility of performance", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 285⟩], quote := "Compelling and probative evidence of such" }] }],
+      { loc := ⟨UsLaw.Guid.Y1998.«98-21137», "p4", some 3⟩, rules := [{ kind := .duty, who := "Director of USIA", what := "make recommendations to Attorney General regarding waiver requests", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "required by Section 1182(e) of" },
+        { kind := .duty, who := "alien subject to requirement", what := "reside two years in home country before adjusting status", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "must fulfill this requirement or have" },
+        { kind := .prohibition, who := "USIA", what := "recommend waiver grant based solely upon loss of home citizenship", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "will not recommend the grant of" },
+        { kind := .power, who := "USIA", what := "review case-by-case where fulfillment is impossible beyond applicant control", cond := ["alien furnishes compelling probative evidence of impossibility"], refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "will review, on a case by" },
+        { kind := .duty, who := "alien applicant", what := "furnish compelling and probative evidence of impossibility of performance", refs := [⟨UsLaw.Usc.T8.«s1182», "e", some 290⟩], quote := "Compelling and probative evidence of such" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
 noncomputable def c_98_21387 : Coverage :=

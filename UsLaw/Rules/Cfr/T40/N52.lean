@@ -1128,10 +1128,10 @@ noncomputable def c_s370_14 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s370.14», "a", some 0⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "calculate component quantity and report EHS or mixture", cond := ["mixture contains EHS"], refs := [⟨UsLaw.Cfr.T40.«s370.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s370.40», "", none⟩], quote := "Determine the total quantity of the EHS" },
         { kind := .duty, who := "facility owner or operator", what := "calculate quantity and report non-EHS component or mixture", cond := ["mixture contains non-EHS hazardous chemical"], refs := [⟨UsLaw.Cfr.T40.«s370.30», "", none⟩, ⟨UsLaw.Cfr.T40.«s370.40», "", none⟩], quote := "That is not an EHS Determine" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s370.14», "b", some 1⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "use consistent reporting option for SDS and inventory reporting", exc := ["not possible to do so"], quote := "reporting option used must be consistent" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s370.14», "c", some 2⟩, rules := [{ kind := .procedure, who := "facility owner or operator", what := "multiply component concentration in weight percent by mixture weight", quote := "multiply the concentration of the hazardous chemical" },
+      { loc := ⟨UsLaw.Cfr.T40.«s370.14», "b", some 3⟩, rules := [{ kind := .duty, who := "facility owner or operator", what := "use consistent reporting option for SDS and inventory reporting", exc := ["not possible to do so"], quote := "reporting option used must be consistent" }] },
+      { loc := ⟨UsLaw.Cfr.T40.«s370.14», "c", some 4⟩, rules := [{ kind := .procedure, who := "facility owner or operator", what := "multiply component concentration in weight percent by mixture weight", quote := "multiply the concentration of the hazardous chemical" },
         { kind := .exemption, who := "facility owner or operator", what := "counting hazardous chemical present in mixture", cond := ["concentration <= 1%, or <= 0.1% for carcinogen"], amt := "<= 1%", quote := "do not have to count a hazardous" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 3, some 4] }
 
 noncomputable def c_s370_2 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s370.2»,

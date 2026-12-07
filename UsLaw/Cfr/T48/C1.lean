@@ -29,9 +29,6 @@ namespace UsLaw.Cfr.T48.Coarse1
 open UsLaw
 
 noncomputable def c0 : List Ref := [
-  ⟨⟨UsLaw.Cfr.T48.«s1552.237-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s1552.237-72», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s1552.242-70», "", none⟩, ⟨UsLaw.Cfr.T48.«s1552.242-70», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s1552.245-70», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.245-1», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s1552.312-4», "", none⟩, ⟨UsLaw.Cfr.T48.«s1552.312-4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s1552.312-4», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.212-5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s1552.332-39», "", none⟩, ⟨UsLaw.Cfr.T48.«s1552.332-39», "", none⟩⟩,
@@ -148,13 +145,13 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T48.«s1952.227-77», "", none⟩, ⟨UsLaw.Cfr.T48.«s1952.227-77», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s2001.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T48.«s2052.215-77», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s2001.105», "c/1", some 3⟩, ⟨UsLaw.Cfr.T48.«s2052.215-78», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s2009.570-3», "c/5/ii", some 33⟩, ⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩⟩]
+  ⟨⟨UsLaw.Cfr.T48.«s2009.570-3», "c/5/ii", some 33⟩, ⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s2014.201-670», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s2014.201-670», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T48.«s2052.211-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.211-72», "", none⟩⟩]
 theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
 
 noncomputable def c1 : List Ref := [
-  ⟨⟨UsLaw.Cfr.T48.«s2014.201-670», "c", some 2⟩, ⟨UsLaw.Cfr.T48.«s2014.201-670», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.209-72», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T48.«s2052.211-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.211-72», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s2052.214-72», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.214-72», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s2052.215-70», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.215-70», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T48.«s2052.215-71», "", none⟩, ⟨UsLaw.Cfr.T48.«s2052.215-71», "", none⟩⟩,

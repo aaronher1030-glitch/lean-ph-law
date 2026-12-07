@@ -63,7 +63,7 @@ noncomputable def c_s210_6_02 : Coverage :=
         { kind := .duty, who := "company issuing face-amount certificates", what := "state in balance sheet that qualified assets are qualified investments", cond := ["issued subsequent to December 31, 1940"], quote := "statement to that effect shall be made" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s210.6-02», "d/2", some 5⟩, rules := [{ kind := .definition, who := "qualified assets", what := "cash and investments maintained in respect of outstanding face-amount certificates", cond := ["company not issuing certificates after December 31, 1940"], quote := "qualified assets means cash and investments which" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s210.6-02», "d/3", some 6⟩, rules := [{ kind := .permission, who := "company issuing face-amount certificates", what := "include loans to certificate holders as qualified assets", amt := "<= certificate reserves on each individual certificate", quote := "Loans to certificate holders may be included" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s210.6-02», "e", some 7⟩, rules := [{ kind := .definition, who := "swing pricing", what := "meaning given in § 270.22c-1(a)(3)(v)(C) of this chapter", exc := ["context indicates otherwise"], refs := [⟨UsLaw.Cfr.T17.«s270.22c-1», "a/3/v/C", some 22⟩], quote := "swing pricing shall have the meaning given" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s210.6-02», "e", some 7⟩, rules := [{ kind := .definition, who := "swing pricing", what := "meaning given in § 270.22c-1(a)(3)(v)(C) of this chapter", exc := ["context indicates otherwise"], refs := [⟨UsLaw.Cfr.T17.«s270.22c-1», "a/3/v/C", some 27⟩], quote := "swing pricing shall have the meaning given" }] }],
     worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s210_6_03 : Coverage :=
@@ -1450,12 +1450,12 @@ noncomputable def c_s229_1006 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "c/7", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "c/8", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "c/9", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1", some 13⟩, rules := [{ kind := .duty, who := "subject company", what := "state whether undertaking negotiations responding to tender offer", cond := ["filing person is subject company"], refs := [⟨UsLaw.Cfr.T17.«s229.1006», "d", some 12⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/i", some 14⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/ii", some 15⟩], quote := "State whether or not that person" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/2", some 16⟩, rules := [{ kind := .duty, who := "subject company", what := "describe transactions or contracts responding to tender offer", cond := ["filing person is subject company"], refs := [⟨UsLaw.Cfr.T17.«s229.1006», "d", some 12⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1", some 13⟩], quote := "Describe any transaction, board resolution, agreement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1", some 14⟩, rules := [{ kind := .duty, who := "subject company", what := "state whether undertaking negotiations responding to tender offer", cond := ["filing person is subject company"], refs := [⟨UsLaw.Cfr.T17.«s229.1006», "d", some 13⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/i", some 15⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/ii", some 16⟩], quote := "State whether or not that person" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T17.«s229.1006», "d/2", some 17⟩, rules := [{ kind := .duty, who := "subject company", what := "describe transactions or contracts responding to tender offer", cond := ["filing person is subject company"], refs := [⟨UsLaw.Cfr.T17.«s229.1006», "d", some 13⟩, ⟨UsLaw.Cfr.T17.«s229.1006», "d/1", some 14⟩], quote := "Describe any transaction, board resolution, agreement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s229_1007 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s229.1007»,

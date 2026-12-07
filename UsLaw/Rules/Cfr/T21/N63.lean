@@ -220,11 +220,11 @@ noncomputable def c_s172_868 : Coverage :=
 noncomputable def c_s172_869 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s172.869»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s172.869», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use sucrose oligoesters in food", refs := [⟨UsLaw.Cfr.T21.«s172.869», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s172.869», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s172.869», "c", some 2⟩], quote := "may be safely used in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s172.869», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use sucrose oligoesters in food", refs := [⟨UsLaw.Cfr.T21.«s172.869», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s172.869», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s172.869», "c", some 13⟩], quote := "may be safely used in accordance" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.869», "a", some 0⟩, rules := [{ kind := .definition, who := "sucrose oligoesters", what := "mixtures of sucrose fatty acid esters prepared with specified solvents", quote := "mixtures of sucrose fatty acid esters" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.869», "b", some 1⟩, rules := [{ kind := .effect, who := "sucrose oligoesters", what := "meet specifications listed in the methods table", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meet the specifications in the methods" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s172.869», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "use sucrose oligoesters in chocolate and butter-substitute spreads up to 2.0%", exc := ["used in standardized food not permitting it"], amt := "<= 2.0 percent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as an emulsifier (as defined" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T21.«s172.869», "c", some 13⟩, rules := [{ kind := .permission, who := "person", what := "use sucrose oligoesters in chocolate and butter-substitute spreads up to 2.0%", exc := ["used in standardized food not permitting it"], amt := "<= 2.0 percent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as an emulsifier (as defined" }] }],
+    worded := [none, some 0, some 1, some 13] }
 
 noncomputable def c_s172_870 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s172.870»,
@@ -394,7 +394,7 @@ noncomputable def c_s172_896 : Coverage :=
 noncomputable def c_s172_898 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s172.898»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s172.898», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use bakers yeast glycan in food", refs := [⟨UsLaw.Cfr.T21.«s172.898», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s172.898», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s172.898», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s172.898», "d", some 6⟩, ⟨UsLaw.Cfr.T21.«s172.898», "e", some 7⟩], quote := "may be safely used in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s172.898», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use bakers yeast glycan in food", refs := [⟨UsLaw.Cfr.T21.«s172.898», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s172.898», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s172.898», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s172.898», "d", some 6⟩, ⟨UsLaw.Cfr.T21.«s172.898», "e", some 12⟩], quote := "may be safely used in food" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "a", some 0⟩, rules := [{ kind := .definition, who := "bakers yeast glycan", what := "comminuted washed pasteurized dried cell walls of S. cerevisiae", quote := "Bakers yeast glycan is the comminuted" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "b", some 1⟩, rules := [{ kind := .duty, who := "processor", what := "meet specified dry-weight heavy metal limits", amt := "< 0.4 ppm As, 0.13 ppm Cd, 0.2 ppm Pb, 0.05 ppm Hg, 0.09 ppm Se, 10 ppm Zn", quote := "meets the following specifications on a" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "c", some 2⟩, rules := [] },
@@ -402,8 +402,8 @@ noncomputable def c_s172_898 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "c/2", some 4⟩, rules := [{ kind := .duty, who := "processor", what := "ensure yeasts and molds are under 10/gram", amt := "< 10/gram", quote := "Less than 10 yeasts and molds/gram" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "c/3", some 5⟩, rules := [{ kind := .duty, who := "processor", what := "ensure finished ingredient is pathogen-free and toxin-free", quote := "Negative for Salmonella, E. coli, coagulase" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s172.898», "d", some 6⟩, rules := [{ kind := .duty, who := "user", what := "use bakers yeast glycan only in specified foods", exc := ["standard of identity precludes use"], refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "is used or intended for use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s172.898», "e", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide adequate directions on label and labeling", quote := "shall bear adequate directions to assure" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T21.«s172.898», "e", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide adequate directions on label and labeling", quote := "shall bear adequate directions to assure" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 12] }
 
 noncomputable def c_s173_10 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s173.10»,
@@ -766,17 +766,17 @@ noncomputable def c_s173_315 : Coverage :=
 noncomputable def c_s173_320 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s173.320»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use agents for controlling microorganisms in cane-sugar and beet-sugar mills", refs := [⟨UsLaw.Cfr.T21.«s173.320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s173.320», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s173.320», "c", some 8⟩], quote := "Agents for controlling microorganisms in cane-sugar" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use agents for controlling microorganisms in cane-sugar and beet-sugar mills", refs := [⟨UsLaw.Cfr.T21.«s173.320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s173.320», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s173.320», "c", some 10⟩], quote := "Agents for controlling microorganisms in cane-sugar" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s173.320», "a", some 0⟩, rules := [{ kind := .effect, who := "agent", what := "use in microorganism control in cane-sugar and/or beet-sugar mills", refs := [⟨UsLaw.Cfr.T21.«s173.320», "b", some 1⟩], quote := "used in the control of microorganisms" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/1", some 2⟩, rules := [{ kind := .effect, who := "combination", what := "apply listed combination to cane-sugar mill systems", quote := "Combination for cane-sugar mills: Parts per million" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/2", some 3⟩, rules := [{ kind := .effect, who := "combination", what := "apply listed combination to cane-sugar mill systems", quote := "Combination for cane-sugar mills: Parts per million" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/3", some 4⟩, rules := [{ kind := .effect, who := "combination", what := "apply listed combinations to cane-sugar and beet-sugar mills", quote := "Combinations for cane-sugar mills and beet-sugar" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/4", some 5⟩, rules := [{ kind := .effect, who := "single additive", what := "apply 2,2-dibromo-3-nitrilopropionamide to cane-sugar and beet-sugar mills", amt := "not more than 10.0 and not less than 2.0 ppm", quote := "Single additive for cane-sugar mills and beet-sugar" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/5", some 6⟩, rules := [{ kind := .effect, who := "combination", what := "apply listed quaternary ammonium combination to cane-sugar mills", quote := "Combination for cane-sugar mills: Parts per million" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/6", some 7⟩, rules := [{ kind := .effect, who := "single additive", what := "apply glutaraldehyde to beet-sugar mills", amt := "not more than 250 ppm", quote := "Single additive for beet-sugar mills: Parts per million" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "c", some 8⟩, rules := [{ kind := .duty, who := "additive labeler", what := "conform label and labeling to that registered with EPA", quote := "their label and labeling shall conform" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/4", some 7⟩, rules := [{ kind := .effect, who := "single additive", what := "apply 2,2-dibromo-3-nitrilopropionamide to cane-sugar and beet-sugar mills", amt := "not more than 10.0 and not less than 2.0 ppm", quote := "Single additive for cane-sugar mills and beet-sugar" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/5", some 8⟩, rules := [{ kind := .effect, who := "combination", what := "apply listed quaternary ammonium combination to cane-sugar mills", quote := "Combination for cane-sugar mills: Parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "b/6", some 9⟩, rules := [{ kind := .effect, who := "single additive", what := "apply glutaraldehyde to beet-sugar mills", amt := "not more than 250 ppm", quote := "Single additive for beet-sugar mills: Parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s173.320», "c", some 10⟩, rules := [{ kind := .duty, who := "additive labeler", what := "conform label and labeling to that registered with EPA", quote := "their label and labeling shall conform" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s173_322 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s173.322»,
@@ -1229,15 +1229,15 @@ noncomputable def c_s175_300 : Coverage :=
 noncomputable def c_s175_320 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s175.320»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use resinous and polymeric coatings for food-contact surfaces", refs := [⟨UsLaw.Cfr.T21.«s175.320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s175.320», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s175.320», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s175.320», "d", some 6⟩], quote := "coatings may be safely used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use resinous and polymeric coatings for food-contact surfaces", refs := [⟨UsLaw.Cfr.T21.«s175.320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s175.320», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s175.320», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s175.320», "d", some 10⟩], quote := "coatings may be safely used as" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s175.320», "a", some 0⟩, rules := [{ kind := .duty, who := "anyone", what := "apply coating as continuous film over base film", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩], quote := "coating is applied as a continuous" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s175.320», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s175.320», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "formulate coatings from GRAS substances", quote := "Substances generally recognized as safe for" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s175.320», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "formulate coatings from permitted substances", quote := "Substances the use of which is" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s175.320», "b/3", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "formulate coatings from listed substances under limitations", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Substances identified in this paragraph (b)(3)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "c", some 5⟩, rules := [{ kind := .duty, who := "anyone", what := "limit net chloroform-soluble extractives to specified amount", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "net chloroform-soluble extractives not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "d", some 6⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure acrylonitrile copolymers comply with provisions", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "Acrylonitrile copolymers identified in this section" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "c", some 9⟩, rules := [{ kind := .duty, who := "anyone", what := "limit net chloroform-soluble extractives to specified amount", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "net chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s175.320», "d", some 10⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure acrylonitrile copolymers comply with provisions", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "Acrylonitrile copolymers identified in this section" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 9, some 10] }
 
 noncomputable def c_s175_350 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s175.350»,

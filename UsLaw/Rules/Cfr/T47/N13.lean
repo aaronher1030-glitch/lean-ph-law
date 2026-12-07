@@ -576,10 +576,10 @@ noncomputable def c_s80_209 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s80.209»,
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s80.209», "a", some 0⟩, rules := [{ kind := .duty, who := "maritime services transmitter", what := "maintain frequency within tolerance table limits", quote := "frequency tolerance requirements applicable to transmitters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "b", some 1⟩, rules := [{ kind := .duty, who := "land and ship radar station", what := "keep maximum emission within authorized bandwidth and 1.5/T MHz away", when := "operating above 2.4 GHz", quote := "must be within the authorized bandwidth" },
+      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "b", some 32⟩, rules := [{ kind := .duty, who := "land and ship radar station", what := "keep maximum emission within authorized bandwidth and 1.5/T MHz away", when := "operating above 2.4 GHz", quote := "must be within the authorized bandwidth" },
         { kind := .duty, who := "land and ship radar station in 14.00-14.05 GHz", what := "limit center frequency variation to 10 MHz from 14.025 GHz", amt := "10 MHz", quote := "center frequency must not vary more" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "c", some 2⟩, rules := [{ kind := .effect, who := "maritime radiodetermination station", what := "authorized frequency tolerance specified on license", when := "not specified in part 80", quote := "authorized frequency tolerance will be specified" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "c", some 33⟩, rules := [{ kind := .effect, who := "maritime radiodetermination station", what := "authorized frequency tolerance specified on license", when := "not specified in part 80", quote := "authorized frequency tolerance will be specified" }] }],
+    worded := [some 0, some 32, some 33] }
 
 noncomputable def c_s80_21 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s80.21»,
@@ -641,7 +641,7 @@ noncomputable def c_s80_213 : Coverage :=
         { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 60log10(f/3) dB greater than 1 kHz", cond := ["frequencies between 3 kHz and 20 kHz"], scope := "156-162 MHz", quote := "attenuation greater than at 1 kHz" },
         { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 50 dB greater than 1 kHz", cond := ["frequencies above 20 kHz"], amt := "50 dB", scope := "156-162 MHz", quote := "attenuation must be at least 50" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.213», "f", some 8⟩, rules := [{ kind := .duty, who := "radiodetermination ship station", what := "employ duty cycle with max 60s transmit and 4x quiescence", amt := "60 seconds", scope := "154.585, 159.480, 160.725, 160.785, 454.000, 459.000 MHz", quote := "maximum transmission period of 60 seconds" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "g", some 9⟩, rules := [{ kind := .permission, who := "radar station", what := "use any modulation type consistent with bandwidth requirements", scope := "above 2.4 GHz", refs := [⟨UsLaw.Cfr.T47.«s80.209», "b", some 1⟩], quote := "may use any type of modulation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "g", some 9⟩, rules := [{ kind := .permission, who := "radar station", what := "use any modulation type consistent with bandwidth requirements", scope := "above 2.4 GHz", refs := [⟨UsLaw.Cfr.T47.«s80.209», "b", some 32⟩], quote := "may use any type of modulation" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s80.213», "h", some 10⟩, rules := [{ kind := .duty, who := "radar transponder coast station", what := "operate variable frequency mode with max 100m error", amt := "100 meters", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "respond on their operating frequencies with" },
         { kind := .duty, who := "radar transponder coast station", what := "encode response with Morse character starting with dash", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "response must be encoded with a" },
         { kind := .definition, who := "duration of a Morse dot", what := "equal to width of space and 1/3 dash", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "duration of a Morse dot is" },

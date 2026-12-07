@@ -302,7 +302,7 @@ noncomputable def «s246.408-71» : Sec := ⟨"/us/cfr/t48/s246.408-71", .inForc
 noncomputable def «s246.470» : Sec := ⟨"/us/cfr/t48/s246.470", .inForce, []⟩
 noncomputable def «s246.470-1» : Sec := ⟨"/us/cfr/t48/s246.470-1", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce)]⟩
 noncomputable def «s246.470-2» : Sec := ⟨"/us/cfr/t48/s246.470-2", .inForce, []⟩
-noncomputable def «s246.471» : Sec := ⟨"/us/cfr/t48/s246.471", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/1/i", .inForce), ("b/1/ii", .inForce), ("b/1/iii", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("b/4/i", .inForce), ("b/4/ii", .inForce)]⟩
+noncomputable def «s246.471» : Sec := ⟨"/us/cfr/t48/s246.471", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/2/i", .inForce), ("b/2/ii", .inForce), ("b/2/iii", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("b/4/i", .inForce), ("b/4/ii", .inForce)]⟩
 noncomputable def «s246.472» : Sec := ⟨"/us/cfr/t48/s246.472", .inForce, [("a", .inForce), ("b", .inForce)]⟩
 
 namespace S15

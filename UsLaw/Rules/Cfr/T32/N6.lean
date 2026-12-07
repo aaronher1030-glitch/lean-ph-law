@@ -1085,18 +1085,18 @@ noncomputable def c_s761_15 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T32.«s761.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "aircraft landing at naval facilities", what := "obtain Aviation Facility License", refs := [⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩], quote := "If landing at U.S. naval" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "aircraft landing at Air Force facilities", what := "obtain Civil Aircraft Landing Permit", refs := [⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩], quote := "If landing at U.S. Air" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Foreign public aircraft", what := "obtain diplomatic or special agreement clearance", refs := [⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩], quote := "Foreign public aircraft must obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "file aircraft authorization application", refs := [⟨UsLaw.Cfr.T32.«s761.9», "", none⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/1", some 5⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/2", some 6⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/5", some 7⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/6/i", some 9⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/6/ii", some 10⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/7", some 11⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/8", some 12⟩], quote := "Applications for authorization to navigate aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "file aircraft authorization application", refs := [⟨UsLaw.Cfr.T32.«s761.9», "", none⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/1", some 5⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/2", some 6⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/5", some 8⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/6/i", some 10⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/6/ii", some 11⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/7", some 12⟩, ⟨UsLaw.Cfr.T32.«s761.15», "b/8", some 13⟩], quote := "Applications for authorization to navigate aircraft" }] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/7", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/8", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "c", some 13⟩, rules := [{ kind := .power, who := "Entry Control Commander", what := "grant entry authorization up to three months", quote := "Authorization for individual entries or for" },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/6/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/7", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "b/8", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s761.15», "c", some 16⟩, rules := [{ kind := .power, who := "Entry Control Commander", what := "grant entry authorization up to three months", quote := "Authorization for individual entries or for" },
         { kind := .duty, who := "Entry Control Commander", what := "forward longer or group applications to CNO", quote := "Authorizations for multiple entries over a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 16] }
 
 noncomputable def c_s761_16 : Coverage :=
   { sec := UsLaw.Cfr.T32.«s761.16»,

@@ -986,7 +986,7 @@ noncomputable def c_s300_10 : Coverage :=
 noncomputable def c_s300_11 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s300.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T26.«s300.11», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to preparer tax identification number under 26 CFR 1.6109-2(d)", refs := [⟨UsLaw.Cfr.T26.«s1.6109-2», "d", some 7⟩], quote := "applies to the application for and" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s300.11», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to preparer tax identification number under 26 CFR 1.6109-2(d)", refs := [⟨UsLaw.Cfr.T26.«s1.6109-2», "d", some 8⟩], quote := "applies to the application for and" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s300.11», "b", some 1⟩, rules := [{ kind := .effect, who := "applicant for preparer tax identification number", what := "fee is $10 per year", amt := "$10 per year", quote := "fee to apply for or renew" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s300.11», "c", some 2⟩, rules := [{ kind := .duty, who := "individual applying for or renewing number", what := "pay application or renewal fee", quote := "individual liable for the application or" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s300.11», "d", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "applies to applications or renewals on or after September 30, 2025", when := "on or after September 30, 2025", quote := "applies to applications for or renewal" }] }],

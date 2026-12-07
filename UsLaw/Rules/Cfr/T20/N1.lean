@@ -691,8 +691,8 @@ noncomputable def c_s10_7 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s10.7»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s10.7», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant or employer", what := "submit notice, claims, and reports on OWCP forms", quote := "Notice of injury, claims and certain" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.7», "b", some 1⟩, rules := [{ kind := .permission, who := "interested person", what := "inspect or obtain listed forms", quote := "Copies of the forms listed in" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s10.7», "b", some 20⟩, rules := [{ kind := .permission, who := "interested person", what := "inspect or obtain listed forms", quote := "Copies of the forms listed in" }] }],
+    worded := [some 0, some 20] }
 
 noncomputable def c_s10_700 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s10.700»,
@@ -846,8 +846,8 @@ noncomputable def c_s10_712 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s10.712», "c/2", some 17⟩, rules := [{ kind := .other, who := "OWCP", what := "reference example calculation for recovery including vehicle damage and consortium", quote := "In this example, a Federal employee" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s10.712», "c/3", some 18⟩, rules := [{ kind := .other, who := "OWCP", what := "reference example calculation for wrongful death and survival claims", quote := "In this example, a Federal employee" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s10.712», "c/3/i", some 19⟩, rules := [{ kind := .other, who := "OWCP", what := "reference wrongful death claim calculation details", quote := "For the wrongful death claim the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.712», "c/3/ii", some 20⟩, rules := [{ kind := .other, who := "OWCP", what := "reference survival claim calculation details", quote := "For the survival claim the calculation" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T20.«s10.712», "c/3/ii", some 39⟩, rules := [{ kind := .other, who := "OWCP", what := "reference survival claim calculation details", quote := "For the survival claim the calculation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 39] }
 
 noncomputable def c_s10_713 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s10.713»,

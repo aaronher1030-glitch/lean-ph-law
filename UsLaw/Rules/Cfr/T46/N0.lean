@@ -1759,9 +1759,9 @@ noncomputable def c_s10_302 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T46.«s10.302», "a", some 0⟩, rules := [{ kind := .duty, who := "mariner", what := "provide evidence of meeting standards on required form", refs := [⟨UsLaw.Cfr.T46.«s10.302», "a", some 0⟩], quote := "mariner must provide evidence of meeting" },
         { kind := .power, who := "Coast Guard", what := "determine whether mariner is medically and physically qualified", quote := "retains final authority for determining whether a mariner" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s10.302», "b", some 1⟩, rules := [{ kind := .duty, who := "person performing test", what := "hold valid medical license issued in United States", refs := [⟨UsLaw.Cfr.T46.«s10.302», "b", some 1⟩], quote := "must hold a valid license issued in the United States." },
-        { kind := .duty, who := "applicant", what := "have test performed, witnessed, or reviewed by specified medical practitioner", refs := [⟨UsLaw.Cfr.T46.«s10.302», "b", some 1⟩], quote := "Any required test, exam, or demonstration must have been performed" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T46.«s10.302», "b", some 21⟩, rules := [{ kind := .duty, who := "person performing test", what := "hold valid medical license issued in United States", refs := [⟨UsLaw.Cfr.T46.«s10.302», "b", some 21⟩], quote := "must hold a valid license issued in the United States." },
+        { kind := .duty, who := "applicant", what := "have test performed, witnessed, or reviewed by specified medical practitioner", refs := [⟨UsLaw.Cfr.T46.«s10.302», "b", some 21⟩], quote := "Any required test, exam, or demonstration must have been performed" }] }],
+    worded := [some 0, some 21] }
 
 noncomputable def c_s10_303 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s10.303»,

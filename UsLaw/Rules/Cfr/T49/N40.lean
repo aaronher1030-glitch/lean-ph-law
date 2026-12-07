@@ -186,11 +186,11 @@ noncomputable def c_s393_104 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s393.104», "c", some 2⟩, rules := [{ kind := .duty, who := "vehicle structures and anchor points", what := "be strong enough to meet performance criteria without damaged components", refs := [⟨UsLaw.Cfr.T49.«s393.102», "", none⟩], quote := "must be strong enough to meet" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s393.104», "d", some 3⟩, rules := [{ kind := .prohibition, who := "material for dunnage, chocks, cradles, shoring, blocking, bracing", what := "have damage or defects compromising securement system effectiveness", quote := "must not have damage or defects" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s393.104», "e", some 4⟩, rules := [{ kind := .duty, who := "tiedown assemblies and attachment devices", what := "conform to applicable manufacturing standards", refs := [⟨UsLaw.Cfr.T49.«s393.7», "", none⟩], quote := "must conform to the following applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/1", some 6⟩, rules := [{ kind := .prohibition, who := "tiedowns and securing devices", what := "contain knots", quote := "must not contain knots" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/2", some 7⟩, rules := [{ kind := .duty, who := "repaired tiedown", what := "be repaired per paragraph (e) standards or manufacturer instructions", refs := [⟨UsLaw.Cfr.T49.«s393.104», "e", some 4⟩], quote := "must be repaired in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/3", some 8⟩, rules := [{ kind := .duty, who := "tiedown", what := "be attached and secured to prevent loosening or releasing", quote := "must be attached and secured in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/4", some 9⟩, rules := [{ kind := .duty, who := "edge protection", what := "be used when tiedown is subject to abrasion or cutting", quote := "Edge protection must be used whenever" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/1", some 11⟩, rules := [{ kind := .prohibition, who := "tiedowns and securing devices", what := "contain knots", quote := "must not contain knots" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/2", some 12⟩, rules := [{ kind := .duty, who := "repaired tiedown", what := "be repaired per paragraph (e) standards or manufacturer instructions", refs := [⟨UsLaw.Cfr.T49.«s393.104», "e", some 4⟩], quote := "must be repaired in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/3", some 13⟩, rules := [{ kind := .duty, who := "tiedown", what := "be attached and secured to prevent loosening or releasing", quote := "must be attached and secured in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s393.104», "f/4", some 14⟩, rules := [{ kind := .duty, who := "edge protection", what := "be used when tiedown is subject to abrasion or cutting", quote := "Edge protection must be used whenever" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s393_106 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s393.106»,

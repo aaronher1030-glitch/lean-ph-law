@@ -368,7 +368,7 @@ noncomputable def c_239_s10205 : Coverage :=
       { loc := ⟨UsLaw.Stat.C101.«239_s10205», "b/1/A", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10205», "b/1/B", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10205», "b/2", some 4⟩, rules := [{ kind := .exemption, who := "employer", what := "amendment by subsection (a) does not apply to certain former employees", quote := "shall not apply with respect to" }] },
-      { loc := ⟨UsLaw.Stat.C101.«239_s10205», "b/3", some 5⟩, rules := [{ kind := .definition, who := "compensation", what := "includes remuneration included in section 3231(e)(1) by subsection (a)", refs := [⟨UsLaw.Usc.T45.«s231», "h", some 41⟩, ⟨UsLaw.Usc.T26.«s3231», "e/1", some 12⟩], quote := "term ‘compensation’ as defined in section" }] }],
+      { loc := ⟨UsLaw.Stat.C101.«239_s10205», "b/3", some 5⟩, rules := [{ kind := .definition, who := "compensation", what := "includes remuneration included in section 3231(e)(1) by subsection (a)", refs := [⟨UsLaw.Usc.T45.«s231», "h", some 42⟩, ⟨UsLaw.Usc.T26.«s3231», "e/1", some 12⟩], quote := "term ‘compensation’ as defined in section" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_239_s10206 : Coverage :=
@@ -379,7 +379,7 @@ noncomputable def c_239_s10206 : Coverage :=
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/2/A", some 3⟩, rules := [{ kind := .effect, who := "/us/pl/101/239/s10206/b", what := "applies to post-1989 remuneration and certain treated pre-1990 remuneration", refs := [⟨UsLaw.Stat.C101.«239_s10206», "c/2/A/i", some 4⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/2/A/ii", some 5⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/3", some 7⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/4", some 8⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/5", some 11⟩], quote := "" }] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/2/A/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/2/A/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/2/B", some 6⟩, rules := [{ kind := .definition, who := "compensation", what := "includes remuneration included in section 3231(e)(1) by subsection (b)", refs := [⟨UsLaw.Usc.T45.«s231», "h", some 41⟩, ⟨UsLaw.Usc.T26.«s3231», "e/1", some 12⟩], quote := "term ‘compensation’ as defined in section" }] },
+      { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/2/B", some 6⟩, rules := [{ kind := .definition, who := "compensation", what := "includes remuneration included in section 3231(e)(1) by subsection (b)", refs := [⟨UsLaw.Usc.T45.«s231», "h", some 42⟩, ⟨UsLaw.Usc.T26.«s3231», "e/1", some 12⟩], quote := "term ‘compensation’ as defined in section" }] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "payor", what := "take remuneration into account when paid or at elected appropriate time", quote := "such remuneration shall be taken into" }] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/4", some 8⟩, rules := [{ kind := .exemption, who := "employer contributions", what := "subsection (b) amendment does not apply to certain 1990 401(k) contributions", cond := ["employee elects and employer identifies amount before January 1, 1990"], refs := [⟨UsLaw.Usc.T26.«s401», "k", some 387⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/4/A", some 9⟩, ⟨UsLaw.Stat.C101.«239_s10206», "c/4/B", some 10⟩], quote := "shall not apply to employer contributions" }] },
       { loc := ⟨UsLaw.Stat.C101.«239_s10206», "c/4/A", some 9⟩, rules := [] },

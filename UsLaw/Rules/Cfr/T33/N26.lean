@@ -478,8 +478,8 @@ noncomputable def c_s149_409 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s149.409», "b", some 1⟩, rules := [{ kind := .duty, who := "semi-portable extinguishers", what := "be located in open to be readily seen", quote := "must be located in the open" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s149.409», "c", some 2⟩, rules := [{ kind := .duty, who := "semi-portable extinguishers", what := "be fitted so all space portions may be covered", quote := "must be fitted so that all" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s149.409», "d", some 3⟩, rules := [{ kind := .effect, who := "table 149.409", what := "establish minimum required extinguisher classification, quantity, and location", quote := "indicates the minimum required classification" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s149.409», "e", some 4⟩, rules := [{ kind := .duty, who := "semi-portable extinguishers", what := "be fitted with suitable hose and nozzle or other means", quote := "must be fitted with a suitable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T33.«s149.409», "e", some 21⟩, rules := [{ kind := .duty, who := "semi-portable extinguishers", what := "be fitted with suitable hose and nozzle or other means", quote := "must be fitted with a suitable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 21] }
 
 noncomputable def c_s149_410 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s149.410»,

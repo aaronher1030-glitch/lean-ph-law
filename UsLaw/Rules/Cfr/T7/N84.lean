@@ -154,10 +154,10 @@ noncomputable def c_s52_3758 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "flavor and uniformity of size", what := "evaluated as factors not rated by score points", quote := "Factors not rated by score points." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "a/2", some 3⟩, rules := [{ kind := .effect, who := "color, absence of defects, and character", what := "scored on 100-point scale: color 30, defects 40, character 30", quote := "Factors rated by score points." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "b", some 4⟩, rules := [{ kind := .definition, who := "Good flavor", what := "distinctive characteristic flavor for ripe type or green-ripe type, free of objectionables", quote := "“Good flavor” in ripe type means" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "b/1/ii", some 7⟩, rules := [{ kind := .definition, who := "Reasonably good flavor", what := "slightly lacking in distinctive characteristic flavor, but free of objectionable flavors", quote := "“Reasonably good flavor” in either" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 7] }
+      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "a/2", some 4⟩, rules := [{ kind := .effect, who := "color, absence of defects, and character", what := "scored on 100-point scale: color 30, defects 40, character 30", quote := "Factors rated by score points." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "b", some 8⟩, rules := [{ kind := .definition, who := "Good flavor", what := "distinctive characteristic flavor for ripe type or green-ripe type, free of objectionables", quote := "“Good flavor” in ripe type means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s52.3758», "b/1/ii", some 11⟩, rules := [{ kind := .definition, who := "Reasonably good flavor", what := "slightly lacking in distinctive characteristic flavor, but free of objectionable flavors", quote := "“Reasonably good flavor” in either" }] }],
+    worded := [some 0, some 2, some 4, some 8, some 11] }
 
 noncomputable def c_s52_3759 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s52.3759»,

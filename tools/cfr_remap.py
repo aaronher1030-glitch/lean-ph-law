@@ -10,11 +10,11 @@ element of the section (and the same designation within it), so its earlier iden
 identifiers that change are written. A paragraph the new parse leaves unplaced maps to the paragraph its words now
 belong to.
 apply: rewrites, in place, the readings (rules/cfr.jsonl.zst, rules/cfr_fill.jsonl), the texts given to the reader
-(sections/cfr.jsonl.zst), the second reviewer's faults (verify_cfr.jsonl), the definitions (definitions.jsonl,
-def_candidates.jsonl, def_triage.jsonl) and the earlier candidates (candidates.prev.jsonl), whose triage verdicts
-gen_faults.py carries over. A reading's places named relative to its own section (its references, its subdivisions
-holding no rule) are mapped with them; apply-relative maps those alone, for readings whose full identifiers were mapped
-by an earlier apply.
+(sections/cfr.jsonl.zst), the faults confirmed by a second reading (verify_cfr.jsonl), the definitions
+(definitions.jsonl, def_candidates.jsonl, def_triage.jsonl), the earlier candidates (candidates.prev.jsonl), whose
+triage verdicts gen_faults.py carries over, and the faults round 3 added (round3.jsonl). A reading's places named
+relative to its own section (its references, its subdivisions holding no rule) are mapped with them; apply-relative
+maps those alone, for readings whose full identifiers were mapped by an earlier apply.
 """
 import json, re, sys, importlib.util, inspect, subprocess
 from pathlib import Path
@@ -30,6 +30,8 @@ def load(d):
 
 def placements(mod, div):
     """(element index, designation index) -> path, as the module's section_body places them."""
+    if hasattr(mod, "placements"):     # a parser that states its own placements (run-ins, tables, ranges)
+        return mod.placements(div)
     look_ahead = "ahead" in inspect.signature(mod.Stack.place).parameters
     n_ahead = getattr(mod, "AHEAD", 5)
     rrange = getattr(mod, "reserved_range", None)
@@ -179,7 +181,7 @@ def apply(B, R, only_relative=False):
 
     jobs = [("rules/cfr.jsonl.zst", rules), ("rules/cfr_fill.jsonl", rules), ("sections/cfr.jsonl.zst", sections),
             ("verify_cfr.jsonl", walk), ("definitions.jsonl", walk), ("def_candidates.jsonl", walk),
-            ("def_triage.jsonl", walk), ("candidates.prev.jsonl", walk)]
+            ("def_triage.jsonl", walk), ("candidates.prev.jsonl", walk), ("round3.jsonl", walk)]
     if only_relative:
         jobs = jobs[:2]
     for name, fn in jobs:

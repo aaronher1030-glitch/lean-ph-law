@@ -5,7 +5,7 @@ namespace UsLaw.Cfr.T7
 open UsLaw
 
 noncomputable def «s550.123» : Sec := ⟨"/us/cfr/t7/s550.123", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce)]⟩
-noncomputable def «s550.124» : Sec := ⟨"/us/cfr/t7/s550.124", .inForce, [("a", .inForce), ("a/1", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s550.124» : Sec := ⟨"/us/cfr/t7/s550.124", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("c", .inForce)]⟩
 noncomputable def «s56.1» : Sec := ⟨"/us/cfr/t7/s56.1", .inForce, []⟩
 noncomputable def «s56.10» : Sec := ⟨"/us/cfr/t7/s56.10", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
 noncomputable def «s56.11» : Sec := ⟨"/us/cfr/t7/s56.11", .inForce, []⟩

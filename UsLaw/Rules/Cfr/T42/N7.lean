@@ -400,9 +400,9 @@ noncomputable def c_s423_774 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s423.774», "c", some 2⟩, rules := [{ kind := .procedure, who := "State or Commissioner of Social Security", what := "conduct redeterminations and appeals in specified manner and frequency", quote := "Redeterminations and appeals of low-income subsidy" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/1", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/1/i", some 7⟩, rules := [{ kind := .duty, who := "applicant or personal representative", what := "complete all required elements and provide requested financial statements", quote := "Complete all required elements of the application" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/1/iii", some 8⟩, rules := [{ kind := .duty, who := "applicant or personal representative", what := "certify under penalty of perjury accuracy of application information", quote := "Certify, under penalty of perjury or similar" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/2", some 9⟩, rules := [{ kind := .effect, who := "subsequent subsidy application", what := "is void if earlier application received positive subsidy determination", quote := "later application is void if the individual" }] }],
-    worded := [some 0, some 1, some 2, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/1/iii", some 9⟩, rules := [{ kind := .duty, who := "applicant or personal representative", what := "certify under penalty of perjury accuracy of application information", quote := "Certify, under penalty of perjury or similar" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.774», "d/2", some 10⟩, rules := [{ kind := .effect, who := "subsequent subsidy application", what := "is void if earlier application received positive subsidy determination", quote := "later application is void if the individual" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7, some 9, some 10] }
 
 noncomputable def c_s423_780 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s423.780»,
@@ -765,16 +765,16 @@ noncomputable def c_s423_910 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T42.«s423.910», "a", some 0⟩, rules := [{ kind := .duty, who := "each State and the District of Columbia", what := "pay CMS a phased-down contribution for Medicare drug expenditures", quote := "required to provide for payment to" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s423.910», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s423.910», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CMS", what := "calculate State contribution payment on monthly basis", quote := "calculated by CMS on a monthly" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State", what := "make phased-down contribution payments monthly into Prescription Drug Account", when := "beginning January 2006", quote := "Payments for the phased down State" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "c", some 4⟩, rules := [{ kind := .duty, who := "States", what := "provide accurate and complete dual eligible coding in MSIS submittals", when := "effective calendar year 2003", quote := "required to provide accurate and complete" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/1", some 6⟩, rules := [{ kind := .duty, who := "States", what := "submit monthly electronic file identifying each full-benefit dual eligible individual", when := "no later than last day of reporting month", refs := [⟨UsLaw.Cfr.T42.«s423.910», "d/2/i", some 8⟩, ⟨UsLaw.Cfr.T42.«s423.910», "d/2/ii", some 9⟩], quote := "States must submit an electronic file" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/2/i", some 8⟩, rules := [{ kind := .duty, who := "States", what := "submit electronic enrollment file at least monthly", when := "prior to April 1, 2022", quote := "States must submit the file at" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/2/ii", some 9⟩, rules := [{ kind := .duty, who := "States", what := "submit electronic file monthly and updates on daily basis", when := "beginning April 1, 2022", quote := "must submit updates to that file" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "e", some 10⟩, rules := [{ kind := .power, who := "CMS", what := "perform periodic data matches to identify full-benefit dual eligible individuals", quote := "CMS performs those periodic data matches" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "f", some 11⟩, rules := [{ kind := .duty, who := "CMS", what := "establish rebate adjustment factor using CY 2003 CMS-64 data", quote := "CMS establishes the rebate adjustment factor" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "g", some 12⟩, rules := [{ kind := .duty, who := "CMS", what := "notify each State of annual per capita drug expenditure amount", when := "no later than October 15 before each calendar year", quote := "CMS notifies each State no later" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "b/2", some 17⟩, rules := [{ kind := .duty, who := "State", what := "make phased-down contribution payments monthly into Prescription Drug Account", when := "beginning January 2006", quote := "Payments for the phased down State" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "c", some 18⟩, rules := [{ kind := .duty, who := "States", what := "provide accurate and complete dual eligible coding in MSIS submittals", when := "effective calendar year 2003", quote := "required to provide accurate and complete" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/1", some 20⟩, rules := [{ kind := .duty, who := "States", what := "submit monthly electronic file identifying each full-benefit dual eligible individual", when := "no later than last day of reporting month", refs := [⟨UsLaw.Cfr.T42.«s423.910», "d/2/i", some 22⟩, ⟨UsLaw.Cfr.T42.«s423.910», "d/2/ii", some 23⟩], quote := "States must submit an electronic file" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/2/i", some 22⟩, rules := [{ kind := .duty, who := "States", what := "submit electronic enrollment file at least monthly", when := "prior to April 1, 2022", quote := "States must submit the file at" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "d/2/ii", some 23⟩, rules := [{ kind := .duty, who := "States", what := "submit electronic file monthly and updates on daily basis", when := "beginning April 1, 2022", quote := "must submit updates to that file" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "e", some 24⟩, rules := [{ kind := .power, who := "CMS", what := "perform periodic data matches to identify full-benefit dual eligible individuals", quote := "CMS performs those periodic data matches" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "f", some 25⟩, rules := [{ kind := .duty, who := "CMS", what := "establish rebate adjustment factor using CY 2003 CMS-64 data", quote := "CMS establishes the rebate adjustment factor" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s423.910», "g", some 26⟩, rules := [{ kind := .duty, who := "CMS", what := "notify each State of annual per capita drug expenditure amount", when := "no later than October 15 before each calendar year", quote := "CMS notifies each State no later" }] }],
+    worded := [some 0, some 1, some 2, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26] }
 
 noncomputable def c_s424_1 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s424.1»,

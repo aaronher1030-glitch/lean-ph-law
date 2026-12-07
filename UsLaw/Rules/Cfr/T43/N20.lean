@@ -50,8 +50,8 @@ noncomputable def c_s45_4 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s45.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s45.4», "a", some 0⟩, rules := [{ kind := .effect, who := "deadlines in other sections or ALJ", what := "control over deadlines in trial-type hearing table", cond := ["inconsistent with table"], quote := "other sections or by the ALJ control" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s45.4», "b", some 1⟩, rules := [{ kind := .effect, who := "deadlines in other sections", what := "control over deadlines in alternatives process table", cond := ["inconsistent with table"], quote := "set by those other sections control" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s45.4», "b", some 22⟩, rules := [{ kind := .effect, who := "deadlines in other sections", what := "control over deadlines in alternatives process table", cond := ["inconsistent with table"], quote := "set by those other sections control" }] }],
+    worded := [some 0, some 22] }
 
 noncomputable def c_s45_40 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s45.40»,
@@ -825,8 +825,8 @@ noncomputable def c_s47_50 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s47.50»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s47.50», "a", some 0⟩, rules := [{ kind := .procedure, who := "land exchange proposal", what := "should include specified documentation and details", quote := "land exchange proposal should include the" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.50», "b", some 1⟩, rules := [{ kind := .permission, who := "parties to exchange", what := "sign agreement that Chairman will initiate exchange", cond := ["agree to proceed with proposal"], quote := "they may sign an agreement that" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s47.50», "b", some 9⟩, rules := [{ kind := .permission, who := "parties to exchange", what := "sign agreement that Chairman will initiate exchange", cond := ["agree to proceed with proposal"], quote := "they may sign an agreement that" }] }],
+    worded := [some 0, some 9] }
 
 noncomputable def c_s47_55 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s47.55»,
@@ -834,16 +834,16 @@ noncomputable def c_s47_55 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T43.«s47.55», "a", some 0⟩, rules := [{ kind := .duty, who := "parties to exchange", what := "arrange for appraisals within 90 days after agreement", exc := ["parties agree to another schedule"], amt := "90 days", quote := "parties must arrange for appraisals within" },
         { kind := .duty, who := "parties to exchange", what := "give appraiser proposal, agreement, and attachments", quote := "parties must give the appraiser the" },
         { kind := .permission, who := "Chairman", what := "request assistance from Office of Valuation Services", quote := "Chairman may request assistance from the" },
-        { kind := .duty, who := "qualified appraiser", what := "meet qualifications, produce conforming report, and meet negotiated timeframe", refs := [⟨UsLaw.Cfr.T43.«s47.55», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s47.55», "c", some 5⟩], quote := "appraiser must: (i) Meet the" },
+        { kind := .duty, who := "qualified appraiser", what := "meet qualifications, produce conforming report, and meet negotiated timeframe", refs := [⟨UsLaw.Cfr.T43.«s47.55», "b", some 4⟩, ⟨UsLaw.Cfr.T43.«s47.55», "c", some 8⟩], quote := "appraiser must: (i) Meet the" },
         { kind := .duty, who := "Secretary", what := "evaluate appraisal reports using USPAP and UASFLA", quote := "Secretary will evaluate the reports using" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/1", some 2⟩, rules := [{ kind := .duty, who := "appraiser", what := "be competent, reputable, impartial, and experienced", quote := "Be competent, reputable, impartial, and" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/2", some 3⟩, rules := [{ kind := .duty, who := "appraiser", what := "be approved by OVS", cond := ["required by Office of Native Hawaiian Relations"], quote := "Be approved by the OVS, if" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/3", some 4⟩, rules := [{ kind := .duty, who := "appraiser", what := "be licensed in Hawai'i unless qualified Federal employee appraiser", quote := "Be licensed to perform appraisals in" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c/1", some 6⟩, rules := [{ kind := .duty, who := "appraisal report", what := "be completed in accordance with current USPAP and UASFLA", quote := "completed in accordance with the current" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c/2", some 7⟩, rules := [{ kind := .duty, who := "appraiser", what := "include estimated market value of Hawaiian home lands", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/1", some 5⟩, rules := [{ kind := .duty, who := "appraiser", what := "be competent, reputable, impartial, and experienced", quote := "Be competent, reputable, impartial, and" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/2", some 6⟩, rules := [{ kind := .duty, who := "appraiser", what := "be approved by OVS", cond := ["required by Office of Native Hawaiian Relations"], quote := "Be approved by the OVS, if" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "b/3", some 7⟩, rules := [{ kind := .duty, who := "appraiser", what := "be licensed in Hawai'i unless qualified Federal employee appraiser", quote := "Be licensed to perform appraisals in" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c/1", some 9⟩, rules := [{ kind := .duty, who := "appraisal report", what := "be completed in accordance with current USPAP and UASFLA", quote := "completed in accordance with the current" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s47.55», "c/2", some 10⟩, rules := [{ kind := .duty, who := "appraiser", what := "include estimated market value of Hawaiian home lands", quote := "" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s47_60 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s47.60»,

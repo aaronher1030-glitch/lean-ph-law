@@ -896,9 +896,9 @@ noncomputable def c_s1250_22 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1250.22»,
     items := [
       { loc := ⟨UsLaw.Cfr.T36.«s1250.22», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "send FOIA request to appropriate FOIA Customer Service Center", refs := [⟨UsLaw.Cfr.T36.«s1253.5», "", none⟩, ⟨UsLaw.Cfr.T36.«s1253.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1250.22», "b", some 1⟩, rules := [{ kind := .effect, who := "FOIA request", what := "officially received upon reaching proper office, maximum 10 working days", refs := [⟨UsLaw.Cfr.T36.«s1250.26», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1250.22», "c", some 2⟩, rules := [{ kind := .permission, who := "requester", what := "contact Customer Service Center or FOIA Public Liaison regarding concerns", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T36.«s1250.22», "b", some 7⟩, rules := [{ kind := .effect, who := "FOIA request", what := "officially received upon reaching proper office, maximum 10 working days", refs := [⟨UsLaw.Cfr.T36.«s1250.26», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1250.22», "c", some 8⟩, rules := [{ kind := .permission, who := "requester", what := "contact Customer Service Center or FOIA Public Liaison regarding concerns", quote := "" }] }],
+    worded := [some 0, some 7, some 8] }
 
 noncomputable def c_s1250_24 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1250.24»,

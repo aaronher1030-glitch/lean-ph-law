@@ -534,8 +534,8 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T10.«s1596», "c", some 4⟩, ⟨UsLaw.Usc.T10.«s1602», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T10.«s1596a», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1596», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T10.«s1596b», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T10.«s1596b», "b", some 6⟩⟩,
-  ⟨⟨UsLaw.Usc.T10.«s1596b», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩⟩,
-  ⟨⟨UsLaw.Usc.T10.«s1596b», "b/1/B", some 9⟩, ⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩⟩,
+  ⟨⟨UsLaw.Usc.T10.«s1596b», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩⟩,
+  ⟨⟨UsLaw.Usc.T10.«s1596b», "b/1/B", some 9⟩, ⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩⟩,
   ⟨⟨UsLaw.Usc.T10.«s1596b», "b/2/A", some 11⟩, ⟨UsLaw.Usc.T10.«s1596b», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T10.«s1596b», "c/2", some 16⟩, ⟨UsLaw.Usc.T10.«s1596b», "a", some 0⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel

@@ -507,7 +507,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T34.«s600.52», "ii", some 1⟩, ⟨UsLaw.Cfr.T34.«s600.57», "a/2", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T34.«s600.52», "ii/B", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.5», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T34.«s600.52», "ii/B", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.8», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T34.«s600.52», "ii/C/2", some 6⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 32⟩⟩,
+  ⟨⟨UsLaw.Cfr.T34.«s600.52», "ii/C/2", some 6⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 33⟩⟩,
   ⟨⟨UsLaw.Cfr.T34.«s600.52», "iv", some 8⟩, ⟨UsLaw.Cfr.T34.«s600.54», "e", some 15⟩⟩,
   ⟨⟨UsLaw.Cfr.T34.«s600.54», "a/2", some 2⟩, ⟨UsLaw.Cfr.T34.«s600.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T34.«s600.54», "a/2", some 2⟩, ⟨UsLaw.Cfr.T34.«s600.4», "a/1", some 1⟩⟩,

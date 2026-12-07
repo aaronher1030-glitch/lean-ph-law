@@ -1,7 +1,6 @@
 import UsLaw.Cfr.T23.A0
 import UsLaw.Cfr.T23.S0
 import UsLaw.Cfr.T23.S1
-import UsLaw.Cfr.T23.S2
 import UsLaw.Cfr.T23.S3
 
 /-! References whose subdivision the parser could not place: each is checked at its section (the section
@@ -22,8 +21,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T23.«s490.317», "a", some 0⟩, ⟨UsLaw.Cfr.T23.«s490.313», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T23.«s515.11», "b/3", some 6⟩, ⟨UsLaw.Cfr.T23.«s515.7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T23.«s635.605», "a/6", some 6⟩, ⟨UsLaw.Cfr.T23.«s635.605», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T23.«s650.311», "b", some 41⟩, ⟨UsLaw.Cfr.T23.«s650.311», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T23.«s650.311», "c", some 57⟩, ⟨UsLaw.Cfr.T23.«s650.311», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T23.«s772.13», "d/2/iv", some 13⟩, ⟨UsLaw.Cfr.T23.«s772.13», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T23.«s772.13», "d/2/v", some 14⟩, ⟨UsLaw.Cfr.T23.«s772.13», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T23.«s778.111», "b/2", some 5⟩, ⟨UsLaw.Cfr.T23.«s778.111», "", none⟩⟩,

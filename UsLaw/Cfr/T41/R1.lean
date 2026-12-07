@@ -1174,7 +1174,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨UsLaw.Cfr.T41.«s302-3.403», "", none⟩, ⟨UsLaw.Cfr.T41.«s302-3.100», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s302-3.405», "", none⟩, ⟨UsLaw.Cfr.T41.«s302-3.407», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s302-3.500», "g", some 6⟩, ⟨UsLaw.Usc.T10.«s1482a», "c/2", some 7⟩⟩,
-  ⟨⟨UsLaw.Cfr.T41.«s302-3.501», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/33", some 175⟩⟩,
+  ⟨⟨UsLaw.Cfr.T41.«s302-3.501», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/33", some 177⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s302-3.502», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s302-3.204», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s302-3.502», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s302-3.205», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T41.«s302-4.1», "", none⟩, ⟨UsLaw.Cfr.T41.«s302-5.6», "", none⟩⟩,

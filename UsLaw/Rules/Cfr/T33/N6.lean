@@ -1149,13 +1149,13 @@ noncomputable def c_s20_304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s20.304», "b", some 1⟩, rules := [{ kind := .duty, who := "person filing document", what := "serve copy on each party", exc := ["ALJ orders otherwise"], quote := "each person filing a document" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s20.304», "c", some 2⟩, rules := [{ kind := .duty, who := "party filing document", what := "include signed certificate of service", cond := ["must serve copy upon each party"], refs := [⟨UsLaw.Cfr.T33.«s20.304», "d", some 3⟩], quote := "each copy must bear a certificate" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s20.304», "d", some 3⟩, rules := [{ kind := .procedure, who := "serving party", what := "serve filed documents by specified methods", quote := "Acceptable methods of service" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "e/1", some 5⟩, rules := [{ kind := .duty, who := "party filing document", what := "serve copy to person indicated", cond := ["party files document under § 20.302"], exc := ["ALJ orders otherwise"], refs := [⟨UsLaw.Cfr.T33.«s20.302», "", none⟩], quote := "party must serve a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "e/2", some 6⟩, rules := [{ kind := .effect, who := "counsel or representative", what := "service constitutes service upon person served", quote := "Service upon counsel or representative constitutes" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "f", some 7⟩, rules := [{ kind := .duty, who := "serving party", what := "send service copies to indicated address", quote := "serving party must send service copies" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "g", some 8⟩, rules := [{ kind := .procedure, who := "serving party", what := "determine when service of document is complete", quote := "service is complete when the document" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "h", some 9⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "document considered served upon refusal or failure", cond := ["person refuses delivery or fails claim"], exc := ["document is a complaint"], quote := "Coast Guard considers the document served" },
+      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "e/1", some 9⟩, rules := [{ kind := .duty, who := "party filing document", what := "serve copy to person indicated", cond := ["party files document under § 20.302"], exc := ["ALJ orders otherwise"], refs := [⟨UsLaw.Cfr.T33.«s20.302», "", none⟩], quote := "party must serve a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "e/2", some 10⟩, rules := [{ kind := .effect, who := "counsel or representative", what := "service constitutes service upon person served", quote := "Service upon counsel or representative constitutes" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "f", some 11⟩, rules := [{ kind := .duty, who := "serving party", what := "send service copies to indicated address", quote := "serving party must send service copies" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "g", some 12⟩, rules := [{ kind := .procedure, who := "serving party", what := "determine when service of document is complete", quote := "service is complete when the document" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s20.304», "h", some 18⟩, rules := [{ kind := .effect, who := "Coast Guard", what := "document considered served upon refusal or failure", cond := ["person refuses delivery or fails claim"], exc := ["document is a complaint"], quote := "Coast Guard considers the document served" },
         { kind := .effect, who := "Coast Guard", what := "service valid at mailing, deposit, or refusal", cond := ["person refuses delivery or fails claim"], exc := ["document is a complaint"], quote := "Service is valid at the date" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9] }
+    worded := [some 0, some 1, some 2, some 3, some 9, some 10, some 11, some 12, some 18] }
 
 noncomputable def c_s20_305 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s20.305»,

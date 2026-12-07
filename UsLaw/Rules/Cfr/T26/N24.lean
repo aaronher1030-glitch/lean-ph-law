@@ -371,7 +371,7 @@ noncomputable def c_s40_6302_c__1 : Coverage :=
         { kind := .exemption, who := "person", what := "safe harbor unavailable for first two quarters after tax increase", exc := ["deposit >= 1/6 look-back quarter liability recalculated"], quote := "safe harbor rules of this paragraph (b)(2) do not apply" },
         { kind := .power, who := "IRS", what := "withdraw right to use safe harbor rules", cond := ["person fails to make required deposits"], quote := "IRS may withdraw the person's right" },
         { kind := .duty, who := "person", what := "make semimonthly deposit by 14th day of following period", quote := "deposit of tax for any semimonthly" },
-        { kind := .duty, who := "person", what := "make deposit by electronic funds transfer", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h/4", some 67⟩], quote := "made by electronic funds transfer" }] },
+        { kind := .duty, who := "person", what := "make deposit by electronic funds transfer", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h/4", some 69⟩], quote := "made by electronic funds transfer" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s40.6302(c)-1», "e/1/i", some 31⟩, rules := [{ kind := .exemption, who := "person", what := "no deposit required for section 4042 tax", refs := [⟨UsLaw.Usc.T26.«s4042», "", none⟩], quote := "Section 4042 (relating to fuel" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s40.6302(c)-1», "e/1/ii", some 32⟩, rules := [{ kind := .exemption, who := "person", what := "no deposit required for section 4161 tax", refs := [⟨UsLaw.Usc.T26.«s4161», "", none⟩], quote := "Section 4161 (relating to sport" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s40.6302(c)-1», "e/1/iii", some 33⟩, rules := [{ kind := .exemption, who := "person", what := "no deposit required for section 4682(h) floor stocks tax", refs := [⟨UsLaw.Usc.T26.«s4682», "h", some 49⟩], quote := "Section 4682(h) (relating to floor" }] },
@@ -862,7 +862,7 @@ noncomputable def c_s41_4482_a__1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "highway motor vehicle", what := "vehicle propelled by means of its own motor", refs := [⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/2", some 2⟩], quote := "propelled by means of its own motor" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "highway motor vehicle", what := "highway vehicle defined in § 48.4061(a)-1(d)", refs := [⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "d", some 17⟩], quote := "highway vehicle” as defined in § 48.4061(a)-1(d)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "highway motor vehicle", what := "highway vehicle defined in § 48.4061(a)-1(d)", refs := [⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "d", some 19⟩], quote := "highway vehicle” as defined in § 48.4061(a)-1(d)" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s41.4482(a)-1», "b", some 3⟩, rules := [{ kind := .effect, who := "trailers and semitrailers", what := "taken into account in determining vehicle taxable gross weight", refs := [⟨UsLaw.Usc.T26.«s4481», "a", some 0⟩, ⟨UsLaw.Cfr.T26.«s41.4482(b)-1», "", none⟩], quote := "taken into account in determining the taxable" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 

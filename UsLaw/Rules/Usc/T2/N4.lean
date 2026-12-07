@@ -1100,8 +1100,11 @@ noncomputable def c_s4108 : Coverage :=
       { loc := ⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "compile report at summary level for each obligating office", exc := ["expenditures under subparagraph (B)"], refs := [⟨UsLaw.Usc.T2.«s4108», "5/B", some 10⟩], quote := "compiled at a summary level" }] },
       { loc := ⟨UsLaw.Usc.T2.«s4108», "5/B", some 10⟩, rules := [{ kind := .exemption, who := "Secretary of the Senate", what := "itemize personnel compensation, travel, contractual services, and assets", refs := [⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩], quote := "Subparagraph (A) shall not apply" }] },
       { loc := ⟨UsLaw.Usc.T2.«s4108», "5/C", some 11⟩, rules := [{ kind := .power, who := "Secretary of the Senate", what := "apply Standard Federal Object Classification of Expenses", refs := [⟨UsLaw.Usc.T2.«s4108», "5/A", some 9⟩], quote := "apply the Standard Federal Object Classification" }] },
-      { loc := ⟨UsLaw.Usc.T2.«s4108», "6", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "publicly post electronic report online in searchable, itemized format", quote := "publicly post on-line on the website" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "6", some 12⟩, rules := [{ kind := .duty, who := "Secretary of the Senate", what := "publicly post electronic report online in searchable, itemized format", quote := "publicly post on-line on the website" }] },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "6/1", some 13⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "6/2", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T2.«s4108», "6/3", some 15⟩, rules := [], read := false }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s4109 : Coverage :=
   { sec := UsLaw.Usc.T2.«s4109»,

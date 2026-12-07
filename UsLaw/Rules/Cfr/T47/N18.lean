@@ -1204,8 +1204,8 @@ noncomputable def c_s95_1916 : Coverage :=
         { kind := .effect, who := "interest rate", what := "equal rate for 5-year US Treasury obligations at grant", quote := "The interest rate will equal the" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s95.1916», "c/1", some 3⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues not exceeding $15 million", when := "preceding 3 years", amt := "$15,000,000", quote := "A small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s95.1916», "c/2", some 4⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues not exceeding $3 million", when := "preceding 3 years", amt := "$3,000,000", quote := "A very small business is an" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s95.1916», "d", some 5⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩, ⟨UsLaw.Cfr.T47.«s95.1916», "c/1", some 3⟩], quote := "A winning bidder that qualifies as" },
-        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit specified in § 1.2110(f)(2)(i)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 91⟩, ⟨UsLaw.Cfr.T47.«s95.1916», "c/2", some 4⟩], quote := "A winning bidder that qualifies as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s95.1916», "d", some 5⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use bidding credit specified in § 1.2110(f)(2)(ii)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩, ⟨UsLaw.Cfr.T47.«s95.1916», "c/1", some 3⟩], quote := "A winning bidder that qualifies as" },
+        { kind := .permission, who := "very small business winning bidder", what := "use bidding credit specified in § 1.2110(f)(2)(i)", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i", some 93⟩, ⟨UsLaw.Cfr.T47.«s95.1916», "c/2", some 4⟩], quote := "A winning bidder that qualifies as" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s95.1916», "e", some 6⟩, rules := [{ kind := .right, who := "Auction No. 2 winning bidder", what := "receive 25 percent bidding credit", amt := "25%", quote := "will receive a twenty-five percent bidding" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
 
@@ -1229,7 +1229,7 @@ noncomputable def c_s95_1923 : Coverage :=
         { kind := .permission, who := "qualifying partitionee or disaggregatee", what := "make installment payments on remaining obligation", cond := ["both parties qualify for installment payments"], quote := "partitionee or disaggregatee will be permitted" },
         { kind := .power, who := "FCC", what := "require parties execute loan documents agreeing pro rata payment", quote := "Each party may be required, as" },
         { kind := .effect, who := "partial assignment grant", what := "automatically canceled if either party fails to execute loan", quote := "Failure by either party to meet" },
-        { kind := .effect, who := "initial interest rate", what := "applied to both parties' portions of balance due", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/3/i", some 97⟩], quote := "The interest rate, established pursuant to" },
+        { kind := .effect, who := "initial interest rate", what := "applied to both parties' portions of balance due", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/3/i", some 99⟩], quote := "The interest rate, established pursuant to" },
         { kind := .right, who := "party to partial assignment", what := "receive license for its portion of partitioned market", quote := "Each party will receive a license" },
         { kind := .effect, who := "installment default", what := "affects only market area portion held by defaulting party", quote := "A default on an obligation will" }] }],
     worded := [some 0, some 1, some 5, some 8] }

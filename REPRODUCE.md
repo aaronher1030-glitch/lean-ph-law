@@ -44,8 +44,8 @@ Then:
 | Parse the CFR | `python3 tools/cfr_parse.py src/ecfr build/cfr` | `build/cfr/c*.json` |
 | Parse the Constitution | `python3 tools/const.py src/const/CDOC-110hdoc50.htm build .` | `UsLaw/Const/Text.lean` |
 | Mechanical checks | `python3 tools/check.py build` | `build/candidates.jsonl` |
+| Section texts | `python3 tools/bundle.py build` | `build/sections/*.jsonl` (read by the steps after it) |
 | Definitions | `python3 tools/defs.py build` | `build/def_candidates.jsonl` |
-| Section texts | `python3 tools/bundle.py build` | `build/sections/*.jsonl` |
 | Structure and references | `python3 tools/gen_struct.py build .` | `UsLaw/Usc`, `UsLaw/Cfr` (with each title's index) |
 | Statutes outside the Code | `python3 tools/ext_stat.py src/usc/usc.zip src/plaw/PLAW-119-public.zip build` | `build/ext/stat.units.jsonl` |
 | Presidential instruments | `python3 tools/ext_pres.py select ext/fr build`, fetch the texts, then `python3 tools/ext_pres.py build ext/fr build` | `build/ext/pres.units.jsonl` |
@@ -54,8 +54,8 @@ Then:
 | Held unconstitutional, still in the Code | `python3 tools/ext_held.py src/usc/usc.zip build` | `build/ext/held.jsonl` |
 | Agency guidance | `python3 tools/ext_guid.py select ext/fr build`, fetch the texts, then `python3 tools/ext_guid.py build ext/fr build` | `build/ext/guid.units.jsonl` |
 | Structure and references beyond the codes | `python3 tools/gen_ext.py build .` | `UsLaw/Stat`, `UsLaw/Pres`, `UsLaw/Scotus`, `UsLaw/Guid` |
-| Rules | `python3 tools/gen_rules.py build .` (beyond the codes: once per corpus, `--corpora stat --stats build/ext/rules_stats_stat.json`) | `UsLaw/Rules` |
-| Faults | `python3 tools/gen_faults.py build .` | `UsLaw/Faults`, `data/faults.jsonl` |
+| Rules | `python3 tools/gen_rules.py build .` (beyond the codes: once per corpus, `--corpora stat --stats build/ext/rules_stats_stat.json`; for the CFR it lists the subdivisions of the texts the reading was given, `build/sections/cfr.jsonl.zst`) | `UsLaw/Rules` |
+| Faults | `python3 tools/gen_faults.py build .` (reads `src/ecfr` to tell a paragraph run into another from one set out apart) | `UsLaw/Faults`, `data/faults.jsonl` |
 | Report | `python3 tools/report.py build .` | `REPORT.md`, `data/summary.json` |
 | Logic screen | `python3 tools/screen_logic.py build data/faults.jsonl data/logic_screen.jsonl` | `data/logic_screen.jsonl` |
 | Results | `python3 tools/export_results.py` (needs `pyarrow` and `openpyxl`) | `results/`, the README's results section |

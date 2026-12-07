@@ -1,5 +1,6 @@
 import UsLaw.Kernel.Basic
 import UsLaw.Kernel.Index
+import UsLaw.Kernel.Words
 
 /-!
 # Faults, by logical type
@@ -28,6 +29,11 @@ How a fault is known is its `Evidence`, not its kind: where the evidence is the 
 proves the fault (`decide`); the official compiler's own note ("So in original") and a quoted reading confirmed by a
 second reading are recorded, not proved. Where the faulty words sit is recorded too: `authorityNote` marks a citation in
 a regulation's "Authority" note.
+
+The structure of the US Code is the official one (its identifiers); the structure of the CFR is inferred from the
+printed paragraphs (`tools/cfr_parse.py`). A CFR subdivision missing from that structure, a designation skipped in it, or
+one reserved in it is therefore proved from the words (`missingWords`, `gapWords`, `inactiveWords`): the fault quotes
+them, and the kernel finds the designation not printed (or printed as reserved) in them (`Words.lean`).
 
 The kinds after `heldUnconstitutional` in `FaultKind` are the earlier layout, still used by the state lists (`States/`)
 until they move to this one. No federal fault uses them: each federal fault file proves it (`FaultKind.current`).
@@ -95,10 +101,21 @@ inductive Evidence where
   | levelSlip (s : Sec) (said fits : String)
   /-- a designation is skipped: the section has `before` and `after` and not `skipped`, which falls between them -/
   | gap (s : Sec) (before skipped after : String)
+  /-- the cited subdivision `path` does not exist (as `missing`), and one of its designations, `d`, is printed nowhere in
+  `words` (`printsDesig`): the words of the section, one line a paragraph, or, where `scope` is not "", of its
+  subdivision `scope` above `path`, from the paragraph that prints `scope`'s designation to the last paragraph within it -/
+  | missingWords (s : Sec) (path scope : String) (d : List Char) (words : List (List Char))
+  /-- a designation is skipped (as `gap`), and `span`, the words from the paragraph that prints `before` up to the one
+  that prints `after` (`next`, whose first line it is), print it nowhere, even misprinted (`printsLoose`), nor does
+  `next` -/
+  | gapWords (s : Sec) (before skipped after : String) (span : List (List Char)) (next : List Char)
+  /-- the cited subdivision exists and is not in force (as `inactive`), and its paragraph, `line`, prints its designation
+  and says it is reserved or removed -/
+  | inactiveWords (s : Sec) (path : String) (line : List Char)
   /-- the parentheses of `chars` do not balance (`parensUnbalanced`), and `chars` are the fault's words, the
   provision's own words quoted in full (`Fault.counted`, proved by `rfl` in each fault file). The count runs on the
   characters because the kernel reads a string's characters only by decoding its UTF-8 bytes, which costs gigabytes
-  for a long provision, while a string literal unfolds to `String.ofList` of its characters at no cost -/
+  for a long provision, while a string literal unfolds to `String.ofList` of its characters at once -/
   | parens (chars : List Char)
   /-- the official compiler's note on the enacted words ("So in original. Probably should be ...") -/
   | compilerNote (note : String)
@@ -114,14 +131,20 @@ inductive Evidence where
 
 /-- What the kernel can check about a piece of evidence. For the first seven forms this is the fault itself; for
 `held` it is the half of the fault that the official structure can show (the provision is still in force). Words are
-tested for being non-empty by comparison with `""`, not by `length`, which the kernel can compute only by decoding. -/
-def Evidence.check (words : String) : Evidence → Bool
+tested for being non-empty by comparison with `""`, not by `length`, which the kernel can compute only by decoding. Not
+compiled: the forms that read words use functions only the kernel runs (`Words.lean`). -/
+noncomputable def Evidence.check (words : String) : Evidence → Bool
   | .missing s p => !s.has p
   | .inactive s p => s.has p && !s.live p
   | .notAmong m _ x i n => x.lacks m i n
   | .duplicate s p => decide (s.count p ≥ 2)
   | .levelSlip s a b => !s.has a && s.has b
   | .gap s a p b => s.has a && !s.has p && s.has b
+  | .missingWords s p sc d w => !s.has p && s.has sc && within sc p && ((segs p).drop (segs sc).length).contains d
+      && !w.isEmpty && (sc == "" || (w.head?.any (printsDesig (lastSeg sc)))) && !w.any (printsDesig d)
+  | .gapWords s a p b sp n => s.has a && !s.has p && s.has b && sp.head?.any (printsDesig (lastSeg a))
+      && printsDesig (lastSeg b) n && !(n :: sp).any (printsLoose (lastSeg p))
+  | .inactiveWords s p l => p != "" && s.has p && !s.live p && printsDesig (lastSeg p) l && saysReserved l
   | .parens cs => parensUnbalanced cs none 0
   | .compilerNote n => n != ""
   | .reading q _ => q != ""
@@ -148,7 +171,7 @@ structure Fault where
   authorityNote : Bool := false
   deriving Repr, Inhabited
 
-def Fault.ok (f : Fault) : Bool := f.site.valid && f.evidence.check f.words
+noncomputable def Fault.ok (f : Fault) : Bool := f.site.valid && f.evidence.check f.words
 
 /-- The characters a fault's evidence counts are its words: for `parens`, `words = String.ofList chars`. Each fault file
 proves it by `rfl` for its parenthesis faults; for the other forms there is nothing to tie. -/

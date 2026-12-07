@@ -303,7 +303,7 @@ noncomputable def «s91.1050» : Sec := ⟨"/us/cfr/t14/s91.1050", .inForce, [("
 noncomputable def «s91.1053» : Sec := ⟨"/us/cfr/t14/s91.1053", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/1/i", .inForce), ("a/1/ii", .inForce), ("a/2", .inForce), ("a/2/i", .inForce), ("a/2/ii", .inForce), ("a/2/iii", .inForce), ("a/3", .inForce), ("a/3/i", .inForce), ("a/3/ii", .inForce), ("a/3/iii", .inForce), ("b", .inForce)]⟩
 noncomputable def «s91.1055» : Sec := ⟨"/us/cfr/t14/s91.1055", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/2/i", .inForce), ("a/2/ii", .inForce), ("a/2/iii", .inForce), ("a/2/iv", .inForce), ("a/2/v", .inForce), ("a/2/vi", .inForce), ("a/2/vii", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce)]⟩
 noncomputable def «s91.1057» : Sec := ⟨"/us/cfr/t14/s91.1057", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce)]⟩
-noncomputable def «s91.1059» : Sec := ⟨"/us/cfr/t14/s91.1059", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce)]⟩
+noncomputable def «s91.1059» : Sec := ⟨"/us/cfr/t14/s91.1059", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce), ("c/5", .inForce), ("c/6", .inForce)]⟩
 
 namespace S19
 /-- The sections of this file, in the order of the title's index. -/

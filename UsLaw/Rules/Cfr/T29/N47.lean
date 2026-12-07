@@ -1449,16 +1449,16 @@ noncomputable def c_s1904_5 : Coverage :=
         { kind := .effect, who := "injury or illness", what := "presumed work-related if from work environment event or exposure", exc := ["exception in § 1904.5(b)(2) applies"], refs := [⟨UsLaw.Cfr.T29.«s1904.5», "b/2", some 3⟩], quote := "Work-relatedness is presumed for injuries and illnesses" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/1", some 2⟩, rules := [{ kind := .definition, who := "work environment", what := "establishment and locations where employees work or are present", quote := "establishment and other locations where one or" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "employer", what := "not required to record injuries or illnesses meeting enumerated exceptions", refs := [⟨UsLaw.Cfr.T29.«s1904.5», "b/2", some 3⟩], quote := "not required to record injuries and illnesses" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/3", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "evaluate work duties and environment when precipitating location is unclear", quote := "must evaluate the employee's work duties and" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4", some 5⟩, rules := [{ kind := .definition, who := "significantly aggravated", what := "preexisting condition resulting in death, unconsciousness, missed days, or treatment", refs := [⟨UsLaw.Cfr.T29.«s1904.5», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iii", some 8⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iv", some 9⟩], quote := "A preexisting injury or illness has been" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/5", some 10⟩, rules := [{ kind := .definition, who := "preexisting condition", what := "injury or illness resulting solely from non-work event outside work", quote := "resulted solely from a non-work-related event or" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/6", some 11⟩, rules := [{ kind := .effect, who := "travel injury or illness", what := "work-related if employee was engaged in activities for employer", exc := ["temporary residence established or personal detour"], quote := "work-related if, at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/7", some 12⟩, rules := [{ kind := .effect, who := "home injury or illness", what := "work-related if performing work for pay and directly work-related", quote := "considered work-related if the injury or illness" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/3", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "evaluate work duties and environment when precipitating location is unclear", quote := "must evaluate the employee's work duties and" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4", some 14⟩, rules := [{ kind := .definition, who := "significantly aggravated", what := "preexisting condition resulting in death, unconsciousness, missed days, or treatment", refs := [⟨UsLaw.Cfr.T29.«s1904.5», "b/4/i", some 15⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/ii", some 16⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iii", some 17⟩, ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iv", some 18⟩], quote := "A preexisting injury or illness has been" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/4/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/5", some 19⟩, rules := [{ kind := .definition, who := "preexisting condition", what := "injury or illness resulting solely from non-work event outside work", quote := "resulted solely from a non-work-related event or" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/6", some 20⟩, rules := [{ kind := .effect, who := "travel injury or illness", what := "work-related if employee was engaged in activities for employer", exc := ["temporary residence established or personal detour"], quote := "work-related if, at the time of" }] },
+      { loc := ⟨UsLaw.Cfr.T29.«s1904.5», "b/7", some 23⟩, rules := [{ kind := .effect, who := "home injury or illness", what := "work-related if performing work for pay and directly work-related", quote := "considered work-related if the injury or illness" }] }],
+    worded := [some 0, some 2, some 3, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 23] }
 
 noncomputable def c_s1904_6 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1904.6»,

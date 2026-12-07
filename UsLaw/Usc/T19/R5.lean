@@ -71,7 +71,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T19.«s4452», "b/5", some 17⟩, ⟨UsLaw.Usc.T19.«s3501», "1/B", some 2⟩⟩,
   ⟨⟨UsLaw.Usc.T19.«s4452», "d/2", some 28⟩, ⟨UsLaw.Usc.T19.«s4452», "d/1", some 27⟩⟩,
   ⟨⟨UsLaw.Usc.T19.«s4452», "f/6/A/iii", some 46⟩, ⟨UsLaw.Usc.T19.«s4452», "f/6/A/ii", some 45⟩⟩,
-  ⟨⟨UsLaw.Usc.T19.«s4452», "f/7/A", some 49⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩⟩,
+  ⟨⟨UsLaw.Usc.T19.«s4452», "f/7/A", some 49⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩⟩,
   ⟨⟨UsLaw.Usc.T19.«s4452», "f/7/B", some 50⟩, ⟨UsLaw.Usc.T19.«s4452», "f/7/A", some 49⟩⟩,
   ⟨⟨UsLaw.Usc.T19.«s4453», "", none⟩, ⟨UsLaw.Usc.T19.«s1307», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T19.«s4454», "b/1", some 4⟩, ⟨UsLaw.Usc.T19.«s4454», "c", some 8⟩⟩,

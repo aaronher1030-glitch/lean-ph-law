@@ -1,31 +1,31 @@
 {
- "faults": 65231,
+ "faults": 65288,
  "by_basis": {
-  "proved": 26186,
-  "mechanical": 7533,
+  "proved": 26199,
+  "mechanical": 7577,
   "reading": 31512
  },
  "by_family": {
-  "reference": 33984,
-  "numbering": 350,
-  "wording": 21688,
+  "reference": 33991,
+  "numbering": 311,
+  "wording": 21777,
   "logic": 1516,
   "outdated": 7693
  },
- "in_force": 65208,
- "screened": 6,
+ "in_force": 65261,
+ "screened": 8,
  "rows": [
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "mechanical",
-   "faults": 1506
+   "faults": 1524
   },
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "faults": 14936
+   "faults": 14925
   },
   {
    "family": "reference",
@@ -37,13 +37,13 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "mechanical",
-   "faults": 414
+   "faults": 416
   },
   {
    "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
-   "faults": 9283
+   "faults": 9281
   },
   {
    "family": "reference",
@@ -73,13 +73,13 @@
    "family": "numbering",
    "kind": "designationGap",
    "basis": "mechanical",
-   "faults": 15
+   "faults": 18
   },
   {
    "family": "numbering",
    "kind": "designationGap",
    "basis": "proved",
-   "faults": 71
+   "faults": 29
   },
   {
    "family": "numbering",
@@ -145,13 +145,13 @@
    "family": "wording",
    "kind": "punctuation",
    "basis": "mechanical",
-   "faults": 1992
+   "faults": 2013
   },
   {
    "family": "wording",
    "kind": "punctuation",
    "basis": "proved",
-   "faults": 1464
+   "faults": 1532
   },
   {
    "family": "wording",
@@ -239,14 +239,14 @@
   }
  ],
  "files": {
-  "faults": 65231,
-  "by-family/reference": 33984,
-  "by-family/numbering": 350,
-  "by-family/wording": 21688,
+  "faults": 65288,
+  "by-family/reference": 33991,
+  "by-family/numbering": 311,
+  "by-family/wording": 21777,
   "by-family/logic": 1516,
   "by-family/outdated": 7693,
-  "mechanical": 33719,
+  "mechanical": 33776,
   "logical": 1516,
-  "proved": 26186
+  "proved": 26199
  }
 }

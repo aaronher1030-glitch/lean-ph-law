@@ -431,8 +431,8 @@ noncomputable def c_s95_2761 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s95.2761»,
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s95.2761», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s95.2761», "c", some 1⟩, rules := [{ kind := .prohibition, who := "FCC", what := "issue equipment certification for transmitters operating under MURS and other subparts", exc := ["operating under part 15"], quote := "certification will not be issued for MURS" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T47.«s95.2761», "c", some 2⟩, rules := [{ kind := .prohibition, who := "FCC", what := "issue equipment certification for transmitters operating under MURS and other subparts", exc := ["operating under part 15"], quote := "certification will not be issued for MURS" }] }],
+    worded := [some 0, some 2] }
 
 noncomputable def c_s95_2763 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s95.2763»,

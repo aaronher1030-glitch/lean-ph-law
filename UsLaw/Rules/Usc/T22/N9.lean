@@ -1868,11 +1868,13 @@ noncomputable def c_s1644a : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T22.«s1644a», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T22.«s1644a», "1", some 0⟩, rules := [{ kind := .definition, who := "national of the United States", what := "citizen or US-organized entity with 50 percent citizen ownership", quote := "The term “national of the United" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s1644a», "2", some 1⟩, rules := [{ kind := .definition, who := "Commission", what := "Foreign Claims Settlement Commission of the United States", quote := "The term “Commission” means the Foreign" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s1644a», "3", some 2⟩, rules := [{ kind := .definition, who := "property", what := "property, right, leasehold, or debt of nationalized enterprise", quote := "The term “property” means any property" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s1644a», "4", some 3⟩, rules := [{ kind := .definition, who := "German Democratic Republic", what := "GDR government, political subdivision, agency, instrumentality, or controlled entity", quote := "The term “German Democratic Republic” includes" }] },
-      { loc := ⟨UsLaw.Usc.T22.«s1644a», "5", some 4⟩, rules := [{ kind := .definition, who := "Claims Fund", what := "special fund established in Treasury from settlement agreement", quote := "The term “Claims Fund” is the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "1/a", some 1⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "1/b", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "2", some 3⟩, rules := [{ kind := .definition, who := "Commission", what := "Foreign Claims Settlement Commission of the United States", quote := "The term “Commission” means the Foreign" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "3", some 4⟩, rules := [{ kind := .definition, who := "property", what := "property, right, leasehold, or debt of nationalized enterprise", quote := "The term “property” means any property" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "4", some 5⟩, rules := [{ kind := .definition, who := "German Democratic Republic", what := "GDR government, political subdivision, agency, instrumentality, or controlled entity", quote := "The term “German Democratic Republic” includes" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s1644a», "5", some 6⟩, rules := [{ kind := .definition, who := "Claims Fund", what := "special fund established in Treasury from settlement agreement", quote := "The term “Claims Fund” is the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s1644b : Coverage :=
   { sec := UsLaw.Usc.T22.«s1644b»,
@@ -1912,7 +1914,7 @@ noncomputable def c_s1644f : Coverage :=
 noncomputable def c_s1644g : Coverage :=
   { sec := UsLaw.Usc.T22.«s1644g»,
     items := [
-      { loc := ⟨UsLaw.Usc.T22.«s1644g», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "establish Claims Fund in Treasury", refs := [⟨UsLaw.Usc.T22.«s1644a», "5", some 4⟩], quote := "The Secretary of the Treasury is" }] },
+      { loc := ⟨UsLaw.Usc.T22.«s1644g», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "establish Claims Fund in Treasury", refs := [⟨UsLaw.Usc.T22.«s1644a», "5", some 6⟩], quote := "The Secretary of the Treasury is" }] },
       { loc := ⟨UsLaw.Usc.T22.«s1644g», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "deduct 5 percent from Claims Fund for administration expenses", quote := "The Secretary of the Treasury shall" }] }],
     worded := [some 0, some 1] }
 

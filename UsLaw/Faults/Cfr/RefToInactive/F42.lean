@@ -116,7 +116,7 @@ noncomputable def f_151c7f9e702c : Fault := { id := "151c7f9e702c", kind := .ref
 /-- /us/cfr/t26/s31.6361-1: authority cites a statute section the Code marks repealed -/
 noncomputable def f_9f25ecfa54fc : Fault := { id := "9f25ecfa54fc", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s31.6361-1», "", none⟩, words := "26 U.S.C. 6364", evidence := .inactive UsLaw.Usc.T26.«s6364» "", note := "authority cites a statute section the Code marks repealed", authorityNote := true }
 /-- /us/cfr/t26/s48.4061(a)-1/d/4: Live CFR reference to repealed 26 U.S.C. 6424. -/
-noncomputable def f_73f771d936ec : Fault := { id := "73f771d936ec", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "d/4", some 24⟩, words := "section 6424", evidence := .inactive UsLaw.Usc.T26.«s6424» "", note := "Live CFR reference to repealed 26 U.S.C. 6424." }
+noncomputable def f_73f771d936ec : Fault := { id := "73f771d936ec", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "d/4", some 26⟩, words := "section 6424", evidence := .inactive UsLaw.Usc.T26.«s6424» "", note := "Live CFR reference to repealed 26 U.S.C. 6424." }
 /-- /us/cfr/t26/s1.6654-1/a/4/v: 26 U.S.C. 6429 was repealed in 1988; CFR cites it as live law. -/
 noncomputable def f_edec1aff6c0f : Fault := { id := "edec1aff6c0f", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.6654-1», "a/4/v", some 14⟩, words := "section 6429", evidence := .inactive UsLaw.Usc.T26.«s6429» "", note := "26 U.S.C. 6429 was repealed in 1988; CFR cites it as live law." }
 /-- /us/cfr/t26/s1.6654-2/b/1/v: 26 U.S.C. 6429 was repealed in 1988; CFR cites it as live law. -/

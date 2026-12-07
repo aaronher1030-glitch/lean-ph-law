@@ -332,7 +332,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/i", some 10⟩, ⟨UsLaw.Usc.T26.«s45X», "a/3/B", some 7⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/i", some 10⟩, ⟨UsLaw.Usc.T26.«s45X», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T26.«s1.1502-1», "h", some 16⟩⟩,
-  ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T26.«s1.1502-13», "b/1", some 16⟩⟩,
+  ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T26.«s1.1502-13», "b/1", some 23⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T26.«s1.1502-13», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T26.«s1.45X-2», "d/3/ii", some 17⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.45X-2», "d/1/ii", some 11⟩, ⟨UsLaw.Usc.T26.«s45X», "", none⟩⟩,

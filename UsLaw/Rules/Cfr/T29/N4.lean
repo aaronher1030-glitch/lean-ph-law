@@ -707,7 +707,7 @@ noncomputable def c_s1401_30 : Coverage :=
 noncomputable def c_s1402_1 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1402.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1402.1», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "submit notice of dispute electronically via FMCS platform", refs := [⟨UsLaw.Usc.T29.«s158», "d/3", some 22⟩], quote := "shall be submitted electronically via a" }] }],
+      { loc := ⟨UsLaw.Cfr.T29.«s1402.1», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "submit notice of dispute electronically via FMCS platform", refs := [⟨UsLaw.Usc.T29.«s158», "d/3", some 26⟩], quote := "shall be submitted electronically via a" }] }],
     worded := [none] }
 
 noncomputable def c_s1403_1 : Coverage :=
@@ -1167,7 +1167,7 @@ noncomputable def c_s1410_9 : Coverage :=
 noncomputable def c_s1420_1 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1420.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T29.«s1420.1», "a", some 0⟩, rules := [{ kind := .duty, who := "collective bargaining party", what := "give statutory notices to FMCS before strike, lockout, termination", refs := [⟨UsLaw.Usc.T29.«s158», "d", some 19⟩, ⟨UsLaw.Usc.T29.«s158», "g", some 29⟩], quote := "must give certain statutory notices to the" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1420.1», "a", some 0⟩, rules := [{ kind := .duty, who := "collective bargaining party", what := "give statutory notices to FMCS before strike, lockout, termination", refs := [⟨UsLaw.Usc.T29.«s158», "d", some 23⟩, ⟨UsLaw.Usc.T29.«s158», "g", some 33⟩], quote := "must give certain statutory notices to the" },
         { kind := .duty, who := "FMCS", what := "communicate promptly and use best efforts to reach agreement", quote := "Service will promptly communicate with the parties" },
         { kind := .duty, who := "parties", what := "participate fully and promptly in FMCS meetings", quote := "parties shall participate fully and promptly in" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1420.1», "b", some 1⟩, rules := [{ kind := .power, who := "Director of the Service", what := "establish impartial Board of Inquiry", cond := ["strike or lockout substantially interrupts health care delivery"], refs := [⟨UsLaw.Usc.T29.«s183», "", none⟩], quote := "Director may establish within certain statutory" },
@@ -1178,7 +1178,7 @@ noncomputable def c_s1420_5 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s1420.5»,
     items := [
       { loc := ⟨UsLaw.Cfr.T29.«s1420.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T29.«s1420.5», "a", some 0⟩, rules := [{ kind := .permission, who := "employer and union", what := "jointly submit list of acceptable BoI members to Service", when := "at least 90 days before expiration", refs := [⟨UsLaw.Usc.T29.«s158», "d", some 19⟩], quote := "may jointly submit to the Service a" },
+      { loc := ⟨UsLaw.Cfr.T29.«s1420.5», "a", some 0⟩, rules := [{ kind := .permission, who := "employer and union", what := "jointly submit list of acceptable BoI members to Service", when := "at least 90 days before expiration", refs := [⟨UsLaw.Usc.T29.«s158», "d", some 23⟩], quote := "may jointly submit to the Service a" },
         { kind := .permission, who := "parties", what := "jointly rank individuals in order of preference", quote := "parties may jointly rank the individuals in" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s1420.5», "b", some 1⟩, rules := [{ kind := .duty, who := "FMCS", what := "make every effort to select BoI from submitted list", quote := "Service will make every effort to select" },
         { kind := .exemption, who := "FMCS", what := "obligation to select or appoint BoI from submitted list", quote := "cannot promise that it will select a" }] },

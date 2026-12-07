@@ -229,7 +229,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2025.«24-993», "facts", some 0⟩, ⟨UsLaw.Usc.T42.«s1983», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2025.«24-993», "held/a", some 2⟩, ⟨UsLaw.Usc.T42.«s1983», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2025.«24-993», "held/c", some 4⟩, ⟨UsLaw.Usc.T42.«s1983», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2025.«24-777», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/42", some 184⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2025.«24-777», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/42", some 186⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2025.«24-777», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1158», "b/1/A", some 11⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2025.«24-777», "held/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1252», "b/4/B", some 25⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2025.«24-777», "held/c", some 4⟩, ⟨UsLaw.Usc.T8.«s1252», "b/4/B", some 25⟩⟩,

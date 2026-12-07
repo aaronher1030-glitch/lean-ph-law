@@ -390,9 +390,9 @@ noncomputable def c_s1227_12 : Coverage :=
         { kind := .duty, who := "agency", what := "follow GRS disposition instructions", cond := ["agency lacks existing schedule for records"], quote := "Your agency must follow the disposition" },
         { kind := .permission, who := "agency", what := "follow instructions in either GRS or existing agency schedule uniformly", cond := ["existing schedule exists and GRS permits use of existing schedules"], quote := "Your agency may follow the disposition" },
         { kind := .duty, who := "agency", what := "notify NARA within 120 days of GRS issuance", cond := ["agency chooses to follow its own schedule"], when := "within 120 days of issuance", quote := "notify NARA within 120 days" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1227.12», "b", some 1⟩, rules := [{ kind := .duty, who := "agencies", what := "incorporate or disseminate new and revised GRS within 6 months", exc := ["as provided in paragraph (a) table"], when := "within 6 months after GRS Transmittal", refs := [⟨UsLaw.Cfr.T36.«s1227.12», "a", some 0⟩], quote := "agencies must incorporate in their disposition" }] },
-      { loc := ⟨UsLaw.Cfr.T36.«s1227.12», "c", some 2⟩, rules := [{ kind := .power, who := "NARA", what := "apply GRS provisions to records in its legal custody", refs := [⟨UsLaw.Cfr.T36.«s1235.34», "", none⟩], quote := "NARA may, at its discretion, apply" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T36.«s1227.12», "b", some 5⟩, rules := [{ kind := .duty, who := "agencies", what := "incorporate or disseminate new and revised GRS within 6 months", exc := ["as provided in paragraph (a) table"], when := "within 6 months after GRS Transmittal", refs := [⟨UsLaw.Cfr.T36.«s1227.12», "a", some 0⟩], quote := "agencies must incorporate in their disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T36.«s1227.12», "c", some 6⟩, rules := [{ kind := .power, who := "NARA", what := "apply GRS provisions to records in its legal custody", refs := [⟨UsLaw.Cfr.T36.«s1235.34», "", none⟩], quote := "NARA may, at its discretion, apply" }] }],
+    worded := [some 0, some 5, some 6] }
 
 noncomputable def c_s1227_14 : Coverage :=
   { sec := UsLaw.Cfr.T36.«s1227.14»,

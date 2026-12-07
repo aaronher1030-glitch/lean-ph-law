@@ -67,7 +67,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Stat.C94.«440_s1306», "d/2", some 2⟩, ⟨UsLaw.Usc.T10.«s1401a», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Stat.C94.«252», "", none⟩, ⟨UsLaw.Usc.T5.«s8344», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C94.«410_s10», "", none⟩, ⟨UsLaw.Usc.T7.«s204», "", none⟩⟩,
-  ⟨⟨UsLaw.Stat.C94.«571_s9», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/27/A", some 131⟩⟩,
+  ⟨⟨UsLaw.Stat.C94.«571_s9», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "a/27/A", some 133⟩⟩,
   ⟨⟨UsLaw.Stat.C94.«571_s9», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1151», "b", some 4⟩⟩,
   ⟨⟨UsLaw.Stat.C94.«106_s821», "", none⟩, ⟨UsLaw.Usc.T10.«s2004», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C94.«106_s821», "", none⟩, ⟨UsLaw.Usc.T37.«s551», "2", some 6⟩⟩,

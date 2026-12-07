@@ -565,8 +565,8 @@ noncomputable def c_s4_200 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s4.200»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s4.200», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart contents table", what := "serves as guide to relevant contents by subject", refs := [⟨UsLaw.Cfr.T43.«s4.200», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.201», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.310», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.318», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.320», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.326», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.330», "", none⟩, ⟨UsLaw.Cfr.T43.«s4.340», "", none⟩], quote := "guide to the relevant contents of" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s4.200», "b", some 1⟩, rules := [{ kind := .effect, who := "regulations in subparts A and B", what := "apply to these proceedings", exc := ["limited by provisions of this part"], quote := "regulations in subparts A and B" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s4.200», "b", some 6⟩, rules := [{ kind := .effect, who := "regulations in subparts A and B", what := "apply to these proceedings", exc := ["limited by provisions of this part"], quote := "regulations in subparts A and B" }] }],
+    worded := [some 0, some 6] }
 
 noncomputable def c_s4_201 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s4.201»,

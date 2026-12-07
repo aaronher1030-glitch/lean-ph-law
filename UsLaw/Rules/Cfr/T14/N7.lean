@@ -1253,7 +1253,7 @@ noncomputable def c_s243_3 : Coverage :=
         { kind := .definition, who := "Full name", what := "given name, middle initial or name, and family name or surname", quote := "Full name means the given name," },
         { kind := .definition, who := "Passenger", what := "every person aboard covered flight segment except crew", quote := "Passenger means every person aboard a" },
         { kind := .definition, who := "United States", what := "the States, District of Columbia, territories, possessions, waters, and airspace", quote := "United States means the States comprising" },
-        { kind := .definition, who := "U.S. citizen", what := "United States nationals defined in 8 U.S.C. 1101(a)(22)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "U.S. citizen means United States" }] }],
+        { kind := .definition, who := "U.S. citizen", what := "United States nationals defined in 8 U.S.C. 1101(a)(22)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩], quote := "U.S. citizen means United States" }] }],
     worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s243_5 : Coverage :=

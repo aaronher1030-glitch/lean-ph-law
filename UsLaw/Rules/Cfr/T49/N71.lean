@@ -1330,12 +1330,12 @@ noncomputable def c_s192_481 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s192.481»,
     items := [
       { loc := ⟨UsLaw.Cfr.T49.«s192.481», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "inspect onshore pipeline other than service line", when := "at least once every 3 calendar years", scope := "onshore other than service line", quote := "At least once every 3 calendar" },
-        { kind := .duty, who := "operator", what := "inspect onshore service line", when := "at least once every 5 calendar years", scope := "onshore service line", refs := [⟨UsLaw.Cfr.T49.«s192.481», "d", some 3⟩], quote := "At least once every 5 calendar" },
+        { kind := .duty, who := "operator", what := "inspect onshore service line", when := "at least once every 5 calendar years", scope := "onshore service line", refs := [⟨UsLaw.Cfr.T49.«s192.481», "d", some 6⟩], quote := "At least once every 5 calendar" },
         { kind := .duty, who := "operator", what := "inspect offshore pipeline exposed to atmosphere", when := "at least once each calendar year", scope := "offshore", quote := "Offshore At least once each calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "give particular attention to specified hazardous interfaces", quote := "During inspections the operator must give" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "provide protection against atmospheric corrosion", cond := ["atmospheric corrosion is found"], refs := [⟨UsLaw.Cfr.T49.«s192.479», "", none⟩], quote := "the operator must provide protection against" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "inspect service line within 3 calendar years", cond := ["atmospheric corrosion found on service line"], when := "within 3 calendar years", quote := "the next inspection of that pipeline" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "give particular attention to specified hazardous interfaces", quote := "During inspections the operator must give" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "provide protection against atmospheric corrosion", cond := ["atmospheric corrosion is found"], refs := [⟨UsLaw.Cfr.T49.«s192.479», "", none⟩], quote := "the operator must provide protection against" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s192.481», "d", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "inspect service line within 3 calendar years", cond := ["atmospheric corrosion found on service line"], when := "within 3 calendar years", quote := "the next inspection of that pipeline" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
 
 noncomputable def c_s192_483 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s192.483»,
@@ -1386,7 +1386,7 @@ noncomputable def c_s192_491 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s192.491», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "retain cathodic protection records while in service", refs := [⟨UsLaw.Cfr.T49.«s192.491», "a", some 0⟩], quote := "Each record or map required by" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "maintain records of tests, surveys, and inspections", when := "retain for at least 5 years", amt := "5 years", quote := "Each operator shall maintain a record" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "retain specified records for service life", refs := [⟨UsLaw.Cfr.T49.«s192.465», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s192.465», "e", some 6⟩, ⟨UsLaw.Cfr.T49.«s192.475», "b", some 1⟩], quote := "Operators must retain records related to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain records of two most recent inspections", amt := "2 inspections", quote := "Operators must retain records of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s192.491», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "retain records of two most recent inspections", amt := "2 inspections", refs := [⟨UsLaw.Cfr.T49.«s192.481», "a/2", some 2⟩], quote := "Operators must retain records of the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s192_493 : Coverage :=

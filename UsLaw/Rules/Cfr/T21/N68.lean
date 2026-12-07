@@ -1004,8 +1004,8 @@ noncomputable def c_s20_63 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s20.63», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Food and Drug Administration", what := "not disclose identifying information of voluntary reporter or adverse event person", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s20.63», "f/1/i", some 7⟩, rules := [{ kind := .permission, who := "Food and Drug Administration", what := "disclose identities if reporter and adverse event person consent in writing", refs := [⟨UsLaw.Cfr.T21.«s20.63», "f", some 5⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s20.63», "f/1/ii", some 8⟩, rules := [{ kind := .permission, who := "Food and Drug Administration", what := "disclose identities pursuant to court order in medical malpractice litigation", refs := [⟨UsLaw.Cfr.T21.«s20.63», "f", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s20.63», "f/2", some 9⟩, rules := [{ kind := .prohibition, who := "State or local governing entity", what := "not permit or require disclosure of voluntary reporter identities contrary hereto", refs := [⟨UsLaw.Cfr.T21.«s20.63», "f", some 5⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T21.«s20.63», "f/2", some 10⟩, rules := [{ kind := .prohibition, who := "State or local governing entity", what := "not permit or require disclosure of voluntary reporter identities contrary hereto", refs := [⟨UsLaw.Cfr.T21.«s20.63», "f", some 5⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10] }
 
 noncomputable def c_s20_64 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s20.64»,

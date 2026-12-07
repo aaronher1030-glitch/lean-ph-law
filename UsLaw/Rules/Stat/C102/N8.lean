@@ -517,7 +517,7 @@ noncomputable def c_556_s102 : Coverage :=
 noncomputable def c_556_s403 : Coverage :=
   { sec := UsLaw.Stat.C102.«556_s403»,
     items := [
-      { loc := ⟨UsLaw.Stat.C102.«556_s403», "c", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "shall not affect section 2512(2) of title 18", refs := [⟨UsLaw.Usc.T18.«s2512», "2", some 1⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Stat.C102.«556_s403», "c", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "shall not affect section 2512(2) of title 18", refs := [⟨UsLaw.Usc.T18.«s2512», "2", some 6⟩], quote := "" }] }],
     worded := [some 0] }
 
 noncomputable def c_558_s1 : Coverage :=

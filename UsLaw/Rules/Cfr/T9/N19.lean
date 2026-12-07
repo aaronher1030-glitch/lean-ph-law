@@ -783,8 +783,8 @@ noncomputable def c_s98_36 : Coverage :=
   { sec := UsLaw.Cfr.T9.«s98.36»,
     items := [
       { loc := ⟨UsLaw.Cfr.T9.«s98.36», "a", some 0⟩, rules := [{ kind := .duty, who := "importer or agent", what := "present import permit, declaration, and health certificate for Canadian sheep/goat semen", cond := ["sheep or goat semen"], refs := [⟨UsLaw.Cfr.T9.«s98.34», "", none⟩, ⟨UsLaw.Cfr.T9.«s98.35», "", none⟩], quote := "The importer or his agent, in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s98.36», "b", some 1⟩, rules := [{ kind := .duty, who := "importer or agent", what := "present specified documents for Canadian animal semen other than equine, sheep, goat", refs := [⟨UsLaw.Cfr.T9.«s98.33», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s98.34», "", none⟩, ⟨UsLaw.Cfr.T9.«s98.35», "", none⟩], quote := "The importer or his agent, in accordance" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T9.«s98.36», "b", some 4⟩, rules := [{ kind := .duty, who := "importer or agent", what := "present specified documents for Canadian animal semen other than equine, sheep, goat", refs := [⟨UsLaw.Cfr.T9.«s98.33», "b", some 1⟩, ⟨UsLaw.Cfr.T9.«s98.34», "", none⟩, ⟨UsLaw.Cfr.T9.«s98.35», "", none⟩], quote := "The importer or his agent, in accordance" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s98_38 : Coverage :=
   { sec := UsLaw.Cfr.T9.«s98.38»,

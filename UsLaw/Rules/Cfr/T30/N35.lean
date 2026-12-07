@@ -45,9 +45,9 @@ noncomputable def c_s285_632 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.632»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s285.632», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR and FIR to BSEE", when := "before constructing and installing facilities", refs := [⟨UsLaw.Cfr.T30.«s285.701», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.702», "", none⟩], quote := "You must submit to BSEE the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit safety management system", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "You must submit your safety management" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "submit revision to COP for BOEM approval", cond := ["activities do not fall within COP scope"], refs := [⟨UsLaw.Cfr.T30.«s585.634», "", none⟩], quote := "you will be required to submit" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "b", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "submit safety management system", refs := [⟨UsLaw.Cfr.T30.«s285.810», "", none⟩], quote := "You must submit your safety management" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.632», "c", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "submit revision to COP for BOEM approval", cond := ["activities do not fall within COP scope"], refs := [⟨UsLaw.Cfr.T30.«s585.634», "", none⟩], quote := "you will be required to submit" }] }],
+    worded := [some 0, some 3, some 4] }
 
 noncomputable def c_s285_633 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.633»,
@@ -71,7 +71,7 @@ noncomputable def c_s285_637 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.637»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a", some 0⟩, rules := [{ kind := .permission, who := "lessee", what := "commence commercial operations", cond := ["non-FERC license project", "requirements met"], refs := [⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.637», "a/4", some 4⟩], quote := "you may commence commercial operations after" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit information consistent with § 285.702(c) and (d)", refs := [⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩], quote := "You submit information consistent with §" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/1", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit information consistent with § 285.702(c) and (d)", refs := [⟨UsLaw.Cfr.T30.«s285.702», "c", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 13⟩], quote := "You submit information consistent with §" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CVA", what := "submit project verification report or interim reports", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.708», "b/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "Your CVA submits the project verification" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/3", some 3⟩, rules := [{ kind := .duty, who := "CVA", what := "submit Critical Safety Systems commissioning records", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/6", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "Your CVA submits the Critical Safety" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.637», "a/4", some 4⟩, rules := [{ kind := .permission, who := "lessee", what := "continue commercial operations while BSEE reviews", refs := [⟨UsLaw.Cfr.T30.«s285.700», "d", some 8⟩, ⟨UsLaw.Cfr.T30.«s285.712», "a", some 0⟩], quote := "You may continue commercial operations while" }] },
@@ -132,21 +132,21 @@ noncomputable def c_s285_701 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.701»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s285.701», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "include required items in FDR", refs := [⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩], quote := "You must include the following items" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "meet Coast Guard structural requirements and design considerations", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.701», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 3⟩], quote := "your design must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "c", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR to BSEE and provide records location", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must submit your FDR to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "d", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FDR", cond := ["required to use CVA"], quote := "the FDR must include the following" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "meet Coast Guard structural requirements and design considerations", cond := ["floating facility"], refs := [⟨UsLaw.Cfr.T30.«s285.701», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 15⟩, ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 16⟩], quote := "your design must meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "c", some 17⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FDR to BSEE and provide records location", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩, ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must submit your FDR to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.701», "d", some 18⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FDR", cond := ["required to use CVA"], quote := "the FDR must include the following" }] }],
+    worded := [some 0, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s285_702 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.702»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s285.702», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "describe fabrication and installation and include items", refs := [⟨UsLaw.Cfr.T30.«s285.105», "a", some 0⟩], quote := "Your Fabrication and Installation Report must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "b", some 1⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FIR to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "You must submit your FIR to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "provide location of records", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must provide the location of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FIR", cond := ["required to use CVA"], quote := "the FIR must include the following" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "b", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "submit FIR to BSEE", refs := [⟨UsLaw.Cfr.T30.«s285.110», "", none⟩], quote := "You must submit your FIR to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "c", some 12⟩, rules := [{ kind := .duty, who := "lessee", what := "provide location of records", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "You must provide the location of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.702», "d", some 13⟩, rules := [{ kind := .duty, who := "lessee", what := "include CVA certification statement in FIR", cond := ["required to use CVA"], quote := "the FIR must include the following" }] }],
+    worded := [some 0, some 11, some 12, some 13] }
 
 noncomputable def c_s285_703 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.703»,
@@ -176,16 +176,16 @@ noncomputable def c_s285_705 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "use CVAs to review and verify FDRs, FIRs, and reports", exc := ["BSEE waives requirement under paragraph (c)"], refs := [⟨UsLaw.Cfr.T30.«s285.705», "c", some 6⟩], quote := "you must use one or more CVAs" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure facilities conform with engineering practices, FDRs, FIRs, and location", quote := "Ensure that your facilities are designed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure Critical Safety Systems and Equipment are commissioned properly", quote := "Ensure Critical Safety Systems and Equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure Critical Safety Systems and Equipment are commissioned properly", refs := [⟨UsLaw.Cfr.T30.«s285.702», "a/8", some 8⟩], quote := "Ensure Critical Safety Systems and Equipment" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "CVA", what := "ensure major repairs and modifications conform with engineering practices", quote := "Ensure that major repairs and major" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "CVA", what := "provide reports of all incidents affecting facility design, fabrication, installation", quote := "Provide BSEE and you with reports" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.705», "c", some 6⟩, rules := [{ kind := .power, who := "BSEE", what := "waive CVA requirement in whole or in part", cond := ["applicant demonstrates standard design, fabrication, installation, or repairs"], quote := "BSEE may waive in whole or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "submit CVA waiver request to BSEE in writing", quote := "You must submit a request to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/1", some 8⟩, rules := [{ kind := .duty, who := "BSEE", what := "review waiver request and notify lessee of decision", quote := "BSEE will review your request to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/2", some 9⟩, rules := [{ kind := .permission, who := "lessee", what := "file an appeal under § 285.118", cond := ["BSEE does not waive CVA requirement"], refs := [⟨UsLaw.Cfr.T30.«s285.118», "", none⟩], quote := "you may file an appeal under" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/3", some 10⟩, rules := [{ kind := .duty, who := "project engineer", what := "perform duties and responsibilities of CVA", cond := ["BSEE waives CVA requirement"], quote := "your project engineer must perform the" },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "submit CVA waiver request to BSEE in writing", quote := "You must submit a request to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/1", some 12⟩, rules := [{ kind := .duty, who := "BSEE", what := "review waiver request and notify lessee of decision", quote := "BSEE will review your request to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/2", some 13⟩, rules := [{ kind := .permission, who := "lessee", what := "file an appeal under § 285.118", cond := ["BSEE does not waive CVA requirement"], refs := [⟨UsLaw.Cfr.T30.«s285.118», "", none⟩], quote := "you may file an appeal under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.705», "d/3", some 14⟩, rules := [{ kind := .duty, who := "project engineer", what := "perform duties and responsibilities of CVA", cond := ["BSEE waives CVA requirement"], quote := "your project engineer must perform the" },
         { kind := .duty, who := "lessee", what := "submit project engineer qualifications to BSEE in waiver request", quote := "You must submit the project engineer's" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s285_706 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s285.706»,
@@ -242,7 +242,7 @@ noncomputable def c_s285_708 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/4", some 4⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "make periodic onsite installation inspections satisfying § 285.710", refs := [⟨UsLaw.Cfr.T30.«s285.710», "", none⟩], quote := "Make periodic onsite inspections while installation" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "certify in Project Verification Reports components are fabricated and installed", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "Certify in Project Verification Reports that" },
         { kind := .duty, who := "general project CVA", what := "submit final project verification report containing certification", cond := ["multiple CVAs are involved"], quote := "the general project CVA must submit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/6", some 6⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "provide records documenting commissioning of Critical Safety Systems and Equipment", quote := "Provide records documenting that Critical Safety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/6", some 6⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "provide records documenting commissioning of Critical Safety Systems and Equipment", refs := [⟨UsLaw.Cfr.T30.«s285.702», "a/8", some 8⟩], quote := "Provide records documenting that Critical Safety" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.708», "a/7", some 7⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "identify location of records pertaining to Critical Safety Systems commissioning", refs := [⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩], quote := "Identify the location of all records" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.708», "b", some 8⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "monitor fabrication, installation, and commissioning against FDRs and FIRs", refs := [⟨UsLaw.Cfr.T30.«s285.708», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩], quote := "the CVA or project engineer must" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.708», "b/1", some 9⟩, rules := [{ kind := .duty, who := "CVA or project engineer", what := "inform lessee and BSEE of changes to procedures or design", cond := ["procedures changed or specifications modified"], quote := "the CVA or project engineer must" }] },
@@ -329,7 +329,7 @@ noncomputable def c_s285_714 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s285.714», "a/6", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.714», "b", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "record and retain original material test results of primary structural materials | until: BOEM releases financial assurance under 30 CFR 585.534", refs := [⟨UsLaw.Cfr.T30.«s585.534», "", none⟩], quote := "record and retain the original material" },
         { kind := .definition, who := "Primary material", what := "material that if failed leads to significant safety/reliability reduction", quote := "Primary material is material that, should" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "provide BSEE with location of records", refs := [⟨UsLaw.Cfr.T30.«s285.701», "c", some 4⟩, ⟨UsLaw.Cfr.T30.«s285.701», "d", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.702», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.703», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/7", some 7⟩], quote := "provide BSEE with the location of" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s285.714», "c", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "provide BSEE with location of records", refs := [⟨UsLaw.Cfr.T30.«s285.701», "c", some 17⟩, ⟨UsLaw.Cfr.T30.«s285.701», "d", some 18⟩, ⟨UsLaw.Cfr.T30.«s285.702», "c", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.702», "d", some 13⟩, ⟨UsLaw.Cfr.T30.«s285.703», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/5", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.708», "a/7", some 7⟩], quote := "provide BSEE with the location of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s285_800 : Coverage :=
@@ -364,7 +364,7 @@ noncomputable def c_s285_810 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s285.810», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "use Safety Management System for OCS development and operations", quote := "You are required to use a" },
         { kind := .duty, who := "lessee", what := "provide SMS to BSEE upon request", quote := "provide your SMS to BSEE upon" },
-        { kind := .duty, who := "lessee", what := "submit detailed description of SMS with COP, SAP, or GAP", refs := [⟨UsLaw.Cfr.T30.«s585.627», "d", some 5⟩, ⟨UsLaw.Cfr.T30.«s285.614», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.651», "", none⟩], quote := "submit a detailed description of the" },
+        { kind := .duty, who := "lessee", what := "submit detailed description of SMS with COP, SAP, or GAP", refs := [⟨UsLaw.Cfr.T30.«s585.627», "d", some 15⟩, ⟨UsLaw.Cfr.T30.«s285.614», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s285.651», "", none⟩], quote := "submit a detailed description of the" },
         { kind := .duty, who := "lessee", what := "ensure SMS addresses safety, monitoring, emergencies, fire, testing, and training", refs := [⟨UsLaw.Cfr.T30.«s285.810», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s285.810», "b", some 6⟩, ⟨UsLaw.Cfr.T30.«s285.810», "c", some 12⟩, ⟨UsLaw.Cfr.T30.«s285.810», "d", some 18⟩, ⟨UsLaw.Cfr.T30.«s285.810», "e", some 19⟩, ⟨UsLaw.Cfr.T30.«s285.810», "f", some 24⟩], quote := "Your SMS must address" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s285.810», "a/1", some 1⟩, rules := [] },

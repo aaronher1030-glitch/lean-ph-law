@@ -211,8 +211,8 @@ noncomputable def f_5f010650e621 : Fault := { id := "5f010650e621", kind := .dan
 noncomputable def f_22399a46d84d : Fault := { id := "22399a46d84d", kind := .danglingRef, site := ⟨UsLaw.Usc.T47.«s254», "h/7/B/vii", some 116⟩, words := "section 395i–3(a) of title 42", evidence := .notAmong "395i-3" "/us/usc/t42, leading number 395" UsLaw.Usc.T42.Idx.index 23 1, note := "42 U.S.C. 395i-3(a) does not exist; typo for 42 U.S.C. 1395i-3(a)." }
 /-- /us/usc/t30/s902/g/2/B/ii: 42 USC 402(d)(1)(B) no longer has clauses (i) and (ii). -/
 noncomputable def f_9dcc3da75c4f : Fault := { id := "9dcc3da75c4f", kind := .danglingRef, site := ⟨UsLaw.Usc.T30.«s902», "g/2/B/ii", some 23⟩, words := "section 402(d)(1)(B)(ii) of title 42", evidence := .missing UsLaw.Usc.T42.«s402» "d/1/B/ii", note := "42 USC 402(d)(1)(B) no longer has clauses (i) and (ii)." }
-/-- /us/usc/t30/s922/a/5: 42 USC 402(d)(1)(B) no longer has clauses (i) and (ii). -/
-noncomputable def f_0e71c4ee1cfc : Fault := { id := "0e71c4ee1cfc", kind := .danglingRef, site := ⟨UsLaw.Usc.T30.«s922», "a/5", some 5⟩, words := "42 U.S.C. 402(d)(1)(B)(ii)", evidence := .missing UsLaw.Usc.T42.«s402» "d/1/B/ii", note := "42 USC 402(d)(1)(B) no longer has clauses (i) and (ii)." }
+/-- /us/usc/t30/s922/a/5/1/B: 42 USC 402(d)(1)(B) no longer has clauses (i) and (ii). -/
+noncomputable def f_0e71c4ee1cfc : Fault := { id := "0e71c4ee1cfc", kind := .danglingRef, site := ⟨UsLaw.Usc.T30.«s922», "a/5/1/B", some 8⟩, words := "42 U.S.C. 402(d)(1)(B)(ii)", evidence := .missing UsLaw.Usc.T42.«s402» "d/1/B/ii", note := "42 USC 402(d)(1)(B) no longer has clauses (i) and (ii)." }
 /-- /us/usc/t42/s402/f/1/D: 42 U.S.C. 402(f)(3) only has subparagraphs (A) and (B); no (C). -/
 noncomputable def f_544cc9e013b8 : Fault := { id := "544cc9e013b8", kind := .danglingRef, site := ⟨UsLaw.Usc.T42.«s402», "f/1/D", some 180⟩, words := "subparagraphs (B) and (C) of paragraph (3)", evidence := .missing UsLaw.Usc.T42.«s402» "f/3/C", note := "42 U.S.C. 402(f)(3) only has subparagraphs (A) and (B); no (C)." }
 /-- /us/usc/t42/s1320b-13/a/2/E: 42 U.S.C. 402(k)(5) was repealed; live notice requirements still cite it. -/

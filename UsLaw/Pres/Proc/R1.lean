@@ -33,7 +33,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Pres.Proc.«10773», "2/b", some 4⟩, ⟨UsLaw.Usc.T6.«s279», "g/2", some 39⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10773», "3/b/iii", some 10⟩, ⟨UsLaw.Usc.T6.«s279», "g/2", some 39⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10773», "3/b/iv", some 11⟩, ⟨UsLaw.Usc.T22.«s7102», "16", some 52⟩⟩,
-  ⟨⟨UsLaw.Pres.Proc.«10773», "3/b/v/B", some 14⟩, ⟨UsLaw.Usc.T8.«s1182», "a/7", some 185⟩⟩,
+  ⟨⟨UsLaw.Pres.Proc.«10773», "3/b/v/B", some 14⟩, ⟨UsLaw.Usc.T8.«s1182», "a/7", some 190⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10773», "3/b/v/C", some 15⟩, ⟨UsLaw.Usc.T8.«s1187», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10773», "3/c", some 19⟩, ⟨UsLaw.Usc.T6.«s279», "", none⟩⟩,
   ⟨⟨UsLaw.Pres.Proc.«10773», "3/c", some 19⟩, ⟨UsLaw.Usc.T8.«s1232», "", none⟩⟩,

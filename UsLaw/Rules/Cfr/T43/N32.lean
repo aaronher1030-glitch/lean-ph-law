@@ -509,14 +509,14 @@ noncomputable def c_s30_236 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s30.236»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s30.236», "a", some 0⟩, rules := [{ kind := .effect, who := "covered permanent improvement", what := "passes under approved tribal code, agreement, renunciation, or descent", cond := ["intestate case"], quote := "In an intestate case, under the Act" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "b", some 1⟩, rules := [{ kind := .effect, who := "covered permanent improvement", what := "passes under will designation or with parcel interest", cond := ["testate case"], quote := "In a testate case, under the Act" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c", some 2⟩, rules := [{ kind := .effect, who := "Act", what := "applies to permanent improvement without altering non-trust status", refs := [⟨UsLaw.Cfr.T43.«s30.236», "c/1", some 3⟩, ⟨UsLaw.Cfr.T43.«s30.236», "c/2", some 4⟩], quote := "provisions of the Act apply to a" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d", some 5⟩, rules := [{ kind := .duty, who := "judge", what := "direct distribution only of trust or restricted property", quote := "decision will specifically direct the distribution only" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d/1", some 6⟩, rules := [{ kind := .duty, who := "judge", what := "include statement of substantive law of descent/devise", quote := "Will include in the decision a general" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d/2", some 7⟩, rules := [{ kind := .power, who := "judge", what := "approve consolidation agreement including covered improvement", quote := "Can approve a consolidation agreement under subpart" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "b", some 5⟩, rules := [{ kind := .effect, who := "covered permanent improvement", what := "passes under will designation or with parcel interest", cond := ["testate case"], quote := "In a testate case, under the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c", some 8⟩, rules := [{ kind := .effect, who := "Act", what := "applies to permanent improvement without altering non-trust status", refs := [⟨UsLaw.Cfr.T43.«s30.236», "c/1", some 9⟩, ⟨UsLaw.Cfr.T43.«s30.236», "c/2", some 10⟩], quote := "provisions of the Act apply to a" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d", some 11⟩, rules := [{ kind := .duty, who := "judge", what := "direct distribution only of trust or restricted property", quote := "decision will specifically direct the distribution only" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d/1", some 12⟩, rules := [{ kind := .duty, who := "judge", what := "include statement of substantive law of descent/devise", quote := "Will include in the decision a general" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s30.236», "d/2", some 13⟩, rules := [{ kind := .power, who := "judge", what := "approve consolidation agreement including covered improvement", quote := "Can approve a consolidation agreement under subpart" }] }],
+    worded := [some 0, some 5, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s30_237 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s30.237»,

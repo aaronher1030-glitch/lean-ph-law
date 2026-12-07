@@ -288,7 +288,9 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2001.«01-23287», "h4/p3", some 13⟩, ⟨UsLaw.Cfr.T14.«s93.227», "l", some 23⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h5/p4", some 10⟩, ⟨UsLaw.Usc.T21.«s802», "16", some 21⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h5/p4", some 10⟩, ⟨UsLaw.Usc.T21.«s812», "c", some 22⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h9/p7", some 41⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "d/27", some 174⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h11/p3", some 53⟩, ⟨UsLaw.Usc.T21.«s812», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h11/p5", some 55⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "d/22", some 169⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h13/p1", some 63⟩, ⟨UsLaw.Pres.Eo.«12988», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h13/p1", some 63⟩, ⟨UsLaw.Usc.T5.«s553», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h13/p1", some 63⟩, ⟨UsLaw.Usc.T5.«s601», "", none⟩⟩,
@@ -307,12 +309,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h3/p2", some 8⟩, ⟨UsLaw.Usc.T12.«s2602», "1", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h7/p1", some 23⟩, ⟨UsLaw.Usc.T12.«s2617», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h11/p1", some 40⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h15/p1", some 81⟩, ⟨UsLaw.Usc.T12.«s2601», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h16/p3", some 89⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h16/p5", some 91⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩]
+  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h15/p1", some 81⟩, ⟨UsLaw.Usc.T12.«s2601», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h16/p3", some 89⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h16/p5", some 91⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h18/p1", some 115⟩, ⟨UsLaw.Usc.T12.«s2601», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h19", some 123⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h19/p1", some 124⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,

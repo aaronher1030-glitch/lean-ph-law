@@ -941,15 +941,15 @@ noncomputable def c_s169_4 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s169.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s169.4», "a", some 0⟩, rules := [{ kind := .duty, who := "person or entity", what := "obtain approved right-of-way under part before crossing Indian land", cond := ["crossing Indian land under table criteria"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Indian landowner", what := "need no right-of-way to cross Indian land", cond := ["owning 100 percent of trust or restricted interests"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/i", some 4⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by lease or permit under listed regulations"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/ii", some 5⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by tribal land assignment without Secretarial approval"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/iii", some 6⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by tribe-specific authority without Secretarial approval"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/iv", some 7⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by land use agreement not subject to part"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/3", some 8⟩, rules := [{ kind := .exemption, who := "applicant", what := "need no right-of-way to cross Indian land", cond := ["meeting table criteria and complying with applicable conditions"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/1", some 5⟩, rules := [{ kind := .exemption, who := "Indian landowner", what := "need no right-of-way to cross Indian land", cond := ["owning 100 percent of trust or restricted interests"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/i", some 7⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by lease or permit under listed regulations"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by tribal land assignment without Secretarial approval"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/iii", some 9⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by tribe-specific authority without Secretarial approval"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/2/iv", some 10⟩, rules := [{ kind := .exemption, who := "authorized user", what := "need no right-of-way to cross Indian land", cond := ["authorized by land use agreement not subject to part"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s169.4», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "applicant", what := "need no right-of-way to cross Indian land", cond := ["meeting table criteria and complying with applicable conditions"], quote := "" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s169_401 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s169.401»,

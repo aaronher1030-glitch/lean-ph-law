@@ -1231,30 +1231,46 @@ noncomputable def c_s410hh : Coverage :=
         { kind := .duty, who := "Secretary", what := "permit continuation of customary patterns and modes of travel", scope := "specified 100-foot right-of-way", quote := "shall permit the continuation of customary" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410hh», "3", some 2⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Cape Krusenstern National Monument", quote := "Cape Krusenstern National Monument, containing approximately" },
         { kind := .permission, who := "local residents", what := "engage in subsistence uses in monument", quote := "Subsistence uses by local residents shall" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/b", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/c", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/d", some 7⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/d/i", some 8⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/d/ii", some 9⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "4/e", some 10⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "5", some 11⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Kenai Fjords National Park", quote := "Kenai Fjords National Park, containing" },
+        { kind := .power, who := "Secretary", what := "develop access to Harding Icefield and allow mechanized equipment", quote := "authorized to develop access to the" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "6", some 12⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Kobuk Valley National Park", quote := "Kobuk Valley National Park, containing" },
+        { kind := .permission, who := "local residents", what := "engage in subsistence uses in park", quote := "Subsistence uses by local residents shall" },
+        { kind := .duty, who := "Secretary", what := "permit aircraft to continue landing in upper Salmon River watershed", exc := ["inconsistent with purposes of park"], quote := "shall permit aircraft to continue to" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "7/a", some 14⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "7/b", some 15⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/a", some 17⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b", some 18⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b/1", some 19⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b/1/A", some 20⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b/1/B", some 21⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b/2", some 22⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8/b/3", some 23⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "9", some 24⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Wrangell-Saint Elias National Park and Preserve", quote := "Wrangell-Saint Elias National Park, containing" },
+        { kind := .permission, who := "local residents", what := "engage in traditional subsistence uses in park", quote := "Subsistence uses by local residents shall" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "10", some 25⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Yukon-Charley Rivers National Preserve", quote := "Yukon-Charley Rivers National Preserve, containing" },
+        { kind := .duty, who := "Secretary", what := "permit aircraft to continue landing in Upper Charley River watershed", exc := ["inconsistent with purposes of preserve"], quote := "shall permit aircraft to continue to" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410hh», "4", some 3⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Gates of the Arctic National Park and Preserve", quote := "Gates of the Arctic National Park," },
         { kind := .permission, who := "local residents", what := "engage in traditional subsistence uses in park", quote := "Subsistence uses by local residents shall" },
         { kind := .duty, who := "Secretary", what := "permit surface transportation access across Western unit of preserve", quote := "shall permit such access in accordance" },
         { kind := .duty, who := "Secretary", what := "give Federal Register notice of 30-day period for applications", when := "upon application for right-of-way", refs := [⟨UsLaw.Usc.T16.«s3164», "b", some 1⟩, ⟨UsLaw.Usc.T16.«s3164», "c", some 4⟩], quote := "shall give notice in the Federal" },
         { kind := .duty, who := "Secretary and Secretary of Transportation", what := "jointly prepare environmental and economic analysis for right-of-way", when := "<= 1 year of receipt of application", quote := "shall jointly prepare an environmental and" },
         { kind := .duty, who := "Secretary and Secretary of Transportation", what := "jointly agree upon route for issuance of right-of-way", when := "<= 60 days of analysis completion", quote := "shall jointly agree upon a route" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "5", some 4⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Kenai Fjords National Park", quote := "Kenai Fjords National Park, containing" },
-        { kind := .power, who := "Secretary", what := "develop access to Harding Icefield and allow mechanized equipment", quote := "authorized to develop access to the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "6", some 5⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Kobuk Valley National Park", quote := "Kobuk Valley National Park, containing" },
-        { kind := .permission, who := "local residents", what := "engage in subsistence uses in park", quote := "Subsistence uses by local residents shall" },
-        { kind := .duty, who := "Secretary", what := "permit aircraft to continue landing in upper Salmon River watershed", exc := ["inconsistent with purposes of park"], quote := "shall permit aircraft to continue to" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "7", some 6⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Lake Clark National Park and Lake Clark National Preserve", quote := "Lake Clark National Park, containing approximately" },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "7", some 13⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Lake Clark National Park and Lake Clark National Preserve", quote := "Lake Clark National Park, containing approximately" },
         { kind := .effect, who := "Nondalton Village Corporation lands", what := "not within boundaries of park or preserve", quote := "No lands conveyed to the Nondalton" },
         { kind := .power, who := "Secretary", what := "acquire Nondalton Village Corporation lands with consent", quote := "may acquire such lands with the" },
         { kind := .permission, who := "local residents", what := "engage in traditional subsistence uses in park", quote := "Subsistence uses by local residents shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8", some 7⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Noatak National Preserve", quote := "Noatak National Preserve, containing approximately" },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh», "8", some 16⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Noatak National Preserve", quote := "Noatak National Preserve, containing approximately" },
         { kind := .power, who := "Secretary", what := "establish board of arctic research experts", quote := "may establish a board consisting of" },
         { kind := .effect, who := "specified unconveyed lands east of Noatak River", what := "added to adjacent National Park System unit", when := "on final conveyance date", quote := "shall, on such final conveyance date" },
-        { kind := .definition, who := "final conveyance date", what := "date completing Native Corporation land entitlement from specified withdrawals", quote := "term “final conveyance date” means the" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "9", some 8⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Wrangell-Saint Elias National Park and Preserve", quote := "Wrangell-Saint Elias National Park, containing" },
-        { kind := .permission, who := "local residents", what := "engage in traditional subsistence uses in park", quote := "Subsistence uses by local residents shall" }] },
-      { loc := ⟨UsLaw.Usc.T16.«s410hh», "10", some 9⟩, rules := [{ kind := .establishment, who := "Congress", what := "establishes Yukon-Charley Rivers National Preserve", quote := "Yukon-Charley Rivers National Preserve, containing" },
-        { kind := .duty, who := "Secretary", what := "permit aircraft to continue landing in Upper Charley River watershed", exc := ["inconsistent with purposes of preserve"], quote := "shall permit aircraft to continue to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+        { kind := .definition, who := "final conveyance date", what := "date completing Native Corporation land entitlement from specified withdrawals", quote := "term “final conveyance date” means the" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s410hh_1 : Coverage :=
   { sec := UsLaw.Usc.T16.«s410hh–1»,
@@ -1265,6 +1281,9 @@ noncomputable def c_s410hh_1 : Coverage :=
         { kind := .effect, who := "national forest lands", what := "exclude boundary lands and revise national forest boundaries", quote := "are hereby excluded from such national forest" }] },
       { loc := ⟨UsLaw.Usc.T16.«s410hh–1», "2", some 1⟩, rules := [{ kind := .establishment, who := "Congress", what := "expand Katmai National Monument and establish Katmai National Preserve", quote := "Katmai National Monument, by" },
         { kind := .duty, who := "Secretary", what := "manage monument addition and preserve for protected purposes", quote := "monument addition and preserve shall be managed" }] },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh–1», "3/a", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh–1», "3/b", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T16.«s410hh–1», "3/c", some 5⟩, rules := [], read := false },
       { loc := ⟨UsLaw.Usc.T16.«s410hh–1», "3", some 2⟩, rules := [{ kind := .establishment, who := "Congress", what := "expand Mount McKinley Park and establish Denali National Preserve", quote := "Mount McKinley National Park, by" },
         { kind := .duty, who := "Secretary", what := "manage park additions and preserve for specified purposes", quote := "park additions and preserve shall be managed" },
         { kind := .permission, who := "local residents", what := "engage in traditional subsistence uses in park additions", quote := "Subsistence uses by local residents shall" },
@@ -1273,7 +1292,7 @@ noncomputable def c_s410hh_1 : Coverage :=
         { kind := .prohibition, who := "anyone", what := "acquire privately owned land within study area without consent", exc := ["owner consents", "significant impairment determination"], quote := "no acquisition of privately owned land" },
         { kind := .permission, who := "valid mining claim holders", what := "operate on claims subject to environmental regulations", quote := "holders of valid mining claims shall be" },
         { kind := .effect, who := "lands or claims", what := "become subject to nonconsensual acquisition on Secretary determination", quote := "subject to acquisition without the consent" }] }],
-    worded := [none, some 0, some 1, some 2] }
+    worded := [none, some 0, some 1, some 3, some 4, some 5] }
 
 noncomputable def c_s410hh_2 : Coverage :=
   { sec := UsLaw.Usc.T16.«s410hh–2»,
@@ -1720,7 +1739,7 @@ noncomputable def all : List Coverage := [c_s410cc_37, c_s410ccc, c_s410ccc_1, c
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s410cc_37, c_s410ccc, c_s410ccc_1, c_s410ccc_2, c_s410ccc_21, c_s410ccc_22, c_s410ccc_23, c_s410ccc_24, c_s410ccc_25, c_s410ccc_26, c_s410ccc_3, c_s410ccc_4, c_s410cccc, c_s410cccc_1, c_s410cccc_2, c_s410cccc_3, c_s410d, c_s410dd, c_s410ddd, c_s410dddd, c_s410e, c_s410ee].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s410eee, c_s410eee_1, c_s410eee_2, c_s410eee_3, c_s410eee_4, c_s410eeee, c_s410eeee_1, c_s410eeee_10, c_s410eeee_11, c_s410eeee_12, c_s410eeee_13, c_s410eeee_14, c_s410eeee_15, c_s410eeee_16, c_s410eeee_17, c_s410eeee_2, c_s410eeee_3, c_s410eeee_4, c_s410eeee_5, c_s410eeee_6, c_s410eeee_7, c_s410eeee_8, c_s410eeee_9, c_s410f, c_s410ff, c_s410ff_1, c_s410ff_2, c_s410ff_3, c_s410ff_4, c_s410ff_5, c_s410ff_6, c_s410ff_7, c_s410fff, c_s410fff_1, c_s410fff_10, c_s410fff_2, c_s410fff_3, c_s410fff_4, c_s410fff_5, c_s410fff_6, c_s410fff_7, c_s410fff_8, c_s410fff_9, c_s410ffff, c_s410ffff_1, c_s410ffff_2, c_s410ffff_3, c_s410ffff_4, c_s410ffff_5, c_s410g, c_s410gg, c_s410gg_1, c_s410gg_2, c_s410gg_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s410gg_4, c_s410gg_5, c_s410ggg, c_s410ggg_1, c_s410ggg_2, c_s410ggg_3, c_s410gggg, c_s410gggg_1, c_s410gggg_2, c_s410h, c_s410hh, c_s410hh_1, c_s410hh_2, c_s410hh_3, c_s410hh_4, c_s410hh_5, c_s410hhh, c_s410hhh_1, c_s410hhh_2, c_s410hhh_3, c_s410hhh_4, c_s410hhh_5, c_s410hhh_6, c_s410hhh_7, c_s410hhh_8, c_s410hhh_9, c_s410hhhh, c_s410hhhh_1, c_s410hhhh_2, c_s410hhhh_3, c_s410hhhh_4, c_s410hhhh_5, c_s410hhhh_6, c_s410i, c_s410ii, c_s410ii_1, c_s410ii_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s410ii_4, c_s410ii_5, c_s410ii_6, c_s410ii_7, c_s410iii, c_s410iii_1, c_s410iii_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s410gg_4, c_s410gg_5, c_s410ggg, c_s410ggg_1, c_s410ggg_2, c_s410ggg_3, c_s410gggg, c_s410gggg_1, c_s410gggg_2, c_s410h, c_s410hh, c_s410hh_1, c_s410hh_2, c_s410hh_3, c_s410hh_4, c_s410hh_5, c_s410hhh, c_s410hhh_1, c_s410hhh_2, c_s410hhh_3, c_s410hhh_4, c_s410hhh_5, c_s410hhh_6, c_s410hhh_7, c_s410hhh_8, c_s410hhh_9, c_s410hhhh, c_s410hhhh_1, c_s410hhhh_2, c_s410hhhh_3, c_s410hhhh_4, c_s410hhhh_5, c_s410hhhh_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s410i, c_s410ii, c_s410ii_1, c_s410ii_3, c_s410ii_4, c_s410ii_5, c_s410ii_6, c_s410ii_7, c_s410iii, c_s410iii_1, c_s410iii_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T16.N28

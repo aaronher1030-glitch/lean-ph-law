@@ -1899,7 +1899,7 @@ noncomputable def c_s1054_630 : Coverage :=
         { kind := .exemption, who := "importer", what := "written approval from EPA not required for importation", quote := "you do not need written approval from" },
         { kind := .exemption, who := "importer", what := "U.S. Customs Service bond not required", quote := "We will also not require a U.S." }] },
       { loc := ⟨UsLaw.Cfr.T40.«s1054.630», "c", some 6⟩, rules := [{ kind := .prohibition, who := "importer", what := "not use section to circumvent new engine emission standards", quote := "may not be used to circumvent emission" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s1054.630», "d", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to civil penalties under 40 CFR 1068.101(a)(2) and (b)(5)", refs := [⟨UsLaw.Cfr.T40.«s1068.101», "a/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s1068.101», "b/5", some 17⟩], quote := "you will be subject to civil penalties" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s1054.630», "d", some 7⟩, rules := [{ kind := .penalty, who := "violator", what := "subject to civil penalties under 40 CFR 1068.101(a)(2) and (b)(5)", refs := [⟨UsLaw.Cfr.T40.«s1068.101», "a/2", some 6⟩, ⟨UsLaw.Cfr.T40.«s1068.101», "b/5", some 18⟩], quote := "you will be subject to civil penalties" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s1054_635 : Coverage :=

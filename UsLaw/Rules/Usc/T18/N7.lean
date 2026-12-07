@@ -1419,7 +1419,7 @@ noncomputable def c_s37 : Coverage :=
       { loc := ⟨UsLaw.Usc.T18.«s37», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s37», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T18.«s37», "b/1", some 4⟩, rules := [{ kind := .effect, who := "United States", what := "jurisdiction if prohibited activity in United States", refs := [⟨UsLaw.Usc.T18.«s37», "a", some 0⟩], quote := "the prohibited activity takes place in" }] },
-      { loc := ⟨UsLaw.Usc.T18.«s37», "b/2", some 5⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction if offender found/national involved", refs := [⟨UsLaw.Usc.T18.«s37», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "the prohibited activity takes place outside" }] },
+      { loc := ⟨UsLaw.Usc.T18.«s37», "b/2", some 5⟩, rules := [{ kind := .effect, who := "United States", what := "extraterritorial jurisdiction if offender found/national involved", refs := [⟨UsLaw.Usc.T18.«s37», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩], quote := "the prohibited activity takes place outside" }] },
       { loc := ⟨UsLaw.Usc.T18.«s37», "c", some 6⟩, rules := [{ kind := .exemption, who := "defendant", what := "bar to prosecution for state-felony labor dispute", refs := [⟨UsLaw.Usc.T18.«s37», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s102», "", none⟩], quote := "It is a bar to Federal" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 

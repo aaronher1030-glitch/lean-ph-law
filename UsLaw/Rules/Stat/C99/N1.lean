@@ -1394,7 +1394,7 @@ noncomputable def c_603_s203 : Coverage :=
 noncomputable def c_603_s305 : Coverage :=
   { sec := UsLaw.Stat.C99.«603_s305»,
     items := [
-      { loc := ⟨UsLaw.Stat.C99.«603_s305», "", none⟩, rules := [{ kind := .effect, who := "nonimmigrant H-2A worker", what := "deemed alien described in section 101(a)(20) for LSC eligibility", scope := "legal assistance on wages, housing, transportation, employment rights", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T42.«s2996», "", none⟩], quote := "considered to be an alien described in section 101(a)(20)" }] }],
+      { loc := ⟨UsLaw.Stat.C99.«603_s305», "", none⟩, rules := [{ kind := .effect, who := "nonimmigrant H-2A worker", what := "deemed alien described in section 101(a)(20) for LSC eligibility", scope := "legal assistance on wages, housing, transportation, employment rights", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩, ⟨UsLaw.Usc.T42.«s2996», "", none⟩], quote := "considered to be an alien described in section 101(a)(20)" }] }],
     worded := [none] }
 
 noncomputable def c_603_s311 : Coverage :=

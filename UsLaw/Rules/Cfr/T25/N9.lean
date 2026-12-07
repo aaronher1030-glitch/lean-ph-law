@@ -261,10 +261,10 @@ noncomputable def c_s39_218 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s39.218»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s39.218», "a", some 0⟩, rules := [{ kind := .effect, who := "residential services", what := "funded at Total WSU × 4/7 or Total WSU × 7/7 by nights", quote := "Residential services are funded as shown in" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "b", some 1⟩, rules := [{ kind := .duty, who := "school", what := "document at least 10 percent of residents present on 3 of 4 weekends", cond := ["qualifying under paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T25.«s39.218», "a", some 0⟩], quote := "school must document that at least 10" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "c", some 2⟩, rules := [{ kind := .duty, who := "school", what := "maintain at least 50 percent of count period residency levels monthly", quote := "At least 50 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "d", some 3⟩, rules := [{ kind := .permission, who := "school", what := "obtain waivers from section requirements for health or safety justifications", quote := "school may obtain waivers from the requirements" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "b", some 3⟩, rules := [{ kind := .duty, who := "school", what := "document at least 10 percent of residents present on 3 of 4 weekends", cond := ["qualifying under paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T25.«s39.218», "a", some 0⟩], quote := "school must document that at least 10" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "c", some 4⟩, rules := [{ kind := .duty, who := "school", what := "maintain at least 50 percent of count period residency levels monthly", quote := "At least 50 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s39.218», "d", some 5⟩, rules := [{ kind := .permission, who := "school", what := "obtain waivers from section requirements for health or safety justifications", quote := "school may obtain waivers from the requirements" }] }],
+    worded := [some 0, some 3, some 4, some 5] }
 
 noncomputable def c_s39_219 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s39.219»,
@@ -886,8 +886,8 @@ noncomputable def c_s41_25 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s41.25», "a", some 0⟩, rules := [{ kind := .right, who := "Tribal college or university", what := "apply for financial assistance under this subpart", cond := ["received positive eligibility determination"], refs := [⟨UsLaw.Cfr.T25.«s41.19», "d", some 10⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s41.25», "b", some 1⟩, rules := [{ kind := .duty, who := "Tribal college or university", what := "submit grant application with required details", when := "by or before June 1st preceding academic year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s41.25», "c", some 2⟩, rules := [{ kind := .procedure, who := "Tribal college or university", what := "confirm accuracy of prior application or submit updated information", cond := ["submitting subsequent grant application"], quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s41.25», "c", some 9⟩, rules := [{ kind := .procedure, who := "Tribal college or university", what := "confirm accuracy of prior application or submit updated information", cond := ["submitting subsequent grant application"], quote := "" }] }],
+    worded := [some 0, some 1, some 9] }
 
 noncomputable def c_s41_27 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s41.27»,

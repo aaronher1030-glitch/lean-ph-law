@@ -302,7 +302,7 @@ noncomputable def «s131.1» : Sec := ⟨"/us/cfr/t22/s131.1", .inForce, []⟩
 noncomputable def «s131.2» : Sec := ⟨"/us/cfr/t22/s131.2", .inForce, [("a", .inForce), ("b", .inForce)]⟩
 noncomputable def «s132.1» : Sec := ⟨"/us/cfr/t22/s132.1", .inForce, []⟩
 noncomputable def «s133.100» : Sec := ⟨"/us/cfr/t22/s133.100", .inForce, []⟩
-noncomputable def «s133.105» : Sec := ⟨"/us/cfr/t22/s133.105", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce)]⟩
+noncomputable def «s133.105» : Sec := ⟨"/us/cfr/t22/s133.105", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce)]⟩
 noncomputable def «s133.110» : Sec := ⟨"/us/cfr/t22/s133.110", .inForce, []⟩
 
 namespace S1

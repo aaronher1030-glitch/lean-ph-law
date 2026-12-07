@@ -47,11 +47,11 @@ noncomputable def c_s206_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s206.2», "d/2", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T9.«s206.2», "d/3", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T9.«s206.2», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "e", some 8⟩, rules := [{ kind := .permission, who := "each packer", what := "submit example contracts and notifications electronically or printed", quote := "Each packer may submit the example contracts," }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "f", some 9⟩, rules := [{ kind := .duty, who := "PSD", what := "summarize and publicly release contract terms by region and type", when := "1 month after initial submission", refs := [⟨UsLaw.Usc.T7.«s1636», "", none⟩, ⟨UsLaw.Cfr.T9.«s206.1», "", none⟩], quote := "PSD will summarize the information it has" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "g", some 10⟩, rules := [{ kind := .duty, who := "PSD", what := "make swine contract library information publicly available and update it", quote := "The information will be available on the" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "h", some 11⟩, rules := [{ kind := .duty, who := "each packer", what := "submit new example contract and give notices on changes", when := "within 1 business day of change", refs := [⟨UsLaw.Cfr.T9.«s206.2», "d", some 3⟩], quote := "Each packer must submit a new example" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "e", some 8⟩, rules := [{ kind := .permission, who := "each packer", what := "submit example contracts and notifications electronically or printed", refs := [⟨UsLaw.Cfr.T9.«s206.2», "e/1", some 9⟩, ⟨UsLaw.Cfr.T9.«s206.2», "e/2", some 10⟩], quote := "Each packer may submit the example contracts," }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "f", some 11⟩, rules := [{ kind := .duty, who := "PSD", what := "summarize and publicly release contract terms by region and type", when := "1 month after initial submission", refs := [⟨UsLaw.Usc.T7.«s1636», "", none⟩, ⟨UsLaw.Cfr.T9.«s206.1», "", none⟩], quote := "PSD will summarize the information it has" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "g", some 12⟩, rules := [{ kind := .duty, who := "PSD", what := "make swine contract library information publicly available and update it", quote := "The information will be available on the" }] },
+      { loc := ⟨UsLaw.Cfr.T9.«s206.2», "h", some 13⟩, rules := [{ kind := .duty, who := "each packer", what := "submit new example contract and give notices on changes", when := "within 1 business day of change", refs := [⟨UsLaw.Cfr.T9.«s206.2», "d", some 3⟩], quote := "Each packer must submit a new example" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 12, some 13] }
 
 noncomputable def c_s206_3 : Coverage :=
   { sec := UsLaw.Cfr.T9.«s206.3»,

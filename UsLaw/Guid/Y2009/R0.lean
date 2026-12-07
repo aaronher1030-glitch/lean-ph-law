@@ -148,7 +148,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h12/p5", some 98⟩, ⟨UsLaw.Usc.T12.«s1715z–20», "b/3", some 6⟩⟩,
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p3", some 110⟩, ⟨UsLaw.Cfr.T12.«s740.2», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p4", some 111⟩, ⟨UsLaw.Usc.T12.«s1766», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p7", some 114⟩, ⟨UsLaw.Usc.T15.«s45», "n", some 44⟩⟩,
+  ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p7", some 114⟩, ⟨UsLaw.Usc.T15.«s45», "n", some 46⟩⟩,
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p9", some 116⟩, ⟨UsLaw.Cfr.T12.«s226.33», "b", some 6⟩⟩,
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p10", some 117⟩, ⟨UsLaw.Cfr.T12.«s226.15», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2009.«E9-29882», "h13/p12", some 119⟩, ⟨UsLaw.Cfr.T12.«s226.33», "b", some 6⟩⟩,

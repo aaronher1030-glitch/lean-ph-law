@@ -12,10 +12,6 @@ open UsLaw
 
 noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«22-174», "held/a", some 2⟩, ⟨UsLaw.Cfr.T29.«s1605.1», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1114», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s1114», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/b", some 3⟩, ⟨UsLaw.Usc.T15.«s1114», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/c", some 4⟩, ⟨UsLaw.Usc.T15.«s1114», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-148», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1114», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-200», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s11», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-454», "held/a", some 2⟩, ⟨UsLaw.Cfr.T40.«s230.3», "", none⟩⟩,

@@ -1118,8 +1118,8 @@ noncomputable def c_s35_4210 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s35.4210»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s35.4210», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient group", what := "follow procurement steps keyed to aggregate contract amount", quote := "steps needed to be taken to" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s35.4210», "b", some 1⟩, rules := [{ kind := .prohibition, who := "recipient group", what := "divide procurements into smaller parts under dollar limits", refs := [⟨UsLaw.Cfr.T40.«s35.4210», "a", some 0⟩], quote := "Your group must not divide any" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T40.«s35.4210», "b", some 5⟩, rules := [{ kind := .prohibition, who := "recipient group", what := "divide procurements into smaller parts under dollar limits", refs := [⟨UsLaw.Cfr.T40.«s35.4210», "a", some 0⟩], quote := "Your group must not divide any" }] }],
+    worded := [some 0, some 5] }
 
 noncomputable def c_s35_4215 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s35.4215»,

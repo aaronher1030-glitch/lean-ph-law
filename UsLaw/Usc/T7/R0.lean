@@ -826,7 +826,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Usc.T7.«s7a–2», "f", some 40⟩, ⟨UsLaw.Usc.T7.«s6f», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T7.«s7a–2», "f", some 40⟩, ⟨UsLaw.Usc.T15.«s78o», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Usc.T7.«s7a–2», "f/1", some 41⟩, ⟨UsLaw.Usc.T7.«s6d», "e", some 8⟩⟩,
-  ⟨⟨UsLaw.Usc.T7.«s7a–2», "f/2", some 42⟩, ⟨UsLaw.Usc.T15.«s78f», "g", some 57⟩⟩,
+  ⟨⟨UsLaw.Usc.T7.«s7a–2», "f/2", some 42⟩, ⟨UsLaw.Usc.T15.«s78f», "g", some 59⟩⟩,
   ⟨⟨UsLaw.Usc.T7.«s7a–2», "f/2", some 42⟩, ⟨UsLaw.Usc.T15.«s78o–3», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T7.«s7b», "", none⟩, ⟨UsLaw.Usc.T7.«s8», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T7.«s7b–1», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s78o–3», "a", some 0⟩⟩,

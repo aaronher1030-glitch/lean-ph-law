@@ -814,7 +814,7 @@ noncomputable def c_09_60 : Coverage :=
   { sec := UsLaw.Scotus.OT2009.«09-60»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2009.«09-60», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2009.«09-60», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "second or subsequent simple possession offense without finding of prior conviction", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 185⟩, ⟨UsLaw.Usc.T8.«s1229b», "a/3", some 3⟩], quote := "not aggravated felonies under § 1101(a)(43)" }] },
+      { loc := ⟨UsLaw.Scotus.OT2009.«09-60», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "second or subsequent simple possession offense without finding of prior conviction", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 187⟩, ⟨UsLaw.Usc.T8.«s1229b», "a/3", some 3⟩], quote := "not aggravated felonies under § 1101(a)(43)" }] },
       { loc := ⟨UsLaw.Scotus.OT2009.«09-60», "held/a", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2009.«09-60», "held/b", some 3⟩, rules := [{ kind := .prohibition, who := "federal courts", what := "enhance state offense of record based on facts not in conviction record", refs := [⟨UsLaw.Usc.T8.«s1229b», "a/3", some 3⟩], quote := "cannot, ex post, enhance the state offense" }] }],
     worded := [some 0, some 1, some 2, some 3] }

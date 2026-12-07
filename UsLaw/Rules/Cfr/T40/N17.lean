@@ -190,8 +190,8 @@ noncomputable def c_s170_601 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s170.601», "a/1/xii", some 15⟩, rules := [{ kind := .exemption, who := "owner and immediate family members", what := "exempt from § 170.507(c) through (e)", refs := [⟨UsLaw.Cfr.T40.«s170.507», "c", some 25⟩], quote := "Section 170.507(c) through (e)." }] },
       { loc := ⟨UsLaw.Cfr.T40.«s170.601», "a/1/xiii", some 16⟩, rules := [{ kind := .exemption, who := "owner and immediate family members", what := "exempt from § 170.605(a)-(c) and (e)-(j)", refs := [⟨UsLaw.Cfr.T40.«s170.605», "a", some 0⟩], quote := "Section 170.605(a) through (c)," }] },
       { loc := ⟨UsLaw.Cfr.T40.«s170.601», "a/2", some 17⟩, rules := [{ kind := .duty, who := "owners of agricultural establishments", what := "provide all applicable protections for non-family employees", quote := "must provide all of the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s170.601», "a/3", some 18⟩, rules := [{ kind := .duty, who := "certified crop advisor", what := "perform only crop advising tasks in area", cond := ["entering treated area during REI"], refs := [⟨UsLaw.Cfr.T40.«s170.601», "a/2", some 17⟩], quote := "only performs crop advising tasks while" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T40.«s170.601», "b/3", some 21⟩, rules := [{ kind := .duty, who := "certified crop advisor", what := "perform only crop advising tasks in area", cond := ["entering treated area during REI"], refs := [⟨UsLaw.Cfr.T40.«s170.601», "a/2", some 17⟩], quote := "only performs crop advising tasks while" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 21] }
 
 noncomputable def c_s170_603 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s170.603»,

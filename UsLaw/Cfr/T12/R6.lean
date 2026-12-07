@@ -1258,8 +1258,8 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/1/i/A", some 57⟩, ⟨UsLaw.Cfr.T12.«s211.24», "c/1/iii", some 65⟩⟩,
   ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/1/iii/A", some 66⟩, ⟨UsLaw.Cfr.T12.«s211.24», "c/1/i", some 56⟩⟩,
   ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/1/iii/B", some 69⟩, ⟨UsLaw.Cfr.T12.«s211.24», "c/1/iii", some 65⟩⟩,
-  ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/3/i", some 81⟩, ⟨UsLaw.Usc.T12.«s3103», "a/3", some 3⟩⟩,
-  ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/3/i", some 81⟩, ⟨UsLaw.Usc.T12.«s3103», "a/1", some 1⟩⟩]
+  ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/3/i", some 82⟩, ⟨UsLaw.Usc.T12.«s3103», "a/3", some 3⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s211.24», "c/3/i", some 82⟩, ⟨UsLaw.Usc.T12.«s3103», "a/1", some 1⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Cfr.T12.Refs6

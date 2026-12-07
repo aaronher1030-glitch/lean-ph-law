@@ -806,9 +806,12 @@ noncomputable def c_s5847 : Coverage :=
       { loc := ⟨UsLaw.Usc.T42.«s5847», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct national survey to identify nuclear energy center sites", quote := "Commission is authorized and directed to" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5847», "a/2", some 2⟩, rules := [{ kind := .definition, who := "nuclear energy center site", what := "site large enough to support utility operations or fuel cycle", quote := "“nuclear energy center site” means any" }] },
       { loc := ⟨UsLaw.Usc.T42.«s5847», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Commission", what := "survey must evaluate resources, power needs, economic, and environmental impact", quote := "survey shall include— a regional evaluation" }] },
-      { loc := ⟨UsLaw.Usc.T42.«s5847», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "publish, transmit, and update survey results report", when := "not later than 1975-10-11", quote := "report of the results of the" },
+      { loc := ⟨UsLaw.Usc.T42.«s5847», "a/3/a", some 4⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5847», "a/3/b", some 5⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5847», "a/3/c", some 6⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T42.«s5847», "a/4", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "publish, transmit, and update survey results report", when := "not later than 1975-10-11", quote := "report of the results of the" },
         { kind := .power, who := "Commission", what := "adopt policies encouraging location on nuclear energy center sites", quote := "Commission is authorized to adopt policies" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s5848 : Coverage :=
   { sec := UsLaw.Usc.T42.«s5848»,

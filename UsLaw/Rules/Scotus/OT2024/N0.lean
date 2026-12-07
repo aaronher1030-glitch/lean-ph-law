@@ -196,7 +196,7 @@ noncomputable def c_23_1270 : Coverage :=
   { sec := UsLaw.Scotus.OT2024.«23-1270»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2024.«23-1270», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2024.«23-1270», "held/1", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "orders denying deferral of removal are not final orders of removal", refs := [⟨UsLaw.Usc.T8.«s1252», "b/1", some 17⟩, ⟨UsLaw.Usc.T8.«s1101», "a/47/A", some 233⟩], quote := "are not “final order[s] of removal”" }] },
+      { loc := ⟨UsLaw.Scotus.OT2024.«23-1270», "held/1", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "orders denying deferral of removal are not final orders of removal", refs := [⟨UsLaw.Usc.T8.«s1252», "b/1", some 17⟩, ⟨UsLaw.Usc.T8.«s1101», "a/47/A", some 235⟩], quote := "are not “final order[s] of removal”" }] },
       { loc := ⟨UsLaw.Scotus.OT2024.«23-1270», "held/2", some 2⟩, rules := [{ kind := .definition, who := "federal courts", what := "section 1252's 30-day filing deadline is a nonjurisdictional claims-processing rule", refs := [⟨UsLaw.Usc.T8.«s1252», "b/1", some 17⟩], quote := "is a claimsprocessing rule, not a jurisdictional requirement" }] }],
     worded := [some 0, some 1, some 2] }
 

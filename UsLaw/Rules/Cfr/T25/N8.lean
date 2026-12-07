@@ -542,10 +542,10 @@ noncomputable def c_s36_75 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s36.75»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s36.75», "a", some 0⟩, rules := [{ kind := .duty, who := "homeliving staff", what := "possess qualifications specified for respective position", quote := "must possess the qualifications shown" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b/1", some 2⟩, rules := [{ kind := .duty, who := "homeliving program staff", what := "meet requirements of paragraph (a) by 2009-2010 school year", refs := [⟨UsLaw.Cfr.T25.«s36.75», "a", some 0⟩], quote := "Should meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b/2", some 3⟩, rules := [{ kind := .permission, who := "homeliving program staff", what := "petition supervisor for waiver from new qualifications upon good cause", quote := "petition the school supervisor" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b/1", some 5⟩, rules := [{ kind := .duty, who := "homeliving program staff", what := "meet requirements of paragraph (a) by 2009-2010 school year", refs := [⟨UsLaw.Cfr.T25.«s36.75», "a", some 0⟩], quote := "Should meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s36.75», "b/2", some 6⟩, rules := [{ kind := .permission, who := "homeliving program staff", what := "petition supervisor for waiver from new qualifications upon good cause", quote := "petition the school supervisor" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
 
 noncomputable def c_s36_76 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s36.76»,

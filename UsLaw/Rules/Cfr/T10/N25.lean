@@ -448,7 +448,7 @@ noncomputable def c_s110_73 : Coverage :=
   { sec := UsLaw.Cfr.T10.«s110.73»,
     items := [
       { loc := ⟨UsLaw.Cfr.T10.«s110.73», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "make records available only under part 9", quote := "public only in accordance with part 9" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«s110.73», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "protect proprietary information under Part 9 and § 2.390", refs := [⟨UsLaw.Cfr.T10.«s2.390», "b", some 18⟩, ⟨UsLaw.Cfr.T10.«s2.390», "c", some 39⟩, ⟨UsLaw.Cfr.T10.«s2.390», "d", some 48⟩], quote := "Proprietary information provided under this part may" }] }],
+      { loc := ⟨UsLaw.Cfr.T10.«s110.73», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "protect proprietary information under Part 9 and § 2.390", refs := [⟨UsLaw.Cfr.T10.«s2.390», "b", some 18⟩, ⟨UsLaw.Cfr.T10.«s2.390», "c", some 40⟩, ⟨UsLaw.Cfr.T10.«s2.390», "d", some 49⟩], quote := "Proprietary information provided under this part may" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s110_7a : Coverage :=

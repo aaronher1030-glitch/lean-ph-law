@@ -236,8 +236,8 @@ noncomputable def c_s144_155 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s144.155», "a/4", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s144.155», "a/5", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T46.«s144.155», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T46.«s144.155», "b", some 7⟩, rules := [{ kind := .duty, who := "sister vessel", what := "retain and produce sister vessel verification statement upon request", refs := [⟨UsLaw.Cfr.T46.«s144.140», "", none⟩, ⟨UsLaw.Cfr.T46.«s144.155», "a", some 0⟩], quote := "A statement that verifies sister vessel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T46.«s144.155», "b", some 11⟩, rules := [{ kind := .duty, who := "sister vessel", what := "retain and produce sister vessel verification statement upon request", refs := [⟨UsLaw.Cfr.T46.«s144.140», "", none⟩, ⟨UsLaw.Cfr.T46.«s144.155», "a", some 0⟩], quote := "A statement that verifies sister vessel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11] }
 
 noncomputable def c_s144_160 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s144.160»,
@@ -261,12 +261,12 @@ noncomputable def c_s144_200 : Coverage :=
 noncomputable def c_s144_205 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s144.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "a", some 0⟩, rules := [{ kind := .duty, who := "new vessel", what := "comply with specified ABS standards", exc := ["paragraphs (b) or (c) apply"], refs := [⟨UsLaw.Cfr.T46.«s136.112», "", none⟩, ⟨UsLaw.Cfr.T46.«s144.205», "b", some 1⟩, ⟨UsLaw.Cfr.T46.«s144.205», "c", some 2⟩], quote := "Except as provided in paragraphs (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "b", some 1⟩, rules := [{ kind := .power, who := "Coast Guard", what := "approve alternate design standards to comply with subpart", refs := [⟨UsLaw.Cfr.T46.«s136.115», "", none⟩], quote := "Alternate design standards to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "c", some 2⟩, rules := [{ kind := .permission, who := "new vessel", what := "use accepted standards of other recognized classification society", quote := "The current standards of a recognized" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "d", some 3⟩, rules := [{ kind := .duty, who := "new vessel", what := "apply selected structural standard throughout vessel", quote := "The structural standard selected must be" },
+      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "a", some 0⟩, rules := [{ kind := .duty, who := "new vessel", what := "comply with specified ABS standards", exc := ["paragraphs (b) or (c) apply"], refs := [⟨UsLaw.Cfr.T46.«s136.112», "", none⟩, ⟨UsLaw.Cfr.T46.«s144.205», "b", some 3⟩, ⟨UsLaw.Cfr.T46.«s144.205», "c", some 4⟩], quote := "Except as provided in paragraphs (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "b", some 3⟩, rules := [{ kind := .power, who := "Coast Guard", what := "approve alternate design standards to comply with subpart", refs := [⟨UsLaw.Cfr.T46.«s136.115», "", none⟩], quote := "Alternate design standards to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "c", some 4⟩, rules := [{ kind := .permission, who := "new vessel", what := "use accepted standards of other recognized classification society", quote := "The current standards of a recognized" }] },
+      { loc := ⟨UsLaw.Cfr.T46.«s144.205», "d", some 5⟩, rules := [{ kind := .duty, who := "new vessel", what := "apply selected structural standard throughout vessel", quote := "The structural standard selected must be" },
         { kind := .power, who := "Commanding Officer, Marine Safety Center", what := "approve deviations from selected structural standard", quote := "Deviations are subject to approval by" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+    worded := [some 0, some 3, some 4, some 5] }
 
 noncomputable def c_s144_215 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s144.215»,
@@ -949,8 +949,8 @@ noncomputable def c_s148_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T46.«s148.10», "c", some 9⟩, rules := [{ kind := .duty, who := "transporter", what := "meet Table 148.10 requirements for listed material", cond := ["listed material carried with non-hazardous bulk solid"], quote := "Requirements specified in Table 148.10" },
         { kind := .duty, who := "transporter", what := "meet requirements specified in Special Permit", cond := ["material under Special Permit carried with non-hazardous material"], quote := "Requirements specified in the Special Permit" },
         { kind := .duty, who := "transporter", what := "apply for Special Permit", cond := ["two or more listed materials carried together"], quote := "Must apply for a Special Permit" }] },
-      { loc := ⟨UsLaw.Cfr.T46.«s148.10», "d", some 10⟩, rules := [{ kind := .duty, who := "owner, agent, master, operator, or barge person in charge", what := "follow 46 CFR part 4 casualty reporting and record retention rules", quote := "must follow the requirements contained in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T46.«s148.10», "d", some 13⟩, rules := [{ kind := .duty, who := "owner, agent, master, operator, or barge person in charge", what := "follow 46 CFR part 4 casualty reporting and record retention rules", quote := "must follow the requirements contained in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 13] }
 
 noncomputable def c_s148_100 : Coverage :=
   { sec := UsLaw.Cfr.T46.«s148.100»,

@@ -11,7 +11,14 @@ Paragraphs are placed by their designations on a stack of levels, (a) (1) (i) (A
 where a designation fits more than one level ('(i)' after '(h)'), the reading under which more of the designations that
 follow fall into place wins; when nothing that follows decides, an '(i)' directly after '(h)' is the next letter, not a
 roman level of one item opened directly below the letters. A designation printed twice in a row is placed twice (the checker reports it); a reserved
-range ('(f)-(g) [Reserved]', '§§ 1777.16 through 1777.29 [Reserved]') stands for each designation or section in it.
+range ('(f)-(g) [Reserved]', '§§ 1777.16 through 1777.29 [Reserved]') stands for each designation or section in it;
+'(d) and (e) [Reserved]' for the two it names; '(l)(1)-(2) [Reserved]' for (l)(1) and (l)(2); '(2)-(3) text' (not reserved)
+for (2) and (3), whose words it gives.
+A designation is read through markup around it ('<I>(c)</I>', '<I>(19</I>)', '(2<I>)', '*(c)'). A designation run into
+the paragraph before it ('(a) ... rule. (b) Each ...', the next at the level of the paragraph's own, after a full stop,
+colon or semicolon and before a capital) is a paragraph of its own, marked 'runin'. The rows of a table whose first cells
+number one list ('(1) Acetylmethadol', '(2) ...', from the first of a level, each the next, with rows of lower levels
+between them) are paragraphs one level below the paragraph before the table.
 48 CFR and 41 CFR cite their own sections by bare number ('see 15.201'); those are read as references too. A mixed
 number printed with a superscript numerator ('1<sup>3</sup>⁄<sub>4</sub>') is read with its whole number set apart
 ('1 3⁄4'), not as one figure ('13⁄4').
@@ -19,6 +26,7 @@ number printed with a superscript numerator ('1<sup>3</sup>⁄<sub>4</sub>') is 
 import json, re, sys
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import escape as xml_escape
 
 DIVKIND = {"TITLE": "title", "SUBTITLE": "subtitle", "CHAPTER": "chapter", "SUBCHAP": "subchapter", "PART": "part",
            "SUBPART": "subpart", "SUBJGRP": "subjgrp", "SECTION": "section", "APPENDIX": "appendix"}
@@ -28,14 +36,30 @@ UROMAN = re.compile(r"^(?=[IVXLCDM]+$)M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|
 ORDER = ["L", "N", "R", "U", "IN", "IR", "IL"]  # (a) (1) (i) (A) (<I>1</I>) (<I>i</I>) (<I>a</I>)
 FIRST = {"L": "a", "N": "1", "R": "i", "U": "A", "IN": "1", "IR": "i", "IL": "a"}
 AHEAD = 40      # designations looked at ahead of each one placed
-# '(f)-(g) [Reserved]', '(c) through (e) [Reserved]': one paragraph standing for several reserved designations
-RANGE = re.compile(r"^\s*\((?:<I>)?[0-9a-zA-Z]{1,4}(?:</I>)?\)\s*(?:-|–|—|through|to)\s*\((?:<I>)?([0-9a-zA-Z]{1,4})(?:</I>)?\)\s*\[(?:Reserved|Removed)\]", re.I)
+# '(f)-(g) [Reserved]', '(c) through (e) [Reserved]', '(l)(1)-(2) [Reserved]', '(26)-27[Reserved]', '(d) and (e) [Reserved]',
+# '(2)-(3) text': one paragraph standing for several designations
+RANGE = re.compile(r"^\s*(?P<lead>(?:\((?:<I>)?[0-9a-zA-Z]{1,4}(?:</I>)?\)){1,2})\s*(?P<sep>-|–|—|through|to|and|,)\s*"
+                   r"(?:\((?:<I>)?(?P<last>[0-9a-zA-Z]{1,4})(?:</I>)?\)|(?P<bare>[0-9a-zA-Z]{1,4}))\s*(?P<res>[\[{](?:Reserved|Removed)\])?", re.I)
+
+
+def range_end(raw, lead):
+    """A range that opens the paragraph, after its `lead` designations: (last designation, listed, reserved) or None.
+    'listed' ('(d) and (e)') stands for the two named only; otherwise for every designation from the first to the last."""
+    m = RANGE.match(raw)
+    if not m or not lead or len(re.findall(r"\(", m.group("lead"))) != len(lead):
+        return None
+    listed, res = m.group("sep").lower() in ("and", ","), bool(m.group("res"))
+    if (m.group("bare") or listed) and not res:
+        return None      # '(a) and (b) of this section apply', '(2)-3': a range only when it is reserved
+    if not res and re.match(r"\s*\(", raw[m.end():]):
+        return None      # '(a)-(g)(1)(ii) ...': a range across levels
+    return (m.group("last") or m.group("bare")), listed, res
 
 
 def reserved_range(raw):
-    """The last designation of a reserved range that opens the paragraph, or None."""
-    m = RANGE.match(raw)
-    return m.group(1) if m else None
+    """The last designation of a reserved range that opens the paragraph, or None (kept for tools/cfr_remap.py)."""
+    r = range_end(raw, leading(raw))
+    return r[0] if r and r[2] else None
 
 
 def mixed_number(c, parts):
@@ -115,6 +139,9 @@ def ordinal(typ, val):
 
 
 def cands(tok, italic):
+    if italic is None:      # markup that leaves it open ('<I>(vii)</I>'): plain or italic
+        out = cands(tok, False)
+        return out + [c for c in cands(tok, True) if c not in out]
     if re.fullmatch(r"\d+[a-z]?", tok):
         return ["IN"] if italic else ["N"]
     if re.fullmatch(r"[a-z]{1,4}", tok):
@@ -134,7 +161,9 @@ def cands(tok, italic):
     return []
 
 
-LEAD = re.compile(r"^\s*\((<I>)?([0-9]{1,3}[a-z]?|[a-z]{1,4}|[A-Z]{1,2})(</I>)?\)")
+# '(a)', '(<I>1</I>)', and with markup around it: '<I>(c)</I>', '<I>(c) Heading.</I>', '<I>(19</I>)', '(2<I>)', '*(c)'
+LEAD = re.compile(r"^\s*(?:\*\s*)?(?P<pre><I>)?\((?P<it><I>)?(?P<tok>[0-9]{1,3}[a-z]?|[a-z]{1,4}|[A-Z]{1,2})(?P<ci></I>)?(?P<stray><I>)?\)"
+                  r"(?P<post></I>)?")
 HEADCHILD = re.compile(
     r"^\s*<I>(?:[^<]{1,250}?(?:[—–]|--)\s*(?=\()"                    # '<I>Who may issue—(1) ...': child inside the italics
     r"|[^<]{1,250}?</I>(?:\s*\((?![0-9a-zA-Z]{1,4}\)|<I>[0-9a-zA-Z]{1,4}</I>\))(?:<I>)?[^()<]{1,60}(?:</I>)?\))?"    # '<I>Heading</I>', '<I>Heading</I> (<I>Form I-17</I>)'
@@ -149,15 +178,19 @@ def leading(raw):
         m = LEAD.match(s)
         if not m:
             break
-        out.append((m.group(2), bool(m.group(1))))
+        # italic when the italics are inside the parentheses; either when they wrap the designation alone
+        italic = True if m.group("it") else (None if m.group("pre") and (m.group("post") or m.group("ci")) else False)
+        out.append((m.group("tok"), italic))
         s = s[m.end():]
+        if (m.group("pre") and not (m.group("post") or m.group("ci"))) or m.group("stray"):
+            s = "<I>" + s       # '<I>(c) Heading.</I>', '(2<I>) Heading.</I>': the italics run on into the heading
         if out and len(out) < 6:
             # an italic heading, then the first child: '(a) <I>Heading.</I> (1)', '(a) <I>Heading</I>—(1)',
             # '(a) <I>Heading—(1) Subheading.</I>' (the child's designation inside the italics)
             h = HEADCHILD.match(s)
             if h:
                 nxt = LEAD.match(s[h.end():])
-                if nxt and nxt.group(2) in ("1", "i", "A"):
+                if nxt and nxt.group("tok") in ("1", "i", "A"):
                     s = s[h.end():]
                     continue
             if not s.startswith("("):
@@ -273,6 +306,210 @@ class Stack:
         return [v for _, v in self.st]
 
 
+PLIKE = ("P", "FP", "P1", "P2", "FRP")
+# a sibling run into a paragraph: after a full stop, colon or semicolon ('; and'), before a capital
+RUNIN = r"(?:[.;:]|\.\u201d|;\s*(?:and|or))\s*"
+
+
+def inner_of(el):
+    """The XML inside an element (its own tags left out)."""
+    return xml_escape(el.text or "") + "".join(ET.tostring(c, encoding="unicode") for c in el)
+
+
+def unit(k, j0, tag, raw, lead, txt, **kw):
+    return {"k": k, "j0": j0, "tag": tag, "raw": raw, "lead": lead or None, "txt": txt, "table": None, "runin": False, **kw}
+
+
+def nexts(tok, italic):
+    """The designations that can follow `tok` at its own level, one for each level it can be at."""
+    out = []
+    for typ in cands(tok, italic):
+        n = succ(typ, tok)
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
+def split_run_ins(u, tag, follows):
+    """A paragraph with siblings run into it ('(a) ... rule. (b) Each ...'): the paragraph, then each sibling as a unit of
+    its own. `follows` is the designation that opens the next paragraph: one printed again there is not run in."""
+    inner, (tok, it) = u["raw"], u["lead"][-1]
+    cuts, pos, cur = [], 0, (tok, it)
+    while True:
+        exp = nexts(*cur)
+        if not exp:
+            break
+        m = re.compile(RUNIN + r"(?P<d>(?:<I>)?\((?P<i><I>)?(?P<t>" + "|".join(map(re.escape, exp)) + r")(?:</I>)?\)(?:</I>)?)\s+"
+                       r"(?=(?:<I>|<E[^>]*>)?[A-Z“\"])").search(inner, pos)
+        if not m or m.group("t") == follows:
+            break
+        cuts.append(m.start("d"))
+        cur, pos = (m.group("t"), bool(m.group("i"))), m.end("d")
+    if not cuts:
+        return [u]
+    bounds = [0] + cuts + [len(inner)]
+    out = []
+    for i in range(len(bounds) - 1):
+        piece = inner[bounds[i]:bounds[i + 1]]
+        try:
+            txt = norm(text_of(ET.fromstring(f"<{tag}>{piece}</{tag}>")))
+        except ET.ParseError:
+            return [u]          # a cut inside markup: left as one paragraph
+        lead = u["lead"] if i == 0 else leading(piece)[:1]
+        if i and not lead:
+            return [u]
+        out.append(unit(u["k"], 0 if i == 0 else len(u["lead"]) + i - 1, tag, piece, lead, txt, runin=bool(i)))
+    return out
+
+
+def text_but(el, drop):
+    """`text_of(el)` without the elements whose ids are in `drop`."""
+    parts = [el.text or ""]
+    for c in el:
+        if c.tag not in SKIPTEXT and id(c) not in drop:
+            if mixed_number(c, parts):
+                parts.append(" ")
+            parts.append(text_but(c, drop))
+        parts.append(c.tail or "")
+    return "".join(parts)
+
+
+def table_units(k, c):
+    """A table whose body rows' first cells number one list from the first of a level ('(1) ...', '(2) ...'): its words
+    outside those rows, then each row as a unit (a row with no designation continues the one before); else None. Rows of
+    the table's head and foot (headings, numbered notes) are not paragraphs."""
+    hf = {id(r) for x in c.iter() if x.tag in ("THEAD", "TFOOT") for r in x.iter("TR")}
+    rows = [r for r in c.iter("TR") if id(r) not in hf]
+    seq = []
+    for r in rows:
+        cell = next((x for x in r if x.tag in ("TD", "TH")), None)
+        lead = leading(inner_of(cell))[:1] if cell is not None else []
+        seq.append(lead)
+    toks = [l[0] for l in seq if l]
+    if not toks:
+        return None
+    typ = next((t for t in cands(*toks[0]) if FIRST[t] == toks[0][0]), None)
+    top = [t for t in toks if typ in cands(*t)] if typ else []
+    # the list's own rows number from the first, each the next; rows of another level between them are its subdivisions
+    if len(top) < 2 or any(succ(typ, a[0]) != b[0] for a, b in zip(top, top[1:])):
+        return None
+    out = [unit(k, 0, c.tag, "", None, norm(text_but(c, {id(r) for r in rows})))]
+    j = 0
+    for r, lead in zip(rows, seq):
+        out.append(unit(k, j, "TR", "", lead, norm(text_of(r)), table=k))
+        j += len(lead)
+    return out
+
+
+def contents_table(c):
+    """A table captioned as contents ('Table 2 to Paragraph (f)—Paragraph Contents'): its rows name paragraphs set out
+    after it."""
+    return any("contents" in norm(text_of(x)).lower() for x in c.iter("CAPTION"))
+
+
+def section_units(el):
+    """The units of a section's words in order: each paragraph (split where siblings are run into it), each row of a
+    numbered table, each other element. `k` is the element's index among the section's elements (headings left out),
+    `j0` the index of the unit's first designation among the element's."""
+    units, kids = [], [c for c in el if c.tag != "HEAD"]
+    for k, c in enumerate(kids):
+        if c.tag in PLIKE:
+            inner = inner_of(c)
+            units.append(unit(k, 0, c.tag, inner, leading(inner), norm(text_of(c))))
+        elif c.tag in SKIPTEXT:
+            units.append(unit(k, 0, c.tag, "", None, ""))
+        else:
+            units.append(((c.tag == "DIV" and c.find(".//TABLE") is not None and not contents_table(c)) and table_units(k, c))
+                         or unit(k, 0, c.tag, "", None, norm(text_of(c))))
+    # a table whose first row's designation the next paragraph repeats ('(1) Admission of student', then '(1) Admission
+    # of student—(i) ...') lists the paragraphs that follow: their contents, not paragraphs
+    for i, u in enumerate(units):
+        if isinstance(u, list):
+            first = next(v["lead"][0][0] for v in u if v["lead"])
+            nxt = next((v for v in units[i + 1:] if not isinstance(v, list) and v["lead"]), None)
+            if nxt is not None and nxt["lead"][0][0] == first:
+                units[i] = unit(u[0]["k"], 0, kids[u[0]["k"]].tag, "", None, norm(text_of(kids[u[0]["k"]])))
+    flat = []
+    for u in units:
+        flat.extend(u if isinstance(u, list) else [u])
+    out = []
+    for i, u in enumerate(flat):
+        if u["tag"] in PLIKE and u["lead"]:
+            follows = next((v["lead"][0][0] for v in flat[i + 1:] if v["lead"]), None)
+            out.extend(split_run_ins(u, u["tag"], follows))
+        else:
+            out.append(u)
+    return out
+
+
+def place_units(units):
+    """Place the units' designations on one stack, in order. Yields (unit, paths, whole, gap, expanded) for each unit with
+    words: paths, the path of each of its designations placed, in order, until one could not be; whole, whether all were
+    (else the words continue the paragraph before); gap, whether a designation was skipped to place them; expanded,
+    (designations the range it opens also stands for, reserved?) or None."""
+    stack = Stack()
+    flat, at = [], {}
+    for ui, u in enumerate(units):
+        for j, d in enumerate(u["lead"] or []):
+            at[(ui, j)] = len(flat)
+            flat.append(d)
+    table_ok = {}
+    for ui, u in enumerate(units):
+        if u["tag"] in SKIPTEXT or not u["txt"]:
+            continue
+        lead = u["lead"]
+        if lead and u["table"] is not None:
+            if u["table"] not in table_ok:     # the table's list opens a level below the paragraph before it (a table
+                # before any paragraph lists the section's paragraphs, it is not them)
+                table_ok[u["table"]] = bool(stack.st) and any(len(o) == len(stack.st) + 1 for o in Stack.options(stack.st, *lead[0]))
+            if not table_ok[u["table"]]:
+                lead = None
+        if not lead:
+            stack.plain()
+            yield u, [], False, False, None
+            continue
+        paths, path = [], None
+        for j, (tok, it) in enumerate(lead):
+            path = stack.place(tok, it, flat[at[(ui, j)] + 1:at[(ui, j)] + 1 + AHEAD])
+            if path is None:
+                break
+            paths.append(list(path))
+        if path is None:
+            stack.gap = False
+            yield u, paths, False, False, None
+            continue
+        gap, stack.gap = stack.gap, False
+        rng = range_end(u["raw"], lead) if u["tag"] in PLIKE else None
+        expanded = None
+        if rng:
+            last, listed, res = rng
+            typ, v = stack.st[-1]
+            if listed:
+                more = [last] if typ in cands(last, None) and ordinal(typ, last) > ordinal(typ, v) >= 0 else []
+            else:
+                more = []
+                while v != last and ordinal(typ, v) < ordinal(typ, last):
+                    v = succ(typ, v)
+                    if v is None:
+                        break
+                    more.append(v)
+            expanded = (more, res)
+            stack.reach(last)
+        yield u, paths, True, gap, expanded
+
+
+def placements(div):
+    """(element index, designation index) -> path, and element index -> the path its words end in (tools/cfr_remap.py)."""
+    out, last, cur = {}, {}, ""
+    for u, paths, _, _, _ in place_units(section_units(div)):
+        for j, p in enumerate(paths):
+            out[(u["k"], u["j0"] + j)] = "/".join(p)
+        if paths:
+            cur = "/".join(paths[-1])
+        last[u["k"]] = cur
+    return out, last
+
+
 # ---- references ----
 SECNUM = r"\d+[A-Za-z]?(?:-\d+(?=\.\d))?(?:\.\d+[A-Za-z0-9]*(?:\([a-z0-9]+\))?(?:-[0-9A-Za-z]+)*)?"
 PARA = r"(?:\((?:[a-z]{1,4}|\d{1,3}[a-z]?|[A-Z]{1,2})\))*"
@@ -320,65 +557,29 @@ def parse(xml_path, out_dir, date):
 
     def section_body(el, sid, sec_node):
         """Paragraphs of a section (or appendix): designations placed on a stack."""
-        stack = Stack()
         gaps = sec_node.setdefault("gaps", [])
-        children = [c for c in el if c.tag not in ("HEAD",)]
-        # designations of every paragraph first, for look-ahead
-        raws, raw_of = [], {}
-        for c in children:
-            if c.tag in ("P", "FP", "P1", "P2", "FRP"):
-                raw = ET.tostring(c, encoding="unicode")
-                raw = re.sub(r"^<[^>]+>", "", raw)
-                raw_of[len(raws)] = raw
-                raws.append((c, leading(raw)))
-            else:
-                raws.append((c, None))
         current = sec_node
-        own = []
         flat_text = []
-        # every designation of the section in order, for look-ahead
-        flat, at = [], {}
-        for k, (c, lead) in enumerate(raws):
-            for j, d in enumerate(lead or []):
-                at[(k, j)] = len(flat)
-                flat.append(d)
-        for k, (c, lead) in enumerate(raws):
-            if c.tag in SKIPTEXT:
-                continue
-            txt = norm(text_of(c))
-            if not txt:
-                continue
+
+        def node(path, **kw):
+            return {"id": sid + "/" + "/".join(path), "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
+                    "num": path[-1], "heading": "", "level": len(path), **kw}
+        for u, paths, whole, gap, expanded in place_units(section_units(el)):
+            txt = u["txt"]
             flat_text.append(txt)
-            if lead:
-                path = None
-                for j, (tok, it) in enumerate(lead):
-                    path = stack.place(tok, it, flat[at[(k, j)] + 1:at[(k, j)] + 1 + AHEAD])
-                    if path is None:
-                        break
-                    if j + 1 < len(lead):  # '(a) Heading. (1) text': (a) is a paragraph of its own
-                        pid = sid + "/" + "/".join(path)
-                        add({"id": pid, "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
-                             "num": path[-1], "heading": "", "text": "", "level": len(path)})
-                if path:
-                    pid = sid + "/" + "/".join(path)
-                    if stack.gap:
-                        gaps.append(pid); stack.gap = False
-                    last = reserved_range(raw_of[k]) if len(lead) == 1 else None
-                    current = add({"id": pid, "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
-                                   "num": path[-1], "heading": "", "text": txt, "level": len(path), **({"reserved": True} if last else {})})
-                    if last:    # the designations the range stands for, each reserved
-                        typ, v = stack.st[-1]
-                        while v != last and ordinal(typ, v) < ordinal(typ, last):
-                            v = succ(typ, v)
-                            if v is None:
-                                break
-                            add({"id": sid + "/" + "/".join(path[:-1] + [v]), "kind": "paragraph", "parent": sid + ("/" + "/".join(path[:-1]) if len(path) > 1 else ""),
-                                 "num": v, "heading": "", "text": "[Reserved]", "level": len(path), "reserved": True})
-                        stack.reach(last)
-                    continue
+            # '(a) Heading. (1) text': (a) is a paragraph of its own
+            for path in (paths[:-1] if whole else paths):
+                add(node(path, text=""))
+            if whole:
+                path = paths[-1]
+                if gap:
+                    gaps.append(sid + "/" + "/".join(path))
+                more, res = expanded if expanded else ([], False)
+                current = add(node(path, text=txt, **({"reserved": True} if res else {}), **({"runin": True} if u["runin"] else {})))
+                for v in more:      # the designations the range also stands for
+                    add(node(path[:-1] + [v], text="[Reserved]" if res else "", expanded=True, **({"reserved": True} if res else {})))
+                continue
             # flush text, tables, examples: part of the paragraph being read
-            if not lead:
-                stack.plain()
             current["text"] = (current.get("text", "") + " " + txt).strip()
         return " ".join(flat_text)
 

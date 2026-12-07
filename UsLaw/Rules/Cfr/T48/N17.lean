@@ -909,14 +909,14 @@ noncomputable def c_s246_471 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s246.471», "a/4", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "contract administration office", what := "use alternative procedures for FMS contracts", quote := "For foreign military sales contracts, do" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/i", some 7⟩, rules := [{ kind := .power, who := "contract administration office", what := "authorize contractor in writing to release supplies", cond := ["stamping interferes or takes excessive time", "continuous production", "satisfactory contractor quality record"], refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩], quote := "contract administration office may authorize, in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/3", some 10⟩, rules := [{ kind := .duty, who := "contract administration office", what := "withdraw release authorization in writing", when := "authorization conditions no longer exist", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩], quote := "contract administration office shall withdraw, in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4", some 11⟩, rules := [{ kind := .duty, who := "contract administration office", what := "require contractor shipping statement and DD 250", when := "alternative procedure is used", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 13⟩], quote := "require the contractor to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 13⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/2/i", some 8⟩, rules := [{ kind := .power, who := "contract administration office", what := "authorize contractor in writing to release supplies", cond := ["stamping interferes or takes excessive time", "continuous production", "satisfactory contractor quality record"], refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/2/iii", some 10⟩], quote := "contract administration office may authorize, in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/3", some 11⟩, rules := [{ kind := .duty, who := "contract administration office", what := "withdraw release authorization in writing", when := "authorization conditions no longer exist", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/2/iii", some 10⟩], quote := "contract administration office shall withdraw, in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4", some 12⟩, rules := [{ kind := .duty, who := "contract administration office", what := "require contractor shipping statement and DD 250", when := "alternative procedure is used", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 13⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 14⟩], quote := "require the contractor to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 14⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s246_472 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s246.472»,

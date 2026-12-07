@@ -229,8 +229,8 @@ noncomputable def c_s429_26 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s429.26»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s429.26», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Director", what := "waive or reduce fees or administrative costs", quote := "application fees may be waived" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s429.26», "b", some 1⟩, rules := [{ kind := .duty, who := "Reclamation", what := "follow specific statutory, executive, or court requirements", when := "statute or order requires specific treatment", quote := "that requirement will be followed by Reclamation" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s429.26», "b", some 11⟩, rules := [{ kind := .duty, who := "Reclamation", what := "follow specific statutory, executive, or court requirements", when := "statute or order requires specific treatment", quote := "that requirement will be followed by Reclamation" }] }],
+    worded := [some 0, some 11] }
 
 noncomputable def c_s429_27 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s429.27»,

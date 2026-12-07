@@ -294,8 +294,8 @@ noncomputable def c_s51_886 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T7.«s51.886», "a", some 0⟩, rules := [{ kind := .exemption, who := "grapes failing maturity requirements", what := "no tolerances provided except per § 51.888 or State procedures", refs := [⟨UsLaw.Cfr.T7.«s51.888», "", none⟩], quote := "No tolerances are provided in these" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s51.886», "b", some 1⟩, rules := [{ kind := .effect, who := "non-institutional grape grades", what := "tolerances by weight apply as set forth in Tables I and II", quote := "tolerances, by weight, other than for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s51.886», "c", some 2⟩, rules := [{ kind := .effect, who := "U.S. No. 1 Institutional grade", what := "tolerances by weight apply as set forth in Tables Ia and IIa", quote := "tolerances, by weight, other than for" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T7.«s51.886», "c", some 7⟩, rules := [{ kind := .effect, who := "U.S. No. 1 Institutional grade", what := "tolerances by weight apply as set forth in Tables Ia and IIa", quote := "tolerances, by weight, other than for" }] }],
+    worded := [some 0, some 1, some 7] }
 
 noncomputable def c_s51_887 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s51.887»,

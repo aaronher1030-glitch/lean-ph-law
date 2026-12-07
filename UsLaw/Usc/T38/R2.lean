@@ -253,7 +253,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T38.«s2404», "c/2/E", some 9⟩, ⟨UsLaw.Usc.T38.«s2404», "i", some 25⟩⟩,
   ⟨⟨UsLaw.Usc.T38.«s2404», "h/2", some 22⟩, ⟨UsLaw.Usc.T38.«s2404», "h/4", some 24⟩⟩,
   ⟨⟨UsLaw.Usc.T38.«s2404», "h/3", some 23⟩, ⟨UsLaw.Usc.T38.«s2404», "h/2", some 22⟩⟩,
-  ⟨⟨UsLaw.Usc.T38.«s2406», "b", some 1⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 7⟩⟩,
+  ⟨⟨UsLaw.Usc.T38.«s2406», "b", some 1⟩, ⟨UsLaw.Usc.T43.«s1714», "d", some 19⟩⟩,
   ⟨⟨UsLaw.Usc.T38.«s2406», "b/4", some 5⟩, ⟨UsLaw.Usc.T40.«s102», "9", some 16⟩⟩,
   ⟨⟨UsLaw.Usc.T38.«s2408», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s2408», "b", some 5⟩⟩,
   ⟨⟨UsLaw.Usc.T38.«s2408», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s2408», "c", some 11⟩⟩,

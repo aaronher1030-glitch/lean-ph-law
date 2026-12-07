@@ -386,8 +386,8 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "2/ii", some 5⟩, ⟨UsLaw.Cfr.T26.«s1.36B-1», "d", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "2/ii", some 5⟩, ⟨UsLaw.Cfr.T42.«s435.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "2/ii", some 5⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15", some 24⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s155.20», "2/ii", some 5⟩, ⟨UsLaw.Usc.T8.«s1101», "a/17", some 120⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s155.20», "3", some 6⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 267⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s155.20», "2/ii", some 5⟩, ⟨UsLaw.Usc.T8.«s1101», "a/17", some 122⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s155.20», "3", some 6⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 272⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "4", some 7⟩, ⟨UsLaw.Usc.T8.«s1160», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "4", some 7⟩, ⟨UsLaw.Usc.T8.«s1255a», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
@@ -396,7 +396,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "5", some 8⟩, ⟨UsLaw.Usc.T8.«s1254a», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "11/i", some 15⟩, ⟨UsLaw.Usc.T8.«s1158», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "11/i", some 15⟩, ⟨UsLaw.Usc.T8.«s1231», "b/3/A", some 62⟩⟩,
-  ⟨⟨UsLaw.Cfr.T45.«s155.20», "13", some 18⟩, ⟨UsLaw.Usc.T8.«s1101», "a/27/J", some 156⟩⟩,
+  ⟨⟨UsLaw.Cfr.T45.«s155.20», "13", some 18⟩, ⟨UsLaw.Usc.T8.«s1101», "a/27/J", some 158⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "14", some 19⟩, ⟨UsLaw.Cfr.T45.«s155.210», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "14", some 19⟩, ⟨UsLaw.Cfr.T45.«s155.221», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T45.«s155.20», "14", some 19⟩, ⟨UsLaw.Cfr.T45.«s156.1230», "", none⟩⟩,

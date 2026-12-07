@@ -4,13 +4,24 @@ import UsLaw.Usc.T12.S3
 import UsLaw.Usc.T12.S4
 import UsLaw.Usc.T12.S5
 import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T42.S1
 import UsLaw.Usc.T44.S0
 
 namespace UsLaw.Cfr.T12.Refs37
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Cfr.T12.«s1807.503», "b/2/i", some 11⟩, ⟨UsLaw.Usc.T29.«s794», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.503», "b/2/i", some 11⟩, ⟨UsLaw.Usc.T42.«s12131», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.503», "b/4", some 17⟩, ⟨UsLaw.Cfr.T12.«s1807.503», "b/1", some 9⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.801», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1807.200», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.801», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1807.801», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.801», "e", some 4⟩, ⟨UsLaw.Cfr.T12.«s1807.801», "b", some 1⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.904», "", none⟩, ⟨UsLaw.Usc.T31.«s1352», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1807.905», "", none⟩, ⟨UsLaw.Usc.T18.«s657», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T12.«s1808.100», "", none⟩, ⟨UsLaw.Usc.T12.«s4713a», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T12.«s1808.101», "b", some 1⟩, ⟨UsLaw.Usc.T12.«s4713a», "e", some 49⟩⟩,
   ⟨⟨UsLaw.Cfr.T12.«s1808.101», "e/3", some 9⟩, ⟨UsLaw.Cfr.T12.«s1808.302», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T12.«s1808.102», "a", some 0⟩, ⟨UsLaw.Usc.T12.«s4713a», "", none⟩⟩,

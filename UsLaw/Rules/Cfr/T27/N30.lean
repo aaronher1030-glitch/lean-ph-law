@@ -994,8 +994,8 @@ noncomputable def c_s5_143 : Coverage :=
         { kind := .duty, who := "bottler", what := "state country of origin adjacent or proceed designation with “American type”", cond := ["type in (c)(2)-(6),(10)-(14)", "distilled outside US"], refs := [⟨UsLaw.Cfr.T27.«s5.143», "c", some 2⟩], quote := "must have the country of origin stated" },
         { kind := .prohibition, who := "producer", what := "produce specified whiskies outside the United States", quote := "may only be produced in the" }] },
       { loc := ⟨UsLaw.Cfr.T27.«s5.143», "c", some 2⟩, rules := [{ kind := .effect, who := "whisky", what := "standard governed by Table 1 and Table 2 requirements", refs := [⟨UsLaw.Cfr.T27.«s5.142», "", none⟩], quote := "following tables set out the designations" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s5.143», "d", some 3⟩, rules := [{ kind := .permission, who := "bottler", what := "use American single malt designation on spirits conforming to prior standards", cond := ["bottled before January 19, 2030", "conformed prior to Jan 19, 2025"], quote := "label with the designation “American single malt" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T27.«s5.143», "d", some 19⟩, rules := [{ kind := .permission, who := "bottler", what := "use American single malt designation on spirits conforming to prior standards", cond := ["bottled before January 19, 2030", "conformed prior to Jan 19, 2025"], quote := "label with the designation “American single malt" }] }],
+    worded := [some 0, some 1, some 2, some 19] }
 
 noncomputable def c_s5_144 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s5.144»,
@@ -1046,7 +1046,7 @@ noncomputable def c_s5_150 : Coverage :=
         { kind := .permission, who := "person", what := "designate label as Cordial, Liqueur, or type designation", quote := "Designations on labels may be “Cordial” or" },
         { kind := .prohibition, who := "person", what := "designate cordials and liqueurs as straight", quote := "Cordials and liqueurs may not be designated" },
         { kind := .permission, who := "person", what := "include word dry in cordial or liqueur designation", cond := ["sugar is less than 10 percent"], amt := "sugar < 10 percent by weight", quote := "designation of a cordial or liqueur may" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s5.150», "b", some 1⟩, rules := [{ kind := .definition, who := "optional type designations", what := "definitions and standards listed in paragraphs (b)(1)-(12)", quote := "list definitions and standards for optional type" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s5.150», "b", some 1⟩, rules := [{ kind := .definition, who := "optional type designations", what := "definitions and standards listed in paragraphs (b)(1)-(12)", refs := [⟨UsLaw.Cfr.T27.«s5.150», "b/1", some 2⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/2", some 3⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/3", some 4⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/5", some 6⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/6", some 7⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/7", some 8⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/8", some 9⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/9", some 10⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/10", some 11⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/11", some 12⟩, ⟨UsLaw.Cfr.T27.«s5.150», "b/12", some 13⟩], quote := "list definitions and standards for optional type" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s5_151 : Coverage :=
@@ -1082,7 +1082,7 @@ noncomputable def c_s5_154 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T27.«s5.154», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "use distinctive geographical name only for conforming spirits", quote := "Geographical names for distinctive types of distilled" }] },
       { loc := ⟨UsLaw.Cfr.T27.«s5.154», "a/2", some 4⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "find geographical names generic by usage and knowledge", quote := "appropriate TTB officer finds have by usage" }] },
       { loc := ⟨UsLaw.Cfr.T27.«s5.154», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "apply nongeneric non-distinctive geographical name to spirits elsewhere", quote := "Geographical names that are not names for" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s5.154», "b/1", some 7⟩, rules := [{ kind := .effect, who := "specified whiskies in § 5.143", what := "distinctive products of the United States", quote := "whiskies of the types specified in paragraphs" },
+      { loc := ⟨UsLaw.Cfr.T27.«s5.154», "b/1", some 7⟩, rules := [{ kind := .effect, who := "specified whiskies in § 5.143", what := "distinctive products of the United States", refs := [⟨UsLaw.Cfr.T27.«s5.143», "c/2", some 4⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/3", some 5⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/4", some 6⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/5", some 7⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/6", some 8⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/11", some 13⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/12", some 14⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/13", some 15⟩, ⟨UsLaw.Cfr.T27.«s5.143», "c/14", some 16⟩], quote := "whiskies of the types specified in paragraphs" },
         { kind := .duty, who := "foreign producer", what := "designate US distinctive whisky with American type or country", cond := ["produced in a foreign country"], refs := [⟨UsLaw.Cfr.T27.«s5.143», "", none⟩], quote := "shall be designated by the applicable designation" },
         { kind := .prohibition, who := "person", what := "use bourbon for non-US whisky or spirits", quote := "word “bourbon” shall not be used to" },
         { kind := .duty, who := "person", what := "state percentage and country of foreign whisky on label", cond := ["whisky composed in part of foreign whisky"], quote := "stated, on the brand label, the percentage" }] },

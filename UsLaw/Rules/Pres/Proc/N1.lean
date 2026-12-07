@@ -268,7 +268,7 @@ noncomputable def c_7750 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Pres.Proc.«7750», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Proc.«7750», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Pres.Proc.«7750», "1/a", some 1⟩, rules := [{ kind := .prohibition, who := "persons engaged in or benefiting from corruption", what := "entry into the United States suspended", exc := ["/us/pres/proc/7750/2"], refs := [⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩], quote := "The entry into the United States," }] },
+      { loc := ⟨UsLaw.Pres.Proc.«7750», "1/a", some 1⟩, rules := [{ kind := .prohibition, who := "persons engaged in or benefiting from corruption", what := "entry into the United States suspended", exc := ["/us/pres/proc/7750/2"], refs := [⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩], quote := "The entry into the United States," }] },
       { loc := ⟨UsLaw.Pres.Proc.«7750», "2", some 2⟩, rules := [{ kind := .exemption, who := "covered persons", what := "suspension does not apply if entry not contrary to US interests", refs := [⟨UsLaw.Pres.Proc.«7750», "1", some 0⟩], quote := "Section 1 of this proclamation shall" }] },
       { loc := ⟨UsLaw.Pres.Proc.«7750», "3", some 3⟩, rules := [{ kind := .power, who := "the Secretary of State", what := "identify persons covered by proclamation pursuant to established standards", refs := [⟨UsLaw.Pres.Proc.«7750», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«7750», "2", some 2⟩], quote := "identified by the Secretary of State" }] },
       { loc := ⟨UsLaw.Pres.Proc.«7750», "4", some 4⟩, rules := [{ kind := .definition, who := "serious adverse effects on the national interests of the United States", what := "serious adverse effects on US business, aid, security, or stability", quote := "``serious adverse effects on the national" }] },
@@ -1608,7 +1608,7 @@ noncomputable def c_8341 : Coverage :=
 noncomputable def c_8342 : Coverage :=
   { sec := UsLaw.Pres.Proc.«8342»,
     items := [
-      { loc := ⟨UsLaw.Pres.Proc.«8342», "", none⟩, rules := [{ kind := .effect, who := "the President", what := "finding that unrestricted entry of covered persons is detrimental", refs := [⟨UsLaw.Pres.Proc.«8342», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«8342», "2", some 3⟩, ⟨UsLaw.Pres.Proc.«8342», "3", some 4⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "find that the unrestricted immigrant and nonimmigrant" }] },
+      { loc := ⟨UsLaw.Pres.Proc.«8342», "", none⟩, rules := [{ kind := .effect, who := "the President", what := "finding that unrestricted entry of covered persons is detrimental", refs := [⟨UsLaw.Pres.Proc.«8342», "1", some 0⟩, ⟨UsLaw.Pres.Proc.«8342», "2", some 3⟩, ⟨UsLaw.Pres.Proc.«8342», "3", some 4⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "find that the unrestricted immigrant and nonimmigrant" }] },
       { loc := ⟨UsLaw.Pres.Proc.«8342», "1", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Proc.«8342», "1/a", some 1⟩, rules := [{ kind := .effect, who := "a senior government official", what := "entry suspended for antitrafficking failures in Tier 3 countries", refs := [⟨UsLaw.Usc.T22.«s7101», "", none⟩], quote := "entry into the United States, as immigrants" }] },
       { loc := ⟨UsLaw.Pres.Proc.«8342», "1/b", some 2⟩, rules := [{ kind := .effect, who := "the spouse", what := "entry suspended for spouses of covered senior officials", refs := [⟨UsLaw.Pres.Proc.«8342», "1/a", some 1⟩], quote := "spouses of persons described in subsection (a)" }] },

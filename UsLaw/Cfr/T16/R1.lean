@@ -842,7 +842,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨UsLaw.Cfr.T16.«s642.3», "", none⟩, ⟨UsLaw.Usc.T15.«s1681b», "c/1/B", some 71⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s642.3», "b/1", some 8⟩, ⟨UsLaw.Usc.T15.«s1681m», "d", some 26⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s660.1», "", none⟩, ⟨UsLaw.Cfr.T16.«s660.2», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T16.«s660.2», "f", some 16⟩, ⟨UsLaw.Usc.T12.«s5519», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T16.«s660.2», "f", some 17⟩, ⟨UsLaw.Usc.T12.«s5519», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s660.4», "b", some 5⟩, ⟨UsLaw.Cfr.T16.«s660.4», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s660.4», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T16.«s660.4», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T16.«s660.4», "b/2", some 13⟩, ⟨UsLaw.Usc.T15.«s1679a», "3", some 2⟩⟩,

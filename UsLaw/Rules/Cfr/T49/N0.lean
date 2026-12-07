@@ -445,7 +445,7 @@ noncomputable def c_p180_app_Appendix_C_to_Part_180 : Coverage :=
 noncomputable def c_p180_app_Appendix_D_to_Part_180 : Coverage :=
   { sec := UsLaw.Cfr.T49.«p180/app-Appendix-D-to-Part-180»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-D-to-Part-180», "", none⟩, rules := [{ kind := .effect, who := "materials listed", what := "deemed corrosive to tanks or service equipment", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.509», "f/3", some 42⟩], quote := "Materials identified on this list are" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«p180/app-Appendix-D-to-Part-180», "", none⟩, rules := [{ kind := .effect, who := "materials listed", what := "deemed corrosive to tanks or service equipment", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s180.509», "f/3", some 43⟩], quote := "Materials identified on this list are" }] }],
     worded := [none] }
 
 noncomputable def c_p191_app_Appendix_A_to_Part_191 : Coverage :=
@@ -911,14 +911,14 @@ noncomputable def c_p218_app_Appendix_E_to_Part_218 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "railroad", what := "assess probability of occurrence in accordance with Table 2", quote := "assessment of probability of occurrence as" }] },
       { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "c", some 4⟩, rules := [{ kind := .procedure, who := "railroad", what := "recalculate risk applying sustained mitigation strategies", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/4", some 11⟩, ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "b", some 1⟩], quote := "recalculate the risk using the framework" }] },
       { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "d", some 5⟩, rules := [{ kind := .procedure, who := "railroad", what := "prepare risk matrix classifying calculated risks per Table 3", refs := [⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "c", some 4⟩], quote := "Prepare a risk matrix in the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e", some 6⟩, rules := [{ kind := .procedure, who := "railroad", what := "prepare risk report documenting acceptability of hazards", refs := [⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "d", some 5⟩], quote := "Prepare a risk report of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/1", some 7⟩, rules := [{ kind := .effect, who := "hazard categories 1A, 1B, 1C, 1D, 2A, 2B, 2C, 3A, 3B, 4A", what := "deemed unacceptable", quote := "are unacceptable" },
+      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e", some 11⟩, rules := [{ kind := .procedure, who := "railroad", what := "prepare risk report documenting acceptability of hazards", refs := [⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "d", some 5⟩], quote := "Prepare a risk report of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/1", some 12⟩, rules := [{ kind := .effect, who := "hazard categories 1A, 1B, 1C, 1D, 2A, 2B, 2C, 3A, 3B, 4A", what := "deemed unacceptable", quote := "are unacceptable" },
         { kind := .power, who := "FRA", what := "disapprove operation with partially mitigated or unmitigated unacceptable hazard", quote := "FRA will not approve an operation" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/2", some 8⟩, rules := [{ kind := .effect, who := "hazard categories 1E, 2D, 3C, 3D, 4B, 4C", what := "acceptable under specific conditions", cond := ["FRA finds one-person operation as safe or safer"], quote := "are acceptable under specific conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/3", some 9⟩, rules := [{ kind := .effect, who := "hazard categories 2E, 3E, 4D, 4E", what := "acceptable", quote := "Categories 2E, 3E, 4D, and" },
+      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/2", some 13⟩, rules := [{ kind := .effect, who := "hazard categories 1E, 2D, 3C, 3D, 4B, 4C", what := "acceptable under specific conditions", cond := ["FRA finds one-person operation as safe or safer"], quote := "are acceptable under specific conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "e/3", some 14⟩, rules := [{ kind := .effect, who := "hazard categories 2E, 3E, 4D, 4E", what := "acceptable", quote := "Categories 2E, 3E, 4D, and" },
         { kind := .power, who := "FRA", what := "not deny petition solely based on acceptable hazard", cond := ["one-person operation is as safe or safer"], quote := "FRA will not deny a petition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "f", some 10⟩, rules := [{ kind := .procedure, who := "railroad", what := "provide statement with evidence that one-person operation is safe", quote := "Provide a statement with supporting evidence" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T49.«p218/app-Appendix-E-to-Part-218», "f", some 15⟩, rules := [{ kind := .procedure, who := "railroad", what := "provide statement with evidence that one-person operation is safe", quote := "Provide a statement with supporting evidence" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_p220_app_Appendix_A_to_Part_220 : Coverage :=
   { sec := UsLaw.Cfr.T49.«p220/app-Appendix-A-to-Part-220»,

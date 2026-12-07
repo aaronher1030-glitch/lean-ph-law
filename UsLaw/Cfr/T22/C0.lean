@@ -74,7 +74,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T22.«s303.17», "b/3", some 18⟩, ⟨UsLaw.Cfr.T22.«s303.17», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s512.28», "h", some 9⟩, ⟨UsLaw.Cfr.T22.«s104.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s513.615», "b/1", some 2⟩, ⟨UsLaw.Cfr.T22.«s513.615», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T22.«s707.21», "a", some 0⟩, ⟨UsLaw.Cfr.T22.«s707.21», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s1101.7», "g/3/ii", some 33⟩, ⟨UsLaw.Cfr.T22.«s1101.7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s1102.5», "c", some 2⟩, ⟨UsLaw.Cfr.T22.«s1102.2», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T22.«s1104.4», "d", some 6⟩, ⟨UsLaw.Cfr.T22.«s1104.4», "", none⟩⟩,

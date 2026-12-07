@@ -1010,7 +1010,7 @@ noncomputable def c_s4_131 : Coverage :=
 noncomputable def c_s4_1350 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s4.1350»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T43.«s4.1350», "", none⟩, rules := [{ kind := .purpose, who := "§ 4.1350", what := "sets procedures for reviewing preliminary finding of permanent permit ineligibility", refs := [⟨UsLaw.Cfr.T30.«s774.11», "c", some 2⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T43.«s4.1350», "", none⟩, rules := [{ kind := .purpose, who := "§ 4.1350", what := "sets procedures for reviewing preliminary finding of permanent permit ineligibility", refs := [⟨UsLaw.Cfr.T30.«s774.11», "c", some 6⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s4_1351 : Coverage :=

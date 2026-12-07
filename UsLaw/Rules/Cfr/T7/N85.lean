@@ -643,9 +643,9 @@ noncomputable def c_s550_124 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T7.«s550.124», "a", some 0⟩, rules := [{ kind := .duty, who := "Cooperator", what := "submit technical performance reports at required interval", quote := "Cooperator must submit technical performance reports" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s550.124», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Cooperator", what := "format report per RPPR and include 2 CFR 200.328 info", quote := "performance report must follow the format" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s550.124», "b", some 2⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "submit intellectual property reports through iEdison web interface", quote := "non-Federal entity must submit Invention" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s550.124», "c", some 3⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "report personal property and equipment on SF-428", when := "upon termination or expiration of award", quote := "non-Federal entity must identify personal" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T7.«s550.124», "b", some 3⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "submit intellectual property reports through iEdison web interface", quote := "non-Federal entity must submit Invention" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s550.124», "c", some 4⟩, rules := [{ kind := .duty, who := "non-Federal entity", what := "report personal property and equipment on SF-428", when := "upon termination or expiration of award", quote := "non-Federal entity must identify personal" }] }],
+    worded := [some 0, some 1, some 3, some 4] }
 
 noncomputable def c_s56_1 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s56.1»,

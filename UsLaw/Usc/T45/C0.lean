@@ -13,7 +13,7 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Usc.T45.«s354», "", none⟩, ⟨UsLaw.Usc.T45.«s351», "i", some 8⟩⟩,
   ⟨⟨UsLaw.Usc.T45.«s354», "", none⟩, ⟨UsLaw.Usc.T45.«s359», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T45.«s354», "", none⟩, ⟨UsLaw.Usc.T45.«s151», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T45.«s354», "", none⟩, ⟨UsLaw.Usc.T45.«s354», "b", some 8⟩⟩]
+  ⟨⟨UsLaw.Usc.T45.«s354», "", none⟩, ⟨UsLaw.Usc.T45.«s354», "b", some 10⟩⟩]
 theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Usc.T45.Coarse0

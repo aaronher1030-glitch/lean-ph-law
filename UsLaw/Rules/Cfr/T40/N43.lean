@@ -587,8 +587,8 @@ noncomputable def c_s270_150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s270.150», "f/4", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "include in administrative record responses to comments", refs := [⟨UsLaw.Cfr.T40.«s270.150», "f", some 5⟩], quote := "The responses to comments" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.150», "f/5", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "include in administrative record new material placed since draft RAP", refs := [⟨UsLaw.Cfr.T40.«s270.150», "f", some 5⟩], quote := "Any new material placed in the" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s270.150», "f/6", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "include in administrative record supporting documents and final RAP copy", refs := [⟨UsLaw.Cfr.T40.«s270.150», "f", some 5⟩], quote := "Any other documents supporting the RAP" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s270.150», "g", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "make administrative record information available for public review upon request", refs := [⟨UsLaw.Cfr.T40.«s270.150», "f", some 5⟩], quote := "must make information contained in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T40.«s270.150», "g", some 13⟩, rules := [{ kind := .duty, who := "Director", what := "make administrative record information available for public review upon request", refs := [⟨UsLaw.Cfr.T40.«s270.150», "f", some 5⟩], quote := "must make information contained in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13] }
 
 noncomputable def c_s270_155 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s270.155»,

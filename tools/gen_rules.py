@@ -9,7 +9,7 @@ not a subdivision of the section is dropped; a quote not found word for word is 
 not in the structure layer is dropped. Counts of everything dropped go to build/rules_stats.json. 120 sections a file,
 each file with a `decide +kernel` theorem that every coverage is sound and complete.
 """
-import json, re, sys
+import json, re, subprocess, sys
 from collections import defaultdict, Counter
 from pathlib import Path
 
@@ -41,7 +41,8 @@ if (B / "const_index.json").exists():
 EXTC = ("stat", "pres", "scotus", "guid")      # the corpora beyond the codes (gen_ext.py)
 if (B / "ext/lean_index.json").exists():
     index.update({k: tuple(v) for k, v in json.load(open(B / "ext/lean_index.json", encoding="utf-8")).items()})
-CORPORA = [c for c in ("const", "usc", "cfr") + EXTC if (B / f"sections/{c}.jsonl").exists()]
+CORPORA = [c for c in ("const", "usc", "cfr") + EXTC
+           if (B / f"sections/{c}.jsonl").exists() or (B / f"sections/{c}.jsonl.zst").exists()]
 STATS = B / "rules_stats.json"
 if "--stats" in sys.argv:
     STATS = Path(sys.argv[sys.argv.index("--stats") + 1])
@@ -57,11 +58,19 @@ for f in (B / "struct.jsonl", B / "ext/struct.jsonl"):
         for i, (p, _) in enumerate(subs):
             d.setdefault(p, i)
         pos[sid] = d
+def unpack(z):
+    """The lines of a file packed with zstd."""
+    return subprocess.run(["zstd", "-dc", str(z)], stdout=subprocess.PIPE, check=True).stdout.decode("utf-8").splitlines()
+
+
 worded = {}     # section id -> [paths with words of their own], in order ("" = the section's own words)
 FRACTIONS = {}  # section id -> its words, for the sections of the codes with a fraction (see apart)
 corpus_of_sid = {}
 for corpus in CORPORA:
-    for ln in open(B / f"sections/{corpus}.jsonl", encoding="utf-8"):
+    # the subdivisions with words are those of the texts the reading was given: kept packed where the parse moved on
+    # after the reading (sections/cfr.jsonl.zst, its identifiers kept in step by cfr_remap.py), else the bundle
+    z = B / f"sections/{corpus}.jsonl.zst"
+    for ln in unpack(z) if z.exists() else open(B / f"sections/{corpus}.jsonl", encoding="utf-8"):
         r = json.loads(ln)
         sid = canon(r["sid"])
         corpus_of_sid[sid] = corpus
@@ -327,11 +336,20 @@ def gen(corpus, rows_by_title):
         print(corpus, t, len(sids), flush=True)
 
 
+def reading(f):
+    """A reading file, or the same packed with zstd (cfr_remap.py keeps rules/cfr.jsonl packed); None if neither."""
+    if f.exists():
+        return open(f, encoding="utf-8")
+    z = Path(str(f) + ".zst")
+    return unpack(z) if z.exists() else None
+
+
 def lines_of(corpus):
     """The first reading, then the second reading of what it left unaccounted for (fill.py)."""
     for f in (B / f"rules/{corpus}.jsonl", B / f"rules/{corpus}_fill.jsonl"):
-        if f.exists():
-            yield from open(f, encoding="utf-8")
+        src = reading(f)
+        if src is not None:
+            yield from src
 
 
 def title_of(corpus, sid):
@@ -342,7 +360,7 @@ def title_of(corpus, sid):
 
 
 for corpus in CORPORA:
-    if not (B / f"rules/{corpus}.jsonl").exists():
+    if not (B / f"rules/{corpus}.jsonl").exists() and not (B / f"rules/{corpus}.jsonl.zst").exists():
         continue
     by = defaultdict(lambda: defaultdict(list))
     for ln in lines_of(corpus):

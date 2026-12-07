@@ -2282,7 +2282,7 @@ noncomputable def c_s1881a : Coverage :=
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/4/B", some 80⟩, rules := [{ kind := .duty, who := "Director of the Federal Bureau of Investigation", what := "include escalating consequences and mandatory access revocation in standards", quote := "Escalating consequences for unintentional noncompliance," }] },
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/4/C", some 81⟩, rules := [{ kind := .duty, who := "Director of the Federal Bureau of Investigation", what := "include consequences for supervisors over noncompliant users in standards", quote := "Consequences for supervisors who oversee users" }] },
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/5", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/5/A", some 83⟩, rules := [{ kind := .definition, who := "contents", what := "has meaning given in [ref]", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 7⟩], quote := "“contents” has the meaning given that" }] },
+      { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/5/A", some 83⟩, rules := [{ kind := .definition, who := "contents", what := "has meaning given in [ref]", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 9⟩], quote := "“contents” has the meaning given that" }] },
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/5/B", some 84⟩, rules := [{ kind := .definition, who := "query", what := "use of terms to retrieve unminimized contents/noncontents", quote := "“query” means the use of one" }] },
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "f/6", some 85⟩, rules := [{ kind := .duty, who := "Attorney General", what := "ensure querying procedures enable vetting of non-US travel applicants", quote := "ensure that the procedures enable the" }] },
       { loc := ⟨UsLaw.Usc.T50.«s1881a», "g", some 86⟩, rules := [] },

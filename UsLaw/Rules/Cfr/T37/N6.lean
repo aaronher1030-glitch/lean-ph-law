@@ -1251,7 +1251,7 @@ noncomputable def c_s212_1 : Coverage :=
 noncomputable def c_s212_2 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s212.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s212.2», "", none⟩, rules := [{ kind := .effect, who := "vessel design registration services", what := "subject to fees prescribed in 37 CFR 201.3", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "subject to fees prescribed in §§ 201.3(c)" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s212.2», "", none⟩, rules := [{ kind := .effect, who := "vessel design registration services", what := "subject to fees prescribed in 37 CFR 201.3", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 63⟩], quote := "subject to fees prescribed in §§ 201.3(c)" }] }],
     worded := [none] }
 
 noncomputable def c_s212_3 : Coverage :=
@@ -1476,8 +1476,8 @@ noncomputable def c_s221_2 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T37.«s221.2», "a", some 0⟩, rules := [{ kind := .right, who := "claimant or counterclaimant", what := "expedite copyright registration application under this section", scope := "CCB infringement claims", quote := "is eligible to expedite a copyright" },
         { kind := .definition, who := "small claims expedited registration", what := "process of expediting copyright registration application under this section", quote := "This process shall be known as" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant or counterclaimant", what := "initiate small claims expedited registration process", cond := ["completed registration application", "abeyance order with permission or active proceeding"], refs := [⟨UsLaw.Cfr.T37.«s221.1», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "small claims expedited registration process can" },
-        { kind := .duty, who := "qualifying claimant or counterclaimant", what := "make request and pay required fee", refs := [⟨UsLaw.Cfr.T37.«s201.3», "d", some 6⟩], quote := "must make a request and pay" },
+      { loc := ⟨UsLaw.Cfr.T37.«s221.2», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant or counterclaimant", what := "initiate small claims expedited registration process", cond := ["completed registration application", "abeyance order with permission or active proceeding"], refs := [⟨UsLaw.Cfr.T37.«s221.1», "b", some 1⟩, ⟨UsLaw.Cfr.T37.«s201.3», "d", some 63⟩], quote := "small claims expedited registration process can" },
+        { kind := .duty, who := "qualifying claimant or counterclaimant", what := "make request and pay required fee", refs := [⟨UsLaw.Cfr.T37.«s201.3», "d", some 63⟩], quote := "must make a request and pay" },
         { kind := .prohibition, who := "parties", what := "not attempt to initiate small claims expedited registration using eCO", quote := "Parties must not attempt to initiate" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s221.2», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pay small claims expedited registration fee in prescribed amount", refs := [⟨UsLaw.Cfr.T37.«s201.3», "c", some 5⟩], quote := "must be made for the appropriate" },
         { kind := .effect, who := "small claims expedited registration fee", what := "accelerates registration for qualifying party and does not offset registration fee", quote := "is in addition to, and does" },
@@ -1523,7 +1523,7 @@ noncomputable def c_s222_10 : Coverage :=
 noncomputable def c_s222_11 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s222.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "issue initial scheduling order through eCCB", when := "upon fee payment and 14-day completion", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.7», "b/1", some 4⟩], quote := "the Board shall issue an initial scheduling" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s222.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "issue initial scheduling order through eCCB", when := "upon fee payment and 14-day completion", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.7», "b/1", some 4⟩], quote := "the Board shall issue an initial scheduling" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "include deadline for respondent response to claim", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "Filing of a response to the claim" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Board", what := "include pre-discovery conference date with Officer", refs := [⟨UsLaw.Cfr.T37.«s222.11», "b", some 1⟩], quote := "A pre-discovery conference with a Copyright Claims" }] },
@@ -1713,7 +1713,7 @@ noncomputable def c_s222_19 : Coverage :=
 noncomputable def c_s222_2 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s222.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "initiate proceeding before Board by submitting claim form and fee", refs := [⟨UsLaw.Cfr.T37.«s222.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩], quote := "claimant may initiate a proceeding before" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "initiate proceeding before Board by submitting claim form and fee", refs := [⟨UsLaw.Cfr.T37.«s222.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩], quote := "claimant may initiate a proceeding before" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.2», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.2», "b", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "be registered user of eCCB to submit claim and fee", exc := ["provided otherwise in § 222.5(f)"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "f", some 52⟩], quote := "claimant must be a registered user" }] },
@@ -1960,11 +1960,11 @@ noncomputable def c_s222_7 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s222.7»,
     items := [
       { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue order to parties requiring fee and registration within 14 days", when := "proceeding active and 60-day opt-out expired", amt := "14 days", refs := [⟨UsLaw.Usc.T17.«s1506», "i", some 53⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a/2", some 2⟩], quote := "Board shall issue an order to" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "submit second filing fee payment through eCCB within 14 days", when := "within 14 days of order", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "claimant must submit the second payment" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "submit second filing fee payment through eCCB within 14 days", when := "within 14 days of order", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "claimant must submit the second payment" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s222.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party", what := "register for eCCB within 14 days", exc := ["granted waiver pursuant to § 222.5(f)"], when := "within 14 days of order", refs := [⟨UsLaw.Cfr.T37.«s222.5», "f", some 52⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "All claimant(s) and respondent(s) must" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue scheduling order through eCCB", when := "fee received and 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue a scheduling order" },
+      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "b", some 3⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue scheduling order through eCCB", when := "fee received and 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue a scheduling order" },
         { kind := .duty, who := "Copyright Claims Board", what := "accompany scheduling order with registration notice and serve respondent", cond := ["claimant or respondent has not registered for eCCB"], refs := [⟨UsLaw.Cfr.T37.«s222.5», "f", some 52⟩, ⟨UsLaw.Cfr.T37.«s222.5», "d/2", some 37⟩], quote := "scheduling order shall be accompanied by" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "c", some 6⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue 14-day notice of dismissal without prejudice to claimant", cond := ["claimant fails to timely submit second payment"], amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue another notice to" },
+      { loc := ⟨UsLaw.Cfr.T37.«s222.7», "c", some 6⟩, rules := [{ kind := .duty, who := "Copyright Claims Board", what := "issue 14-day notice of dismissal without prejudice to claimant", cond := ["claimant fails to timely submit second payment"], amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩, ⟨UsLaw.Cfr.T37.«s222.7», "a", some 0⟩], quote := "Board shall issue another notice to" },
         { kind := .duty, who := "Copyright Claims Board", what := "dismiss proceeding without prejudice", cond := ["claimant fails to pay fee within 14 days of notice"], exc := ["Board finds proceeding should not be dismissed"], amt := "14 days", refs := [⟨UsLaw.Cfr.T37.«s222.7», "", none⟩], quote := "Board shall dismiss the proceeding without" }] }],
     worded := [some 0, some 1, some 2, some 3, some 6] }
 
@@ -2386,7 +2386,7 @@ noncomputable def c_s226_4 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s226.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T37.«s226.4», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "hear smaller claims proceeding by at least one Officer", exc := ["provided in § 222.13(e)"], refs := [⟨UsLaw.Cfr.T37.«s222.13», "e", some 4⟩], quote := "a smaller claims proceeding shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "issue initial scheduling order", when := "proceeding active, fee paid, 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 9⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩], quote := "the Board shall issue an initial" }] },
+      { loc := ⟨UsLaw.Cfr.T37.«s226.4», "b", some 1⟩, rules := [{ kind := .duty, who := "the Board", what := "issue initial scheduling order", when := "proceeding active, fee paid, 14-day period completed", refs := [⟨UsLaw.Cfr.T37.«s201.3», "g", some 98⟩, ⟨UsLaw.Cfr.T37.«s222.7», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.11», "d", some 11⟩], quote := "the Board shall issue an initial" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s226.4», "c", some 2⟩, rules := [{ kind := .duty, who := "presiding Officer", what := "conduct initial conference and explain proceeding", quote := "presiding Officer shall explain the steps" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T37.«s226.4», "d/2/i", some 8⟩, rules := [{ kind := .duty, who := "each party", what := "file evidence with presiding Officer", when := "no later than 14 days before conference", refs := [⟨UsLaw.Cfr.T37.«s226.4», "d", some 5⟩], quote := "Shall file with the presiding Officer" }] },
@@ -2541,7 +2541,7 @@ noncomputable def c_s231_2 : Coverage :=
   { sec := UsLaw.Cfr.T37.«s231.2»,
     items := [
       { loc := ⟨UsLaw.Cfr.T37.«s231.2», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "file for Register review without denied reconsideration request", quote := "party may not file for review" },
-        { kind := .right, who := "party requesting reconsideration", what := "request Register review within 30 days of denial", when := "within 30 days of denial", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩], quote := "may request review of the final" }] }],
+        { kind := .right, who := "party requesting reconsideration", what := "request Register review within 30 days of denial", when := "within 30 days of denial", refs := [⟨UsLaw.Cfr.T37.«s220.5», "b", some 39⟩, ⟨UsLaw.Cfr.T37.«s201.3», "g/3", some 103⟩], quote := "may request review of the final" }] }],
     worded := [none] }
 
 noncomputable def c_s231_3 : Coverage :=
@@ -2729,7 +2729,7 @@ noncomputable def c_s235_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T37.«s235.1», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Copyright Claims Board", what := "suspend or amend specified rules", refs := [⟨UsLaw.Cfr.T37.«s220.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s220.4», "", none⟩, ⟨UsLaw.Cfr.T37.«s222.1», "", none⟩, ⟨UsLaw.Cfr.T37.«s223.3», "", none⟩, ⟨UsLaw.Cfr.T37.«s224.2», "", none⟩], quote := "The Board may not suspend or" }] },
       { loc := ⟨UsLaw.Cfr.T37.«s235.1», "c", some 4⟩, rules := [{ kind := .duty, who := "parties", what := "email the Board as soon as possible", cond := ["district court referred proceeding to Board"], quote := "parties to that case should email" },
         { kind := .duty, who := "Copyright Claims Board", what := "issue instructions on continuing proceedings before Board", cond := ["district court referred proceeding to Board"], quote := "The Board will issue the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "d", some 5⟩, rules := [{ kind := .exemption, who := "claimant", what := "not pay fee to initiate claim", cond := ["district court referred proceeding to Board"], quote := "a claimant is not required to" }] }],
+      { loc := ⟨UsLaw.Cfr.T37.«s235.1», "d", some 5⟩, rules := [{ kind := .exemption, who := "claimant", what := "not pay fee to initiate claim", cond := ["district court referred proceeding to Board"], refs := [⟨UsLaw.Cfr.T37.«s201.3», "g/1", some 99⟩], quote := "a claimant is not required to" }] }],
     worded := [some 0, some 2, some 3, some 4, some 5] }
 
 noncomputable def all : List Coverage := [c_s205_21, c_s205_22, c_s205_23, c_s205_24, c_s205_3, c_s205_4, c_s205_5, c_s210_1, c_s210_10, c_s210_11, c_s210_2, c_s210_21, c_s210_22, c_s210_23, c_s210_24, c_s210_25, c_s210_26, c_s210_27, c_s210_28, c_s210_29, c_s210_3, c_s210_30, c_s210_31, c_s210_32, c_s210_33, c_s210_34, c_s210_4, c_s210_5, c_s210_6, c_s210_7, c_s210_8, c_s210_9, c_s211_1, c_s211_2, c_s211_3, c_s211_4, c_s211_5, c_s211_6, c_s211_7, c_s212_1, c_s212_2, c_s212_3, c_s212_4, c_s212_5, c_s212_6, c_s212_7, c_s212_8, c_s220_1, c_s220_2, c_s220_3, c_s220_4, c_s220_5, c_s221_1, c_s221_2, c_s222_1, c_s222_10, c_s222_11, c_s222_12, c_s222_13, c_s222_14, c_s222_15, c_s222_16, c_s222_17, c_s222_18, c_s222_19, c_s222_2, c_s222_20, c_s222_3, c_s222_4, c_s222_5, c_s222_6, c_s222_7, c_s222_8, c_s222_9, c_s223_1, c_s223_2, c_s223_3, c_s224_1, c_s224_2, c_s225_1, c_s225_2, c_s225_3, c_s225_4, c_s225_5, c_s226_1, c_s226_2, c_s226_3, c_s226_4, c_s227_1, c_s227_2, c_s227_3, c_s227_4, c_s227_5, c_s228_1, c_s228_2, c_s229_1, c_s229_2, c_s230_1, c_s230_2, c_s230_3, c_s230_4, c_s230_5, c_s231_1, c_s231_2, c_s231_3, c_s231_4, c_s231_5, c_s231_6, c_s232_1, c_s232_2, c_s232_3, c_s232_4, c_s232_5, c_s232_6, c_s233_1, c_s233_2, c_s233_3, c_s234_1, c_s234_2, c_s235_1]

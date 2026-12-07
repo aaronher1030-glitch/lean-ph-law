@@ -226,7 +226,7 @@ noncomputable def f_2bd88509a915 : Fault := { id := "2bd88509a915", kind := .ref
 /-- /us/cfr/t22/s2.1: cites a section the Code lists as repealed -/
 noncomputable def f_0fe1d7b8d215 : Fault := { id := "0fe1d7b8d215", kind := .refToInactive, site := ⟨UsLaw.Cfr.T22.«s2.1», "", none⟩, words := "22 U.S.C. 2658, 2666", evidence := .inactive UsLaw.Usc.T22.«s2666» "", note := "cites a section the Code lists as repealed", authorityNote := true }
 /-- /us/cfr/t2/p175/app-Appendix-A-to-Part-175/c/2/i: Cites transferred 22 U.S.C. 78; meant 22 U.S.C. chapter 78. -/
-noncomputable def f_5a484b1ce14a : Fault := { id := "5a484b1ce14a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T2.«p175/app-Appendix-A-to-Part-175», "c/2/i", some 25⟩, words := "22 U.S.C. 78", evidence := .inactive UsLaw.Usc.T22.«s78» "", note := "Cites transferred 22 U.S.C. 78; meant 22 U.S.C. chapter 78." }
+noncomputable def f_5a484b1ce14a : Fault := { id := "5a484b1ce14a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T2.«p175/app-Appendix-A-to-Part-175», "c/2/i", some 27⟩, words := "22 U.S.C. 78", evidence := .inactive UsLaw.Usc.T22.«s78» "", note := "Cites transferred 22 U.S.C. 78; meant 22 U.S.C. chapter 78." }
 /-- /us/cfr/t22/s1203.735-212/a: Live reference to 22 U.S.C. 803, which was repealed. -/
 noncomputable def f_310281c7d929 : Fault := { id := "310281c7d929", kind := .refToInactive, site := ⟨UsLaw.Cfr.T22.«s1203.735-212», "a", some 0⟩, words := "22 U.S.C. 803", evidence := .inactive UsLaw.Usc.T22.«s803» "", note := "Live reference to 22 U.S.C. 803, which was repealed." }
 /-- /us/cfr/t22/s1203.735-214/a: Live reference to 22 U.S.C. 806(a), which was repealed. -/

@@ -204,7 +204,7 @@ noncomputable def f_cb8d89ec1919 : Fault := { id := "cb8d89ec1919", kind := .ref
 /-- /us/cfr/t26/s1.853-1/a: 26 U.S.C. 902 was repealed in 2017; CFR still cites it as live. -/
 noncomputable def f_495d7c4763be : Fault := { id := "495d7c4763be", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.853-1», "a", some 0⟩, words := "section 902", evidence := .inactive UsLaw.Usc.T26.«s902» "", note := "26 U.S.C. 902 was repealed in 2017; CFR still cites it as live." }
 /-- /us/cfr/t26/s1.861-12T/e/2: 26 U.S.C. 902 was repealed in 2017; CFR still cites it as live. -/
-noncomputable def f_73006546d83c : Fault := { id := "73006546d83c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.861-12T», "e/2", some 26⟩, words := "section 902", evidence := .inactive UsLaw.Usc.T26.«s902» "", note := "26 U.S.C. 902 was repealed in 2017; CFR still cites it as live." }
+noncomputable def f_73006546d83c : Fault := { id := "73006546d83c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.861-12T», "e/2", some 28⟩, words := "section 902", evidence := .inactive UsLaw.Usc.T26.«s902» "", note := "26 U.S.C. 902 was repealed in 2017; CFR still cites it as live." }
 /-- /us/cfr/t26/s1.865-2/b/1/iv: 26 U.S.C. 902 was repealed in 2017; CFR still cites it as live. -/
 noncomputable def f_45e02d8a2645 : Fault := { id := "45e02d8a2645", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.865-2», "b/1/iv", some 13⟩, words := "section 902", evidence := .inactive UsLaw.Usc.T26.«s902» "", note := "26 U.S.C. 902 was repealed in 2017; CFR still cites it as live." }
 /-- /us/cfr/t26/s1.901(m)-1/a/7/i: 26 U.S.C. 902 was repealed in 2017; CFR still cites it as live. -/

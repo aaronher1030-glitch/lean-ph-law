@@ -804,8 +804,8 @@ noncomputable def c_208_dC_s212 : Coverage :=
 noncomputable def c_208_dC_s301 : Coverage :=
   { sec := UsLaw.Stat.C104.«208_dC_s301»,
     items := [
-      { loc := ⟨UsLaw.Stat.C104.«208_dC_s301», "b/3", some 0⟩, rules := [{ kind := .effect, who := "/us/usc/t8/s1182/a/9/B", what := "exclude period before title III-A effective date from unlawful presence", refs := [⟨UsLaw.Usc.T8.«s1182», "a/9/B", some 208⟩], quote := "no period before the title III–A effective" }] },
-      { loc := ⟨UsLaw.Stat.C104.«208_dC_s301», "c/2", some 1⟩, rules := [{ kind := .exemption, who := "alien arriving before title III-A effective date", what := "exempt from requirements of section 212(a)(6)(A)(ii)(II) and (III)", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/A/ii/II", some 167⟩, ⟨UsLaw.Usc.T8.«s1182», "a/6/A/ii/III", some 168⟩], quote := "requirements of subclauses (II) and (III)" }] }],
+      { loc := ⟨UsLaw.Stat.C104.«208_dC_s301», "b/3", some 0⟩, rules := [{ kind := .effect, who := "/us/usc/t8/s1182/a/9/B", what := "exclude period before title III-A effective date from unlawful presence", refs := [⟨UsLaw.Usc.T8.«s1182», "a/9/B", some 213⟩], quote := "no period before the title III–A effective" }] },
+      { loc := ⟨UsLaw.Stat.C104.«208_dC_s301», "c/2", some 1⟩, rules := [{ kind := .exemption, who := "alien arriving before title III-A effective date", what := "exempt from requirements of section 212(a)(6)(A)(ii)(II) and (III)", refs := [⟨UsLaw.Usc.T8.«s1182», "a/6/A/ii/II", some 171⟩, ⟨UsLaw.Usc.T8.«s1182», "a/6/A/ii/III", some 173⟩], quote := "requirements of subclauses (II) and (III)" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_208_dC_s303 : Coverage :=
@@ -1121,7 +1121,7 @@ noncomputable def c_208_dC_s531 : Coverage :=
   { sec := UsLaw.Stat.C104.«208_dC_s531»,
     items := [
       { loc := ⟨UsLaw.Stat.C104.«208_dC_s531», "b", some 0⟩, rules := [{ kind := .effect, who := "/us/pl/104/208/dC/s531/a", what := "apply to applications submitted on or after date specified by Attorney General", refs := [⟨UsLaw.Stat.C104.«208_dC_s551», "c/2", some 2⟩], quote := "" },
-        { kind := .exemption, who := "applications with official interview conducted before effective date", what := "exempt from section 212(a)(4)(C) and (D) requirements", refs := [⟨UsLaw.Usc.T8.«s1182», "a/4/C", some 128⟩, ⟨UsLaw.Usc.T8.«s1182», "a/4/D", some 134⟩], quote := "subparagraphs (C) and (D) of section" }] }],
+        { kind := .exemption, who := "applications with official interview conducted before effective date", what := "exempt from section 212(a)(4)(C) and (D) requirements", refs := [⟨UsLaw.Usc.T8.«s1182», "a/4/C", some 132⟩, ⟨UsLaw.Usc.T8.«s1182», "a/4/D", some 138⟩], quote := "subparagraphs (C) and (D) of section" }] }],
     worded := [some 0] }
 
 noncomputable def c_208_dC_s551 : Coverage :=
@@ -1155,7 +1155,7 @@ noncomputable def c_208_dC_s594 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Stat.C104.«208_dC_s594», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C104.«208_dC_s594», "1", some 0⟩, rules := [{ kind := .definition, who := "‘alien’, ‘Attorney General’, ‘national’, ‘naturalization’, ‘State’, and ‘United States’", what := "meaning given in section 101(a) of Immigration and Nationality Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a", some 0⟩], quote := "shall have the meaning given such terms" }] },
-      { loc := ⟨UsLaw.Stat.C104.«208_dC_s594», "2", some 1⟩, rules := [{ kind := .definition, who := "‘child’", what := "meaning given in section 101(c) of Immigration and Nationality Act", refs := [⟨UsLaw.Usc.T8.«s1101», "c", some 283⟩], quote := "meaning given such term in section 101(c)" }] }],
+      { loc := ⟨UsLaw.Stat.C104.«208_dC_s594», "2", some 1⟩, rules := [{ kind := .definition, who := "‘child’", what := "meaning given in section 101(c) of Immigration and Nationality Act", refs := [⟨UsLaw.Usc.T8.«s1101», "c", some 285⟩], quote := "meaning given such term in section 101(c)" }] }],
     worded := [none, some 0, some 1] }
 
 noncomputable def c_208_dC_s601 : Coverage :=
@@ -1167,7 +1167,7 @@ noncomputable def c_208_dC_s601 : Coverage :=
 noncomputable def c_208_dC_s602 : Coverage :=
   { sec := UsLaw.Stat.C104.«208_dC_s602»,
     items := [
-      { loc := ⟨UsLaw.Stat.C104.«208_dC_s602», "b", some 0⟩, rules := [{ kind := .duty, who := "Attorney General", what := "submit annual report on aliens paroled into United States", when := "not later than 90 days after fiscal year end", refs := [⟨UsLaw.Usc.T8.«s1182», "d/5", some 267⟩], quote := "Attorney General shall submit a report" }] }],
+      { loc := ⟨UsLaw.Stat.C104.«208_dC_s602», "b", some 0⟩, rules := [{ kind := .duty, who := "Attorney General", what := "submit annual report on aliens paroled into United States", when := "not later than 90 days after fiscal year end", refs := [⟨UsLaw.Usc.T8.«s1182», "d/5", some 272⟩], quote := "Attorney General shall submit a report" }] }],
     worded := [some 0] }
 
 noncomputable def c_208_dC_s604 : Coverage :=

@@ -161,7 +161,7 @@ noncomputable def c_690_s7350 : Coverage :=
   { sec := UsLaw.Stat.C100.«690_s7350»,
     items := [
       { loc := ⟨UsLaw.Stat.C100.«690_s7350», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Stat.C100.«690_s7350», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Attorney General", what := "establish 4-city pilot program regarding criminal aliens", when := "within 6 months after November 18, 1988", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 185⟩], quote := "Attorney General shall establish, out of funds" }] },
+      { loc := ⟨UsLaw.Stat.C100.«690_s7350», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Attorney General", what := "establish 4-city pilot program regarding criminal aliens", when := "within 6 months after November 18, 1988", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43", some 187⟩], quote := "Attorney General shall establish, out of funds" }] },
       { loc := ⟨UsLaw.Stat.C100.«690_s7350», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Attorney General", what := "evaluate pilot program and submit report within 60 days", when := "within 60 days after 12-month evaluation", refs := [⟨UsLaw.Stat.C100.«690_s7350», "a/1", some 1⟩], quote := "Attorney General shall submit a report containing the conclusions" }] },
       { loc := ⟨UsLaw.Stat.C100.«690_s7350», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C100.«690_s7350», "b/1", some 4⟩, rules := [{ kind := .duty, who := "investigative agent hired under section", what := "employed exclusively to combat drug trafficking and violent crimes by aliens", quote := "employed exclusively to assist Federal, State, and local" }] },

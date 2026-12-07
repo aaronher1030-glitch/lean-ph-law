@@ -40,8 +40,8 @@ noncomputable def c_s660_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/2", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/3", some 14⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s660.2», "e/3/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "f", some 16⟩, rules := [{ kind := .definition, who := "Motor vehicle dealer", what := "person excluded from CFPB jurisdiction under 12 USC 5519", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "Motor vehicle dealer means any person" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T16.«s660.2», "f", some 17⟩, rules := [{ kind := .definition, who := "Motor vehicle dealer", what := "person excluded from CFPB jurisdiction under 12 USC 5519", refs := [⟨UsLaw.Usc.T12.«s5519», "", none⟩], quote := "Motor vehicle dealer means any person" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17] }
 
 noncomputable def c_s660_3 : Coverage :=
   { sec := UsLaw.Cfr.T16.«s660.3»,

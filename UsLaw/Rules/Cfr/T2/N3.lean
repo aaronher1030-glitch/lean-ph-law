@@ -556,8 +556,8 @@ noncomputable def c_s1329_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s1329.30», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow policies in 2 CFR part 182 as implemented by this part", quote := "You must follow the policies and procedures" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1329.30», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow policies in 2 CFR part 182 as supplemented by specified sections", quote := "you must follow the policies and procedures in the OMB" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1329.30», "c", some 2⟩, rules := [{ kind := .effect, who := "unsupplemented sections of 2 CFR part 182", what := "Department of Commerce policies are same as OMB guidance", quote := "Department of Commerce policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s1329.30», "c", some 6⟩, rules := [{ kind := .effect, who := "unsupplemented sections of 2 CFR part 182", what := "Department of Commerce policies are same as OMB guidance", quote := "Department of Commerce policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s1329_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s1329.300»,
@@ -822,8 +822,8 @@ noncomputable def c_s1401_110 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s1401.110», "a", some 0⟩, rules := [{ kind := .duty, who := "you", what := "follow policies and procedures in OMB guidance at 2 CFR 182", quote := "follow the policies and procedures specified in" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s1401.110», "b", some 1⟩, rules := [{ kind := .duty, who := "you", what := "follow policies and procedures supplemented for specified 2 CFR 182 sections", refs := [⟨UsLaw.Cfr.T2.«s1401.335», "", none⟩, ⟨UsLaw.Cfr.T2.«s1401.401», "", none⟩, ⟨UsLaw.Cfr.T2.«s1401.600», "", none⟩, ⟨UsLaw.Cfr.T2.«s1401.605», "", none⟩], quote := "follow the policies and procedures set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s1401.110», "c", some 2⟩, rules := [{ kind := .effect, who := "DOI policies and procedures", what := "same as OMB guidance for unsupplemented sections", quote := "DOI policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s1401.110», "c", some 6⟩, rules := [{ kind := .effect, who := "DOI policies and procedures", what := "same as OMB guidance for unsupplemented sections", quote := "DOI policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s1401_115 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s1401.115»,

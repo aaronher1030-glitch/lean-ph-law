@@ -651,8 +651,8 @@ noncomputable def c_s224_57 : Coverage :=
         { kind := .duty, who := "Secretary", what := "issue written notice that application is not complete", cond := ["application is not complete"], quote := "written notice to the Designated Tribal" },
         { kind := .duty, who := "Secretary", what := "specify additional required information to make application complete", cond := ["application is not complete"], quote := "Specify the additional information the Tribe" },
         { kind := .effect, who := "270-day review period", what := "starts only when Secretary receives complete application", cond := ["application is not complete"], amt := "270 days", quote := "Start the 270-day review period" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s224.57», "b", some 4⟩, rules := [{ kind := .effect, who := "application", what := "presumed complete with 270-day review starting at receipt date", exc := ["Secretary notifies Tribe application incomplete within 30 days"], amt := "30 days, 270 days", refs := [⟨UsLaw.Usc.T25.«s3504», "e/2/A", some 34⟩], quote := "presumed to be complete and the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T25.«s224.57», "b", some 6⟩, rules := [{ kind := .effect, who := "application", what := "presumed complete with 270-day review starting at receipt date", exc := ["Secretary notifies Tribe application incomplete within 30 days"], amt := "30 days, 270 days", refs := [⟨UsLaw.Usc.T25.«s3504», "e/2/A", some 34⟩], quote := "presumed to be complete and the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
 
 noncomputable def c_s224_58 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s224.58»,

@@ -473,7 +473,7 @@ noncomputable def c_s301_4 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s301.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Project", what := "no minimum Investment Rate applies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b", some 1⟩, rules := [{ kind := .effect, who := "EDA", what := "maximum Investment Rate determined under Table 1", exc := ["\"otherwise provided by this paragraph\""], amt := "<= 90%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "c", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b", some 1⟩, rules := [{ kind := .effect, who := "EDA", what := "maximum Investment Rate determined under Table 1", exc := ["\"otherwise provided by this paragraph\""], amt := "<= 90%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "c", some 26⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A", some 4⟩, rules := [{ kind := .procedure, who := "EDA", what := "prioritize economic distress level over geographic preferences", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/1", some 5⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/2", some 6⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/3", some 7⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/4", some 8⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/1", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/2", some 6⟩, rules := [] },
@@ -482,12 +482,12 @@ noncomputable def c_s301_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/B", some 9⟩, rules := [{ kind := .right, who := "Project", what := "eligible for maximum allowable Investment Rate", when := "\"between the time EDA receives the application\"", quote := "" },
         { kind := .duty, who := "Eligible Applicant", what := "establish relative needs of Region", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, rules := [{ kind := .effect, who := "Project", what := "maximum allowable Investment Rate set by Table 1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/i", some 13⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "minimum Investment Rate is 60 percent", amt := "60%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/ii", some 14⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "maximum Investment Rate set by most distressed unit", exc := ["\"otherwise provided in paragraph (b)(3)(iii)\""], amt := "<= 80%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 17⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"Project merits, and is not otherwise feasible\""], amt := "<= 100%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/ii", some 18⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"of no or only incidental benefit\""], amt := "<= 100%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "c", some 20⟩, rules := [{ kind := .power, who := "EDA", what := "provide additional Investment Rate criteria and standards", scope := "\"Federal Funding Opportunity announcements\"", quote := "" }] }],
-    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 17, some 18, some 20] }
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/i", some 19⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "minimum Investment Rate is 60 percent", amt := "60%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/ii", some 20⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "maximum Investment Rate set by most distressed unit", exc := ["\"otherwise provided in paragraph (b)(3)(iii)\""], amt := "<= 80%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 23⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"Project merits, and is not otherwise feasible\""], amt := "<= 100%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/ii", some 24⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"of no or only incidental benefit\""], amt := "<= 100%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "c", some 26⟩, rules := [{ kind := .power, who := "EDA", what := "provide additional Investment Rate criteria and standards", scope := "\"Federal Funding Opportunity announcements\"", quote := "" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 19, some 20, some 23, some 24, some 26] }
 
 noncomputable def c_s301_5 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s301.5»,
@@ -968,7 +968,7 @@ noncomputable def c_s306_3 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s306.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "EDA", what := "provide Investment Assistance generally not exceeding 12 to 18 months", amt := "12 to 18 months", quote := "EDA will provide Investment Assistance under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.3», "b", some 1⟩, rules := [{ kind := .power, who := "EDA", what := "waive local government cooperation requirement for regional/national Projects", refs := [⟨UsLaw.Cfr.T13.«s301.2», "b", some 1⟩], quote := "EDA may waive the requirement set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s306.3», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined in accordance with section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 16⟩], quote := "The Investment Rate for Investments under" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s306.3», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined in accordance with section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 22⟩], quote := "The Investment Rate for Investments under" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s306_4 : Coverage :=
@@ -993,7 +993,7 @@ noncomputable def c_s306_6 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "EDA", what := "provide Investment Assistance for period outlined in FFO", quote := "EDA will provide Investment Assistance under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "b", some 1⟩, rules := [{ kind := .power, who := "EDA", what := "waive local government cooperation requirement for regional/national Projects", refs := [⟨UsLaw.Cfr.T13.«s301.2», "b", some 1⟩], quote := "EDA may waive the requirement set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s306.6», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined under section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 16⟩], quote := "The Investment Rate for Investments under" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s306.6», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined under section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 22⟩], quote := "The Investment Rate for Investments under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "d", some 3⟩, rules := [{ kind := .duty, who := "Recipient", what := "allocate at least 80 percent funding to direct delivery", amt := "80 percent", quote := "At least 80 percent of EDA" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 

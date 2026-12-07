@@ -26,8 +26,6 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Guid.Y2001.«01-15455», "h4/p3", some 14⟩, ⟨UsLaw.Usc.T15.«s7106», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-15455», "h6/p9", some 38⟩, ⟨UsLaw.Cfr.T17.«s229.405», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-18261», "h3/p5", some 8⟩, ⟨UsLaw.Cfr.T17.«s210.2-01», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h9/p7", some 41⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y2001.«01-25022», "h11/p5", some 55⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-26321», "h3/p2", some 8⟩, ⟨UsLaw.Usc.T12.«s2607», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-28358», "h1/p1", some 1⟩, ⟨UsLaw.Cfr.T21.«s1306.04», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y2001.«01-28358», "h2/p7", some 9⟩, ⟨UsLaw.Cfr.T21.«s1306.04», "", none⟩⟩]

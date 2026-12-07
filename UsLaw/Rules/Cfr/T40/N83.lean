@@ -604,8 +604,8 @@ noncomputable def c_s50_14 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s50.14», "b/8/vii", some 53⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "not require case-specific justification outside boundaries", refs := [⟨UsLaw.Cfr.T40.«s49.2», "", none⟩], quote := "shall not require a State to" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s50.14», "b/8/viii", some 54⟩, rules := [{ kind := .duty, who := "State", what := "include sources, plan controls, and enforcement evidence", exc := ["wildfire, high wind, or stratospheric provisions apply"], refs := [⟨UsLaw.Cfr.T40.«s50.14», "c", some 64⟩], quote := "State must include the following components" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s50.14», "c", some 64⟩, rules := [{ kind := .duty, who := "State and political subdivisions", what := "notify public promptly when exceedance anticipated", refs := [⟨UsLaw.Cfr.T40.«s51.930», "a/1", some 1⟩], quote := "notify the public promptly whenever an" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s50.14», "c/3/iv/E", some 87⟩, rules := [{ kind := .duty, who := "State", what := "submit public comments and address disputed evidence", amt := "30 days", refs := [⟨UsLaw.Cfr.T40.«s50.14», "c", some 64⟩], quote := "submit the public comments it received" }] }],
-    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 25, some 26, some 27, some 43, some 44, some 45, some 50, some 51, some 52, some 53, some 54, some 64, some 87] }
+      { loc := ⟨UsLaw.Cfr.T40.«s50.14», "c/3/iv/E", some 93⟩, rules := [{ kind := .duty, who := "State", what := "submit public comments and address disputed evidence", amt := "30 days", refs := [⟨UsLaw.Cfr.T40.«s50.14», "c", some 64⟩], quote := "submit the public comments it received" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 25, some 26, some 27, some 43, some 44, some 45, some 50, some 51, some 52, some 53, some 54, some 64, some 93] }
 
 noncomputable def c_s50_15 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s50.15»,

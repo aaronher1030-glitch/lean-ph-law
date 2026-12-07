@@ -690,7 +690,7 @@ noncomputable def c_s350_5 : Coverage :=
 noncomputable def c_s350_6 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s350.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, rules := [{ kind := .effect, who := "direct deposit payments under 45 USC 231m or 352(e)", what := "subject to 31 CFR part 212", refs := [⟨UsLaw.Usc.T45.«s231m», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "e", some 50⟩], quote := "Payments that are covered by 45 U.S.C." },
+      { loc := ⟨UsLaw.Cfr.T20.«s350.6», "", none⟩, rules := [{ kind := .effect, who := "direct deposit payments under 45 USC 231m or 352(e)", what := "subject to 31 CFR part 212", refs := [⟨UsLaw.Usc.T45.«s231m», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "e", some 52⟩], quote := "Payments that are covered by 45 U.S.C." },
         { kind := .power, who := "Treasury and benefit agencies jointly", what := "amend this section only by joint rulemaking", refs := [⟨UsLaw.Cfr.T31.«s212.3», "", none⟩], quote := "may be amended only by a rulemaking" }] }],
     worded := [none] }
 
@@ -768,7 +768,7 @@ noncomputable def c_s355_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "a/3", some 10⟩, rules := [{ kind := .effect, who := "claim made to agent or fiscal intermediary", what := "considered made to authority, recipient, or party", quote := "A claim shall be considered made to" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "a/4", some 11⟩, rules := [{ kind := .effect, who := "claim for property, services, or money", what := "subject to penalty regardless of delivery or payment", quote := "subject to a civil penalty regardless of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "a/5", some 12⟩, rules := [{ kind := .penalty, who := "person liable under paragraph (a)(1)", what := "assessment up to twice claim amount where Government paid", amt := "<= 2 * claim", refs := [⟨UsLaw.Cfr.T20.«s355.3», "a/1", some 1⟩], quote := "shall also be subject to an assessment" },
-        { kind := .effect, who := "assessment under this paragraph", what := "in lieu of Government damages but not recovery of erroneous payments", refs := [⟨UsLaw.Usc.T45.«s231i», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "d", some 49⟩], quote := "Such assessment shall be in lieu of" }] },
+        { kind := .effect, who := "assessment under this paragraph", what := "in lieu of Government damages but not recovery of erroneous payments", refs := [⟨UsLaw.Usc.T45.«s231i», "", none⟩, ⟨UsLaw.Usc.T45.«s352», "d", some 51⟩], quote := "Such assessment shall be in lieu of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "b/1", some 14⟩, rules := [{ kind := .penalty, who := "person knowingly submitting certified false written statement", what := "civil penalty of not more than $5,000 per statement", exc := ["paragraph (c) applies"], amt := "<= $5,000", refs := [⟨UsLaw.Cfr.T20.«s355.3», "b/1/i", some 15⟩, ⟨UsLaw.Cfr.T20.«s355.3», "b/1/ii", some 18⟩, ⟨UsLaw.Cfr.T20.«s355.3», "c/1", some 22⟩], quote := "shall be subject, in addition to any" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "b/1/i", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s355.3», "b/1/i/A", some 16⟩, rules := [] },

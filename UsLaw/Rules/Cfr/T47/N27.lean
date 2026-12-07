@@ -30,7 +30,7 @@ noncomputable def c_s22_817 : Coverage :=
 noncomputable def c_s22_853 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s22.853»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s22.853», "", none⟩, rules := [{ kind := .prohibition, who := "any individual or entity", what := "hold controlling interest in licenses over 3 MHz spectrum", amt := "max 3 MHz", scope := "800 MHz commercial aviation bands", refs := [⟨UsLaw.Cfr.T47.«s22.857», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "c/2", some 24⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "c/5", some 56⟩], quote := "No individual or entity may hold" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s22.853», "", none⟩, rules := [{ kind := .prohibition, who := "any individual or entity", what := "hold controlling interest in licenses over 3 MHz spectrum", amt := "max 3 MHz", scope := "800 MHz commercial aviation bands", refs := [⟨UsLaw.Cfr.T47.«s22.857», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "c/2", some 24⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "c/5", some 58⟩], quote := "No individual or entity may hold" }] }],
     worded := [none] }
 
 noncomputable def c_s22_857 : Coverage :=
@@ -148,7 +148,7 @@ noncomputable def c_s22_882 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s22.882», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues not exceeding $15 million", amt := "$15,000,000", quote := "A very small business is an entity" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s22.882», "b", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s22.882», "b/1", some 4⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as small business", what := "use bidding credit of 15 percent", amt := "15%", quote := "may use a bidding credit of 15 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s22.882», "b/2", some 5⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as very small business", what := "use bidding credit of 25 percent", amt := "25%", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use a bidding credit of 25 percent" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s22.882», "b/2", some 5⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as very small business", what := "use bidding credit of 25 percent", amt := "25%", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use a bidding credit of 25 percent" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
 noncomputable def c_s22_900 : Coverage :=
@@ -884,7 +884,7 @@ noncomputable def c_s24_321 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s24.321», "a/1", some 1⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues max $40,000,000", amt := "$40,000,000", quote := "small business is an entity that" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.321», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues max $15,000,000", amt := "$15,000,000", quote := "very small business is an entity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s24.321», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as small or very small business", what := "use specified bidding credit", when := "after August 7, 2000", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use the bidding credit specified" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s24.321», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as small or very small business", what := "use specified bidding credit", when := "after August 7, 2000", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use the bidding credit specified" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.321», "c", some 4⟩, rules := [] }],
     worded := [some 1, some 2, some 3, some 4] }
 
@@ -1035,7 +1035,7 @@ noncomputable def c_s24_712 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s24.712»,
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s24.712», "a", some 0⟩, rules := [{ kind := .permission, who := "small business winning bidder", what := "use fifteen percent bidding credit", exc := ["closed bidding in auctions after March 23, 1999"], amt := "15 percent", refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/1", some 2⟩], quote := "may use a bidding credit of fifteen" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s24.712», "b", some 1⟩, rules := [{ kind := .permission, who := "very small business winning bidder", what := "use twenty-five percent bidding credit", exc := ["closed bidding in auctions after March 23, 1999"], amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "may use a bidding credit of twenty-five" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s24.712», "b", some 1⟩, rules := [{ kind := .permission, who := "very small business winning bidder", what := "use twenty-five percent bidding credit", exc := ["closed bidding in auctions after March 23, 1999"], amt := "25 percent", refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "may use a bidding credit of twenty-five" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.712», "c", some 2⟩, rules := [] }],
     worded := [some 0, some 1, some 2] }
 
@@ -1058,7 +1058,7 @@ noncomputable def c_s24_717 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s24.717»,
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s24.717», "a", some 0⟩, rules := [{ kind := .right, who := "winning bidder", what := "use bidding credit of fifteen percent", exc := ["won in closed bidding after March 23, 1999"], refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s24.717», "b", some 1⟩, rules := [{ kind := .right, who := "winning bidder", what := "use bidding credit of twenty-five percent", exc := ["won in closed bidding after March 23, 1999"], refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 95⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s24.717», "b", some 1⟩, rules := [{ kind := .right, who := "winning bidder", what := "use bidding credit of twenty-five percent", exc := ["won in closed bidding after March 23, 1999"], refs := [⟨UsLaw.Cfr.T47.«s24.720», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/2/ii", some 97⟩], quote := "" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s24_720 : Coverage :=
@@ -1082,7 +1082,7 @@ noncomputable def c_s24_720 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "f/2/i", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "f/2/ii", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "f/3", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s24.720», "f/4", some 21⟩, rules := [{ kind := .definition, who := "person", what := "person under 15 U.S.C. 78(m) including commonly controlled investors", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/5", some 56⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s24.720», "f/4", some 21⟩, rules := [{ kind := .definition, who := "person", what := "person under 15 U.S.C. 78(m) including commonly controlled investors", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "c/5", some 58⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "g/1", some 23⟩, rules := [{ kind := .definition, who := "qualifying investor", what := "control group member whose revenues and assets satisfy limits", refs := [⟨UsLaw.Cfr.T47.«s24.709», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s24.720», "b", some 1⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "g/2", some 24⟩, rules := [{ kind := .procedure, who := "Commission", what := "determine qualifying investor indirect equity by successive multiplication", refs := [⟨UsLaw.Cfr.T47.«s24.709», "b/1/v", some 28⟩, ⟨UsLaw.Cfr.T47.«s24.709», "b/1/vi", some 39⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s24.720», "g/3", some 25⟩, rules := [{ kind := .definition, who := "qualifying investor", what := "control group member whose gross revenues and assets satisfy § 24.709(a)", scope := "§ 24.709(b)(1)(v)(A)(3), § 24.709(b)(1)(vi)(A)(3)", refs := [⟨UsLaw.Cfr.T47.«s24.709», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s24.709», "b/1/v/A/3", some 32⟩, ⟨UsLaw.Cfr.T47.«s24.709», "b/1/vi/A/3", some 43⟩], quote := "" }] },

@@ -113,7 +113,7 @@ noncomputable def c_s21_5137 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s21.5137», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5137», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5137», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5137», "b", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "charge entitlement by dividing amount paid by monthly full-time amount", refs := [⟨UsLaw.Cfr.T38.«s21.5137», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s21.5138», "c", some 7⟩], quote := "VA will make a charge against" }] }],
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5137», "b", some 4⟩, rules := [{ kind := .duty, who := "VA", what := "charge entitlement by dividing amount paid by monthly full-time amount", refs := [⟨UsLaw.Cfr.T38.«s21.5137», "a", some 0⟩, ⟨UsLaw.Cfr.T38.«s21.5138», "c", some 45⟩], quote := "VA will make a charge against" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s21_5138 : Coverage :=
@@ -121,13 +121,13 @@ noncomputable def c_s21_5138 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "", none⟩, rules := [{ kind := .duty, who := "VA", what := "compute benefit payments and monthly rates under this section", exc := ["§§ 21.5136(b)(1) or 21.5137(a) applies"], refs := [⟨UsLaw.Cfr.T38.«s21.5136», "b/1", some 8⟩, ⟨UsLaw.Cfr.T38.«s21.5137», "a", some 0⟩], quote := "VA will compute benefit payments and" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/1", some 1⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for residence training equals formula result", quote := "For residence training, VA will compute" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/2", some 2⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for correspondence training equals formula result", quote := "For correspondence training, VA will compute" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/3", some 3⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for apprenticeship/on-job training equals formula result", quote := "For apprenticeship and other on-job training" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/4", some 4⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for cooperative training equals formula result", quote := "For cooperative training, VA will compute" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/5", some 5⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for flight training equals formula result", quote := "For flight training, VA will compute" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "b", some 6⟩, rules := [{ kind := .effect, who := "VA", what := "benefit payment equals formula result", refs := [⟨UsLaw.Usc.T38.«s3231», "", none⟩], quote := "Under this section, VA will compute" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "c", some 7⟩, rules := [{ kind := .effect, who := "VA", what := "monthly residence rate computed using 1, .75, .5, or .25 factor", refs := [⟨UsLaw.Cfr.T38.«s21.5138», "b", some 6⟩], quote := "compute the monthly rates of payment" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/2", some 7⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for correspondence training equals formula result", quote := "For correspondence training, VA will compute" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/3", some 18⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for apprenticeship/on-job training equals formula result", quote := "For apprenticeship and other on-job training" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/4", some 22⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for cooperative training equals formula result", quote := "For cooperative training, VA will compute" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "a/5", some 28⟩, rules := [{ kind := .effect, who := "VA", what := "entitlement factor for flight training equals formula result", quote := "For flight training, VA will compute" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "b", some 31⟩, rules := [{ kind := .effect, who := "VA", what := "benefit payment equals formula result", refs := [⟨UsLaw.Usc.T38.«s3231», "", none⟩], quote := "Under this section, VA will compute" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5138», "c", some 45⟩, rules := [{ kind := .effect, who := "VA", what := "monthly residence rate computed using 1, .75, .5, or .25 factor", refs := [⟨UsLaw.Cfr.T38.«s21.5138», "b", some 31⟩], quote := "compute the monthly rates of payment" }] }],
+    worded := [none, some 1, some 7, some 18, some 22, some 28, some 31, some 45] }
 
 noncomputable def c_s21_5139 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s21.5139»,
@@ -142,7 +142,7 @@ noncomputable def c_s21_5139 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/1/ii", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/1/ii/A", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/1/ii/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/2", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "monthly rate payable is lesser of prorated costs or § 21.5138(c)", refs := [⟨UsLaw.Cfr.T38.«s21.5138», "c", some 7⟩, ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/ii", some 12⟩], quote := "monthly rate of educational assistance allowance" }] },
+      { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/2", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "monthly rate payable is lesser of prorated costs or § 21.5138(c)", refs := [⟨UsLaw.Cfr.T38.«s21.5138», "c", some 45⟩, ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/ii", some 12⟩], quote := "monthly rate of educational assistance allowance" }] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/i", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T38.«s21.5139», "b/2/ii", some 12⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }

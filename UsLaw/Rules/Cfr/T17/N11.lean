@@ -1662,7 +1662,7 @@ noncomputable def c_s202_3 : Coverage :=
         { kind := .duty, who := "Commission", what := "grant registration or institute denial proceedings", when := "\"Within 45 days of the date of the filing\"", quote := "" },
         { kind := .effect, who := "transfer agent application", what := "becomes effective", when := "\"within 30 days after receipt of the application\"", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s202.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "grant registration or institute denial proceedings for exchange", when := "\"Within 90 days of the date of publication\"", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s202.3», "b/3", some 4⟩, rules := [{ kind := .power, who := "Division of Trading and Markets", what := "return defective exchange registration notice forms", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 58⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s202.3», "b/3", some 4⟩, rules := [{ kind := .power, who := "Division of Trading and Markets", what := "return defective exchange registration notice forms", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 60⟩], quote := "" }] }],
     worded := [some 0, some 2, some 3, some 4] }
 
 noncomputable def c_s202_3a : Coverage :=

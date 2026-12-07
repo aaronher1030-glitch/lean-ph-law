@@ -1412,7 +1412,7 @@ noncomputable def c_s141_1 : Coverage :=
 noncomputable def c_s141_10 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s141.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s141.10», "", none⟩, rules := [{ kind := .definition, who := "Citizen of a foreign nation", what := "non-US individual, foreign-controlled entity, or foreign corporation meeting specified criteria", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s141.10», "", none⟩, rules := [{ kind := .definition, who := "Citizen of a foreign nation", what := "non-US individual, foreign-controlled entity, or foreign corporation meeting specified criteria", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s141.10», "1", some 0⟩, rules := [{ kind := .definition, who := "Citizens of the United States", what := "native born, derivative, or fully naturalized United States citizen", quote := "one who is a native born, derivative" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s141.10», "2", some 1⟩, rules := [{ kind := .definition, who := "Citizens of the United States", what := "partnership, company, or association with 50% or more US controlling interest", amt := "50%", quote := "partnership, unincorporated company, or association, one" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s141.10», "3", some 2⟩, rules := [{ kind := .definition, who := "Citizens of the United States", what := "corporation incorporated under laws of United States or State", quote := "corporation, one which is incorporated under" }] }],

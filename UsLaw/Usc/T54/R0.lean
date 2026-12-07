@@ -527,7 +527,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Usc.T54.«s306102», "b/2", some 3⟩, ⟨UsLaw.Usc.T54.«s306108», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T54.«s306102», "b/5", some 6⟩, ⟨UsLaw.Usc.T54.«s306108», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T54.«s306102», "b/5/A", some 7⟩, ⟨UsLaw.Usc.T54.«s304108», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Usc.T54.«s306102», "b/5/C", some 9⟩, ⟨UsLaw.Usc.T25.«s3002», "c", some 7⟩⟩,
+  ⟨⟨UsLaw.Usc.T54.«s306102», "b/5/C", some 9⟩, ⟨UsLaw.Usc.T25.«s3002», "c", some 9⟩⟩,
   ⟨⟨UsLaw.Usc.T54.«s306103», "2", some 1⟩, ⟨UsLaw.Usc.T54.«s302107», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T54.«s306104», "", none⟩, ⟨UsLaw.Usc.T54.«s304108», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Usc.T54.«s306104», "", none⟩, ⟨UsLaw.Usc.T54.«s306101», "c", some 5⟩⟩,

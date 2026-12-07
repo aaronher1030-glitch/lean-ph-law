@@ -764,8 +764,8 @@ noncomputable def c_s47_17 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s47.17»,
     items := [
       { loc := ⟨UsLaw.Cfr.T14.«s47.17», "a", some 0⟩, rules := [{ kind := .effect, who := "fee", what := "set fees for applications under this part", quote := "The fees for applications under this" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s47.17», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with proper fee", quote := "Each application must be accompanied by" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T14.«s47.17», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany application with proper fee", quote := "Each application must be accompanied by" }] }],
+    worded := [some 0, some 8] }
 
 noncomputable def c_s47_19 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s47.19»,
@@ -1242,9 +1242,9 @@ noncomputable def c_s49_15 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s49.15»,
     items := [
       { loc := ⟨UsLaw.Cfr.T14.«s49.15», "a", some 0⟩, rules := [{ kind := .effect, who := "submitter", what := "recording fees charged per aircraft, engine, propeller, or location", amt := "$5.00", quote := "fees charged for recording conveyances under this part" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s49.15», "b", some 1⟩, rules := [{ kind := .exemption, who := "bill of sale submitter", what := "no fee for recording bill of sale accompanying Part 47 application", quote := "no fee for recording a bill of sale" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s49.15», "c", some 2⟩, rules := [{ kind := .duty, who := "conveyance submitter", what := "accompany conveyance with proper fee payable by check or money order", refs := [⟨UsLaw.Cfr.T14.«s49.15», "a", some 0⟩], quote := "conveyance must be accompanied by the proper fee" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T14.«s49.15», "b", some 4⟩, rules := [{ kind := .exemption, who := "bill of sale submitter", what := "no fee for recording bill of sale accompanying Part 47 application", quote := "no fee for recording a bill of sale" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s49.15», "c", some 5⟩, rules := [{ kind := .duty, who := "conveyance submitter", what := "accompany conveyance with proper fee payable by check or money order", refs := [⟨UsLaw.Cfr.T14.«s49.15», "a", some 0⟩], quote := "conveyance must be accompanied by the proper fee" }] }],
+    worded := [some 0, some 4, some 5] }
 
 noncomputable def c_s49_17 : Coverage :=
   { sec := UsLaw.Cfr.T14.«s49.17»,

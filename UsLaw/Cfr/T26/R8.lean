@@ -337,7 +337,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/14", some 20⟩, ⟨UsLaw.Cfr.T26.«s1.59A-1», "b/1", some 2⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/16", some 22⟩, ⟨UsLaw.Usc.T26.«s26», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/i/B", some 26⟩, ⟨UsLaw.Usc.T26.«s267», "b", some 10⟩⟩,
-  ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/i/C", some 27⟩, ⟨UsLaw.Cfr.T26.«s1.482-1», "i/5", some 170⟩⟩,
+  ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/i/C", some 27⟩, ⟨UsLaw.Cfr.T26.«s1.482-1», "i/5", some 174⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/iii", some 31⟩, ⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/i", some 24⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/iii", some 31⟩, ⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/ii", some 28⟩⟩,
   ⟨⟨UsLaw.Cfr.T26.«s1.59A-1», "b/17/iii", some 31⟩, ⟨UsLaw.Usc.T26.«s318», "", none⟩⟩,

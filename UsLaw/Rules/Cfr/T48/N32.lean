@@ -1461,10 +1461,10 @@ noncomputable def c_s32_904 : Coverage :=
         { kind := .effect, who := "collected interest", what := "reverts to United States Treasury", quote := "Amounts collected in accordance with these" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.904», "e", some 49⟩, rules := [{ kind := .effect, who := "interim payments", what := "due 30 days after proper invoice receipt", scope := "cost-reimbursement service contracts", quote := "due date for making interim payments" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s32.904», "f", some 50⟩, rules := [{ kind := .effect, who := "payment", what := "due not later than specified day after delivery or invoice", quote := "Payment must be made as close" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g/1", some 52⟩, rules := [{ kind := .permission, who := "payment office", what := "pay entire mixed invoice on earliest due date", cond := ["mixed invoice received"], quote := "Pay the entire invoice on the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g/2", some 53⟩, rules := [{ kind := .permission, who := "payment office", what := "split mixed invoice payments by applicable due dates", cond := ["mixed invoice received"], quote := "Split invoice payments, making payments by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
+      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g/1", some 56⟩, rules := [{ kind := .permission, who := "payment office", what := "pay entire mixed invoice on earliest due date", cond := ["mixed invoice received"], quote := "Pay the entire invoice on the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s32.904», "g/2", some 57⟩, rules := [{ kind := .permission, who := "payment office", what := "split mixed invoice payments by applicable due dates", cond := ["mixed invoice received"], quote := "Split invoice payments, making payments by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 55, some 56, some 57] }
 
 noncomputable def c_s32_905 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s32.905»,

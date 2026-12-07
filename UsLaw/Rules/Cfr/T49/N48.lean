@@ -2176,8 +2176,8 @@ noncomputable def c_s572_171 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "parts in Parts/Drawing List, Part 572 Subpart T", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "drawings and specifications in Parts List and Drawings", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s572.171», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Hybrid III 10-year-old Child Test Dummy", what := "defined by PADI procedures manual and assemblies listed in Table A", refs := [⟨UsLaw.Cfr.T49.«s572.170», "", none⟩], quote := "defined by drawings and specifications containing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "b", some 4⟩, rules := [{ kind := .duty, who := "test dummy", what := "conform to this Subpart in every respect before use", when := "before use in any test", quote := "conforms to this Subpart in every respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T49.«s572.171», "b", some 12⟩, rules := [{ kind := .duty, who := "test dummy", what := "conform to this Subpart in every respect before use", when := "before use in any test", quote := "conforms to this Subpart in every respect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 12] }
 
 noncomputable def c_s572_172 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s572.172»,

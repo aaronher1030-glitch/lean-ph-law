@@ -7,7 +7,7 @@ open UsLaw
 noncomputable def «s221.65» : Sec := ⟨"/us/cfr/t46/s221.65", .inForce, []⟩
 noncomputable def «s221.67» : Sec := ⟨"/us/cfr/t46/s221.67", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("a/5", .inForce), ("a/6", .inForce), ("a/7", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce)]⟩
 noncomputable def «s221.69» : Sec := ⟨"/us/cfr/t46/s221.69", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
-noncomputable def «s221.7» : Sec := ⟨"/us/cfr/t46/s221.7", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s221.7» : Sec := ⟨"/us/cfr/t46/s221.7", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/1/i", .inForce), ("b/1/i/A", .inForce), ("b/1/i/B", .inForce), ("b/1/ii", .inForce), ("b/1/iii", .inForce), ("b/1/iv", .inForce), ("b/2", .inForce), ("b/2/i", .inForce), ("b/2/ii", .inForce), ("b/2/iii", .inForce), ("c", .inForce), ("d", .inForce)]⟩
 noncomputable def «s221.71» : Sec := ⟨"/us/cfr/t46/s221.71", .inForce, [("a", .inForce), ("b", .inForce)]⟩
 noncomputable def «s221.73» : Sec := ⟨"/us/cfr/t46/s221.73", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("b/5", .inForce), ("b/6", .inForce), ("c", .inForce), ("d", .inForce)]⟩
 noncomputable def «s221.75» : Sec := ⟨"/us/cfr/t46/s221.75", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
@@ -144,7 +144,7 @@ noncomputable def «s28.120» : Sec := ⟨"/us/cfr/t46/s28.120", .inForce, [("a"
 noncomputable def «s28.125» : Sec := ⟨"/us/cfr/t46/s28.125", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
 noncomputable def «s28.130» : Sec := ⟨"/us/cfr/t46/s28.130", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("d", .inForce)]⟩
 noncomputable def «s28.135» : Sec := ⟨"/us/cfr/t46/s28.135", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
-noncomputable def «s28.140» : Sec := ⟨"/us/cfr/t46/s28.140", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s28.140» : Sec := ⟨"/us/cfr/t46/s28.140", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("d", .inForce), ("d/1", .inForce), ("d/2", .inForce), ("d/3", .inForce), ("d/4", .inForce), ("d/5", .inForce), ("d/6", .inForce), ("d/7", .inForce), ("d/8", .inForce), ("d/9", .inForce), ("d/10", .inForce)]⟩
 noncomputable def «s28.145» : Sec := ⟨"/us/cfr/t46/s28.145", .inForce, []⟩
 noncomputable def «s28.150» : Sec := ⟨"/us/cfr/t46/s28.150", .inForce, []⟩
 noncomputable def «s28.155» : Sec := ⟨"/us/cfr/t46/s28.155", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce)]⟩

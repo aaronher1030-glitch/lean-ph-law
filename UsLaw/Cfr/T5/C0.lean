@@ -45,7 +45,6 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T5.«s550.1104», "j", some 37⟩, ⟨UsLaw.Cfr.T5.«s550.1104», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1109», "a/5", some 5⟩, ⟨UsLaw.Cfr.T5.«s550.1104», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s550.1407», "a/1", some 1⟩, ⟨UsLaw.Cfr.T5.«s550.1407», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T5.«s550.1623», "b/1", some 9⟩, ⟨UsLaw.Cfr.T5.«s550.1623», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s591.307», "g", some 6⟩, ⟨UsLaw.Cfr.T5.«s591.304», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s630.401», "b", some 10⟩, ⟨UsLaw.Cfr.T5.«s630.401», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T5.«s630.1006», "d", some 7⟩, ⟨UsLaw.Cfr.T5.«s630.1006», "", none⟩⟩,

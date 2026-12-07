@@ -41,8 +41,8 @@ noncomputable def c_s3186_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s3186.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance in 2 CFR part 182", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s3186.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance as supplemented by this part", quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s3186.30», "c", some 2⟩, rules := [{ kind := .effect, who := "Institute of Museum and Library Services", what := "unsupplemented OMB guidance policies and procedures apply", quote := "IMLS policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s3186.30», "c", some 6⟩, rules := [{ kind := .effect, who := "Institute of Museum and Library Services", what := "unsupplemented OMB guidance policies and procedures apply", quote := "IMLS policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s3186_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s3186.300»,
@@ -296,8 +296,8 @@ noncomputable def c_s3256_110 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s3256.110», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "follow policies and procedures in OMB guidance subparts A-F", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s3256.110», "b", some 1⟩, rules := [{ kind := .duty, who := "covered entity", what := "follow supplemented OMB guidance for specified four sections", refs := [⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s3256.200», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s3256.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s3256.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩, ⟨UsLaw.Cfr.T2.«s3256.505», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s3256.110», "c", some 2⟩, rules := [{ kind := .effect, who := "NEA policies and procedures", what := "match OMB guidance for sections not listed in paragraph (b)", refs := [⟨UsLaw.Cfr.T2.«s3256.110», "b", some 1⟩], quote := "the NEA's policies and procedures are" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s3256.110», "c", some 6⟩, rules := [{ kind := .effect, who := "NEA policies and procedures", what := "match OMB guidance for sections not listed in paragraph (b)", refs := [⟨UsLaw.Cfr.T2.«s3256.110», "b", some 1⟩], quote := "the NEA's policies and procedures are" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s3256_200 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s3256.200»,
@@ -402,8 +402,8 @@ noncomputable def c_s3373_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s3373.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered entity", what := "follow policies and procedures in OMB guidance subparts A-F", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s3373.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered entity", what := "follow supplemented OMB guidance for specified four sections", refs := [⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s3373.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s3373.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s3373.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩, ⟨UsLaw.Cfr.T2.«s3373.505», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s3373.30», "c", some 2⟩, rules := [{ kind := .effect, who := "NEH policies and procedures", what := "match OMB guidance for sections not listed in paragraph (b)", refs := [⟨UsLaw.Cfr.T2.«s3373.30», "b", some 1⟩], quote := "NEH policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s3373.30», "c", some 6⟩, rules := [{ kind := .effect, who := "NEH policies and procedures", what := "match OMB guidance for sections not listed in paragraph (b)", refs := [⟨UsLaw.Cfr.T2.«s3373.30», "b", some 1⟩], quote := "NEH policies and procedures are the" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s3373_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s3373.300»,
@@ -916,8 +916,8 @@ noncomputable def c_s382_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s382.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow policies and procedures in 2 CFR part 182", quote := "You must follow the policies and procedures" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s382.30», "b", some 1⟩, rules := [{ kind := .duty, who := "covered person", what := "follow OMB guidance as supplemented by listed sections", refs := [⟨UsLaw.Cfr.T2.«s382.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s382.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s382.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s382.505», "", none⟩], quote := "you must follow the policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s382.30», "c", some 2⟩, rules := [{ kind := .effect, who := "HHS", what := "policies and procedures match unsupplemented OMB guidance", quote := "HHS policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s382.30», "c", some 6⟩, rules := [{ kind := .effect, who := "HHS", what := "policies and procedures match unsupplemented OMB guidance", quote := "HHS policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s382_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s382.300»,

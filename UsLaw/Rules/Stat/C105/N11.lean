@@ -473,7 +473,7 @@ noncomputable def c_33_s4629 : Coverage :=
 noncomputable def c_33_s4630 : Coverage :=
   { sec := UsLaw.Stat.C105.«33_s4630»,
     items := [
-      { loc := ⟨UsLaw.Stat.C105.«33_s4630», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "conduct study on hospital overhead and supervisory physician DME cost variations and reasons", refs := [⟨UsLaw.Stat.C105.«33_s4630», "a/1", some 1⟩, ⟨UsLaw.Stat.C105.«33_s4630», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 763⟩], quote := "shall conduct a study with respect to" }] },
+      { loc := ⟨UsLaw.Stat.C105.«33_s4630», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "conduct study on hospital overhead and supervisory physician DME cost variations and reasons", refs := [⟨UsLaw.Stat.C105.«33_s4630», "a/1", some 1⟩, ⟨UsLaw.Stat.C105.«33_s4630», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 770⟩], quote := "shall conduct a study with respect to" }] },
       { loc := ⟨UsLaw.Stat.C105.«33_s4630», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C105.«33_s4630», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C105.«33_s4630», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "report study results and legislative recommendations to appropriate congressional committees", when := "not later than 1 year after Aug. 5, 1997", refs := [⟨UsLaw.Stat.C105.«33_s4630», "a", some 0⟩], quote := "shall report the results of the study conducted" }] }],
@@ -483,8 +483,8 @@ noncomputable def c_33_s4644 : Coverage :=
   { sec := UsLaw.Stat.C105.«33_s4644»,
     items := [
       { loc := ⟨UsLaw.Stat.C105.«33_s4644», "a/2", some 0⟩, rules := [{ kind := .effect, who := "5 U.S.C. 801(a)(3)(A) and 802(a)", what := "deemed reference to 30 days for FY 1998 DRG rate publication", refs := [⟨UsLaw.Usc.T5.«s801», "a/3/A", some 21⟩, ⟨UsLaw.Usc.T5.«s802», "a", some 0⟩], quote := "deemed to be a reference to ‘30 days’" }] },
-      { loc := ⟨UsLaw.Stat.C105.«33_s4644», "b/2", some 1⟩, rules := [{ kind := .effect, who := "5 U.S.C. 801(a)(3)(A) and 802(a)", what := "deemed reference to 30 days for FY 1998 change factor publication", refs := [⟨UsLaw.Usc.T5.«s801», "a/3/A", some 21⟩, ⟨UsLaw.Usc.T5.«s802», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1395ww», "e/5/B", some 727⟩], quote := "deemed to be a reference to ‘30 days’" }] },
-      { loc := ⟨UsLaw.Stat.C105.«33_s4644», "c/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "shorten geographic reclassification deadlines for FY 1999 to permit final decision by June 15, 1998", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/10/C/ii", some 643⟩], quote := "shall shorten the deadlines under such section" }] }],
+      { loc := ⟨UsLaw.Stat.C105.«33_s4644», "b/2", some 1⟩, rules := [{ kind := .effect, who := "5 U.S.C. 801(a)(3)(A) and 802(a)", what := "deemed reference to 30 days for FY 1998 change factor publication", refs := [⟨UsLaw.Usc.T5.«s801», "a/3/A", some 21⟩, ⟨UsLaw.Usc.T5.«s802», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s1395ww», "e/5/B", some 734⟩], quote := "deemed to be a reference to ‘30 days’" }] },
+      { loc := ⟨UsLaw.Stat.C105.«33_s4644», "c/2", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Health and Human Services", what := "shorten geographic reclassification deadlines for FY 1999 to permit final decision by June 15, 1998", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/10/C/ii", some 650⟩], quote := "shall shorten the deadlines under such section" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_33_s4705 : Coverage :=

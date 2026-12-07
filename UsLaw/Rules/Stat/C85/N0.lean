@@ -298,7 +298,7 @@ noncomputable def c_315 : Coverage :=
 noncomputable def c_316_s14 : Coverage :=
   { sec := UsLaw.Stat.C85.«316_s14»,
     items := [
-      { loc := ⟨UsLaw.Stat.C85.«316_s14», "", none⟩, rules := [{ kind := .effect, who := "definitions in section 101(a) and (b) of INA", what := "apply to specified sections of Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "b", some 253⟩], quote := "definitions contained in subsections (a) and (b)" }] }],
+      { loc := ⟨UsLaw.Stat.C85.«316_s14», "", none⟩, rules := [{ kind := .effect, who := "definitions in section 101(a) and (b) of INA", what := "apply to specified sections of Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "b", some 255⟩], quote := "definitions contained in subsections (a) and (b)" }] }],
     worded := [none] }
 
 noncomputable def c_320_s3 : Coverage :=
@@ -526,13 +526,13 @@ noncomputable def c_508_s21 : Coverage :=
 noncomputable def c_508_s22 : Coverage :=
   { sec := UsLaw.Stat.C85.«508_s22»,
     items := [
-      { loc := ⟨UsLaw.Stat.C85.«508_s22», "", none⟩, rules := [{ kind := .effect, who := "/us/act/1952-06-27/s101/a/36", what := "amended: deleting the word ‘Alaska,’", refs := [⟨UsLaw.Usc.T8.«s1101», "a/36", some 178⟩], quote := "Section 101(a)(36) of the Immigration and" }] }],
+      { loc := ⟨UsLaw.Stat.C85.«508_s22», "", none⟩, rules := [{ kind := .effect, who := "/us/act/1952-06-27/s101/a/36", what := "amended: deleting the word ‘Alaska,’", refs := [⟨UsLaw.Usc.T8.«s1101», "a/36", some 180⟩], quote := "Section 101(a)(36) of the Immigration and" }] }],
     worded := [none] }
 
 noncomputable def c_508_s23 : Coverage :=
   { sec := UsLaw.Stat.C85.«508_s23»,
     items := [
-      { loc := ⟨UsLaw.Stat.C85.«508_s23», "", none⟩, rules := [{ kind := .effect, who := "/us/act/1952-06-27/s212/d/7", what := "amended: deleting the word ‘Alaska,’", refs := [⟨UsLaw.Usc.T8.«s1182», "d/7", some 272⟩], quote := "first sentence of section 212(d)(7) of" }] }],
+      { loc := ⟨UsLaw.Stat.C85.«508_s23», "", none⟩, rules := [{ kind := .effect, who := "/us/act/1952-06-27/s212/d/7", what := "amended: deleting the word ‘Alaska,’", refs := [⟨UsLaw.Usc.T8.«s1182», "d/7", some 277⟩], quote := "first sentence of section 212(d)(7) of" }] }],
     worded := [none] }
 
 noncomputable def c_508_s24 : Coverage :=

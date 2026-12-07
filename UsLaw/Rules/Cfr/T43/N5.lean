@@ -378,8 +378,8 @@ noncomputable def c_s3504_10 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3504.10»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s3504.10», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant", what := "pay specified document processing fees", refs := [⟨UsLaw.Cfr.T43.«s3508.14», "", none⟩, ⟨UsLaw.Cfr.T43.«s3508.21», "", none⟩], quote := "table shows fees for various documents" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3504.10», "b", some 1⟩, rules := [{ kind := .effect, who := "exploration license applicant", what := "fees for exploration licenses are administered under part 2920", quote := "Fees for exploration licenses are not administered" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3504.10», "b", some 14⟩, rules := [{ kind := .effect, who := "exploration license applicant", what := "fees for exploration licenses are administered under part 2920", quote := "Fees for exploration licenses are not administered" }] }],
+    worded := [some 0, some 14] }
 
 noncomputable def c_s3504_11 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3504.11»,

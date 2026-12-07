@@ -282,8 +282,8 @@ noncomputable def c_s319_702 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T9.«s319.702», "a", some 0⟩, rules := [{ kind := .definition, who := "lard", what := "fat rendered from clean sound swine edible tissues", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s319.702», "b", some 1⟩, rules := [{ kind := .permission, who := "person preparing lard", what := "harden lard or use refined or deodorized lard", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T9.«s319.702», "c", some 2⟩, rules := [{ kind := .duty, who := "person labeling lard or leaf lard", what := "ensure product meets identity and quality characteristics", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T9.«s319.702», "d", some 3⟩, rules := [{ kind := .permission, who := "person processing lard", what := "further process noncompliant lard to achieve specified characteristics", cond := ["lard is sound and complies with (a)"], refs := [⟨UsLaw.Cfr.T9.«s319.702», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s319.702», "c", some 2⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T9.«s319.702», "d", some 9⟩, rules := [{ kind := .permission, who := "person processing lard", what := "further process noncompliant lard to achieve specified characteristics", cond := ["lard is sound and complies with (a)"], refs := [⟨UsLaw.Cfr.T9.«s319.702», "a", some 0⟩, ⟨UsLaw.Cfr.T9.«s319.702», "c", some 2⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 9] }
 
 noncomputable def c_s319_703 : Coverage :=
   { sec := UsLaw.Cfr.T9.«s319.703»,

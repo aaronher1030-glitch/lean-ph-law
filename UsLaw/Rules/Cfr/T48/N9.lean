@@ -455,7 +455,7 @@ noncomputable def c_s22_502 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s22.502», "", none⟩, rules := [{ kind := .definition, who := "Construction", what := "construction, reconstruction, rehabilitation, modernization, alteration, conversion, extension, repair", quote := "Construction means construction, reconstruction, rehabilitation," },
         { kind := .definition, who := "Labor organization", what := "labor organization under 29 U.S.C. 152(5) with construction employees", refs := [⟨UsLaw.Usc.T29.«s152», "5", some 4⟩], quote := "Labor organization means a labor organization" },
         { kind := .definition, who := "Large-scale construction project", what := "Federal construction project in US estimated at $35M or more", amt := "$35,000,000", scope := "United States", quote := "Large-scale construction project means a Federal" },
-        { kind := .definition, who := "Project labor agreement", what := "pre-hire collective bargaining agreement establishing project terms and conditions", refs := [⟨UsLaw.Usc.T29.«s158», "f", some 28⟩], quote := "Project labor agreement means a pre-hire" }] }],
+        { kind := .definition, who := "Project labor agreement", what := "pre-hire collective bargaining agreement establishing project terms and conditions", refs := [⟨UsLaw.Usc.T29.«s158», "f", some 32⟩], quote := "Project labor agreement means a pre-hire" }] }],
     worded := [none] }
 
 noncomputable def c_s22_503 : Coverage :=

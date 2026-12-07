@@ -354,7 +354,7 @@ noncomputable def c_s200_507 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "b/4/i", some 11⟩, rules := [{ kind := .duty, who := "auditor", what := "include opinion or disclaimer on program financial statements", quote := "An opinion (or disclaimer of opinion)" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "b/4/ii", some 12⟩, rules := [{ kind := .duty, who := "auditor", what := "include report describing scope and results of internal control testing", quote := "A report on internal control related" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "b/4/iii", some 13⟩, rules := [{ kind := .duty, who := "auditor", what := "include report and compliance opinion or disclaimer for Federal program", quote := "A report on compliance that includes" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.507», "b/4/iv", some 14⟩, rules := [{ kind := .duty, who := "auditor", what := "include schedule of findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 14⟩], quote := "A schedule of findings and questioned" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.507», "b/4/iv", some 14⟩, rules := [{ kind := .duty, who := "auditor", what := "include schedule of findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 15⟩], quote := "A schedule of findings and questioned" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "c/1", some 16⟩, rules := [{ kind := .procedure, who := "auditee", what := "submit audit within earlier of 30 days or nine months", exc := ["different period specified in audit guide"], refs := [⟨UsLaw.Cfr.T2.«s200.507», "c/2", some 17⟩, ⟨UsLaw.Cfr.T2.«s200.507», "c/3", some 18⟩], quote := "audit must be completed and submitted" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "c/2", some 17⟩, rules := [{ kind := .duty, who := "auditee", what := "electronically submit data collection form and guide reporting to FAC", cond := ["program-specific audit guide is available"], refs := [⟨UsLaw.Cfr.T2.«s200.512», "b", some 3⟩], quote := "auditee must electronically submit the data" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.507», "c/3", some 18⟩, rules := [{ kind := .duty, who := "auditee", what := "electronically submit data collection form, statements, and reports to FAC", cond := ["program-specific audit guide not available"], refs := [⟨UsLaw.Cfr.T2.«s200.512», "b", some 3⟩, ⟨UsLaw.Cfr.T2.«s200.507», "b/2", some 3⟩, ⟨UsLaw.Cfr.T2.«s200.507», "b/4", some 10⟩], quote := "auditee must electronically submit the data collection" }] },
@@ -547,7 +547,7 @@ noncomputable def c_s200_515 : Coverage :=
         { kind := .duty, who := "auditor", what := "decide fair presentation of federal award schedule", quote := "auditor must also decide whether" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "b", some 1⟩, rules := [{ kind := .duty, who := "auditor's report", what := "include internal control and compliance report", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d", some 3⟩], quote := "A report on internal control" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "c", some 2⟩, rules := [{ kind := .duty, who := "auditor's report", what := "include compliance and internal control report", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d", some 3⟩], quote := "A report on compliance for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d", some 3⟩, rules := [{ kind := .duty, who := "auditor's report", what := "include schedule of findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 13⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 14⟩], quote := "A schedule of findings and" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d", some 3⟩, rules := [{ kind := .duty, who := "auditor's report", what := "include schedule of findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/1", some 4⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 14⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 15⟩], quote := "A schedule of findings and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include type of report issued on GAAP", quote := "The type of report the" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include statement on internal control deficiencies", quote := "A statement about whether significant" }] },
@@ -557,13 +557,13 @@ noncomputable def c_s200_515 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/vi", some 10⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include statement on section 200.516(a) audit findings", refs := [⟨UsLaw.Cfr.T2.«s200.516», "a", some 0⟩], quote := "A statement as to whether" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/vii", some 11⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include identification of major programs", quote := "An identification of major programs" },
         { kind := .duty, who := "schedule of findings", what := "include dollar threshold distinguishing Type A/B programs", refs := [⟨UsLaw.Cfr.T2.«s200.518», "b/1", some 2⟩, ⟨UsLaw.Cfr.T2.«s200.518», "b/3", some 4⟩], quote := "The dollar threshold used to" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/ix", some 12⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include statement on low-risk auditee qualification", refs := [⟨UsLaw.Cfr.T2.«s200.520», "", none⟩], quote := "A statement as to whether" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 13⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include GAGAS-required financial statement findings", quote := "Findings relating to the financial" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 14⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include federal award findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.516», "a", some 0⟩], quote := "Findings and questioned costs for" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3/i", some 15⟩, rules := [{ kind := .duty, who := "auditor", what := "present related issues as single audit finding", quote := "must be presented as a" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3/ii", some 16⟩, rules := [{ kind := .duty, who := "auditor", what := "report overlapping findings in both schedule sections", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 13⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 14⟩], quote := "must be reported in both" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "e", some 17⟩, rules := [{ kind := .permission, who := "auditor", what := "combine section reporting with section 200.512(b) reporting", refs := [⟨UsLaw.Cfr.T2.«s200.512», "b", some 3⟩], quote := "Nothing in this part precludes" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/1/ix", some 13⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include statement on low-risk auditee qualification", refs := [⟨UsLaw.Cfr.T2.«s200.520», "", none⟩], quote := "A statement as to whether" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 14⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include GAGAS-required financial statement findings", quote := "Findings relating to the financial" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 15⟩, rules := [{ kind := .duty, who := "schedule of findings", what := "include federal award findings and questioned costs", refs := [⟨UsLaw.Cfr.T2.«s200.516», "a", some 0⟩], quote := "Findings and questioned costs for" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3/i", some 16⟩, rules := [{ kind := .duty, who := "auditor", what := "present related issues as single audit finding", quote := "must be presented as a" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "d/3/ii", some 17⟩, rules := [{ kind := .duty, who := "auditor", what := "report overlapping findings in both schedule sections", refs := [⟨UsLaw.Cfr.T2.«s200.515», "d/2", some 14⟩, ⟨UsLaw.Cfr.T2.«s200.515», "d/3", some 15⟩], quote := "must be reported in both" }] },
+      { loc := ⟨UsLaw.Cfr.T2.«s200.515», "e", some 18⟩, rules := [{ kind := .permission, who := "auditor", what := "combine section reporting with section 200.512(b) reporting", refs := [⟨UsLaw.Cfr.T2.«s200.512», "b", some 3⟩], quote := "Nothing in this part precludes" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s200_516 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s200.516»,
@@ -833,8 +833,8 @@ noncomputable def c_s2245_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s2245.30», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient or official", what := "follow OMB guidance in 2 CFR part 182 as implemented", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s2245.30», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "supplements four specified sections of OMB guidance in 2 CFR 182", refs := [⟨UsLaw.Cfr.T2.«s182.225», "a", some 0⟩, ⟨UsLaw.Cfr.T2.«s182.300», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s182.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s182.505», "", none⟩], quote := "this part supplements four sections of" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s2245.30», "c", some 2⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "Corporation policies are same as OMB guidance for unsupplemented sections", quote := "Corporation's policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s2245.30», "c", some 6⟩, rules := [{ kind := .effect, who := "OMB guidance", what := "Corporation policies are same as OMB guidance for unsupplemented sections", quote := "Corporation's policies and procedures are the" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s2245_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s2245.300»,
@@ -940,8 +940,8 @@ noncomputable def c_s2339_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s2339.30», "a", some 0⟩, rules := [{ kind := .duty, who := "covered person", what := "follow policies and procedures in 2 CFR part 182 as implemented", quote := "You must follow the policies and procedures" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s2339.30», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA guidance", what := "supplements four specific sections of 2 CFR part 182 as tabulated", quote := "this part supplements four sections of the" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s2339.30», "c", some 2⟩, rules := [{ kind := .effect, who := "SSA guidance", what := "SSA policies equal OMB guidance for unlisted sections", refs := [⟨UsLaw.Cfr.T2.«s2339.30», "b", some 1⟩], quote := "Our policies and procedures are the same" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s2339.30», "c", some 6⟩, rules := [{ kind := .effect, who := "SSA guidance", what := "SSA policies equal OMB guidance for unlisted sections", refs := [⟨UsLaw.Cfr.T2.«s2339.30», "b", some 1⟩], quote := "Our policies and procedures are the same" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s2339_400 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s2339.400»,
@@ -1218,8 +1218,8 @@ noncomputable def c_s2429_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s2429.30», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow policies and procedures in OMB guidance", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s2429.30», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow OMB guidance as supplemented by this part", refs := [⟨UsLaw.Cfr.T2.«s2429.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s2429.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s2429.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s2429.505», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s2429.30», "c", some 2⟩, rules := [{ kind := .effect, who := "HUD policies and procedures", what := "match OMB guidance for unsaved sections", refs := [⟨UsLaw.Cfr.T2.«s2429.30», "b", some 1⟩], quote := "HUD policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s2429.30», "c", some 6⟩, rules := [{ kind := .effect, who := "HUD policies and procedures", what := "match OMB guidance for unsaved sections", refs := [⟨UsLaw.Cfr.T2.«s2429.30», "b", some 1⟩], quote := "HUD policies and procedures are the" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s2429_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s2429.300»,

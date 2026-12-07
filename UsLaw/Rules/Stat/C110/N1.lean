@@ -985,7 +985,7 @@ noncomputable def c_340_s1 : Coverage :=
 noncomputable def c_340_s2 : Coverage :=
   { sec := UsLaw.Stat.C110.«340_s2»,
     items := [
-      { loc := ⟨UsLaw.Stat.C110.«340_s2», "d/1", some 1⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "promulgate final regulations treating specified deportable or inadmissible aliens as serious criminals", refs := [⟨UsLaw.Usc.T8.«s1231», "b/3/B/iii", some 66⟩, ⟨UsLaw.Usc.T8.«s1158», "b/2/A/iii", some 20⟩, ⟨UsLaw.Usc.T8.«s1227», "a/4/F", some 69⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/G", some 117⟩], quote := "Attorney General and the Secretary of Homeland" }] },
+      { loc := ⟨UsLaw.Stat.C110.«340_s2», "d/1", some 1⟩, rules := [{ kind := .duty, who := "Attorney General and Secretary of Homeland Security", what := "promulgate final regulations treating specified deportable or inadmissible aliens as serious criminals", refs := [⟨UsLaw.Usc.T8.«s1231», "b/3/B/iii", some 66⟩, ⟨UsLaw.Usc.T8.«s1158», "b/2/A/iii", some 20⟩, ⟨UsLaw.Usc.T8.«s1227», "a/4/F", some 69⟩, ⟨UsLaw.Usc.T8.«s1182», "a/3/G", some 121⟩], quote := "Attorney General and the Secretary of Homeland" }] },
       { loc := ⟨UsLaw.Stat.C110.«340_s2», "d/2", some 2⟩, rules := [{ kind := .exemption, who := "action to implement paragraph (1)", what := "exempt from APA, PRA, and other rulemaking laws", cond := ["compliance would impede expeditious implementation"], refs := [⟨UsLaw.Stat.C110.«340_s2», "d/1", some 1⟩], quote := "requirements of chapter 5 of title 5" }] }],
     worded := [some 1, some 2] }
 

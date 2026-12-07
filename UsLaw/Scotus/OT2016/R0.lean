@@ -124,8 +124,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2016.«15-1293», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1052», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2016.«16-309», "facts", some 0⟩, ⟨UsLaw.Usc.T18.«s1425», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2016.«16-309», "facts", some 0⟩, ⟨UsLaw.Usc.T18.«s1015», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2016.«16-309», "held/1", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "f/6", some 297⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2016.«16-327», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/43/B", some 187⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2016.«16-309», "held/1", some 1⟩, ⟨UsLaw.Usc.T8.«s1101», "f/6", some 299⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2016.«16-327», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/43/B", some 189⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2016.«16-327», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1227», "a/2/A/iii", some 29⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 

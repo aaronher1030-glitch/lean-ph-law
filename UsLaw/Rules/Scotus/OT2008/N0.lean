@@ -277,8 +277,8 @@ noncomputable def c_07_499 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "facts", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/a", some 2⟩, rules := [{ kind := .procedure, who := "federal courts", what := "remand to agency to address statutory ambiguity in first instance", cond := ["agency has not addressed matter placed primarily in agency hands"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 184⟩], quote := "ordinary rule is to remand" }] },
-      { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/b", some 3⟩, rules := [{ kind := .effect, who := "federal courts", what := "omission of voluntary in persecutor bar does not mandate denying duress defense", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 184⟩], quote := "does not control the BIA’s interpretation" }] },
+      { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/a", some 2⟩, rules := [{ kind := .procedure, who := "federal courts", what := "remand to agency to address statutory ambiguity in first instance", cond := ["agency has not addressed matter placed primarily in agency hands"], refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 186⟩], quote := "ordinary rule is to remand" }] },
+      { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/b", some 3⟩, rules := [{ kind := .effect, who := "federal courts", what := "omission of voluntary in persecutor bar does not mandate denying duress defense", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 186⟩], quote := "does not control the BIA’s interpretation" }] },
       { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/c", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2008.«07-499», "held/d", some 5⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
@@ -713,10 +713,10 @@ noncomputable def c_08_495 : Coverage :=
   { sec := UsLaw.Scotus.OT2008.«08-495»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "$10000 threshold refers to particular circumstances of crime commission", amt := "> $10,000", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 208⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "$10000 threshold refers to particular circumstances of crime commission", amt := "> $10,000", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 210⟩], quote := "" }] },
       { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held/a", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held/b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held/c", some 4⟩, rules := [{ kind := .procedure, who := "the Government", what := "government evidence of loss must meet clear and convincing standard", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 208⟩], quote := "meet a “clear and convincing” standard" }] }],
+      { loc := ⟨UsLaw.Scotus.OT2008.«08-495», "held/c", some 4⟩, rules := [{ kind := .procedure, who := "the Government", what := "government evidence of loss must meet clear and convincing standard", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/M/i", some 210⟩], quote := "meet a “clear and convincing” standard" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_08_5274 : Coverage :=

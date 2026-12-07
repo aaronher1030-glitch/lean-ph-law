@@ -209,7 +209,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Cfr.T32.«s761.14», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s761.14», "d", some 3⟩, ⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s761.15», "b", some 4⟩, ⟨UsLaw.Cfr.T32.«s761.9», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T32.«s761.15», "b/8", some 12⟩, ⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T32.«s761.15», "b/10", some 15⟩, ⟨UsLaw.Cfr.T32.«s761.15», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s761.20», "a", some 0⟩, ⟨UsLaw.Usc.T18.«s2152», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s761.20», "a/4", some 4⟩, ⟨UsLaw.Cfr.T32.«s761.20», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T32.«s761.20», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s2152», "", none⟩⟩,

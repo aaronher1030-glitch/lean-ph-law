@@ -519,7 +519,7 @@ noncomputable def c_s5_861 : Coverage :=
 noncomputable def c_s5_901 : Coverage :=
   { sec := UsLaw.Cfr.T24.«s5.901»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T24.«s5.901», "a", some 0⟩, rules := [{ kind := .other, who := "subpart", what := "applies to PHA criminal conviction background checks under section 6(q)", refs := [⟨UsLaw.Usc.T42.«s1437d», "q", some 156⟩], quote := "This subpart applies to criminal conviction" }] },
+      { loc := ⟨UsLaw.Cfr.T24.«s5.901», "a", some 0⟩, rules := [{ kind := .other, who := "subpart", what := "applies to PHA criminal conviction background checks under section 6(q)", refs := [⟨UsLaw.Usc.T42.«s1437d», "q", some 159⟩], quote := "This subpart applies to criminal conviction" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s5.901», "b", some 1⟩, rules := [{ kind := .other, who := "subpart", what := "applies to PHA sex offender registration information searches", refs := [⟨UsLaw.Usc.T42.«s13663», "", none⟩], quote := "This subpart applies to PHAs that" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s5.901», "c", some 2⟩, rules := [{ kind := .exemption, who := "searches", what := "subpart does not apply to records searches obtained from other sources", quote := "provisions of this subpart do not" }] }],
     worded := [some 0, some 1, some 2] }

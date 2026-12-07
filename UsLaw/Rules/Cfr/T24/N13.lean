@@ -1128,7 +1128,7 @@ noncomputable def c_s902_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T24.«s902.11», "c", some 6⟩, rules := [{ kind := .effect, who := "PHA", what := "designated substandard performer in respective indicator", cond := ["total PHAS score at least 60%", "score less than 60% in physical, financial, or management"], quote := "designated a substandard performer" },
         { kind := .duty, who := "HUD office", what := "require Corrective Action Plan", exc := ["deficiencies already addressed in current plan"], quote := "HUD office with jurisdiction over the" }] },
       { loc := ⟨UsLaw.Cfr.T24.«s902.11», "d/1", some 8⟩, rules := [{ kind := .effect, who := "PHA", what := "designated a troubled performer", cond := ["achieves overall PHAS score of less than 60 percent"], quote := "designated as a troubled performer" }] },
-      { loc := ⟨UsLaw.Cfr.T24.«s902.11», "d/2", some 9⟩, rules := [{ kind := .effect, who := "PHA receiving under 50% on Capital Fund", what := "designated troubled performer and subject to section 6(j)(4) sanctions", refs := [⟨UsLaw.Usc.T42.«s1437d», "j/2/A/i", some 52⟩, ⟨UsLaw.Usc.T42.«s1437d», "j/4", some 100⟩], quote := "designated as a troubled performer and" }] }],
+      { loc := ⟨UsLaw.Cfr.T24.«s902.11», "d/2", some 9⟩, rules := [{ kind := .effect, who := "PHA receiving under 50% on Capital Fund", what := "designated troubled performer and subject to section 6(j)(4) sanctions", refs := [⟨UsLaw.Usc.T42.«s1437d», "j/2/A/i", some 55⟩, ⟨UsLaw.Usc.T42.«s1437d», "j/4", some 103⟩], quote := "designated as a troubled performer and" }] }],
     worded := [none, some 1, some 2, some 4, some 5, some 6, some 8, some 9] }
 
 noncomputable def c_s902_111 : Coverage :=

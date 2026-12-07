@@ -437,7 +437,7 @@ noncomputable def c_s250_463 : Coverage :=
 noncomputable def c_s250_465 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.465»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit APM or End of Operations Report to Regional Supervisor", refs := [⟨UsLaw.Cfr.T30.«s250.465», "b", some 1⟩], quote := "submit an APM (form BSEE-0124)" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit APM or End of Operations Report to Regional Supervisor", refs := [⟨UsLaw.Cfr.T30.«s250.465», "b", some 4⟩], quote := "submit an APM (form BSEE-0124)" },
         { kind := .duty, who := "operator", what := "submit public information copy of form BSEE-0124 or BSEE-0125", quote := "submit a public information copy of" },
         { kind := .duty, who := "operator", what := "submit form BSEE-0124 or request oral approval to revise plan", cond := ["intending to revise plan, change equipment, plugback"], quote := "Submit form BSEE-0124 or request" },
         { kind := .duty, who := "operator", what := "receive District Manager approval before beginning revised operation", cond := ["intending to revise plan, change equipment, plugback"], quote := "Receive written or oral approval from" },
@@ -445,11 +445,11 @@ noncomputable def c_s250_465 : Coverage :=
         { kind := .duty, who := "operator", what := "immediately submit form BSEE-0124 with certified land surveyor plat", cond := ["determining final location, depth, kelly bushing elevation"], refs := [⟨UsLaw.Cfr.T30.«s250.412», "", none⟩], quote := "Immediately Submit a form BSEE-0124" },
         { kind := .duty, who := "operator", what := "submit forms BSEE-0124 and BSEE-0125 within 30 days after suspension", cond := ["moving drilling unit before completion"], amt := "<= 30 days", quote := "Submit forms BSEE-0124 and BSEE-0125" },
         { kind := .duty, who := "operator", what := "submit appropriate copies of well records", cond := ["moving drilling unit before completion"], quote := "Submit appropriate copies of the well" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed statement of proposed work and pay service fee", refs := [⟨UsLaw.Cfr.T30.«s250.125», "", none⟩], quote := "contain a detailed statement of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include well status, casing depths, total depth, and productive capability", quote := "include the present status of the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "submit End of Operations Report Form BSEE-0125 within 30 days", when := "within 30 days after completing work", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T30.«s250.744», "", none⟩], quote := "submit an End of Operations Report" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/1", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed statement of proposed work and pay service fee", refs := [⟨UsLaw.Cfr.T30.«s250.125», "", none⟩], quote := "contain a detailed statement of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include well status, casing depths, total depth, and productive capability", quote := "include the present status of the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.465», "b/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "submit End of Operations Report Form BSEE-0125 within 30 days", when := "within 30 days after completing work", amt := "<= 30 days", refs := [⟨UsLaw.Cfr.T30.«s250.744», "", none⟩], quote := "submit an End of Operations Report" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s250_470 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.470»,
@@ -811,20 +811,20 @@ noncomputable def c_s250_518 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.518», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure tubing string materials are appropriate for environment under NACE MR0175-2003", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "tubing string materials must be appropriate" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.518», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "ensure tubing string threaded connectors are appropriate for identified loads", refs := [⟨UsLaw.Cfr.T30.«s250.518», "a/1", some 1⟩], quote := "threaded connectors must be appropriate for" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.518», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "equip wells to monitor casing pressure according to chart", when := "when tree is installed", quote := "you must equip wells to monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "design and test wellhead, tree, and equipment under API 6A/17D", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "design and test the wellhead, tree" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "design and test wellhead, tree, and equipment under API 6A/17D", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "design and test the wellhead, tree" },
         { kind := .duty, who := "operator", what := "ensure wellhead, tree, and equipment exceed maximum anticipated surface pressure", quote := "equipment must have a pressure rating" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "equip newly completed dry trees with master valve and SSV", quote := "must be equipped with a minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "equip newly completed subsea wells with at least one USV", quote := "equipped with a minimum of one" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "tie back and seal at least two casing strings below tubing head", cond := ["newly completed well with mudline suspension conversion"], quote := "conversion to a subsea tree must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "install, maintain, and test safety equipment per subpart H", quote := "safety equipment in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/1", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "ensure uppermost packer and bridge plugs comply with ANSI/API Spec 11D1", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "permanently installed bridge plugs qualified as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/2", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer at depth exerting hydrostatic force over reservoir pressure", quote := "production packer must be set at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/3", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer as close as practically possible to perforated interval", quote := "set as close as practically possible" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/4", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer within cemented interval of selected casing", quote := "depth that is within the cemented" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "f", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "include description and calculations for production packer setting depth in APM", quote := "APM must include a description and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "g", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "have two independent center wellbore barriers before removing tree or well-control equipment", quote := "have two independent barriers, one being" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/1", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "equip newly completed dry trees with master valve and SSV", quote := "must be equipped with a minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/2", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "equip newly completed subsea wells with at least one USV", quote := "equipped with a minimum of one" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "c/3", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "tie back and seal at least two casing strings below tubing head", cond := ["newly completed well with mudline suspension conversion"], quote := "conversion to a subsea tree must" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "d", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "install, maintain, and test safety equipment per subpart H", quote := "safety equipment in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/1", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "ensure uppermost packer and bridge plugs comply with ANSI/API Spec 11D1", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "permanently installed bridge plugs qualified as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/2", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer at depth exerting hydrostatic force over reservoir pressure", quote := "production packer must be set at" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/3", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer as close as practically possible to perforated interval", quote := "set as close as practically possible" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "e/4", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "set production packer within cemented interval of selected casing", quote := "depth that is within the cemented" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "f", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "include description and calculations for production packer setting depth in APM", quote := "APM must include a description and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.518», "g", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "have two independent center wellbore barriers before removing tree or well-control equipment", quote := "have two independent barriers, one being" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
 noncomputable def c_s250_519 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.519»,
@@ -843,8 +843,8 @@ noncomputable def c_s250_521 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.521»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.521», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "perform casing diagnostic test within 30 days of observed pressure per table", when := "within 30 days after first observing", quote := "perform a casing diagnostic test within" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.521», "b", some 1⟩, rules := [{ kind := .exemption, who := "operator", what := "performing diagnostic pressure test on production casing under active gas lift", quote := "exempt from performing a diagnostic pressure" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.521», "b", some 4⟩, rules := [{ kind := .exemption, who := "operator", what := "performing diagnostic pressure test on production casing under active gas lift", quote := "exempt from performing a diagnostic pressure" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s250_522 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.522»,
@@ -1079,21 +1079,21 @@ noncomputable def c_s250_619 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.619», "a/3", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "ensure tubing threaded connectors suit identified loading", scope := "operations with tree removed", refs := [⟨UsLaw.Cfr.T30.«s250.619», "a/1", some 1⟩], quote := "threaded connectors must be appropriate for" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.619», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.619», "b/1", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "equip wells to monitor casing pressure per chart", when := "reinstalling tree", quote := "Equip wells to monitor for casing" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "b/2", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "follow casing pressure management requirements in subpart E", when := "reinstalling tree", quote := "Follow the casing pressure management requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "design and test wellhead, tree, and related equipment", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "design and test the wellhead, tree" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "b/2", some 9⟩, rules := [{ kind := .duty, who := "lessee", what := "follow casing pressure management requirements in subpart E", when := "reinstalling tree", quote := "Follow the casing pressure management requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "design and test wellhead, tree, and related equipment", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "design and test the wellhead, tree" },
         { kind := .duty, who := "lessee", what := "ensure wellhead and tree exceed shut-in tubing pressure", quote := "pressure rating greater than the shut-in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/1", some 8⟩, rules := [{ kind := .duty, who := "lessee", what := "equip dry trees with master valve and SSV", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 7⟩], quote := "equipped with a minimum of one" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/2", some 9⟩, rules := [{ kind := .duty, who := "lessee", what := "equip subsea production or injection wells with USV", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 7⟩], quote := "equipped with a minimum of one USV" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/3", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "tie back and seal minimum two casing strings", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 7⟩], quote := "minimum of two casing strings tied" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "d", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "install, maintain, and test safety equipment per subpart H", quote := "install, maintain, and test surface" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/1", some 13⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with ANSI/API Specification 11D1 for mechanical barriers", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 12⟩, ⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "comply with ANSI/API Specification 11D1" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/2", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer at depth balancing reservoir pressure", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 12⟩], quote := "production packer must be set at" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/3", some 15⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer as close as possible to perforations", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 12⟩], quote := "set as close as practically possible" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/4", some 16⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer within cemented interval of casing", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 12⟩], quote := "depth that is within the cemented" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "f", some 17⟩, rules := [{ kind := .duty, who := "lessee", what := "include packer setting depth description and calculations in APM", quote := "APM must include a description and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "g", some 18⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain two independent barriers in exposed center wellbore", when := "prior to removing tree or well-control equipment", quote := "must have two independent barriers" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/1", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "equip dry trees with master valve and SSV", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 10⟩], quote := "equipped with a minimum of one" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/2", some 12⟩, rules := [{ kind := .duty, who := "lessee", what := "equip subsea production or injection wells with USV", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 10⟩], quote := "equipped with a minimum of one USV" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "c/3", some 13⟩, rules := [{ kind := .duty, who := "lessee", what := "tie back and seal minimum two casing strings", refs := [⟨UsLaw.Cfr.T30.«s250.619», "c", some 10⟩], quote := "minimum of two casing strings tied" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "d", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "install, maintain, and test safety equipment per subpart H", quote := "install, maintain, and test surface" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/1", some 16⟩, rules := [{ kind := .duty, who := "lessee", what := "comply with ANSI/API Specification 11D1 for mechanical barriers", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 15⟩, ⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "comply with ANSI/API Specification 11D1" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/2", some 17⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer at depth balancing reservoir pressure", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 15⟩], quote := "production packer must be set at" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/3", some 18⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer as close as possible to perforations", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 15⟩], quote := "set as close as practically possible" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "e/4", some 19⟩, rules := [{ kind := .duty, who := "lessee", what := "set production packer within cemented interval of casing", cond := ["pull and reinstall packers or bridge plugs"], refs := [⟨UsLaw.Cfr.T30.«s250.619», "e", some 15⟩], quote := "depth that is within the cemented" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "f", some 20⟩, rules := [{ kind := .duty, who := "lessee", what := "include packer setting depth description and calculations in APM", quote := "APM must include a description and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.619», "g", some 21⟩, rules := [{ kind := .duty, who := "lessee", what := "maintain two independent barriers in exposed center wellbore", when := "prior to removing tree or well-control equipment", quote := "must have two independent barriers" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s250_620 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.620»,
@@ -1248,8 +1248,8 @@ noncomputable def c_s250_720 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/1/v", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/2", some 7⟩, rules := [{ kind := .power, who := "District Manager", what := "approve alternate procedures or barriers", refs := [⟨UsLaw.Cfr.T30.«s250.141», "", none⟩], quote := "District Manager may approve alternate procedures" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "well operator", what := "test according to § 250.734(b)(2)", when := "upon relatch of the BOP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/2", some 3⟩], quote := "must test according to § 250.734(b)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "well operator", what := "test according to § 250.734(b)(3)", when := "upon relatch of the LMRP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/3", some 4⟩], quote := "must test according to § 250.734(b)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "well operator", what := "test according to § 250.734(b)(2)", when := "upon relatch of the BOP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/2", some 19⟩], quote := "must test according to § 250.734(b)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "well operator", what := "test according to § 250.734(b)(3)", when := "upon relatch of the LMRP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/3", some 20⟩], quote := "must test according to § 250.734(b)(3)" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.720», "a/3/iii", some 11⟩, rules := [{ kind := .duty, who := "well operator", what := "submit revised permit with certification statement", when := "before resuming operations", quote := "submit a revised permit with a" },
         { kind := .prohibition, who := "well operator", what := "resume operations without District Manager approval", when := "unlatching BOP or LMRP", quote := "receive District Manager approval before resuming" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.720», "b", some 12⟩, rules := [{ kind := .prohibition, who := "well operator", what := "displace kill-weight fluid without approval", quote := "you must obtain approval from the" },
@@ -1272,27 +1272,27 @@ noncomputable def c_s250_720 : Coverage :=
 noncomputable def c_s250_721 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.721»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "a", some 0⟩, rules := [{ kind := .duty, who := "well operator", what := "test casing strings according to table", refs := [⟨UsLaw.Cfr.T30.«s250.721», "d", some 3⟩], quote := "test each casing string that extends" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "b", some 1⟩, rules := [{ kind := .duty, who := "well operator", what := "test drilling liner and liner-top", when := "before continuing operations", quote := "test each drilling liner and liner-top" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "c", some 2⟩, rules := [{ kind := .duty, who := "well operator", what := "test production liner to 500 psi above fracture pressure", amt := "500 psi", quote := "test each production liner and liner-top" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "d", some 3⟩, rules := [{ kind := .power, who := "District Manager", what := "approve or require other casing test pressures", quote := "District Manager may approve or require" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e/1", some 5⟩, rules := [{ kind := .duty, who := "well operator", what := "pressure test fully cased and cemented well", cond := ["planning to produce fully cased well"], when := "before perforating casing or liner", quote := "pressure test the entire well to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e/2", some 6⟩, rules := [{ kind := .duty, who := "well operator", what := "pressure test well before open-hole drilling", cond := ["planning open-hole completion"], when := "before drilling open-hole section", quote := "pressure test the entire well to maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "f", some 7⟩, rules := [{ kind := .prohibition, who := "well operator", what := "resume operations until satisfactory pressure test", quote := "may not resume operations until you" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "a", some 0⟩, rules := [{ kind := .duty, who := "well operator", what := "test casing strings according to table", refs := [⟨UsLaw.Cfr.T30.«s250.721», "d", some 6⟩], quote := "test each casing string that extends" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "b", some 4⟩, rules := [{ kind := .duty, who := "well operator", what := "test drilling liner and liner-top", when := "before continuing operations", quote := "test each drilling liner and liner-top" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "c", some 5⟩, rules := [{ kind := .duty, who := "well operator", what := "test production liner to 500 psi above fracture pressure", amt := "500 psi", quote := "test each production liner and liner-top" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "d", some 6⟩, rules := [{ kind := .power, who := "District Manager", what := "approve or require other casing test pressures", quote := "District Manager may approve or require" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e/1", some 8⟩, rules := [{ kind := .duty, who := "well operator", what := "pressure test fully cased and cemented well", cond := ["planning to produce fully cased well"], when := "before perforating casing or liner", quote := "pressure test the entire well to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "e/2", some 9⟩, rules := [{ kind := .duty, who := "well operator", what := "pressure test well before open-hole drilling", cond := ["planning open-hole completion"], when := "before drilling open-hole section", quote := "pressure test the entire well to maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "f", some 10⟩, rules := [{ kind := .prohibition, who := "well operator", what := "resume operations until satisfactory pressure test", quote := "may not resume operations until you" },
         { kind := .duty, who := "well operator", what := "submit PE-certified repair plans to District Manager", cond := ["pressure declines >10% in 30 minutes"], quote := "submit to the District Manager for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g", some 8⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test", scope := "subsea BOP stack or mudline suspension", refs := [⟨UsLaw.Cfr.T30.«s250.721», "g/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s250.721», "g/2", some 10⟩], quote := "perform a negative pressure test on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/1", some 9⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test on final string", when := "after second barrier, before completion", quote := "perform a negative pressure test on your final" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/2", some 10⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test", when := "prior to unlatching BOP", quote := "perform a negative pressure test prior" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/3", some 11⟩, rules := [{ kind := .power, who := "District Manager", what := "require additional negative pressure tests", quote := "District Manager may require you to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/4", some 12⟩, rules := [{ kind := .duty, who := "well operator", what := "submit negative pressure test procedures for approval", quote := "submit for approval with your APD" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/5", some 13⟩, rules := [{ kind := .duty, who := "well operator", what := "document test results and provide to BSEE", quote := "document all your test results and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6", some 14⟩, rules := [{ kind := .duty, who := "well operator", what := "immediately investigate failed negative pressure test indication", quote := "immediately investigate the cause" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6/i", some 15⟩, rules := [{ kind := .duty, who := "well operator", what := "correct problem and notify District Manager", cond := ["negative pressure test failure confirmed"], quote := "Correct the problem and immediately notify" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6/ii", some 16⟩, rules := [{ kind := .duty, who := "well operator", what := "submit corrective action description and obtain retest approval", cond := ["negative pressure test failure confirmed"], quote := "Submit a description of the corrective" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/7", some 17⟩, rules := [{ kind := .duty, who := "well operator", what := "have two barriers in place", when := "prior to negative pressure test", refs := [⟨UsLaw.Cfr.T30.«s250.420», "b/3", some 14⟩], quote := "have two barriers in place, as" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/8", some 18⟩, rules := [{ kind := .duty, who := "well operator", what := "include test documentation in Form BSEE-0125", quote := "include documentation of the successful negative" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g", some 11⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test", scope := "subsea BOP stack or mudline suspension", refs := [⟨UsLaw.Cfr.T30.«s250.721», "g/1", some 12⟩, ⟨UsLaw.Cfr.T30.«s250.721», "g/2", some 13⟩], quote := "perform a negative pressure test on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/1", some 12⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test on final string", when := "after second barrier, before completion", quote := "perform a negative pressure test on your final" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/2", some 13⟩, rules := [{ kind := .duty, who := "well operator", what := "perform negative pressure test", when := "prior to unlatching BOP", quote := "perform a negative pressure test prior" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/3", some 14⟩, rules := [{ kind := .power, who := "District Manager", what := "require additional negative pressure tests", quote := "District Manager may require you to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/4", some 15⟩, rules := [{ kind := .duty, who := "well operator", what := "submit negative pressure test procedures for approval", quote := "submit for approval with your APD" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/5", some 16⟩, rules := [{ kind := .duty, who := "well operator", what := "document test results and provide to BSEE", quote := "document all your test results and" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6", some 17⟩, rules := [{ kind := .duty, who := "well operator", what := "immediately investigate failed negative pressure test indication", quote := "immediately investigate the cause" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6/i", some 18⟩, rules := [{ kind := .duty, who := "well operator", what := "correct problem and notify District Manager", cond := ["negative pressure test failure confirmed"], quote := "Correct the problem and immediately notify" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/6/ii", some 19⟩, rules := [{ kind := .duty, who := "well operator", what := "submit corrective action description and obtain retest approval", cond := ["negative pressure test failure confirmed"], quote := "Submit a description of the corrective" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/7", some 20⟩, rules := [{ kind := .duty, who := "well operator", what := "have two barriers in place", when := "prior to negative pressure test", refs := [⟨UsLaw.Cfr.T30.«s250.420», "b/3", some 14⟩], quote := "have two barriers in place, as" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.721», "g/8", some 21⟩, rules := [{ kind := .duty, who := "well operator", what := "include test documentation in Form BSEE-0125", quote := "include documentation of the successful negative" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s250_722 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.722»,
@@ -1384,19 +1384,22 @@ noncomputable def c_s250_731 : Coverage :=
 noncomputable def c_s250_732 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.732»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit independent third party verification and documentation to BSEE", when := "prior to operation requiring BOP", quote := "you must submit verification by an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "b", some 1⟩, rules := [{ kind := .duty, who := "independent third party", what := "be technical classification society, licensed engineering firm, or PE", quote := "The independent third party must be" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit independent third party verification and documentation to BSEE", when := "prior to operation requiring BOP", refs := [⟨UsLaw.Cfr.T30.«s250.732», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s250.732», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s250.732», "a/3", some 3⟩], quote := "you must submit verification by an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "b", some 4⟩, rules := [{ kind := .duty, who := "independent third party", what := "be technical classification society, licensed engineering firm, or PE", quote := "The independent third party must be" },
         { kind := .duty, who := "operator", what := "submit independent third party qualifications to BSEE with permit", quote := "You must submit the independent third party" },
         { kind := .power, who := "BSEE", what := "evaluate submitted third party qualifications for permit approval", quote := "BSEE will evaluate the submitted qualifications" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "include specified items in applicable permit", cond := ["operations in HPHT environment"], when := "before beginning operations", refs := [⟨UsLaw.Cfr.T30.«s250.105», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/4", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/5", some 7⟩], quote := "you must include the following in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include I3P certification required in § 250.731(c)", quote := "The I3P certification required in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "include description of new or unusual technology used", quote := "A description of any new or unusual" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "reference previously approved New or Unusual Technology Barrier Equipment Conceptual Plan", quote := "A reference to the previously approved" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/4", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include final report and statements under § 250.232(c)", refs := [⟨UsLaw.Cfr.T30.«s250.232», "c", some 13⟩], quote := "The final report and statements in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/5", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include fit for service statement required in § 250.230", refs := [⟨UsLaw.Cfr.T30.«s250.230», "", none⟩], quote := "The fit for service statement required" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include specified items in applicable permit", cond := ["operations in HPHT environment"], when := "before beginning operations", refs := [⟨UsLaw.Cfr.T30.«s250.105», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/1", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/3", some 8⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/4", some 9⟩, ⟨UsLaw.Cfr.T30.«s250.732», "c/5", some 10⟩], quote := "you must include the following in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "include I3P certification required in § 250.731(c)", quote := "The I3P certification required in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "include description of new or unusual technology used", quote := "A description of any new or unusual" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/3", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "reference previously approved New or Unusual Technology Barrier Equipment Conceptual Plan", quote := "A reference to the previously approved" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/4", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "include final report and statements under § 250.232(c)", refs := [⟨UsLaw.Cfr.T30.«s250.232», "c", some 13⟩], quote := "The final report and statements in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "c/5", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "include fit for service statement required in § 250.230", refs := [⟨UsLaw.Cfr.T30.«s250.230», "", none⟩], quote := "The fit for service statement required" },
         { kind := .prohibition, who := "operator", what := "deploy proposed BOP systems exposed to HPHT environment", exc := ["BSEE approves Conceptual Plan and permits"], quote := "You may not deploy your proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "d", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "make all compliance documentation available to BSEE upon request", quote := "You must make all documentation that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "d", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "make all compliance documentation available to BSEE upon request", quote := "You must make all documentation that" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "a/1", some 1⟩, rules := [{ kind := .duty, who := "independent third party", what := "verify shear testing meets specified technical capabilities and quality standards", quote := "Shear testing, (i) Demonstrates that the BOP" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "a/2", some 2⟩, rules := [{ kind := .duty, who := "independent third party", what := "verify pressure integrity testing meets timing, pressure, duration, and results", quote := "Pressure integrity testing for sealing components" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.732», "a/3", some 3⟩, rules := [{ kind := .duty, who := "independent third party", what := "include shearing and sealing pressures with MASP corrections", quote := "Calculations, Include shearing and sealing pressures" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s250_733 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.733»,
@@ -1406,7 +1409,7 @@ noncomputable def c_s250_733 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "ensure blind shear rams shear specified tubulars and seal wellbore", quote := "The blind shear rams must be capable" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "ensure pipe rams close and seal on tubulars under MASP", quote := "The two BOPs equipped with pipe" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.733», "b/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "follow BOP requirements in § 250.734(a)(1)", cond := ["new floating production facility or stack replaced"], quote := "follow the BOP requirements in § 250.734(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.733», "b/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "follow BOP requirements in § 250.734(a)(1)", cond := ["new floating production facility or stack replaced"], refs := [⟨UsLaw.Cfr.T30.«s250.734», "a/1", some 1⟩], quote := "follow the BOP requirements in § 250.734(a)(1)" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "b/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "use dual bore riser meeting API RP 2RD", cond := ["risers installed after July 28, 2016"], when := "before drilling or operating exposed to hydrocarbons", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "use a dual bore riser configuration" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "monitor pressure in annulus between risers during operations", quote := "the annulus between the risers must be" },
         { kind := .duty, who := "operator", what := "describe annulus monitoring plan and well-securing procedure in permit", quote := "You must describe in your APD or" }] },
@@ -1415,7 +1418,7 @@ noncomputable def c_s250_733 : Coverage :=
         { kind := .duty, who := "operator", what := "install drilling spool with side outlets", cond := ["stack lacks side outlets"], quote := "you must install a drilling spool with" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.733», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "install choke line and kill line with two full-bore valves", quote := "You must install a choke and a" },
         { kind := .permission, who := "operator", what := "install check valve and manual valve on kill line", cond := ["manual valves accessible and check valve before pump"], quote := "you may install a check valve and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.733», "e", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "meet minimum BOP system standards for well operations", quote := "The minimum BOP system for well-completion" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.733», "e", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "meet minimum BOP system standards for well operations", refs := [⟨UsLaw.Cfr.T30.«s250.733», "e/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s250.733», "e/2", some 12⟩, ⟨UsLaw.Cfr.T30.«s250.733», "e/3", some 13⟩, ⟨UsLaw.Cfr.T30.«s250.733», "e/4", some 14⟩, ⟨UsLaw.Cfr.T30.«s250.733», "e/5", some 15⟩], quote := "The minimum BOP system for well-completion" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s250_734 : Coverage :=
@@ -1423,19 +1426,38 @@ noncomputable def c_s250_734 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "install subsea BOP system before deepening below surface casing", quote := "you must install the BOP system before" },
         { kind := .power, who := "District Manager", what := "require subsea BOP installation before drilling below conductor casing", quote := "The District Manager may require you to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "stop operations at safe downhole location during repairs", cond := ["suspending operations to repair subsea BOP"], quote := "you must stop operations at a safe" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "submit revised permit with independent third party statement", when := "before resuming operations after BOP repairs", quote := "Submit a revised permit with a written" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "perform initial subsea BOP test and deadman test", when := "upon relatch of BOP", refs := [⟨UsLaw.Cfr.T30.«s250.737», "", none⟩], quote := "perform an initial subsea BOP test" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "perform pressure, function, acoustic, and deadman tests", when := "upon relatch of LMRP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/3/i", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/ii", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iii", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iv", some 8⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/v", some 9⟩], quote := "Upon relatch of the LMRP, you" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/4", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "receive approval from District Manager", when := "before resuming operations after BOP repairs", quote := "Receive approval from the District Manager." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "c", some 11⟩, rules := [{ kind := .exemption, who := "operator", what := "submit subsea BOP verifications for open water drilling", scope := "APD for drilling new well", quote := "you do not need to submit with" },
-        { kind := .duty, who := "operator", what := "submit revised APD with subsea BOP verifications for approval", when := "before drilling out surface casing", quote := "Before drilling out the surface casing, you" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "stop operations at safe downhole location during repairs", cond := ["suspending operations to repair subsea BOP"], quote := "you must stop operations at a safe" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/1", some 18⟩, rules := [{ kind := .duty, who := "operator", what := "submit revised permit with independent third party statement", when := "before resuming operations after BOP repairs", quote := "Submit a revised permit with a written" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/2", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "perform initial subsea BOP test and deadman test", when := "upon relatch of BOP", refs := [⟨UsLaw.Cfr.T30.«s250.737», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.737», "d/4", some 19⟩], quote := "perform an initial subsea BOP test" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "perform pressure, function, acoustic, and deadman tests", when := "upon relatch of LMRP", refs := [⟨UsLaw.Cfr.T30.«s250.734», "b/3/i", some 21⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/ii", some 22⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iii", some 23⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iv", some 24⟩, ⟨UsLaw.Cfr.T30.«s250.734», "b/3/v", some 25⟩], quote := "Upon relatch of the LMRP, you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/3/v", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "b/4", some 26⟩, rules := [{ kind := .duty, who := "operator", what := "receive approval from District Manager", when := "before resuming operations after BOP repairs", quote := "Receive approval from the District Manager." }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "c", some 27⟩, rules := [{ kind := .exemption, who := "operator", what := "submit subsea BOP verifications for open water drilling", scope := "APD for drilling new well", quote := "you do not need to submit with" },
+        { kind := .duty, who := "operator", what := "submit revised APD with subsea BOP verifications for approval", when := "before drilling out surface casing", quote := "Before drilling out the surface casing, you" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "have at least five remote-controlled hydraulically operated BOPs", quote := "Have at least five remote-controlled, hydraulically" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "have operable redundant pod control system for BOP system", quote := "Have an operable redundant pod control system" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "have accumulator capacity meeting specified closure, ROV, subsea bottles requirements", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Have the accumulator capacity, to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "equip subsea BOP stack with ROV intervention capability", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Have a subsea BOP stack equipped with" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain ROV and trained ROV crew on rig continuously", when := "BOP deployed until recovered to surface", quote := "Maintain an ROV and have a trained" },
+        { kind := .duty, who := "ROV crew", what := "examine ROV well-control equipment and communicate with designated personnel", quote := "The ROV crew must examine all" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "provide autoshear, deadman, and EDS systems", quote := "Provide autoshear, deadman, and EDS systems" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "demonstrate acoustic control system functions in proposed environment", cond := ["choosing to use acoustic control system"], refs := [⟨UsLaw.Cfr.T30.«s250.731», "", none⟩], quote := "you must demonstrate to the District Manager" },
+        { kind := .power, who := "District Manager", what := "require additional information to evaluate acoustic control system", quote := "The District Manager may require additional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/8", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "have barrier on BOP control panels ensuring two-handed operation", quote := "Have operational or physical barrier(s) on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/9", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "clearly label all subsea BOP and hydraulic control panels", quote := "Clearly label all control panels for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/10", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "develop and use BOP management system with written procedures", quote := "Develop and use a management system for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/11", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "establish minimum qualifications for critical BOP equipment operators", quote := "Establish minimum requirements for personnel authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/12", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "displace marine riser fluid with seawater before removing riser", refs := [⟨UsLaw.Cfr.T30.«s250.720», "b", some 12⟩], quote := "Before removing the marine riser, displace" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/13", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "install BOP stack in well cellar below ice-scour depth", cond := ["operating in ice-scour area"], quote := "Install the BOP stack in a well" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/14", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "install two remote-controlled side outlets for choke and kill", quote := "Install at least two side outlets for" },
+        { kind := .permission, who := "operator", what := "place pipe rams between shearing ram and side outlet", quote := "You may have a pipe ram or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/15", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "install two-valve gas bleed line for annular preventer", quote := "Install a gas bleed line with two" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.734», "a/16", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "have pipe centering capability and battery monitoring mechanism", quote := "Use a BOP system that has the" }] }],
+    worded := [some 0, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s250_735 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.735»,
@@ -1488,10 +1510,10 @@ noncomputable def c_s250_737 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.737», "a/4/iv", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "submit quarterly reports to Regional Supervisor", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.737», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.737», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.737», "a/4/iii", some 7⟩], quote := "Submission of quarterly reports of the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.737», "a/5", some 9⟩, rules := [{ kind := .power, who := "District Manager", what := "require more frequent testing if conditions warrant", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a", some 0⟩], quote := "may require more frequent testing" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.737», "b", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "conduct low- and high-pressure tests per procedures", quote := "conduct a low-pressure test and a" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "c", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "hold test pressure for required duration", quote := "Each test must hold the required" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "d", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "meet additional BOP testing requirements", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "You must meet the following additional" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "e", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager 72 hours before shear test", when := "at least 72 hours in advance", quote := "notify the District Manager at least" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "c", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "hold test pressure for required duration", quote := "Each test must hold the required" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "d", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "meet additional BOP testing requirements", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "You must meet the following additional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.737», "e", some 29⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager 72 hours before shear test", when := "at least 72 hours in advance", quote := "notify the District Manager at least" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 14, some 15, some 29] }
 
 noncomputable def c_s250_738 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.738»,
@@ -1596,23 +1618,23 @@ noncomputable def c_s250_750 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "follow subpart requirements and BOP minimums", scope := "coiled tubing operations", quote := "follow the applicable requirements of this" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "maintain specified top-down BOP system component order", quote := "BOP system components must be in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/2", some 2⟩, rules := [{ kind := .permission, who := "operator", what := "use combination rams for blind and shear rams", quote := "use a set of hydraulically-operated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/3", some 3⟩, rules := [{ kind := .permission, who := "operator", what := "use combination rams for slip and pipe rams", quote := "use a set of hydraulically-operated combination" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "attach dual check valve assembly to coiled tubing", quote := "attach a dual check valve assembly" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/2", some 8⟩, rules := [{ kind := .permission, who := "operator", what := "use combination rams for blind and shear rams", quote := "use a set of hydraulically-operated" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/3", some 9⟩, rules := [{ kind := .permission, who := "operator", what := "use combination rams for slip and pipe rams", quote := "use a set of hydraulically-operated combination" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/4", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "attach dual check valve assembly to coiled tubing", quote := "attach a dual check valve assembly" },
         { kind := .duty, who := "operator", what := "get District Manager approval via Form BSEE-0124", cond := ["operating without downhole check valves"], quote := "describe alternate procedures and equipment in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "equip kill and choke lines with required valves", quote := "have a kill line and a" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/5", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "equip kill and choke lines with required valves", quote := "have a kill line and a" },
         { kind := .permission, who := "operator", what := "use manual valve with check valve on kill", quote := "use a manual valve instead of" },
         { kind := .duty, who := "operator", what := "connect kill line to pump or manifold", cond := ["surface pressures greater than 3,500 psi"], quote := "kill line must be connected to" },
         { kind := .prohibition, who := "operator", what := "use BOP kill line inlet for fluid returns", quote := "not use the kill line inlet" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/6", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "maintain hydraulic-actuating system accumulator capacity", amt := "at least 200 psi above pre-charge", quote := "have a hydraulic-actuating system that provides" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/7", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "use flanged connections in surface BOP system", quote := "All connections used in the surface" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "b", some 8⟩, rules := [{ kind := .effect, who := "coiled tubing operations", what := "deemed non-routine", quote := "considers all coiled tubing operations to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/6", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "maintain hydraulic-actuating system accumulator capacity", amt := "at least 200 psi above pre-charge", quote := "have a hydraulic-actuating system that provides" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "a/7", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "use flanged connections in surface BOP system", quote := "All connections used in the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.750», "b", some 14⟩, rules := [{ kind := .effect, who := "coiled tubing operations", what := "deemed non-routine", quote := "considers all coiled tubing operations to" }] }],
+    worded := [some 0, some 1, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s250_751 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.751»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s250.751», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "test coiled tubing unit per § 250.737", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.737», "b", some 10⟩, ⟨UsLaw.Cfr.T30.«s250.737», "c", some 11⟩], quote := "test the coiled tubing unit in" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.751», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "test coiled tubing unit per § 250.737", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.737», "b", some 10⟩, ⟨UsLaw.Cfr.T30.«s250.737», "c", some 14⟩, ⟨UsLaw.Cfr.T30.«s250.737», "d/9", some 24⟩, ⟨UsLaw.Cfr.T30.«s250.737», "d/10", some 25⟩], quote := "test the coiled tubing unit in" },
         { kind := .duty, who := "operator", what := "pressure test dual check valves to lowest rating", amt := "lowest of connector, valve, surface, collapse", quote := "successfully pressure test the dual check" },
         { kind := .duty, who := "operator", what := "include 10 minute high-pressure test of string", quote := "include a 10 minute high-pressure test" }] }],
     worded := [none] }
@@ -1626,7 +1648,7 @@ noncomputable def c_s250_760 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.760», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "maintain open inside BOP or safety valve on rig", scope := "snubbing operations", quote := "An inside BOP or a spring-loaded," }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.760», "a/4", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "maintain open safety valve and wrench on floor", scope := "snubbing operations", quote := "essentially full-opening, work-string safety valve" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.760», "a/5", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "maintain proper valve connections readily available", scope := "snubbing operations", quote := "Proper connections must be readily available" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.760», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "test snubbing unit under § 250.737(a)-(c)", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.737», "b", some 10⟩, ⟨UsLaw.Cfr.T30.«s250.737», "c", some 11⟩], quote := "Test the snubbing unit in accordance" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.760», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "test snubbing unit under § 250.737(a)-(c)", refs := [⟨UsLaw.Cfr.T30.«s250.737», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.737», "b", some 10⟩, ⟨UsLaw.Cfr.T30.«s250.737», "c", some 14⟩], quote := "Test the snubbing unit in accordance" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s250_800 : Coverage :=
@@ -1683,8 +1705,8 @@ noncomputable def c_s250_802 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.802», "d", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "install SPPE conforming to § 250.801", refs := [⟨UsLaw.Cfr.T30.«s250.801», "", none⟩], quote := "install SPPE that conforms to §" },
         { kind := .permission, who := "operator", what := "keep in-service non-certified SPPE", quote := "It may remain in service" },
         { kind := .duty, who := "operator", what := "replace non-certified SPPE requiring offsite repair", refs := [⟨UsLaw.Cfr.T30.«s250.801», "", none⟩], quote := "replace it with SPPE that conforms" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.802», "e", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "retain SPPE records until 1 year post-decommissioning", quote := "retain all documentation related to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.802», "e", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "retain SPPE records until 1 year post-decommissioning", quote := "retain all documentation related to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 17] }
 
 noncomputable def c_s250_803 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.803»,

@@ -1120,14 +1120,14 @@ noncomputable def c_s256_10 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s256.10»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s256.10», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "qualify for Category C replacement housing assistance", cond := ["applicant meets one of three requirement sets"], refs := [⟨UsLaw.Cfr.T25.«s256.13», "g/1", some 10⟩], quote := "You qualify for replacement housing assistance under" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "sign written grant agreement on payback terms", cond := ["applicant qualifies under paragraph (a)"], refs := [⟨UsLaw.Cfr.T25.«s256.10», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s256.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T25.«s256.10», "b/2", some 3⟩], quote := "you must sign a written grant agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b/1", some 2⟩, rules := [{ kind := .effect, who := "grant", what := "grant under this part is voided", cond := ["applicant sells house within 10 years"], quote := "The grant under this part will be" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "repay full cost of the house", cond := ["applicant sells house within 10 years"], when := "at time of settlement of sale", quote := "you will repay the tribe or tribal" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c/1", some 5⟩, rules := [{ kind := .right, who := "applicant", what := "retain 10 percent of original cost yearly", cond := ["house sold more than 10 years"], when := "beginning with eleventh year", amt := "10 percent per year", quote := "You may retain 10 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c/2", some 6⟩, rules := [{ kind := .exemption, who := "applicant", what := "applicant does not repay tribe, organization, or BIA", cond := ["house sold after 20 years"], quote := "you will not have to repay the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "d", some 7⟩, rules := [{ kind := .duty, who := "modest house", what := "comply with occupant, bedroom, and space limits", scope := "modest house provided with Category C assistance", quote := "A modest house provided with Category C" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "sign written grant agreement on payback terms", cond := ["applicant qualifies under paragraph (a)"], refs := [⟨UsLaw.Cfr.T25.«s256.10», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s256.10», "b/1", some 5⟩, ⟨UsLaw.Cfr.T25.«s256.10», "b/2", some 6⟩], quote := "you must sign a written grant agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b/1", some 5⟩, rules := [{ kind := .effect, who := "grant", what := "grant under this part is voided", cond := ["applicant sells house within 10 years"], quote := "The grant under this part will be" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "repay full cost of the house", cond := ["applicant sells house within 10 years"], when := "at time of settlement of sale", quote := "you will repay the tribe or tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c/1", some 8⟩, rules := [{ kind := .right, who := "applicant", what := "retain 10 percent of original cost yearly", cond := ["house sold more than 10 years"], when := "beginning with eleventh year", amt := "10 percent per year", quote := "You may retain 10 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "c/2", some 9⟩, rules := [{ kind := .exemption, who := "applicant", what := "applicant does not repay tribe, organization, or BIA", cond := ["house sold after 20 years"], quote := "you will not have to repay the" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.10», "d", some 10⟩, rules := [{ kind := .duty, who := "modest house", what := "comply with occupant, bedroom, and space limits", scope := "modest house provided with Category C assistance", quote := "A modest house provided with Category C" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s256_11 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s256.11»,
@@ -1229,7 +1229,7 @@ noncomputable def c_s256_19 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s256.19», "b", some 1⟩, rules := [{ kind := .duty, who := "servicing housing office", what := "estimate total cost of renovation to house", quote := "your servicing housing office will estimate the" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s256.19», "c", some 2⟩, rules := [{ kind := .duty, who := "servicing housing office", what := "determine HIP category or recommend replacement or referral", refs := [⟨UsLaw.Cfr.T25.«s256.19», "b", some 1⟩], quote := "your servicing housing office will determine which" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s256.19», "d", some 3⟩, rules := [{ kind := .duty, who := "servicing housing office", what := "develop detailed written scope of work report", refs := [⟨UsLaw.Cfr.T25.«s256.19», "d/1", some 4⟩, ⟨UsLaw.Cfr.T25.«s256.19», "d/2", some 5⟩], quote := "your servicing housing office will develop a" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s256.19», "d/1", some 4⟩, rules := [{ kind := .duty, who := "construction plans", what := "meet occupancy and square footage criteria", refs := [⟨UsLaw.Cfr.T25.«s256.10», "d", some 7⟩], quote := "Meet the occupancy and square footage criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s256.19», "d/1", some 4⟩, rules := [{ kind := .duty, who := "construction plans", what := "meet occupancy and square footage criteria", refs := [⟨UsLaw.Cfr.T25.«s256.10», "d", some 10⟩], quote := "Meet the occupancy and square footage criteria" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s256.19», "d/2", some 5⟩, rules := [{ kind := .duty, who := "construction plans", what := "provide complete and detailed instructions to builder", quote := "Provide complete and detailed instructions to the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
@@ -1257,7 +1257,7 @@ noncomputable def c_s256_2 : Coverage :=
         { kind := .definition, who := "Independent trades person", what := "person licensed to perform work in building construction vocation", quote := "Independent trades person means any person" },
         { kind := .definition, who := "Indian", what := "member of any federally recognized Indian tribe", quote := "Indian means any person who is" },
         { kind := .definition, who := "Indian tribe", what := "Indian or Alaska Native entity acknowledged pursuant to Public Law 103-454", quote := "Indian tribe means an Indian or" },
-        { kind := .definition, who := "Overcrowding", what := "occupants per house exceeding limits identified in section 256.10(d)", refs := [⟨UsLaw.Cfr.T25.«s256.10», "d", some 7⟩], quote := "Overcrowding means a number of occupants" },
+        { kind := .definition, who := "Overcrowding", what := "occupants per house exceeding limits identified in section 256.10(d)", refs := [⟨UsLaw.Cfr.T25.«s256.10», "d", some 10⟩], quote := "Overcrowding means a number of occupants" },
         { kind := .definition, who := "Permanent members of household", what := "adults intending to live continuously in household and qualifying children", quote := "Permanent members of household means adults" },
         { kind := .definition, who := "Regional Director", what := "officer in charge of BIA regional office or authorized delegate", quote := "Regional Director means the officer in" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior", quote := "Secretary means the Secretary of the" },

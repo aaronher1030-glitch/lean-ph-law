@@ -319,9 +319,9 @@ noncomputable def c_s30_302 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s30.302», "a/1", some 1⟩, rules := [{ kind := .definition, who := "small business", what := "entity with average gross revenues at most $55,000,000", amt := "$55 million", quote := "small business is an entity that" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s30.302», "a/2", some 2⟩, rules := [{ kind := .definition, who := "very small business", what := "entity with average gross revenues at most $20,000,000", amt := "$20 million", quote := "very small business is an entity" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s30.302», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as small business", what := "use a bidding credit of 15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 94⟩], quote := "winning bidder that qualifies as a small" },
-        { kind := .permission, who := "winning bidder qualifying as very small business", what := "use a bidding credit of 25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 93⟩], quote := "winning bidder that qualifies as a very" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s30.302», "c", some 4⟩, rules := [{ kind := .permission, who := "rural service provider", what := "use a bidding credit of 15 percent", exc := ["claimed a small business bidding credit"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 111⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 112⟩], quote := "rural service provider, as defined in" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s30.302», "b", some 3⟩, rules := [{ kind := .permission, who := "winning bidder qualifying as small business", what := "use a bidding credit of 15 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/C", some 96⟩], quote := "winning bidder that qualifies as a small" },
+        { kind := .permission, who := "winning bidder qualifying as very small business", what := "use a bidding credit of 25 percent", refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/2/i/B", some 95⟩], quote := "winning bidder that qualifies as a very" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s30.302», "c", some 4⟩, rules := [{ kind := .permission, who := "rural service provider", what := "use a bidding credit of 15 percent", exc := ["claimed a small business bidding credit"], refs := [⟨UsLaw.Cfr.T47.«s1.2110», "f/4", some 113⟩, ⟨UsLaw.Cfr.T47.«s1.2110», "f/4/i", some 114⟩], quote := "rural service provider, as defined in" }] }],
     worded := [some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s30_4 : Coverage :=

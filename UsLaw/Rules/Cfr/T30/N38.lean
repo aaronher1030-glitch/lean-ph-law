@@ -155,13 +155,13 @@ noncomputable def c_s550_1153 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "conduct bottomhole pressure survey on new producing reservoir", when := "within 90 days after first continuous production", quote := "A static bottomhole pressure survey within" },
         { kind := .duty, who := "operator", what := "conduct annual bottomhole pressure surveys on multi-completion reservoir", when := "annually", quote := "Annual static bottomhole pressure surveys in" },
         { kind := .power, who := "Regional Supervisor", what := "require bottomhole pressure surveys on specific wells", quote := "Regional Supervisor may require that bottomhole" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b/1", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "shut-in well for minimum 4 hours for stabilization", when := "at bottomhole pressure survey", amt := "4 hours minimum", quote := "You must shut-in the well for" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b/2", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "include mid-perforation pressure and at least four gradient stops", when := "at bottomhole pressure survey", quote := "bottomhole pressure survey must consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "c", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "submit survey results on Form BOEM-140", when := "within 60 days after survey", refs := [⟨UsLaw.Cfr.T30.«s550.1153», "a", some 0⟩], quote := "You must submit to the Regional" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "d", some 5⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "grant departure from bottomhole pressure survey requirement", quote := "Regional Supervisor may grant a departure" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b/1", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "shut-in well for minimum 4 hours for stabilization", when := "at bottomhole pressure survey", amt := "4 hours minimum", quote := "You must shut-in the well for" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "b/2", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "include mid-perforation pressure and at least four gradient stops", when := "at bottomhole pressure survey", quote := "bottomhole pressure survey must consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "c", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "submit survey results on Form BOEM-140", when := "within 60 days after survey", refs := [⟨UsLaw.Cfr.T30.«s550.1153», "a", some 0⟩], quote := "You must submit to the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.1153», "d", some 7⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "grant departure from bottomhole pressure survey requirement", quote := "Regional Supervisor may grant a departure" },
         { kind := .procedure, who := "operator", what := "submit justification with Form BOEM-0140 to request departure", quote := "To request a departure, you must" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7] }
 
 noncomputable def c_s550_1154 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.1154»,
@@ -280,12 +280,12 @@ noncomputable def c_s550_125 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.125»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s550.125», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "pay listed service fees to BOEM for services", quote := "pay to BOEM for the services" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.125», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit payment with document submission or send to Regional Director office", quote := "Payment of the fees listed in" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.125», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit payment with document submission or send to Regional Director office", quote := "Payment of the fees listed in" },
         { kind := .effect, who := "fee", what := "fee is nonrefundable once paid", quote := "it is nonrefundable, even if an" },
         { kind := .exemption, who := "applicant", what := "pay new fee when submitting amended application after return as incomplete", quote := "not required to submit a new" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.125», "c", some 2⟩, rules := [{ kind := .duty, who := "permit applicant", what := "submit paper application or electronic application within 72 hours of verbal approval", cond := ["verbal approval given"], quote := "requires either a paper permit application" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.125», "c", some 9⟩, rules := [{ kind := .duty, who := "permit applicant", what := "submit paper application or electronic application within 72 hours of verbal approval", cond := ["verbal approval given"], quote := "requires either a paper permit application" },
         { kind := .duty, who := "permit applicant", what := "make payment with completed paper or electronic application", quote := "Payment must be made with the" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 8, some 9] }
 
 noncomputable def c_s550_126 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.126»,
@@ -693,12 +693,12 @@ noncomputable def c_s550_160 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s550.160», "f/2", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.160», "g", some 11⟩, rules := [{ kind := .duty, who := "RUE holder", what := "pay rental of $5 per acre annually with $450 minimum", cond := ["site water depth less than 200 meters"], amt := "$5 per acre per year; $450 min", quote := "pay a rental of $5 per" },
         { kind := .duty, who := "RUE holder", what := "pay rental of $7.50 per acre annually with $675 minimum", cond := ["site water depth 200 meters or greater"], amt := "$7.50 per acre per year; $675 min", quote := "pay a rental of $7.50 per" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "h", some 12⟩, rules := [{ kind := .permission, who := "RUE holder", what := "make rental payments annually, for 5 years, or multiples thereof", refs := [⟨UsLaw.Cfr.T30.«s550.160», "g", some 11⟩], quote := "make the rental payments required by" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "h", some 14⟩, rules := [{ kind := .permission, who := "RUE holder", what := "make rental payments annually, for 5 years, or multiples thereof", refs := [⟨UsLaw.Cfr.T30.«s550.160», "g", some 11⟩], quote := "make the rental payments required by" },
         { kind := .duty, who := "RUE applicant", what := "make first rental payment electronically via Pay.gov and include confirmation", quote := "make the first payment electronically through" },
         { kind := .duty, who := "RUE holder", what := "make all subsequent rental payments before respective time periods begin", quote := "make all subsequent payments before the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "i", some 13⟩, rules := [{ kind := .penalty, who := "RUE holder", what := "pay interest on unpaid and underpaid amounts from due date", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "interest charge will be assessed on" },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.160», "i", some 15⟩, rules := [{ kind := .penalty, who := "RUE holder", what := "pay interest on unpaid and underpaid amounts from due date", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "interest charge will be assessed on" },
         { kind := .power, who := "BOEM", what := "initiate cancellation of right-of-use grant and easement", cond := ["failure to make late payment after written notice"], quote := "initiate cancellation of the right-of-use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 14, some 15] }
 
 noncomputable def c_s550_161 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.161»,
@@ -879,14 +879,14 @@ noncomputable def c_s550_197 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.197»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s550.197», "", none⟩, rules := [{ kind := .duty, who := "BOEM", what := "protect submitted data and information under this chapter", quote := "BOEM will protect data and information that" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "make submitted form data available as specified", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 1⟩], quote := "All data and information you submit on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "b", some 1⟩, rules := [{ kind := .duty, who := "BOEM", what := "release retained non-form lease and permit data per table", refs := [⟨UsLaw.Cfr.T30.«s552.7», "", none⟩], quote := "BOEM will release lease and permit data" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c", some 2⟩, rules := [{ kind := .permission, who := "BOEM", what := "allow limited inspection of confidentiality-committed G&G data", cond := ["person has direct interest and agrees in writing"], refs := [⟨UsLaw.Cfr.T30.«s550.197», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.197», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s550.197», "c/3", some 5⟩], quote := "BOEM may allow limited data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "d", some 6⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "transmit 43 U.S.C. 1352 proprietary information to State", exc := ["lessee or permittee and confidentiality transferees agree"], refs := [⟨UsLaw.Usc.T43.«s1352», "", none⟩], quote := "No proprietary information received by BOEM under" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "make submitted form data available as specified", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 11⟩], quote := "All data and information you submit on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "b", some 11⟩, rules := [{ kind := .duty, who := "BOEM", what := "release retained non-form lease and permit data per table", refs := [⟨UsLaw.Cfr.T30.«s552.7», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.197», "b/2", some 13⟩, ⟨UsLaw.Cfr.T30.«s550.197», "b/5", some 16⟩, ⟨UsLaw.Cfr.T30.«s550.197», "b/6", some 17⟩], quote := "BOEM will release lease and permit data" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c", some 21⟩, rules := [{ kind := .permission, who := "BOEM", what := "allow limited inspection of confidentiality-committed G&G data", cond := ["person has direct interest and agrees in writing"], refs := [⟨UsLaw.Cfr.T30.«s550.197», "c/1", some 22⟩, ⟨UsLaw.Cfr.T30.«s550.197», "c/2", some 23⟩, ⟨UsLaw.Cfr.T30.«s550.197», "c/3", some 24⟩], quote := "BOEM may allow limited data and information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "c/3", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.197», "d", some 25⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "transmit 43 U.S.C. 1352 proprietary information to State", exc := ["lessee or permittee and confidentiality transferees agree"], refs := [⟨UsLaw.Usc.T43.«s1352», "", none⟩], quote := "No proprietary information received by BOEM under" }] }],
+    worded := [none, some 0, some 11, some 21, some 22, some 23, some 24, some 25] }
 
 noncomputable def c_s550_199 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.199»,
@@ -904,7 +904,7 @@ noncomputable def c_s550_200 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s550.200», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.200», "a", some 0⟩, rules := [{ kind := .definition, who := "acronyms used in subpart", what := "listed meanings for BOEM, BSEE, CID, CZMA, etc.", quote := "Acronyms used frequently in this subpart are" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.200», "b", some 1⟩, rules := [{ kind := .definition, who := "Amendment", what := "change made to EP, DPP, or DOCD pending decision", refs := [⟨UsLaw.Cfr.T30.«s550.232», "d", some 5⟩, ⟨UsLaw.Cfr.T30.«s550.267», "d", some 6⟩], quote := "Amendment means a change you make to" },
-        { kind := .definition, who := "Modification", what := "change required by Regional Supervisor to pending plan", quote := "Modification means a change required by the" },
+        { kind := .definition, who := "Modification", what := "change required by Regional Supervisor to pending plan", refs := [⟨UsLaw.Cfr.T30.«s550.233», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.270», "b/2", some 10⟩], quote := "Modification means a change required by the" },
         { kind := .definition, who := "New or unusual technology", what := "equipment or procedures meeting criteria (1), (2), or (3)", refs := [⟨UsLaw.Cfr.T30.«s550.200», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s550.200», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.200», "b/3", some 4⟩], quote := "New or unusual technology means equipment or" },
         { kind := .definition, who := "Non-conventional production or completion technology", what := "technology including floating production systems, spars, subsea manifolds", quote := "Non-conventional production or completion technology includes" },
         { kind := .definition, who := "Offshore vehicle", what := "vehicle capable of being driven on ice", quote := "Offshore vehicle means a vehicle that is" },
@@ -920,14 +920,14 @@ noncomputable def c_s550_201 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.201»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s550.201», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "submit and obtain BOEM approval of required plans", when := "before conducting listed activities on lease or unit", refs := [⟨UsLaw.Cfr.T30.«s550.105», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.209», "", none⟩], quote := "you must submit, and BOEM must" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "b", some 1⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "require submission of additional information on case-by-case basis", cond := ["necessary to evaluate proposed plan or document"], quote := "Regional Supervisor may require you to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c", some 2⟩, rules := [{ kind := .power, who := "Regional Director", what := "limit required information or analyses in plan or document", cond := ["any condition in (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T30.«s550.201», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/4", some 6⟩], quote := "Regional Director may limit the amount of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "d", some 7⟩, rules := [{ kind := .permission, who := "person", what := "reference previously submitted or readily available information", quote := "you may reference information and data discussed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "b", some 7⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "require submission of additional information on case-by-case basis", cond := ["necessary to evaluate proposed plan or document"], quote := "Regional Supervisor may require you to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c", some 8⟩, rules := [{ kind := .power, who := "Regional Director", what := "limit required information or analyses in plan or document", cond := ["any condition in (c)(1)-(4) met"], refs := [⟨UsLaw.Cfr.T30.«s550.201», "c/1", some 9⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/2", some 10⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/3", some 11⟩, ⟨UsLaw.Cfr.T30.«s550.201», "c/4", some 12⟩], quote := "Regional Director may limit the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "c/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.201», "d", some 13⟩, rules := [{ kind := .permission, who := "person", what := "reference previously submitted or readily available information", quote := "you may reference information and data discussed" }] }],
+    worded := [some 0, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s550_202 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.202»,
@@ -1029,10 +1029,10 @@ noncomputable def c_s550_210 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.210»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s550.210», "a", some 0⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "require preparation and submission of summary reports", quote := "Regional Supervisor may require you to" },
-        { kind := .duty, who := "BOEM", what := "protect and disclose report data and info", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 1⟩], quote := "BOEM will protect and disclose the" }] },
+        { kind := .duty, who := "BOEM", what := "protect and disclose report data and info", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 11⟩], quote := "BOEM will protect and disclose the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.210», "b", some 1⟩, rules := [{ kind := .duty, who := "person conducting activity", what := "retain original data and information", refs := [⟨UsLaw.Cfr.T30.«s550.207», "a", some 0⟩], quote := "You must retain copies of all" },
         { kind := .duty, who := "person conducting activity", what := "submit retained data and information upon request", when := "before lease or unit termination", quote := "You must submit such data and" },
-        { kind := .duty, who := "BOEM", what := "protect and disclose submitted data and info", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 1⟩], quote := "BOEM will protect and disclose such" }] }],
+        { kind := .duty, who := "BOEM", what := "protect and disclose submitted data and info", refs := [⟨UsLaw.Cfr.T30.«s550.197», "b", some 11⟩], quote := "BOEM will protect and disclose such" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s550_211 : Coverage :=
@@ -1297,7 +1297,7 @@ noncomputable def c_s550_228 : Coverage :=
 noncomputable def c_s550_231 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.231»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s550.231», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Supervisor", what := "review submission and deem EP submitted", cond := ["info fulfills requirements", "all additional info provided", "copies provided"], when := "within 15 working days after receipt", refs := [⟨UsLaw.Cfr.T30.«s550.231», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s550.231», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s550.231», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.212», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.201», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s550.206», "a", some 0⟩], quote := "review your submission and deem your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.231», "a", some 0⟩, rules := [{ kind := .duty, who := "Regional Supervisor", what := "review submission and deem EP submitted", cond := ["info fulfills requirements", "all additional info provided", "copies provided"], when := "within 15 working days after receipt", refs := [⟨UsLaw.Cfr.T30.«s550.231», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s550.231», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s550.231», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s550.212», "", none⟩, ⟨UsLaw.Cfr.T30.«s550.201», "b", some 7⟩, ⟨UsLaw.Cfr.T30.«s550.206», "a", some 0⟩], quote := "review your submission and deem your" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.231», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.231», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.231», "a/3", some 3⟩, rules := [] },
@@ -1336,8 +1336,8 @@ noncomputable def c_s550_233 : Coverage :=
 noncomputable def c_s550_234 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s550.234»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s550.234», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit modifications to Regional Supervisor as for new EP", cond := ["required to modify under § 550.233(b)(2)"], quote := "you must submit the modification(s) to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s550.234», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "resubmit disapproved EP", cond := ["change in conditions basis of disapproval occurs"], quote := "you may resubmit the disapproved EP" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.234», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit modifications to Regional Supervisor as for new EP", cond := ["required to modify under § 550.233(b)(2)"], refs := [⟨UsLaw.Cfr.T30.«s550.233», "b/2", some 3⟩], quote := "you must submit the modification(s) to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s550.234», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "resubmit disapproved EP", cond := ["change in conditions basis of disapproval occurs"], refs := [⟨UsLaw.Cfr.T30.«s550.233», "b/3", some 4⟩], quote := "you may resubmit the disapproved EP" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s550.234», "c", some 2⟩, rules := [{ kind := .duty, who := "Regional Supervisor", what := "approve, require further modifications, or disapprove modified or resubmitted EP", when := "within 30 calendar days after deemed submitted or amendment", refs := [⟨UsLaw.Cfr.T30.«s550.202», "", none⟩], quote := "The Regional Supervisor will use the" }] }],
     worded := [some 0, some 1, some 2] }
 

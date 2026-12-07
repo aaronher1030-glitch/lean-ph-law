@@ -1127,8 +1127,8 @@ noncomputable def c_s5_705 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s5.705», "a/2/ii", some 8⟩, rules := [{ kind := .procedure, who := "contracting officers", what := "select yes radio button and enter Recovery in title", cond := ["using the GPE directly"], quote := "select the “yes” radio button" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s5.705», "a/3", some 9⟩, rules := [{ kind := .procedure, who := "agency", what := "use clear concise non-acronym descriptions understood by public", refs := [⟨UsLaw.Cfr.T48.«s5.207», "a/16", some 16⟩], quote := "use clear and concise language to describe" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s5.705», "b", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "publicize award notice and include required rationale", cond := ["not both fixed-price and competitively awarded"], exc := ["proprietary or national security information"], quote := "publicize the award notice and include" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s5.705», "c", some 11⟩, rules := [{ kind := .duty, who := "contracting officers", what := "use GPE Recovery FAQs instructions to identify actions", quote := "Contracting officers shall use the instructions available" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T48.«s5.705», "c", some 18⟩, rules := [{ kind := .duty, who := "contracting officers", what := "use GPE Recovery FAQs instructions to identify actions", quote := "Contracting officers shall use the instructions available" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 18] }
 
 noncomputable def c_s50_000 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s50.000»,

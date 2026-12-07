@@ -513,7 +513,7 @@ noncomputable def c_s1204_2 : Coverage :=
         { kind := .definition, who := "Base period", what := "12-month period July 1 through June 30 preceding", quote := "Base period means the 12-month period" },
         { kind := .definition, who := "Combined equivalent production", what := "total oil and gas production for marginal property in BOE", quote := "Combined equivalent production means the total" },
         { kind := .definition, who := "Designee", what := "person designated by lessee under § 1218.52", refs := [⟨UsLaw.Cfr.T30.«s1218.52», "", none⟩], quote := "Designee means the person designated by" },
-        { kind := .definition, who := "Producing wells", what := "wells contributing to BOE calculation under § 1204.4(c)", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "c", some 2⟩], quote := "Producing wells means only those producing" },
+        { kind := .definition, who := "Producing wells", what := "wells contributing to BOE calculation under § 1204.4(c)", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "c", some 6⟩], quote := "Producing wells means only those producing" },
         { kind := .definition, who := "Property", what := "lease, lease portion, or agreement qualifying under § 1204.4", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "", none⟩], quote := "Property means a lease, a portion" },
         { kind := .definition, who := "State concerned (State)", what := "State receiving statutory portion of lease royalties", quote := "State concerned (State) means the State" }] }],
     worded := [none] }
@@ -709,11 +709,11 @@ noncomputable def c_s1204_3 : Coverage :=
 noncomputable def c_s1204_4 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s1204.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "a", some 0⟩, rules := [{ kind := .duty, who := "property", what := "qualify under paragraph (b) or (a)(4) table", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "b", some 1⟩], quote := "To qualify as a marginal property eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "b", some 1⟩, rules := [{ kind := .effect, who := "property", what := "qualify if combined production is under 15 BOE/well/day", amt := "< 15 BOE per well per day", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "c", some 2⟩], quote := "combined equivalent production of the property during" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "divide base period BOE sum by days wells produced", quote := "divide the sum of the BOE for" },
+      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "a", some 0⟩, rules := [{ kind := .duty, who := "property", what := "qualify under paragraph (b) or (a)(4) table", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "b", some 5⟩], quote := "To qualify as a marginal property eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "b", some 5⟩, rules := [{ kind := .effect, who := "property", what := "qualify if combined production is under 15 BOE/well/day", amt := "< 15 BOE per well per day", refs := [⟨UsLaw.Cfr.T30.«s1204.4», "c", some 6⟩], quote := "combined equivalent production of the property during" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s1204.4», "c", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "divide base period BOE sum by days wells produced", quote := "divide the sum of the BOE for" },
         { kind := .duty, who := "person", what := "include all wells in agreement in calculation", cond := ["property is an agreement"], quote := "your calculation under this paragraph must include" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 5, some 6] }
 
 noncomputable def c_s1204_5 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s1204.5»,

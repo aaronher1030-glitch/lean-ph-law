@@ -22,7 +22,7 @@ noncomputable def c_s144_84 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/3/i", some 5⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well upon failing timely permit application submission", quote := "prohibited from injecting into your well" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/3/ii", some 6⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well upon effective date of permit denial", quote := "Upon the effective date of permit" }] },
       { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "Class V well owner or operator", what := "inject into well until inventory requirements are complied with", refs := [⟨UsLaw.Cfr.T40.«s144.83», "a", some 0⟩], quote := "prohibited from injecting into your well until" }] },
-      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/5", some 8⟩, rules := [{ kind := .prohibition, who := "DI State Class V well owner or operator", what := "inject into well until getting permit after request default", refs := [⟨UsLaw.Cfr.T40.«s144.83», "b", some 22⟩], quote := "prohibited from injecting into your well until you" }] }],
+      { loc := ⟨UsLaw.Cfr.T40.«s144.84», "b/5", some 8⟩, rules := [{ kind := .prohibition, who := "DI State Class V well owner or operator", what := "inject into well until getting permit after request default", refs := [⟨UsLaw.Cfr.T40.«s144.83», "b", some 24⟩], quote := "prohibited from injecting into your well until you" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s144_85 : Coverage :=

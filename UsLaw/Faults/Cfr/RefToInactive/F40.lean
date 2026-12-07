@@ -78,7 +78,7 @@ noncomputable def f_a896b2a28e79 : Fault := { id := "a896b2a28e79", kind := .ref
 /-- /us/cfr/t26/s301.6316-6/a: Live references to 26 U.S.C. 6073, which was repealed. -/
 noncomputable def f_4415630d204c : Fault := { id := "4415630d204c", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s301.6316-6», "a", some 0⟩, words := "sections 6073", evidence := .inactive UsLaw.Usc.T26.«s6073» "", note := "Live references to 26 U.S.C. 6073, which was repealed." }
 /-- /us/cfr/t26/s1.6153-1/a/3: 26 U.S.C. 6073 was repealed in 1984; CFR cites it as live law. -/
-noncomputable def f_1e1a9daa5127 : Fault := { id := "1e1a9daa5127", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/3", some 3⟩, words := "section 6073(a)", evidence := .inactive UsLaw.Usc.T26.«s6073» "", note := "26 U.S.C. 6073 was repealed in 1984; CFR cites it as live law." }
+noncomputable def f_1e1a9daa5127 : Fault := { id := "1e1a9daa5127", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/3", some 7⟩, words := "section 6073(a)", evidence := .inactive UsLaw.Usc.T26.«s6073» "", note := "26 U.S.C. 6073 was repealed in 1984; CFR cites it as live law." }
 /-- /us/cfr/t26/s1.6654-1/a/1/i/A: 26 U.S.C. 6073 was repealed; 26 CFR 1.6654-1 and -2 still cite section 6073(b). -/
 noncomputable def f_ef328d281ea0 : Fault := { id := "ef328d281ea0", kind := .refToInactive, site := ⟨UsLaw.Cfr.T26.«s1.6654-1», "a/1/i/A", some 3⟩, words := "section 6073(b)", evidence := .inactive UsLaw.Usc.T26.«s6073» "", note := "26 U.S.C. 6073 was repealed; 26 CFR 1.6654-1 and -2 still cite section 6073(b)." }
 /-- /us/cfr/t26/s1.6654-1/a/1/i/C: 26 U.S.C. 6073 was repealed; 26 CFR 1.6654-1 and -2 still cite section 6073(b). -/

@@ -617,20 +617,21 @@ noncomputable def c_s668_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "c/3/ii/B", some 16⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "c/3/ii/C", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "c/3/ii/D", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/1", some 20⟩, rules := [{ kind := .duty, who := "regular enrollment institution", what := "determine student eligibility, calculate, and disburse title IV funds", cond := ["written arrangement under (a), (b), (c), or (h)(2)"], exc := ["agreement under paragraph (d)(2) applies"], refs := [⟨UsLaw.Cfr.T34.«s668.5», "a", some 0⟩, ⟨UsLaw.Cfr.T34.«s668.5», "b", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 32⟩, ⟨UsLaw.Cfr.T34.«s668.5», "d/2", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/1", some 20⟩, rules := [{ kind := .duty, who := "regular enrollment institution", what := "determine student eligibility, calculate, and disburse title IV funds", cond := ["written arrangement under (a), (b), (c), or (h)(2)"], exc := ["agreement under paragraph (d)(2) applies"], refs := [⟨UsLaw.Cfr.T34.«s668.5», "a", some 0⟩, ⟨UsLaw.Cfr.T34.«s668.5», "b", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 33⟩, ⟨UsLaw.Cfr.T34.«s668.5», "d/2", some 21⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/2", some 21⟩, rules := [{ kind := .permission, who := "eligible institutions", what := "agree in writing for any eligible party to disburse", scope := "written arrangements between eligible institutions", refs := [⟨UsLaw.Cfr.T34.«s668.5», "d/1", some 20⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/3", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/3/i", some 23⟩, rules := [{ kind := .duty, who := "disbursing institution", what := "account for all hours at each institution for enrollment/cost", refs := [⟨UsLaw.Cfr.T34.«s668.5», "d/1", some 20⟩, ⟨UsLaw.Cfr.T34.«s668.5», "d/2", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "e", some 24⟩, rules := [{ kind := .duty, who := "institution", what := "provide § 668.43(a)(12) information to enrolled and prospective students", cond := ["written arrangement under (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T34.«s668.5», "a", some 0⟩, ⟨UsLaw.Cfr.T34.«s668.5», "b", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩, ⟨UsLaw.Cfr.T34.«s668.43», "a/12", some 29⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "f", some 25⟩, rules := [{ kind := .effect, who := "institution", what := "not prohibited from aligning curriculum with industry standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g", some 26⟩, rules := [{ kind := .procedure, who := "institution", what := "divide ineligible hours by total program hours", when := "determining percentage provided by ineligible organization", refs := [⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/3", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h", some 30⟩, rules := [{ kind := .exemption, who := "institution", what := "written arrangement requirements do not apply", scope := "transfer credits, prior learning, and certain internships/externships", refs := [⟨UsLaw.Cfr.T34.«s668.5», "h/1", some 31⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 32⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h/1", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 32⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "e", some 25⟩, rules := [{ kind := .duty, who := "institution", what := "provide § 668.43(a)(12) information to enrolled and prospective students", cond := ["written arrangement under (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T34.«s668.5», "a", some 0⟩, ⟨UsLaw.Cfr.T34.«s668.5», "b", some 3⟩, ⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩, ⟨UsLaw.Cfr.T34.«s668.43», "a/12", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "f", some 26⟩, rules := [{ kind := .effect, who := "institution", what := "not prohibited from aligning curriculum with industry standards", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g", some 27⟩, rules := [{ kind := .procedure, who := "institution", what := "divide ineligible hours by total program hours", when := "determining percentage provided by ineligible organization", refs := [⟨UsLaw.Cfr.T34.«s668.5», "c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "g/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h", some 31⟩, rules := [{ kind := .exemption, who := "institution", what := "written arrangement requirements do not apply", scope := "transfer credits, prior learning, and certain internships/externships", refs := [⟨UsLaw.Cfr.T34.«s668.5», "h/1", some 32⟩, ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 33⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "h/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T34.«s668.5», "d/3/ii", some 24⟩, rules := [{ kind := .duty, who := "disbursing institution", what := "maintain all records regarding student eligibility and receipt", refs := [⟨UsLaw.Cfr.T34.«s668.5», "d/1", some 20⟩, ⟨UsLaw.Cfr.T34.«s668.5», "d/2", some 21⟩], quote := "\"Maintain all records regarding the student's eligibility\"" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
 
 noncomputable def c_s668_50 : Coverage :=
   { sec := UsLaw.Cfr.T34.«s668.50»,
@@ -1834,8 +1835,8 @@ noncomputable def c_s674_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T34.«s674.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Federal Perkins Loan Program", what := "provide low-interest loans to financially needy postsecondary students", quote := "The Federal Perkins Loan Program provides low-interest" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s674.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Federal Perkins Loan Program", what := "continuation of National Defense Loan Program", quote := "is a continuation of the National Defense" }] },
       { loc := ⟨UsLaw.Cfr.T34.«s674.1», "b/2", some 3⟩, rules := [{ kind := .effect, who := "title IV-E student loan fund", what := "includes assets of institution's title II fund", quote := "The Secretary considers any student loan fund" }] },
-      { loc := ⟨UsLaw.Cfr.T34.«s674.1», "d", some 4⟩, rules := [{ kind := .other, who := "regulations under part 674", what := "apply to all title IV-E and title II loans", quote := "Provisions in these regulations that refer to" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T34.«s674.1», "d", some 5⟩, rules := [{ kind := .other, who := "regulations under part 674", what := "apply to all title IV-E and title II loans", quote := "Provisions in these regulations that refer to" }] }],
+    worded := [some 0, some 2, some 3, some 5] }
 
 noncomputable def c_s674_10 : Coverage :=
   { sec := UsLaw.Cfr.T34.«s674.10»,

@@ -816,10 +816,10 @@ noncomputable def c_s160_42 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s160.42»,
     items := [
       { loc := ⟨UsLaw.Cfr.T12.«s160.42», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal savings association", what := "invest in state or local government obligations", quote := "may invest in obligations issued by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "b", some 1⟩, rules := [{ kind := .definition, who := "political subdivision", what := "county city town municipal corporation public authority instrumentality", quote := "Political subdivision means a county, city" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "c", some 2⟩, rules := [{ kind := .definition, who := "general obligation", what := "obligation guaranteed by full faith and credit", quote := "A general obligation is an obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "d", some 3⟩, rules := [{ kind := .duty, who := "institution", what := "consider risks and determine obligor has adequate resources", quote := "institution must consider, as appropriate, the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "b", some 4⟩, rules := [{ kind := .definition, who := "political subdivision", what := "county city town municipal corporation public authority instrumentality", quote := "Political subdivision means a county, city" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "c", some 5⟩, rules := [{ kind := .definition, who := "general obligation", what := "obligation guaranteed by full faith and credit", quote := "A general obligation is an obligation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s160.42», "d", some 6⟩, rules := [{ kind := .duty, who := "institution", what := "consider risks and determine obligor has adequate resources", quote := "institution must consider, as appropriate, the" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
 
 noncomputable def c_s160_43 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s160.43»,

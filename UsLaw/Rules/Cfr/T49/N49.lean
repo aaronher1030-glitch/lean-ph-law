@@ -1773,16 +1773,16 @@ noncomputable def c_s578_8 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s578.8»,
     items := [
       { loc := ⟨UsLaw.Cfr.T49.«s578.8», "", none⟩, rules := [{ kind := .purpose, who := "NHTSA", what := "interprets statutory civil penalty factors", refs := [⟨UsLaw.Usc.T49.«s30165», "c", some 12⟩], quote := "interprets the terms nature, circumstances" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "1", some 0⟩, rules := [{ kind := .definition, who := "Nature of the violation", what := "essential, fundamental character or constitution of violation", quote := "Nature of the violation means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "2", some 1⟩, rules := [{ kind := .definition, who := "Circumstances of the violation", what := "context, facts, and conditions bearing on violation", quote := "Circumstances of the violation means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "3", some 2⟩, rules := [{ kind := .definition, who := "Extent of the violation", what := "range of inclusiveness over which violation extends", quote := "Extent of the violation means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "4", some 3⟩, rules := [{ kind := .definition, who := "Gravity of the violation", what := "importance, significance, and/or seriousness of violation", quote := "Gravity of the violation means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "5", some 4⟩, rules := [{ kind := .definition, who := "The number of motor vehicles or items...", what := "vehicles or equipment distributed with defect or noncompliance", quote := "distributed with the defect or noncompliance means" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "6", some 5⟩, rules := [{ kind := .definition, who := "Actions taken by the respondent...", what := "actions actually taken, timeframe, involvement, amelioration, speed", quote := "Actions taken by the respondent to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "7", some 6⟩, rules := [{ kind := .power, who := "NHTSA", what := "consider statutory factors and small business impact", quote := "NHTSA takes the Small Business Regulatory" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "8", some 7⟩, rules := [{ kind := .definition, who := "Whether the respondent has been assessed civil penalties...", what := "assessment of civil penalties in most recent 5 years", refs := [⟨UsLaw.Usc.T49.«s30165», "", none⟩], quote := "assessed civil penalties under this section" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "9", some 8⟩, rules := [{ kind := .definition, who := "Other appropriate factors", what := "aggravating, mitigating, and other unlisted relevant factors", quote := "Other appropriate factors means other factors" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Nature of the violation", what := "essential, fundamental character or constitution of violation", quote := "Nature of the violation means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Circumstances of the violation", what := "context, facts, and conditions bearing on violation", quote := "Circumstances of the violation means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Extent of the violation", what := "range of inclusiveness over which violation extends", quote := "Extent of the violation means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Gravity of the violation", what := "importance, significance, and/or seriousness of violation", quote := "Gravity of the violation means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "b/5", some 10⟩, rules := [{ kind := .definition, who := "The number of motor vehicles or items...", what := "vehicles or equipment distributed with defect or noncompliance", quote := "distributed with the defect or noncompliance means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "b/6", some 11⟩, rules := [{ kind := .definition, who := "Actions taken by the respondent...", what := "actions actually taken, timeframe, involvement, amelioration, speed", quote := "Actions taken by the respondent to identify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "b/7", some 12⟩, rules := [{ kind := .power, who := "NHTSA", what := "consider statutory factors and small business impact", quote := "NHTSA takes the Small Business Regulatory" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "b/8", some 13⟩, rules := [{ kind := .definition, who := "Whether the respondent has been assessed civil penalties...", what := "assessment of civil penalties in most recent 5 years", refs := [⟨UsLaw.Usc.T49.«s30165», "", none⟩], quote := "assessed civil penalties under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s578.8», "b/9", some 14⟩, rules := [{ kind := .definition, who := "Other appropriate factors", what := "aggravating, mitigating, and other unlisted relevant factors", quote := "Other appropriate factors means other factors" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s579_1 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s579.1»,

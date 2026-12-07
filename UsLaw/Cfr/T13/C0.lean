@@ -46,8 +46,8 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T13.«s314.7», "c/5/i/A", some 25⟩, ⟨UsLaw.Cfr.T13.«s314.7», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s400.201», "c/2", some 9⟩, ⟨UsLaw.Cfr.T13.«s400.211», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s400.205», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s400.206», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T13.«s400.206», "c/3/ii/F", some 28⟩, ⟨UsLaw.Cfr.T13.«s400.206», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T13.«s400.206», "c/4/B", some 31⟩, ⟨UsLaw.Cfr.T13.«s400.206», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T13.«s400.206», "c/3/ii/F", some 29⟩, ⟨UsLaw.Cfr.T13.«s400.206», "", none⟩⟩,
+  ⟨⟨UsLaw.Cfr.T13.«s400.206», "c/4/B", some 32⟩, ⟨UsLaw.Cfr.T13.«s400.206», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s400.207», "b/3", some 4⟩, ⟨UsLaw.Cfr.T13.«s400.211», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s500.107», "f/6", some 70⟩, ⟨UsLaw.Cfr.T13.«s500.107», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T13.«s500.205», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s500.206», "", none⟩⟩]

@@ -458,15 +458,15 @@ noncomputable def c_s1_6109_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "tax return preparer", what := "identifying number is PTIN or other prescribed number", when := "filed after December 31, 2010", quote := "is the individual's preparer tax identification number" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "a/3", some 5⟩, rules := [{ kind := .effect, who := "employing or associating person", what := "identifying number is person's employer identification number", exc := ["return prepared is for that person"], refs := [⟨UsLaw.Cfr.T26.«s1.6109-2», "a/2", some 2⟩], quote := "is the person's employer identification number" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "d", some 7⟩, rules := [{ kind := .duty, who := "all tax return preparers", what := "obtain applied-for PTIN or other prescribed identifying number", when := "after December 31, 2010", quote := "must have a preparer tax identification number" },
-        { kind := .duty, who := "tax return preparer", what := "be authorized practitioner under 31 U.S.C. 330 to obtain PTIN", exc := ["provided in paragraph (h)"], when := "after December 31, 2010", refs := [⟨UsLaw.Cfr.T26.«s1.6109-2», "h", some 11⟩], quote := "must be an attorney, certified public accountant" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "e", some 8⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "designate expiration date and prescribe renewal manner and fee for PTINs", quote := "designate an expiration date for any preparer" },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "d", some 8⟩, rules := [{ kind := .duty, who := "all tax return preparers", what := "obtain applied-for PTIN or other prescribed identifying number", when := "after December 31, 2010", quote := "must have a preparer tax identification number" },
+        { kind := .duty, who := "tax return preparer", what := "be authorized practitioner under 31 U.S.C. 330 to obtain PTIN", exc := ["provided in paragraph (h)"], when := "after December 31, 2010", refs := [⟨UsLaw.Cfr.T26.«s1.6109-2», "h", some 12⟩], quote := "must be an attorney, certified public accountant" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "e", some 9⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "designate expiration date and prescribe renewal manner and fee for PTINs", quote := "designate an expiration date for any preparer" },
         { kind := .power, who := "Internal Revenue Service", what := "provide identifying numbers expire December 31, 2010 unless renewed", quote := "will expire on December 31, 2010" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "f", some 9⟩, rules := [{ kind := .power, who := "IRS", what := "conduct Federal tax compliance check on PTIN applicant or renewer", quote := "conduct a Federal tax compliance check" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "g", some 10⟩, rules := [{ kind := .definition, who := "tax return preparer", what := "individual compensated for preparing all or substantially all of return", scope := "d, e, f", refs := [⟨UsLaw.Cfr.T26.«s301.7701-15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s301.7701-15», "f", some 24⟩], quote := "means any individual who is compensated" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "h", some 11⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "prescribe exceptions to section requirements and specify qualifying tax returns", quote := "prescribe exceptions to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "i", some 12⟩, rules := [{ kind := .effect, who := "§", what := "paragraph applicability and effective dates as specified", quote := "Paragraph (a)(1) of this section is applicable" }] }],
-    worded := [some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "f", some 10⟩, rules := [{ kind := .power, who := "IRS", what := "conduct Federal tax compliance check on PTIN applicant or renewer", quote := "conduct a Federal tax compliance check" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "g", some 11⟩, rules := [{ kind := .definition, who := "tax return preparer", what := "individual compensated for preparing all or substantially all of return", scope := "d, e, f", refs := [⟨UsLaw.Cfr.T26.«s301.7701-15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T26.«s301.7701-15», "f", some 24⟩], quote := "means any individual who is compensated" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "h", some 12⟩, rules := [{ kind := .power, who := "Internal Revenue Service", what := "prescribe exceptions to section requirements and specify qualifying tax returns", quote := "prescribe exceptions to the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6109-2», "i", some 13⟩, rules := [{ kind := .effect, who := "§", what := "paragraph applicability and effective dates as specified", quote := "Paragraph (a)(1) of this section is applicable" }] }],
+    worded := [some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s1_6109_2A : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.6109-2A»,
@@ -1448,15 +1448,15 @@ noncomputable def c_s1_6153_1 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.6153-1»,
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "individual", what := "pay estimated tax installments per schedule", scope := "calendar years", quote := "time for payment of the estimated tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/2", some 2⟩, rules := [{ kind := .other, who := "taxpayer", what := "pay estimated tax per statutory example", quote := "comes within the scope of subparagraph (1)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/3", some 3⟩, rules := [{ kind := .duty, who := "individual", what := "pay delinquent installments upon late filing of declaration", cond := ["declaration filed after prescribed time"], quote := "there shall be paid at such time" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "decedent", what := "paying estimated tax installments after death", when := "subsequent to the date of death", quote := "payments of estimated tax are not required" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/5", some 5⟩, rules := [{ kind := .effect, who := "installment payment", what := "deemed payment on account of tax for taxable year", quote := "considered payment on account of the tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "b", some 6⟩, rules := [{ kind := .procedure, who := "farmer or fisherman", what := "file declaration and pay estimated tax per special rules", cond := ["farming or fishing income meets two-thirds test"], quote := "Special provisions are made with respect to" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "c", some 7⟩, rules := [{ kind := .effect, who := "remaining installments", what := "ratably adjust remaining installments upon amended declaration", quote := "remaining installments, if any, shall be" },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/2", some 6⟩, rules := [{ kind := .other, who := "taxpayer", what := "pay estimated tax per statutory example", quote := "comes within the scope of subparagraph (1)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/3", some 7⟩, rules := [{ kind := .duty, who := "individual", what := "pay delinquent installments upon late filing of declaration", cond := ["declaration filed after prescribed time"], quote := "there shall be paid at such time" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/4", some 8⟩, rules := [{ kind := .exemption, who := "decedent", what := "paying estimated tax installments after death", when := "subsequent to the date of death", quote := "payments of estimated tax are not required" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "a/5", some 9⟩, rules := [{ kind := .effect, who := "installment payment", what := "deemed payment on account of tax for taxable year", quote := "considered payment on account of the tax" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "b", some 10⟩, rules := [{ kind := .procedure, who := "farmer or fisherman", what := "file declaration and pay estimated tax per special rules", cond := ["farming or fishing income meets two-thirds test"], quote := "Special provisions are made with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "c", some 11⟩, rules := [{ kind := .effect, who := "remaining installments", what := "ratably adjust remaining installments upon amended declaration", quote := "remaining installments, if any, shall be" },
         { kind := .duty, who := "taxpayer", what := "pay estimated tax increase at time of amendment", cond := ["amendment made after September 15"], quote := "any increase in the estimated tax by reason thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "d", some 8⟩, rules := [{ kind := .right, who := "taxpayer", what := "pay any estimated tax installment before prescribed date", quote := "may be paid prior to the date" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6153-1», "d", some 12⟩, rules := [{ kind := .right, who := "taxpayer", what := "pay any estimated tax installment before prescribed date", quote := "may be paid prior to the date" }] }],
+    worded := [some 1, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s1_6153_2 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.6153-2»,
@@ -1790,10 +1790,10 @@ noncomputable def c_s1_62_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "b/2", some 3⟩, rules := [{ kind := .effect, who := "arrangement", what := "fails section 62(c) requirement", cond := ["provides employee right to retain excess"], refs := [⟨UsLaw.Usc.T26.«s62», "c", some 49⟩], quote := "Such arrangement provides the employee" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "c", some 4⟩, rules := [{ kind := .definition, who := "reimbursement or other expense allowance arrangement", what := "arrangement meeting requirements of paragraphs (d), (e), and (f)", refs := [⟨UsLaw.Cfr.T26.«s1.62-2», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T26.«s1.62-1», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.62-1T», "", none⟩], quote := "means an arrangement that meets the requirements" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "payments under arrangement", what := "treated as paid under accountable plan", cond := ["arrangement meets paragraphs (d), (e), and (f)"], exc := ["employee fails to return excess"], refs := [⟨UsLaw.Cfr.T26.«s1.62-2», "c", some 4⟩], quote := "all amounts paid under the arrangement" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "l", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "m", some 46⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 42, some 45, some 46] }
+      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "l", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.62-2», "m", some 48⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8, some 44, some 47, some 48] }
 
 noncomputable def c_s1_63_1 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.63-1»,
@@ -1821,7 +1821,7 @@ noncomputable def c_s1_6302_1 : Coverage :=
   { sec := UsLaw.Cfr.T26.«s1.6302-1»,
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-1», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation, 511 organization, or 4940 foundation", what := "deposit chapter 1 tax payments", exc := ["foreign entity lacking US office"], scope := "/us/cfr/t26/s1.6302-1", refs := [⟨UsLaw.Usc.T26.«s511», "", none⟩, ⟨UsLaw.Usc.T26.«s4940», "", none⟩], quote := "shall deposit all payments of tax" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-1», "b", some 1⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements or follow non-EFT rules", scope := "/us/cfr/t26/s1.6302-1", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 56⟩], quote := "For the requirement to deposit corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-1», "b", some 1⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements or follow non-EFT rules", scope := "/us/cfr/t26/s1.6302-1", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 58⟩], quote := "For the requirement to deposit corporation" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-1», "c", some 2⟩, rules := [{ kind := .other, who := "taxpayer", what := "see section 6656 for penalty provisions", scope := "/us/cfr/t26/s1.6302-1", refs := [⟨UsLaw.Usc.T26.«s6656», "", none⟩], quote := "For provisions relating to the penalty" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-1», "d", some 3⟩, rules := [{ kind := .effect, who := "section 1.6302-1", what := "applies to deposits after December 31 2010", when := "after December 31, 2010", scope := "/us/cfr/t26/s1.6302-1", quote := "applies to deposits and payments made" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1840,7 +1840,7 @@ noncomputable def c_s1_6302_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "b/3", some 10⟩, rules := [{ kind := .duty, who := "withholding agent", what := "make calendar year deposits separately", scope := "/us/cfr/t26/s1.6302-2", quote := "made separately from any deposit for" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "b/4", some 11⟩, rules := [{ kind := .permission, who := "withholding agent", what := "make multiple remittances with deposit forms", scope := "/us/cfr/t26/s1.6302-2", quote := "may make one, or more than" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "b/5", some 12⟩, rules := [{ kind := .effect, who := "deposited amount", what := "deemed paid on return due date", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Usc.T26.«s6511», "", none⟩], quote := "considered as paid on the last" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "c", some 13⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements or follow non-EFT rules", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 56⟩], quote := "For the requirement to deposit taxes" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "c", some 13⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements or follow non-EFT rules", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 58⟩], quote := "For the requirement to deposit taxes" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "d", some 14⟩, rules := [{ kind := .other, who := "withholding agent", what := "see section 6656 for penalty provisions", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Usc.T26.«s6656», "", none⟩], quote := "For provisions relating to the penalty" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "e", some 15⟩, rules := [{ kind := .other, who := "withholding agent", what := "see 301.7503-1 for weekend or holiday rules", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Cfr.T26.«s301.7503-1», "", none⟩], quote := "For provisions relating to the time" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-2», "f", some 16⟩, rules := [{ kind := .other, who := "withholding agent", what := "see 301.7701-12 and 301.6676-1 for EIN rules", scope := "/us/cfr/t26/s1.6302-2", refs := [⟨UsLaw.Cfr.T26.«s301.7701-12», "", none⟩], quote := "For the definition of the term" }] },
@@ -1853,7 +1853,7 @@ noncomputable def c_s1_6302_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-3», "a", some 0⟩, rules := [{ kind := .duty, who := "covered bank or financial institution", what := "deposit trust estimated taxes as published", scope := "/us/cfr/t26/s1.6302-3", refs := [⟨UsLaw.Usc.T26.«s6654», "l", some 85⟩, ⟨UsLaw.Cfr.T26.«s1.6302-3», "b", some 1⟩], quote := "shall deposit all payments of estimated" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-3», "b", some 1⟩, rules := [{ kind := .definition, who := "covered bank or financial institution", what := "bank acting as fiduciary for 200+ trusts", scope := "/us/cfr/t26/s1.6302-3", refs := [⟨UsLaw.Usc.T26.«s581», "", none⟩, ⟨UsLaw.Usc.T26.«s591», "", none⟩, ⟨UsLaw.Usc.T26.«s6302», "c", some 2⟩, ⟨UsLaw.Usc.T26.«s6654», "l", some 85⟩], quote := "banks and other financial institutions described" },
         { kind := .definition, who := "fiduciary", what := "person responsible for filing returns and taxes", scope := "/us/cfr/t26/s1.6302-3", quote := "fiduciary is the person responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-3», "c", some 2⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements for taxable trusts", scope := "/us/cfr/t26/s1.6302-3", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 56⟩], quote := "For the requirement to deposit estimated" }] },
+      { loc := ⟨UsLaw.Cfr.T26.«s1.6302-3», "c", some 2⟩, rules := [{ kind := .other, who := "taxpayer", what := "see EFT requirements for taxable trusts", scope := "/us/cfr/t26/s1.6302-3", refs := [⟨UsLaw.Cfr.T26.«s31.6302-1», "h", some 58⟩], quote := "For the requirement to deposit estimated" }] },
       { loc := ⟨UsLaw.Cfr.T26.«s1.6302-3», "d", some 3⟩, rules := [{ kind := .effect, who := "section 1.6302-3", what := "applies to deposits after December 31 2010", when := "after December 31, 2010", scope := "/us/cfr/t26/s1.6302-3", quote := "applies to deposits and payments made" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 

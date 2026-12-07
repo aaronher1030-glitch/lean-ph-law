@@ -79,7 +79,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T28.«s1605A», "g/1/A", some 28⟩, ⟨UsLaw.Usc.T28.«s1610», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1605A», "h/3", some 36⟩, ⟨UsLaw.Usc.T18.«s2339A», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1605A», "h/4", some 37⟩, ⟨UsLaw.Usc.T10.«s101», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T28.«s1605A», "h/5", some 38⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩⟩,
+  ⟨⟨UsLaw.Usc.T28.«s1605A», "h/5", some 38⟩, ⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1605A», "h/6", some 39⟩, ⟨UsLaw.Usc.T22.«s2371», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1605A», "h/6", some 39⟩, ⟨UsLaw.Usc.T22.«s2780», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1605A», "h/7", some 40⟩, ⟨UsLaw.Usc.T28.«s1350», "", none⟩⟩,
@@ -164,7 +164,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T28.«s1821», "d/2", some 11⟩, ⟨UsLaw.Usc.T5.«s5702», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1821», "d/4", some 13⟩, ⟨UsLaw.Usc.T18.«s3144», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1821», "d/4", some 13⟩, ⟨UsLaw.Usc.T28.«s1821», "b", some 3⟩⟩,
-  ⟨⟨UsLaw.Usc.T28.«s1821», "e", some 14⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 267⟩⟩,
+  ⟨⟨UsLaw.Usc.T28.«s1821», "e", some 14⟩, ⟨UsLaw.Usc.T8.«s1182», "d/5", some 272⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1821», "e", some 14⟩, ⟨UsLaw.Usc.T8.«s1252», "b", some 16⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1821», "f", some 15⟩, ⟨UsLaw.Usc.T18.«s3144», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T28.«s1825», "a/2", some 2⟩, ⟨UsLaw.Usc.T18.«s3006A», "", none⟩⟩]

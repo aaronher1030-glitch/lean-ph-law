@@ -708,7 +708,7 @@ noncomputable def c_277_dC_s411 : Coverage :=
 noncomputable def c_277_dC_s412 : Coverage :=
   { sec := UsLaw.Stat.C105.«277_dC_s412»,
     items := [
-      { loc := ⟨UsLaw.Stat.C105.«277_dC_s412», "d", some 0⟩, rules := [{ kind := .effect, who := "/us/pl/105/277/dC/s412/a", what := "apply to applications filed on or after date final regulations are issued", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1", some 396⟩], quote := "" },
+      { loc := ⟨UsLaw.Stat.C105.«277_dC_s412», "d", some 0⟩, rules := [{ kind := .effect, who := "/us/pl/105/277/dC/s412/a", what := "apply to applications filed on or after date final regulations are issued", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1", some 401⟩], quote := "" },
         { kind := .effect, who := "/us/pl/105/277/dC/s412/b, /us/pl/105/277/dC/s412/c", what := "take effect on October 21, 1998", when := "October 21, 1998", quote := "amendments made by subsections (b) and (c)" }] },
       { loc := ⟨UsLaw.Stat.C105.«277_dC_s412», "e", some 1⟩, rules := [{ kind := .power, who := "Secretary of Labor and Attorney General", what := "reduce public comment period on proposed regulations to not less than 30 days", quote := "reduce to not less than 30 days" }] }],
     worded := [some 0, some 1] }

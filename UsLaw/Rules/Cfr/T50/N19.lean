@@ -2586,7 +2586,7 @@ noncomputable def c_s622_273 : Coverage :=
   { sec := UsLaw.Cfr.T50.«s622.273»,
     items := [
       { loc := ⟨UsLaw.Cfr.T50.«s622.273», "a", some 0⟩, rules := [{ kind := .duty, who := "owner or operator", what := "post sea turtle handling guidelines inside wheelhouse", cond := ["commercial permit issued", "pelagic longline on board"], refs := [⟨UsLaw.Cfr.T50.«s622.270», "a/1", some 1⟩], quote := "must post inside the wheelhouse" },
-        { kind := .duty, who := "owner or operator", what := "comply with sea turtle bycatch mitigation measures", cond := ["commercial permit issued", "pelagic longline on board"], refs := [⟨UsLaw.Cfr.T50.«s635.21», "c/5/i", some 85⟩, ⟨UsLaw.Cfr.T50.«s635.21», "c/5/ii", some 86⟩], quote := "must also comply with the sea turtle" },
+        { kind := .duty, who := "owner or operator", what := "comply with sea turtle bycatch mitigation measures", cond := ["commercial permit issued", "pelagic longline on board"], refs := [⟨UsLaw.Cfr.T50.«s635.21», "c/5/i", some 86⟩, ⟨UsLaw.Cfr.T50.«s635.21», "c/5/ii", some 87⟩], quote := "must also comply with the sea turtle" },
         { kind := .definition, who := "vessel considered to have pelagic longline gear on board", what := "hauler, mainline, floats, and gangions with hooks on board", quote := "vessel is considered to have pelagic" }] },
       { loc := ⟨UsLaw.Cfr.T50.«s622.273», "b", some 1⟩, rules := [] }],
     worded := [some 0, some 1] }

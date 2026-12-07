@@ -955,9 +955,9 @@ noncomputable def c_s160_205 : Coverage :=
 noncomputable def c_s160_206 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s160.206»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T33.«s160.206», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner, agent, Master, operator, or PIC", what := "submit NOA containing specified Table 160.206 information", exc := ["exception in paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T33.«s160.206», "b", some 1⟩], quote := "each NOA must contain all of the" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.206», "b", some 1⟩, rules := [{ kind := .exemption, who := "crewmember or other person on board", what := "exempt from providing passport information", cond := ["not required to carry passport for travel"], refs := [⟨UsLaw.Cfr.T33.«s160.206», "a", some 0⟩], quote := "passport information required in Table 160.206" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T33.«s160.206», "a", some 0⟩, rules := [{ kind := .duty, who := "vessel owner, agent, Master, operator, or PIC", what := "submit NOA containing specified Table 160.206 information", exc := ["exception in paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T33.«s160.206», "b", some 53⟩], quote := "each NOA must contain all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.206», "b", some 53⟩, rules := [{ kind := .exemption, who := "crewmember or other person on board", what := "exempt from providing passport information", cond := ["not required to carry passport for travel"], refs := [⟨UsLaw.Cfr.T33.«s160.206», "a", some 0⟩], quote := "passport information required in Table 160.206" }] }],
+    worded := [some 0, some 53] }
 
 noncomputable def c_s160_208 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s160.208»,
@@ -986,13 +986,13 @@ noncomputable def c_s160_212 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T33.«s160.212», "a/3", some 3⟩, rules := [{ kind := .duty, who := "U.S. vessel 300 GT or less", what := "submit NOA at least 60 minutes before departure", cond := ["arriving from foreign port and voyage under 24 hours"], quote := "must submit an NOA at least 60" },
         { kind := .duty, who := "Canadian vessel 300 GT or less", what := "submit NOA at least 60 minutes before departure", cond := ["arriving directly to Great Lakes, voyage under 24 hours"], quote := "Canadian vessels 300 gross tons or less" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s160.212», "a/4", some 4⟩, rules := [{ kind := .duty, who := "vessel", what := "submit NOA within specified timeframe based on voyage length", refs := [⟨UsLaw.Cfr.T33.«s160.212», "a/1", some 1⟩], quote := "Times for submitting NOAs are as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/1", some 6⟩, rules := [{ kind := .duty, who := "vessel", what := "submit NOA updates within times required in (b)(4)", exc := ["paragraphs (b)(2) or (b)(3) apply"], refs := [⟨UsLaw.Cfr.T33.«s160.212», "b/2", some 7⟩, ⟨UsLaw.Cfr.T33.«s160.212», "b/3", some 8⟩, ⟨UsLaw.Cfr.T33.«s160.212», "b/4", some 11⟩], quote := "vessels must submit updates in NOA information" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/2", some 7⟩, rules := [{ kind := .duty, who := "towing vessel controlling vessel carrying CDC", what := "submit NOA update as soon as practicable, at least 6 hours prior", cond := ["operating solely between contiguous 48, Alaska, DC"], quote := "submit updates to an NOA as soon" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "U.S. vessel 300 GT or less", what := "submit NOA updates practicable, at least 6 hours prior", cond := ["from foreign port and voyage 6 to 24 hours"], quote := "must submit updates to an NOA as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "U.S. vessel 300 GT or less", what := "submit updates practicable, at least 60 minutes predeparture", cond := ["from foreign port and voyage 6 hours or less"], quote := "must submit updates to an NOA as" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/4", some 11⟩, rules := [{ kind := .duty, who := "vessel", what := "submit NOA updates within specified timeframe based on remaining voyage", refs := [⟨UsLaw.Cfr.T33.«s160.212», "b/1", some 6⟩], quote := "Times for submitting updates to NOAs are" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/1", some 8⟩, rules := [{ kind := .duty, who := "vessel", what := "submit NOA updates within times required in (b)(4)", exc := ["paragraphs (b)(2) or (b)(3) apply"], refs := [⟨UsLaw.Cfr.T33.«s160.212», "b/2", some 9⟩, ⟨UsLaw.Cfr.T33.«s160.212», "b/3", some 10⟩, ⟨UsLaw.Cfr.T33.«s160.212», "b/4", some 13⟩], quote := "vessels must submit updates in NOA information" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/2", some 9⟩, rules := [{ kind := .duty, who := "towing vessel controlling vessel carrying CDC", what := "submit NOA update as soon as practicable, at least 6 hours prior", cond := ["operating solely between contiguous 48, Alaska, DC"], quote := "submit updates to an NOA as soon" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "U.S. vessel 300 GT or less", what := "submit NOA updates practicable, at least 6 hours prior", cond := ["from foreign port and voyage 6 to 24 hours"], quote := "must submit updates to an NOA as" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "U.S. vessel 300 GT or less", what := "submit updates practicable, at least 60 minutes predeparture", cond := ["from foreign port and voyage 6 hours or less"], quote := "must submit updates to an NOA as" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s160.212», "b/4", some 13⟩, rules := [{ kind := .duty, who := "vessel", what := "submit NOA updates within specified timeframe based on remaining voyage", refs := [⟨UsLaw.Cfr.T33.«s160.212», "b/1", some 8⟩], quote := "Times for submitting updates to NOAs are" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s160_214 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s160.214»,
@@ -1183,16 +1183,16 @@ noncomputable def c_s161_12 : Coverage :=
         { kind := .duty, who := "VTS User", what := "report deviation to VTS as soon as practicable", when := "as soon as is practicable", refs := [⟨UsLaw.Cfr.T33.«s161.12», "b", some 1⟩], quote := "deviation shall be reported to the" }] },
       { loc := ⟨UsLaw.Cfr.T33.«s161.12», "c", some 2⟩, rules := [{ kind := .duty, who := "VTS User", what := "maintain listening watch on designated VTS frequency", exc := ["exchanging voice communications"], refs := [⟨UsLaw.Cfr.T33.«s26.04», "e", some 4⟩], quote := "VTS User must maintain a listening" },
         { kind := .duty, who := "VTS User", what := "respond promptly when hailed and communicate in English language", quote := "VTS User must respond promptly when" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d", some 3⟩, rules := [{ kind := .duty, who := "VTS User", what := "notify VTS of specified events", when := "as soon as is practicable", refs := [⟨UsLaw.Cfr.T33.«s161.12», "d/1", some 4⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/2", some 5⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/3", some 6⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/4", some 7⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/5", some 8⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/6", some 9⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/7", some 10⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/8", some 11⟩], quote := "VTS User shall notify the VTS" }] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/8", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d", some 32⟩, rules := [{ kind := .duty, who := "VTS User", what := "notify VTS of specified events", when := "as soon as is practicable", refs := [⟨UsLaw.Cfr.T33.«s161.12», "d/1", some 33⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/2", some 34⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/3", some 35⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/4", some 36⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/5", some 37⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/6", some 38⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/7", some 39⟩, ⟨UsLaw.Cfr.T33.«s161.12», "d/8", some 40⟩], quote := "VTS User shall notify the VTS" }] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/1", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/3", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/4", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/5", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/6", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/7", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T33.«s161.12», "d/8", some 40⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
 
 noncomputable def c_s161_13 : Coverage :=
   { sec := UsLaw.Cfr.T33.«s161.13»,

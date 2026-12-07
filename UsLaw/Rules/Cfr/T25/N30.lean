@@ -235,9 +235,9 @@ noncomputable def c_s170_120 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s170.120»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s170.120», "a", some 0⟩, rules := [{ kind := .permission, who := "Tribe", what := "use Federal-aid highway funds for toll/ferry facilities", refs := [⟨UsLaw.Usc.T23.«s129», "", none⟩, ⟨UsLaw.Cfr.T25.«s170.5», "", none⟩], quote := "A Tribe can use Federal-aid" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s170.120», "b", some 1⟩, rules := [{ kind := .permission, who := "Tribe", what := "fund 100 percent of toll facility conversion", amt := "100%", quote := "use TTP funds to fund" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s170.120», "c", some 2⟩, rules := [{ kind := .permission, who := "Tribe", what := "use TTP funds for non-TTP toll matching", cond := ["Tribe obtains non-TTP Federal funding"], quote := "use TTP funds to satisfy" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s170.120», "b", some 3⟩, rules := [{ kind := .permission, who := "Tribe", what := "fund 100 percent of toll facility conversion", amt := "100%", quote := "use TTP funds to fund" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s170.120», "c", some 4⟩, rules := [{ kind := .permission, who := "Tribe", what := "use TTP funds for non-TTP toll matching", cond := ["Tribe obtains non-TTP Federal funding"], quote := "use TTP funds to satisfy" }] }],
+    worded := [some 0, some 3, some 4] }
 
 noncomputable def c_s170_121 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s170.121»,

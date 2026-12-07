@@ -284,7 +284,7 @@ noncomputable def c_s655_502 : Coverage :=
         { kind := .definition, who := "Secretary", what := "Secretary of Labor or Secretary's designee", quote := "" },
         { kind := .definition, who := "Strike", what := "labor dispute stoppage of work or concerted interruption of operations", quote := "" },
         { kind := .definition, who := "Unanticipated emergency", what := "unexpected unavoidable situation requiring immediate loading or unloading from vessel", quote := "" },
-        { kind := .definition, who := "United States", what := "defined at 8 U.S.C. 1101(a)(38)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/38", some 180⟩], quote := "" },
+        { kind := .definition, who := "United States", what := "defined at 8 U.S.C. 1101(a)(38)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/38", some 182⟩], quote := "" },
         { kind := .definition, who := "United States (U.S.) worker", what := "citizen, national, permanent resident, or worker legally permitted indefinitely", quote := "" }] }],
     worded := [none] }
 
@@ -1104,10 +1104,10 @@ noncomputable def c_s655_705 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.705», "b", some 3⟩, rules := [{ kind := .duty, who := "Department of State", what := "issue H-1B, H-1B1, and E-3 visas", quote := "responsible for issuing H-1B, H-1B1," },
         { kind := .duty, who := "DHS", what := "accept Form I-129 petition with certified LCA and make determinations", quote := "accepts the employer's petition (DHS" },
         { kind := .duty, who := "DHS", what := "notify consulate where nonimmigrant intends to apply for visa", cond := ["petition is approved"], exc := ["nonimmigrant is eligible to adjust status"], quote := "DHS will notify the U.S." },
-        { kind := .duty, who := "Department of Justice", what := "administer enforcement and disposition system for specified U.S. worker complaints", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/E", some 407⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5", some 502⟩], quote := "administers the system for the enforcement" },
-        { kind := .duty, who := "DHS", what := "disapprove petitions by employer found to have engaged in misrepresentation", refs := [⟨UsLaw.Usc.T8.«s1182», "n/2/C/i", some 422⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5/E", some 510⟩], quote := "responsible for disapproving H-1B and" }] },
+        { kind := .duty, who := "Department of Justice", what := "administer enforcement and disposition system for specified U.S. worker complaints", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/E", some 412⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5", some 507⟩], quote := "administers the system for the enforcement" },
+        { kind := .duty, who := "DHS", what := "disapprove petitions by employer found to have engaged in misrepresentation", refs := [⟨UsLaw.Usc.T8.«s1182», "n/2/C/i", some 427⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5/E", some 515⟩], quote := "responsible for disapproving H-1B and" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed LCA on Form ETA 9035E or Form ETA 9035", scope := "/us/cfr/t20/s655.705/c", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "n/1", some 396⟩], quote := "employer shall submit a completed labor" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed LCA on Form ETA 9035E or Form ETA 9035", scope := "/us/cfr/t20/s655.705/c", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "n/1", some 401⟩], quote := "employer shall submit a completed labor" },
         { kind := .duty, who := "ETA", what := "send notice of certification by same means used to submit LCA", cond := ["ETA certifies the LCA"], quote := "notice of the certification will be" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/2", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "maintain original signed, certified LCA in files", scope := "/us/cfr/t20/s655.705/c", quote := "shall maintain the original signed and" },
         { kind := .duty, who := "employer", what := "make copy of LCA and supporting documentation available for public examination", when := "within one working day after filing", scope := "/us/cfr/t20/s655.705/c", quote := "shall make a copy of the" }] },
@@ -1140,7 +1140,7 @@ noncomputable def c_s655_710 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s655.710», "a", some 0⟩, rules := [{ kind := .procedure, who := "complainant", what := "file LCA complaint with Administrator, Wage and Hour Division", exc := ["complaint arises under 8 U.S.C. 1182(n)(1)(G)(i)(II)"], refs := [⟨UsLaw.Cfr.T20.«s655.710», "b", some 1⟩], quote := "shall be filed with the Administrator," },
         { kind := .duty, who := "Administrator, Wage and Hour Division", what := "investigate where appropriate and assess appropriate sanctions and penalties", quote := "Administrator shall investigate where appropriate, and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.710», "b", some 1⟩, rules := [{ kind := .procedure, who := "complainant", what := "file specified U.S. applicant failure-to-offer complaint with Department of Justice", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/G/i/II", some 416⟩], quote := "may be filed with the Department" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.710», "b", some 1⟩, rules := [{ kind := .procedure, who := "complainant", what := "file specified U.S. applicant failure-to-offer complaint with Department of Justice", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/G/i/II", some 421⟩], quote := "may be filed with the Department" },
         { kind := .duty, who := "Department of Justice", what := "investigate where appropriate and take appropriate action under regulations", quote := "Department of Justice shall investigate where" }] }],
     worded := [some 0, some 1] }
 
@@ -1664,7 +1664,7 @@ noncomputable def c_s655_739 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.739», "i/2", some 19⟩, rules := [{ kind := .duty, who := "employer", what := "retain documentation received or prepared concerning treatment of applicants", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.739», "i/3", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "make maintained documentation available to Administrator in enforcement action", when := "enforcement action pursuant to subpart I", refs := [⟨UsLaw.Cfr.T20.«s655.760», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.739», "i/4", some 21⟩, rules := [{ kind := .duty, who := "employer", what := "summarize principal recruitment methods and timeframes in public access file", refs := [⟨UsLaw.Cfr.T20.«s655.760», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.739», "j", some 22⟩, rules := [{ kind := .duty, who := "employer", what := "offer job to any equally or better qualified US applicant", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/G/i/II", some 416⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5", some 502⟩, ⟨UsLaw.Cfr.T20.«s655.705», "c", some 4⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s655.739», "j", some 22⟩, rules := [{ kind := .duty, who := "employer", what := "offer job to any equally or better qualified US applicant", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/G/i/II", some 421⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5", some 507⟩, ⟨UsLaw.Cfr.T20.«s655.705», "c", some 4⟩], quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
 noncomputable def c_s655_740 : Coverage :=
@@ -1677,7 +1677,7 @@ noncomputable def c_s655_740 : Coverage :=
         { kind := .power, who := "DHS", what := "determine whether occupational classification is specialty occupation or fashion model", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.740», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.740», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "ETA", what := "return LCA not certified when Form ETA 9035 or 9035E not properly completed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.740», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "ETA", what := "return LCA not certified when Form ETA 9035 or ETA 9035E contains obvious inaccuracies", refs := [⟨UsLaw.Usc.T8.«s1182», "n/2", some 418⟩, ⟨UsLaw.Usc.T8.«s1182», "t/3", some 555⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.740», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "ETA", what := "return LCA not certified when Form ETA 9035 or ETA 9035E contains obvious inaccuracies", refs := [⟨UsLaw.Usc.T8.«s1182», "n/2", some 423⟩, ⟨UsLaw.Usc.T8.«s1182», "t/3", some 560⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.740», "a/3", some 5⟩, rules := [{ kind := .duty, who := "ETA", what := "return uncertified LCA explaining reasons for return", refs := [⟨UsLaw.Cfr.T20.«s655.740», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.740», "a/2/ii", some 4⟩], quote := "" },
         { kind := .permission, who := "employer", what := "immediately submit corrected application to ETA", exc := ["uncertified because of Administrator notice of employer disqualification"], refs := [⟨UsLaw.Cfr.T20.«s655.740», "a/2/ii", some 4⟩], quote := "" },
         { kind := .effect, who := "Secretary", what := "disqualification return is final decision of Secretary barring resubmission", cond := ["uncertified due to Administrator notice of disqualification"], refs := [⟨UsLaw.Cfr.T20.«s655.740», "a/2/ii", some 4⟩], quote := "" }] },
@@ -1748,11 +1748,11 @@ noncomputable def c_s655_8 : Coverage :=
 noncomputable def c_s655_800 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.800»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.800», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "perform Secretary's investigative and enforcement functions", exc := ["provided in § 655.807"], refs := [⟨UsLaw.Cfr.T20.«s655.807», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "n", some 395⟩, ⟨UsLaw.Usc.T8.«s1182», "t", some 537⟩], quote := "perform all the Secretary's investigative and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.800», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "perform Secretary's investigative and enforcement functions", exc := ["provided in § 655.807"], refs := [⟨UsLaw.Cfr.T20.«s655.807», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "n", some 400⟩, ⟨UsLaw.Usc.T8.«s1182», "t", some 542⟩], quote := "perform all the Secretary's investigative and" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.800», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "conduct investigations and enter, inspect, question, and gather information", quote := "conduct such investigations as may be" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.800», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "cooperate in administrative and enforcement proceedings at all times", quote := "at all times cooperate in administrative" },
         { kind := .duty, who := "employer being investigated", what := "make available records, information, persons, and places deemed appropriate | who: employer being investigated", quote := "make available to the Administrator such" },
-        { kind := .prohibition, who := "employer", what := "interfere with Labor Department official performing investigation, inspection, or enforcement", refs := [⟨UsLaw.Usc.T8.«s1182», "n", some 395⟩, ⟨UsLaw.Usc.T8.«s1182», "t", some 537⟩], quote := "interfere with any official of the" },
+        { kind := .prohibition, who := "employer", what := "interfere with Labor Department official performing investigation, inspection, or enforcement", refs := [⟨UsLaw.Usc.T8.«s1182», "n", some 400⟩, ⟨UsLaw.Usc.T8.«s1182», "t", some 542⟩], quote := "interfere with any official of the" },
         { kind := .power, who := "Administrator", what := "take further actions considered appropriate upon interference", quote := "take such further actions as the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.800», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "protect confidentiality of person providing information in confidence", scope := "to extent possible under existing law", quote := "protect the confidentiality of any person" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -2048,7 +2048,7 @@ noncomputable def c_s655_9 : Coverage :=
 noncomputable def c_s656_1 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s656.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s656.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "certain aliens", what := "obtain immigrant visas for permanent employment", exc := ["certified by Secretary of Labor to DHS and State"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩, ⟨UsLaw.Cfr.T20.«s656.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s656.1», "a/2", some 2⟩], quote := "certain aliens may not obtain immigrant visas" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s656.1», "a", some 0⟩, rules := [{ kind := .prohibition, who := "certain aliens", what := "obtain immigrant visas for permanent employment", exc := ["certified by Secretary of Labor to DHS and State"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩, ⟨UsLaw.Cfr.T20.«s656.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s656.1», "a/2", some 2⟩], quote := "certain aliens may not obtain immigrant visas" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.1», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.1», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.1», "b", some 3⟩, rules := [{ kind := .purpose, who := "part 656", what := "set forth procedures to apply for immigrant labor certifications", quote := "set forth the procedures through which such" }] },
@@ -2317,10 +2317,10 @@ noncomputable def c_s656_2 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s656.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "INA", what := "regulate admission of aliens into the United States", refs := [⟨UsLaw.Usc.T8.«s1101», "", none⟩], quote := "regulates the admission of aliens into the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.2», "b", some 1⟩, rules := [{ kind := .duty, who := "person applying for visa, document, admission, or entry", what := "establish eligibility or not subject to exclusion", refs := [⟨UsLaw.Usc.T8.«s1361», "", none⟩], quote := "burden of proof shall be upon such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "alien seeking immigrant employment admission under specified paragraphs", what := "be admitted", exc := ["Secretary of Labor certifies under clauses (i) and (ii)"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩, ⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Cfr.T20.«s656.2», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s656.2», "c/1/ii", some 5⟩], quote := "may not be admitted unless the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "alien seeking immigrant employment admission under specified paragraphs", what := "be admitted", exc := ["Secretary of Labor certifies under clauses (i) and (ii)"], refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩, ⟨UsLaw.Usc.T8.«s1153», "b/2", some 21⟩, ⟨UsLaw.Usc.T8.«s1153», "b/3", some 33⟩, ⟨UsLaw.Cfr.T20.«s656.2», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s656.2», "c/1/ii", some 5⟩], quote := "may not be admitted unless the Secretary" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/1/i", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/2", some 6⟩, rules := [{ kind := .definition, who := "labor certification", what := "certification under section 212(a)(5)(A) of the Act", refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩], quote := "referred to in this part 656 as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/2", some 6⟩, rules := [{ kind := .definition, who := "labor certification", what := "certification under section 212(a)(5)(A) of the Act", refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩], quote := "referred to in this part 656 as" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s656.2», "c/3", some 7⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "certify alien employment and administer attestation and condition programs", refs := [⟨UsLaw.Cfr.T8.«s214.2», "h/5", some 635⟩, ⟨UsLaw.Usc.T8.«s1184», "", none⟩, ⟨UsLaw.Usc.T8.«s1188», "", none⟩, ⟨UsLaw.Usc.T8.«s1101», "a/15/D", some 34⟩, ⟨UsLaw.Usc.T8.«s1288», "", none⟩], quote := "We certify the employment of aliens in" }] }],
     worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
 
@@ -2478,7 +2478,7 @@ noncomputable def c_s656_3 : Coverage :=
         { kind := .definition, who := "Job opportunity", what := "job opening for employment in US where US workers referred", quote := "Job opportunity means a job opening for" },
         { kind := .definition, who := "Nonprofessional occupation", what := "occupation not usually requiring bachelor's or higher degree", quote := "Nonprofessional occupation means any occupation for which" },
         { kind := .definition, who := "Non-profit or tax-exempt organization", what := "organization tax exempt under 26 U.S.C. 501(c)(3), (4), or (6)", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "c/4", some 10⟩, ⟨UsLaw.Usc.T26.«s501», "c/6", some 14⟩], quote := "Non-profit or tax-exempt organization for the purposes" },
-        { kind := .definition, who := "Office of Foreign Labor Certification", what := "ETA component carrying out INA responsibilities of Secretary of Labor", refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 140⟩], quote := "Office of Foreign Labor Certification means the" },
+        { kind := .definition, who := "Office of Foreign Labor Certification", what := "ETA component carrying out INA responsibilities of Secretary of Labor", refs := [⟨UsLaw.Usc.T8.«s1182», "a/5/A", some 144⟩], quote := "Office of Foreign Labor Certification means the" },
         { kind := .definition, who := "O*NET", what := "ETA system providing information on occupations", quote := "O*NET means the system developed by the" },
         { kind := .definition, who := "Prevailing wage determination", what := "prevailing wage provided or approved by OFLC National Processing Center", quote := "Prevailing wage determination (PWD) means the" },
         { kind := .definition, who := "Professional occupation", what := "occupation for which bachelor's or higher degree is usual education requirement", quote := "Professional occupation means an occupation for which" },

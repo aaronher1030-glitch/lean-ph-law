@@ -1090,7 +1090,7 @@ noncomputable def c_9_s1214 : Coverage :=
 noncomputable def c_9_s1241 : Coverage :=
   { sec := UsLaw.Stat.C116.«9_s1241»,
     items := [
-      { loc := ⟨UsLaw.Stat.C116.«9_s1241», "b", some 0⟩, rules := [{ kind := .effect, who := "acquired land", what := "incorporated in and administered as part of applicable wild, scenic, recreational river", cond := ["US acquires non-Federal land within or adjacent to Green River segment"], refs := [⟨UsLaw.Usc.T16.«s1274», "a/224", some 860⟩], quote := "acquired land shall be incorporated in" }] }],
+      { loc := ⟨UsLaw.Stat.C116.«9_s1241», "b", some 0⟩, rules := [{ kind := .effect, who := "acquired land", what := "incorporated in and administered as part of applicable wild, scenic, recreational river", cond := ["US acquires non-Federal land within or adjacent to Green River segment"], refs := [⟨UsLaw.Usc.T16.«s1274», "a/224", some 873⟩], quote := "acquired land shall be incorporated in" }] }],
     worded := [some 0] }
 
 noncomputable def c_9_s1401 : Coverage :=

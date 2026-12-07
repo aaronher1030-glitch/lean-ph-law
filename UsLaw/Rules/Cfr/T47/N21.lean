@@ -94,8 +94,8 @@ noncomputable def c_s97_505 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s97.505»,
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s97.505», "a", some 0⟩, rules := [{ kind := .duty, who := "administering VEs", what := "give examination element credit to qualifying examinee based on license held", quote := "administering VEs must give credit as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s97.505», "b", some 1⟩, rules := [{ kind := .duty, who := "administering VEs", what := "give credit for elements examinee passed per CSCE within 365 days", when := "within previous 365 days", quote := "administering VEs must give credit to an" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T47.«s97.505», "b", some 4⟩, rules := [{ kind := .duty, who := "administering VEs", what := "give credit for elements examinee passed per CSCE within 365 days", when := "within previous 365 days", quote := "administering VEs must give credit to an" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s97_507 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s97.507»,

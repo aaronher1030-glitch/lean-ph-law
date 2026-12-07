@@ -342,7 +342,7 @@ noncomputable def c_s526_309 : Coverage :=
 noncomputable def c_s526_310 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s526.310»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s526.310», "", none⟩, rules := [{ kind := .definition, who := "noncitizen", what := "person who is not US citizen or noncitizen national", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "The term noncitizen means any person" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s526.310», "", none⟩, rules := [{ kind := .definition, who := "noncitizen", what := "person who is not US citizen or noncitizen national", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩], quote := "The term noncitizen means any person" }] }],
     worded := [none] }
 
 noncomputable def c_s526_311 : Coverage :=
@@ -378,7 +378,7 @@ noncomputable def c_s526_315 : Coverage :=
 noncomputable def c_s526_316 : Coverage :=
   { sec := UsLaw.Cfr.T31.«s526.316»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T31.«s526.316», "", none⟩, rules := [{ kind := .definition, who := "United States national", what := "national under title 8 or permanent resident with significant ties", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩, ⟨UsLaw.Usc.T8.«s1408», "", none⟩], quote := "The term United States national means" }] }],
+      { loc := ⟨UsLaw.Cfr.T31.«s526.316», "", none⟩, rules := [{ kind := .definition, who := "United States national", what := "national under title 8 or permanent resident with significant ties", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩, ⟨UsLaw.Usc.T8.«s1408», "", none⟩], quote := "The term United States national means" }] }],
     worded := [none] }
 
 noncomputable def c_s526_317 : Coverage :=

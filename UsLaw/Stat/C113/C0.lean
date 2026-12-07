@@ -2,7 +2,6 @@ import UsLaw.Stat.C112.S2
 import UsLaw.Stat.C113.S0
 import UsLaw.Stat.C113.S1
 import UsLaw.Stat.C115.S0
-import UsLaw.Usc.T16.S17
 import UsLaw.Usc.T16.S3
 import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T33.S1
@@ -25,7 +24,6 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Stat.C113.«79_s4003», "b/1/B/iv", some 7⟩, ⟨UsLaw.Usc.T7.«s2012», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C113.«79_s4003», "b/2", some 10⟩, ⟨UsLaw.Usc.T7.«s2012», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C113.«281_s311», "c", some 0⟩, ⟨UsLaw.Usc.T46.«s2110», "", none⟩⟩,
-  ⟨⟨UsLaw.Stat.C113.«121_s6005», "h", some 0⟩, ⟨UsLaw.Usc.T16.«s831c», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C113.«79_s2101», "b/2", some 2⟩, ⟨UsLaw.Usc.T16.«s2601», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C113.«97_s103», "b/b", some 4⟩, ⟨UsLaw.Usc.T29.«s1082», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C113.«295_dA_s171», "c", some 0⟩, ⟨UsLaw.Usc.T29.«s1084», "", none⟩⟩,

@@ -384,17 +384,17 @@ noncomputable def c_s87_131 : Coverage :=
 noncomputable def c_s87_133 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s87.133»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "a", some 0⟩, rules := [{ kind := .duty, who := "station", what := "maintain carrier frequency within specified tolerances", exc := ["paragraphs (c), (d), (f), or (g) apply"], refs := [⟨UsLaw.Cfr.T47.«s87.133», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s87.133», "d", some 5⟩, ⟨UsLaw.Cfr.T47.«s87.133», "f", some 7⟩, ⟨UsLaw.Cfr.T47.«s87.133», "g", some 8⟩], quote := "carrier frequency of each station must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "b", some 1⟩, rules := [{ kind := .effect, who := "single-sideband and other transmitters", what := "power defined as peak envelope or mean", refs := [⟨UsLaw.Cfr.T47.«s87.133», "a", some 0⟩], quote := "power shown in paragraph (a) of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c/1", some 3⟩, rules := [{ kind := .effect, who := "single-sideband aeronautical station on land", what := "carrier frequency tolerance is 10 Hz", amt := "10 Hz", quote := "All aeronautical stations on land—10 Hz." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c/2", some 4⟩, rules := [{ kind := .effect, who := "single-sideband aircraft station", what := "carrier frequency tolerance is 20 Hz", amt := "20 Hz", quote := "All aircraft stations—20 Hz." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "d", some 5⟩, rules := [{ kind := .duty, who := "radar transmitter", what := "maintain emission frequency within limits", exc := ["non-pulse signal radio altimeters"], quote := "must be within the authorized frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "e", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "authorize other tolerances upon showing of need", quote := "Commission may authorize tolerances other than" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "f", some 7⟩, rules := [{ kind := .effect, who := "transmitter in 1435-1525 MHz or 2345-2395 MHz band", what := "carrier frequency tolerance is 0.002 percent", amt := "0.002%", quote := "band is 0.002 percent." },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "a", some 0⟩, rules := [{ kind := .duty, who := "station", what := "maintain carrier frequency within specified tolerances", exc := ["paragraphs (c), (d), (f), or (g) apply"], refs := [⟨UsLaw.Cfr.T47.«s87.133», "c", some 11⟩, ⟨UsLaw.Cfr.T47.«s87.133», "d", some 14⟩, ⟨UsLaw.Cfr.T47.«s87.133», "f", some 16⟩, ⟨UsLaw.Cfr.T47.«s87.133», "g", some 17⟩], quote := "carrier frequency of each station must" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "b", some 10⟩, rules := [{ kind := .effect, who := "single-sideband and other transmitters", what := "power defined as peak envelope or mean", refs := [⟨UsLaw.Cfr.T47.«s87.133», "a", some 0⟩], quote := "power shown in paragraph (a) of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c/1", some 12⟩, rules := [{ kind := .effect, who := "single-sideband aeronautical station on land", what := "carrier frequency tolerance is 10 Hz", amt := "10 Hz", quote := "All aeronautical stations on land—10 Hz." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "c/2", some 13⟩, rules := [{ kind := .effect, who := "single-sideband aircraft station", what := "carrier frequency tolerance is 20 Hz", amt := "20 Hz", quote := "All aircraft stations—20 Hz." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "d", some 14⟩, rules := [{ kind := .duty, who := "radar transmitter", what := "maintain emission frequency within limits", exc := ["non-pulse signal radio altimeters"], quote := "must be within the authorized frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "e", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "authorize other tolerances upon showing of need", quote := "Commission may authorize tolerances other than" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "f", some 16⟩, rules := [{ kind := .effect, who := "transmitter in 1435-1525 MHz or 2345-2395 MHz band", what := "carrier frequency tolerance is 0.002 percent", amt := "0.002%", quote := "band is 0.002 percent." },
         { kind := .effect, who := "transmitter in 5091-5150 MHz band", what := "carrier frequency tolerance is 0.005 percent", amt := "0.005%", quote := "band is 0.005 percent." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "g", some 8⟩, rules := [{ kind := .duty, who := "aeronautical enroute service transmitter", what := "achieve 0.0005% frequency stability with 8.33 kHz spacing", exc := ["testing for use outside US airspace"], amt := "0.0005%", scope := "U.S. controlled airspace", quote := "must achieve 0.0005% frequency stability" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T47.«s87.133», "g", some 17⟩, rules := [{ kind := .duty, who := "aeronautical enroute service transmitter", what := "achieve 0.0005% frequency stability with 8.33 kHz spacing", exc := ["testing for use outside US airspace"], amt := "0.0005%", scope := "U.S. controlled airspace", quote := "must achieve 0.0005% frequency stability" }] }],
+    worded := [some 0, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s87_135 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s87.135»,

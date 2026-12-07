@@ -50,8 +50,8 @@ noncomputable def c_s1_577 : Coverage :=
         { kind := .exemption, who := "individual", what := "fees under $25.00 waived", amt := "$25.00", quote := "Fees under $25.00 shall be waived." },
         { kind := .effect, who := "individual", what := "$0.15 per page duplication fee after first 100 paper pages", amt := "$0.15", quote := "$0.15 per page after first 100" },
         { kind := .effect, who := "individual", what := "direct cost duplication fee for non-paper and other reproduction records", refs := [⟨UsLaw.Cfr.T38.«s1.561», "b/3", some 4⟩], quote := "Direct cost to the Agency as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T38.«s1.577», "f", some 5⟩, rules := [{ kind := .exemption, who := "VA beneficiary or applicant", what := "duplication fee waived for one complete set of retrievable benefit records", quote := "duplication fee for one complete set of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T38.«s1.577», "f", some 8⟩, rules := [{ kind := .exemption, who := "VA beneficiary or applicant", what := "duplication fee waived for one complete set of retrievable benefit records", quote := "duplication fee for one complete set of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 8] }
 
 noncomputable def c_s1_579 : Coverage :=
   { sec := UsLaw.Cfr.T38.«s1.579»,

@@ -1251,9 +1251,9 @@ noncomputable def r9 : List Ref := [
   ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/1", some 39⟩, ⟨UsLaw.Cfr.T47.«s69.3», "e/6", some 10⟩⟩,
   ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/1", some 39⟩, ⟨UsLaw.Cfr.T47.«s69.3», "e/9", some 13⟩⟩,
   ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/2", some 40⟩, ⟨UsLaw.Cfr.T47.«s69.3», "i/4", some 42⟩⟩,
-  ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s61.39», "b/2", some 4⟩⟩,
+  ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s61.39», "b/2", some 5⟩⟩,
   ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s69.605», "c", some 2⟩⟩,
-  ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s61.39», "b", some 0⟩⟩,
+  ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s61.39», "b", some 1⟩⟩,
   ⟨⟨UsLaw.Cfr.T47.«s69.3», "i/3", some 41⟩, ⟨UsLaw.Cfr.T47.«s69.3», "e", some 4⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 

@@ -502,7 +502,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨UsLaw.Stat.C117.«58_dG_s70501», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T15.«s2052», "a/5", some 11⟩⟩,
   ⟨⟨UsLaw.Stat.C117.«58_dG_s70501», "a/4/B", some 10⟩, ⟨UsLaw.Usc.T20.«s1001», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Stat.C117.«58_dG_s70501», "a/4/D", some 12⟩, ⟨UsLaw.Usc.T20.«s1001», "a", some 0⟩⟩,
-  ⟨⟨UsLaw.Stat.C117.«328_dM_s1501», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T8.«s1101», "b", some 253⟩⟩,
+  ⟨⟨UsLaw.Stat.C117.«328_dM_s1501», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T8.«s1101», "b", some 255⟩⟩,
   ⟨⟨UsLaw.Stat.C117.«328_dM_s1501», "a/1/B/ii", some 5⟩, ⟨UsLaw.Usc.T6.«s279», "g/2", some 39⟩⟩,
   ⟨⟨UsLaw.Stat.C117.«328_dM_s1501», "b/1", some 8⟩, ⟨UsLaw.Usc.T8.«s1157», "", none⟩⟩,
   ⟨⟨UsLaw.Stat.C117.«328_dM_s1501», "b/2", some 9⟩, ⟨UsLaw.Usc.T8.«s1522», "d/2", some 97⟩⟩,

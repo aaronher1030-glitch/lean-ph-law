@@ -1495,7 +1495,7 @@ noncomputable def c_s145_4061_1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T26.«s145.4061-1», "", none⟩, rules := [{ kind := .effect, who := "tractor and truck definitions", what := "apply to section 4061(a)(1)", when := "sales on or after January 7, 1983", refs := [⟨UsLaw.Cfr.T26.«s145.4051-1», "e/1", some 17⟩, ⟨UsLaw.Cfr.T26.«s145.4051-1», "e/2", some 25⟩], quote := "relating to the definition of tractors" },
         { kind := .effect, who := "incomplete chassis cab", what := "treated as a truck chassis", when := "sales Jan 7, 1983 to Mar 31, 1983", quote := "incomplete chassis cab will be treated" },
-        { kind := .procedure, who := "IRS", what := "determine gross vehicle weight under referenced provisions", when := "sales Jan 7, 1983 to Mar 31, 1983", refs := [⟨UsLaw.Usc.T26.«s4061», "", none⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "f/3/i", some 50⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "f/3/iv", some 53⟩], quote := "gross vehicle weight shall be determined" }] }],
+        { kind := .procedure, who := "IRS", what := "determine gross vehicle weight under referenced provisions", when := "sales Jan 7, 1983 to Mar 31, 1983", refs := [⟨UsLaw.Usc.T26.«s4061», "", none⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "f/3/i", some 52⟩, ⟨UsLaw.Cfr.T26.«s48.4061(a)-1», "f/3/iv", some 55⟩], quote := "gross vehicle weight shall be determined" }] }],
     worded := [none] }
 
 noncomputable def c_s15_0_1 : Coverage :=

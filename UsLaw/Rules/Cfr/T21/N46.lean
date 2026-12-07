@@ -1082,18 +1082,18 @@ noncomputable def c_s882_5705 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s882.5705»,
     items := [
       { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "", none⟩, rules := [{ kind := .definition, who := "digital therapy device to reduce sleep disturbance for psychiatric conditions", what := "prescription device providing computing stimulation to reduce sleep disturbance", quote := "A digital therapy device to reduce" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "1/i", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate ability to provide therapy using validated measure in testing", quote := "The ability of the device to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "1/ii", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate worsening of condition-specific symptoms using validated measure in testing", quote := "Worsening of any condition-specific symptoms" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "1/iii", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate increase in disturbed sleep or sleepiness symptoms using validated measure", quote := "Increase in symptoms of disturbed sleep" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "2", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clearly describe software features and functions and provide verification and validation", quote := "Software must clearly describe all features" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3/i", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use with interaction images in labeling", quote := "Patient and physician labeling must include instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3/ii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "list minimum OS and general computing requirements in labeling", quote := "Patient and physician labeling must list" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3/iii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that device is not for stand-alone use", quote := "warning that the digital therapy device" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3/iv", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that device is not medication substitution in labeling", quote := "warning that the digital therapy device does not represent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "3/v", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of clinical performance testing in physician labeling", quote := "Physician labeling must include a summary" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate ability to provide therapy using validated measure in testing", quote := "The ability of the device to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate worsening of condition-specific symptoms using validated measure in testing", quote := "Worsening of any condition-specific symptoms" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "evaluate increase in disturbed sleep or sleepiness symptoms using validated measure", quote := "Increase in symptoms of disturbed sleep" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clearly describe software features and functions and provide verification and validation", quote := "Software must clearly describe all features" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3/i", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include instructions for use with interaction images in labeling", quote := "Patient and physician labeling must include instructions" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3/ii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "list minimum OS and general computing requirements in labeling", quote := "Patient and physician labeling must list" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3/iii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that device is not for stand-alone use", quote := "warning that the digital therapy device" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3/iv", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include warning that device is not medication substitution in labeling", quote := "warning that the digital therapy device does not represent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s882.5705», "b/3/v", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include summary of clinical performance testing in physician labeling", quote := "Physician labeling must include a summary" }] }],
+    worded := [none, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
 noncomputable def c_s882_5800 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s882.5800»,

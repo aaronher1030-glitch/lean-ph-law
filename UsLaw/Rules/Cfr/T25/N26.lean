@@ -799,11 +799,11 @@ noncomputable def c_s162_501 : Coverage :=
 noncomputable def c_s162_502 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s162.502»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T25.«s162.502», "a", some 0⟩, rules := [{ kind := .duty, who := "person seeking possession to evaluate wind", what := "obtain a WEEL", exc := ["authorized under 162.005(b), 162.007, or 25 USC 81"], refs := [⟨UsLaw.Cfr.T25.«s162.005», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.007», "", none⟩, ⟨UsLaw.Usc.T25.«s81», "", none⟩], quote := "must obtain a WEEL, except that" }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.502», "a", some 0⟩, rules := [{ kind := .duty, who := "person seeking possession to evaluate wind", what := "obtain a WEEL", exc := ["authorized under 162.005(b), 162.007, or 25 USC 81"], refs := [⟨UsLaw.Cfr.T25.«s162.005», "b", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.007», "", none⟩, ⟨UsLaw.Usc.T25.«s81», "", none⟩], quote := "must obtain a WEEL, except that" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.502», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.502», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.502», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.502», "b", some 4⟩, rules := [{ kind := .duty, who := "person seeking possession for wind or solar development", what := "obtain a WSR lease", exc := ["excepted under 162.005(b), 162.501, or paragraph (c)"], refs := [⟨UsLaw.Cfr.T25.«s162.005», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s162.501», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.502», "c", some 5⟩], quote := "must obtain a WSR lease." }] },
+      { loc := ⟨UsLaw.Cfr.T25.«s162.502», "b", some 4⟩, rules := [{ kind := .duty, who := "person seeking possession for wind or solar development", what := "obtain a WSR lease", exc := ["excepted under 162.005(b), 162.501, or paragraph (c)"], refs := [⟨UsLaw.Cfr.T25.«s162.005», "b", some 3⟩, ⟨UsLaw.Cfr.T25.«s162.501», "", none⟩, ⟨UsLaw.Cfr.T25.«s162.502», "c", some 5⟩], quote := "must obtain a WSR lease." }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.502», "c", some 5⟩, rules := [{ kind := .exemption, who := "tribe conducting wind and solar activities on tribal land", what := "need not obtain a WEEL or WSR lease", quote := "does not need a WEEL or" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 

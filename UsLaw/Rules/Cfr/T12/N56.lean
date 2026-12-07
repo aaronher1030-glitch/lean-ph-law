@@ -249,8 +249,8 @@ noncomputable def c_s211_24 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T12.«s211.24», "c/2/iv", some 74⟩, rules := [{ kind := .procedure, who := "Board", what := "consider supervisory information sharing and assurances", refs := [⟨UsLaw.Cfr.T12.«s211.24», "c/2/vi", some 78⟩], quote := "share material information regarding the operations" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s211.24», "c/2/vi", some 78⟩, rules := [{ kind := .procedure, who := "Board", what := "consider anti-money laundering procedures and legal regime", quote := "adopted and implemented procedures to combat" }] },
       { loc := ⟨UsLaw.Cfr.T12.«s211.24», "c/2/vii", some 79⟩, rules := [{ kind := .procedure, who := "Board", what := "consider compliance with US law and community needs", quote := "Whether the foreign bank and its" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s211.24», "d", some 90⟩, rules := [{ kind := .permission, who := "representative office", what := "engage in representational, administrative, or credit approval functions", quote := "representative office may engage in" }] }],
-    worded := [some 0, some 3, some 4, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 19, some 20, some 24, some 25, some 26, some 42, some 43, some 54, some 63, some 64, some 67, some 68, some 71, some 72, some 73, some 74, some 78, some 79, some 90] }
+      { loc := ⟨UsLaw.Cfr.T12.«s211.24», "d", some 91⟩, rules := [{ kind := .permission, who := "representative office", what := "engage in representational, administrative, or credit approval functions", quote := "representative office may engage in" }] }],
+    worded := [some 0, some 3, some 4, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 19, some 20, some 24, some 25, some 26, some 42, some 43, some 54, some 63, some 64, some 67, some 68, some 71, some 72, some 73, some 74, some 78, some 79, some 91] }
 
 noncomputable def c_s211_25 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s211.25»,

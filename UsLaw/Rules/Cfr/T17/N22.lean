@@ -275,7 +275,7 @@ noncomputable def c_s240_6a_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-2», "e", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-2», "e/1", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "exempt exchange from filing amendment for listed affiliate", cond := ["affiliate listed in another exchange Exhibit C"], refs := [⟨UsLaw.Cfr.T17.«s240.6a-2», "e/2", some 17⟩], quote := "may exempt a national securities exchange" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-2», "e/2", some 17⟩, rules := [{ kind := .power, who := "Commission", what := "exempt exchange from filing amendment for inactive affiliate", cond := ["affiliate was inactive subsidiary throughout fiscal year"], refs := [⟨UsLaw.Cfr.T17.«s240.6a-2», "e/1", some 16⟩], quote := "may exempt a national securities exchange" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-2», "f", some 18⟩, rules := [{ kind := .exemption, who := "national securities exchange", what := "exempt from requirements of section", cond := ["registered pursuant to Section 6(g)(1)"], refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 58⟩], quote := "shall be exempt from the requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-2», "f", some 18⟩, rules := [{ kind := .exemption, who := "national securities exchange", what := "exempt from requirements of section", cond := ["registered pursuant to Section 6(g)(1)"], refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 60⟩], quote := "shall be exempt from the requirements" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s240_6a_3 : Coverage :=
@@ -289,7 +289,7 @@ noncomputable def c_s240_6a_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-3», "b/1", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-3», "b/2", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-3», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-3», "c", some 9⟩, rules := [{ kind := .exemption, who := "national securities exchange", what := "exempt from requirements of section", cond := ["registered pursuant to Section 6(g)(1)"], refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 58⟩], quote := "shall be exempt from the requirements" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-3», "c", some 9⟩, rules := [{ kind := .exemption, who := "national securities exchange", what := "exempt from requirements of section", cond := ["registered pursuant to Section 6(g)(1)"], refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 60⟩], quote := "shall be exempt from the requirements" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s240_6a_4 : Coverage :=
@@ -304,8 +304,8 @@ noncomputable def c_s240_6a_4 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "a/1/ii/B", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "a/2", some 8⟩, rules := [{ kind := .duty, who := "exchange", what := "file amendment correcting Form 1-N inaccuracy", when := "promptly after discovery", refs := [⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file with the Commission an amendment" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/1/i", some 11⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment for Sections I through III", when := "within 10 days after action", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 58⟩, ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file an amendment to Form 1-N" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/1/ii", some 12⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment for Exhibit F", when := "within 30 days after action", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 58⟩, ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file an amendment to Form 1-N" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/1/i", some 11⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment for Sections I through III", when := "within 10 days after action", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 60⟩, ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file an amendment to Form 1-N" }] },
+      { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/1/ii", some 12⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment for Exhibit F", when := "within 30 days after action", refs := [⟨UsLaw.Usc.T15.«s78f», "g/1", some 60⟩, ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file an amendment to Form 1-N" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/2", some 13⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "maintain and make available Exhibit C and E records", refs := [⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall maintain records relating to changes" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/3", some 14⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment Exhibits F, H, I", when := "by June 30 annually", refs := [⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file, as an amendment" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s240.6a-4», "b/4", some 15⟩, rules := [{ kind := .duty, who := "Security Futures Product Exchange", what := "file Form 1-N amendment Exhibits A, B, C, E", when := "by June 30 triennially", refs := [⟨UsLaw.Cfr.T17.«s249.10», "", none⟩], quote := "shall file, as an amendment" }] },
@@ -472,7 +472,7 @@ noncomputable def c_s242_1000 : Coverage :=
         { kind := .definition, who := "SCI entity", what := "SCI SRO, SCI ATS, plan processor, ARP clearing agency, competing consolidator", quote := "" },
         { kind := .definition, who := "SCI event", what := "systems disruption, systems compliance issue, or systems intrusion", quote := "" },
         { kind := .definition, who := "SCI review", what := "objective review covering risk assessment and internal controls", quote := "" },
-        { kind := .definition, who := "SCI self-regulatory organization or SCI SRO", what := "national securities exchange, registered association, clearing agency, or MSRB", exc := ["notice registered exchange or limited association"], refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 57⟩, ⟨UsLaw.Usc.T15.«s78o–3», "k", some 81⟩], quote := "" },
+        { kind := .definition, who := "SCI self-regulatory organization or SCI SRO", what := "national securities exchange, registered association, clearing agency, or MSRB", exc := ["notice registered exchange or limited association"], refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 59⟩, ⟨UsLaw.Usc.T15.«s78o–3», "k", some 81⟩], quote := "" },
         { kind := .definition, who := "SCI systems", what := "systems directly supporting trading, clearance, routing, data, regulation, surveillance", quote := "" },
         { kind := .definition, who := "Senior management", what := "CEO, CTO, CIO, General Counsel, and CCO", scope := "Rule 1003(b)", refs := [⟨UsLaw.Cfr.T17.«s242.1003», "b", some 3⟩], quote := "" },
         { kind := .definition, who := "Systems compliance issue", what := "event causing SCI system noncompliance with rules or law", quote := "" },
@@ -1182,7 +1182,7 @@ noncomputable def c_s242_403 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T17.«s242.403», "a", some 0⟩, rules := [{ kind := .duty, who := "security futures intermediary", what := "determine required margin for customer positions", quote := "shall determine the required margin for" }] },
       { loc := ⟨UsLaw.Cfr.T17.«s242.403», "b", some 1⟩, rules := [{ kind := .effect, who := "required margin", what := "15 percent of current market value of security future", amt := "15%", quote := "shall be fifteen (15) percent" }] },
-      { loc := ⟨UsLaw.Cfr.T17.«s242.403», "c", some 4⟩, rules := [{ kind := .power, who := "exchange or national securities association", what := "adjust required margin level not lower than specified level", refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 57⟩, ⟨UsLaw.Usc.T15.«s78o–3», "k", some 81⟩, ⟨UsLaw.Usc.T15.«s78s», "b/7", some 54⟩], quote := "may raise or lower the required" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s242.403», "c", some 4⟩, rules := [{ kind := .power, who := "exchange or national securities association", what := "adjust required margin level not lower than specified level", refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 59⟩, ⟨UsLaw.Usc.T15.«s78o–3», "k", some 81⟩, ⟨UsLaw.Usc.T15.«s78s», "b/7", some 54⟩], quote := "may raise or lower the required" }] }],
     worded := [some 0, some 1, some 4] }
 
 noncomputable def c_s242_404 : Coverage :=

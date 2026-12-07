@@ -15,7 +15,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T27.«s122a», "e/2", some 29⟩, ⟨UsLaw.Usc.T27.«s122», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T27.«s122b», "a", some 0⟩, ⟨UsLaw.Usc.T47.«s151», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T27.«s122b», "b/1", some 2⟩, ⟨UsLaw.Usc.T47.«s230», "f", some 27⟩⟩,
-  ⟨⟨UsLaw.Usc.T27.«s122b», "b/2", some 3⟩, ⟨UsLaw.Usc.T18.«s2510», "15", some 20⟩⟩,
+  ⟨⟨UsLaw.Usc.T27.«s122b», "b/2", some 3⟩, ⟨UsLaw.Usc.T18.«s2510», "15", some 24⟩⟩,
   ⟨⟨UsLaw.Usc.T27.«s124», "b", some 6⟩, ⟨UsLaw.Usc.T27.«s122a», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T27.«s124», "b", some 6⟩, ⟨UsLaw.Usc.T27.«s124», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T27.«s202», "g", some 3⟩, ⟨UsLaw.Usc.T15.«s49», "", none⟩⟩,

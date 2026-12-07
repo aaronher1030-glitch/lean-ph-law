@@ -490,8 +490,8 @@ noncomputable def c_s421_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s421.30», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow specified OMB guidance policies and procedures", quote := "You must follow the policies and" }] },
       { loc := ⟨UsLaw.Cfr.T2.«s421.30», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient or awarding official", what := "follow supplemented OMB guidance policies and procedures", refs := [⟨UsLaw.Cfr.T2.«s421.225», "", none⟩, ⟨UsLaw.Cfr.T2.«s421.300», "", none⟩, ⟨UsLaw.Cfr.T2.«s421.500», "", none⟩, ⟨UsLaw.Cfr.T2.«s421.505», "", none⟩], quote := "you must follow the policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s421.30», "c", some 2⟩, rules := [{ kind := .effect, who := "recipient or awarding official", what := "unsupplemented OMB guidance applies without change", quote := "USDA policies and procedures are the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T2.«s421.30», "c", some 6⟩, rules := [{ kind := .effect, who := "recipient or awarding official", what := "unsupplemented OMB guidance applies without change", quote := "USDA policies and procedures are the" }] }],
+    worded := [some 0, some 1, some 6] }
 
 noncomputable def c_s421_300 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s421.300»,

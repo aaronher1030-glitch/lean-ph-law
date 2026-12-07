@@ -413,7 +413,7 @@ noncomputable def c_s22_52 : Coverage :=
   { sec := UsLaw.Cfr.T40.«s22.52»,
     items := [
       { loc := ⟨UsLaw.Cfr.T40.«s22.52», "", none⟩, rules := [{ kind := .duty, who := "respondent", what := "include economic benefit information in information exchange under § 22.19(a)", refs := [⟨UsLaw.Cfr.T40.«s22.19», "a", some 0⟩], quote := "Respondent's information exchange pursuant to §" },
-        { kind := .prohibition, who := "presiding officer", what := "authorize discovery under § 22.19(e)", exc := ["regarding economic benefit or ability to pay"], refs := [⟨UsLaw.Cfr.T40.«s22.19», "e", some 16⟩], quote := "Discovery under § 22.19(e) shall" }] }],
+        { kind := .prohibition, who := "presiding officer", what := "authorize discovery under § 22.19(e)", exc := ["regarding economic benefit or ability to pay"], refs := [⟨UsLaw.Cfr.T40.«s22.19», "e", some 17⟩], quote := "Discovery under § 22.19(e) shall" }] }],
     worded := [none] }
 
 noncomputable def c_s22_6 : Coverage :=

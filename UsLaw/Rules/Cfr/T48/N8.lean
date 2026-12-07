@@ -1140,8 +1140,8 @@ noncomputable def c_s22_1904 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s22.1904», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "include general notice on applicable wage determinations", quote := "Include a general notice on wage" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.1904», "b/1", some 5⟩, rules := [{ kind := .right, who := "contractor", what := "request price adjustment for increased labor costs", when := "after effective date of new wage determination", refs := [⟨UsLaw.Cfr.T48.«s22.1904», "a", some 0⟩], quote := "contractor may request a price adjustment" }] },
       { loc := ⟨UsLaw.Cfr.T48.«s22.1904», "b/2", some 6⟩, rules := [{ kind := .effect, who := "wage rate price adjustment", what := "lowest amount from subtracting baseline rates from new rate", refs := [⟨UsLaw.Cfr.T48.«s22.1904», "b/1", some 5⟩], quote := "wage rate price adjustment under this" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s22.1904», "b/3", some 7⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "adjust contract price for other costs or duplicates", refs := [⟨UsLaw.Cfr.T48.«s22.1904», "b/1", some 5⟩], quote := "contracting officer shall not adjust the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T48.«s22.1904», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "adjust contract price for other costs or duplicates", refs := [⟨UsLaw.Cfr.T48.«s22.1904», "b/1", some 5⟩], quote := "contracting officer shall not adjust the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 9] }
 
 noncomputable def c_s22_1905 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s22.1905»,

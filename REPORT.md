@@ -8,24 +8,24 @@ Figures for the build in this commit. Sources: US Code release point 119-149 (Pu
 |---|---:|---:|---:|
 | Units (sections) | 74 | 70,418 | 231,951 |
 | of which in force | 71 | 51,001 | 224,072 |
-| Subdivisions | 76 | 706,311 | 1,878,504 |
+| Subdivisions | 76 | 706,656 | 1,885,625 |
 
-**References.** 1,214,903 cross-references are proved, each by the kernel, to name a provision that exists and is in force; 15,468 more, whose subdivision the parser could not place, are proved at their section. The rest are faults (below) or were judged misreadings in triage.
+**References.** 1,215,935 cross-references are proved, each by the kernel, to name a provision that exists and is in force; 15,234 more, whose subdivision the parser could not place, are proved at their section. The rest are faults (below) or were judged misreadings in triage.
 
-**Rules.** 2,175,207 rules from 273,071 sections, each attached to the subdivision that states it, 1,961,837 with an exact quote of its words. Of 2,384,709 subdivisions with words, 2,383,619 are accounted for (a rule's place, or stated to hold none); the remaining 1,090 are listed by name in each section's `todo`.
+**Rules.** 2,175,330 rules from 273,071 sections, each attached to the subdivision that states it, 1,961,960 with an exact quote of its words. Of 2,385,020 subdivisions with words, 2,383,593 are accounted for (a rule's place, or stated to hold none); the remaining 1,427 are listed by name in each section's `todo`.
 
 | Kind | Rules |
 |---|---:|
-| duty | 859,672 |
+| duty | 859,784 |
 | effect | 344,982 |
-| definition | 258,594 |
-| permission | 148,968 |
-| power | 139,012 |
-| prohibition | 125,628 |
+| definition | 258,596 |
+| permission | 148,972 |
+| power | 139,015 |
+| prohibition | 125,629 |
 | procedure | 94,573 |
 | exemption | 70,565 |
 | other | 38,987 |
-| right | 37,810 |
+| right | 37,811 |
 | purpose | 30,694 |
 | penalty | 10,842 |
 | establishment | 7,573 |
@@ -41,11 +41,11 @@ Law in force that the two codes do not hold: statutes outside the Code (the Code
 | of which in force | 34,514 | 2,769 | 1,155 | 1,352 |
 | Subdivisions | 165,559 | 40,862 | 5,408 | 125,888 |
 | References read | 36,185 | 7,540 | 4,632 | 21,074 |
-| proved (to a provision in force) | 24,633 | 4,633 | 2,889 | 13,246 |
-| proved at the cited section | 738 | 3 | 67 | 580 |
+| proved (to a provision in force) | 24,634 | 4,633 | 2,893 | 13,249 |
+| proved at the cited section | 737 | 3 | 63 | 577 |
 | outside the build (counted, not checked) | 8,698 | 1,413 | 5 | 4,215 |
 | Rules | 120,296 | 30,841 | 2,262 | 32,472 |
-| Faults | 2,964 | 333 | 20 | 2,438 |
+| Faults | 2,964 | 333 | 20 | 2,431 |
 
 The Supreme Court's holdings give the 21 `heldUnconstitutional` faults below, which sit on the Code provisions they concern.
 
@@ -53,17 +53,17 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 
 ## Faults
 
-65,231 faults, 26,186 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
+65,288 faults, 26,199 of them proved from the official structure. Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) and a line in `data/faults.jsonl`.
 
 | Family | Kind | What | Faults | Proved |
 |---|---|---|---:|---:|
-| reference | danglingRef | cites something that does not exist | 16,563 | 14,936 |
-| reference | refToInactive | cites law that is repealed, reserved or moved | 9,707 | 9,283 |
+| reference | danglingRef | cites something that does not exist | 16,570 | 14,925 |
+| reference | refToInactive | cites law that is repealed, reserved or moved | 9,707 | 9,281 |
 | reference | wrongReference | cites something that exists but cannot be the one meant | 7,714 | 269 |
 | numbering | duplicateDesignation | two subdivisions under one parent with one designation | 236 | 163 |
-| numbering | designationGap | a designation skipped in a sequence | 114 | 71 |
+| numbering | designationGap | a designation skipped in a sequence | 75 | 29 |
 | wording | wrongWord | a wrong word or word form | 9,241 | 0 |
-| wording | punctuation | wrong or missing punctuation, capitals or parentheses | 4,927 | 1,464 |
+| wording | punctuation | wrong or missing punctuation, capitals or parentheses | 5,016 | 1,532 |
 | wording | extraWord | a word extra or repeated | 3,530 | 0 |
 | wording | missingWord | a word missing | 3,304 | 0 |
 | wording | figureSlip | a figure that disagrees with its own conversion, sum, count, range or words | 686 | 0 |
@@ -76,13 +76,13 @@ Left out or marked not in force: Statutes outside the Code: reference in an edit
 | outdated | expired | a deadline or period long passed, still worded as live | 6,227 | 0 |
 | outdated | staleName | an office, agency or Act named as current that no longer exists under that name | 1,445 | 0 |
 | outdated | heldUnconstitutional | a provision the Supreme Court held unconstitutional, still in the Code as it stood | 21 | 0 |
-| **all** | | | **65,231** | **26,186** |
+| **all** | | | **65,288** | **26,199** |
 
 | Family | Constitution | US Code | CFR | Statutes | Presidential | Supreme Court | Guidance |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| reference | 0 | 5,708 | 24,981 | 1,329 | 183 | 7 | 1,776 |
-| numbering | 0 | 243 | 103 | 0 | 2 | 0 | 2 |
-| wording | 2 | 6,608 | 13,638 | 779 | 96 | 13 | 552 |
+| reference | 0 | 5,708 | 24,995 | 1,329 | 183 | 7 | 1,769 |
+| numbering | 0 | 243 | 64 | 0 | 2 | 0 | 2 |
+| wording | 2 | 6,608 | 13,727 | 779 | 96 | 13 | 552 |
 | logic | 0 | 291 | 1,153 | 50 | 5 | 0 | 17 |
 | outdated | 0 | 3,712 | 3,037 | 806 | 47 | 0 | 91 |
 
@@ -94,13 +94,13 @@ Sources of faults: the mechanical checks (references, designations, parentheses)
 
 | Layer | Files | Theorems |
 |---|---:|---:|
-| Kernel | 4 | 6 |
+| Kernel | 6 | 6 |
 | Constitution | 1 | 2 |
-| Structure and references | 2,419 | 10,332 |
-| Beyond the codes | 480 | 511 |
-| Rules | 2,908 | 9,831 |
-| Faults | 730 | 7,644 |
-| **all** | **6,542** | **28,326** |
+| Structure and references | 2,421 | 10,336 |
+| Beyond the codes | 480 | 512 |
+| Rules | 2,908 | 9,832 |
+| Faults | 783 | 8,862 |
+| **all** | **6,599** | **29,550** |
 
 Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no `sorry`, no `native_decide`, no axioms beyond Lean's own.
 
@@ -115,4 +115,5 @@ Every theorem is closed by `decide +kernel` (or a short proof in the kernel): no
 - **Citations of an order by the orders that amended or continued it** (6 December 2026). Executive Order 13539 (President's Council of Advisors on Science and Technology, 2010) was revoked by Executive Order 13895, § 7 (22 October 2019, 84 FR 57309); Executive Order 14007 (27 January 2021, 86 FR 7615) revoked 13895 and did not revive 13539, which stays revoked. Four references to it were faults (`refToInactive`): from Executive Order 13596, § 2(a) and (b), which amended it, and from Executive Orders 13591, § 1(a), and 13652, § 1(r), which continued the council until 30 September 2013 and 2015. An amendment lives in the order it amends, a revocation takes the order as amended, and a continuance ends on its date. So, as a revoking clause's citation of the order it revokes was already not checked: an executive order whose title says it amends named orders and nothing else is now spent once every order it names is out of force (34 orders, among them 12972 and 13142, which amended 12958; executive orders in force 1,593 to 1,559); the citation of the order an amending clause amends (51 citations), or of an order a continuance names once the continuance's date has passed (40), is not checked when that order left force after the citing order was made; and a list of orders under a lead-in that revokes them ("The following Executive orders ... are revoked:"), set out in subdivisions of its own, is a revoking clause (128 citations). Faults 64,650 to 64,614, proved 26,222 to 26,186 (`refToInactive` 7,999 to 7,964, `danglingRef` 13,256 to 13,255). Withdrawn: 12 references in amending clauses (among them the two in 13596 to 13539, and 13279 and 13665 to 11246) and 7 in continuances (13591 and 13652 to 13498, 13515, 13532, 13539 and 13555); 14 references by an order to orders it revoked itself (Executive Order 14148, § 2, to 13985, 13987, 13996, 14020, 14035 and 14091; 14173, § 3(a), to 11246, 12898 and 13583; 14182 to 14076 and 14079; 14236 to 13994; 13138 to 12961; 13345 to 12757); and 3 references of spent orders (13142 to 12958, twice, and 12935 to 37 U.S.C. 402(e)(1)). The 34 spent orders are no longer read into rules (49 rules). No reference became a new candidate.
 - **Logic faults read again** (7 December 2026). Each of the 417 logic faults was read again against the official words; the whole corpus was searched for the shapes logic faults take (a figure and its conversion, a stated count and its list, parts and their total, two time limits or amounts for one duty, a duty and a prohibition for one act, one term defined twice where both definitions apply, and others); earlier flags were read again with both provisions in view; and 33,895 sections were read afresh, to find what the searches miss. Every fault added was confirmed by a second reading. Withdrawn, 77: 66 conflicting definitions where one definition's scope lies inside the other's, so the narrower governs; 3 against a definition in a part that expired in 2017; 2 not faults on the words; 2 that the words leave open; 4 the same defect counted twice (among them 42 U.S.C. 8803(a)(2), listed already from the Code's own note). Changed, 106: 75 are not logic faults (44 to `wrongReference`, 11 to `typo`, 11 to `definitionRefMissing`, 6 to `expired`, 2 to `missingWord`, 1 to `duplicateDesignation`), 29 take another logic kind, and 3 are filed under the provision that holds their words. Added, 2,885: 2,025 logic faults (`numericInconsistency` 801, `contradiction` 679, `circular` 342, `impossibleCondition` 160, `conflictingDefinition` 43) and 860 faults of other families found on the way. Faults 64,614 to 67,422; logic 417 to 2,290. The judgments are in data/verify/round3.jsonl.zst. Each fault's source now names the second reading as such.
 - **Families and kinds rearranged** (7 December 2026). Each family now answers one question a reader asks of a fault, and each kind is a different answer with its own fix: reference (does the citation lead where it should?), numbering (is the law's own numbering sound?, formerly structure), wording (are the words as meant? a slip whose meaning is still clear; formerly text), logic (read as meant, does the law work?) and outdated (has the law been overtaken?, formerly currency). How a fault was found or where it sits is no longer a kind: `authorityMissing` and `authorityInactive` become `danglingRef` and `refToInactive` with `where` = authority note; `wrongLevelWord`, `refToReserved` and `definitionRefMissing` fold into reference kinds with a `cause`; `unbalancedParens` becomes `punctuation` (still proved, shape parentheses); `typo` and `compilerFlagged` are split by what is wrong (`wrongWord`, `missingWord`, `extraWord`, `punctuation`, a reference kind ...), the official compiler's note staying the source; `numericInconsistency` leaves logic: a figure that disagrees with its own conversion, sum, count, range or words is `figureSlip` (wording), shares that cannot add up are `impossibleRule` (renamed from `impossibleCondition`), two figures for one thing were read again. New logic kinds: `gap` (a case none of a rule's branches reaches), `invertedRule` (109, words that say the opposite of what the text shows is meant). `circular` is narrowed to definitions whose meaning cannot be settled. Each fault's kind comes from the second reading's label; 3,502 faults were read twice more against the official words, blind, with a third reading where the two differed: those the label did not settle, every circular definition, every figure fault and every candidate for an inverted rule. Withdrawn: 1,876 faults that repeated another (the same defect, listed twice), 243 circular definitions that still read clearly, 31 figures that do not disagree, 2 words that are right as printed. Set aside, 39: 37 of the official compiler's "So in original" marks and 2 reading faults whose note and words do not show what is wrong, on five readings; they are listed in the layout file and not counted. Faults 67,422 to 65,231; by family, reference 32,535 to 33,984, numbering 2,143 to 350, wording 22,760 to 21,688, logic 2,290 to 1,516, outdated 7,694 to 7,693. No proof changed: every fault keeps its evidence, and each fault file proves its faults are of a current kind. The placements are in data/verify/layout.jsonl.zst.
+- **CFR numbering proved from the words** (7 December 2026). A check of the proved faults by hand found 45 that were wrong, each resting on where the parser had placed a CFR paragraph rather than on the words: a paragraph run into the one before it ("terms and conditions.(b) Applications"), a designation in markup ("<I>(c)</I>", "(2<I>)"), a reserved range written with "and" or a hyphen ("(k) and (l) [Reserved]", "(2)-(3)") and paragraphs listed in a table had been read as missing designations, gaps in a numbering and references to paragraphs that do not exist. The CFR parser now reads each of these: 7,477 units more and 369 fewer, in 874 sections of 49 titles, 382 identifiers carried to their new place with every judgment recorded under them. The Code's parser reads a generic `<level>` below a section as a provision (30 U.S.C. 922(a)(5)(1)(A)). Provisions in force: Code 757,209 to 757,554, CFR 2,097,039 to 2,104,096; references proved to the provision they cite 1,214,903 to 1,215,935, checked at the cited section 15,468 to 15,234. A CFR numbering fault is now proved from the paragraph's own words, not from the parsed structure: the fault carries the words as characters, one line a paragraph, and the kernel shows that the cited designation is printed nowhere in them (`missingWords`), that nothing between two neighbours prints the one skipped (`gapWords`), or that the cited paragraph is marked reserved (`inactiveWords`), in UsLaw/Kernel/Words.lean. Where the words print the designation where it would stand, the parser lost it and there is no fault; where they cannot show it either way, the fault is recorded, not proved. The gap check passes over a designation printed between the neighbours other than as a citation; the parenthesis count now covers numbered paragraphs ("(1) ...", which an over-broad guard had left out) and does not count one parenthetical that a paragraph opens and the paragraphs under it close; references printed in a reserved paragraph ("[Reserved]. For guidance see § 86.096-21.") are checked. A designation the words show inside another paragraph counts as run in only where the official XML prints the two in one paragraph (`<P>`); one set out as its own there, whose words the parser joined to another's, is the parser's slip. Of the 45, 28 are withdrawn (20 `designationGap`, 8 `danglingRef`) and 17 are relisted as the slip the words show, a paragraph run into the one before it (14) or a misprinted designation (3: "(C)" for "(c)", "7)", "(2")): `punctuation`, recorded. Four more proved faults are withdrawn on the same grounds, two gaps whose designation is its own paragraph in the XML (14 CFR part 135, Appendix G, (d)(2); 14 CFR part 217, Appendix A, (h)) and two parentheses closed by the paragraph above (24 CFR 203.552(a)(12)(iv); 40 CFR 144.84(b)(3)(ii)), and 23 are recorded, not proved, as the words print the cited or skipped designation elsewhere (18 `danglingRef`, 2 `refToInactive`, 3 `designationGap`). Four recorded parenthesis faults were one parenthetical over a list and are withdrawn (10 CFR 434.403, twice; 40 CFR 60.141a; 20 CFR part 404, Appendix 1, (d)); three lists now read as rows of their own (21 CFR 1308.11(b) and (d), 1310.02(a)) wait for a reading of each row. New: 81 parenthesis counts (63 proved), most in numbered paragraphs and judged when first read, and 15 references to sections renumbered or removed, 13 in table rows now read apart (43 CFR 3504.10, 30 CFR 203.71) and 2 in reserved paragraphs (40 CFR 86.005-1(e), 86.127-00(c)); 7 recorded parenthesis faults are proved on their own paragraph's words. 48 faults moved with their words and keep their identifiers. A "So in original" note new in this release (21 U.S.C. 387a-1) waits to be placed and is not counted. The CFR's rules are generated again on the new structure (the generator had passed over the CFR's readings, which are kept packed). The Code's 337 subdivisions with words that the parser now reads apart (in 50 sections, 145 in 18 U.S.C. 2510-2519) are listed as not yet read: the reading placed their rules on the paragraph above. Faults 65,231 to 65,288, proved 26,186 to 26,199; numbering 350 to 311, reference 33,984 to 33,991, wording 21,688 to 21,777 (`designationGap` 114 to 75, `danglingRef` 16,563 to 16,570, `punctuation` 4,927 to 5,016).
 

@@ -613,7 +613,7 @@ noncomputable def c_23_s109 : Coverage :=
 noncomputable def c_23_s110 : Coverage :=
   { sec := UsLaw.Stat.C114.«23_s110»,
     items := [
-      { loc := ⟨UsLaw.Stat.C114.«23_s110», "", none⟩, rules := [{ kind := .prohibition, who := "Government", what := "producing contents of electronic communication under title V of FISA", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 7⟩], quote := "Nothing in this Act [see Tables for classification] shall be construed" }] }],
+      { loc := ⟨UsLaw.Stat.C114.«23_s110», "", none⟩, rules := [{ kind := .prohibition, who := "Government", what := "producing contents of electronic communication under title V of FISA", refs := [⟨UsLaw.Usc.T18.«s2510», "8", some 9⟩], quote := "Nothing in this Act [see Tables for classification] shall be construed" }] }],
     worded := [none] }
 
 noncomputable def c_241_s1 : Coverage :=

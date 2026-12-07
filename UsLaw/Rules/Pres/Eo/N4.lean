@@ -1726,7 +1726,7 @@ noncomputable def c_13659 : Coverage :=
 noncomputable def c_13660 : Coverage :=
   { sec := UsLaw.Pres.Eo.«13660»,
     items := [
-      { loc := ⟨UsLaw.Pres.Eo.«13660», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared national emergency regarding the situation in Ukraine", refs := [⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13660», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared national emergency regarding the situation in Ukraine", refs := [⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13660», "1/a", some 0⟩, rules := [{ kind := .duty, who := "any person", what := "block property and interests in property of designated persons", refs := [⟨UsLaw.Pres.Eo.«13660», "1/a/i", some 1⟩, ⟨UsLaw.Pres.Eo.«13660», "1/a/ii", some 5⟩, ⟨UsLaw.Pres.Eo.«13660», "1/a/iii", some 6⟩, ⟨UsLaw.Pres.Eo.«13660», "1/a/iv", some 7⟩, ⟨UsLaw.Pres.Eo.«13660», "1/a/v", some 8⟩], quote := "blocked and may not be" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13660», "1/a/i", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13660», "1/a/i/A", some 2⟩, rules := [{ kind := .power, who := "the Secretary of the Treasury", what := "designate persons undermining democratic processes or institutions in Ukraine", quote := "actions or policies that undermine" }] },
@@ -1754,7 +1754,7 @@ noncomputable def c_13660 : Coverage :=
 noncomputable def c_13661 : Coverage :=
   { sec := UsLaw.Pres.Eo.«13661»,
     items := [
-      { loc := ⟨UsLaw.Pres.Eo.«13661», "", none⟩, rules := [{ kind := .effect, who := "/us/pres/eo/13660", what := "scope of national emergency expanded", refs := [⟨UsLaw.Pres.Eo.«13660», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "expand the scope of the national emergency" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13661», "", none⟩, rules := [{ kind := .effect, who := "/us/pres/eo/13660", what := "scope of national emergency expanded", refs := [⟨UsLaw.Pres.Eo.«13660», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "expand the scope of the national emergency" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13661», "1/a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13661», "1/a/i", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "property of listed persons blocked and not dealt in", refs := [⟨UsLaw.Pres.Eo.«13661», "1/b", some 11⟩], quote := "blocked and may not be transferred" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13661», "1/a/ii", some 2⟩, rules := [] },
@@ -1790,7 +1790,7 @@ noncomputable def c_13661 : Coverage :=
 noncomputable def c_13662 : Coverage :=
   { sec := UsLaw.Pres.Eo.«13662»,
     items := [
-      { loc := ⟨UsLaw.Pres.Eo.«13662», "", none⟩, rules := [{ kind := .effect, who := "/us/pres/eo/13660", what := "scope of national emergency expanded", refs := [⟨UsLaw.Pres.Eo.«13660», "", none⟩, ⟨UsLaw.Pres.Eo.«13661», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "expand the scope of the national emergency" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13662», "", none⟩, rules := [{ kind := .effect, who := "/us/pres/eo/13660", what := "scope of national emergency expanded", refs := [⟨UsLaw.Pres.Eo.«13660», "", none⟩, ⟨UsLaw.Pres.Eo.«13661», "", none⟩, ⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "expand the scope of the national emergency" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13662», "1/a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13662», "1/a/i", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "property of operators in designated Russian sectors blocked", refs := [⟨UsLaw.Pres.Eo.«13662», "1/b", some 4⟩], quote := "operate in such sectors of the" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13662», "1/a/ii", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "property of material supporters of blocked persons blocked", refs := [⟨UsLaw.Pres.Eo.«13662», "1/b", some 4⟩], quote := "materially assisted, sponsored, or provided financial" }] },
@@ -2414,7 +2414,7 @@ noncomputable def c_13691 : Coverage :=
 noncomputable def c_13692 : Coverage :=
   { sec := UsLaw.Pres.Eo.«13692»,
     items := [
-      { loc := ⟨UsLaw.Pres.Eo.«13692», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared a national emergency on Venezuela", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to deal" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13692», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared a national emergency on Venezuela", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to deal" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer, pay, export, or withdraw blocked property", refs := [⟨UsLaw.Pres.Eo.«13692», "1/a/i", some 1⟩, ⟨UsLaw.Pres.Eo.«13692», "1/a/ii", some 2⟩], quote := "blocked and may not be transferred" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/a/i", some 1⟩, rules := [{ kind := .effect, who := "the Annex", what := "property blocked", quote := "persons listed in the Annex" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/a/ii", some 2⟩, rules := [] },
@@ -2430,7 +2430,7 @@ noncomputable def c_13692 : Coverage :=
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/a/ii/D/2", some 12⟩, rules := [{ kind := .effect, who := "any person", what := "designated for supporting subsection (a)(ii)(A) activities", refs := [⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩, ⟨UsLaw.Pres.Eo.«13692», "1/a/ii/A", some 3⟩], quote := "activity described in subsection (a)(ii)(A)" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/a/ii/E", some 13⟩, rules := [{ kind := .effect, who := "any person", what := "designated as owned, controlled, or acting for blocked persons", refs := [⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩], quote := "owned or controlled by, or to" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "1/b", some 14⟩, rules := [{ kind := .exemption, who := "any person", what := "subsection (a) prohibitions subject to licenses, regulations, and statutes", refs := [⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩], quote := "except to the extent provided by" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«13692», "2", some 15⟩, rules := [{ kind := .prohibition, who := "covered aliens", what := "entry into United States suspended", exc := ["entry in national interest", "UN Headquarters Agreement applies"], refs := [⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩], quote := "suspend entry into the United States" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13692», "2", some 15⟩, rules := [{ kind := .prohibition, who := "covered aliens", what := "entry into United States suspended", exc := ["entry in national interest", "UN Headquarters Agreement applies"], refs := [⟨UsLaw.Pres.Eo.«13692», "1/a", some 0⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩], quote := "suspend entry into the United States" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "3", some 16⟩, rules := [{ kind := .prohibition, who := "any person", what := "making specified donations to or for blocked persons", refs := [⟨UsLaw.Usc.T50.«s1702», "b/2", some 12⟩], quote := "prohibit such donations as provided by" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "4", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13692», "4/a", some 18⟩, rules := [{ kind := .prohibition, who := "any person", what := "contributing funds, goods, or services to or receiving from blocked persons", quote := "making of any contribution or provision" }] },
@@ -2450,7 +2450,7 @@ noncomputable def c_13692 : Coverage :=
 noncomputable def c_13694 : Coverage :=
   { sec := UsLaw.Pres.Eo.«13694»,
     items := [
-      { loc := ⟨UsLaw.Pres.Eo.«13694», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared a national emergency on malicious cyber-enabled activities", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 286⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to deal" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13694», "", none⟩, rules := [{ kind := .establishment, who := "the President", what := "declared a national emergency on malicious cyber-enabled activities", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩, ⟨UsLaw.Usc.T50.«s1601», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "f", some 291⟩, ⟨UsLaw.Usc.T3.«s301», "", none⟩], quote := "declare a national emergency to deal" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13694», "1/a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not transfer, pay, export, or withdraw blocked property", refs := [⟨UsLaw.Pres.Eo.«13694», "1/a/i", some 1⟩, ⟨UsLaw.Pres.Eo.«13694», "1/a/ii", some 6⟩], quote := "blocked and may not be transferred" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13694», "1/a/i", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13694», "1/a/i/A", some 2⟩, rules := [{ kind := .effect, who := "any person", what := "designated for cyber activities harming critical infrastructure computers", refs := [⟨UsLaw.Pres.Eo.«13694», "1/a", some 0⟩], quote := "harming, or otherwise significantly compromising" }] },
@@ -2544,7 +2544,7 @@ noncomputable def c_13698 : Coverage :=
       { loc := ⟨UsLaw.Pres.Eo.«13698», "5", some 36⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13698», "5/a", some 37⟩, rules := [{ kind := .duty, who := "the Hostage Response Group", what := "provide HRFC establishment status report within 180 days", when := "within 180 days of 2015-06-24", refs := [⟨UsLaw.Pres.Eo.«13698», "2/a", some 2⟩, ⟨UsLaw.Pres.Eo.«13698», "3/a", some 21⟩], quote := "provide a status report to the Assistant" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13698», "5/b", some 38⟩, rules := [{ kind := .duty, who := "the Director of the National Counterterrorism Center", what := "provide status report on implementation within 1 year", when := "within 1 year of 2015-06-24", quote := "Within 1 year of the date of" }] },
-      { loc := ⟨UsLaw.Pres.Eo.«13698», "6", some 39⟩, rules := [{ kind := .definition, who := "U.S. national", what := "defined individual under 8 U.S.C. 1101/1408 or LPR with ties", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩, ⟨UsLaw.Usc.T8.«s1408», "", none⟩], quote := "the term ``U.S. national'' means" }] },
+      { loc := ⟨UsLaw.Pres.Eo.«13698», "6", some 39⟩, rules := [{ kind := .definition, who := "U.S. national", what := "defined individual under 8 U.S.C. 1101/1408 or LPR with ties", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩, ⟨UsLaw.Usc.T8.«s1408», "", none⟩], quote := "the term ``U.S. national'' means" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13698», "7", some 40⟩, rules := [] },
       { loc := ⟨UsLaw.Pres.Eo.«13698», "7/a", some 41⟩, rules := [{ kind := .procedure, who := "the executive branch", what := "implement order consistent with law and subject to appropriations", quote := "implemented consistent with applicable law and subject" }] },
       { loc := ⟨UsLaw.Pres.Eo.«13698», "7/b", some 42⟩, rules := [] },

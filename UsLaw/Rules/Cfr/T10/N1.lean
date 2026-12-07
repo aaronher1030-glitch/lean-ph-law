@@ -45,7 +45,7 @@ noncomputable def c_p431_app_Appendix_D1_to_Subpart_F_of_Part_431 : Coverage :=
         { kind := .permission, who := "manufacturer", what := "represent COP using Low Temperature Operation Heating condition", scope := "air-cooled VRF > 65,000 Btu/h", quote := "Representations of COP for air-cooled VRF" },
         { kind := .procedure, who := "tester", what := "test water-source VRF systems under Tables 10 and 11 conditions", cond := ["testing to certify to § 431.97"], refs := [⟨UsLaw.Cfr.T10.«s431.97», "", none⟩], quote := "When testing to certify to the energy conservation standards in § 431.97, test using the “Part-load Conditions" },
         { kind := .permission, who := "manufacturer", what := "represent EER and COP using Ground-loop Heat Pump conditions", scope := "water-source VRF multi-split systems", quote := "representations of EER made using the “Standard Rating Test”" },
-        { kind := .duty, who := "tester", what := "set control settings per referenced sections and certified STI", refs := [⟨UsLaw.Cfr.T10.«s429.43», "b/4", some 84⟩], quote := "Control settings must be set in" },
+        { kind := .duty, who := "tester", what := "set control settings per referenced sections and certified STI", refs := [⟨UsLaw.Cfr.T10.«s429.43», "b/4", some 86⟩], quote := "Control settings must be set in" },
         { kind := .duty, who := "tester", what := "adjust manually-controlled critical parameters if capacity off by > 3%", cond := ["capacity not within 3% of target"], quote := "manually-controlled critical parameters must be adjusted" },
         { kind := .duty, who := "tester", what := "increase compressor speeds until capacity operates within 3% of target", cond := ["cooling capacity below lower tolerance"], quote := "increase the compressor speed(s) beyond the STI-certified" },
         { kind := .duty, who := "tester", what := "adjust critical parameters per STI to reduce cooling capacity", cond := ["cooling capacity above upper tolerance"], quote := "adjust any manually-controlled critical parameters per" }] },
@@ -634,7 +634,7 @@ noncomputable def c_p50_app_Appendix_J_to_Part_50 : Coverage :=
         { kind := .duty, who := "licensee", what := "pressurize fluid-sealed valves with fluid to at least 1.10 Pa", quote := "pressurized with that fluid to a" },
         { kind := .effect, who := "Type B and C tests combined leakage rate", what := "must be less than 0.60 La", amt := "< 0.60 * La", quote := "combined leakage rate for all penetrations" },
         { kind := .permission, who := "licensee", what := "exclude fluid-sealed isolation valve leakage when determining combined leakage rate", cond := ["fluid leakage limits met", "seal inventory lasts 30 days at 1.10 Pa"], quote := "may be excluded when determining the" },
-        { kind := .duty, who := "licensee", what := "perform three Type A tests at approximately equal intervals per inservice period", refs := [⟨UsLaw.Cfr.T10.«s50.55a», "y", some 553⟩], quote := "a set of three Type A" },
+        { kind := .duty, who := "licensee", what := "perform three Type A tests at approximately equal intervals per inservice period", refs := [⟨UsLaw.Cfr.T10.«s50.55a», "y", some 555⟩], quote := "a set of three Type A" },
         { kind := .duty, who := "licensee", what := "conduct third Type A test during shutdown for final plant inservice inspections", quote := "third test of each set shall" },
         { kind := .duty, who := "licensee", what := "limit Type A tests to non-operational secured shutdown periods under administrative control", quote := "shall be limited to periods when" },
         { kind := .duty, who := "licensee", what := "perform Type B tests during refueling shutdown or at intervals under 2 years", quote := "in no case at intervals greater" },
@@ -1719,16 +1719,16 @@ noncomputable def c_p830_app_Appendix_A_to_Subpart_B_to_Part_830 : Coverage :=
         { kind := .duty, who := "contractor responsible for design and construction", what := "prepare preliminary documented safety analysis", scope := "new or modified Hazard Category 1-3 facility", quote := "must prepare a preliminary documented safety analysis." },
         { kind := .duty, who := "contractor required to prepare PDSA", what := "obtain DOE approval of PDSA", exc := ["DOE authorizes limited procurement and construction activities"], when := "prior to procuring materials or beginning construction", quote := "must obtain DOE approval of the preliminary" },
         { kind := .power, who := "DOE", what := "authorize limited procurement and construction without PDSA approval", cond := ["not detrimental to health and safety and in DOE's best interests"], quote := "may authorize the contractor to perform" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«p830/app-Appendix-A-to-Subpart-B-to-Part-830», "v", some 6⟩, rules := [{ kind := .definition, who := "Hazard controls", what := "measures to eliminate, limit, or mitigate hazards", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T10.«p830/app-Appendix-A-to-Subpart-B-to-Part-830», "v", some 16⟩, rules := [{ kind := .definition, who := "Hazard controls", what := "measures to eliminate, limit, or mitigate hazards", quote := "" },
         { kind := .permission, who := "DOE", what := "include specified sections in technical safety requirements", quote := "technical safety requirements may have sections on" }] },
-      { loc := ⟨UsLaw.Cfr.T10.«p830/app-Appendix-A-to-Subpart-B-to-Part-830», "vi", some 7⟩, rules := [{ kind := .duty, who := "DOE and contractors", what := "keep technical safety requirements current and reflective of facility changes", quote := "technical safety requirements must be kept current" },
+      { loc := ⟨UsLaw.Cfr.T10.«p830/app-Appendix-A-to-Subpart-B-to-Part-830», "vi", some 17⟩, rules := [{ kind := .duty, who := "DOE and contractors", what := "keep technical safety requirements current and reflective of facility changes", quote := "technical safety requirements must be kept current" },
         { kind := .permission, who := "contractor", what := "make changes to facility and conduct tests without prior approval", exc := ["changes cause a USQ"], quote := "make physical and procedural changes to a nuclear facility" },
         { kind := .duty, who := "contractor", what := "obtain DOE approval of procedure used to implement USQ process", quote := "obtain DOE approval of its procedure used to implement" },
         { kind := .permission, who := "contractor", what := "make editorial and format changes to USQ procedure while maintaining approval", quote := "allowed to make editorial and format changes" },
         { kind := .duty, who := "DOE Management Official", what := "ensure timely and proper review of submitted safety basis documents", quote := "responsible for ensuring the timely and proper" },
         { kind := .duty, who := "DOE Management Official", what := "ensure timely and proper preparation of safety evaluation report", quote := "Preparation of a safety evaluation report" },
         { kind := .duty, who := "DOE", what := "maintain public list on internet providing safety basis status of facilities", scope := "Hazard Category 1, 2, or 3 facilities", quote := "maintain a public list on the internet" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 16, some 17] }
 
 noncomputable def c_p835_app_Appendix_A_to_Part_835 : Coverage :=
   { sec := UsLaw.Cfr.T10.«p835/app-Appendix-A-to-Part-835»,

@@ -594,10 +594,10 @@ noncomputable def c_s37_17 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s37.17»,
     items := [
       { loc := ⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩, rules := [{ kind := .duty, who := "public or private entity subject to this part", what := "designate at least one person to coordinate compliance efforts", quote := "shall designate at least one person" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "a/1", some 1⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "sufficiently advertise complaint filing process to the public", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must be sufficiently advertised to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "a/2", some 2⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "ensure complaint procedures are accessible to individuals with disabilities", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must be accessible to and usable" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "a/3", some 3⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "promptly communicate documented response and reasons to complainant", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must promptly communicate its response to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "b/1", some 2⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "sufficiently advertise complaint filing process to the public", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must be sufficiently advertised to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "b/2", some 3⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "ensure complaint procedures are accessible to individuals with disabilities", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must be accessible to and usable" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s37.17», "b/3", some 4⟩, rules := [{ kind := .duty, who := "entity subject to this part", what := "promptly communicate documented response and reasons to complainant", refs := [⟨UsLaw.Cfr.T49.«s37.17», "a", some 0⟩], quote := "must promptly communicate its response to" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
 
 noncomputable def c_s37_171 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s37.171»,

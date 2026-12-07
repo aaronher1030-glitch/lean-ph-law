@@ -368,7 +368,7 @@ noncomputable def c_s2_11 : Coverage :=
 noncomputable def c_s2_13 : Coverage :=
   { sec := UsLaw.Cfr.T16.«s2.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T16.«s2.13», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission or Attorney General", what := "initiate enforcement, forfeiture, civil penalties, criminal sanctions, or § 4.1(e) actions", cond := ["failure to comply with compulsory processes"], refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 11⟩], quote := "appropriate action may be initiated by" }] },
+      { loc := ⟨UsLaw.Cfr.T16.«s2.13», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission or Attorney General", what := "initiate enforcement, forfeiture, civil penalties, criminal sanctions, or § 4.1(e) actions", cond := ["failure to comply with compulsory processes"], refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 12⟩], quote := "appropriate action may be initiated by" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s2.13», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T16.«s2.13», "b/1", some 2⟩, rules := [{ kind := .power, who := "General Counsel", what := "initiate enforcement proceeding for failure to obey subpoena, CID, or access order", when := "return date passed or modification breached", refs := [⟨UsLaw.Cfr.T16.«s2.13», "b", some 1⟩], quote := "To initiate, on behalf of the" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s2.13», "b/2", some 3⟩, rules := [{ kind := .power, who := "General Counsel", what := "issue default notice, initiate enforcement, or request Attorney General action", when := "return date or extension has passed", refs := [⟨UsLaw.Cfr.T16.«s2.13», "b", some 1⟩], quote := "To approve and have prepared and" }] },
@@ -632,8 +632,8 @@ noncomputable def c_s2_9 : Coverage :=
         { kind := .duty, who := "hearing official", what := "provide written notice of reconvened date to witness", quote := "provide written notice of the date" },
         { kind := .effect, who := "witness", what := "failure to reappear or petition to quash constitutes noncompliance", refs := [⟨UsLaw.Cfr.T16.«s2.10», "", none⟩, ⟨UsLaw.Cfr.T16.«s2.13», "", none⟩], quote := "constitute noncompliance with Commission compulsory" }] },
       { loc := ⟨UsLaw.Cfr.T16.«s2.9», "b/4", some 5⟩, rules := [{ kind := .right, who := "witness or counsel", what := "request opportunity to clarify answers following examination", quote := "request that the hearing official permit" }] },
-      { loc := ⟨UsLaw.Cfr.T16.«s2.9», "b/5", some 6⟩, rules := [{ kind := .duty, who := "hearing official", what := "conduct proceeding avoiding delay and restraining disorderly conduct", refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 11⟩], quote := "conduct the deposition or investigational hearing" },
-        { kind := .power, who := "Commission", what := "take disciplinary action under § 4.1(e)", refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 11⟩], quote := "Commission may take any action as" }] }],
+      { loc := ⟨UsLaw.Cfr.T16.«s2.9», "b/5", some 6⟩, rules := [{ kind := .duty, who := "hearing official", what := "conduct proceeding avoiding delay and restraining disorderly conduct", refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 12⟩], quote := "conduct the deposition or investigational hearing" },
+        { kind := .power, who := "Commission", what := "take disciplinary action under § 4.1(e)", refs := [⟨UsLaw.Cfr.T16.«s4.1», "e", some 12⟩], quote := "Commission may take any action as" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s20_0 : Coverage :=

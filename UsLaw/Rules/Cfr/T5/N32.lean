@@ -939,7 +939,7 @@ noncomputable def c_s2635_1006 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/1/viii", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/1/ix", some 11⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/1/x", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/2", some 13⟩, rules := [{ kind := .definition, who := "permissible donor", what := "national political party committee or candidate campaign meeting specified conditions", refs := [⟨UsLaw.Usc.T52.«s30101», "14", some 63⟩, ⟨UsLaw.Usc.T52.«s30101», "16", some 65⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/2", some 13⟩, rules := [{ kind := .definition, who := "permissible donor", what := "national political party committee or candidate campaign meeting specified conditions", refs := [⟨UsLaw.Usc.T52.«s30101», "14", some 75⟩, ⟨UsLaw.Usc.T52.«s30101», "16", some 77⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/3", some 14⟩, rules := [{ kind := .definition, who := "permissible donor", what := "tax-exempt 501(c)(3) organization established over 2 years and not substantially affected", refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩, ⟨UsLaw.Usc.T26.«s501», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/3/i", some 15⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T5.«s2635.1006», "b/3/ii", some 16⟩, rules := [] },

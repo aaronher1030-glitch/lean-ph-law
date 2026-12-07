@@ -646,8 +646,8 @@ noncomputable def c_s1_604 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s1.604»,
     items := [
       { loc := ⟨UsLaw.Cfr.T7.«s1.604», "a", some 0⟩, rules := [{ kind := .procedure, who := "participant", what := "follow trial-type hearing step deadlines unless otherwise set", refs := [⟨UsLaw.Cfr.T7.«s1.620», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.621», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.622», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.626», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.641», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.630», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.641», "d", some 21⟩, ⟨UsLaw.Cfr.T7.«s1.641», "e", some 22⟩, ⟨UsLaw.Cfr.T7.«s1.640», "d", some 15⟩, ⟨UsLaw.Cfr.T7.«s1.640», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.640», "g", some 22⟩, ⟨UsLaw.Cfr.T7.«s1.643», "c", some 6⟩, ⟨UsLaw.Cfr.T7.«s1.645», "c", some 7⟩, ⟨UsLaw.Cfr.T7.«s1.642», "b", some 3⟩, ⟨UsLaw.Cfr.T7.«s1.652», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.650», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.658», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.659», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.660», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1.604», "b", some 1⟩, rules := [{ kind := .procedure, who := "participant", what := "follow alternatives process deadlines unless otherwise set", refs := [⟨UsLaw.Cfr.T7.«s1.620», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.671», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.660», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.672», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.673», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T7.«s1.604», "b", some 21⟩, rules := [{ kind := .procedure, who := "participant", what := "follow alternatives process deadlines unless otherwise set", refs := [⟨UsLaw.Cfr.T7.«s1.620», "", none⟩, ⟨UsLaw.Cfr.T7.«s1.671», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.660», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.672», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1.673», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 21] }
 
 noncomputable def c_s1_610 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s1.610»,

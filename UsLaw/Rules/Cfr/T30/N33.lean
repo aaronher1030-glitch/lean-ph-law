@@ -224,19 +224,19 @@ noncomputable def c_s250_838 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.838»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.838», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design subsea control system to meet closure times", refs := [⟨UsLaw.Cfr.T30.«s250.838», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design subsea control system to meet closure times", refs := [⟨UsLaw.Cfr.T30.«s250.838», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.838», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "verify valve closure times upon installation", quote := "Verify the valve closure times" },
         { kind := .power, who := "District Manager", what := "require verification of USV closure time by diver/ROV", quote := "District Manager may require you" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.838», "b", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "comply with valve closure and hydraulic bleeding requirements", refs := [⟨UsLaw.Cfr.T30.«s250.838», "b", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Office within 12 hours of comms loss", cond := ["can meet table conditions in paragraph (d)"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩], quote := "notify the appropriate District Office within" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Office immediately after comms loss", cond := ["cannot meet conditions in paragraph (d)"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩], quote := "notify the appropriate District Office immediately" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/1", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Office within 12 hours of comms loss", cond := ["can meet table conditions in paragraph (d)"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩], quote := "notify the appropriate District Office within" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/2", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Office immediately after comms loss", cond := ["cannot meet conditions in paragraph (d)"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩], quote := "notify the appropriate District Office immediately" },
         { kind := .duty, who := "operator", what := "shut in production by bleeding LP or HP hydraulic system", when := "within 120 minutes after loss of communication", quote := "shut-in production by initiating a bleed" },
         { kind := .duty, who := "operator", what := "bleed the other hydraulic system", when := "within 180 minutes after loss of communication", quote := "bleed the other hydraulic system within" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/3", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "obtain approval before continuing production after comms loss", refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩], quote := "obtain approval from the appropriate District" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "c/3", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "obtain approval before continuing production after comms loss", refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩], quote := "obtain approval from the appropriate District" },
         { kind := .power, who := "District Manager", what := "approve alternate hydraulic bleed schedule", quote := "District Manager may also approve an" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "comply with valve closure and bleeding requirements", cond := ["experience a loss of communications"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "comply with valve closure and bleeding requirements", cond := ["experience a loss of communications"], refs := [⟨UsLaw.Cfr.T30.«s250.838», "d", some 13⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s250_839 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.839»,
@@ -261,7 +261,7 @@ noncomputable def c_s250_841 : Coverage :=
         { kind := .duty, who := "operator", what := "utilize specified analysis technique and documentation", cond := ["using other processing components"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "utilize the analysis technique and documentation" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.841», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design, install, inspect, repair, test platform piping", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "You must design, install, inspect, repair" },
         { kind := .power, who := "District Manager", what := "approve temporary repairs to facility piping up to 30 days", quote := "District Manager may approve temporary repairs" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.841», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "follow platform structure modification requirements", cond := ["modification involves major platform modification"], quote := "follow the requirements in § 250.900(b)(2)" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.841», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "follow platform structure modification requirements", cond := ["modification involves major platform modification"], refs := [⟨UsLaw.Cfr.T30.«s250.900», "b/2", some 3⟩], quote := "follow the requirements in § 250.900(b)(2)" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s250_842 : Coverage :=
@@ -269,14 +269,14 @@ noncomputable def c_s250_842 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.842», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "submit production safety system application to District Manager", quote := "submit a production safety system application" },
         { kind := .duty, who := "District Manager", what := "approve production safety system application before production commences", quote := "District Manager must approve your production" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "develop, maintain, and provide design documents to BSEE", quote := "develop and maintain the following design" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/1", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "certify electrical systems designed under RP 14F/14FZ", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/2", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "certify submitted mechanical and electrical documents PE-sealed", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a", some 0⟩], quote := "sealed by a licensed professional engineer" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/3", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "certify hazards analysis performed and hazard program exists", refs := [⟨UsLaw.Cfr.T30.«s250.1911», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "hazards analysis was performed in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "d", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "submit certified as-built diagrams to District Manager", when := "within 90 days after placing in service", quote := "submit to the District Manager the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "e", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "maintain approved and supporting design documents for facility life", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.842», "b", some 1⟩], quote := "maintain approved and supporting design documents" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "develop, maintain, and provide design documents to BSEE", quote := "develop and maintain the following design" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/1", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "certify electrical systems designed under RP 14F/14FZ", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/2", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "certify submitted mechanical and electrical documents PE-sealed", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a", some 0⟩], quote := "sealed by a licensed professional engineer" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "c/3", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "certify hazards analysis performed and hazard program exists", refs := [⟨UsLaw.Cfr.T30.«s250.1911», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "hazards analysis was performed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "d", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "submit certified as-built diagrams to District Manager", when := "within 90 days after placing in service", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s250.842», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s250.842», "a/3", some 3⟩], quote := "submit to the District Manager the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.842», "e", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "maintain approved and supporting design documents for facility life", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.842», "b", some 6⟩], quote := "maintain approved and supporting design documents" }] }],
+    worded := [some 0, some 6, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s250_850 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.850»,
@@ -288,11 +288,11 @@ noncomputable def c_s250_851 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.851»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.851», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "meet pressure and fired vessel requirements", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.851», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.851», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "use recording devices to establish new pressure ranges", when := "normalized pressure changes 50 psig or 5%", quote := "use pressure recording devices to establish" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.851», "b", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "use recording devices to establish new pressure ranges", when := "normalized pressure changes 50 psig or 5%", quote := "use pressure recording devices to establish" },
         { kind := .duty, who := "operator", what := "maintain pressure recording information for validity period", quote := "maintain the pressure recording information you" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.851», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "set pressure shut-in sensors according to table", refs := [⟨UsLaw.Cfr.T30.«s250.851», "c", some 2⟩], quote := "Pressure shut-in sensors must be set" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.851», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "set pressure shut-in sensors according to table", refs := [⟨UsLaw.Cfr.T30.«s250.851», "c", some 7⟩], quote := "Pressure shut-in sensors must be set" },
         { kind := .duty, who := "operator", what := "receive District Manager approval for PSL set below 5 psi", cond := ["sensor set less than 5 psi"], quote := "receive specific approval from the District" }] }],
-    worded := [some 0, some 1, some 2] }
+    worded := [some 0, some 6, some 7] }
 
 noncomputable def c_s250_852 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.852»,
@@ -306,21 +306,21 @@ noncomputable def c_s250_852 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.852», "b", some 4⟩, rules := [{ kind := .duty, who := "operator", what := "set PSH sensor within specified limits", quote := "Must be set no higher than" },
         { kind := .prohibition, who := "operator", what := "set PSH sensor above maximum allowable working pressure of flowline", quote := "Do not set the PSH sensor above" },
         { kind := .duty, who := "operator", what := "set PSL sensor within specified limits", quote := "Must be set no lower than" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "ensure upstream flowline and valves meet maximum shut-in pressure", cond := ["well flows directly to pipeline before separation"], exc := ["flowline protected per paragraph (c)(1) or (2)"], refs := [⟨UsLaw.Cfr.T30.«s250.852», "c/1", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.852», "c/2", some 7⟩], quote := "the flowline and valves from the well" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c/1", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "design platform flare scrubber to handle maximum-anticipated flow", quote := "design the platform flare scrubber to handle" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c/2", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "ensure each PSH sensor closes both SSVs and PSL sensor", quote := "Each independent PSH sensor must close" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "ensure upstream flowline and valves meet maximum shut-in pressure", cond := ["well flows directly to pipeline before separation"], exc := ["flowline protected per paragraph (c)(1) or (2)"], refs := [⟨UsLaw.Cfr.T30.«s250.852», "c/1", some 8⟩, ⟨UsLaw.Cfr.T30.«s250.852», "c/2", some 9⟩], quote := "the flowline and valves from the well" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c/1", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "design platform flare scrubber to handle maximum-anticipated flow", quote := "design the platform flare scrubber to handle" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "c/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "ensure each PSH sensor closes both SSVs and PSL sensor", quote := "Each independent PSH sensor must close" },
         { kind := .power, who := "District Manager", what := "require PSV to protect against SSV leakage or fluid hammer", cond := ["dry tree satellite well shut-in pressure exceeds 1.5x pipeline pressure"], quote := "may be required by the District Manager" },
         { kind := .duty, who := "operator", what := "install PSV upstream of boarding valve venting to scrubber", cond := ["required by District Manager"], quote := "The PSV must be installed upstream" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "d", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "ensure header components meet maximum shut-in well pressure", cond := ["well flows directly to pipeline without prior separation"], exc := ["header protected per paragraph (c)"], refs := [⟨UsLaw.Cfr.T30.«s250.852», "c", some 5⟩], quote := "the header, the header inlet valves," }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/1", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "review report and IVA certificate for API Spec 17J compliance", cond := ["installing unbonded flexible pipe on floating platform"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Review the manufacturer's Design Methodology Verification" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/2", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "determine unbonded flexible pipe is suitable for intended purpose", cond := ["installing unbonded flexible pipe on floating platform"], quote := "Determine that the unbonded flexible pipe" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/3", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "submit unbonded flexible pipe manufacturer design specifications", cond := ["installing unbonded flexible pipe on floating platform"], quote := "Submit to the District Manager the manufacturer's" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/4", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "submit certification of suitability and API Spec 17J compliance", cond := ["installing unbonded flexible pipe on floating platform"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Submit to the District Manager a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "f", some 14⟩, rules := [{ kind := .prohibition, who := "operator", what := "allow choking devices to prevent process safety system functionality", quote := "must not prevent the normal functionality" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "g", some 15⟩, rules := [{ kind := .permission, who := "operator", what := "install single FSV to protect multiple subsea pipelines or wells", cond := ["FSV installed for each riser and tested"], quote := "You may install a single flow safety" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "h", some 16⟩, rules := [{ kind := .permission, who := "operator", what := "install single PSHL sensor protecting multiple subsea pipelines", cond := ["PSHL installed for each riser upstream of BSDV"], quote := "You may install a single PSHL" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "d", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "ensure header components meet maximum shut-in well pressure", cond := ["well flows directly to pipeline without prior separation"], exc := ["header protected per paragraph (c)"], refs := [⟨UsLaw.Cfr.T30.«s250.852», "c", some 7⟩], quote := "the header, the header inlet valves," }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/1", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "review report and IVA certificate for API Spec 17J compliance", cond := ["installing unbonded flexible pipe on floating platform"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Review the manufacturer's Design Methodology Verification" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/2", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "determine unbonded flexible pipe is suitable for intended purpose", cond := ["installing unbonded flexible pipe on floating platform"], quote := "Determine that the unbonded flexible pipe" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/3", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "submit unbonded flexible pipe manufacturer design specifications", cond := ["installing unbonded flexible pipe on floating platform"], quote := "Submit to the District Manager the manufacturer's" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "e/4", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "submit certification of suitability and API Spec 17J compliance", cond := ["installing unbonded flexible pipe on floating platform"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Submit to the District Manager a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "f", some 16⟩, rules := [{ kind := .prohibition, who := "operator", what := "allow choking devices to prevent process safety system functionality", quote := "must not prevent the normal functionality" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "g", some 17⟩, rules := [{ kind := .permission, who := "operator", what := "install single FSV to protect multiple subsea pipelines or wells", cond := ["FSV installed for each riser and tested"], refs := [⟨UsLaw.Cfr.T30.«s250.880», "c/2/v", some 18⟩], quote := "You may install a single flow safety" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.852», "h", some 18⟩, rules := [{ kind := .permission, who := "operator", what := "install single PSHL sensor protecting multiple subsea pipelines", cond := ["PSHL installed for each riser upstream of BSDV"], quote := "You may install a single PSHL" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s250_853 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.853»,
@@ -432,11 +432,11 @@ noncomputable def c_s250_860 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.860», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.860», "c/1", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "submit chemical system equivalency justification to District Manager", scope := "major platforms and minor manned platforms", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.860», "c/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "submit risk assessment to District Manager", scope := "major platforms and minor manned platforms", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩], quote := "A risk assessment demonstrating that a chemical-only" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.860», "d", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "document insignificant platform change and maintain for life of facility", scope := "platform or nearest field office", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.860», "c", some 7⟩], quote := "document the change and maintain the" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.860», "d", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "document insignificant platform change and maintain for life of facility", scope := "platform or nearest field office", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.860», "c", some 7⟩], quote := "document the change and maintain the" },
         { kind := .prohibition, who := "operator", what := "submit insignificant change documentation to District Manager", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.860», "c", some 7⟩], quote := "Do not submit this documentation to" },
         { kind := .duty, who := "operator", what := "submit new request and updated risk assessment for significant change", when := "significant change or temporarily manning unmanned platform", refs := [⟨UsLaw.Cfr.T30.«s250.860», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.860», "c", some 7⟩], quote := "submit a new request for approval," },
         { kind := .duty, who := "operator", what := "maintain most recent submitted documentation for life of facility", scope := "facility or nearest field office", quote := "maintain, for the life of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 16] }
 
 noncomputable def c_s250_861 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.861»,
@@ -495,11 +495,11 @@ noncomputable def c_s250_865 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.865», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "set PSH sensor within 15% or 5 psi above highest operating pressure", amt := "<= 15% or 5 psi", quote := "Must be no higher than 15 percent" },
         { kind := .duty, who := "operator", what := "set PSH sufficiently below MAWP and 5% or 5 psi below PSV", amt := ">= 5% or 5 psi", quote := "set sufficiently below the maximum allowable working" },
         { kind := .duty, who := "operator", what := "set PSL sensor within 15% or 5 psi below lowest operating pressure", amt := "<= 15% or 5 psi", quote := "Must be set no lower than 15" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "d", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "place PSL into service at set point or within 45 seconds", when := "pressure rises or within 45 seconds", quote := "PSL must be placed into service when" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "e", some 4⟩, rules := [{ kind := .permission, who := "operator", what := "exclude PSH and PSL sensors on small low-volume pumps", cond := ["sump or transfer pump under 1/2 gpm"], quote := "exclude the PSH and PSL sensors on" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "f", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "install TSE near pumps in hydrocarbon or fuel gas service", quote := "install a TSE in the immediate vicinity" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "g", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "determine pump maximum discharge pressure using maximum suction and power", quote := "pump maximum discharge pressure must be determined" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "d", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "place PSL into service at set point or within 45 seconds", when := "pressure rises or within 45 seconds", quote := "PSL must be placed into service when" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "e", some 6⟩, rules := [{ kind := .permission, who := "operator", what := "exclude PSH and PSL sensors on small low-volume pumps", cond := ["sump or transfer pump under 1/2 gpm"], quote := "exclude the PSH and PSL sensors on" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "f", some 7⟩, rules := [{ kind := .duty, who := "operator", what := "install TSE near pumps in hydrocarbon or fuel gas service", quote := "install a TSE in the immediate vicinity" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.865», "g", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "determine pump maximum discharge pressure using maximum suction and power", quote := "pump maximum discharge pressure must be determined" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s250_866 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.866»,
@@ -583,7 +583,7 @@ noncomputable def c_s250_872 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.872», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "equip atmospheric vessels with protective equipment under API RP 14C", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.500», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.505», "", none⟩], quote := "equip atmospheric vessels used to process and/or" },
         { kind := .exemption, who := "operator", what := "equip sealed DOT transport tanks not connected to process", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Transport tanks approved by the U.S. Department" },
-        { kind := .duty, who := "operator", what := "reflect process atmospheric vessels and pumps on design documents", quote := "reflected on the design documents listed in" }] },
+        { kind := .duty, who := "operator", what := "reflect process atmospheric vessels and pumps on design documents", refs := [⟨UsLaw.Cfr.T30.«s250.842», "a/1", some 1⟩, ⟨UsLaw.Cfr.T30.«s250.842», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s250.842», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.842», "a/4", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.842», "b/3", some 9⟩], quote := "reflected on the design documents listed in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.872», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "design and maintain atmospheric vessels for LSH sensor conditions", quote := "" },
         { kind := .duty, who := "operator", what := "design LSH sensor bridle to prevent density fluid interference", quote := "LSH sensor bridle must be designed to" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.872», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "design install and maintain atmospheric vessels to prevent pollution", refs := [⟨UsLaw.Cfr.T30.«s250.300», "b/3", some 12⟩, ⟨UsLaw.Cfr.T30.«s250.300», "b/4", some 13⟩], quote := "designed, installed, and maintained to prevent" }] }],
@@ -595,12 +595,12 @@ noncomputable def c_s250_873 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.873», "", none⟩, rules := [{ kind := .duty, who := "operator", what := "design subsea gas lift system per DWOP or specified rules", quote := "design your system as approved in your" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.873», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "design platform gas lift supply pipeline in accordance with API 14C", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Design the gas lift supply pipeline in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.873», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "meet subsea gas lift requirements specified in table", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.835», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.836», "", none⟩], quote := "Meet the applicable requirements in the following" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "follow valve closure times and hydraulic bleed in DWOP", refs := [⟨UsLaw.Cfr.T30.«s250.873», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.873», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.873», "c/3", some 5⟩], quote := "Follow the valve closure times and hydraulic" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "d", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "follow gas lift system valve testing requirements in table", quote := "Follow the gas lift system valve testing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "follow valve closure times and hydraulic bleed in DWOP", refs := [⟨UsLaw.Cfr.T30.«s250.873», "c/1", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.873», "c/2", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.873», "c/3", some 8⟩], quote := "Follow the valve closure times and hydraulic" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.873», "d", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "follow gas lift system valve testing requirements in table", quote := "Follow the gas lift system valve testing" }] }],
+    worded := [none, some 0, some 1, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s250_874 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.874»,
@@ -618,12 +618,12 @@ noncomputable def c_s250_874 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.874», "f/3", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g/1", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "test injection valves per table frequencies and leakage rates", quote := "You must test your injection valves" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g/2", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager and request approval for USV designation", cond := ["designated USV fails applicable test"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "you must notify the appropriate District" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g/3", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "submit request to District Manager with alternative plan", cond := ["USV fails and valve untestable from low pressure"], refs := [⟨UsLaw.Cfr.T30.«s250.874», "g/1", some 10⟩], quote := "you must submit a request to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h/1", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager within 12 hours of communication loss", when := "within 12 hours after detecting loss", quote := "Notify the appropriate District Manager within" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h/2", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "obtain approval from District Manager to continue injection", cond := ["loss of communication during injection"], quote := "Obtain approval from the appropriate District" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g/2", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager and request approval for USV designation", cond := ["designated USV fails applicable test"], refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.880», "c/4/ii", some 32⟩], quote := "you must notify the appropriate District" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "g/3", some 14⟩, rules := [{ kind := .duty, who := "operator", what := "submit request to District Manager with alternative plan", cond := ["USV fails and valve untestable from low pressure"], refs := [⟨UsLaw.Cfr.T30.«s250.874», "g/1", some 10⟩], quote := "you must submit a request to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h/1", some 16⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager within 12 hours of communication loss", when := "within 12 hours after detecting loss", quote := "Notify the appropriate District Manager within" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.874», "h/2", some 17⟩, rules := [{ kind := .duty, who := "operator", what := "obtain approval from District Manager to continue injection", cond := ["loss of communication during injection"], quote := "Obtain approval from the appropriate District" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s250_875 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.875»,
@@ -650,8 +650,8 @@ noncomputable def c_s250_875 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.875», "d/4", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.875», "e", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.875», "e/1", some 20⟩, rules := [{ kind := .duty, who := "operator", what := "perform complete pump function test after intervention or changes", quote := "Perform a complete subsea pump function" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.875», "e/2", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "test subsea pump shutdown and PSHL sensors quarterly", when := "each quarter, not exceeding 120 days", quote := "Test the subsea pump shutdown, including" },
-        { kind := .permission, who := "operator", what := "perform shutdown testing concurrently with ESD function test", quote := "This testing may be performed concurrently" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s250.875», "e/2", some 21⟩, rules := [{ kind := .duty, who := "operator", what := "test subsea pump shutdown and PSHL sensors quarterly", when := "each quarter, not exceeding 120 days", refs := [⟨UsLaw.Cfr.T30.«s250.880», "c/4/v", some 35⟩], quote := "Test the subsea pump shutdown, including" },
+        { kind := .permission, who := "operator", what := "perform shutdown testing concurrently with ESD function test", refs := [⟨UsLaw.Cfr.T30.«s250.880», "c/4/v", some 35⟩], quote := "This testing may be performed concurrently" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
 noncomputable def c_s250_876 : Coverage :=
@@ -670,28 +670,28 @@ noncomputable def c_s250_880 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "a/1", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager 72 hours before initial production", when := "at least 72 hours before production", refs := [⟨UsLaw.Cfr.T30.«s250.800», "a/2", some 2⟩], quote := "Notify the District Manager at least" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "a/2", some 2⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager upon commencement of production", when := "upon commencement of production", quote := "Notify the District Manager upon commencement" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager and receive approval before modifying subsea", refs := [⟨UsLaw.Cfr.T30.«s250.880», "c/4", some 11⟩], quote := "Notify the District Manager and receive" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "notify District Manager and receive approval before modifying subsea", refs := [⟨UsLaw.Cfr.T30.«s250.880», "c/4", some 30⟩], quote := "Notify the District Manager and receive" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "b", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "b/1", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "test safety valves and equipment per specified intervals", refs := [⟨UsLaw.Cfr.T30.«s250.880», "c", some 7⟩], quote := "Test safety valves and other equipment" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "b/2", some 6⟩, rules := [{ kind := .duty, who := "operator", what := "perform testing per API RP 14C and DWOP", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Perform testing and inspections in accordance" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/1", some 8⟩, rules := [{ kind := .duty, who := "operator", what := "test subsurface safety devices on dry tree wells", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for subsurface safety devices on dry tree wells" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/2", some 9⟩, rules := [{ kind := .duty, who := "operator", what := "test surface valves per specified frequencies and procedures", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for surface valves" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/3", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "test surface safety systems and devices per frequencies", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for surface safety systems" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/4", some 11⟩, rules := [{ kind := .duty, who := "operator", what := "test subsurface safety devices on subsea tree wells", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for subsurface safety devices and associated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/1", some 13⟩, rules := [{ kind := .prohibition, who := "operator", what := "disconnect completed subsea well from monitoring over 24 months", exc := ["authorized by BSEE"], quote := "may not be disconnected for more" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i", some 15⟩, rules := [{ kind := .duty, who := "operator", what := "maintain 3 pressure barriers on disconnected subsea well", cond := ["well disconnected more than 6 months"], quote := "Each well must have 3 pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/C", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "test pressure barriers prior to rig leaving well", cond := ["well disconnected more than 6 months"], refs := [⟨UsLaw.Cfr.T30.«s250.828», "c", some 2⟩], quote := "the pressure barriers must be tested" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/iii", some 22⟩, rules := [{ kind := .duty, who := "operator", what := "install sealing pressure cap on flowline connection hub", cond := ["well disconnected more than 6 months"], exc := ["flowline is installed and connected"], quote := "A sealing pressure cap must be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/iv", some 23⟩, rules := [{ kind := .duty, who := "operator", what := "perform pressure monitoring at sealing pressure cap annually", cond := ["well disconnected more than 6 months"], when := "intervals not exceeding 12 months", quote := "Pressure monitoring at the sealing pressure" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/v", some 24⟩, rules := [{ kind := .duty, who := "operator", what := "have drilling vessel accessible until wells brought on line", cond := ["well disconnected more than 6 months"], quote := "You must have a drilling vessel" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/2", some 13⟩, rules := [{ kind := .duty, who := "operator", what := "test surface valves per specified frequencies and procedures", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for surface valves" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/3", some 19⟩, rules := [{ kind := .duty, who := "operator", what := "test surface safety systems and devices per frequencies", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for surface safety systems" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "c/4", some 30⟩, rules := [{ kind := .duty, who := "operator", what := "test subsurface safety devices on subsea tree wells", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "Comply with the following testing requirements for subsurface safety devices and associated" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/1", some 37⟩, rules := [{ kind := .prohibition, who := "operator", what := "disconnect completed subsea well from monitoring over 24 months", exc := ["authorized by BSEE"], quote := "may not be disconnected for more" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i", some 39⟩, rules := [{ kind := .duty, who := "operator", what := "maintain 3 pressure barriers on disconnected subsea well", cond := ["well disconnected more than 6 months"], quote := "Each well must have 3 pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/A", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/B", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/i/C", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii", some 43⟩, rules := [{ kind := .duty, who := "operator", what := "test pressure barriers prior to rig leaving well", cond := ["well disconnected more than 6 months"], refs := [⟨UsLaw.Cfr.T30.«s250.828», "c", some 2⟩], quote := "the pressure barriers must be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii/A", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/ii/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/iii", some 46⟩, rules := [{ kind := .duty, who := "operator", what := "install sealing pressure cap on flowline connection hub", cond := ["well disconnected more than 6 months"], exc := ["flowline is installed and connected"], quote := "A sealing pressure cap must be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/iv", some 47⟩, rules := [{ kind := .duty, who := "operator", what := "perform pressure monitoring at sealing pressure cap annually", cond := ["well disconnected more than 6 months"], when := "intervals not exceeding 12 months", quote := "Pressure monitoring at the sealing pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.880», "d/2/v", some 48⟩, rules := [{ kind := .duty, who := "operator", what := "have drilling vessel accessible until wells brought on line", cond := ["well disconnected more than 6 months"], quote := "You must have a drilling vessel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 13, some 19, some 30, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
 
 noncomputable def c_s250_890 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.890»,
@@ -720,18 +720,18 @@ noncomputable def c_s250_900 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.900», "a", some 0⟩, rules := [{ kind := .duty, who := "platform operator", what := "ensure structural integrity of platforms and related structures", scope := "OCS", quote := "You must design, fabricate, install, use," }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.900», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application and obtain approval before performing activities", refs := [⟨UsLaw.Cfr.T30.«s250.905», "", none⟩], quote := "You must also submit an application under" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "c", some 2⟩, rules := [{ kind := .permission, who := "platform operator", what := "make repairs to primary structural elements without prior approval", when := "up to 120-calendar days following event", quote := "Under emergency conditions, you may make repairs" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "c", some 7⟩, rules := [{ kind := .permission, who := "platform operator", what := "make repairs to primary structural elements without prior approval", when := "up to 120-calendar days following event", quote := "Under emergency conditions, you may make repairs" },
         { kind := .duty, who := "platform operator", what := "notify Regional Supervisor of damage", when := "within 24 hours of its discovery", quote := "You must notify the Regional Supervisor" },
         { kind := .duty, who := "platform operator", what := "provide written repair completion report to Regional Supervisor", when := "within 1 week after completing repairs", quote := "you must provide a written completion report" },
         { kind := .duty, who := "platform operator", what := "notify the USCG of emergency repairs", cond := ["repairs on floating platform"], quote := "you must also notify the USCG." }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "d", some 3⟩, rules := [{ kind := .duty, who := "platform operator", what := "determine if platform is subject to PVP", refs := [⟨UsLaw.Cfr.T30.«s250.910», "", none⟩], quote := "You must determine if your new platform" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "d", some 8⟩, rules := [{ kind := .duty, who := "platform operator", what := "determine if platform is subject to PVP", refs := [⟨UsLaw.Cfr.T30.«s250.910», "", none⟩], quote := "You must determine if your new platform" },
         { kind := .duty, who := "platform operator", what := "follow requirements of §§ 250.909 through 250.918", cond := ["platform subject to PVP"], refs := [⟨UsLaw.Cfr.T30.«s250.909», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.918», "", none⟩], quote := "you must follow the requirements of §§ 250.909" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e", some 4⟩, rules := [{ kind := .duty, who := "platform operator", what := "submit notification of installation date and location data", when := "within 45-calendar days of completion", quote := "You must submit notification of the platform" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e/1", some 5⟩, rules := [{ kind := .effect, who := "BSEE", what := "platform application approval cancelled 1 year after approval", cond := ["platform not subject to PVP", "not installed within 1 year"], quote := "BSEE will cancel the approved platform application" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e", some 9⟩, rules := [{ kind := .duty, who := "platform operator", what := "submit notification of installation date and location data", when := "within 45-calendar days of completion", quote := "You must submit notification of the platform" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e/1", some 10⟩, rules := [{ kind := .effect, who := "BSEE", what := "platform application approval cancelled 1 year after approval", cond := ["platform not subject to PVP", "not installed within 1 year"], quote := "BSEE will cancel the approved platform application" },
         { kind := .duty, who := "applicant", what := "resubmit platform application and receive approval", cond := ["BSEE cancels approval", "still planning to install platform"], quote := "you must resubmit your platform application and" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e/2", some 6⟩, rules := [{ kind := .effect, who := "BSEE", what := "cancellation date identified during application and approval process", cond := ["platform subject to PVP"], quote := "cancellation of an approval will be on" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.900», "e/2", some 11⟩, rules := [{ kind := .effect, who := "BSEE", what := "cancellation date identified during application and approval process", cond := ["platform subject to PVP"], quote := "cancellation of an approval will be on" },
         { kind := .duty, who := "applicant", what := "resubmit platform application and receive approval", cond := ["BSEE cancels installation approval", "still planning to install"], quote := "you must resubmit your platform application and receive" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+    worded := [some 0, some 1, some 7, some 8, some 9, some 10, some 11] }
 
 noncomputable def c_s250_901 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.901»,
@@ -847,8 +847,8 @@ noncomputable def c_s250_908 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.908»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.908», "a", some 0⟩, rules := [{ kind := .duty, who := "platform operator", what := "satisfy minimum fatigue life safety factors", refs := [⟨UsLaw.Cfr.T30.«s250.198», "", none⟩], quote := "the following table provides minimum fatigue life" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.908», "b", some 1⟩, rules := [{ kind := .effect, who := "platform operator", what := "incorporated standard requirements prevail when requiring larger safety factor", refs := [⟨UsLaw.Cfr.T30.«s250.901», "", none⟩], quote := "the requirements of the incorporated document will" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.908», "b", some 4⟩, rules := [{ kind := .effect, who := "platform operator", what := "incorporated standard requirements prevail when requiring larger safety factor", refs := [⟨UsLaw.Cfr.T30.«s250.901», "", none⟩], quote := "the requirements of the incorporated document will" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s250_909 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.909»,
@@ -866,12 +866,12 @@ noncomputable def c_s250_910 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.910», "a/4", some 4⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.910», "a/5", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.910», "b", some 6⟩, rules := [{ kind := .effect, who := "new floating platforms", what := "subject to Platform Verification Program to specified extent", quote := "All new floating platforms are subject" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.910», "c", some 7⟩, rules := [{ kind := .effect, who := "platform conversion, major modification, or major repair", what := "subject to Platform Verification Program", cond := ["platform originally subject to program"], quote := "then the conversion of that platform" },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.910», "c", some 9⟩, rules := [{ kind := .effect, who := "platform conversion, major modification, or major repair", what := "subject to Platform Verification Program", cond := ["platform originally subject to program"], quote := "then the conversion of that platform" },
         { kind := .definition, who := "major modification", what := "any modification increasing platform loading by 10 percent", quote := "A major modification includes any modification" },
         { kind := .definition, who := "major repair", what := "corrective operation involving structural members affecting integrity", quote := "A major repair is a corrective operation" },
         { kind := .duty, who := "platform operator", what := "obtain approval from BSEE and USCG", when := "before making major modification or repair", scope := "floating platform", quote := "you must obtain approval from both" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.910», "d", some 8⟩, rules := [{ kind := .power, who := "BSEE", what := "determine applicability of verification requirements case-by-case", scope := "other types of facilities", quote := "will be determined by BSEE on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.910», "d", some 10⟩, rules := [{ kind := .power, who := "BSEE", what := "determine applicability of verification requirements case-by-case", scope := "other types of facilities", quote := "will be determined by BSEE on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9, some 10] }
 
 noncomputable def c_s250_911 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.911»,
@@ -960,12 +960,12 @@ noncomputable def c_s250_916 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.916», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA", what := "use good engineering judgment in design assessment", quote := "The CVA must use good engineering" },
         { kind := .duty, who := "CVA", what := "ensure platform designed for appropriate environmental/functional loads", quote := "The CVA must ensure that the" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.916», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA", what := "conduct independent assessment or ensure USCG requirements met", quote := "Primary duties of the CVA during" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c", some 2⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/4", some 6⟩], quote := "The CVA must submit interim reports" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/4", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c", some 4⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/1", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/2", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/3", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.916», "c/4", some 8⟩], quote := "The CVA must submit interim reports" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.916», "c/4", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s250_917 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.917»,
@@ -975,28 +975,28 @@ noncomputable def c_s250_917 : Coverage :=
         { kind := .duty, who := "CVA", what := "inform operator if fabrication procedures change", quote := "the CVA must inform you." },
         { kind := .duty, who := "CVA", what := "inform Regional Supervisor if operator accepts modifications", cond := ["operator accepts the modifications"], quote := "then the CVA must so inform" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.917», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA", what := "conduct periodic inspections or ensure USCG compliance", quote := "Primary duties of the CVA during" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c", some 2⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/4", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/5", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/6", some 8⟩], quote := "The CVA must submit interim reports" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/6", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c", some 4⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/1", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/2", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/3", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/4", some 8⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/5", some 9⟩, ⟨UsLaw.Cfr.T30.«s250.917», "c/6", some 10⟩], quote := "The CVA must submit interim reports" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.917», "c/6", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s250_918 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.918»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s250.918», "a", some 0⟩, rules := [{ kind := .duty, who := "CVA", what := "use good engineering judgment in installation assessment", quote := "The CVA must use good engineering" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.918», "b", some 1⟩, rules := [{ kind := .duty, who := "CVA", what := "verify, witness, survey, and spot-check installation operations", refs := [⟨UsLaw.Cfr.T30.«s250.901», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s250.901», "b", some 28⟩, ⟨UsLaw.Cfr.T30.«s250.903», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.906», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.908», "", none⟩], quote := "Primary duties of the CVA during" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c", some 2⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/1", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/2", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/3", some 5⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/4", some 6⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/5", some 7⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/6", some 8⟩], quote := "The CVA must submit interim reports" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/6", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c", some 7⟩, rules := [{ kind := .duty, who := "CVA", what := "submit interim reports and final report under schedule", refs := [⟨UsLaw.Cfr.T30.«s250.911», "d", some 3⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/1", some 8⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/2", some 9⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/3", some 10⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/4", some 11⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/5", some 12⟩, ⟨UsLaw.Cfr.T30.«s250.918», "c/6", some 13⟩], quote := "The CVA must submit interim reports" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s250.918», "c/6", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s250_919 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s250.919»,
@@ -1012,7 +1012,7 @@ noncomputable def c_s250_919 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s250.919», "b/2", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.919», "b/3", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.919», "c", some 10⟩, rules := [{ kind := .power, who := "Regional Supervisor", what := "require submission of inspection results damage assessment remediation", refs := [⟨UsLaw.Cfr.T30.«s250.919», "b/2", some 8⟩], quote := "The Regional Supervisor may also require" },
-        { kind := .duty, who := "platform operator", what := "obtain BSEE approval before making major damage repairs", exc := ["meeting requirements of § 250.900(c)"], refs := [⟨UsLaw.Cfr.T30.«s250.905», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.900», "c", some 2⟩], quote := "you must obtain approval from BSEE" }] },
+        { kind := .duty, who := "platform operator", what := "obtain BSEE approval before making major damage repairs", exc := ["meeting requirements of § 250.900(c)"], refs := [⟨UsLaw.Cfr.T30.«s250.900», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s250.905», "", none⟩, ⟨UsLaw.Cfr.T30.«s250.900», "c", some 7⟩], quote := "you must obtain approval from BSEE" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s250.919», "d", some 11⟩, rules := [{ kind := .duty, who := "platform operator", what := "perform in-service inspection according to API 2SIM Table 3", refs := [⟨UsLaw.Cfr.T30.«s250.920», "", none⟩], quote := "You must perform an in-service inspection" },
         { kind := .exemption, who := "platform operator", what := "comply with Section 6.5.2.2 of API 2SIM", quote := "You are not required to comply" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
@@ -1076,7 +1076,7 @@ noncomputable def c_s251_1 : Coverage :=
         { kind := .definition, who := "Permit", what := "non-lease contract or agreement granting right to conduct OCS activities", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.1», "3", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.1», "4", some 3⟩, rules := [{ kind := .definition, who := "Permittee", what := "person authorized by permit to conduct activities on OCS", quote := "" },
-        { kind := .definition, who := "Person", what := "US citizen, national, lawful permanent resident alien, corporation, association, State", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "" },
+        { kind := .definition, who := "Person", what := "US citizen, national, lawful permanent resident alien, corporation, association, State", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "" },
         { kind := .definition, who := "Processed geological or geophysical information", what := "data collected under permit and later processed or reprocessed", quote := "" },
         { kind := .effect, who := "Reprocessing", what := "completed when reprocessed information first available in usable format", quote := "" },
         { kind := .definition, who := "Secretary", what := "Secretary of the Interior or authorized subordinate", quote := "" },
@@ -1138,7 +1138,7 @@ noncomputable def c_s251_7 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/3", some 30⟩, rules := [{ kind := .duty, who := "you", what := "submit plan and report copies for transmittal to coastal States", refs := [⟨UsLaw.Usc.T16.«s1451», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/4", some 31⟩, rules := [{ kind := .duty, who := "you", what := "include consistency certification when required by State program", refs := [⟨UsLaw.Usc.T16.«s1456», "c/3/B/iii", some 13⟩], quote := "" },
         { kind := .prohibition, who := "BOEM Regional Director", what := "approve activities unless State concurs or Secretary of Commerce finds consistency", refs := [⟨UsLaw.Usc.T16.«s1456», "c/3/B/iii", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/5", some 32⟩, rules := [{ kind := .duty, who := "BOEM Regional Director", what := "notify you to prepare archaeological report", cond := ["archaeological resource may exist in affected area"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/5", some 32⟩, rules := [{ kind := .duty, who := "BOEM Regional Director", what := "notify you to prepare archaeological report", cond := ["archaeological resource may exist in affected area"], refs := [⟨UsLaw.Cfr.T30.«s551.7», "b/5", some 35⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/5/i", some 33⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/5/i/A", some 34⟩, rules := [{ kind := .duty, who := "you", what := "locate drilling site so as not to adversely affect archaeological area", cond := ["evidence suggests archaeological resource may be present"], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s251.7», "b/5/i/B", some 35⟩, rules := [{ kind := .duty, who := "you", what := "establish archaeological resource does not exist or will not be affected", cond := ["evidence suggests archaeological resource may be present"], quote := "" }] },

@@ -418,14 +418,14 @@ noncomputable def c_s8_6 : Coverage :=
 noncomputable def c_s9_0 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s9.0»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s9.0», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 9", what := "relate to American viticultural areas created under FAA Act", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e", some 21⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s9.0», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 9", what := "relate to American viticultural areas created under FAA Act", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e", some 22⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s9_1 : Coverage :=
   { sec := UsLaw.Cfr.T27.«s9.1»,
     items := [
       { loc := ⟨UsLaw.Cfr.T27.«s9.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator, Alcohol and Tobacco Tax and Trade Bureau, Treasury", quote := "The Administrator, Alcohol and Tobacco Tax" },
-        { kind := .definition, who := "American viticultural area", what := "viticultural area as defined in § 4.25(e)(1)(i)", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e/1/i", some 23⟩], quote := "A viticultural area as defined in" },
+        { kind := .definition, who := "American viticultural area", what := "viticultural area as defined in § 4.25(e)(1)(i)", refs := [⟨UsLaw.Cfr.T27.«s4.25», "e/1/i", some 24⟩], quote := "A viticultural area as defined in" },
         { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.9", quote := "An officer or employee of the" },
         { kind := .definition, who := "Approved map", what := "U.S.G.S. maps used to define boundary of approved AVA", quote := "The U.S.G.S. map(s) used to define" },
         { kind := .definition, who := "AVA", what := "American viticultural area", quote := "An American viticultural area." },

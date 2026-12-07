@@ -9,6 +9,7 @@ import UsLaw.Usc.T15.S0
 import UsLaw.Usc.T15.S4
 import UsLaw.Usc.T16.S0
 import UsLaw.Usc.T16.S11
+import UsLaw.Usc.T16.S6
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T18.S4
@@ -521,7 +522,7 @@ noncomputable def c_s1_85 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s1.85», "d/12", some 55⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "carry out Secretary functions under 4R Act section 505", quote := "Carry out the functions vested in the" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1.85», "d/13", some 56⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "act as lead DOT agency for NEPA matters regarding NDGPS", refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩], quote := "Act as the lead DOT agency in" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s1.85», "d/14", some 57⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "exercise Secretary responsibilities under 49 U.S.C. 309", refs := [⟨UsLaw.Usc.T49.«s309», "", none⟩], quote := "Exercise the responsibilities of the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s1.85», "d/15", some 58⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "carry out Secretary functions under ANILCA section 201(4)(d) and (e)", quote := "Carry out the functions vested in the" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s1.85», "d/15", some 58⟩, rules := [{ kind := .power, who := "Federal Highway Administrator", what := "carry out Secretary functions under ANILCA section 201(4)(d) and (e)", refs := [⟨UsLaw.Usc.T16.«s410hh», "4/d", some 7⟩, ⟨UsLaw.Usc.T16.«s410hh», "4/e", some 10⟩], quote := "Carry out the functions vested in the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
 
 noncomputable def c_s1_86 : Coverage :=

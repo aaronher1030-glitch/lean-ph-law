@@ -2048,7 +2048,7 @@ noncomputable def c_s249_1 : Coverage :=
 noncomputable def c_s249_10 : Coverage :=
   { sec := UsLaw.Cfr.T17.«s249.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩, rules := [{ kind := .duty, who := "exchange", what := "use Form 1-N for notice registration", refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 57⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T17.«s249.10», "", none⟩, rules := [{ kind := .duty, who := "exchange", what := "use Form 1-N for notice registration", refs := [⟨UsLaw.Usc.T15.«s78f», "g", some 59⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s249_1001 : Coverage :=

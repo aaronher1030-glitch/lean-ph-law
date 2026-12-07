@@ -398,7 +398,7 @@ noncomputable def c_s203_30 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.30», "", none⟩, rules := [{ kind := .right, who := "lease", what := "receive RSV", cond := ["lease meets all requirements of this section"], refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.30», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.30», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s203.30», "c", some 2⟩], quote := "Your lease may receive a royalty" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.30», "a", some 0⟩, rules := [{ kind := .effect, who := "lease", what := "meet location requirement", cond := ["GOA west of 87°30′W", "water depth less than 400 meters"], quote := "located in the GOA wholly west" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.30», "b", some 1⟩, rules := [{ kind := .effect, who := "lease", what := "meet prior production requirement", cond := ["no gas or oil produced from deep well", "unless: provided in § 203.31(b)"], refs := [⟨UsLaw.Cfr.T30.«s203.31», "b", some 1⟩], quote := "has not produced gas or oil" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.30», "b", some 1⟩, rules := [{ kind := .effect, who := "lease", what := "meet prior production requirement", cond := ["no gas or oil produced from deep well", "unless: provided in § 203.31(b)"], refs := [⟨UsLaw.Cfr.T30.«s203.31», "b", some 5⟩], quote := "has not produced gas or oil" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.30», "c", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.30», "c/1", some 3⟩, rules := [{ kind := .effect, who := "lease", what := "meet water depth eligibility if issued pre-1995-11-28 without deep water royalty relief", scope := "200 to 400 meters water depth", refs := [⟨UsLaw.Usc.T43.«s1337», "a/3/C", some 17⟩], quote := "Have been issued before November 28" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.30», "c/2", some 4⟩, rules := [{ kind := .effect, who := "lease", what := "meet water depth eligibility if issued post-2000-11-28 without deep water royalty relief", scope := "200 to 400 meters water depth", refs := [⟨UsLaw.Cfr.T30.«s203.60», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.79», "", none⟩], quote := "Have been issued after November 28" }] }],
@@ -408,16 +408,16 @@ noncomputable def c_s203_31 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.31»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.31», "a", some 0⟩, rules := [{ kind := .right, who := "lease", what := "earn specified RSV from qualified well", refs := [⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.35», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩], quote := "your qualified well earns your lease" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/2", some 6⟩, rules := [{ kind := .right, who := "lessee", what := "earn lease royalty suspension volume for qualified phase 2 ultra-deep well", refs := [⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.35», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩], quote := "your qualified well earns your lease" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c", some 7⟩, rules := [{ kind := .permission, who := "lessee", what := "request refund of or recoup royalties paid", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.31», "c/1", some 8⟩, ⟨UsLaw.Cfr.T30.«s203.31», "c/2", some 9⟩], quote := "Lessees may request a refund of" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "d", some 10⟩, rules := [{ kind := .other, who := "BSEE", what := "provide examples illustrating ultra-deep well RSV application", refs := [⟨UsLaw.Cfr.T30.«s203.0», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.30», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.35», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.42», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.43», "", none⟩], quote := "The following examples illustrate how this" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/1/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "b/2", some 10⟩, rules := [{ kind := .right, who := "lessee", what := "earn lease royalty suspension volume for qualified phase 2 ultra-deep well", refs := [⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.35», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩], quote := "your qualified well earns your lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c", some 13⟩, rules := [{ kind := .permission, who := "lessee", what := "request refund of or recoup royalties paid", cond := ["c/1", "c/2"], refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.31», "c/1", some 14⟩, ⟨UsLaw.Cfr.T30.«s203.31», "c/2", some 15⟩], quote := "Lessees may request a refund of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.31», "d", some 16⟩, rules := [{ kind := .other, who := "BSEE", what := "provide examples illustrating ultra-deep well RSV application", refs := [⟨UsLaw.Cfr.T30.«s203.0», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.30», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.35», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.42», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.43», "", none⟩], quote := "The following examples illustrate how this" }] }],
+    worded := [some 0, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s203_32 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.32»,
@@ -436,7 +436,7 @@ noncomputable def c_s203_32 : Coverage :=
 noncomputable def c_s203_33 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s203.33», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSV to qualified gas production reported on OGOR-A", when := "on or after May 18, 2007", refs := [⟨UsLaw.Cfr.T30.«s203.31», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.31», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩], quote := "You must apply the RSV allowed" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.33», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSV to qualified gas production reported on OGOR-A", when := "on or after May 18, 2007", refs := [⟨UsLaw.Cfr.T30.«s203.31», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.31», "b", some 5⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩], quote := "You must apply the RSV allowed" },
         { kind := .effect, who := "gas production reported on OGOR-A", what := "counts toward total lease RSV", quote := "All gas production from qualified wells" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.33», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.33», "b/1", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSV to earliest qualifying gas production", cond := ["lease not in BSEE-approved unit"], when := "on or after later of May 18, 2007, or production start", refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩], quote := "apply the RSV to the earliest" }] },
@@ -483,27 +483,27 @@ noncomputable def c_s203_36 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.36»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.36», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "pay ONRR royalties on gas production when NYMEX price exceeds threshold", refs := [⟨UsLaw.Cfr.T30.«s203.33», "", none⟩], quote := "You must pay the Office of Natural" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "lessee", what := "determine percentage of change in GDP implicit price deflator", refs := [⟨UsLaw.Cfr.T30.«s203.36», "a", some 0⟩], quote := "Determining the percentage of change during the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "lessee", what := "adjust previous year threshold price by GDP deflator percentage", refs := [⟨UsLaw.Cfr.T30.«s203.36», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.36», "b/1", some 2⟩], quote := "Adjusting the threshold price for the previous" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "d", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "pay due royalty no later than March 31 of following year", quote := "You must pay any royalty due under" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "lessee", what := "determine percentage of change in GDP implicit price deflator", refs := [⟨UsLaw.Cfr.T30.«s203.36», "a", some 0⟩], quote := "Determining the percentage of change during the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "b/2", some 7⟩, rules := [{ kind := .procedure, who := "lessee", what := "adjust previous year threshold price by GDP deflator percentage", refs := [⟨UsLaw.Cfr.T30.«s203.36», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.36», "b/1", some 6⟩], quote := "Adjusting the threshold price for the previous" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "d", some 9⟩, rules := [{ kind := .duty, who := "lessee", what := "pay due royalty no later than March 31 of following year", quote := "You must pay any royalty due under" },
         { kind := .penalty, who := "lessee", what := "pay late payment interest under 30 CFR 1218.54", cond := ["royalty not paid by March 31"], when := "from April 1 until date of payment", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "you must pay late payment interest under" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "e", some 6⟩, rules := [{ kind := .effect, who := "production volumes", what := "count as part of lessee RSV", cond := ["royalty must be paid under this section"], quote := "on which you must pay royalty under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.36», "e", some 10⟩, rules := [{ kind := .effect, who := "production volumes", what := "count as part of lessee RSV", cond := ["royalty must be paid under this section"], quote := "on which you must pay royalty under" }] }],
+    worded := [some 0, some 5, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s203_4 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.4», "", none⟩, rules := [{ kind := .purpose, who := "BSEE", what := "summarize royalty relief provisions in tables", quote := "The tables in this section summarize" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.4», "a", some 0⟩, rules := [{ kind := .duty, who := "royalty relief applicant", what := "submit information elements indicated by X in table", refs := [⟨UsLaw.Cfr.T30.«s203.51», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.62», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.81», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.89», "", none⟩], quote := "We require the information elements indicated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "b", some 1⟩, rules := [{ kind := .duty, who := "royalty relief recipient", what := "submit confirmation elements indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.70», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.81», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.90», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.91», "", none⟩], quote := "We require the confirmation elements indicated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "c", some 2⟩, rules := [{ kind := .effect, who := "royalty relief application", what := "approved only if conditions indicated by X met", refs := [⟨UsLaw.Cfr.T30.«s203.50», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.52», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.60», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.67», "", none⟩], quote := "prerequisites for our approval of your" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "d", some 3⟩, rules := [{ kind := .effect, who := "royalty relief redetermination", what := "granted if prerequisites indicated by X met", refs := [⟨UsLaw.Cfr.T30.«s203.52», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.74», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.75», "", none⟩], quote := "prerequisites for a redetermination of our" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "e", some 4⟩, rules := [{ kind := .effect, who := "approved royalty relief", what := "conforms to characteristics indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.53», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.69», "", none⟩], quote := "characteristics of approved royalty relief" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "f", some 5⟩, rules := [{ kind := .effect, who := "royalty relief", what := "discontinued under circumstances indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.54», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.78», "", none⟩], quote := "circumstances under which we discontinue your" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "g", some 6⟩, rules := [{ kind := .effect, who := "royalty relief", what := "ended or reduced under circumstances indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.55», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.76», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.77», "", none⟩], quote := "circumstances under which we end or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "b", some 8⟩, rules := [{ kind := .duty, who := "royalty relief recipient", what := "submit confirmation elements indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.70», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.81», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.90», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.91», "", none⟩], quote := "We require the confirmation elements indicated" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "c", some 11⟩, rules := [{ kind := .effect, who := "royalty relief application", what := "approved only if conditions indicated by X met", refs := [⟨UsLaw.Cfr.T30.«s203.50», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.52», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.60», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.67», "", none⟩], quote := "prerequisites for our approval of your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "d", some 18⟩, rules := [{ kind := .effect, who := "royalty relief redetermination", what := "granted if prerequisites indicated by X met", refs := [⟨UsLaw.Cfr.T30.«s203.52», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.74», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.75», "", none⟩], quote := "prerequisites for a redetermination of our" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "e", some 21⟩, rules := [{ kind := .effect, who := "approved royalty relief", what := "conforms to characteristics indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.53», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.69», "", none⟩], quote := "characteristics of approved royalty relief" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "f", some 28⟩, rules := [{ kind := .effect, who := "royalty relief", what := "discontinued under circumstances indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.54», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.78», "", none⟩], quote := "circumstances under which we discontinue your" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.4», "g", some 32⟩, rules := [{ kind := .effect, who := "royalty relief", what := "ended or reduced under circumstances indicated by X", refs := [⟨UsLaw.Cfr.T30.«s203.55», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.76», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.77», "", none⟩], quote := "circumstances under which we end or" }] }],
+    worded := [none, some 0, some 8, some 11, some 18, some 21, some 28, some 32] }
 
 noncomputable def c_s203_40 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.40»,
@@ -525,14 +525,14 @@ noncomputable def c_s203_40 : Coverage :=
 noncomputable def c_s203_41 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.41»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩, rules := [{ kind := .effect, who := "lease", what := "earns specified RSV if meeting § 203.40 and table requirements", refs := [⟨UsLaw.Cfr.T30.«s203.40», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 2⟩], quote := "earns an RSV specified in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "b", some 1⟩, rules := [{ kind := .effect, who := "lease", what := "earns RSV prescribed in table", cond := ["lease meets paragraph (a)(1) requirements"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩], quote := "it earns the RSV prescribed in the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "c", some 2⟩, rules := [{ kind := .effect, who := "lease", what := "earns additional RSV prescribed in table", cond := ["lease meets paragraph (a)(2) requirements"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩], quote := "it earns the RSV prescribed in the" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d", some 3⟩, rules := [{ kind := .permission, who := "lessees", what := "request refund of or recoup royalties paid on production from qualified wells", cond := ["occurs before December 18, 2008", "subject to RSV"], scope := "water deeper than 200m but less than 400m", refs := [⟨UsLaw.Cfr.T30.«s203.41», "d/1", some 4⟩, ⟨UsLaw.Cfr.T30.«s203.41», "d/2", some 5⟩, ⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "Lessees may request a refund of or" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "e", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩, rules := [{ kind := .effect, who := "lease", what := "earns specified RSV if meeting § 203.40 and table requirements", refs := [⟨UsLaw.Cfr.T30.«s203.40», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 8⟩], quote := "earns an RSV specified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "b", some 3⟩, rules := [{ kind := .effect, who := "lease", what := "earns RSV prescribed in table", cond := ["lease meets paragraph (a)(1) requirements"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩], quote := "it earns the RSV prescribed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "c", some 8⟩, rules := [{ kind := .effect, who := "lease", what := "earns additional RSV prescribed in table", cond := ["lease meets paragraph (a)(2) requirements"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "a", some 0⟩], quote := "it earns the RSV prescribed in the" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d", some 12⟩, rules := [{ kind := .permission, who := "lessees", what := "request refund of or recoup royalties paid on production from qualified wells", cond := ["occurs before December 18, 2008", "subject to RSV"], scope := "water deeper than 200m but less than 400m", refs := [⟨UsLaw.Cfr.T30.«s203.41», "d/1", some 13⟩, ⟨UsLaw.Cfr.T30.«s203.41», "d/2", some 14⟩, ⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "Lessees may request a refund of or" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "d/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.41», "e", some 15⟩, rules := [] }],
+    worded := [some 0, some 3, some 8, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s203_42 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.42»,
@@ -544,14 +544,14 @@ noncomputable def c_s203_42 : Coverage :=
         { kind := .effect, who := "lease where well surface is located", what := "earns RSV if perforated interval crosses lease line", refs := [⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "the lease where the surface of the" },
         { kind := .effect, who := "RSV under § 203.41", what := "is in addition to RSS from different wellbore under § 203.45", refs := [⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.45», "", none⟩], quote := "that RSV is in addition to any" },
         { kind := .prohibition, who := "lessee", what := "not apply RSV under § 203.41 to production from non-qualified well", refs := [⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "you may not apply the RSV under" },
-        { kind := .duty, who := "lessee", what := "pay minimum royalties or rentals in accordance with lease terms", cond := ["lessee qualifies for RSV under § 203.41(b) or (c)"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 2⟩], quote := "you still owe minimum royalties or rentals" },
+        { kind := .duty, who := "lessee", what := "pay minimum royalties or rentals in accordance with lease terms", cond := ["lessee qualifies for RSV under § 203.41(b) or (c)"], refs := [⟨UsLaw.Cfr.T30.«s203.41», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 8⟩], quote := "you still owe minimum royalties or rentals" },
         { kind := .effect, who := "unused RSVs", what := "transfer to successor lessee and expire with lease", cond := ["lease is transferred"], quote := "unused RSVs transfer to a successor lessee" }] }],
     worded := [none] }
 
 noncomputable def c_s203_43 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.43»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s203.43», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSV to qualifying gas volumes", when := "on or after May 3, 2004", refs := [⟨UsLaw.Cfr.T30.«s203.41», "b", some 1⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 2⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.48», "", none⟩], quote := "You must apply the RSV prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.43», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSV to qualifying gas volumes", when := "on or after May 3, 2004", refs := [⟨UsLaw.Cfr.T30.«s203.41», "b", some 3⟩, ⟨UsLaw.Cfr.T30.«s203.41», "c", some 8⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.48», "", none⟩], quote := "You must apply the RSV prescribed" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.43», "a/1", some 1⟩, rules := [{ kind := .effect, who := "gas production on OGOR-A", what := "counts toward lease RSV", exc := ["a/2 applies"], refs := [⟨UsLaw.Cfr.T30.«s203.43», "a/2", some 2⟩], quote := "all gas production from qualified wells" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.43», "a/2", some 2⟩, rules := [{ kind := .effect, who := "production under RSS", what := "does not count toward lease RSV", refs := [⟨UsLaw.Cfr.T30.«s203.45», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.46», "", none⟩], quote := "does not count toward the lease RSV" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.43», "b", some 3⟩, rules := [] },
@@ -598,23 +598,23 @@ noncomputable def c_s203_44 : Coverage :=
 noncomputable def c_s203_45 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.45»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "", none⟩, rules := [{ kind := .effect, who := "lease", what := "may earn RSS in addition to RSV", refs := [⟨UsLaw.Cfr.T30.«s203.45», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "Your lease may earn a royalty suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "a", some 0⟩, rules := [{ kind := .effect, who := "lease", what := "earns specified RSS for certified unsuccessful well", refs := [⟨UsLaw.Cfr.T30.«s203.45», "d", some 7⟩, ⟨UsLaw.Cfr.T30.«s203.46», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.47», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.48», "", none⟩], quote := "your lease earns an RSS shown in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSS to oil and gas production", when := "on or after specified dates", refs := [⟨UsLaw.Cfr.T30.«s203.45», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T30.«s203.45», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T30.«s203.45», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.46», "", none⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩], quote := "You must apply the RSS prescribed in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/2", some 5⟩, rules := [{ kind := .effect, who := "production under RSV", what := "does not count toward lease RSS", refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.32», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.42», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.43», "", none⟩], quote := "does not count toward the lease RSS" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "c", some 6⟩, rules := [{ kind := .effect, who := "conversion from oil to gas", what := "governed by § 203.73", refs := [⟨UsLaw.Cfr.T30.«s203.73», "", none⟩], quote := "conversion from oil to gas for using" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d", some 7⟩, rules := [{ kind := .effect, who := "lease RSS eligibility", what := "limited to two RSS and maximum 10 BCFE total", amt := "max 2 RSS; max 10 BCFE", quote := "Each lease is eligible for up to" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d/1", some 8⟩, rules := [{ kind := .prohibition, who := "lessee", what := "not earn more than one RSS from single wellbore", amt := "max 1 RSS", quote := "You may not earn more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d/2", some 9⟩, rules := [{ kind := .effect, who := "RSS allocation", what := "belongs to target lease unless straddling surface lease", quote := "belongs to the second lease" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e/1", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "stop applying RSS from wellbore that becomes qualified well", when := "beginning date production starts", refs := [⟨UsLaw.Cfr.T30.«s203.45», "e", some 10⟩], quote := "you must stop applying the royalty suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e/2", some 12⟩, rules := [{ kind := .duty, who := "lessee", what := "subtract previously applied RSS from RSV earned by qualified well", refs := [⟨UsLaw.Cfr.T30.«s203.45», "e", some 10⟩], quote := "you must subtract from the royalty suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "f", some 13⟩, rules := [{ kind := .exemption, who := "lessee", what := "need not subtract prior RSS from RSV earned by sidetrack", quote := "you are not required to subtract any" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "g", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "pay minimum royalties or rentals per lease terms", quote := "You owe minimum royalties or rentals in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "", none⟩, rules := [{ kind := .effect, who := "lease", what := "may earn RSS in addition to RSV", refs := [⟨UsLaw.Cfr.T30.«s203.45», "d", some 10⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩], quote := "Your lease may earn a royalty suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "a", some 0⟩, rules := [{ kind := .effect, who := "lease", what := "earns specified RSS for certified unsuccessful well", refs := [⟨UsLaw.Cfr.T30.«s203.45», "d", some 10⟩, ⟨UsLaw.Cfr.T30.«s203.46», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.47», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.48», "", none⟩], quote := "your lease earns an RSS shown in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "apply RSS to oil and gas production", when := "on or after specified dates", refs := [⟨UsLaw.Cfr.T30.«s203.45», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T30.«s203.45», "b/1/ii", some 7⟩, ⟨UsLaw.Cfr.T30.«s203.45», "a", some 0⟩, ⟨UsLaw.Cfr.T30.«s203.46», "", none⟩, ⟨UsLaw.Cfr.T30.«s1210.102», "", none⟩], quote := "You must apply the RSS prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "b/2", some 8⟩, rules := [{ kind := .effect, who := "production under RSV", what := "does not count toward lease RSS", refs := [⟨UsLaw.Cfr.T30.«s203.31», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.32», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.33», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.41», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.42», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.43», "", none⟩], quote := "does not count toward the lease RSS" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "c", some 9⟩, rules := [{ kind := .effect, who := "conversion from oil to gas", what := "governed by § 203.73", refs := [⟨UsLaw.Cfr.T30.«s203.73», "", none⟩], quote := "conversion from oil to gas for using" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d", some 10⟩, rules := [{ kind := .effect, who := "lease RSS eligibility", what := "limited to two RSS and maximum 10 BCFE total", amt := "max 2 RSS; max 10 BCFE", quote := "Each lease is eligible for up to" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d/1", some 11⟩, rules := [{ kind := .prohibition, who := "lessee", what := "not earn more than one RSS from single wellbore", amt := "max 1 RSS", quote := "You may not earn more than one" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "d/2", some 12⟩, rules := [{ kind := .effect, who := "RSS allocation", what := "belongs to target lease unless straddling surface lease", quote := "belongs to the second lease" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e/1", some 14⟩, rules := [{ kind := .duty, who := "lessee", what := "stop applying RSS from wellbore that becomes qualified well", when := "beginning date production starts", refs := [⟨UsLaw.Cfr.T30.«s203.45», "e", some 13⟩], quote := "you must stop applying the royalty suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "e/2", some 15⟩, rules := [{ kind := .duty, who := "lessee", what := "subtract previously applied RSS from RSV earned by qualified well", refs := [⟨UsLaw.Cfr.T30.«s203.45», "e", some 13⟩], quote := "you must subtract from the royalty suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "f", some 16⟩, rules := [{ kind := .exemption, who := "lessee", what := "need not subtract prior RSS from RSV earned by sidetrack", quote := "you are not required to subtract any" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.45», "g", some 17⟩, rules := [{ kind := .duty, who := "lessee", what := "pay minimum royalties or rentals per lease terms", quote := "You owe minimum royalties or rentals in" }] }],
+    worded := [none, some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
 noncomputable def c_s203_46 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.46»,
@@ -645,10 +645,10 @@ noncomputable def c_s203_48 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.48»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.48», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalties if average closing natural gas price exceeds threshold", refs := [⟨UsLaw.Cfr.T30.«s203.40», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.47», "", none⟩], quote := "You must pay royalties on all gas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "b", some 1⟩, rules := [{ kind := .procedure, who := "lessee", what := "calculate threshold price by adjusting prior year price by GDP deflator", when := "calendar years after 2007", quote := "Determine the threshold price for any calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "c", some 2⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalty due under section by March 31 of following year", when := "no later than March 31 following calendar year", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "You must pay any royalty due under" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "d", some 3⟩, rules := [{ kind := .effect, who := "royalty-paid production volumes", what := "count as part of RSV and RSS", quote := "count as part of your RSV and" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "b", some 4⟩, rules := [{ kind := .procedure, who := "lessee", what := "calculate threshold price by adjusting prior year price by GDP deflator", when := "calendar years after 2007", quote := "Determine the threshold price for any calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "c", some 5⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalty due under section by March 31 of following year", when := "no later than March 31 following calendar year", refs := [⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "You must pay any royalty due under" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.48», "d", some 6⟩, rules := [{ kind := .effect, who := "royalty-paid production volumes", what := "count as part of RSV and RSS", quote := "count as part of your RSV and" }] }],
+    worded := [some 0, some 4, some 5, some 6] }
 
 noncomputable def c_s203_49 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.49»,
@@ -799,9 +799,9 @@ noncomputable def c_s203_65 : Coverage :=
         { kind := .permission, who := "applicant", what := "reapply if withdrawing a complete application", quote := "If you withdraw a complete application, you may reapply." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.65», "b", some 1⟩, rules := [{ kind := .duty, who := "BSEE", what := "evaluate applications within specified day counts after complete determination", refs := [⟨UsLaw.Cfr.T30.«s203.75», "", none⟩], quote := "We will evaluate your first application on a field" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.65», "c", some 2⟩, rules := [{ kind := .power, who := "BSEE", what := "request or add extension to review period per table", quote := "We may ask to extend the review period" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.65», "d", some 3⟩, rules := [{ kind := .power, who := "BSEE", what := "change applicant assumptions under § 203.62 based on evaluation", refs := [⟨UsLaw.Cfr.T30.«s203.62», "", none⟩], quote := "We may change your assumptions under § 203.62" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.65», "e", some 4⟩, rules := [{ kind := .duty, who := "BSEE", what := "notify designated lease operators in field when relief granted", quote := "We will notify all designated lease operators within a field" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.65», "d", some 6⟩, rules := [{ kind := .power, who := "BSEE", what := "change applicant assumptions under § 203.62 based on evaluation", refs := [⟨UsLaw.Cfr.T30.«s203.62», "", none⟩], quote := "We may change your assumptions under § 203.62" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.65», "e", some 7⟩, rules := [{ kind := .duty, who := "BSEE", what := "notify designated lease operators in field when relief granted", quote := "We will notify all designated lease operators within a field" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 7] }
 
 noncomputable def c_s203_66 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.66»,
@@ -835,13 +835,13 @@ noncomputable def c_s203_69 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s203.69», "c", some 5⟩, rules := [{ kind := .duty, who := "BSEE", what := "reject application if project is economic with issuance relief", quote := "we will reject the application." }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.69», "d", some 6⟩, rules := [{ kind := .duty, who := "BSEE", what := "take deep/ultra-deep gas relief into account for project viability", refs := [⟨UsLaw.Cfr.T30.«s203.40», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.49», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.30», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.36», "", none⟩], quote := "we will take the deep gas royalty relief or ultra-deep gas" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.69», "e", some 7⟩, rules := [{ kind := .effect, who := "development projects", what := "receive minimum royalty suspension volumes under table", exc := ["paragraph (c) or (d) applies"], refs := [⟨UsLaw.Cfr.T30.«s203.69», "c", some 5⟩, ⟨UsLaw.Cfr.T30.«s203.69», "d", some 6⟩], quote := "the minimum royalty suspension volumes are as shown" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "f", some 8⟩, rules := [{ kind := .duty, who := "BSEE", what := "apply minimum suspension volume for deepest pre-Act lease assigned", cond := ["application includes pre-Act leases across water depth categories"], quote := "apply the minimum royalty suspension volume for the deepest" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "g", some 9⟩, rules := [{ kind := .right, who := "applicant", what := "receive royalty suspension volume above minimum if needed for viability", quote := "You will get a royalty suspension volume above the minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "h", some 10⟩, rules := [{ kind := .effect, who := "expansion project", what := "minimum suspension volume equals 10 percent median resources plus § 203.66 volumes", refs := [⟨UsLaw.Cfr.T30.«s203.66», "", none⟩], quote := "minimum royalty suspension volume equals 10 percent of the median" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "f", some 10⟩, rules := [{ kind := .duty, who := "BSEE", what := "apply minimum suspension volume for deepest pre-Act lease assigned", cond := ["application includes pre-Act leases across water depth categories"], quote := "apply the minimum royalty suspension volume for the deepest" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "g", some 11⟩, rules := [{ kind := .right, who := "applicant", what := "receive royalty suspension volume above minimum if needed for viability", quote := "You will get a royalty suspension volume above the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "h", some 12⟩, rules := [{ kind := .effect, who := "expansion project", what := "minimum suspension volume equals 10 percent median resources plus § 203.66 volumes", refs := [⟨UsLaw.Cfr.T30.«s203.66», "", none⟩], quote := "minimum royalty suspension volume equals 10 percent of the median" },
         { kind := .duty, who := "BSEE", what := "grant royalty suspension volume necessary to make expansion economic", cond := ["expansion project is economic only with more relief"], quote := "determine and grant you the royalty suspension volume" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "i", some 11⟩, rules := [{ kind := .effect, who := "royalty suspension volume", what := "continue through end of month cumulative production reaches volume", quote := "continue through the end of the month in which cumulative production" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.69», "i", some 13⟩, rules := [{ kind := .effect, who := "royalty suspension volume", what := "continue through end of month cumulative production reaches volume", quote := "continue through the end of the month in which cumulative production" },
         { kind := .duty, who := "lessee", what := "calculate cumulative production from all entitled leases in field/project", quote := "You must calculate cumulative production from all the leases" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s203_70 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.70»,
@@ -855,9 +855,9 @@ noncomputable def c_s203_71 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s203.71», "", none⟩, rules := [{ kind := .other, who := "BSEE allocation", what := "depend on timing, issuance, assignment, and award mechanism", quote := "The allocation depends on when production occurs" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.71», "a", some 0⟩, rules := [{ kind := .duty, who := "BSEE", what := "suspend royalties on participating leases until cumulative production equals volume", refs := [⟨UsLaw.Cfr.T30.«s203.67», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.69», "", none⟩], quote := "we will suspend payment of royalties on production" },
         { kind := .effect, who := "authorized field allocation", what := "governed by table conditions (1) through (5)", refs := [⟨UsLaw.Cfr.T30.«s203.69», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.82», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.83», "", none⟩], quote := "The following conditions also apply" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.71», "b", some 1⟩, rules := [{ kind := .effect, who := "multi-lease project suspension volume", what := "equal lease actual or unit allocated production up to project volume", quote := "royalty suspension volume for each lease equals that lease's actual production" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.71», "c", some 2⟩, rules := [{ kind := .right, who := "lessee", what := "receive royalty-suspension volume only if entire lease west of 87°30'W", quote := "only if your entire lease is west of 87 degrees" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.71», "b", some 6⟩, rules := [{ kind := .effect, who := "multi-lease project suspension volume", what := "equal lease actual or unit allocated production up to project volume", quote := "royalty suspension volume for each lease equals that lease's actual production" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.71», "c", some 7⟩, rules := [{ kind := .right, who := "lessee", what := "receive royalty-suspension volume only if entire lease west of 87°30'W", quote := "only if your entire lease is west of 87 degrees" }] }],
+    worded := [none, some 0, some 6, some 7] }
 
 noncomputable def c_s203_72 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.72»,
@@ -923,20 +923,20 @@ noncomputable def c_s203_78 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.78», "", none⟩, rules := [{ kind := .duty, who := "lessee", what := "pay full royalties on production otherwise subject to relief", cond := ["prices rise above base price threshold"], refs := [⟨UsLaw.Cfr.T30.«s203.60», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.77», "", none⟩], quote := "you must pay full royalties on" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s203.78», "a", some 0⟩, rules := [{ kind := .effect, who := "base price threshold", what := "determined per table for lease type", quote := "base price threshold for various types" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "b", some 1⟩, rules := [{ kind := .power, who := "BSEE", what := "specify different price thresholds on case-by-case basis", cond := ["thresholds provide inadequate encouragement"], refs := [⟨UsLaw.Cfr.T30.«s203.69», "", none⟩], quote := "we could specify a different set" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c", some 2⟩, rules := [{ kind := .effect, who := "BSEE", what := "retract authorized royalty relief", cond := ["daily closing oil prices exceed $28 per barrel"], amt := "$28.00 per barrel", quote := "we retract the royalty relief authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c/1", some 3⟩, rules := [{ kind := .duty, who := "lessee", what := "pay previous year oil royalties plus interest by March 31", cond := ["oil price threshold exceeded"], when := "by March 31 of current calendar year", refs := [⟨UsLaw.Usc.T30.«s1721», "", none⟩, ⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "Pay royalties on all oil production" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c/2", some 4⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalties on all oil production in current year", cond := ["oil price threshold exceeded"], quote := "Pay royalties on all your oil" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d", some 5⟩, rules := [{ kind := .effect, who := "BSEE", what := "retract authorized royalty relief", cond := ["daily closing prices exceed $3.50 per million Btu"], amt := "$3.50 per million Btu", quote := "we retract the royalty relief authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d/1", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "pay previous year gas royalties plus interest by March 31", cond := ["gas price threshold exceeded"], when := "by March 31 of current calendar year", refs := [⟨UsLaw.Usc.T30.«s1721», "", none⟩, ⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "Pay royalties on all gas production" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d/2", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalties on all gas production in current year", cond := ["gas price threshold exceeded"], quote := "Pay royalties on all your gas" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "e", some 8⟩, rules := [{ kind := .effect, who := "production", what := "counts as part of royalty-suspension volume", quote := "counts as part of the royalty-suspension" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f/1", some 10⟩, rules := [{ kind := .right, who := "lessee", what := "refund or credit with interest of oil royalties paid", cond := ["current year closing oil prices average $28/bbl or less"], amt := "$28.00 per barrel", quote := "entitled to a refund or credit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f/2", some 11⟩, rules := [{ kind := .right, who := "lessee", what := "refund or credit with interest of gas royalties paid", cond := ["current year closing gas prices average $3.50/MMBtu or less"], amt := "$3.50 per million Btu", quote := "entitled to a refund or credit" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "g", some 12⟩, rules := [{ kind := .duty, who := "lessee", what := "follow ONRR regulations in 30 CFR chapter XII for refunds", quote := "You must follow our regulations in" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "h", some 13⟩, rules := [{ kind := .effect, who := "BSEE", what := "adjust threshold prices annually based on GDP deflator or lease", quote := "We change the prices referred to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "b", some 4⟩, rules := [{ kind := .power, who := "BSEE", what := "specify different price thresholds on case-by-case basis", cond := ["thresholds provide inadequate encouragement"], refs := [⟨UsLaw.Cfr.T30.«s203.69», "", none⟩], quote := "we could specify a different set" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c", some 5⟩, rules := [{ kind := .effect, who := "BSEE", what := "retract authorized royalty relief", cond := ["daily closing oil prices exceed $28 per barrel"], amt := "$28.00 per barrel", quote := "we retract the royalty relief authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c/1", some 6⟩, rules := [{ kind := .duty, who := "lessee", what := "pay previous year oil royalties plus interest by March 31", cond := ["oil price threshold exceeded"], when := "by March 31 of current calendar year", refs := [⟨UsLaw.Usc.T30.«s1721», "", none⟩, ⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "Pay royalties on all oil production" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "c/2", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalties on all oil production in current year", cond := ["oil price threshold exceeded"], quote := "Pay royalties on all your oil" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d", some 8⟩, rules := [{ kind := .effect, who := "BSEE", what := "retract authorized royalty relief", cond := ["daily closing prices exceed $3.50 per million Btu"], amt := "$3.50 per million Btu", quote := "we retract the royalty relief authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d/1", some 9⟩, rules := [{ kind := .duty, who := "lessee", what := "pay previous year gas royalties plus interest by March 31", cond := ["gas price threshold exceeded"], when := "by March 31 of current calendar year", refs := [⟨UsLaw.Usc.T30.«s1721», "", none⟩, ⟨UsLaw.Cfr.T30.«s1218.54», "", none⟩], quote := "Pay royalties on all gas production" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "d/2", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "pay royalties on all gas production in current year", cond := ["gas price threshold exceeded"], quote := "Pay royalties on all your gas" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "e", some 11⟩, rules := [{ kind := .effect, who := "production", what := "counts as part of royalty-suspension volume", quote := "counts as part of the royalty-suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f/1", some 13⟩, rules := [{ kind := .right, who := "lessee", what := "refund or credit with interest of oil royalties paid", cond := ["current year closing oil prices average $28/bbl or less"], amt := "$28.00 per barrel", quote := "entitled to a refund or credit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "f/2", some 14⟩, rules := [{ kind := .right, who := "lessee", what := "refund or credit with interest of gas royalties paid", cond := ["current year closing gas prices average $3.50/MMBtu or less"], amt := "$3.50 per million Btu", quote := "entitled to a refund or credit" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "g", some 15⟩, rules := [{ kind := .duty, who := "lessee", what := "follow ONRR regulations in 30 CFR chapter XII for refunds", quote := "You must follow our regulations in" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.78», "h", some 16⟩, rules := [{ kind := .effect, who := "BSEE", what := "adjust threshold prices annually based on GDP deflator or lease", quote := "We change the prices referred to" }] }],
+    worded := [none, some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s203_79 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.79»,
@@ -967,15 +967,15 @@ noncomputable def c_s203_81 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.81»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s203.81», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required supplemental reports indicated in table", refs := [⟨UsLaw.Cfr.T30.«s203.83», "", none⟩, ⟨UsLaw.Cfr.T30.«s203.91», "", none⟩], quote := "send us the supplemental reports, indicated" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "certify reports are accurate, complete, and conform to guidelines", quote := "You must certify that all information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit additional report prepared by independent CPA", quote := "submit an additional report prepared by" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/1", some 3⟩, rules := [{ kind := .duty, who := "independent CPA", what := "assess accuracy of historical financial information in report", quote := "Assesses the accuracy of the historical" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 4⟩, rules := [{ kind := .duty, who := "independent CPA", what := "certify financial data conforms to guidelines and eligible format", quote := "Certifies that the content and presentation" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "CPA", what := "include only eligible costs incurred during qualification months", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 4⟩], quote := "Include only eligible costs that are" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "CPA", what := "show data and information in proper format", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 4⟩], quote := "Be shown in the proper format" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "d", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "identify CPA firm preparers and make them available to BSEE", quote := "identify the people in the CPA" },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "b", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "certify reports are accurate, complete, and conform to guidelines", quote := "You must certify that all information" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit additional report prepared by independent CPA", quote := "submit an additional report prepared by" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/1", some 12⟩, rules := [{ kind := .duty, who := "independent CPA", what := "assess accuracy of historical financial information in report", quote := "Assesses the accuracy of the historical" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 13⟩, rules := [{ kind := .duty, who := "independent CPA", what := "certify financial data conforms to guidelines and eligible format", quote := "Certifies that the content and presentation" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2/i", some 14⟩, rules := [{ kind := .duty, who := "CPA", what := "include only eligible costs incurred during qualification months", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 13⟩], quote := "Include only eligible costs that are" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "c/2/ii", some 15⟩, rules := [{ kind := .duty, who := "CPA", what := "show data and information in proper format", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c/2", some 13⟩], quote := "Be shown in the proper format" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s203.81», "d", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "identify CPA firm preparers and make them available to BSEE", quote := "identify the people in the CPA" },
         { kind := .power, who := "BSEE", what := "review records to support historical financial information", quote := "further review your records to support" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+    worded := [some 0, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
 noncomputable def c_s203_82 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.82»,
@@ -1180,7 +1180,7 @@ noncomputable def c_s203_90 : Coverage :=
 noncomputable def c_s203_91 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s203.91»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s203.91», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "compare actual to planned pre-production costs and obtain CPA certification", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c", some 2⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T30.«s203.91», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "compare actual to planned pre-production costs and obtain CPA certification", refs := [⟨UsLaw.Cfr.T30.«s203.81», "c", some 11⟩], quote := "" }] }],
     worded := [none] }
 
 noncomputable def c_s206_253 : Coverage :=

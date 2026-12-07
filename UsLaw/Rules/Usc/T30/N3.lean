@@ -364,8 +364,11 @@ noncomputable def c_s524 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T30.«s524», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T30.«s524», "1", some 0⟩, rules := [{ kind := .effect, who := "mining claim or millsite entitled to benefits under sections 521 to 523", what := "subject prior to patent to reservation of Leasing Act minerals", refs := [⟨UsLaw.Usc.T30.«s521», "", none⟩, ⟨UsLaw.Usc.T30.«s522», "", none⟩, ⟨UsLaw.Usc.T30.«s523», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T30.«s524», "2", some 1⟩, rules := [{ kind := .effect, who := "mining claim or millsite located after August 13, 1954", what := "subject prior to patent to reservation of Leasing Act minerals, with patent reservation limited", quote := "located under the mining laws of the" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T30.«s524», "2", some 1⟩, rules := [{ kind := .effect, who := "mining claim or millsite located after August 13, 1954", what := "subject prior to patent to reservation of Leasing Act minerals, with patent reservation limited", quote := "located under the mining laws of the" }] },
+      { loc := ⟨UsLaw.Usc.T30.«s524», "2/a", some 2⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s524», "2/b", some 3⟩, rules := [], read := false },
+      { loc := ⟨UsLaw.Usc.T30.«s524», "2/c", some 4⟩, rules := [], read := false }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s525 : Coverage :=
   { sec := UsLaw.Usc.T30.«s525»,

@@ -1840,7 +1840,7 @@ noncomputable def c_s436_406 : Coverage :=
 noncomputable def c_s436_407 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s436.407»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s436.407», "", none⟩, rules := [{ kind := .definition, who := "citizenship", what := "status as a national of the United States", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "term “citizenship” includes status as a" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s436.407», "", none⟩, rules := [{ kind := .definition, who := "citizenship", what := "status as a national of the United States", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 127⟩], quote := "term “citizenship” includes status as a" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s436.407», "a", some 0⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T42.«s436.407», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "accept U.S. passport as primary evidence of citizenship and identity", cond := ["originally issued without limitation"], quote := "following evidence must be accepted as satisfactory" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s436.407», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "accept Certificate of Naturalization as primary evidence of citizenship and identity", quote := "following evidence must be accepted as satisfactory" }] },

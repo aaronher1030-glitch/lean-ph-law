@@ -31,6 +31,7 @@ namespace UsLaw.Usc.T50.Refs4
 open UsLaw
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨UsLaw.Usc.T50.«s4584», "a/2", some 2⟩, ⟨UsLaw.Usc.T50.«s4584», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4584», "c/1", some 8⟩, ⟨UsLaw.Usc.T50.«s4584», "b/1", some 5⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4585», "c", some 2⟩, ⟨UsLaw.Usc.T50.«s4585», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4585», "d", some 3⟩, ⟨UsLaw.Usc.T50.«s4585», "a", some 0⟩⟩,
@@ -149,11 +150,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Usc.T50.«s4813», "b", some 19⟩, ⟨UsLaw.Usc.T50.«s1702», "b", some 10⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/A", some 22⟩, ⟨UsLaw.Usc.T50.«s4813», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T22.«s2371», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T22.«s2780», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T50.«s4813», "c/1/A", some 22⟩⟩]
+  ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T22.«s2780», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T50.«s4813», "c/1/A", some 22⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4813», "c/1/B", some 25⟩, ⟨UsLaw.Usc.T50.«s4813», "c/1/A/i", some 23⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4813», "c/2/A", some 27⟩, ⟨UsLaw.Usc.T50.«s4813», "c/1", some 21⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4813», "c/2/B", some 28⟩, ⟨UsLaw.Usc.T50.«s4813», "c/2/A", some 27⟩⟩,
@@ -272,11 +273,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Usc.T50.«s4821», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s701», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4821», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s706», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4821», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T5.«s3105», "", none⟩⟩,
-  ⟨⟨UsLaw.Usc.T50.«s4821», "b/2", some 5⟩, ⟨UsLaw.Usc.T50.«s4821», "b/1", some 2⟩⟩,
-  ⟨⟨UsLaw.Usc.T50.«s4822», "b", some 1⟩, ⟨UsLaw.Usc.T50.«s4822», "a", some 0⟩⟩]
+  ⟨⟨UsLaw.Usc.T50.«s4821», "b/2", some 5⟩, ⟨UsLaw.Usc.T50.«s4821», "b/1", some 2⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Usc.T50.«s4822», "b", some 1⟩, ⟨UsLaw.Usc.T50.«s4822», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4824», "a/8", some 8⟩, ⟨UsLaw.Usc.T50.«s4817», "", none⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4824», "b", some 10⟩, ⟨UsLaw.Usc.T50.«s4824», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Usc.T50.«s4825», "b/1", some 2⟩, ⟨UsLaw.Usc.T22.«s2778», "", none⟩⟩,

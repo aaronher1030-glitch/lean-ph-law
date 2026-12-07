@@ -440,7 +440,7 @@ noncomputable def c_s400_2 : Coverage :=
         { kind := .definition, who := "ORR", what := "Office of Refugee Resettlement", quote := "ORR means the Office of" },
         { kind := .definition, who := "Plan", what := "written description of State program and administration commitment", quote := "Plan means a written description" },
         { kind := .definition, who := "RCA Plan", what := "written description of public/private RCA program", quote := "RCA Plan means a written" },
-        { kind := .definition, who := "Refugee", what := "individual meeting refugee definition under section 101(a)(42) of Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 184⟩], quote := "Refugee means an individual who" },
+        { kind := .definition, who := "Refugee", what := "individual meeting refugee definition under section 101(a)(42) of Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a/42", some 186⟩], quote := "Refugee means an individual who" },
         { kind := .definition, who := "Refugee cash assistance", what := "cash assistance under section 412(e) for ineligible refugees", refs := [⟨UsLaw.Usc.T8.«s1522», "e", some 104⟩], quote := "Refugee cash assistance (RCA) means" },
         { kind := .definition, who := "Refugee medical assistance", what := "medical assistance under section 412(e) and designated sections", refs := [⟨UsLaw.Usc.T8.«s1522», "e", some 104⟩, ⟨UsLaw.Cfr.T45.«s400.106», "", none⟩, ⟨UsLaw.Cfr.T45.«s400.107», "", none⟩], quote := "Refugee medical assistance (RMA) means" },
         { kind := .definition, who := "Secretary", what := "Secretary of Health and Human Services", quote := "Secretary means the Secretary of" },

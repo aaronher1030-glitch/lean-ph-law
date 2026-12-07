@@ -386,17 +386,17 @@ noncomputable def c_s746_108 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T12.«s746.108», "", none⟩, rules := [{ kind := .duty, who := "NCUA Chairman", what := "select committee pool of not less than eight members", quote := "The NCUA Chairman shall select not less" },
         { kind := .prohibition, who := "NCUA Chairman", what := "appoint specified senior NCUA officials to committee pool", quote := "None of the members appointed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "b", some 0⟩, rules := [{ kind := .duty, who := "Committee pool member", what := "serve two-year term", quote := "Each member of the Committee pool shall" },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee pool member", what := "serve two-year term", quote := "Each member of the Committee pool shall" },
         { kind := .power, who := "NCUA Chairman", what := "reappoint Committee pool members for additional terms", quote := "may be reappointed by the NCUA Chairman" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "c", some 1⟩, rules := [{ kind := .establishment, who := "Committee Chairman", what := "Secretary of the Board as permanent Committee Chairman", quote := "The Secretary of the Board shall serve" },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "c", some 2⟩, rules := [{ kind := .establishment, who := "Committee Chairman", what := "Secretary of the Board as permanent Committee Chairman", quote := "The Secretary of the Board shall serve" },
         { kind := .duty, who := "Committee Chairman", what := "designate three Committee members from pool to hear appeal", quote := "The Committee Chairman shall be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "d", some 2⟩, rules := [{ kind := .duty, who := "Committee Chairman", what := "consider conflicts of interest and subject matter experience", refs := [⟨UsLaw.Cfr.T12.«s746.108», "c", some 1⟩], quote := "the Committee Chairman shall consider any real" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "e", some 3⟩, rules := [{ kind := .prohibition, who := "Committee pool member", what := "serve on Committee for program office's determination", quote := "Members of the Committee pool from the" },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "d", some 3⟩, rules := [{ kind := .duty, who := "Committee Chairman", what := "consider conflicts of interest and subject matter experience", refs := [⟨UsLaw.Cfr.T12.«s746.108», "c", some 2⟩], quote := "the Committee Chairman shall consider any real" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Committee pool member", what := "serve on Committee for program office's determination", quote := "Members of the Committee pool from the" },
         { kind := .prohibition, who := "Committee pool member", what := "serve on Committee if from Office of Examination", cond := ["union previously requested Director review"], refs := [⟨UsLaw.Cfr.T12.«s746.106», "", none⟩], quote := "Members of the Committee pool from the Office of Examination and Insurance are ineligible" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "f", some 4⟩, rules := [{ kind := .establishment, who := "Special Counsel to the General Counsel", what := "permanent nonvoting member of the Committee", quote := "The Special Counsel to the General Counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "g", some 5⟩, rules := [{ kind := .procedure, who := "Committee", what := "require quorum of two members and majority vote", quote := "A quorum of two Committee members (excluding" },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "f", some 5⟩, rules := [{ kind := .establishment, who := "Special Counsel to the General Counsel", what := "permanent nonvoting member of the Committee", quote := "The Special Counsel to the General Counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s746.108», "g", some 6⟩, rules := [{ kind := .procedure, who := "Committee", what := "require quorum of two members and majority vote", quote := "A quorum of two Committee members (excluding" },
         { kind := .prohibition, who := "Committee", what := "conduct meetings open to the public", quote := "Meetings of the Committee will not be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s746_109 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s746.109»,
@@ -647,8 +647,8 @@ noncomputable def c_s747_1001 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T12.«s747.1001», "a", some 0⟩, rules := [{ kind := .duty, who := "NCUA", what := "adjust maximum CMP amounts by inflation rate", refs := [⟨UsLaw.Usc.T28.«s2461», "", none⟩], quote := "NCUA is required by the Federal" },
         { kind := .effect, who := "civil monetary penalty amounts", what := "maximum CMP amounts adjusted for inflation as charted", refs := [⟨UsLaw.Usc.T12.«s1782», "a/3", some 3⟩, ⟨UsLaw.Usc.T12.«s1782», "d/2/A", some 74⟩, ⟨UsLaw.Usc.T12.«s1782», "d/2/B", some 77⟩, ⟨UsLaw.Usc.T12.«s1782», "d/2/C", some 80⟩, ⟨UsLaw.Usc.T12.«s1785», "a/3", some 5⟩, ⟨UsLaw.Usc.T12.«s1785», "e/3", some 112⟩, ⟨UsLaw.Usc.T12.«s1786», "k/2/A", some 148⟩, ⟨UsLaw.Usc.T12.«s1786», "k/2/B", some 153⟩, ⟨UsLaw.Usc.T12.«s1786», "k/2/C", some 162⟩, ⟨UsLaw.Usc.T12.«s1786», "w/5/A/ii", some 324⟩, ⟨UsLaw.Usc.T15.«s1639e», "k", some 26⟩, ⟨UsLaw.Usc.T42.«s4012a», "f/5", some 86⟩], quote := "following chart displays those adjusted amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s747.1001», "b", some 1⟩, rules := [{ kind := .effect, who := "adjusted CMP amounts", what := "apply to CMPs assessed after effective date", cond := ["violation occurred on or after November 2, 2015"], when := "assessed after effective date", quote := "adjusted amounts displayed in paragraph (a)" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T12.«s747.1001», "b", some 16⟩, rules := [{ kind := .effect, who := "adjusted CMP amounts", what := "apply to CMPs assessed after effective date", cond := ["violation occurred on or after November 2, 2015"], when := "assessed after effective date", quote := "adjusted amounts displayed in paragraph (a)" }] }],
+    worded := [some 0, some 16] }
 
 noncomputable def c_s747_11 : Coverage :=
   { sec := UsLaw.Cfr.T12.«s747.11»,

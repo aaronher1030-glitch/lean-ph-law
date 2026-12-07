@@ -502,10 +502,10 @@ noncomputable def c_p679_app_Figure_9_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_13_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-13-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-13-to-Part-679», "", none⟩, rules := [{ kind := .procedure, who := "vessel operator", what := "obtain IFQ transshipment authorization 24 hours in advance", when := "transshipment between vessels", refs := [⟨UsLaw.Cfr.T50.«s679.5», "l/3", some 570⟩], quote := "authorization must be obtained 24 hours" },
-        { kind := .duty, who := "Registered Buyer", what := "submit product transfer report", when := "transfer of IFQ or CDQ product", refs := [⟨UsLaw.Cfr.T50.«s679.5», "g", some 464⟩], quote := "Registered Buyer IFQ sablefish, IFQ halibut" },
-        { kind := .duty, who := "person holding valid permit", what := "issue dockside sales receipt to each receiver", when := "dockside sale", refs := [⟨UsLaw.Cfr.T50.«s679.5», "g/2/iv", some 475⟩], quote := "receipt must be issued to each receiver" },
-        { kind := .duty, who := "person transferring product", what := "ensure landing receipt accompanies IFQ species transfer", when := "transfer from landing site to processor", refs := [⟨UsLaw.Cfr.T50.«s679.5», "e/8/vii", some 353⟩], quote := "document must accompany the transfer of IFQ" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-13-to-Part-679», "", none⟩, rules := [{ kind := .procedure, who := "vessel operator", what := "obtain IFQ transshipment authorization 24 hours in advance", when := "transshipment between vessels", refs := [⟨UsLaw.Cfr.T50.«s679.5», "l/3", some 608⟩], quote := "authorization must be obtained 24 hours" },
+        { kind := .duty, who := "Registered Buyer", what := "submit product transfer report", when := "transfer of IFQ or CDQ product", refs := [⟨UsLaw.Cfr.T50.«s679.5», "g", some 478⟩], quote := "Registered Buyer IFQ sablefish, IFQ halibut" },
+        { kind := .duty, who := "person holding valid permit", what := "issue dockside sales receipt to each receiver", when := "dockside sale", refs := [⟨UsLaw.Cfr.T50.«s679.5», "g/2/iv", some 489⟩], quote := "receipt must be issued to each receiver" },
+        { kind := .duty, who := "person transferring product", what := "ensure landing receipt accompanies IFQ species transfer", when := "transfer from landing site to processor", refs := [⟨UsLaw.Cfr.T50.«s679.5», "e/8/vii", some 367⟩], quote := "document must accompany the transfer of IFQ" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_14a_to_Part_679 : Coverage :=
@@ -728,7 +728,7 @@ noncomputable def c_p679_app_Table_37_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_38_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-38-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-38-to-Part-679», "", none⟩, rules := [{ kind := .effect, who := "Amendment 80 qualified vessels", what := "seasonal halibut PSC sideboard limits in GOA are established", refs := [⟨UsLaw.Cfr.T50.«s679.21», "d/3/iii/A", some 92⟩, ⟨UsLaw.Cfr.T50.«s679.21», "d/3/iii/B", some 93⟩, ⟨UsLaw.Cfr.T50.«s679.92», "b/2", some 16⟩], quote := "maximum percentage of the total GOA" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-38-to-Part-679», "", none⟩, rules := [{ kind := .effect, who := "Amendment 80 qualified vessels", what := "seasonal halibut PSC sideboard limits in GOA are established", refs := [⟨UsLaw.Cfr.T50.«s679.21», "d/3/iii/A", some 94⟩, ⟨UsLaw.Cfr.T50.«s679.21», "d/3/iii/B", some 95⟩, ⟨UsLaw.Cfr.T50.«s679.92», "b/2", some 16⟩], quote := "maximum percentage of the total GOA" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_39_to_Part_679 : Coverage :=
@@ -740,7 +740,7 @@ noncomputable def c_p679_app_Table_39_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_40_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-40-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-40-to-Part-679», "", none⟩, rules := [{ kind := .effect, who := "AFA catcher/processors and catcher vessels", what := "halibut PSC sideboard limits in the BSAI are established", refs := [⟨UsLaw.Cfr.T50.«s679.21», "b/1/iii", some 33⟩, ⟨UsLaw.Cfr.T50.«s679.21», "e/3/iv", some 152⟩], quote := "halibut PSC sideboard limit in metric" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-40-to-Part-679», "", none⟩, rules := [{ kind := .effect, who := "AFA catcher/processors and catcher vessels", what := "halibut PSC sideboard limits in the BSAI are established", refs := [⟨UsLaw.Cfr.T50.«s679.21», "b/1/iii", some 33⟩, ⟨UsLaw.Cfr.T50.«s679.21», "e/3/iv", some 157⟩], quote := "halibut PSC sideboard limit in metric" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_41_to_Part_679 : Coverage :=
@@ -794,13 +794,13 @@ noncomputable def c_p679_app_Table_51_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_52_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-52-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-52-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed groundfish license", what := "eligible to be assigned BSAI yellowfin sole fishery endorsement", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/14/ii", some 448⟩], quote := "Is eligible under 50 CFR 679.4(k)(14)(ii)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-52-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed groundfish license", what := "eligible to be assigned BSAI yellowfin sole fishery endorsement", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/14/ii", some 546⟩], quote := "Is eligible under 50 CFR 679.4(k)(14)(ii)" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_53_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-53-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-53-to-Part-679», "", none⟩, rules := [{ kind := .duty, who := "owner of designated vessel", what := "notify NMFS which LLP license is credited with qualifying landing", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/14/ii/A/1", some 450⟩, ⟨UsLaw.Cfr.T50.«s679.4», "k/14/vi/B/2", some 467⟩], quote := "must notify NMFS which LLP license" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-53-to-Part-679», "", none⟩, rules := [{ kind := .duty, who := "owner of designated vessel", what := "notify NMFS which LLP license is credited with qualifying landing", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/14/ii/A/1", some 548⟩, ⟨UsLaw.Cfr.T50.«s679.4», "k/14/vi/B/2", some 565⟩], quote := "must notify NMFS which LLP license" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_54_to_Part_679 : Coverage :=
@@ -824,7 +824,7 @@ noncomputable def c_p679_app_Table_56_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_57_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-57-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-57-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed groundfish license", what := "eligible to be assigned BSAI Pacific cod trawl mothership endorsement", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/15/ii", some 478⟩], quote := "Is eligible under 50 CFR 679.4(k)(15)(ii)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-57-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed groundfish license", what := "eligible to be assigned BSAI Pacific cod trawl mothership endorsement", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/15/ii", some 576⟩], quote := "Is eligible under 50 CFR 679.4(k)(15)(ii)" }] }],
     worded := [none] }
 
 noncomputable def c_p679_app_Table_58_to_Part_679 : Coverage :=
@@ -848,7 +848,7 @@ noncomputable def c_p679_app_Table_8_to_Part_679 : Coverage :=
 noncomputable def c_p679_app_Table_9_to_Part_679 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p679/app-Table-9-to-Part-679»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-9-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed Groundfish LLP license", what := "be assigned or request permanent assignment of 220-foot MLOA", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/3/i/D/1", some 172⟩, ⟨UsLaw.Cfr.T50.«s679.4», "k/3/i/D/2", some 173⟩], quote := "Is eligible under 50 CFR 679.4(k)(3)(i)(D)(1)" }] }],
+      { loc := ⟨UsLaw.Cfr.T50.«p679/app-Table-9-to-Part-679», "", none⟩, rules := [{ kind := .right, who := "holder of listed Groundfish LLP license", what := "be assigned or request permanent assignment of 220-foot MLOA", refs := [⟨UsLaw.Cfr.T50.«s679.4», "k/3/i/D/1", some 226⟩, ⟨UsLaw.Cfr.T50.«s679.4», "k/3/i/D/2", some 227⟩], quote := "Is eligible under 50 CFR 679.4(k)(3)(i)(D)(1)" }] }],
     worded := [none] }
 
 noncomputable def c_p680_app_Table_1_to_Part_680 : Coverage :=
@@ -878,7 +878,7 @@ noncomputable def c_p680_app_Table_3b_to_Part_680 : Coverage :=
 noncomputable def c_p680_app_Table_7_to_Part_680 : Coverage :=
   { sec := UsLaw.Cfr.T50.«p680/app-Table-7-to-Part-680»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T50.«p680/app-Table-7-to-Part-680», "", none⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "calculate crab QS for qualified persons according to qualifying years in table", refs := [⟨UsLaw.Cfr.T50.«s680.40», "c/2", some 49⟩], quote := "Regional Administrator shall calculate (see § 680.40(c)(2)" },
+      { loc := ⟨UsLaw.Cfr.T50.«p680/app-Table-7-to-Part-680», "", none⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "calculate crab QS for qualified persons according to qualifying years in table", refs := [⟨UsLaw.Cfr.T50.«s680.40», "c/2", some 58⟩], quote := "Regional Administrator shall calculate (see § 680.40(c)(2)" },
         { kind := .duty, who := "CVC or CPC QS applicant", what := "have made >= 1 landing/yr in >= 3 base years and >= 2 recent seasons", quote := "each person receiving CVC and CPC QS" }] }],
     worded := [none] }
 

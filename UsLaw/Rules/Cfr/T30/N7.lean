@@ -64,7 +64,7 @@ noncomputable def c_s583_120 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s583.120»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s583.120», "a", some 0⟩, rules := [{ kind := .power, who := "BOEM", what := "enter into sand, gravel, or shell agreement", quote := "BOEM may enter into an agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s583.120», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "be government agency, citizen, resident alien, corporation, or association", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/5", some 6⟩], quote := "To request an agreement under this" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s583.120», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "be government agency, citizen, resident alien, corporation, or association", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/1", some 2⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/2", some 3⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/3", some 4⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/4", some 5⟩, ⟨UsLaw.Cfr.T30.«s583.120», "b/5", some 6⟩], quote := "To request an agreement under this" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s583.120», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s583.120», "b/2", some 3⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s583.120», "b/3", some 4⟩, rules := [] },
@@ -358,11 +358,11 @@ noncomputable def c_s585_108 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s585.108», "c/3", some 7⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.108», "c/4", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.108», "d", some 9⟩, rules := [{ kind := .other, who := "corporation or association", what := "acceptable evidence qualifying entity under paragraph (c)", refs := [⟨UsLaw.Cfr.T30.«s585.108», "c", some 4⟩], quote := "Acceptable evidence under paragraph (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e", some 10⟩, rules := [{ kind := .duty, who := "local, State, or Federal executive entity", what := "submit written statement of qualification and binding authority", refs := [⟨UsLaw.Cfr.T30.«s585.108», "e/1", some 11⟩, ⟨UsLaw.Cfr.T30.«s585.108», "e/2", some 12⟩], quote := "local, State, or Federal executive" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "f", some 13⟩, rules := [{ kind := .power, who := "BOEM", what := "require additional information regarding bid or noncompetitive request", quote := "BOEM may require you to submit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e", some 29⟩, rules := [{ kind := .duty, who := "local, State, or Federal executive entity", what := "submit written statement of qualification and binding authority", refs := [⟨UsLaw.Cfr.T30.«s585.108», "e/1", some 30⟩, ⟨UsLaw.Cfr.T30.«s585.108», "e/2", some 31⟩], quote := "local, State, or Federal executive" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e/1", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "e/2", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.108», "f", some 32⟩, rules := [{ kind := .power, who := "BOEM", what := "require additional information regarding bid or noncompetitive request", quote := "BOEM may require you to submit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 29, some 30, some 31, some 32] }
 
 noncomputable def c_s585_109 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.109»,
@@ -477,11 +477,11 @@ noncomputable def c_s585_114 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T30.«s585.114», "a", some 0⟩, rules := [{ kind := .duty, who := "BOEM", what := "make data and information available under FOIA and 43 CFR 2", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "BOEM will make data and information available" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.114», "b", some 1⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "release data and information determined exempt under FOIA exemption 4", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "BOEM will not release such data and" },
         { kind := .duty, who := "BOEM", what := "review data, information, and submitter objections according to schedule", quote := "We will review such data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c/1", some 3⟩, rules := [{ kind := .duty, who := "BOEM", what := "release data and information", cond := ["no substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 2⟩], quote := "then the data and information will be" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "release data and information at that time", cond := ["substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 2⟩], quote := "then the data and information will not" },
-        { kind := .duty, who := "BOEM", what := "review data and information every 3 years thereafter", cond := ["substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 2⟩], quote := "will be subject to further review every" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c/1", some 6⟩, rules := [{ kind := .duty, who := "BOEM", what := "release data and information", cond := ["no substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 5⟩], quote := "then the data and information will be" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.114», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "release data and information at that time", cond := ["substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 5⟩], quote := "then the data and information will not" },
+        { kind := .duty, who := "BOEM", what := "review data and information every 3 years thereafter", cond := ["substantial competitive harm or trade secret disclosure determined"], refs := [⟨UsLaw.Cfr.T30.«s585.114», "c", some 5⟩], quote := "will be subject to further review every" }] }],
+    worded := [some 0, some 1, some 5, some 6, some 7] }
 
 noncomputable def c_s585_115 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.115»,
@@ -892,9 +892,9 @@ noncomputable def c_s585_236 : Coverage :=
         { kind := .effect, who := "preliminary period", what := "automatically extended for technical and environmental review", cond := ["compliant GAP received"], refs := [⟨UsLaw.Cfr.T30.«s585.640», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.648», "", none⟩], quote := "" },
         { kind := .effect, who := "limited lease operations period", what := "begins on date GAP approved", quote := "" },
         { kind := .power, who := "BOEM", what := "order or grant suspension of operations period", refs := [⟨UsLaw.Cfr.T30.«s585.415», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.421», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.236», "b", some 1⟩, rules := [{ kind := .permission, who := "limited lessee", what := "request extension of lease periods for good cause", refs := [⟨UsLaw.Cfr.T30.«s585.236», "a", some 0⟩], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.236», "b", some 3⟩, rules := [{ kind := .permission, who := "limited lessee", what := "request extension of lease periods for good cause", refs := [⟨UsLaw.Cfr.T30.«s585.236», "a", some 0⟩], quote := "" },
         { kind := .power, who := "BOEM", what := "approve extension request", quote := "" }] }],
-    worded := [some 0, some 1] }
+    worded := [some 0, some 3] }
 
 noncomputable def c_s585_237 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.237»,
@@ -1033,7 +1033,7 @@ noncomputable def c_s585_316 : Coverage :=
 noncomputable def c_s585_405 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.405»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s585.405», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "identify proposed non-holder operator in SAP, COP, or GAP", cond := ["intending to designate non-holder operator"], quote := "you must identify the proposed operator" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.405», "a", some 0⟩, rules := [{ kind := .duty, who := "lessee or grant holder", what := "identify proposed non-holder operator in SAP, COP, or GAP", cond := ["intending to designate non-holder operator"], refs := [⟨UsLaw.Cfr.T30.«s585.610», "a/3", some 3⟩, ⟨UsLaw.Cfr.T30.«s585.626», "a/2", some 2⟩, ⟨UsLaw.Cfr.T30.«s585.645», "a/2", some 2⟩], quote := "you must identify the proposed operator" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.405», "b", some 1⟩, rules := [{ kind := .duty, who := "lessees or grant holders", what := "designate operator in SAP, COP, or GAP", cond := ["multiple lessees or grant holders exist"], quote := "An operator must be designated in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.405», "c", some 2⟩, rules := [{ kind := .duty, who := "designated operator", what := "perform activities necessary to comply with laws, lease, and regulations", when := "once approved in plan", quote := "required to perform activities necessary to" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.405», "d", some 3⟩, rules := [{ kind := .duty, who := "lessee or designated operator", what := "immediately provide BOEM written notice of address change", quote := "must immediately provide BOEM with a" }] },
@@ -1222,7 +1222,7 @@ noncomputable def c_s585_432 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.432»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.432», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.432», "a", some 0⟩, rules := [{ kind := .effect, who := "lease or grant", what := "terminates upon period expiration unless extended, renewed, or suspended", refs := [⟨UsLaw.Cfr.T30.«s585.432», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.235», "b", some 5⟩, ⟨UsLaw.Cfr.T30.«s585.236», "b", some 1⟩], quote := "expiration of the applicable period of" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.432», "a", some 0⟩, rules := [{ kind := .effect, who := "lease or grant", what := "terminates upon period expiration unless extended, renewed, or suspended", refs := [⟨UsLaw.Cfr.T30.«s585.432», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.235», "b", some 5⟩, ⟨UsLaw.Cfr.T30.«s585.236», "b", some 3⟩], quote := "expiration of the applicable period of" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.432», "b", some 1⟩, rules := [{ kind := .effect, who := "lease or grant", what := "terminates upon cancellation under 585.422", refs := [⟨UsLaw.Cfr.T30.«s585.432», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.422», "", none⟩], quote := "A cancellation, as set forth in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.432», "c", some 2⟩, rules := [{ kind := .effect, who := "lease or grant", what := "terminates upon relinquishment under 585.435", refs := [⟨UsLaw.Cfr.T30.«s585.432», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.435», "", none⟩], quote := "Relinquishment, as set forth in" }] }],
     worded := [none, some 0, some 1, some 2] }
@@ -1312,7 +1312,7 @@ noncomputable def c_s585_503 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.503»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a", some 0⟩, rules := [{ kind := .effect, who := "commercial lease rent", what := "rent equals $3 per acre per year", exc := ["otherwise established in FSN or lease"], amt := "$3 per acre per year", quote := "The rent for a commercial lease is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commercial lessee", what := "pay ONRR first 12 months' rent within 45 days", when := "within 45 calendar days after receiving lease", quote := "You must pay ONRR the first 12" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commercial lessee", what := "pay ONRR first 12 months' rent within 45 days", when := "within 45 calendar days after receiving lease", refs := [⟨UsLaw.Cfr.T30.«s585.500», "c/3", some 5⟩], quote := "You must pay ONRR the first 12" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a/2", some 2⟩, rules := [{ kind := .duty, who := "commercial lessee", what := "pay ONRR subsequent annual rent until commercial operations begin", refs := [⟨UsLaw.Cfr.T30.«s1218.51», "", none⟩, ⟨UsLaw.Cfr.T30.«s585.506», "", none⟩], quote := "You must pay ONRR as provided in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "BOEM", what := "specify in FSN and lease pre-operations commercial operations rent adjustment", cond := ["lease issued competitively"], quote := "BOEM will specify in the FSN and" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.503», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "BOEM", what := "specify in lease pre-operations commercial operations rent adjustment", cond := ["lease issued noncompetitively"], quote := "BOEM will specify in the lease any" }] },
@@ -1333,7 +1333,7 @@ noncomputable def c_s585_505 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.505»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.505», "a", some 0⟩, rules := [{ kind := .effect, who := "limited lease rent", what := "rent equals $3 per acre per year", exc := ["otherwise established in FSN or lease"], amt := "$3 per acre per year", quote := "The rent for a limited lease is" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.505», "b", some 1⟩, rules := [{ kind := .duty, who := "limited lessee", what := "pay ONRR initial 12 months' rent within 45 days", when := "45 days after receiving lease copies", quote := "You must pay ONRR the initial 12" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.505», "b", some 1⟩, rules := [{ kind := .duty, who := "limited lessee", what := "pay ONRR initial 12 months' rent within 45 days", when := "45 days after receiving lease copies", refs := [⟨UsLaw.Cfr.T30.«s585.500», "c/3", some 5⟩], quote := "You must pay ONRR the initial 12" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.505», "c", some 2⟩, rules := [{ kind := .duty, who := "limited lessee", what := "pay ONRR subsequent annual rent for duration of operations", refs := [⟨UsLaw.Cfr.T30.«s1218.51», "", none⟩], quote := "You must pay ONRR as provided in" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.505», "d", some 3⟩, rules := [{ kind := .prohibition, who := "BOEM", what := "charge operating fee for authorized power sale from limited lease", quote := "BOEM will not charge an operating fee" }] }],
     worded := [some 0, some 1, some 2, some 3] }
@@ -1418,14 +1418,14 @@ noncomputable def c_s585_516 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.516»,
     items := [
       { loc := ⟨UsLaw.Cfr.T30.«s585.516», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial lessee", what := "provide required financial assurance at each stage", refs := [⟨UsLaw.Cfr.T30.«s585.516», "a", some 0⟩], quote := "The financial assurance requirements for each stage" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.516», "b", some 1⟩, rules := [{ kind := .effect, who := "financial assurance instrument", what := "must guarantee compliance with part, plans, and lease", quote := "Each bond or other authorized financial assurance" }] },
-      { loc := ⟨UsLaw.Cfr.T30.«s585.516», "c", some 2⟩, rules := [{ kind := .power, who := "BOEM", what := "require supplemental financial assurance before installing FERC hydrokinetic facilities", quote := "supplemental financial assurance may be required in" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T30.«s585.516», "b", some 4⟩, rules := [{ kind := .effect, who := "financial assurance instrument", what := "must guarantee compliance with part, plans, and lease", quote := "Each bond or other authorized financial assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.516», "c", some 5⟩, rules := [{ kind := .power, who := "BOEM", what := "require supplemental financial assurance before installing FERC hydrokinetic facilities", quote := "supplemental financial assurance may be required in" }] }],
+    worded := [some 0, some 4, some 5] }
 
 noncomputable def c_s585_517 : Coverage :=
   { sec := UsLaw.Cfr.T30.«s585.517»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T30.«s585.517», "a", some 0⟩, rules := [{ kind := .effect, who := "BOEM", what := "determine supplemental financial assurance based on accrued lease obligations", quote := "BOEM determines the amount of your supplemental" }] },
+      { loc := ⟨UsLaw.Cfr.T30.«s585.517», "a", some 0⟩, rules := [{ kind := .effect, who := "BOEM", what := "determine supplemental financial assurance based on accrued lease obligations", refs := [⟨UsLaw.Cfr.T30.«s585.516», "a/1", some 1⟩], quote := "BOEM determines the amount of your supplemental" }] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.517», "a/1", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.517», "a/2", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T30.«s585.517», "a/3", some 3⟩, rules := [] },

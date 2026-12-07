@@ -61,7 +61,7 @@ noncomputable def f_a85c06ba8bf2 : Fault := { id := "a85c06ba8bf2", kind := .ref
 /-- /us/usc/t8/s1228/c/2/B: Live 'Notwithstanding' clause points to 8 U.S.C. 1252b, which was repealed in 1996. -/
 noncomputable def f_d5847ab7fa01 : Fault := { id := "d5847ab7fa01", kind := .refToInactive, site := ⟨UsLaw.Usc.T8.«s1228», "c/2/B", some 28⟩, words := "section 1252b of this title", evidence := .inactive UsLaw.Usc.T8.«s1252b» "", note := "Live 'Notwithstanding' clause points to 8 U.S.C. 1252b, which was repealed in 1996." }
 /-- /us/usc/t8/s1101/c/1: Live definition of 'child' cites 8 U.S.C. 1432, which was repealed in 2000. -/
-noncomputable def f_2ebc61ca0c7f : Fault := { id := "2ebc61ca0c7f", kind := .refToInactive, site := ⟨UsLaw.Usc.T8.«s1101», "c/1", some 284⟩, words := "sections 1431 and 1432 of this title", evidence := .inactive UsLaw.Usc.T8.«s1432» "", note := "Live definition of 'child' cites 8 U.S.C. 1432, which was repealed in 2000." }
+noncomputable def f_2ebc61ca0c7f : Fault := { id := "2ebc61ca0c7f", kind := .refToInactive, site := ⟨UsLaw.Usc.T8.«s1101», "c/1", some 286⟩, words := "sections 1431 and 1432 of this title", evidence := .inactive UsLaw.Usc.T8.«s1432» "", note := "Live definition of 'child' cites 8 U.S.C. 1432, which was repealed in 2000." }
 /-- /us/usc/t28/s751/e: 8 USC 742 was repealed; live reference to it remains. -/
 noncomputable def f_fc478c978385 : Fault := { id := "fc478c978385", kind := .refToInactive, site := ⟨UsLaw.Usc.T28.«s751», "e", some 4⟩, words := "section 742 of Title 8", evidence := .inactive UsLaw.Usc.T8.«s742» "", note := "8 USC 742 was repealed; live reference to it remains." }
 

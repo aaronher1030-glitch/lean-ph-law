@@ -997,8 +997,8 @@ noncomputable def c_s166_910 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s166.910»,
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s166.910», "a", some 0⟩, rules := [{ kind := .duty, who := "individual", what := "repay specified costs plus interest to BIA", cond := ["recipient rejects or unreasonably terminates required employment"], refs := [⟨UsLaw.Cfr.T25.«s166.910», "a", some 0⟩], quote := "must repay us in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s166.910», "b", some 1⟩, rules := [{ kind := .duty, who := "BIA", what := "adjust repayment amount by crediting prior obligated service", refs := [⟨UsLaw.Cfr.T25.«s166.910», "b", some 1⟩], quote := "we will adjust the amount required for" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T25.«s166.910», "b", some 6⟩, rules := [{ kind := .duty, who := "BIA", what := "adjust repayment amount by crediting prior obligated service", refs := [⟨UsLaw.Cfr.T25.«s166.910», "b", some 6⟩], quote := "we will adjust the amount required for" }] }],
+    worded := [some 0, some 6] }
 
 noncomputable def c_s167_1 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s167.1»,

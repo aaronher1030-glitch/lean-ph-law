@@ -603,10 +603,10 @@ noncomputable def c_s1179_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1179.5», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "employee", what := "file hearing petition per instructions in notice to offset", quote := "must file a petition for a" },
         { kind := .permission, who := "employee", what := "request hearing by filing written petition stating dispute reasons", quote := "hearing may be requested by filing" },
         { kind := .duty, who := "employee", what := "ensure Chairperson receives hearing petition within 15 calendar days", exc := ["employee shows good cause for delay"], when := "<= 15 days of notice", quote := "received by the Chairperson no later" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1179.5», "b", some 2⟩, rules := [{ kind := .duty, who := "hearing official", what := "preside over hearing impartially", quote := "hearing will be presided over by" },
+      { loc := ⟨UsLaw.Cfr.T45.«s1179.5», "b", some 3⟩, rules := [{ kind := .duty, who := "hearing official", what := "preside over hearing impartially", quote := "hearing will be presided over by" },
         { kind := .procedure, who := "NEH", what := "conform hearing to 4 CFR 102.3(c) procedures", quote := "conform to procedures contained in the" },
         { kind := .effect, who := "employee", what := "bear burden to demonstrate debt existence or amount is in error", quote := "burden shall be on the employee" }] }],
-    worded := [some 1, some 2] }
+    worded := [some 1, some 3] }
 
 noncomputable def c_s1179_6 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s1179.6»,

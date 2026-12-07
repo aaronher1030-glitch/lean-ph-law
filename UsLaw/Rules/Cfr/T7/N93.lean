@@ -1018,9 +1018,9 @@ noncomputable def c_s657_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T7.«s657.5», "a/2/viii", some 13⟩, rules := [{ kind := .effect, who := "soils", what := "meet permeability requirement for prime farmland", cond := ["permeability ≥ 0.06 inch/hour or temp ≥ 59 °F"], quote := "permeability rate of at least 0.06" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s657.5», "a/2/ix", some 14⟩, rules := [{ kind := .effect, who := "soils", what := "meet rock fragment requirement for prime farmland", cond := ["coarse rock fragments under 10 percent of layer"], quote := "Less than 10 percent of the" }] },
       { loc := ⟨UsLaw.Cfr.T7.«s657.5», "b", some 15⟩, rules := [{ kind := .definition, who := "Unique farmland", what := "non-prime land used to produce specific high-value crops", quote := "Unique farmland is land other than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s657.5», "c", some 19⟩, rules := [{ kind := .definition, who := "Additional farmland of statewide importance", what := "non-prime/unique land of statewide agricultural production importance", quote := "land, in addition to prime and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s657.5», "d", some 20⟩, rules := [{ kind := .definition, who := "Additional farmland of local importance", what := "local agricultural land not identified as national/statewide importance", quote := "certain additional farmlands for the production" }] }],
-    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T7.«s657.5», "c", some 21⟩, rules := [{ kind := .definition, who := "Additional farmland of statewide importance", what := "non-prime/unique land of statewide agricultural production importance", quote := "land, in addition to prime and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s657.5», "d", some 22⟩, rules := [{ kind := .definition, who := "Additional farmland of local importance", what := "local agricultural land not identified as national/statewide importance", quote := "certain additional farmlands for the production" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 21, some 22] }
 
 noncomputable def c_s658_1 : Coverage :=
   { sec := UsLaw.Cfr.T7.«s658.1»,

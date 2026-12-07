@@ -1054,10 +1054,10 @@ noncomputable def c_s90_103 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/23", some 28⟩, rules := [{ kind := .prohibition, who := "Commission", what := "license or certificate field disturbance sensors meeting specified criteria", quote := "will not be licensed or certificated for" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/24", some 29⟩, rules := [{ kind := .prohibition, who := "Commission", what := "license or certificate field disturbance sensors meeting specified criteria", quote := "will not be licensed or certificated for" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/25", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/29", some 31⟩, rules := [{ kind := .effect, who := "frequency band", what := "shared with and secondary to Fixed-Satellite and Government", quote := "This frequency band is shared with and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/30", some 32⟩, rules := [{ kind := .effect, who := "frequency band", what := "shared with and secondary to Government Radiolocation, Fixed-Satellite, CBRS", quote := "shared with and is on a secondary" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "d", some 33⟩, rules := [{ kind := .permission, who := "Commission", what := "authorize radiolocation stations on Federal Government frequencies on request", quote := "Radiolocation stations in this service may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/29", some 34⟩, rules := [{ kind := .effect, who := "frequency band", what := "shared with and secondary to Fixed-Satellite and Government", quote := "This frequency band is shared with and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "c/30", some 35⟩, rules := [{ kind := .effect, who := "frequency band", what := "shared with and secondary to Government Radiolocation, Fixed-Satellite, CBRS", quote := "shared with and is on a secondary" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s90.103», "d", some 36⟩, rules := [{ kind := .permission, who := "Commission", what := "authorize radiolocation stations on Federal Government frequencies on request", quote := "Radiolocation stations in this service may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 34, some 35, some 36] }
 
 noncomputable def c_s90_1101 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s90.1101»,

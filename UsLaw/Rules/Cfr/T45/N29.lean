@@ -737,11 +737,11 @@ noncomputable def c_s1324_303 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "a/6", some 13⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "b", some 14⟩, rules := [{ kind := .duty, who := "State agency", what := "include designated Developer activities in State plan", refs := [⟨UsLaw.Usc.T42.«s3027», "", none⟩, ⟨UsLaw.Cfr.T45.«s1321.27», "", none⟩, ⟨UsLaw.Cfr.T45.«s1324.303», "a", some 0⟩], quote := "designated by the State agency for" }] },
       { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "c", some 15⟩, rules := [{ kind := .duty, who := "State agency", what := "ensure Developer has knowledge, resources, and capacity", refs := [⟨UsLaw.Cfr.T45.«s1324.303», "a", some 0⟩], quote := "State agency shall ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "c/i", some 16⟩, rules := [{ kind := .effect, who := "potential conflicts of interest", what := "includes duties leading to contrary decisions", refs := [⟨UsLaw.Cfr.T45.«s1321.27», "", none⟩], quote := "This includes holding a position or" }] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "c/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "i", some 18⟩, rules := [{ kind := .prohibition, who := "State agency", what := "designate adult protective services director or counsel", quote := "Serving as a director of adult" },
+      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "d/2/i", some 19⟩, rules := [{ kind := .effect, who := "potential conflicts of interest", what := "includes duties leading to contrary decisions", refs := [⟨UsLaw.Cfr.T45.«s1321.27», "", none⟩], quote := "This includes holding a position or" }] },
+      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "d/2/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T45.«s1324.303», "d/3/i", some 22⟩, rules := [{ kind := .prohibition, who := "State agency", what := "designate adult protective services director or counsel", quote := "Serving as a director of adult" },
         { kind := .prohibition, who := "State agency", what := "designate individual with specified conflicting positions", quote := "Serving as a State Long-Term Care" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19, some 20, some 22] }
 
 noncomputable def c_s1324_400 : Coverage :=
   { sec := UsLaw.Cfr.T45.«s1324.400»,

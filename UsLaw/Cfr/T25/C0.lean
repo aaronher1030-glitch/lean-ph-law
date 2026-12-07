@@ -5,7 +5,6 @@ import UsLaw.Cfr.T25.S12
 import UsLaw.Cfr.T25.S13
 import UsLaw.Cfr.T25.S14
 import UsLaw.Cfr.T25.S15
-import UsLaw.Cfr.T25.S3
 import UsLaw.Cfr.T25.S5
 import UsLaw.Cfr.T25.S6
 import UsLaw.Cfr.T25.S8
@@ -22,10 +21,7 @@ noncomputable def c0 : List Ref := [
   ⟨⟨UsLaw.Cfr.T25.«s30.111», "f/3", some 20⟩, ⟨UsLaw.Cfr.T25.«s30.111», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s36.1», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s36.71», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s36.1», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s36.76», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T25.«s39.218», "b", some 1⟩, ⟨UsLaw.Cfr.T25.«s39.218», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s67.14», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s67.12», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T25.«s83.32», "a", some 0⟩, ⟨UsLaw.Cfr.T25.«s83.32», "", none⟩⟩,
-  ⟨⟨UsLaw.Cfr.T25.«s150.201», "a/6", some 6⟩, ⟨UsLaw.Cfr.T25.«s169.4», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s163.29», "f", some 14⟩, ⟨UsLaw.Cfr.T25.«s163.29», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s168.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T25.«s168.1», "", none⟩⟩,
   ⟨⟨UsLaw.Cfr.T25.«s170.240», "a/2", some 2⟩, ⟨UsLaw.Cfr.T25.«s170.240», "", none⟩⟩,

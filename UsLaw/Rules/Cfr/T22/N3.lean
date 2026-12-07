@@ -164,13 +164,13 @@ noncomputable def c_s120_61 : Coverage :=
 noncomputable def c_s120_62 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s120.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s120.62», "", none⟩, rules := [{ kind := .definition, who := "U.S. person", what := "lawful permanent resident, protected individual, US-incorporated entity, or US government", exc := ["foreign person defined in 120.63"], refs := [⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "U.S. person means a person" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s120.62», "", none⟩, rules := [{ kind := .definition, who := "U.S. person", what := "lawful permanent resident, protected individual, US-incorporated entity, or US government", exc := ["foreign person defined in 120.63"], refs := [⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, ⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "U.S. person means a person" }] }],
     worded := [none] }
 
 noncomputable def c_s120_63 : Coverage :=
   { sec := UsLaw.Cfr.T22.«s120.63»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, rules := [{ kind := .definition, who := "foreign person", what := "person who is not lawful permanent resident, protected individual, or US entity", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "Foreign person means any natural person" }] }],
+      { loc := ⟨UsLaw.Cfr.T22.«s120.63», "", none⟩, rules := [{ kind := .definition, who := "foreign person", what := "person who is not lawful permanent resident, protected individual, or US entity", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩, ⟨UsLaw.Usc.T8.«s1324b», "a/3", some 8⟩], quote := "Foreign person means any natural person" }] }],
     worded := [none] }
 
 noncomputable def c_s120_64 : Coverage :=

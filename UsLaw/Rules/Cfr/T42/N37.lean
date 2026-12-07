@@ -1105,13 +1105,13 @@ noncomputable def c_s62_58 : Coverage :=
 noncomputable def c_s62_6 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s62.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "categorize applications by priorities and evaluate applicants", refs := [⟨UsLaw.Cfr.T42.«s62.6», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s62.6», "c", some 3⟩, ⟨UsLaw.Cfr.T42.«s62.6», "e", some 7⟩], quote := "will place the applications into categories" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "categorize applications by priorities and evaluate applicants", refs := [⟨UsLaw.Cfr.T42.«s62.6», "b", some 1⟩, ⟨UsLaw.Cfr.T42.«s62.6», "c", some 4⟩, ⟨UsLaw.Cfr.T42.«s62.6», "e", some 8⟩], quote := "will place the applications into categories" }] },
       { loc := ⟨UsLaw.Cfr.T42.«s62.6», "b/1", some 2⟩, rules := [{ kind := .effect, who := "applicants", what := "prioritized by previous scholarship status and first-year entry", refs := [⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩], quote := "First priority will be given to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "c/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider factors to assure effective program participation", refs := [⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩], quote := "will take into consideration those factors" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "c/2", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to specified students and trainees", refs := [⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩], quote := "Special consideration will be given to" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "d", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarship for 1 school year", cond := ["funds are available"], quote := "will award a participant a scholarship" }] },
-      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "e", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "award continuation scholarship", cond := ["requested", "not exceeding 4 years", "eligible", "funds available"], quote := "will award a continuation scholarship if" }] }],
-    worded := [some 0, some 2, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "c/1", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider factors to assure effective program participation", refs := [⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩], quote := "will take into consideration those factors" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "give special consideration to specified students and trainees", refs := [⟨UsLaw.Cfr.T42.«s62.6», "a", some 0⟩], quote := "Special consideration will be given to" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "award scholarship for 1 school year", cond := ["funds are available"], quote := "will award a participant a scholarship" }] },
+      { loc := ⟨UsLaw.Cfr.T42.«s62.6», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "award continuation scholarship", cond := ["requested", "not exceeding 4 years", "eligible", "funds available"], quote := "will award a continuation scholarship if" }] }],
+    worded := [some 0, some 2, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s62_7 : Coverage :=
   { sec := UsLaw.Cfr.T42.«s62.7»,

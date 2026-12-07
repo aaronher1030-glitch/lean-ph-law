@@ -498,8 +498,8 @@ noncomputable def c_s3809_424 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3809.424»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s3809.424», "a", some 0⟩, rules := [{ kind := .duty, who := "operator", what := "follow obligations for non-operation, inactivity, or abandonment", refs := [⟨UsLaw.Cfr.T43.«s3809.401», "b/5", some 24⟩, ⟨UsLaw.Cfr.T43.«s3809.431», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3809.595», "", none⟩, ⟨UsLaw.Cfr.T43.«s3809.336», "a", some 0⟩], quote := "You must follow your approved" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3809.424», "b", some 1⟩, rules := [{ kind := .duty, who := "operator", what := "continue reclamation and closure obligations until satisfied", quote := "reclamation and closure obligations continue" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3809.424», "b", some 5⟩, rules := [{ kind := .duty, who := "operator", what := "continue reclamation and closure obligations until satisfied", quote := "reclamation and closure obligations continue" }] }],
+    worded := [some 0, some 5] }
 
 noncomputable def c_s3809_430 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3809.430»,
@@ -896,8 +896,8 @@ noncomputable def c_s3809_801 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3809.801»,
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s3809.801», "a", some 0⟩, rules := [{ kind := .duty, who := "appellant", what := "file notice of appeal with OHA within specified deadlines", quote := "you must file a notice of appeal" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3809.801», "b", some 1⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice of appeal in writing with deciding BLM office", quote := "you must file a notice of appeal" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T43.«s3809.801», "b", some 5⟩, rules := [{ kind := .procedure, who := "appellant", what := "file notice of appeal in writing with deciding BLM office", quote := "you must file a notice of appeal" }] }],
+    worded := [some 0, some 5] }
 
 noncomputable def c_s3809_802 : Coverage :=
   { sec := UsLaw.Cfr.T43.«s3809.802»,

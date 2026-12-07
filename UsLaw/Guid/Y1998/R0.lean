@@ -563,7 +563,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨UsLaw.Guid.Y1998.«98-21025», "p46", some 45⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1998.«98-21025», "p47", some 46⟩, ⟨UsLaw.Pres.Eo.«12866», "", none⟩⟩,
   ⟨⟨UsLaw.Guid.Y1998.«98-21025», "p56", some 55⟩, ⟨UsLaw.Usc.T33.«s1251», "", none⟩⟩,
-  ⟨⟨UsLaw.Guid.Y1998.«98-21025», "p97", some 96⟩, ⟨UsLaw.Cfr.T40.«s122.28», "b/3", some 29⟩⟩,
+  ⟨⟨UsLaw.Guid.Y1998.«98-21025», "p97", some 96⟩, ⟨UsLaw.Cfr.T40.«s122.28», "b/3", some 31⟩⟩,
   ⟨⟨UsLaw.Guid.Y1998.«98-21387», "p6", some 5⟩, ⟨UsLaw.Usc.T5.«s553», "b", some 3⟩⟩,
   ⟨⟨UsLaw.Guid.Y1998.«98-21387», "p6", some 5⟩, ⟨UsLaw.Usc.T5.«s553», "c", some 10⟩⟩,
   ⟨⟨UsLaw.Guid.Y1998.«98-21387», "p6", some 5⟩, ⟨UsLaw.Usc.T5.«s553», "d", some 11⟩⟩,

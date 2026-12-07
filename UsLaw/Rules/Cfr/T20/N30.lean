@@ -1162,8 +1162,8 @@ noncomputable def c_s30_103 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s30.103»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s30.103», "a", some 0⟩, rules := [{ kind := .prohibition, who := "persons submitting forms", what := "not modify prescribed forms or use substitute forms", quote := "shall not modify these forms or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s30.103», "b", some 1⟩, rules := [{ kind := .effect, who := "forms listed in section", what := "available for public inspection at OWCP Washington DC", quote := "are available for public inspection at" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s30.103», "b", some 5⟩, rules := [{ kind := .effect, who := "forms listed in section", what := "available for public inspection at OWCP Washington DC", quote := "are available for public inspection at" }] }],
+    worded := [some 0, some 5] }
 
 noncomputable def c_s30_105 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s30.105»,

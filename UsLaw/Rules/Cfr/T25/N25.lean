@@ -471,8 +471,8 @@ noncomputable def c_s162_238 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T25.«s162.238», "a", some 0⟩, rules := [{ kind := .duty, who := "agricultural lease", what := "require tenant indemnify US and landowners from use or occupation", exc := ["prohibited by law", "adequately protected by insurance"], refs := [⟨UsLaw.Cfr.T25.«s162.238», "a/1", some 1⟩], quote := "require that the tenant indemnify and" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s162.238», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T25.«s162.238», "b", some 2⟩, rules := [{ kind := .duty, who := "agricultural lease", what := "require tenant indemnify US and landowners against hazardous materials liabilities", exc := ["prohibited by law"], quote := "require that the tenant indemnify the" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T25.«s162.238», "b", some 3⟩, rules := [{ kind := .duty, who := "agricultural lease", what := "require tenant indemnify US and landowners against hazardous materials liabilities", exc := ["prohibited by law"], quote := "require that the tenant indemnify the" }] }],
+    worded := [some 0, some 1, some 3] }
 
 noncomputable def c_s162_239 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s162.239»,

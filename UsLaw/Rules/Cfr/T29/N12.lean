@@ -1248,8 +1248,8 @@ noncomputable def c_s30_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T29.«s30.9», "a", some 0⟩, rules := [{ kind := .duty, who := "sponsor", what := "engage in annual review of apprenticeship personnel processes", refs := [⟨UsLaw.Cfr.T29.«s30.5», "d", some 16⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s30.9», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "sponsor", what := "comply with paragraph (a) within two years of effective date", when := "within 2 years of effective date", refs := [⟨UsLaw.Cfr.T29.«s30.9», "a", some 0⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T29.«s30.9», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "new sponsor", what := "comply with paragraph (a) within two years after registration", when := "within 2 years after registration", refs := [⟨UsLaw.Cfr.T29.«s30.9», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T29.«s30.9», "b", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "describe review and identify modifications in written affirmative plan", refs := [⟨UsLaw.Cfr.T29.«s30.9», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T29.«s30.9», "b", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "describe review and identify modifications in written affirmative plan", refs := [⟨UsLaw.Cfr.T29.«s30.9», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 5] }
 
 noncomputable def c_s301_1 : Coverage :=
   { sec := UsLaw.Cfr.T29.«s301.1»,

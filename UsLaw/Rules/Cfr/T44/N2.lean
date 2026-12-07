@@ -1247,7 +1247,7 @@ noncomputable def c_s208_12 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s208.12», "c/2/iii", some 9⟩, rules := [{ kind := .procedure, who := "DHS", what := "uses OPM locality pay areas for locality adjustments", quote := "uses the latest locality pay areas" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s208.12», "c/3", some 10⟩, rules := [{ kind := .duty, who := "DHS", what := "review and update Table periodically at least annually", quote := "will review and update the Table" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s208.12», "c/4", some 11⟩, rules := [{ kind := .duty, who := "DHS", what := "publish initial Table and subsequent revisions in Federal Register", quote := "will publish the initial maximum pay" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s208.12», "d", some 12⟩, rules := [{ kind := .effect, who := "Maximum Pay Rate Table", what := "sets maximum rates DHS reimburses for Affiliated Personnel, Backfill", refs := [⟨UsLaw.Cfr.T44.«s208.39», "g", some 11⟩, ⟨UsLaw.Cfr.T44.«s208.41», "", none⟩], quote := "sets forth maximum rates for which" },
+      { loc := ⟨UsLaw.Cfr.T44.«s208.12», "d", some 12⟩, rules := [{ kind := .effect, who := "Maximum Pay Rate Table", what := "sets maximum rates DHS reimburses for Affiliated Personnel, Backfill", refs := [⟨UsLaw.Cfr.T44.«s208.39», "g", some 18⟩, ⟨UsLaw.Cfr.T44.«s208.41», "", none⟩], quote := "sets forth maximum rates for which" },
         { kind := .permission, who := "Sponsoring Agency", what := "pay Affiliated Personnel at higher rate without reimbursement", quote := "may choose to pay Affiliated Personnel" },
         { kind := .prohibition, who := "DHS", what := "reimburse increment above Table maximum rate", quote := "will not reimburse the increment above" },
         { kind := .permission, who := "Sponsoring Agency", what := "enter Participating Agency agreement with employer", quote := "may choose to enter into a" },
@@ -1478,11 +1478,11 @@ noncomputable def c_s208_39 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T44.«s208.39», "e/3", some 7⟩, rules := [{ kind := .duty, who := "Sponsoring Agency or Participating Agency", what := "calculate daily compensation of Exempt System Members from annual salary", quote := "Calculate the daily compensation of Exempt System Members" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s208.39», "e/4", some 8⟩, rules := [{ kind := .duty, who := "Sponsoring Agency or Participating Agency", what := "calculate total hours worked by each System Member for reimbursement", quote := "Calculate the total number of hours worked" }] },
       { loc := ⟨UsLaw.Cfr.T44.«s208.39», "e/5", some 9⟩, rules := [{ kind := .duty, who := "Sponsoring Agency or Participating Agency", what := "submit reimbursement request under table rules", refs := [⟨UsLaw.Cfr.T44.«s208.52», "", none⟩, ⟨UsLaw.Cfr.T44.«s208.39», "e/1", some 5⟩, ⟨UsLaw.Cfr.T44.«s208.39», "e/3", some 7⟩], quote := "Submit a request for reimbursement under § 208.52" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s208.39», "f", some 10⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse additional salary and overtime costs from temporary conversion", refs := [⟨UsLaw.Usc.T29.«s207», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s207», "k", some 39⟩], quote := "DHS will reimburse any identified additional salary" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s208.39», "g", some 11⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse cost to Backfill System Members", quote := "DHS will reimburse the cost to Backfill" },
+      { loc := ⟨UsLaw.Cfr.T44.«s208.39», "f", some 17⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse additional salary and overtime costs from temporary conversion", refs := [⟨UsLaw.Usc.T29.«s207», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s207», "k", some 39⟩], quote := "DHS will reimburse any identified additional salary" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s208.39», "g", some 18⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse cost to Backfill System Members", quote := "DHS will reimburse the cost to Backfill" },
         { kind := .effect, who := "Backfill costs", what := "total Backfill costs minus non-overtime compensation of Activated Members", quote := "These costs are calculated by subtracting the non-overtime" },
         { kind := .exemption, who := "FLSA exempt employees not normally backfilled", what := "ineligible for Backfill during Activation", quote := "Employees exempt under the Fair Labor Standards Act" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 17, some 18] }
 
 noncomputable def c_s208_4 : Coverage :=
   { sec := UsLaw.Cfr.T44.«s208.4»,
@@ -1493,11 +1493,11 @@ noncomputable def c_s208_4 : Coverage :=
 noncomputable def c_s208_40 : Coverage :=
   { sec := UsLaw.Cfr.T44.«s208.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "a", some 0⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse Sponsoring Agency for fringe benefit costs according to table", exc := ["c"], refs := [⟨UsLaw.Cfr.T44.«s208.40», "c", some 2⟩], quote := "DHS will reimburse the Sponsoring Agency for fringe" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "b", some 1⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse direct costs of separate differential compensation", exc := ["reimbursed under paragraph (a)"], refs := [⟨UsLaw.Cfr.T44.«s208.40», "a", some 0⟩], quote := "DHS will reimburse the Sponsoring Agency for direct" },
+      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "a", some 0⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse Sponsoring Agency for fringe benefit costs according to table", exc := ["c"], refs := [⟨UsLaw.Cfr.T44.«s208.40», "c", some 5⟩], quote := "DHS will reimburse the Sponsoring Agency for fringe" }] },
+      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "b", some 4⟩, rules := [{ kind := .duty, who := "DHS", what := "reimburse direct costs of separate differential compensation", exc := ["reimbursed under paragraph (a)"], refs := [⟨UsLaw.Cfr.T44.«s208.40», "a", some 0⟩], quote := "DHS will reimburse the Sponsoring Agency for direct" },
         { kind := .duty, who := "Sponsoring Agency", what := "include detailed explanation, fringe benefit identification, and calculation method", refs := [⟨UsLaw.Cfr.T44.«s208.40», "a", some 0⟩], quote := "A detailed explanation of the differential payment" }] },
-      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "c", some 2⟩, rules := [{ kind := .prohibition, who := "DHS", what := "reimburse Sponsoring Agency for fringe benefit costs for Affiliated Personnel", quote := "DHS will not reimburse the Sponsoring Agency for fringe benefit" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T44.«s208.40», "c", some 5⟩, rules := [{ kind := .prohibition, who := "DHS", what := "reimburse Sponsoring Agency for fringe benefit costs for Affiliated Personnel", quote := "DHS will not reimburse the Sponsoring Agency for fringe benefit" }] }],
+    worded := [some 0, some 4, some 5] }
 
 noncomputable def c_s208_41 : Coverage :=
   { sec := UsLaw.Cfr.T44.«s208.41»,

@@ -1163,9 +1163,9 @@ noncomputable def c_s604_1601 : Coverage :=
         { kind := .duty, who := "contracting activities", what := "begin each instrument series with number 0001 annually", quote := "Each series of numbers for the" },
         { kind := .prohibition, who := "contracting activities", what := "use dashes when reporting contract actions to FPDS", quote := "dashes shall not be used" },
         { kind := .power, who := "contracting activities", what := "use first serial number digit for discrete series", quote := "Contracting activities are authorized to use" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s604.1601», "c/4", some 4⟩, rules := [{ kind := .duty, who := "contracting activities", what := "number solicitation amendments sequentially beginning with A", quote := "Solicitation amendments are to be numbered" },
+      { loc := ⟨UsLaw.Cfr.T48.«s604.1601», "c/4", some 22⟩, rules := [{ kind := .duty, who := "contracting activities", what := "number solicitation amendments sequentially beginning with A", quote := "Solicitation amendments are to be numbered" },
         { kind := .duty, who := "contracting activities", what := "number contract modifications sequentially beginning with M", quote := "Contract modifications shall also be numbered" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
+    worded := [some 1, some 2, some 3, some 22] }
 
 noncomputable def c_s604_202 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s604.202»,

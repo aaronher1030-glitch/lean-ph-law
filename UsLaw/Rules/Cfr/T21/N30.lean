@@ -778,7 +778,7 @@ noncomputable def c_s112_54 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T21.«s112.54», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s112.54», "a", some 0⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "process satisfying microbial standard in § 112.55(a) is acceptable", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩, ⟨UsLaw.Cfr.T21.«s112.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.56», "", none⟩], quote := "treatment processes are acceptable for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s112.54», "b", some 1⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "process satisfying microbial standard in § 112.55(b) is acceptable", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩, ⟨UsLaw.Cfr.T21.«s112.55», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s112.56», "", none⟩], quote := "treatment processes are acceptable for a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s112.54», "b", some 1⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "process satisfying microbial standard in § 112.55(b) is acceptable", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩, ⟨UsLaw.Cfr.T21.«s112.55», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s112.56», "", none⟩], quote := "treatment processes are acceptable for a" }] },
       { loc := ⟨UsLaw.Cfr.T21.«s112.54», "b/1", some 2⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s112.54», "b/2", some 3⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3] }
@@ -788,15 +788,15 @@ noncomputable def c_s112_55 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T21.«s112.55», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T21.«s112.55», "a", some 0⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "meets standard if specified microorganisms are not detected", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩], quote := "For L. monocytogenes, Salmonella species," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s112.55», "b", some 1⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "meets standard if Salmonella undetected and fecal coliforms below limit", amt := "1,000 MPN fecal coliforms per gram", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩], quote := "Salmonella species are not detected using" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T21.«s112.55», "b", some 4⟩, rules := [{ kind := .effect, who := "biological soil amendment of animal origin", what := "meets standard if Salmonella undetected and fecal coliforms below limit", amt := "1,000 MPN fecal coliforms per gram", refs := [⟨UsLaw.Cfr.T21.«s112.54», "", none⟩], quote := "Salmonella species are not detected using" }] }],
+    worded := [none, some 0, some 4] }
 
 noncomputable def c_s112_56 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s112.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s112.56», "a", some 0⟩, rules := [{ kind := .duty, who := "covered farm", what := "apply biological soil amendments according to table specifications", refs := [⟨UsLaw.Cfr.T21.«s112.54», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.54», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s112.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.55», "b", some 1⟩], quote := "apply the biological soil amendments of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s112.56», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T21.«s112.56», "a", some 0⟩, rules := [{ kind := .duty, who := "covered farm", what := "apply biological soil amendments according to table specifications", refs := [⟨UsLaw.Cfr.T21.«s112.54», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.54», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s112.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s112.55», "b", some 4⟩], quote := "apply the biological soil amendments of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s112.56», "b", some 4⟩, rules := [] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s112_6 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s112.6»,

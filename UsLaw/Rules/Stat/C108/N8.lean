@@ -644,14 +644,14 @@ noncomputable def c_173_s705 : Coverage :=
 noncomputable def c_173_s712 : Coverage :=
   { sec := UsLaw.Stat.C108.«173_s712»,
     items := [
-      { loc := ⟨UsLaw.Stat.C108.«173_s712», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "clarifying 2-year geriatric training treated as initial residency period", refs := [⟨UsLaw.Usc.T42.«s1395ww», "h/5/F/ii", some 883⟩, ⟨UsLaw.Stat.C99.«272_s9202», "", none⟩], quote := "Congress intended section 1886(h)(5)(F)(ii) of" }] },
+      { loc := ⟨UsLaw.Stat.C108.«173_s712», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "clarifying 2-year geriatric training treated as initial residency period", refs := [⟨UsLaw.Usc.T42.«s1395ww», "h/5/F/ii", some 890⟩, ⟨UsLaw.Stat.C99.«272_s9202», "", none⟩], quote := "Congress intended section 1886(h)(5)(F)(ii) of" }] },
       { loc := ⟨UsLaw.Stat.C108.«173_s712», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "promulgate interim final regulations effective for periods on/after Oct 1, 2003", refs := [⟨UsLaw.Stat.C108.«173_s712», "a", some 0⟩], quote := "Secretary [of Health and Human Services]" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_173_s713 : Coverage :=
   { sec := UsLaw.Stat.C108.«173_s713»,
     items := [
-      { loc := ⟨UsLaw.Stat.C108.«173_s713», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "allow counting osteopathic and allopathic family practice residents at non-hospital sites", when := "1-year period beginning January 1, 2004", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 763⟩], quote := "Secretary [of Health and Human Services]" }] },
+      { loc := ⟨UsLaw.Stat.C108.«173_s713», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "allow counting osteopathic and allopathic family practice residents at non-hospital sites", when := "1-year period beginning January 1, 2004", refs := [⟨UsLaw.Usc.T42.«s1395ww», "d/5/B", some 393⟩, ⟨UsLaw.Usc.T42.«s1395ww», "h", some 770⟩], quote := "Secretary [of Health and Human Services]" }] },
       { loc := ⟨UsLaw.Stat.C108.«173_s713», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Stat.C108.«173_s713», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Inspector General", what := "study payment methodologies for resident training in non-hospital settings", refs := [⟨UsLaw.Stat.C108.«173_s713», "a", some 0⟩], quote := "Inspector General of the Department of" }] },
       { loc := ⟨UsLaw.Stat.C108.«173_s713», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit study report and recommendations to Congress", when := "within 1 year after Dec. 8, 2003", refs := [⟨UsLaw.Stat.C108.«173_s713», "b/1", some 2⟩], quote := "Inspector General shall submit to Congress" }] }],

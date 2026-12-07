@@ -76,8 +76,8 @@ noncomputable def c_s1000_230 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T25.«s1000.230», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OSG Director", what := "decide BIA program dispute within 45 days of written submittal", when := "within 45-days of the Tribe's", quote := "must make a decision on the" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s1000.230», "b/2", some 3⟩, rules := [{ kind := .duty, who := "bureau head", what := "decide non-BIA program dispute on funding or other issues", quote := "bureau head will make a decision" }] },
       { loc := ⟨UsLaw.Cfr.T25.«s1000.230», "c", some 4⟩, rules := [{ kind := .duty, who := "decider", what := "distribute copy of decision per specified distribution table", refs := [⟨UsLaw.Cfr.T25.«s1000.230», "b", some 1⟩], quote := "copy of the decision made under" }] },
-      { loc := ⟨UsLaw.Cfr.T25.«s1000.230», "d", some 5⟩, rules := [{ kind := .right, who := "parties", what := "appeal dispute decision under subpart R of this part", refs := [⟨UsLaw.Cfr.T25.«s1000.230», "b", some 1⟩], quote := "decision made under paragraph (b) of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T25.«s1000.230», "d", some 9⟩, rules := [{ kind := .right, who := "parties", what := "appeal dispute decision under subpart R of this part", refs := [⟨UsLaw.Cfr.T25.«s1000.230», "b", some 1⟩], quote := "decision made under paragraph (b) of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9] }
 
 noncomputable def c_s1000_2301 : Coverage :=
   { sec := UsLaw.Cfr.T25.«s1000.2301»,

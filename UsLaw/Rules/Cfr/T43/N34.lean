@@ -316,7 +316,7 @@ noncomputable def c_s3132_1 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "a", some 0⟩, rules := [{ kind := .right, who := "citizens and nationals of the United States", what := "hold leases issued pursuant to this subpart", quote := "Citizens and nationals of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "b", some 1⟩, rules := [{ kind := .right, who := "lawful permanent resident aliens", what := "hold leases issued pursuant to this subpart", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 123⟩], quote := "Aliens lawfully admitted for permanent residence" }] },
+      { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "b", some 1⟩, rules := [{ kind := .right, who := "lawful permanent resident aliens", what := "hold leases issued pursuant to this subpart", refs := [⟨UsLaw.Usc.T8.«s1101», "a/20", some 125⟩], quote := "Aliens lawfully admitted for permanent residence" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "c", some 2⟩, rules := [{ kind := .right, who := "qualified corporations", what := "hold leases issued pursuant to this subpart", quote := "Private, public or municipal corporations organized" }] },
       { loc := ⟨UsLaw.Cfr.T43.«s3132.1», "d", some 3⟩, rules := [{ kind := .right, who := "associations of qualified persons", what := "hold leases issued pursuant to this subpart", refs := [⟨UsLaw.Cfr.T43.«s3132.1», "a", some 0⟩, ⟨UsLaw.Cfr.T43.«s3132.1», "b", some 1⟩, ⟨UsLaw.Cfr.T43.«s3132.1», "c", some 2⟩], quote := "Associations of such citizens, nationals, resident" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }

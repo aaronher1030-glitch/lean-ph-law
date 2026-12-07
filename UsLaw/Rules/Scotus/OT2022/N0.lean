@@ -67,10 +67,10 @@ noncomputable def c_21_1043 : Coverage :=
   { sec := UsLaw.Scotus.OT2022.«21-1043»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held", some 1⟩, rules := [{ kind := .effect, who := "federal courts", what := "apply trademark infringement provisions only where infringing commercial use is domestic", refs := [⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩], quote := "where the infringing use in commerce is domestic" }] },
+      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held", some 1⟩, rules := [{ kind := .effect, who := "federal courts", what := "apply trademark infringement provisions only where infringing commercial use is domestic", refs := [⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩], quote := "where the infringing use in commerce is domestic" }] },
       { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held/a", some 2⟩, rules := [{ kind := .procedure, who := "federal courts", what := "evaluate extraterritoriality by statutory instruction then domestic focus conduct", quote := "Applying the presumption involves a two-step framework" }] },
-      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held/b", some 3⟩, rules := [{ kind := .effect, who := "federal courts", what := "treat Lanham Act infringement provisions as not applying extraterritorially", refs := [⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1127», "", none⟩], quote := "Neither provision at issue provides an express statement" }] },
-      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held/c", some 4⟩, rules := [{ kind := .effect, who := "federal courts", what := "distinguish domestic from foreign Lanham Act applications by commercial use location", refs := [⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held/b", some 3⟩, rules := [{ kind := .effect, who := "federal courts", what := "treat Lanham Act infringement provisions as not applying extraterritorially", refs := [⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1127», "", none⟩], quote := "Neither provision at issue provides an express statement" }] },
+      { loc := ⟨UsLaw.Scotus.OT2022.«21-1043», "held/c", some 4⟩, rules := [{ kind := .effect, who := "federal courts", what := "distinguish domestic from foreign Lanham Act applications by commercial use location", refs := [⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩], quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_21_1052 : Coverage :=
@@ -522,7 +522,7 @@ noncomputable def c_22_23 : Coverage :=
   { sec := UsLaw.Scotus.OT2022.«22-23»,
     items := [
       { loc := ⟨UsLaw.Scotus.OT2022.«22-23», "facts", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Scotus.OT2022.«22-23», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "offenses relating to obstruction of justice need no pending proceeding", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/S", some 215⟩], quote := "even if the offense does" }] }],
+      { loc := ⟨UsLaw.Scotus.OT2022.«22-23», "held", some 1⟩, rules := [{ kind := .definition, who := "federal courts", what := "offenses relating to obstruction of justice need no pending proceeding", refs := [⟨UsLaw.Usc.T8.«s1101», "a/43/S", some 217⟩], quote := "even if the offense does" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_22_381 : Coverage :=

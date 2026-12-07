@@ -59,9 +59,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«22-174», "held/a", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e–2», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-174», "held/a", some 2⟩, ⟨UsLaw.Usc.T42.«s2000e», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-174», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s2000e», "", none⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/b", some 3⟩, ⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/b", some 3⟩, ⟨UsLaw.Usc.T15.«s1127», "", none⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/c", some 4⟩, ⟨UsLaw.Usc.T15.«s1114», "1/a", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1043», "held/c", some 4⟩, ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1168», "facts", some 0⟩, ⟨UsLaw.Usc.T45.«s51», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1271», "held/1", some 1⟩, ⟨UsLaw.Usc.T28.«s1257», "a", some 0⟩⟩,
@@ -74,7 +78,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«22-105», "held/a", some 2⟩, ⟨UsLaw.Usc.T9.«s16», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-58», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1226», "c", some 7⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-58», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1231», "a/2", some 8⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-23», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/43/S", some 215⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«22-23», "facts", some 0⟩, ⟨UsLaw.Usc.T8.«s1101», "a/43/S", some 217⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-23», "held", some 1⟩, ⟨UsLaw.Usc.T18.«s1503», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-381», "facts", some 0⟩, ⟨UsLaw.Usc.T18.«s1964», "c", some 2⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-381», "held", some 1⟩, ⟨UsLaw.Usc.T18.«s1964», "c", some 2⟩⟩,
@@ -140,8 +144,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "c", some 82⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "c/1/A/ii", some 86⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "c/2/A", some 110⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "g", some 311⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "h", some 368⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "g", some 314⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«21-806», "held/b", some 3⟩, ⟨UsLaw.Usc.T42.«s1396r», "h", some 371⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-148», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1125», "c/2/A", some 10⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-148», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1125», "c/3/A/ii", some 26⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-148», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s1125», "c/3/C", some 28⟩⟩,
@@ -160,14 +164,14 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«22-10», "held/d", some 5⟩, ⟨UsLaw.Usc.T18.«s1028A», "a/1", some 1⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-10», "held/e", some 6⟩, ⟨UsLaw.Usc.T18.«s1028A», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1449», "facts", some 0⟩, ⟨UsLaw.Usc.T29.«s157», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77b», "a/8", some 8⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s11», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77d», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77f», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s77k», "", none⟩⟩]
+  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77b», "a/8", some 8⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s11», "", none⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77d», "", none⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "facts", some 0⟩, ⟨UsLaw.Usc.T15.«s77f», "", none⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2022.«22-200», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s77k», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-200», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s11», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«22-200», "held", some 1⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-1326», "facts", some 0⟩, ⟨UsLaw.Usc.T31.«s3729», "", none⟩⟩,
@@ -283,8 +287,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2022.«21-908», "held/a", some 2⟩, ⟨UsLaw.Usc.T11.«s523», "a", some 0⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-908», "held/c", some 4⟩, ⟨UsLaw.Usc.T11.«s523», "a/2/A", some 8⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2022.«21-984», "facts", some 0⟩, ⟨UsLaw.Usc.T29.«s213», "a/1", some 1⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-984», "facts", some 0⟩, ⟨UsLaw.Cfr.T29.«s541.100», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2022.«21-846», "held/b", some 3⟩, ⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩⟩]
+  ⟨⟨UsLaw.Scotus.OT2022.«21-984», "facts", some 0⟩, ⟨UsLaw.Cfr.T29.«s541.100», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+noncomputable def r2 : List Ref := [
+  ⟨⟨UsLaw.Scotus.OT2022.«21-846», "held/b", some 3⟩, ⟨UsLaw.Usc.T28.«s2255», "f", some 5⟩⟩]
+theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 end UsLaw.Scotus.OT2022.R0

@@ -51,7 +51,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/a", some 2⟩, ⟨UsLaw.Usc.T8.«s1231», "a/1/A", some 2⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1231», "", none⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/b", some 3⟩, ⟨UsLaw.Usc.T8.«s1226», "", none⟩⟩,
-  ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/c", some 4⟩, ⟨UsLaw.Usc.T8.«s1182», "a/9/C/ii", some 228⟩⟩,
+  ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/c", some 4⟩, ⟨UsLaw.Usc.T8.«s1182», "a/9/C/ii", some 233⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/c", some 4⟩, ⟨UsLaw.Usc.T8.«s1231», "a/6", some 24⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/d", some 5⟩, ⟨UsLaw.Usc.T8.«s1231», "a/1/B", some 3⟩⟩,
   ⟨⟨UsLaw.Scotus.OT2020.«19-897», "held/d", some 5⟩, ⟨UsLaw.Usc.T8.«s1231», "", none⟩⟩,

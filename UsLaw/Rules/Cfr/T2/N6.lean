@@ -1202,8 +1202,8 @@ noncomputable def c_s200_111 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s200.111»,
     items := [
       { loc := ⟨UsLaw.Cfr.T2.«s200.111», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "state announcements, applications, and award info in US dollars", quote := "must be in terms of U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T2.«s200.111», "c", some 1⟩, rules := [{ kind := .effect, who := "English language meaning", what := "control in event of inconsistency with another language", quote := "English language meaning will control" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T2.«s200.111», "c", some 2⟩, rules := [{ kind := .effect, who := "English language meaning", what := "control in event of inconsistency with another language", quote := "English language meaning will control" }] }],
+    worded := [some 0, some 2] }
 
 noncomputable def c_s200_112 : Coverage :=
   { sec := UsLaw.Cfr.T2.«s200.112»,
