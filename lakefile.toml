@@ -6,3 +6,6 @@ name = "UsLaw"
 
 [[lean_lib]]
 name = "States"
+
+[[lean_lib]]
+name = "Godel"
