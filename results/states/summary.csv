@@ -1,3 +1,4 @@
 state,name,sections,sections_in_force,references_proved,rules,faults,reference,structure,text,logic,currency,logic_reading,results
+ca,California,162611,161454,264922,690261,11983,3484,127,2528,152,5692,152,results/states/ca/
 mn,Minnesota,89954,43750,204261,288083,8709,8055,29,256,46,323,46,results/states/mn/
 va,Virginia,33702,31354,58745,187317,1150,301,20,631,48,150,48,results/states/va/

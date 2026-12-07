@@ -1,0 +1,149 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.CA.Code.Tshc
+open UsLaw
+
+noncomputable def «s947» : Sec := ⟨"/us/ca/code/tshc/s947", .inForce, []⟩
+noncomputable def «s9475» : Sec := ⟨"/us/ca/code/tshc/s9475", .inForce, []⟩
+noncomputable def «s9476» : Sec := ⟨"/us/ca/code/tshc/s9476", .inForce, []⟩
+noncomputable def «s9477» : Sec := ⟨"/us/ca/code/tshc/s9477", .inForce, []⟩
+noncomputable def «s9478» : Sec := ⟨"/us/ca/code/tshc/s9478", .inForce, []⟩
+noncomputable def «s9479» : Sec := ⟨"/us/ca/code/tshc/s9479", .inForce, []⟩
+noncomputable def «s948» : Sec := ⟨"/us/ca/code/tshc/s948", .inForce, []⟩
+noncomputable def «s9480» : Sec := ⟨"/us/ca/code/tshc/s9480", .inForce, []⟩
+noncomputable def «s9481» : Sec := ⟨"/us/ca/code/tshc/s9481", .inForce, []⟩
+noncomputable def «s949» : Sec := ⟨"/us/ca/code/tshc/s949", .inForce, []⟩
+noncomputable def «s95» : Sec := ⟨"/us/ca/code/tshc/s95", .inForce, []⟩
+noncomputable def «s95.5» : Sec := ⟨"/us/ca/code/tshc/s95.5", .inForce, []⟩
+noncomputable def «s95.6» : Sec := ⟨"/us/ca/code/tshc/s95.6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce)]⟩
+noncomputable def «s950» : Sec := ⟨"/us/ca/code/tshc/s950", .inForce, []⟩
+noncomputable def «s9500» : Sec := ⟨"/us/ca/code/tshc/s9500", .inForce, []⟩
+noncomputable def «s9501» : Sec := ⟨"/us/ca/code/tshc/s9501", .inForce, []⟩
+noncomputable def «s9502» : Sec := ⟨"/us/ca/code/tshc/s9502", .inForce, []⟩
+noncomputable def «s9503» : Sec := ⟨"/us/ca/code/tshc/s9503", .inForce, []⟩
+noncomputable def «s9504» : Sec := ⟨"/us/ca/code/tshc/s9504", .inForce, []⟩
+noncomputable def «s9505» : Sec := ⟨"/us/ca/code/tshc/s9505", .inForce, []⟩
+noncomputable def «s9506» : Sec := ⟨"/us/ca/code/tshc/s9506", .inForce, []⟩
+noncomputable def «s9507» : Sec := ⟨"/us/ca/code/tshc/s9507", .inForce, []⟩
+noncomputable def «s9508» : Sec := ⟨"/us/ca/code/tshc/s9508", .inForce, []⟩
+noncomputable def «s9509» : Sec := ⟨"/us/ca/code/tshc/s9509", .inForce, []⟩
+noncomputable def «s951» : Sec := ⟨"/us/ca/code/tshc/s951", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s9510» : Sec := ⟨"/us/ca/code/tshc/s9510", .inForce, []⟩
+noncomputable def «s9511» : Sec := ⟨"/us/ca/code/tshc/s9511", .inForce, []⟩
+noncomputable def «s9512» : Sec := ⟨"/us/ca/code/tshc/s9512", .inForce, []⟩
+noncomputable def «s9513» : Sec := ⟨"/us/ca/code/tshc/s9513", .inForce, []⟩
+noncomputable def «s9514» : Sec := ⟨"/us/ca/code/tshc/s9514", .inForce, []⟩
+noncomputable def «s9515» : Sec := ⟨"/us/ca/code/tshc/s9515", .inForce, []⟩
+noncomputable def «s9516» : Sec := ⟨"/us/ca/code/tshc/s9516", .inForce, []⟩
+noncomputable def «s9517» : Sec := ⟨"/us/ca/code/tshc/s9517", .inForce, []⟩
+noncomputable def «s9518» : Sec := ⟨"/us/ca/code/tshc/s9518", .inForce, []⟩
+noncomputable def «s9519» : Sec := ⟨"/us/ca/code/tshc/s9519", .inForce, []⟩
+noncomputable def «s9519.5» : Sec := ⟨"/us/ca/code/tshc/s9519.5", .inForce, []⟩
+noncomputable def «s952» : Sec := ⟨"/us/ca/code/tshc/s952", .inForce, []⟩
+noncomputable def «s9520» : Sec := ⟨"/us/ca/code/tshc/s9520", .inForce, []⟩
+noncomputable def «s9521» : Sec := ⟨"/us/ca/code/tshc/s9521", .inForce, []⟩
+noncomputable def «s9522» : Sec := ⟨"/us/ca/code/tshc/s9522", .inForce, []⟩
+noncomputable def «s9523» : Sec := ⟨"/us/ca/code/tshc/s9523", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s9524» : Sec := ⟨"/us/ca/code/tshc/s9524", .inForce, []⟩
+noncomputable def «s9525» : Sec := ⟨"/us/ca/code/tshc/s9525", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce)]⟩
+noncomputable def «s9526» : Sec := ⟨"/us/ca/code/tshc/s9526", .inForce, []⟩
+noncomputable def «s9527» : Sec := ⟨"/us/ca/code/tshc/s9527", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s9528» : Sec := ⟨"/us/ca/code/tshc/s9528", .inForce, []⟩
+noncomputable def «s9529» : Sec := ⟨"/us/ca/code/tshc/s9529", .inForce, []⟩
+noncomputable def «s953» : Sec := ⟨"/us/ca/code/tshc/s953", .inForce, []⟩
+noncomputable def «s9530» : Sec := ⟨"/us/ca/code/tshc/s9530", .inForce, []⟩
+noncomputable def «s9531» : Sec := ⟨"/us/ca/code/tshc/s9531", .inForce, []⟩
+noncomputable def «s9532» : Sec := ⟨"/us/ca/code/tshc/s9532", .inForce, []⟩
+noncomputable def «s9533» : Sec := ⟨"/us/ca/code/tshc/s9533", .inForce, []⟩
+noncomputable def «s9534» : Sec := ⟨"/us/ca/code/tshc/s9534", .inForce, []⟩
+noncomputable def «s9534.5» : Sec := ⟨"/us/ca/code/tshc/s9534.5", .inForce, []⟩
+noncomputable def «s9535» : Sec := ⟨"/us/ca/code/tshc/s9535", .inForce, []⟩
+noncomputable def «s9536» : Sec := ⟨"/us/ca/code/tshc/s9536", .inForce, []⟩
+noncomputable def «s9537» : Sec := ⟨"/us/ca/code/tshc/s9537", .inForce, []⟩
+noncomputable def «s9538» : Sec := ⟨"/us/ca/code/tshc/s9538", .inForce, []⟩
+noncomputable def «s9539» : Sec := ⟨"/us/ca/code/tshc/s9539", .inForce, []⟩
+noncomputable def «s954» : Sec := ⟨"/us/ca/code/tshc/s954", .inForce, []⟩
+noncomputable def «s954.5» : Sec := ⟨"/us/ca/code/tshc/s954.5", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s954.6» : Sec := ⟨"/us/ca/code/tshc/s954.6", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/a", .inForce), ("c/b", .inForce)]⟩
+noncomputable def «s9540» : Sec := ⟨"/us/ca/code/tshc/s9540", .inForce, []⟩
+noncomputable def «s9541» : Sec := ⟨"/us/ca/code/tshc/s9541", .inForce, []⟩
+noncomputable def «s9542» : Sec := ⟨"/us/ca/code/tshc/s9542", .inForce, []⟩
+noncomputable def «s9543» : Sec := ⟨"/us/ca/code/tshc/s9543", .inForce, []⟩
+noncomputable def «s9544» : Sec := ⟨"/us/ca/code/tshc/s9544", .inForce, []⟩
+noncomputable def «s9545» : Sec := ⟨"/us/ca/code/tshc/s9545", .inForce, []⟩
+noncomputable def «s9546» : Sec := ⟨"/us/ca/code/tshc/s9546", .inForce, []⟩
+noncomputable def «s9547» : Sec := ⟨"/us/ca/code/tshc/s9547", .inForce, []⟩
+noncomputable def «s9548» : Sec := ⟨"/us/ca/code/tshc/s9548", .inForce, []⟩
+noncomputable def «s96» : Sec := ⟨"/us/ca/code/tshc/s96", .inForce, []⟩
+noncomputable def «s960» : Sec := ⟨"/us/ca/code/tshc/s960", .inForce, []⟩
+noncomputable def «s960.5» : Sec := ⟨"/us/ca/code/tshc/s960.5", .inForce, []⟩
+noncomputable def «s960.6» : Sec := ⟨"/us/ca/code/tshc/s960.6", .inForce, []⟩
+noncomputable def «s9600» : Sec := ⟨"/us/ca/code/tshc/s9600", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("a/5", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s9601» : Sec := ⟨"/us/ca/code/tshc/s9601", .inForce, []⟩
+noncomputable def «s9601.5» : Sec := ⟨"/us/ca/code/tshc/s9601.5", .inForce, []⟩
+noncomputable def «s9602» : Sec := ⟨"/us/ca/code/tshc/s9602", .inForce, []⟩
+noncomputable def «s9603» : Sec := ⟨"/us/ca/code/tshc/s9603", .inForce, []⟩
+noncomputable def «s9604» : Sec := ⟨"/us/ca/code/tshc/s9604", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s9605» : Sec := ⟨"/us/ca/code/tshc/s9605", .inForce, []⟩
+noncomputable def «s9606» : Sec := ⟨"/us/ca/code/tshc/s9606", .inForce, []⟩
+noncomputable def «s9607» : Sec := ⟨"/us/ca/code/tshc/s9607", .inForce, []⟩
+noncomputable def «s9607.5» : Sec := ⟨"/us/ca/code/tshc/s9607.5", .inForce, []⟩
+noncomputable def «s9608» : Sec := ⟨"/us/ca/code/tshc/s9608", .inForce, []⟩
+noncomputable def «s9609» : Sec := ⟨"/us/ca/code/tshc/s9609", .inForce, []⟩
+noncomputable def «s9610» : Sec := ⟨"/us/ca/code/tshc/s9610", .inForce, []⟩
+noncomputable def «s9611» : Sec := ⟨"/us/ca/code/tshc/s9611", .inForce, []⟩
+noncomputable def «s9612» : Sec := ⟨"/us/ca/code/tshc/s9612", .inForce, []⟩
+noncomputable def «s9613» : Sec := ⟨"/us/ca/code/tshc/s9613", .inForce, []⟩
+noncomputable def «s9614» : Sec := ⟨"/us/ca/code/tshc/s9614", .inForce, []⟩
+noncomputable def «s9615» : Sec := ⟨"/us/ca/code/tshc/s9615", .inForce, []⟩
+noncomputable def «s9616» : Sec := ⟨"/us/ca/code/tshc/s9616", .inForce, []⟩
+noncomputable def «s9617» : Sec := ⟨"/us/ca/code/tshc/s9617", .inForce, []⟩
+noncomputable def «s9618» : Sec := ⟨"/us/ca/code/tshc/s9618", .inForce, []⟩
+noncomputable def «s9619» : Sec := ⟨"/us/ca/code/tshc/s9619", .inForce, []⟩
+noncomputable def «s9620» : Sec := ⟨"/us/ca/code/tshc/s9620", .inForce, []⟩
+noncomputable def «s9622» : Sec := ⟨"/us/ca/code/tshc/s9622", .inForce, []⟩
+noncomputable def «s964» : Sec := ⟨"/us/ca/code/tshc/s964", .inForce, []⟩
+noncomputable def «s965» : Sec := ⟨"/us/ca/code/tshc/s965", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s966» : Sec := ⟨"/us/ca/code/tshc/s966", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «s967» : Sec := ⟨"/us/ca/code/tshc/s967", .inForce, []⟩
+noncomputable def «s968» : Sec := ⟨"/us/ca/code/tshc/s968", .inForce, []⟩
+noncomputable def «s969» : Sec := ⟨"/us/ca/code/tshc/s969", .inForce, []⟩
+noncomputable def «s969.5» : Sec := ⟨"/us/ca/code/tshc/s969.5", .inForce, []⟩
+noncomputable def «s969.6» : Sec := ⟨"/us/ca/code/tshc/s969.6", .inForce, []⟩
+noncomputable def «s97» : Sec := ⟨"/us/ca/code/tshc/s97", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/2/A", .inForce), ("a/2/B", .inForce), ("a/2/C", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("a/5", .inForce), ("a/6", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("f/1", .inForce), ("f/2", .inForce), ("f/3", .inForce), ("g", .inForce), ("g/1", .inForce), ("g/2", .inForce), ("h", .inForce), ("i", .inForce)]⟩
+noncomputable def «s97.01» : Sec := ⟨"/us/ca/code/tshc/s97.01", .inForce, [("a", .inForce)]⟩
+noncomputable def «s97.1» : Sec := ⟨"/us/ca/code/tshc/s97.1", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «s970.5» : Sec := ⟨"/us/ca/code/tshc/s970.5", .inForce, []⟩
+noncomputable def «s9700» : Sec := ⟨"/us/ca/code/tshc/s9700", .inForce, []⟩
+noncomputable def «s9701» : Sec := ⟨"/us/ca/code/tshc/s9701", .inForce, []⟩
+noncomputable def «s9702» : Sec := ⟨"/us/ca/code/tshc/s9702", .inForce, []⟩
+noncomputable def «s9703» : Sec := ⟨"/us/ca/code/tshc/s9703", .inForce, []⟩
+noncomputable def «s9704» : Sec := ⟨"/us/ca/code/tshc/s9704", .inForce, []⟩
+noncomputable def «s9705» : Sec := ⟨"/us/ca/code/tshc/s9705", .inForce, []⟩
+noncomputable def «s9706» : Sec := ⟨"/us/ca/code/tshc/s9706", .inForce, []⟩
+noncomputable def «s9707» : Sec := ⟨"/us/ca/code/tshc/s9707", .inForce, []⟩
+noncomputable def «s971» : Sec := ⟨"/us/ca/code/tshc/s971", .inForce, []⟩
+noncomputable def «s972» : Sec := ⟨"/us/ca/code/tshc/s972", .inForce, []⟩
+noncomputable def «s973» : Sec := ⟨"/us/ca/code/tshc/s973", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s974» : Sec := ⟨"/us/ca/code/tshc/s974", .inForce, []⟩
+noncomputable def «s975» : Sec := ⟨"/us/ca/code/tshc/s975", .inForce, []⟩
+noncomputable def «s976» : Sec := ⟨"/us/ca/code/tshc/s976", .inForce, []⟩
+noncomputable def «s977» : Sec := ⟨"/us/ca/code/tshc/s977", .inForce, []⟩
+noncomputable def «s978» : Sec := ⟨"/us/ca/code/tshc/s978", .inForce, []⟩
+noncomputable def «s979» : Sec := ⟨"/us/ca/code/tshc/s979", .inForce, []⟩
+noncomputable def «s982» : Sec := ⟨"/us/ca/code/tshc/s982", .inForce, []⟩
+noncomputable def «s985» : Sec := ⟨"/us/ca/code/tshc/s985", .inForce, []⟩
+noncomputable def «s989» : Sec := ⟨"/us/ca/code/tshc/s989", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s990» : Sec := ⟨"/us/ca/code/tshc/s990", .inForce, []⟩
+noncomputable def «s991» : Sec := ⟨"/us/ca/code/tshc/s991", .inForce, []⟩
+
+namespace S15
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s947», «s9475», «s9476», «s9477», «s9478», «s9479», «s948», «s9480», «s9481», «s949», «s95», «s95.5», «s95.6», «s950», «s9500», «s9501», «s9502», «s9503», «s9504», «s9505», «s9506», «s9507», «s9508», «s9509», «s951», «s9510», «s9511», «s9512», «s9513», «s9514», «s9515», «s9516», «s9517», «s9518», «s9519», «s9519.5», «s952», «s9520», «s9521», «s9522», «s9523», «s9524», «s9525», «s9526», «s9527», «s9528», «s9529», «s953», «s9530», «s9531», «s9532», «s9533», «s9534», «s9534.5», «s9535», «s9536», «s9537», «s9538», «s9539», «s954», «s954.5», «s954.6», «s9540», «s9541», «s9542», «s9543», «s9544», «s9545», «s9546», «s9547», «s9548», «s96», «s960», «s960.5», «s960.6», «s9600», «s9601», «s9601.5», «s9602», «s9603», «s9604», «s9605», «s9606», «s9607», «s9607.5», «s9608», «s9609», «s9610», «s9611», «s9612», «s9613», «s9614», «s9615», «s9616», «s9617», «s9618», «s9619», «s9620», «s9622», «s964», «s965», «s966», «s967», «s968», «s969», «s969.5», «s969.6», «s97», «s97.01», «s97.1», «s970.5», «s9700», «s9701», «s9702», «s9703», «s9704», «s9705», «s9706», «s9707», «s971», «s972», «s973», «s974», «s975», «s976», «s977», «s978», «s979», «s982», «s985», «s989», «s990», «s991»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ca/code/tshc/s", "/us/ca/code/tshc/s946", "", secs,
+  [⟨"947", ["947"]⟩, ⟨"9475", ["9475"]⟩, ⟨"9476", ["9476"]⟩, ⟨"9477", ["9477"]⟩, ⟨"9478", ["9478"]⟩, ⟨"9479", ["9479"]⟩, ⟨"948", ["948"]⟩, ⟨"9480", ["9480"]⟩, ⟨"9481", ["9481"]⟩, ⟨"949", ["949"]⟩, ⟨"95", ["95", "95.5", "95.6"]⟩, ⟨"950", ["950"]⟩, ⟨"9500", ["9500"]⟩, ⟨"9501", ["9501"]⟩, ⟨"9502", ["9502"]⟩, ⟨"9503", ["9503"]⟩, ⟨"9504", ["9504"]⟩, ⟨"9505", ["9505"]⟩, ⟨"9506", ["9506"]⟩, ⟨"9507", ["9507"]⟩, ⟨"9508", ["9508"]⟩, ⟨"9509", ["9509"]⟩, ⟨"951", ["951"]⟩, ⟨"9510", ["9510"]⟩, ⟨"9511", ["9511"]⟩, ⟨"9512", ["9512"]⟩, ⟨"9513", ["9513"]⟩, ⟨"9514", ["9514"]⟩, ⟨"9515", ["9515"]⟩, ⟨"9516", ["9516"]⟩, ⟨"9517", ["9517"]⟩, ⟨"9518", ["9518"]⟩, ⟨"9519", ["9519", "9519.5"]⟩, ⟨"952", ["952"]⟩, ⟨"9520", ["9520"]⟩, ⟨"9521", ["9521"]⟩, ⟨"9522", ["9522"]⟩, ⟨"9523", ["9523"]⟩, ⟨"9524", ["9524"]⟩, ⟨"9525", ["9525"]⟩, ⟨"9526", ["9526"]⟩, ⟨"9527", ["9527"]⟩, ⟨"9528", ["9528"]⟩, ⟨"9529", ["9529"]⟩, ⟨"953", ["953"]⟩, ⟨"9530", ["9530"]⟩, ⟨"9531", ["9531"]⟩, ⟨"9532", ["9532"]⟩, ⟨"9533", ["9533"]⟩, ⟨"9534", ["9534", "9534.5"]⟩, ⟨"9535", ["9535"]⟩, ⟨"9536", ["9536"]⟩, ⟨"9537", ["9537"]⟩, ⟨"9538", ["9538"]⟩, ⟨"9539", ["9539"]⟩, ⟨"954", ["954", "954.5", "954.6"]⟩, ⟨"9540", ["9540"]⟩, ⟨"9541", ["9541"]⟩, ⟨"9542", ["9542"]⟩, ⟨"9543", ["9543"]⟩, ⟨"9544", ["9544"]⟩, ⟨"9545", ["9545"]⟩, ⟨"9546", ["9546"]⟩, ⟨"9547", ["9547"]⟩, ⟨"9548", ["9548"]⟩, ⟨"96", ["96"]⟩, ⟨"960", ["960", "960.5", "960.6"]⟩, ⟨"9600", ["9600"]⟩, ⟨"9601", ["9601", "9601.5"]⟩, ⟨"9602", ["9602"]⟩, ⟨"9603", ["9603"]⟩, ⟨"9604", ["9604"]⟩, ⟨"9605", ["9605"]⟩, ⟨"9606", ["9606"]⟩, ⟨"9607", ["9607", "9607.5"]⟩, ⟨"9608", ["9608"]⟩, ⟨"9609", ["9609"]⟩, ⟨"9610", ["9610"]⟩, ⟨"9611", ["9611"]⟩, ⟨"9612", ["9612"]⟩, ⟨"9613", ["9613"]⟩, ⟨"9614", ["9614"]⟩, ⟨"9615", ["9615"]⟩, ⟨"9616", ["9616"]⟩, ⟨"9617", ["9617"]⟩, ⟨"9618", ["9618"]⟩, ⟨"9619", ["9619"]⟩, ⟨"9620", ["9620"]⟩, ⟨"9622", ["9622"]⟩, ⟨"964", ["964"]⟩, ⟨"965", ["965"]⟩, ⟨"966", ["966"]⟩, ⟨"967", ["967"]⟩, ⟨"968", ["968"]⟩, ⟨"969", ["969", "969.5", "969.6"]⟩, ⟨"97", ["97", "97.01", "97.1"]⟩, ⟨"970", ["970.5"]⟩, ⟨"9700", ["9700"]⟩, ⟨"9701", ["9701"]⟩, ⟨"9702", ["9702"]⟩, ⟨"9703", ["9703"]⟩, ⟨"9704", ["9704"]⟩, ⟨"9705", ["9705"]⟩, ⟨"9706", ["9706"]⟩, ⟨"9707", ["9707"]⟩, ⟨"971", ["971"]⟩, ⟨"972", ["972"]⟩, ⟨"973", ["973"]⟩, ⟨"974", ["974"]⟩, ⟨"975", ["975"]⟩, ⟨"976", ["976"]⟩, ⟨"977", ["977"]⟩, ⟨"978", ["978"]⟩, ⟨"979", ["979"]⟩, ⟨"982", ["982"]⟩, ⟨"985", ["985"]⟩, ⟨"989", ["989"]⟩, ⟨"990", ["990"]⟩, ⟨"991", ["991"]⟩], by decide +kernel⟩
+end S15
+
+end States.CA.Code.Tshc

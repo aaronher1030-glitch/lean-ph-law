@@ -1,0 +1,10 @@
+import States.CA.Code.Tpcc.C0
+import States.CA.Code.Tpcc.Index
+import States.CA.Code.Tpcc.R0
+import States.CA.Code.Tpcc.R1
+import States.CA.Code.Tpcc.S0
+import States.CA.Code.Tpcc.S1
+import States.CA.Code.Tpcc.S2
+import States.CA.Code.Tpcc.S3
+import States.CA.Code.Tpcc.S4
+import States.CA.Code.Tpcc.S5

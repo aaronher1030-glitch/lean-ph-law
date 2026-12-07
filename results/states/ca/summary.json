@@ -1,0 +1,205 @@
+{
+ "state": "ca",
+ "name": "California",
+ "sections": 162611,
+ "sections_in_force": 161454,
+ "subdivisions": 593778,
+ "references_proved": 264922,
+ "references_section_level": 2951,
+ "rules": 690261,
+ "faults": 11983,
+ "by_family": {
+  "reference": 3484,
+  "structure": 127,
+  "text": 2528,
+  "logic": 152,
+  "currency": 5692
+ },
+ "by_basis": {
+  "proved": 3109,
+  "mechanical": 2077,
+  "reading": 6797
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 2038
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 3654
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 34
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 27
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 68
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 2979
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 51
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 31
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 150
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 7
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 266
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 14
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 5
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 33
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 14
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 8
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 52
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 13
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 633
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 191
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 10
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 1681
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Mon.zip",
+   "format": "pubinfo (tab-separated tables + CAML XML)",
+   "fetched": "2026-12-07",
+   "current_through": "weekly snapshot of 2026-11-30",
+   "notes": "law tables only (CODES, LAW_SECTION, LAW_TOC, LAW_TOC_SECTIONS); the 29 codes"
+  },
+  {
+   "corpus": "const",
+   "url": "https://downloads.leginfo.legislature.ca.gov/pubinfo_daily_Mon.zip",
+   "format": "pubinfo",
+   "fetched": "2026-12-07",
+   "current_through": "weekly snapshot of 2026-11-30",
+   "notes": "law code CONS"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "California Code of Regulations: the official host (govt.westlaw.com/calregs) answers automated requests with a JavaScript challenge; no official bulk copy"
+  }
+ ]
+}

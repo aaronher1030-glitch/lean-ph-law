@@ -1,0 +1,16 @@
+import States.CA.Code.Tcorp.C0
+import States.CA.Code.Tcorp.Index
+import States.CA.Code.Tcorp.R0
+import States.CA.Code.Tcorp.R1
+import States.CA.Code.Tcorp.R2
+import States.CA.Code.Tcorp.R3
+import States.CA.Code.Tcorp.R4
+import States.CA.Code.Tcorp.S0
+import States.CA.Code.Tcorp.S1
+import States.CA.Code.Tcorp.S2
+import States.CA.Code.Tcorp.S3
+import States.CA.Code.Tcorp.S4
+import States.CA.Code.Tcorp.S5
+import States.CA.Code.Tcorp.S6
+import States.CA.Code.Tcorp.S7
+import States.CA.Code.Tcorp.S8

@@ -1,0 +1,14 @@
+import States.CA.Rules.Code.Tfam.N0
+import States.CA.Rules.Code.Tfam.N1
+import States.CA.Rules.Code.Tfam.N10
+import States.CA.Rules.Code.Tfam.N11
+import States.CA.Rules.Code.Tfam.N12
+import States.CA.Rules.Code.Tfam.N13
+import States.CA.Rules.Code.Tfam.N2
+import States.CA.Rules.Code.Tfam.N3
+import States.CA.Rules.Code.Tfam.N4
+import States.CA.Rules.Code.Tfam.N5
+import States.CA.Rules.Code.Tfam.N6
+import States.CA.Rules.Code.Tfam.N7
+import States.CA.Rules.Code.Tfam.N8
+import States.CA.Rules.Code.Tfam.N9
