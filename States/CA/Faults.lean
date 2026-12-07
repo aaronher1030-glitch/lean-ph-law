@@ -1,3 +1,4 @@
+import States.CA.Faults.AuthorityMissing.F0
 import States.CA.Faults.Circular.F0
 import States.CA.Faults.CompilerFlagged.F0
 import States.CA.Faults.ConflictingDefinition.F0
@@ -88,6 +89,7 @@ import States.CA.Faults.Expired.F53
 import States.CA.Faults.Expired.F54
 import States.CA.Faults.Expired.F55
 import States.CA.Faults.Expired.F56
+import States.CA.Faults.Expired.F57
 import States.CA.Faults.Expired.F6
 import States.CA.Faults.Expired.F7
 import States.CA.Faults.Expired.F8
@@ -98,11 +100,10 @@ import States.CA.Faults.MissingWord.F1
 import States.CA.Faults.MissingWord.F2
 import States.CA.Faults.MissingWord.F3
 import States.CA.Faults.MissingWord.F4
-import States.CA.Faults.MissingWord.F5
-import States.CA.Faults.MissingWord.F6
 import States.CA.Faults.NumericInconsistency.F0
 import States.CA.Faults.Punctuation.F0
 import States.CA.Faults.Punctuation.F1
+import States.CA.Faults.Punctuation.F2
 import States.CA.Faults.RefToInactive.F0
 import States.CA.Faults.RefToInactive.F1
 import States.CA.Faults.Typo.F0
@@ -114,6 +115,7 @@ import States.CA.Faults.Typo.F13
 import States.CA.Faults.Typo.F14
 import States.CA.Faults.Typo.F15
 import States.CA.Faults.Typo.F16
+import States.CA.Faults.Typo.F17
 import States.CA.Faults.Typo.F2
 import States.CA.Faults.Typo.F3
 import States.CA.Faults.Typo.F4
@@ -127,4 +129,3 @@ import States.CA.Faults.UnbalancedParens.F1
 import States.CA.Faults.UndefinedTerm.F0
 import States.CA.Faults.WrongReference.F0
 import States.CA.Faults.WrongReference.F1
-import States.CA.Faults.WrongReference.F2

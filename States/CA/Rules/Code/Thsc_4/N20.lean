@@ -1572,8 +1572,9 @@ noncomputable def c_s1358_146 : Coverage :=
     ⟨⟨x108, "4", some 3⟩, [⟨.effect, "mass marketing group coverage", "included with individual plan contracts", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x108, "5", some 4⟩, [⟨.duty, "health care service plan", "include dividends with health care costs", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x108, "6", some 5⟩, [⟨.prohibition, "health care service plan", "adjust costs or charges for reserves", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x108, "_1", some 6⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+    ⟨⟨x108, "_1", some 6⟩, [], true⟩,
+    ⟨⟨x108, "_1/1", some 7⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
 
 noncomputable def c_s1358_15 : Coverage :=
   ⟨x109, [

@@ -1265,8 +1265,11 @@ noncomputable def c_s14021_53 : Coverage :=
     ⟨⟨x73, "2", some 1⟩, [⟨.effect, "expense data", "include housing-related expenses", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x73, "3", some 2⟩, [⟨.effect, "expense data", "include transportation costs", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x73, "4", some 3⟩, [⟨.effect, "expense data", "note insurance coverage", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x73, "_1", some 4⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4]⟩
+    ⟨⟨x73, "_1", some 4⟩, [], true⟩,
+    ⟨⟨x73, "_1/1", some 5⟩, [⟨.effect, "amount box", "indicates client fee from scale", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x73, "_1/2", some 6⟩, [⟨.effect, "adjusted fee box", "filled only if differing fee", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x73, "_1/3", some 7⟩, [⟨.duty, "provider", "provide reason if adjusted", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
 
 noncomputable def c_s14021_6 : Coverage :=
   ⟨x74, [

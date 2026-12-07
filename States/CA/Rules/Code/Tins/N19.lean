@@ -777,11 +777,12 @@ noncomputable def c_s10295_4 : Coverage :=
         ⟨.duty, "actuary", "certify benefit ratio <= 10%", [], [], "", "<= 10%", "", [], ""⟩], true⟩,
     ⟨⟨x50, "i/2", some 10⟩, [], true⟩,
     ⟨⟨x50, "i/_1", some 11⟩, [], true⟩,
+    ⟨⟨x50, "i/_1/1", some 12⟩, [], false⟩,
     ⟨⟨x50, "i/_2", some 13⟩, [], true⟩,
     ⟨⟨x50, "c/2", some 17⟩, [⟨.duty, "actuary", "comply with applicable laws ASOPs", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x50, "c/3", some 18⟩, [⟨.duty, "company", "review assumptions annually", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x50, "c/4", some 19⟩, [⟨.prohibition, "company", "charge premium ratio exceeding 10%", [], [], "", "<= 10%", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 13, some 17, some 18, some 19]⟩
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 17, some 18, some 19]⟩
 
 noncomputable def c_s10295_5 : Coverage :=
   ⟨x51, [

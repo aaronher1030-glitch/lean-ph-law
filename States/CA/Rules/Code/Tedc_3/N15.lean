@@ -543,15 +543,25 @@ noncomputable def c_s41207_6 : Coverage :=
 
 noncomputable def c_s41207_2004_08_11 : Coverage :=
   ⟨x31, [
-    ⟨⟨x31, "a", some 0⟩, [], false⟩,
-    ⟨⟨x31, "b", some 1⟩, [], false⟩,
-    ⟨⟨x31, "c", some 2⟩, [], false⟩,
-    ⟨⟨x31, "d", some 3⟩, [], false⟩,
-    ⟨⟨x31, "d/1", some 6⟩, [], false⟩,
-    ⟨⟨x31, "d/2", some 7⟩, [], false⟩,
-    ⟨⟨x31, "e", some 8⟩, [], false⟩,
-    ⟨⟨x31, "f", some 11⟩, [], false⟩,
-    ⟨⟨x31, "g", some 12⟩, [], false⟩],
+    ⟨⟨x31, "a", some 0⟩, [⟨.duty, "Superintendent and Director of Finance", "determine outstanding minimum funding obligation balance", [], [], "by January 1, 2006", "", "1995-96 to 2003-04 years", [], ""⟩,
+        ⟨.duty, "Director of Finance", "notify Governor and Legislature of outstanding balances", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "notification by Director of Finance", "does not constitute Section 41206 certification", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "b", some 1⟩, [⟨.duty, "Controller", "determine outstanding balance and notify officials", ["joint determination not made timely"], [], "on or before March 1, 2006", "", "", [], ""⟩,
+        ⟨.effect, "notification by Controller", "does not constitute Section 41206 certification", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "c", some 2⟩, [⟨.definition, "outstanding balance of minimum funding obligation", "excess of required support over applied amount", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "d", some 3⟩, [⟨.appropriation, "Controller", "$150,000,000 annually appropriated from General Fund", [], [], "commencing 2006-07 fiscal year", "$150,000,000 annually", "", [], ""⟩,
+        ⟨.procedure, "General Fund appropriation", "continues until appropriations equal total outstanding balance", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "d/1", some 6⟩, [⟨.procedure, "Controller", "allocate funds reflecting ADA to FTES proportion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "d/2", some 7⟩, [⟨.procedure, "Controller", "allocate funds based on annual attendance information", [], ["otherwise provided pursuant to subdivision (g)"], "August 15 annually from 2006-07", "", "", [], ""⟩,
+        ⟨.definition, "school district", "includes county office of education, charter school", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "e", some 8⟩, [⟨.effect, "amounts appropriated and allocated", "applied to outstanding balance in chronological order", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "computation data and total owed amount", "deemed certified for Section 41206 purposes", ["owed amounts fully appropriated and allocated"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "f", some 11⟩, [⟨.effect, "funding received by districts", "deemed paid in satisfaction of mandate claims", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Controller", "audit claim and reduce amounts owed", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Controller", "apply amounts against unpaid mandate claims chronologically", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Controller", "report offset amounts to LEAs, Finance, Legislature", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "governing board of district", "expend excess funds for one-time purposes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x31, "g", some 12⟩, [⟨.power, "Legislature", "specify in statute other one-time purposes", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 11, some 12]⟩
 
 noncomputable def c_s41208 : Coverage :=

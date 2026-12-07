@@ -863,8 +863,11 @@ noncomputable def c_s53814 : Coverage :=
     ⟨⟨x93, "a", some 0⟩, [⟨.establishment, "construction account", "created within fund", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x93, "b", some 1⟩, [⟨.establishment, "revenue account", "created within fund", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x93, "c", some 2⟩, [⟨.establishment, "sinking fund account", "created within fund", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x93, "_1", some 3⟩, [⟨.duty, "board", "set aside money for sinking fund", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3]⟩
+    ⟨⟨x93, "_1", some 3⟩, [⟨.duty, "board", "set aside money for sinking fund", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "_1/a", some 4⟩, [⟨.duty, "board", "pay certificate interest from sinking fund", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "_1/b", some 5⟩, [⟨.duty, "board", "pay certificate principal from sinking fund", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "_1/c", some 6⟩, [⟨.duty, "board", "pay certificate redemption value", [], ["resolution provides otherwise"], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
 
 noncomputable def c_s53831 : Coverage :=
   ⟨x94, [

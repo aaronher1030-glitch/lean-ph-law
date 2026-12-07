@@ -445,8 +445,10 @@ noncomputable def c_s16019 : Coverage :=
         ⟨.effect, "apportioned property", "declared property of state", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x47, "a", some 0⟩, [⟨.duty, "Director of General Services", "issue release of interest", ["authorized by board"], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x47, "b", some 1⟩, [⟨.duty, "Director of General Services", "issue disclaimer of interest", ["board consent not required"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x47, "_1", some 2⟩, [], true⟩],
-    [none, some 0, some 1, some 2]⟩
+    ⟨⟨x47, "_1", some 2⟩, [], true⟩,
+    ⟨⟨x47, "_1/a", some 3⟩, [⟨.duty, "Director of General Services", "file release of certificate", ["district pays all amounts"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x47, "_1/b", some 4⟩, [⟨.effect, "personal property title", "reverts to school district", ["district pays all amounts"], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4]⟩
 
 noncomputable def c_s16020 : Coverage :=
   ⟨x48, [

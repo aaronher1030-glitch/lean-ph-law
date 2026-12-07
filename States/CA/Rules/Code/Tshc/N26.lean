@@ -327,11 +327,25 @@ noncomputable def c_s253_2 : Coverage :=
     ⟨⟨x33, "g", some 6⟩, [⟨.effect, "freeway system", "includes Route 1 segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x33, "h", some 7⟩, [⟨.effect, "freeway system", "includes Route 1 2 3 segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x33, "_1", some 8⟩, [], true⟩,
+    ⟨⟨x33, "_1/a", some 9⟩, [⟨.effect, "freeway system", "includes Route 4 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_1/b", some 10⟩, [⟨.effect, "freeway system", "includes Route 4 segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x33, "_2", some 11⟩, [], true⟩,
+    ⟨⟨x33, "_2/a", some 12⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_2/b", some 13⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_2/c", some 14⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_2/d", some 15⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_2/e", some 16⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_2/f", some 17⟩, [⟨.effect, "freeway system", "includes Route 12 segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x33, "_3", some 18⟩, [], true⟩,
+    ⟨⟨x33, "_3/a", some 19⟩, [⟨.effect, "freeway system", "includes Route 13 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_3/b", some 20⟩, [⟨.effect, "freeway system", "includes Route 13 segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x33, "_4", some 21⟩, [], true⟩,
-    ⟨⟨x33, "_5", some 24⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11, some 18, some 21, some 24]⟩
+    ⟨⟨x33, "_4/a", some 22⟩, [⟨.effect, "freeway system", "includes Route 16 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_4/b", some 23⟩, [⟨.effect, "freeway system", "includes Route 16 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_5", some 24⟩, [], true⟩,
+    ⟨⟨x33, "_5/a", some 25⟩, [⟨.effect, "freeway system", "includes Route 17 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x33, "_5/b", some 26⟩, [⟨.effect, "freeway system", "includes Route 17 20 segments", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26]⟩
 
 noncomputable def c_s253_3 : Coverage :=
   ⟨x34, [
@@ -339,13 +353,24 @@ noncomputable def c_s253_3 : Coverage :=
     ⟨⟨x34, "a", some 0⟩, [⟨.effect, "freeway and expressway system", "includes Route 22 Studebaker to 405", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "b", some 1⟩, [⟨.effect, "freeway and expressway system", "includes Route 22 405 to 55", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "_1", some 2⟩, [], true⟩,
+    ⟨⟨x34, "_1/a", some 3⟩, [⟨.effect, "freeway and expressway system", "includes Route 23 101 to 118", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_1/b", some 4⟩, [⟨.effect, "freeway and expressway system", "includes Route 23 118 to 126", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "_2", some 5⟩, [], true⟩,
+    ⟨⟨x34, "_2/a", some 6⟩, [⟨.effect, "freeway and expressway system", "includes Route 25 180 to 156", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_2/b", some 7⟩, [⟨.effect, "freeway and expressway system", "includes Routes 25 and 26 segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "_3", some 8⟩, [], true⟩,
+    ⟨⟨x34, "_3/a", some 9⟩, [⟨.effect, "freeway and expressway system", "includes Route 29 80 to Napa", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_3/b", some 10⟩, [⟨.effect, "freeway and expressway system", "includes Route 29 Napa-Lake to 20", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "_4", some 11⟩, [], true⟩,
-    ⟨⟨x34, "c", some 14⟩, [], false⟩,
+    ⟨⟨x34, "_4/a", some 12⟩, [⟨.effect, "freeway and expressway system", "includes Route 33 101 to 150", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_4/b", some 13⟩, [⟨.effect, "freeway and expressway system", "includes Route 33 150 to 166", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_4/c", some 14⟩, [⟨.effect, "freeway and expressway system", "includes Routes 33, 35, 36, 38, 39", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x34, "_5", some 15⟩, [], true⟩,
-    ⟨⟨x34, "d", some 19⟩, [], false⟩],
-    [none, some 0, some 1, some 2, some 5, some 8, some 11, some 14, some 15, some 19]⟩
+    ⟨⟨x34, "_5/a", some 16⟩, [⟨.effect, "freeway and expressway system", "includes Route 41 1 to 101", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_5/b", some 17⟩, [⟨.effect, "freeway and expressway system", "includes Route 41 46 to 99", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_5/c", some 18⟩, [⟨.effect, "freeway and expressway system", "includes Route 41 99 to 180", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x34, "_5/d", some 19⟩, [⟨.effect, "freeway and expressway system", "includes Routes 41, 43, and 45", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
 
 noncomputable def c_s253_4 : Coverage :=
   ⟨x35, [
@@ -356,8 +381,11 @@ noncomputable def c_s253_4 : Coverage :=
     ⟨⟨x35, "d", some 3⟩, [⟨.effect, "freeway and expressway system", "includes specified route segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x35, "e", some 4⟩, [⟨.effect, "freeway and expressway system", "includes specified route segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x35, "f", some 5⟩, [⟨.effect, "freeway and expressway system", "includes specified route segments", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x35, "_1", some 6⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+    ⟨⟨x35, "_1", some 6⟩, [], true⟩,
+    ⟨⟨x35, "_1/a", some 7⟩, [], false⟩,
+    ⟨⟨x35, "_1/b", some 8⟩, [], false⟩,
+    ⟨⟨x35, "_1/c", some 9⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9]⟩
 
 noncomputable def c_s253_5 : Coverage :=
   ⟨x36, [
@@ -367,11 +395,21 @@ noncomputable def c_s253_5 : Coverage :=
     ⟨⟨x36, "c", some 2⟩, [], true⟩,
     ⟨⟨x36, "d", some 3⟩, [], true⟩,
     ⟨⟨x36, "_1", some 4⟩, [⟨.effect, "Routes 84 86 91", "included in freeway system", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x36, "e", some 9⟩, [], false⟩,
+    ⟨⟨x36, "_1/a", some 5⟩, [], false⟩,
+    ⟨⟨x36, "_1/b", some 6⟩, [], false⟩,
+    ⟨⟨x36, "_1/c", some 7⟩, [], false⟩,
+    ⟨⟨x36, "_1/d", some 8⟩, [], false⟩,
+    ⟨⟨x36, "_1/e", some 9⟩, [], false⟩,
     ⟨⟨x36, "_2", some 10⟩, [⟨.effect, "Routes 92 94 95", "included in freeway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "_2/a", some 11⟩, [], false⟩,
+    ⟨⟨x36, "_2/b", some 12⟩, [], false⟩,
     ⟨⟨x36, "_3", some 13⟩, [⟨.effect, "Route 99", "included in freeway system", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x36, "_4", some 16⟩, [⟨.effect, "Routes 101 110", "included in freeway system", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 9, some 10, some 13, some 16]⟩
+    ⟨⟨x36, "_3/a", some 14⟩, [], false⟩,
+    ⟨⟨x36, "_3/b", some 15⟩, [], false⟩,
+    ⟨⟨x36, "_4", some 16⟩, [⟨.effect, "Routes 101 110", "included in freeway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x36, "_4/a", some 17⟩, [], false⟩,
+    ⟨⟨x36, "_4/b", some 18⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18]⟩
 
 noncomputable def c_s253_6 : Coverage :=
   ⟨x37, [
@@ -380,10 +418,19 @@ noncomputable def c_s253_6 : Coverage :=
     ⟨⟨x37, "b", some 1⟩, [⟨.effect, "freeway and expressway system", "include Route 111 Brawley segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x37, "c", some 2⟩, [⟨.effect, "freeway and expressway system", "include Route 111 Palm Springs segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x37, "_1", some 3⟩, [], true⟩,
+    ⟨⟨x37, "_1/a", some 4⟩, [⟨.effect, "freeway and expressway system", "include Route 116 Forestville segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_1/b", some 5⟩, [⟨.effect, "freeway and expressway system", "include Route 116 Petaluma segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x37, "_2", some 6⟩, [], true⟩,
+    ⟨⟨x37, "_2/a", some 7⟩, [⟨.effect, "freeway and expressway system", "include Route 120 Mossdale segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_2/b", some 8⟩, [⟨.effect, "freeway and expressway system", "include Route 120 Yosemite segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x37, "_3", some 9⟩, [], true⟩,
-    ⟨⟨x37, "_4", some 13⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 6, some 9, some 13]⟩
+    ⟨⟨x37, "_3/a", some 10⟩, [⟨.effect, "freeway and expressway system", "include Route 128 Navarro River segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_3/b", some 11⟩, [⟨.effect, "freeway and expressway system", "include Route 128 Cloverdale segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_3/c", some 12⟩, [⟨.effect, "freeway and expressway system", "include Route 128 Calistoga segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_4", some 13⟩, [], true⟩,
+    ⟨⟨x37, "_4/a", some 14⟩, [⟨.effect, "freeway and expressway system", "include Route 132 Vernalis segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x37, "_4/b", some 15⟩, [⟨.effect, "freeway and expressway system", "include Route 132 Modesto segment", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15]⟩
 
 noncomputable def c_s253_7 : Coverage :=
   ⟨x38, [
@@ -391,10 +438,16 @@ noncomputable def c_s253_7 : Coverage :=
     ⟨⟨x38, "a", some 0⟩, [⟨.effect, "freeway and expressway system", "Route 160 segment included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x38, "b", some 1⟩, [⟨.effect, "freeway and expressway system", "Route 160 segment included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x38, "_1", some 2⟩, [⟨.effect, "freeway and expressway system", "Route 166, 168, 170 included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_1/a", some 3⟩, [⟨.effect, "freeway and expressway system", "Route 166 segment included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_1/b", some 4⟩, [⟨.effect, "freeway and expressway system", "Route 166 segment included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x38, "_2", some 5⟩, [⟨.effect, "freeway and expressway system", "Route 178 segments included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_2/a", some 6⟩, [⟨.effect, "freeway and expressway system", "Route 178 segment included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_2/b", some 7⟩, [⟨.effect, "freeway and expressway system", "Route 178 segment included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x38, "_3", some 8⟩, [⟨.effect, "freeway and expressway system", "Routes 180, 190, 193, 198", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x38, "c", some 11⟩, [], false⟩],
-    [none, some 0, some 1, some 2, some 5, some 8, some 11]⟩
+    ⟨⟨x38, "_3/a", some 9⟩, [⟨.effect, "freeway and expressway system", "Route 180 segment included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_3/b", some 10⟩, [⟨.effect, "freeway and expressway system", "Route 180 segment included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x38, "_3/c", some 11⟩, [⟨.effect, "freeway and expressway system", "Route 180 segment included", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11]⟩
 
 noncomputable def c_s253_8 : Coverage :=
   ⟨x39, [

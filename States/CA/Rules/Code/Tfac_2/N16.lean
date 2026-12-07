@@ -754,8 +754,10 @@ noncomputable def c_s34564 : Coverage :=
     ⟨⟨x104, "b", some 1⟩, [⟨.definition, "unauthorized person", "person not in statutory compliance", [], [], "", "", "", [], ""⟩,
         ⟨.penalty, "unauthorized person", "Penal Code punishment", ["obliterating registered brand", "unless: owner or brand registrant"], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x104, "c", some 2⟩, [⟨.definition, "unauthorized person", "person without consented temporary possession", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x104, "_1", some 3⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3]⟩
+    ⟨⟨x104, "_1", some 3⟩, [], true⟩,
+    ⟨⟨x104, "_1/a", some 4⟩, [], false⟩,
+    ⟨⟨x104, "_1/b", some 5⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5]⟩
 
 noncomputable def c_s34565 : Coverage :=
   ⟨x105, [

@@ -785,35 +785,25 @@ noncomputable def c_s89090 : Coverage :=
     ⟨⟨x25, "c/_1", some 28⟩, [], true⟩,
     ⟨⟨x25, "c/_2", some 29⟩, [], true⟩,
     ⟨⟨x25, "c/_3", some 30⟩, [], true⟩,
-    ⟨⟨x25, "c/3", some 33⟩, [], true⟩,
+    ⟨⟨x25, "c/_3/1", some 31⟩, [], false⟩,
+    ⟨⟨x25, "c/_3/2", some 32⟩, [], false⟩,
+    ⟨⟨x25, "c/_3/3", some 33⟩, [], false⟩,
     ⟨⟨x25, "c/_4", some 34⟩, [], true⟩,
-    ⟨⟨x25, "c/3/A", some 36⟩, [⟨.effect, "trustees and associations", "examples do not violate subdivision", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "trustees and associations", "examples do not violate subdivision", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/3/B/i", some 38⟩, [⟨.duty, "trustees and associations", "include form in student solicitation", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "include form in student solicitation", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/3/B/ii", some 39⟩, [⟨.duty, "alumni association", "include form in magazine annually", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "alumni association", "include form in magazine annually", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/3/B/iii", some 40⟩, [⟨.duty, "alumni association", "include form link on website", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "alumni association", "include form link on website", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/3/B/iv", some 41⟩, [⟨.duty, "trustees and associations", "send form to alumni", [], [], "by January 1, 2006", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "send form to alumni", [], [], "by January 1, 2006", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/3/B/v", some 42⟩, [⟨.duty, "trustees and associations", "send form electronically annually", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "send form electronically annually", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/4", some 43⟩, [⟨.duty, "trustees and associations", "provide two cost-free reply means", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "provide two cost-free reply means", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/5/A", some 45⟩, [⟨.right, "alumnus", "direct info not disclosed", [], [], "at any time", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "comply with nondisclosure direction", [], [], "within 45 days of receipt", "", "", [], ""⟩,
-        ⟨.right, "alumnus", "direct info not disclosed", [], [], "at any time", "", "", [], ""⟩,
-        ⟨.duty, "trustees and associations", "comply with nondisclosure direction", [], [], "within 45 days of receipt", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/5/B", some 46⟩, [⟨.permission, "trustees and associations", "disclose info under other laws", [], [], "", "", "", [], ""⟩,
-        ⟨.permission, "trustees and associations", "disclose info under other laws", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x25, "c/6", some 47⟩, [⟨.permission, "trustees and associations", "provide joint notice", [], [], "", "", "", [], ""⟩,
-        ⟨.permission, "trustees and associations", "provide joint notice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x25, "c/_4/3/A", some 36⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/3/B/i", some 38⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/3/B/ii", some 39⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/3/B/iii", some 40⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/3/B/iv", some 41⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/3/B/v", some 42⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/4", some 43⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/5/A", some 45⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/5/B", some 46⟩, [], false⟩,
+    ⟨⟨x25, "c/_4/6", some 47⟩, [], false⟩,
     ⟨⟨x25, "d", some 48⟩, [⟨.definition, "auxiliary organization", "defined in Section 89901", [], [], "", "", "", [], ""⟩,
         ⟨.definition, "auxiliary organization", "defined in Section 89901", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x25, "e", some 49⟩, [⟨.prohibition, "person", "release social security numbers", [], [], "", "", "", [], ""⟩,
         ⟨.prohibition, "person", "release social security numbers", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 33, some 34, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49]⟩
+    [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49]⟩
 
 noncomputable def c_s89200 : Coverage :=
   ⟨x26, [
@@ -1716,7 +1706,7 @@ noncomputable def c_s89700_1 : Coverage :=
 noncomputable def all : List Coverage := [c_s88810, c_s88815, c_s88820, c_s88821, c_s88822, c_s88920, c_s88921, c_s88922, c_s88930, c_s88931, c_s88932, c_s8900, c_s89000, c_s89001, c_s89002, c_s8901, c_s8901_5, c_s89030, c_s89030_1, c_s89030_5, c_s89070_10, c_s89070_15, c_s89070_20, c_s89080, c_s89084, c_s89090, c_s89200, c_s89210, c_s89212, c_s89220, c_s89221, c_s89222, c_s89225, c_s89226, c_s89240, c_s89241, c_s89250, c_s89251, c_s89252, c_s89260, c_s89260_3, c_s89260_5, c_s89267, c_s89267_3, c_s89267_5, c_s89270, c_s89280, c_s89281, c_s89290, c_s89291, c_s89295, c_s89297, c_s89297_1, c_s89300, c_s89301, c_s89302, c_s89305, c_s89305_1, c_s89305_4, c_s89310, c_s89320, c_s89330, c_s89331, c_s89332, c_s89340, c_s89341, c_s89342, c_s89400, c_s89401, c_s89402, c_s89410, c_s89411, c_s89412, c_s89420, c_s89422, c_s89424, c_s89430, c_s89432, c_s89434, c_s89440, c_s89450, c_s89451, c_s89452, c_s89455, c_s8950, c_s89500, c_s89500_7, c_s89501, c_s8951, c_s8952_5, c_s89529, c_s89529_01, c_s89529_02, c_s89529_15, c_s89529_16, c_s89529_17, c_s89530, c_s89531, c_s89532, c_s89550, c_s89551, c_s89552, c_s89560, c_s89561, c_s89562, c_s89570, c_s89571, c_s89572, c_s89600, c_s89601, c_s89602, c_s89610, c_s89611, c_s89612, c_s89620, c_s89621, c_s89622, c_s8970, c_s89700, c_s89700_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
 theorem ok0 : [c_s88810, c_s88815, c_s88820, c_s88821, c_s88822, c_s88920, c_s88921, c_s88922, c_s88930, c_s88931, c_s88932, c_s8900, c_s89000, c_s89001, c_s89002, c_s8901].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s8901_5, c_s89030, c_s89030_1, c_s89030_5, c_s89070_10, c_s89070_15, c_s89070_20, c_s89080, c_s89084, c_s89090, c_s89200, c_s89210, c_s89212, c_s89220, c_s89221, c_s89222, c_s89225, c_s89226, c_s89240, c_s89241, c_s89250, c_s89251, c_s89252, c_s89260, c_s89260_3, c_s89260_5, c_s89267, c_s89267_3, c_s89267_5, c_s89270, c_s89280, c_s89281, c_s89290, c_s89291, c_s89295, c_s89297, c_s89297_1, c_s89300, c_s89301, c_s89302, c_s89305, c_s89305_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s89305_4, c_s89310, c_s89320, c_s89330, c_s89331, c_s89332, c_s89340, c_s89341, c_s89342, c_s89400, c_s89401, c_s89402, c_s89410, c_s89411, c_s89412, c_s89420, c_s89422, c_s89424, c_s89430, c_s89432, c_s89434, c_s89440, c_s89450, c_s89451, c_s89452, c_s89455, c_s8950, c_s89500, c_s89500_7, c_s89501, c_s8951, c_s8952_5, c_s89529, c_s89529_01, c_s89529_02, c_s89529_15, c_s89529_16, c_s89529_17, c_s89530, c_s89531, c_s89532, c_s89550, c_s89551, c_s89552, c_s89560, c_s89561, c_s89562, c_s89570, c_s89571, c_s89572, c_s89600, c_s89601, c_s89602, c_s89610, c_s89611, c_s89612, c_s89620, c_s89621, c_s89622, c_s8970, c_s89700, c_s89700_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s8901_5, c_s89030, c_s89030_1, c_s89030_5, c_s89070_10, c_s89070_15, c_s89070_20, c_s89080, c_s89084, c_s89090, c_s89200, c_s89210, c_s89212, c_s89220, c_s89221, c_s89222, c_s89225, c_s89226, c_s89240, c_s89241, c_s89250, c_s89251, c_s89252, c_s89260, c_s89260_3, c_s89260_5, c_s89267, c_s89267_3, c_s89267_5, c_s89270, c_s89280, c_s89281, c_s89290, c_s89291, c_s89295, c_s89297, c_s89297_1, c_s89300, c_s89301, c_s89302, c_s89305].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s89305_1, c_s89305_4, c_s89310, c_s89320, c_s89330, c_s89331, c_s89332, c_s89340, c_s89341, c_s89342, c_s89400, c_s89401, c_s89402, c_s89410, c_s89411, c_s89412, c_s89420, c_s89422, c_s89424, c_s89430, c_s89432, c_s89434, c_s89440, c_s89450, c_s89451, c_s89452, c_s89455, c_s8950, c_s89500, c_s89500_7, c_s89501, c_s8951, c_s8952_5, c_s89529, c_s89529_01, c_s89529_02, c_s89529_15, c_s89529_16, c_s89529_17, c_s89530, c_s89531, c_s89532, c_s89550, c_s89551, c_s89552, c_s89560, c_s89561, c_s89562, c_s89570, c_s89571, c_s89572, c_s89600, c_s89601, c_s89602, c_s89610, c_s89611, c_s89612, c_s89620, c_s89621, c_s89622, c_s8970, c_s89700, c_s89700_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end States.CA.Rules.Code.Tedc_1.N10

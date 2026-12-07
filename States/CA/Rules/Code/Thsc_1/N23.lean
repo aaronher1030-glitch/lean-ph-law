@@ -1083,17 +1083,18 @@ noncomputable def c_s1569_58 : Coverage :=
 
 noncomputable def c_s1569_59 : Coverage :=
   ⟨x58, [
-    ⟨⟨x58, "a/1", some 1⟩, [], false⟩,
-    ⟨⟨x58, "a/2", some 2⟩, [], false⟩,
-    ⟨⟨x58, "b", some 3⟩, [], false⟩,
-    ⟨⟨x58, "b/1", some 4⟩, [], false⟩,
-    ⟨⟨x58, "b/2", some 5⟩, [], false⟩,
-    ⟨⟨x58, "c", some 6⟩, [], false⟩,
-    ⟨⟨x58, "c/1", some 7⟩, [], false⟩,
-    ⟨⟨x58, "c/2", some 8⟩, [], false⟩,
-    ⟨⟨x58, "d", some 9⟩, [], false⟩,
-    ⟨⟨x58, "e", some 10⟩, [], false⟩,
-    ⟨⟨x58, "f", some 11⟩, [], false⟩],
+    ⟨⟨x58, "a/1", some 1⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["prior license revoked or rescinded within two years"], [], "within preceding two years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "a/2", some 2⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["prior approval certificate revoked within two years"], [], "within preceding two years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "b", some 3⟩, [], true⟩,
+    ⟨⟨x58, "b/1", some 4⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["applicant petitioned for hearing", "denial upheld"], [], "until 1 year from decision date", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "b/2", some 5⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["applicant did not petition for hearing"], [], "until 1 year from notification date", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "c", some 6⟩, [], true⟩,
+    ⟨⟨x58, "c/1", some 7⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["applicant petitioned for hearing", "denial upheld"], [], "until 1 year from decision date", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "c/2", some 8⟩, [⟨.duty, "department", "exclude and remove person from licensee leadership", ["applicant did not petition for hearing"], [], "until 1 year from notification date", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "d", some 9⟩, [⟨.effect, "exclusion or removal under section", "not considered exclusion order under specified laws", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "e", some 10⟩, [⟨.power, "department", "not exclude or remove person", ["reasons corrected or no longer existing"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x58, "f", some 11⟩, [⟨.effect, "exclusion from licensed facility", "includes exclusion from resource family", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "department", "impose resource family exclusion pursuant to regulations", [], [], "", "", "", [], ""⟩], true⟩],
     [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11]⟩
 
 noncomputable def c_s1569_60 : Coverage :=

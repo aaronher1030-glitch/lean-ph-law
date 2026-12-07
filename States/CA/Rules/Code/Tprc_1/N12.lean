@@ -848,22 +848,22 @@ noncomputable def c_s9152 : Coverage :=
 
 noncomputable def c_s91520 : Coverage :=
   ⟨x93, [
-    ⟨⟨x93, "", none⟩, [], false⟩,
-    ⟨⟨x93, "a", some 0⟩, [], false⟩,
-    ⟨⟨x93, "b", some 1⟩, [], false⟩,
-    ⟨⟨x93, "c", some 2⟩, [], false⟩,
-    ⟨⟨x93, "d", some 3⟩, [], false⟩,
-    ⟨⟨x93, "e", some 4⟩, [], false⟩,
-    ⟨⟨x93, "f", some 5⟩, [], false⟩,
-    ⟨⟨x93, "g", some 6⟩, [], false⟩,
-    ⟨⟨x93, "h", some 7⟩, [], false⟩,
-    ⟨⟨x93, "i", some 8⟩, [], false⟩,
-    ⟨⟨x93, "j", some 9⟩, [], false⟩,
-    ⟨⟨x93, "k", some 10⟩, [], false⟩,
-    ⟨⟨x93, "l", some 11⟩, [], false⟩,
-    ⟨⟨x93, "m", some 12⟩, [], false⟩,
-    ⟨⟨x93, "n", some 13⟩, [], false⟩,
-    ⟨⟨x93, "o", some 14⟩, [], false⟩],
+    ⟨⟨x93, "", none⟩, [⟨.appropriation, "Natural Resources Agency", "available upon appropriation for fire prevention", [], [], "", "$1,205,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "a", some 0⟩, [⟨.appropriation, "Department of Conservation", "available for Regional Forest and Fire Capacity", [], [], "", "$185,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "b", some 1⟩, [⟨.appropriation, "Natural Resources Agency", "available to implement regional projects", [], [], "", "$170,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "c", some 2⟩, [⟨.appropriation, "Department of Forestry and Fire Protection", "available for Forest Health Program projects", [], [], "", "$175,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "d", some 3⟩, [⟨.appropriation, "Department of Forestry and Fire Protection", "available for local fire prevention grants", [], [], "", "$185,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "e", some 4⟩, [⟨.appropriation, "Department of Forestry and Fire Protection", "available for fire training center", [], [], "", "$25,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "f", some 5⟩, [⟨.appropriation, "Natural Resources Agency", "available for forest health watershed improvement", [], [], "", "$200,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "g", some 6⟩, [⟨.appropriation, "Natural Resources Agency", "available for fuel reduction and defensible space", [], [], "", "$50,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "h", some 7⟩, [⟨.appropriation, "Sierra Nevada Conservancy", "available for watershed improvement and forest health", [], [], "", "$33,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "i", some 8⟩, [⟨.appropriation, "California Tahoe Conservancy", "available for watershed improvement and forest health", [], [], "", "$25,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "j", some 9⟩, [⟨.appropriation, "Santa Monica Mountains Conservancy", "available for watershed improvement and wildfire resilience", [], [], "", "$33,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "k", some 10⟩, [⟨.appropriation, "State Coastal Conservancy", "available for watershed improvement and wildfire resilience", [], [], "", "$33,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "l", some 11⟩, [⟨.appropriation, "San Gabriel and Lower LA Rivers Conservancy", "available for watershed improvement and wildfire resilience", [], [], "", "$33,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "m", some 12⟩, [⟨.appropriation, "San Diego Rivers Conservancy", "available for watershed improvement and wildfire resilience", [], [], "", "$25,500,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "n", some 13⟩, [⟨.appropriation, "Wildfire Conservancy", "available to improve firefighter safety and resilience", [], [], "", "$15,000,000", "", [], ""⟩], true⟩,
+    ⟨⟨x93, "o", some 14⟩, [⟨.appropriation, "California Fire Foundation", "available for vegetation mitigation and firefighter safety", [], [], "", "$15,000,000", "", [], ""⟩], true⟩],
     [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14]⟩
 
 noncomputable def c_s9153 : Coverage :=

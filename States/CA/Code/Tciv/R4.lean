@@ -123,6 +123,8 @@ namespace States.CA.Code.Tciv.Refs4
 open UsLaw States.CA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s3439.08», "f/2", some 18⟩, ⟨«s3439.08», "f/4", some 20⟩⟩,
+  ⟨⟨«s3439.08», "f/2", some 18⟩, ⟨«s3439.08», "b", some 1⟩⟩,
   ⟨⟨«s3439.08», "f/2", some 18⟩, ⟨«s3439.08», "c", some 8⟩⟩,
   ⟨⟨«s3439.08», "f/3", some 19⟩, ⟨«s3439.08», "b", some 1⟩⟩,
   ⟨⟨«s3439.08», "f/4", some 20⟩, ⟨«s3439.08», "c", some 8⟩⟩,
@@ -240,12 +242,12 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s1788.18», "h", some 24⟩, ⟨Tpen.«s530.8», "", none⟩⟩,
   ⟨⟨«s1788.18», "i", some 25⟩, ⟨«s1788.2», "h", some 7⟩⟩,
   ⟨⟨«s1788.18», "a", some 0⟩, ⟨«s1788.18», "d", some 18⟩⟩,
-  ⟨⟨«s1788.18», "b", some 3⟩, ⟨«s1788.18», "a/2", some 2⟩⟩,
-  ⟨⟨«s1788.18», "c", some 17⟩, ⟨«s1788.18», "a", some 0⟩⟩,
-  ⟨⟨«s1788.18», "c", some 17⟩, ⟨«s1788.18», "b/2", some 5⟩⟩]
+  ⟨⟨«s1788.18», "b", some 3⟩, ⟨«s1788.18», "a/2", some 2⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s1788.18», "c", some 17⟩, ⟨«s1788.18», "a", some 0⟩⟩,
+  ⟨⟨«s1788.18», "c", some 17⟩, ⟨«s1788.18», "b/2", some 5⟩⟩,
   ⟨⟨«s1788.18», "d", some 18⟩, ⟨«s1788.18», "a", some 0⟩⟩,
   ⟨⟨«s1788.18», "e", some 19⟩, ⟨«s1788.18», "d", some 18⟩⟩,
   ⟨⟨«s1788.18», "f", some 20⟩, ⟨«s1788.18», "a", some 0⟩⟩,
@@ -363,12 +365,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s2923.55», "e", some 17⟩, ⟨«s2923.55», "b/2", some 12⟩⟩,
   ⟨⟨«s2923.55», "f", some 18⟩, ⟨«s2923.55», "b/2", some 12⟩⟩,
   ⟨⟨«s2923.55», "f/1/B", some 21⟩, ⟨«s2923.55», "f/1/A", some 20⟩⟩,
-  ⟨⟨«s2923.55», "f/3", some 28⟩, ⟨«s2923.55», "f/2", some 22⟩⟩,
-  ⟨⟨«s2953.2», "b", some 1⟩, ⟨«s2953.2», "a", some 0⟩⟩,
-  ⟨⟨«s3080.09», "a", some 0⟩, ⟨«s3080.11», "", none⟩⟩]
+  ⟨⟨«s2923.55», "f/3", some 28⟩, ⟨«s2923.55», "f/2", some 22⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s2953.2», "b", some 1⟩, ⟨«s2953.2», "a", some 0⟩⟩,
+  ⟨⟨«s3080.09», "a", some 0⟩, ⟨«s3080.11», "", none⟩⟩,
   ⟨⟨«s3080.09», "b", some 1⟩, ⟨«s3080.05», "", none⟩⟩,
   ⟨⟨«s3439.09», "", none⟩, ⟨«s3439.07», "a", some 0⟩⟩,
   ⟨⟨«s3439.09», "", none⟩, ⟨«s3439.07», "b", some 7⟩⟩,
@@ -486,12 +488,12 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s1940.6», "f/2", some 16⟩, ⟨Tprc_2.«s21063», "", none⟩⟩,
   ⟨⟨«s1940.6», "c", some 8⟩, ⟨«s1940.6», "a", some 0⟩⟩,
   ⟨⟨«s1940.6», "c", some 8⟩, ⟨«s1940.6», "b", some 7⟩⟩,
-  ⟨⟨«s1940.6», "c/1", some 9⟩, ⟨«s1940.6», "a", some 0⟩⟩,
-  ⟨⟨«s1940.6», "c/1", some 9⟩, ⟨«s1940.6», "b", some 7⟩⟩,
-  ⟨⟨«s1940.6», "c/2", some 10⟩, ⟨«s1940.6», "a", some 0⟩⟩]
+  ⟨⟨«s1940.6», "c/1", some 9⟩, ⟨«s1940.6», "a", some 0⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s1940.6», "c/1", some 9⟩, ⟨«s1940.6», "b", some 7⟩⟩,
+  ⟨⟨«s1940.6», "c/2", some 10⟩, ⟨«s1940.6», "a", some 0⟩⟩,
   ⟨⟨«s1940.6», "c/2", some 10⟩, ⟨«s1940.6», "b", some 7⟩⟩,
   ⟨⟨«s1954.211», "a", some 0⟩, ⟨«s1954.210», "a", some 0⟩⟩,
   ⟨⟨«s1954.211», "a", some 0⟩, ⟨«s1954», "", none⟩⟩,
@@ -609,12 +611,12 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s1633.12», "c", some 2⟩, ⟨«s1633.12», "a", some 0⟩⟩,
   ⟨⟨«s1633.12», "d", some 3⟩, ⟨«s1633.12», "a", some 0⟩⟩,
   ⟨⟨«s1633.12», "e", some 4⟩, ⟨«s1633.12», "a", some 0⟩⟩,
-  ⟨⟨«s1633.12», "f", some 5⟩, ⟨«s1633.12», "a", some 0⟩⟩,
-  ⟨⟨«s1689.12», "", none⟩, ⟨«s1689.5», "", none⟩⟩,
-  ⟨⟨«s1708.9», "b/1", some 4⟩, ⟨Tpen.«s626.8», "a", some 0⟩⟩]
+  ⟨⟨«s1633.12», "f", some 5⟩, ⟨«s1633.12», "a", some 0⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s1689.12», "", none⟩, ⟨«s1689.5», "", none⟩⟩,
+  ⟨⟨«s1708.9», "b/1", some 4⟩, ⟨Tpen.«s626.8», "a", some 0⟩⟩,
   ⟨⟨«s1708.9», "b/1", some 4⟩, ⟨Thsc_1.«s1250», "", none⟩⟩,
   ⟨⟨«s1708.9», "c", some 9⟩, ⟨«s1708.9», "a", some 0⟩⟩,
   ⟨⟨«s1708.9», "c", some 9⟩, ⟨«s1708.9», "a/1", some 1⟩⟩,
@@ -732,12 +734,12 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s55», "", none⟩, ⟨«s54.1», "", none⟩⟩,
   ⟨⟨«s56.11», "a", some 0⟩, ⟨«s56.10», "a", some 0⟩⟩,
   ⟨⟨«s56.11», "a", some 0⟩, ⟨«s56.10», "b", some 1⟩⟩,
-  ⟨⟨«s56.11», "a", some 0⟩, ⟨«s56.10», "c", some 15⟩⟩,
-  ⟨⟨«s56.11», "b/3/D", some 11⟩, ⟨Tprob.«s24», "", none⟩⟩,
-  ⟨⟨«s56.11», "b/3/D", some 11⟩, ⟨Tprob.«s58», "", none⟩⟩]
+  ⟨⟨«s56.11», "a", some 0⟩, ⟨«s56.10», "c", some 15⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s56.11», "b/3/D", some 11⟩, ⟨Tprob.«s24», "", none⟩⟩,
+  ⟨⟨«s56.11», "b/3/D", some 11⟩, ⟨Tprob.«s58», "", none⟩⟩,
   ⟨⟨«s56.11», "b/8", some 16⟩, ⟨Thsc_5.«s1370.6», "", none⟩⟩,
   ⟨⟨«s714.6», "b/1", some 2⟩, ⟨Tgov_5.«s12956.2», "", none⟩⟩,
   ⟨⟨«s714.6», "b/2/B", some 5⟩, ⟨Tgov_5.«s12956.2», "b", some 4⟩⟩,
@@ -855,12 +857,12 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s1798.145», "p", some 95⟩, ⟨«s1798.105», "", none⟩⟩,
   ⟨⟨«s1798.145», "p", some 95⟩, ⟨«s1798.106», "", none⟩⟩,
   ⟨⟨«s1798.145», "p", some 95⟩, ⟨«s1798.110», "", none⟩⟩,
-  ⟨⟨«s1798.145», "p", some 95⟩, ⟨«s1798.115», "", none⟩⟩,
-  ⟨⟨«s1798.145», "q/1", some 97⟩, ⟨«s1798.105», "", none⟩⟩,
-  ⟨⟨«s1798.145», "q/1", some 97⟩, ⟨Tedc_1.«s49073.1», "d", some 16⟩⟩]
+  ⟨⟨«s1798.145», "p", some 95⟩, ⟨«s1798.115», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s1798.145», "q/1", some 97⟩, ⟨«s1798.105», "", none⟩⟩,
+  ⟨⟨«s1798.145», "q/1", some 97⟩, ⟨Tedc_1.«s49073.1», "d", some 16⟩⟩,
   ⟨⟨«s1798.145», "q/2", some 98⟩, ⟨«s1798.110», "", none⟩⟩,
   ⟨⟨«s1798.145», "r", some 102⟩, ⟨«s1798.105», "", none⟩⟩,
   ⟨⟨«s1798.145», "r", some 102⟩, ⟨«s1798.120», "", none⟩⟩,
@@ -978,12 +980,12 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s8024», "b", some 1⟩, ⟨Tlab.«s1773.1», "", none⟩⟩,
   ⟨⟨«s8024», "c", some 2⟩, ⟨«s8024», "b", some 1⟩⟩,
   ⟨⟨«s43.92», "a", some 0⟩, ⟨Tevid.«s1010», "", none⟩⟩,
-  ⟨⟨«s43.92», "b", some 1⟩, ⟨«s43.92», "a", some 0⟩⟩,
-  ⟨⟨«s55.1», "", none⟩, ⟨«s54», "", none⟩⟩,
-  ⟨⟨«s55.1», "", none⟩, ⟨«s54.1», "", none⟩⟩]
+  ⟨⟨«s43.92», "b", some 1⟩, ⟨«s43.92», "a", some 0⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s55.1», "", none⟩, ⟨«s54», "", none⟩⟩,
+  ⟨⟨«s55.1», "", none⟩, ⟨«s54.1», "", none⟩⟩,
   ⟨⟨«s714.7», "b", some 1⟩, ⟨«s714.7», "a", some 0⟩⟩,
   ⟨⟨«s731.13», "e", some 4⟩, ⟨«s731.06», "", none⟩⟩,
   ⟨⟨«s798.14», "c", some 2⟩, ⟨«s798.15», "c", some 2⟩⟩,
@@ -1101,12 +1103,12 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s3319», "b", some 1⟩, ⟨«s3319», "a", some 0⟩⟩,
   ⟨⟨«s3338», "", none⟩, ⟨«s3336», "", none⟩⟩,
   ⟨⟨«s3439.14», "c", some 2⟩, ⟨«s3439.06», "", none⟩⟩,
-  ⟨⟨«s3439.14», "b", some 1⟩, ⟨«s3439.14», "a", some 0⟩⟩,
-  ⟨⟨«s4135», "", none⟩, ⟨«s4250», "", none⟩⟩,
-  ⟨⟨«s4135», "", none⟩, ⟨«s4255», "", none⟩⟩]
+  ⟨⟨«s3439.14», "b", some 1⟩, ⟨«s3439.14», "a", some 0⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s4135», "", none⟩, ⟨«s4250», "", none⟩⟩,
+  ⟨⟨«s4135», "", none⟩, ⟨«s4255», "", none⟩⟩,
   ⟨⟨«s4745», "a", some 0⟩, ⟨«s4150», "", none⟩⟩,
   ⟨⟨«s4745», "f/1/C", some 11⟩, ⟨«s4745», "f/3", some 18⟩⟩,
   ⟨⟨«s4745», "g", some 20⟩, ⟨«s4745», "h", some 21⟩⟩,
@@ -1224,12 +1226,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s2924.3», "a", some 0⟩, ⟨«s2924.3», "c", some 7⟩⟩,
   ⟨⟨«s2924.3», "a/2", some 2⟩, ⟨«s2924.3», "a/1", some 1⟩⟩,
   ⟨⟨«s2924.3», "a/3", some 3⟩, ⟨«s2924.3», "a/1", some 1⟩⟩,
-  ⟨⟨«s2924.3», "a/3", some 3⟩, ⟨«s2924.3», "a/2", some 2⟩⟩,
-  ⟨⟨«s2924.3», "b", some 4⟩, ⟨«s2924.3», "a", some 0⟩⟩,
-  ⟨⟨«s2924.3», "c", some 7⟩, ⟨«s2924.3», "a/1", some 1⟩⟩]
+  ⟨⟨«s2924.3», "a/3", some 3⟩, ⟨«s2924.3», "a/2", some 2⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s2924.3», "b", some 4⟩, ⟨«s2924.3», "a", some 0⟩⟩,
+  ⟨⟨«s2924.3», "c", some 7⟩, ⟨«s2924.3», "a/1", some 1⟩⟩,
   ⟨⟨«s2924.3», "c", some 7⟩, ⟨«s2924.3», "a/2", some 2⟩⟩,
   ⟨⟨«s2982.10», "b/4", some 5⟩, ⟨Tveh.«s400», "", none⟩⟩,
   ⟨⟨«s2982.10», "b/5", some 6⟩, ⟨Tveh.«s38010», "", none⟩⟩,
@@ -1347,9 +1349,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s1812.635», "b/1", some 2⟩, ⟨«s1812.632», "", none⟩⟩,
   ⟨⟨«s1812.635», "d", some 5⟩, ⟨«s1791», "o", some 16⟩⟩,
   ⟨⟨«s1939.29», "", none⟩, ⟨«s1939.21», "", none⟩⟩,
-  ⟨⟨«s1939.29», "", none⟩, ⟨«s1939.35», "", none⟩⟩,
-  ⟨⟨«s1939.29», "", none⟩, ⟨«s1939.37», "", none⟩⟩,
-  ⟨⟨«s1940.10», "f", some 12⟩, ⟨«s1954», "", none⟩⟩]
+  ⟨⟨«s1939.29», "", none⟩, ⟨«s1939.35», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.CA.Code.Tciv.Refs4

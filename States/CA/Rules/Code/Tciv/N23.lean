@@ -590,6 +590,8 @@ noncomputable def c_s1917_711 : Coverage :=
         ⟨.exemption, "borrower", "borrower or estate liability limited to value of home", [], [], "", "", "", [], "LIABLE ON THE SHARED APPRECIATION LOAN"⟩], true⟩,
     ⟨⟨x54, "_1", some 6⟩, [⟨.other, "lender", "may illustrate calculation using statutory example", [], [], "", "", "", [], "calculation is illustrated by the following"⟩], true⟩,
     ⟨⟨x54, "_2", some 7⟩, [], true⟩,
+    ⟨⟨x54, "_2/a", some 8⟩, [], false⟩,
+    ⟨⟨x54, "_2/b", some 9⟩, [], false⟩,
     ⟨⟨x54, "_3", some 10⟩, [], true⟩,
     ⟨⟨x54, "_3/A", some 11⟩, [⟨.other, "lender", "home value at time of loan is $150,000", [], [], "", "$150,000", "", [], "Value of home at time of"⟩], true⟩,
     ⟨⟨x54, "_3/B", some 12⟩, [⟨.other, "lender", "estimated home value at life expectancy is $300,000", [], [], "", "$300,000", "", [], "Estimated value of home at end"⟩], true⟩,
@@ -603,7 +605,7 @@ noncomputable def c_s1917_711 : Coverage :=
         ⟨.exemption, "borrower", "actual contingent interest not due on qualifying interspousal transfer", [], [], "", "", "", [], "Actual contingent interest will not become"⟩,
         ⟨.exemption, "borrower", "total loan obligation capped at property value at maturity", [], ["willfully caused damage to the property"], "", "", "", [], "total loan obligation exceed the value"⟩], true⟩,
     ⟨⟨x54, "_4", some 19⟩, [⟨.other, "shared appreciation loan disclosure", "provide disclosure text on calculating contingent interest and frequently asked questions", [], [], "", "", "", [], "Calculating the actual contingent interest. Actual"⟩], true⟩],
-    [some 0, some 1, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
+    [some 0, some 1, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
 
 noncomputable def c_s1917_712 : Coverage :=
   ⟨x55, [

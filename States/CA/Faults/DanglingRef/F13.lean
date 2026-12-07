@@ -4,81 +4,144 @@ import States.CA.Code.Tedc_2.S5
 import States.CA.Code.Tedc_3.S4
 import States.CA.Code.Tgov_1.S12
 import States.CA.Code.Tgov_1.S13
+import States.CA.Code.Tgov_1.S2
 import States.CA.Code.Tgov_1.S8
 import States.CA.Code.Tgov_1.S9
 import States.CA.Code.Tgov_2.S4
+import States.CA.Code.Tgov_2.S5
 import States.CA.Code.Tgov_2.S7
+import States.CA.Code.Tgov_2.S8
 import States.CA.Code.Tgov_3.S1
 import States.CA.Code.Tgov_3.S12
+import States.CA.Code.Tgov_3.S4
+import States.CA.Code.Tgov_3.S5
 import States.CA.Code.Tgov_3.S7
-import States.CA.Code.Tgov_3.S8
 import States.CA.Code.Tgov_4.Index
 import States.CA.Code.Tgov_4.S10
 import States.CA.Code.Tgov_4.S3
+import States.CA.Code.Tgov_4.S4
+import States.CA.Code.Tgov_4.S5
 import States.CA.Code.Tgov_4.S7
 import States.CA.Code.Tgov_4.S8
+import States.CA.Code.Tgov_4.S9
 import States.CA.Code.Tgov_5.Index
 import States.CA.Code.Tgov_5.S0
 import States.CA.Code.Tgov_5.S1
+import States.CA.Code.Tgov_5.S10
 import States.CA.Code.Tgov_5.S11
+import States.CA.Code.Tgov_5.S4
+import States.CA.Code.Tgov_5.S5
+import States.CA.Code.Tgov_5.S6
 import States.CA.Code.Tgov_5.S7
 import States.CA.Code.Tgov_5.S8
 import States.CA.Code.Tgov_5.S9
 import States.CA.Code.Tgov_6.Index
 import States.CA.Code.Tgov_6.S1
 import States.CA.Code.Tgov_6.S2
-import States.CA.Code.Tgov_6.S4
-import States.CA.Code.Thnc.Index
 import States.CA.Code.Thnc.S0
-import States.CA.Code.Thnc.S1
-import States.CA.Code.Thnc.S2
-import States.CA.Code.Thnc.S4
-import States.CA.Code.Thsc_1.Index
-import States.CA.Code.Thsc_1.S2
-import States.CA.Code.Thsc_1.S3
-import States.CA.Code.Thsc_1.S4
-import States.CA.Code.Thsc_1.S5
 import States.CA.Code.Thsc_1.S8
 import States.CA.Code.Thsc_2.S2
-import States.CA.Code.Thsc_2.S4
-import States.CA.Code.Thsc_2.S5
 import States.CA.Code.Thsc_2.S9
-import States.CA.Code.Thsc_3.S5
+import States.CA.Code.Thsc_3.S7
 import States.CA.Code.Thsc_4.S10
-import States.CA.Code.Thsc_4.S3
-import States.CA.Code.Thsc_4.S4
-import States.CA.Code.Thsc_4.S5
 import States.CA.Code.Thsc_5.S1
-import States.CA.Code.Thsc_5.S2
-import States.CA.Code.Thsc_5.S3
 import States.CA.Code.Thsc_5.S4
 import States.CA.Code.Tins.S0
-import States.CA.Code.Tins.S7
 import States.CA.Code.Tprc_1.S13
 import States.CA.Code.Tprc_1.S2
+import States.CA.Code.Tprc_1.S4
 import States.CA.Code.Tprc_1.S7
 import States.CA.Code.Tpuc.S0
 import States.CA.Code.Tpuc.S13
 import States.CA.Code.Tpuc.S4
-import States.CA.Code.Tpuc.S7
-import States.CA.Code.Tpuc.S9
 import States.CA.Code.Trtc.S0
 import States.CA.Code.Trtc.S14
 import States.CA.Code.Trtc.S24
-import States.CA.Code.Trtc.S6
 import States.CA.Code.Trtc.S7
 import States.CA.Code.Tshc.S8
 import States.CA.Code.Tveh.S8
-import States.CA.Code.Twat_1.S1
-import States.CA.Code.Twat_1.S8
-import States.CA.Code.Twat_2.S4
 import States.CA.Code.Twat_2.S5
-import States.CA.Code.Twat_3.S3
+import States.CA.Code.Twic.S12
 import States.CA.Code.Twic.S5
+import States.CA.Code.Twic.S9
 
 namespace States.CA.Faults.DanglingRef.F13
 open UsLaw
 
+/-- /us/ca/code/tgov-4/s27399/c: Government Code section 27399.7 does not exist in the code. -/
+noncomputable def f_0935d0ea1339 : Fault := { id := "0935d0ea1339", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s27399», "c", some 2⟩, words := "27399.7", evidence := .notAmong "27399.7" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 4 1, note := "Government Code section 27399.7 does not exist in the code." }
+/-- /us/ca/code/tgov-1/s16120: Government Code Section 29100.7 was repealed, but Section 16120 still cites it as live law. -/
+noncomputable def f_a844408ed4c7 : Fault := { id := "a844408ed4c7", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_1.«s16120», "", none⟩, words := "29100.7", evidence := .notAmong "29100.7" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29100.7 was repealed, but Section 16120 still cites it as live law." }
+/-- /us/ca/code/tgov-2/s30402/a: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_0143a0700d1f : Fault := { id := "0143a0700d1f", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s30402», "a", some 0⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-3/s25350.55/a/4: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_509365ad7008 : Fault := { id := "509365ad7008", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s25350.55», "a/4", some 4⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-4/s25350.7/a/2: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_40f9c4560b77 : Fault := { id := "40f9c4560b77", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.7», "a/2", some 2⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-4/s25350.7/a/3: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_7e8857574120 : Fault := { id := "7e8857574120", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.7», "a/3", some 3⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-4/s25350.7/b: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_77ffe788d8b1 : Fault := { id := "77ffe788d8b1", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.7», "b", some 4⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-4/s25350.9/a/3: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_50a2283ae5c6 : Fault := { id := "50a2283ae5c6", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.9», "a/3", some 3⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-5/s25350.10/a: Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55. -/
+noncomputable def f_d9aba22a3c0f : Fault := { id := "d9aba22a3c0f", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s25350.10», "a", some 0⟩, words := "Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 was repealed, leaving live references in Sections 30402 and 25350.55." }
+/-- /us/ca/code/tgov-4/s25350.8/a: Government Code Section 29530.5 has been repealed. -/
+noncomputable def f_40a78b14cc3b : Fault := { id := "40a78b14cc3b", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.8», "a", some 0⟩, words := "subdivision (a) of Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 has been repealed." }
+/-- /us/ca/code/tgov-4/s25350.8/b: Government Code Section 29530.5 has been repealed. -/
+noncomputable def f_748341f3e096 : Fault := { id := "748341f3e096", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s25350.8», "b", some 1⟩, words := "subdivision (a) of Section 29530.5", evidence := .notAmong "29530.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29530.5 has been repealed." }
+/-- /us/ca/code/tgov-3/s53060.7/a/7/B: Government Code Section 29550.4 was repealed. -/
+noncomputable def f_8da2dc986567 : Fault := { id := "8da2dc986567", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s53060.7», "a/7/B", some 9⟩, words := "Section 29550.4", evidence := .notAmong "29550.4" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29550.4 was repealed." }
+/-- /us/ca/code/trtc/s10752.2/b: Government Code Section 29553 does not exist, leaving a live allocation reference to a nonexistent section. -/
+noncomputable def f_18e3115097f4 : Fault := { id := "18e3115097f4", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s10752.2», "b", some 1⟩, words := "Sections 29553", evidence := .notAmong "29553" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 29553 does not exist, leaving a live allocation reference to a nonexistent section." }
+/-- /us/ca/code/tgov-2/s29554/g: Section 29553 does not exist in the Government Code. -/
+noncomputable def f_acead8993bc8 : Fault := { id := "acead8993bc8", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s29554», "g", some 13⟩, words := "subdivision (f) of Section 29553", evidence := .notAmong "29553" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Section 29553 does not exist in the Government Code." }
+/-- /us/ca/code/twic/s15000: Government Code § 29805 was repealed and no longer exists. -/
+noncomputable def f_190411e4f5ef : Fault := { id := "190411e4f5ef", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s15000», "", none⟩, words := "29805 of the Government Code", evidence := .notAmong "29805" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code § 29805 was repealed and no longer exists." }
+/-- /us/ca/code/twic/s17601.20/c: Government Code Section 30027 was repealed and no longer exists. -/
+noncomputable def f_ab3583c85337 : Fault := { id := "ab3583c85337", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s17601.20», "c", some 2⟩, words := "subdivision (a) of Section 30027 of the Government Code", evidence := .notAmong "30027" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 30027 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-4/s30028: Government Code section 30027 was repealed. -/
+noncomputable def f_5e8fdca3e7df : Fault := { id := "5e8fdca3e7df", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s30028», "", none⟩, words := "subdivision (c) of Section 30027", evidence := .notAmong "30027" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code section 30027 was repealed." }
+/-- /us/ca/code/tgov-2/s30027.5/f/1/A: Section 30029.2 does not exist in the Government Code. -/
+noncomputable def f_5d9daf2016f1 : Fault := { id := "5d9daf2016f1", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s30027.5», "f/1/A", some 17⟩, words := "Section 30029.2", evidence := .notAmong "30029.2" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Section 30029.2 does not exist in the Government Code." }
+/-- /us/ca/code/tgov-3/s31985: Typo for Section 31904.5 of the Government Code. -/
+noncomputable def f_9b3336fda89e : Fault := { id := "9b3336fda89e", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s31985», "", none⟩, words := "Section 30904.5", evidence := .notAmong "30904.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Typo for Section 31904.5 of the Government Code." }
+/-- /us/ca/code/tgov-4/s31874: Government Code Section 31510.8 was repealed and no longer exists. -/
+noncomputable def f_e2c4fa6c3dee : Fault := { id := "e2c4fa6c3dee", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s31874», "", none⟩, words := "Section 31510.8", evidence := .notAmong "31510.8" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31510.8 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-5/s31789.1: Government Code Section 31510.8 was repealed and no longer exists. -/
+noncomputable def f_156fe772cc09 : Fault := { id := "156fe772cc09", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s31789.1», "", none⟩, words := "Section 31510.8", evidence := .notAmong "31510.8" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31510.8 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-5/s31789.2: Government Code Section 31510.8 was repealed and no longer exists. -/
+noncomputable def f_6e533300b40b : Fault := { id := "6e533300b40b", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s31789.2», "", none⟩, words := "Section 31510.8", evidence := .notAmong "31510.8" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31510.8 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-6/s31681.8/f: Government Code Section 31510.8 was repealed and no longer exists. -/
+noncomputable def f_67a6a2f26436 : Fault := { id := "67a6a2f26436", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_6.«s31681.8», "f", some 8⟩, words := "Section 31510.8", evidence := .notAmong "31510.8" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31510.8 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-2/s31613/a: Section 31580.3 has been repealed. -/
+noncomputable def f_bf5a4748ebfb : Fault := { id := "bf5a4748ebfb", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s31613», "a", some 0⟩, words := "31580.3", evidence := .notAmong "31580.3" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Section 31580.3 has been repealed." }
+/-- /us/ca/code/tgov-2/s31671.05: Government Code Section 31806 still cites repealed Section 31671.01 as live law. -/
+noncomputable def f_50419ee5d7d4 : Fault := { id := "50419ee5d7d4", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s31671.05», "", none⟩, words := "Sections 31671.01", evidence := .notAmong "31671.01" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31806 still cites repealed Section 31671.01 as live law." }
+/-- /us/ca/code/tgov-4/s31806: Government Code Section 31806 still cites repealed Section 31671.01 as live law. -/
+noncomputable def f_c1b5a4eeebbc : Fault := { id := "c1b5a4eeebbc", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s31806», "", none⟩, words := "Section 31671.01", evidence := .notAmong "31671.01" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31806 still cites repealed Section 31671.01 as live law." }
+/-- /us/ca/code/tgov-5/s31676.6: Government Code Section 31676.4 was repealed. -/
+noncomputable def f_f8256906a3f5 : Fault := { id := "f8256906a3f5", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s31676.6», "", none⟩, words := "Section 31676.4", evidence := .notAmong "31676.4" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31676.4 was repealed." }
+/-- /us/ca/code/tgov-4/s31807: Government Code Section 31809 was repealed and no longer exists. -/
+noncomputable def f_234c3f1dff17 : Fault := { id := "234c3f1dff17", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s31807», "", none⟩, words := "Section 31809 of this code", evidence := .notAmong "31809" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31809 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-5/s31815: Government Code Section 31809 was repealed and no longer exists. -/
+noncomputable def f_e5fd46bba870 : Fault := { id := "e5fd46bba870", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s31815», "", none⟩, words := "31809", evidence := .notAmong "31809" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 5 1, note := "Government Code Section 31809 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-5/s65584.3/b/2: Omits 'of the Health and Safety Code'; Government Code has no Section 33334.3. -/
+noncomputable def f_545df16a489f : Fault := { id := "545df16a489f", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s65584.3», "b/2", some 3⟩, words := "Section 33334.3", evidence := .notAmong "33334.3" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Omits 'of the Health and Safety Code'; Government Code has no Section 33334.3." }
+/-- /us/ca/code/tprc-1/s33911: No Government Code Section 33913 exists; should cite Public Resources Code Section 33913. -/
+noncomputable def f_b7b40161af84 : Fault := { id := "b7b40161af84", kind := .danglingRef, site := ⟨States.CA.Code.Tprc_1.«s33911», "", none⟩, words := "Section 33913 of the Government Code", evidence := .notAmong "33913" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "No Government Code Section 33913 exists; should cite Public Resources Code Section 33913." }
+/-- /us/ca/code/tgov-2/s62253/a/1: Omits 'of the Health and Safety Code'; Government Code has no Section 34171. -/
+noncomputable def f_ed0d0fb5c1b3 : Fault := { id := "ed0d0fb5c1b3", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s62253», "a/1", some 1⟩, words := "subdivision (j) of Section 34171", evidence := .notAmong "34171" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Omits 'of the Health and Safety Code'; Government Code has no Section 34171." }
+/-- /us/ca/code/tgov-2/s62253/b/1: Omits 'of the Health and Safety Code'; Government Code has no Section 34171. -/
+noncomputable def f_d00af5c11b62 : Fault := { id := "d00af5c11b62", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_2.«s62253», "b/1", some 7⟩, words := "subdivision (j) of Section 34171", evidence := .notAmong "34171" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Omits 'of the Health and Safety Code'; Government Code has no Section 34171." }
+/-- /us/ca/code/tgov-4/s62005/d: Omits 'of the Health and Safety Code'; Government Code has no Section 34171. -/
+noncomputable def f_b325360d06f8 : Fault := { id := "b325360d06f8", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s62005», "d", some 10⟩, words := "subdivision (j) of Section 34171", evidence := .notAmong "34171" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Omits 'of the Health and Safety Code'; Government Code has no Section 34171." }
+/-- /us/ca/code/tgov-5/s34414: Government Code Section 34331 was repealed and no longer exists. -/
+noncomputable def f_24b7396d81a1 : Fault := { id := "24b7396d81a1", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s34414», "", none⟩, words := "Sections 34331", evidence := .notAmong "34331" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Government Code Section 34331 was repealed and no longer exists." }
+/-- /us/ca/code/tgov-5/s34414: Government Code Section 34332 was repealed. -/
+noncomputable def f_378f7a692264 : Fault := { id := "378f7a692264", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s34414», "", none⟩, words := "34332", evidence := .notAmong "34332" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Government Code Section 34332 was repealed." }
+/-- /us/ca/code/thsc-3/s19829/a: Government Code Section 35441 was repealed and replaced by Government Code Section 57376. -/
+noncomputable def f_4cda46a78c18 : Fault := { id := "4cda46a78c18", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s19829», "a", some 0⟩, words := "Section 35441 of the Government Code", evidence := .notAmong "35441" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Government Code Section 35441 was repealed and replaced by Government Code Section 57376." }
 /-- /us/ca/code/tpuc/s10061/a: Government Code Section 37420.5 was repealed, leaving a live reference to a nonexistent section. -/
 noncomputable def f_babb4d1f0e61 : Fault := { id := "babb4d1f0e61", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s10061», "a", some 0⟩, words := "Section 37420.5 of the Government Code", evidence := .notAmong "37420.5" "/us/ca/code/tgov-4/s" States.CA.Code.Tgov_4.Idx.index 6 1, note := "Government Code Section 37420.5 was repealed, leaving a live reference to a nonexistent section." }
 /-- /us/ca/code/tgov-5/s39576.5: Government Code Section 37903 was repealed and moved to Public Contract Code. -/
@@ -205,94 +268,20 @@ noncomputable def f_e447087d751d : Fault := { id := "e447087d751d", kind := .dan
 noncomputable def f_03fdc2718f85 : Fault := { id := "03fdc2718f85", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s99», "h", some 30⟩, words := "Section 54790.3 of the Government Code", evidence := .notAmong "54790.3" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 54790.3 was repealed in 1985." }
 /-- /us/ca/code/tgov-4/s53395.81/h/3: Typo '55395.8' for Government Code Section 53395.8. -/
 noncomputable def f_59fb32cafd63 : Fault := { id := "59fb32cafd63", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_4.«s53395.81», "h/3", some 28⟩, words := "subdivision (g) of Section 55395.8", evidence := .notAmong "55395.8" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Typo '55395.8' for Government Code Section 53395.8." }
-/-- /us/ca/code/tgov-5/s53355.7: Government Code Section 56037 does not exist; reorganization is defined in Section 56073. -/
-noncomputable def f_639dcca2c50f : Fault := { id := "639dcca2c50f", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s53355.7», "", none⟩, words := "56037", evidence := .notAmong "56037" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56037 does not exist; reorganization is defined in Section 56073." }
-/-- /us/ca/code/tgov-3/s56015: Government Code Section 56133.5 was repealed. -/
-noncomputable def f_536af5280ea8 : Fault := { id := "536af5280ea8", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s56015», "", none⟩, words := "56133.5", evidence := .notAmong "56133.5" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56133.5 was repealed." }
-/-- /us/ca/code/tpuc/s13804: Government Code Section 56250 (District Reorganization Act of 1965) was repealed. -/
-noncomputable def f_fc7f78f9b500 : Fault := { id := "fc7f78f9b500", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s13804», "", none⟩, words := "Section 56250, Government Code", evidence := .notAmong "56250" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56250 (District Reorganization Act of 1965) was repealed." }
-/-- /us/ca/code/tpuc/s17370.2: Government Code Section 56250 (District Reorganization Act of 1965) was repealed. -/
-noncomputable def f_c4612427466b : Fault := { id := "c4612427466b", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s17370.2», "", none⟩, words := "Section 56250, Government Code", evidence := .notAmong "56250" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56250 (District Reorganization Act of 1965) was repealed." }
-/-- /us/ca/code/tpuc/s13886: Government Code Section 56450 (District Reorganization Act of 1965) was repealed. -/
-noncomputable def f_43874ffefe72 : Fault := { id := "43874ffefe72", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s13886», "", none⟩, words := "Section 56450, Government Code", evidence := .notAmong "56450" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56450 (District Reorganization Act of 1965) was repealed." }
-/-- /us/ca/code/tpuc/s17380: Government Code Section 56450 (District Reorganization Act of 1965) was repealed. -/
-noncomputable def f_7379744d43d9 : Fault := { id := "7379744d43d9", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s17380», "", none⟩, words := "Section 56450, Government Code", evidence := .notAmong "56450" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56450 (District Reorganization Act of 1965) was repealed." }
-/-- /us/ca/code/twat-3/s35509: Government Code Section 56470 was repealed and replaced by Section 56886. -/
-noncomputable def f_1a1acba2946d : Fault := { id := "1a1acba2946d", kind := .danglingRef, site := ⟨States.CA.Code.Twat_3.«s35509», "", none⟩, words := "Section 56470 of the Government Code", evidence := .notAmong "56470" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56470 was repealed and replaced by Section 56886." }
-/-- /us/ca/code/twat-2/s31393/b: Government Code Section 56470 was repealed and replaced by Section 56886. -/
-noncomputable def f_8276a59c3b0b : Fault := { id := "8276a59c3b0b", kind := .danglingRef, site := ⟨States.CA.Code.Twat_2.«s31393», "b", some 4⟩, words := "subdivision (c) of Section 56470 of the Government Code", evidence := .notAmong "56470" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56470 was repealed and replaced by Section 56886." }
-/-- /us/ca/code/twat-1/s55301: Former Government Code Section 56539 was repealed and replaced in the Cortese-Knox-Hertzberg Act. -/
-noncomputable def f_f1e868471d09 : Fault := { id := "f1e868471d09", kind := .danglingRef, site := ⟨States.CA.Code.Twat_1.«s55301», "", none⟩, words := "Section 56539 of the Government Code", evidence := .notAmong "56539" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Former Government Code Section 56539 was repealed and replaced in the Cortese-Knox-Hertzberg Act." }
-/-- /us/ca/code/tgov-3/s56705/b/1: Government Code Section 56760 does not exist. -/
-noncomputable def f_713e8ec2ee74 : Fault := { id := "713e8ec2ee74", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s56705», "b/1", some 2⟩, words := "Section 56760", evidence := .notAmong "56760" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Government Code Section 56760 does not exist." }
-/-- /us/ca/code/trtc/s11005.2: Live reference to repealed Government Code Section 56842.2. -/
-noncomputable def f_e0e9401ce8fe : Fault := { id := "e0e9401ce8fe", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s11005.2», "", none⟩, words := "Section 56842.2 of the Government Code", evidence := .notAmong "56842.2" "/us/ca/code/tgov-6/s" States.CA.Code.Tgov_6.Idx.index 3 1, note := "Live reference to repealed Government Code Section 56842.2." }
-/-- /us/ca/code/tgov-6/s65863.1/i/2: Typo 'or' instead of 'of' in 'subparagraphs (A) and (B) or paragraph (1)' leaves subparagraphs dangling. -/
-noncomputable def f_1aacf18e1362 : Fault := { id := "1aacf18e1362", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_6.«s65863.1», "i/2", some 31⟩, words := "subparagraphs (A) and (B)", evidence := .missing States.CA.Code.Tgov_6.«s65863.1» "i/2/A", note := "Typo 'or' instead of 'of' in 'subparagraphs (A) and (B) or paragraph (1)' leaves subparagraphs dangling." }
-/-- /us/ca/code/tgov-6/s65863.1/i/2: Typo 'or' instead of 'of' before 'paragraph (1)' leaves subparagraphs (A) and (B) dangling. -/
-noncomputable def f_33e58445ffa8 : Fault := { id := "33e58445ffa8", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_6.«s65863.1», "i/2", some 31⟩, words := "subparagraphs (A) and (B)", evidence := .missing States.CA.Code.Tgov_6.«s65863.1» "i/2/B", note := "Typo 'or' instead of 'of' before 'paragraph (1)' leaves subparagraphs (A) and (B) dangling." }
-/-- /us/ca/code/thnc/s1194.1/c: Harbors and Navigation Code Section 1190.5 was repealed. -/
-noncomputable def f_eb528e0bedc9 : Fault := { id := "eb528e0bedc9", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s1194.1», "c", some 2⟩, words := "Section 1190.5", evidence := .notAmong "1190.5" "/us/ca/code/thnc/s" States.CA.Code.Thnc.Idx.index 0 1, note := "Harbors and Navigation Code Section 1190.5 was repealed." }
-/-- /us/ca/code/thnc/s85.2/a: Harbors and Navigation Code section 50 only has subdivisions (a) and (b). -/
-noncomputable def f_e9a358c93702 : Fault := { id := "e9a358c93702", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s85.2», "a", some 0⟩, words := "subdivision (c) of Section 50", evidence := .missing States.CA.Code.Thnc.«s50» "c", note := "Harbors and Navigation Code section 50 only has subdivisions (a) and (b)." }
-/-- /us/ca/code/twat-1/s11918: Harbors and Navigation Code section 50 only has subdivisions (a) and (b). -/
-noncomputable def f_b1fc69ee2892 : Fault := { id := "b1fc69ee2892", kind := .danglingRef, site := ⟨States.CA.Code.Twat_1.«s11918», "", none⟩, words := "subdivision (c) of Section 50 of the Harbors and Navigation Code", evidence := .missing States.CA.Code.Thnc.«s50» "c", note := "Harbors and Navigation Code section 50 only has subdivisions (a) and (b)." }
-/-- /us/ca/code/thnc/s606: Harbors and Navigation Code Section 604 was repealed and no longer exists. -/
-noncomputable def f_084e961b4cd0 : Fault := { id := "084e961b4cd0", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s606», "", none⟩, words := "Section 604", evidence := .notAmong "604" "/us/ca/code/thnc/s" States.CA.Code.Thnc.Idx.index 2 1, note := "Harbors and Navigation Code Section 604 was repealed and no longer exists." }
-/-- /us/ca/code/thnc/s608: Harbors and Navigation Code Section 604 was repealed and no longer exists. -/
-noncomputable def f_877cccad7d8b : Fault := { id := "877cccad7d8b", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s608», "", none⟩, words := "Section 604", evidence := .notAmong "604" "/us/ca/code/thnc/s" States.CA.Code.Thnc.Idx.index 2 1, note := "Harbors and Navigation Code Section 604 was repealed and no longer exists." }
-/-- /us/ca/code/thnc/s65.9: Harbors and Navigation Code Section 65.8 was repealed. -/
-noncomputable def f_9cfa4a6f9b69 : Fault := { id := "9cfa4a6f9b69", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s65.9», "", none⟩, words := "Section 65.8", evidence := .notAmong "65.8" "/us/ca/code/thnc/s" States.CA.Code.Thnc.Idx.index 2 1, note := "Harbors and Navigation Code Section 65.8 was repealed." }
-/-- /us/ca/code/thsc-1/s116500: Former Health and Safety Code Section 1157 was renumbered to Section 101300. -/
-noncomputable def f_ebed19c5de44 : Fault := { id := "ebed19c5de44", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s116500», "", none⟩, words := "Section 1157", evidence := .notAmong "1157" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 2 1, note := "Former Health and Safety Code Section 1157 was renumbered to Section 101300." }
-/-- /us/ca/code/thsc-5/s1797.195/a: Health and Safety Code Section 1188.855 was repealed and recodified as Section 124840. -/
-noncomputable def f_dd085f177939 : Fault := { id := "dd085f177939", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1797.195», "a", some 0⟩, words := "Section 1188.855", evidence := .notAmong "1188.855" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 3 1, note := "Health and Safety Code Section 1188.855 was repealed and recodified as Section 124840." }
-/-- /us/ca/code/thsc-4/s124860/b/4: Former Health and Safety Code section 1188.86 was recodified into the 124800s. -/
-noncomputable def f_f6b3660af448 : Fault := { id := "f6b3660af448", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s124860», "b/4", some 9⟩, words := "subdivision (a) of Section 1188.86", evidence := .notAmong "1188.86" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 3 1, note := "Former Health and Safety Code section 1188.86 was recodified into the 124800s." }
-/-- /us/ca/code/thsc-1/s11999.25/b: Omits 'of the Penal Code' for Section 1210.1. -/
-noncomputable def f_b8a1da5f4e38 : Fault := { id := "b8a1da5f4e38", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s11999.25», "b", some 1⟩, words := "Sections 1210.1", evidence := .notAmong "1210.1" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 3 1, note := "Omits 'of the Penal Code' for Section 1210.1." }
-/-- /us/ca/code/thsc-1/s11999.25/b: Omits 'of the Penal Code' for Section 1210.5. -/
-noncomputable def f_f28d38db84fe : Fault := { id := "f28d38db84fe", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s11999.25», "b", some 1⟩, words := "1210.5", evidence := .notAmong "1210.5" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 3 1, note := "Omits 'of the Penal Code' for Section 1210.5." }
-/-- /us/ca/code/thsc-2/s127501.4/i/2: Section 127500 has no subdivision (p); physician organizations are defined in Section 127500.2. -/
-noncomputable def f_a89c846ae0be : Fault := { id := "a89c846ae0be", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s127501.4», "i/2", some 41⟩, words := "subdivision (p) of Section 127500", evidence := .missing States.CA.Code.Thsc_1.«s127500» "p", note := "Section 127500 has no subdivision (p); physician organizations are defined in Section 127500.2." }
-/-- /us/ca/code/trtc/s20507/b: Health and Safety Code Section 1312 has no subdivision (c). -/
-noncomputable def f_8cbb823630f3 : Fault := { id := "8cbb823630f3", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s20507», "b", some 1⟩, words := "subdivision (c) of Section 1312 of the Health and Safety Code", evidence := .missing States.CA.Code.Thsc_1.«s1312» "c", note := "Health and Safety Code Section 1312 has no subdivision (c)." }
-/-- /us/ca/code/thsc-1/s1250/c/2: Health and Safety Code Section 1323.5 was repealed. -/
-noncomputable def f_6ddf1a8fa31c : Fault := { id := "6ddf1a8fa31c", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s1250», "c/2", some 7⟩, words := "Section 1323.5", evidence := .notAmong "1323.5" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1323.5 was repealed." }
-/-- /us/ca/code/thsc-4/s1339.17: Health and Safety Code Section 1337.7 does not exist. -/
-noncomputable def f_8b7bd1c4205c : Fault := { id := "8b7bd1c4205c", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s1339.17», "", none⟩, words := "subdivision (c) of Section 1337.7", evidence := .notAmong "1337.7" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1337.7 does not exist." }
-/-- /us/ca/code/thsc-3/s1339.58: Health and Safety Code Section 1339.57 was repealed. -/
-noncomputable def f_cfd91ac21b23 : Fault := { id := "cfd91ac21b23", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s1339.58», "", none⟩, words := "1339.57", evidence := .notAmong "1339.57" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1339.57 was repealed." }
-/-- /us/ca/code/thsc-2/s1357.03/a/5/A/i: Health and Safety Code Section 1357.11 was repealed. -/
-noncomputable def f_e03eab6631ad : Fault := { id := "e03eab6631ad", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s1357.03», "a/5/A/i", some 9⟩, words := "subdivision (e) of Section 1357.11", evidence := .notAmong "1357.11" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1357.11 was repealed." }
-/-- /us/ca/code/tins/s12693.27/f: Health and Safety Code Section 1357.50 has no subdivision (b). -/
-noncomputable def f_6d7c8a402de2 : Fault := { id := "6d7c8a402de2", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s12693.27», "f", some 5⟩, words := "subdivision (b) of Section 1357.50 of the Health and Safety Code", evidence := .missing States.CA.Code.Thsc_1.«s1357.50» "b", note := "Health and Safety Code Section 1357.50 has no subdivision (b)." }
-/-- /us/ca/code/thsc-3/s1366.25/h/2: Health and Safety Code Section 1357.51 has no subdivision (e). -/
-noncomputable def f_cc49f54520a3 : Fault := { id := "cc49f54520a3", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s1366.25», "h/2", some 22⟩, words := "subdivision (e) of Section 1357.51", evidence := .missing States.CA.Code.Thsc_1.«s1357.51» "e", note := "Health and Safety Code Section 1357.51 has no subdivision (e)." }
-/-- /us/ca/code/thsc-4/s1367.012/c/1/D: Health and Safety Code Section 1367.0065 does not exist (repealed). -/
-noncomputable def f_983e6ce7f75e : Fault := { id := "983e6ce7f75e", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s1367.012», "c/1/D", some 15⟩, words := "Section 1367.0065", evidence := .notAmong "1367.0065" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1367.0065 does not exist (repealed)." }
-/-- /us/ca/code/thsc-4/s1367.031/c: H&SC Section 1367.032 does not exist. -/
-noncomputable def f_e551c1a305a3 : Fault := { id := "e551c1a305a3", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s1367.031», "c", some 2⟩, words := "Section 1367.032", evidence := .notAmong "1367.032" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "H&SC Section 1367.032 does not exist." }
-/-- /us/ca/code/thsc-5/s1371.55/a/1: Health and Safety Code Section 1367.11 does not exist. -/
-noncomputable def f_cecace3e2e45 : Fault := { id := "cecace3e2e45", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1371.55», "a/1", some 1⟩, words := "Section 1367.11", evidence := .notAmong "1367.11" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1367.11 does not exist." }
-/-- /us/ca/code/thsc-3/s1374.71: Health and Safety Code Section 1374.70 was repealed, leaving a live reference dangling. -/
-noncomputable def f_851e3b1f649c : Fault := { id := "851e3b1f649c", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s1374.71», "", none⟩, words := "1374.70", evidence := .notAmong "1374.70" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Health and Safety Code Section 1374.70 was repealed, leaving a live reference dangling." }
-/-- /us/ca/code/thsc-5/s1373.622/a/1: Section 1376.62 does not exist; typo for Section 1373.62 cited in the next sentence. -/
-noncomputable def f_244414e13763 : Fault := { id := "244414e13763", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1373.622», "a/1", some 1⟩, words := "Section 1376.62", evidence := .notAmong "1376.62" "/us/ca/code/thsc-1/s" States.CA.Code.Thsc_1.Idx.index 5 1, note := "Section 1376.62 does not exist; typo for Section 1373.62 cited in the next sentence." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e, f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0, f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757, f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_9d48faed501f, f_d830e87a4635, f_bd81242eb258, f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222, f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e, f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63, f_639dcca2c50f, f_536af5280ea8, f_fc7f78f9b500, f_c4612427466b, f_43874ffefe72, f_7379744d43d9, f_1a1acba2946d].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_8276a59c3b0b, f_f1e868471d09, f_713e8ec2ee74, f_e0e9401ce8fe, f_1aacf18e1362, f_33e58445ffa8, f_eb528e0bedc9, f_e9a358c93702, f_b1fc69ee2892, f_084e961b4cd0].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_877cccad7d8b, f_9cfa4a6f9b69, f_ebed19c5de44, f_dd085f177939, f_f6b3660af448, f_b8a1da5f4e38, f_f28d38db84fe, f_a89c846ae0be, f_8cbb823630f3, f_6ddf1a8fa31c].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_8b7bd1c4205c, f_cfd91ac21b23, f_e03eab6631ad, f_6d7c8a402de2, f_cc49f54520a3, f_983e6ce7f75e, f_e551c1a305a3, f_cecace3e2e45, f_851e3b1f649c, f_244414e13763].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e, f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c, f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0, f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323, f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757, f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af, f_9d48faed501f, f_d830e87a4635, f_bd81242eb258, f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4, f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222, f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7, f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e, f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5, f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63, f_639dcca2c50f, f_536af5280ea8, f_fc7f78f9b500, f_c4612427466b, f_43874ffefe72, f_7379744d43d9, f_1a1acba2946d, f_8276a59c3b0b, f_f1e868471d09, f_713e8ec2ee74, f_e0e9401ce8fe, f_1aacf18e1362, f_33e58445ffa8, f_eb528e0bedc9, f_e9a358c93702, f_b1fc69ee2892, f_084e961b4cd0, f_877cccad7d8b, f_9cfa4a6f9b69, f_ebed19c5de44, f_dd085f177939, f_f6b3660af448, f_b8a1da5f4e38, f_f28d38db84fe, f_a89c846ae0be, f_8cbb823630f3, f_6ddf1a8fa31c, f_8b7bd1c4205c, f_cfd91ac21b23, f_e03eab6631ad, f_6d7c8a402de2, f_cc49f54520a3, f_983e6ce7f75e, f_e551c1a305a3, f_cecace3e2e45, f_851e3b1f649c, f_244414e13763]
+theorem ok0 : [f_0935d0ea1339, f_a844408ed4c7, f_0143a0700d1f, f_509365ad7008, f_40f9c4560b77, f_7e8857574120, f_77ffe788d8b1, f_50a2283ae5c6, f_d9aba22a3c0f, f_40a78b14cc3b].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_748341f3e096, f_8da2dc986567, f_18e3115097f4, f_acead8993bc8, f_190411e4f5ef, f_ab3583c85337, f_5e8fdca3e7df, f_5d9daf2016f1, f_9b3336fda89e, f_e2c4fa6c3dee].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_156fe772cc09, f_6e533300b40b, f_67a6a2f26436, f_bf5a4748ebfb, f_50419ee5d7d4, f_c1b5a4eeebbc, f_f8256906a3f5, f_234c3f1dff17, f_e5fd46bba870, f_545df16a489f].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_b7b40161af84, f_ed0d0fb5c1b3, f_d00af5c11b62, f_b325360d06f8, f_24b7396d81a1, f_378f7a692264, f_4cda46a78c18, f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c, f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323, f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af, f_9d48faed501f, f_d830e87a4635, f_bd81242eb258].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4, f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7, f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5, f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_0935d0ea1339, f_a844408ed4c7, f_0143a0700d1f, f_509365ad7008, f_40f9c4560b77, f_7e8857574120, f_77ffe788d8b1, f_50a2283ae5c6, f_d9aba22a3c0f, f_40a78b14cc3b, f_748341f3e096, f_8da2dc986567, f_18e3115097f4, f_acead8993bc8, f_190411e4f5ef, f_ab3583c85337, f_5e8fdca3e7df, f_5d9daf2016f1, f_9b3336fda89e, f_e2c4fa6c3dee, f_156fe772cc09, f_6e533300b40b, f_67a6a2f26436, f_bf5a4748ebfb, f_50419ee5d7d4, f_c1b5a4eeebbc, f_f8256906a3f5, f_234c3f1dff17, f_e5fd46bba870, f_545df16a489f, f_b7b40161af84, f_ed0d0fb5c1b3, f_d00af5c11b62, f_b325360d06f8, f_24b7396d81a1, f_378f7a692264, f_4cda46a78c18, f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e, f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c, f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0, f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323, f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757, f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af, f_9d48faed501f, f_d830e87a4635, f_bd81242eb258, f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4, f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222, f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7, f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e, f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5, f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e, f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c, f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0, f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323, f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757, f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af, f_9d48faed501f, f_d830e87a4635, f_bd81242eb258, f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4, f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222, f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7, f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e, f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5, f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63, f_639dcca2c50f, f_536af5280ea8, f_fc7f78f9b500, f_c4612427466b, f_43874ffefe72, f_7379744d43d9, f_1a1acba2946d, f_8276a59c3b0b, f_f1e868471d09, f_713e8ec2ee74, f_e0e9401ce8fe, f_1aacf18e1362, f_33e58445ffa8, f_eb528e0bedc9, f_e9a358c93702, f_b1fc69ee2892, f_084e961b4cd0, f_877cccad7d8b, f_9cfa4a6f9b69, f_ebed19c5de44, f_dd085f177939, f_f6b3660af448, f_b8a1da5f4e38, f_f28d38db84fe, f_a89c846ae0be, f_8cbb823630f3, f_6ddf1a8fa31c, f_8b7bd1c4205c, f_cfd91ac21b23, f_e03eab6631ad, f_6d7c8a402de2, f_cc49f54520a3, f_983e6ce7f75e, f_e551c1a305a3, f_cecace3e2e45, f_851e3b1f649c, f_244414e13763].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_0935d0ea1339, f_a844408ed4c7, f_0143a0700d1f, f_509365ad7008, f_40f9c4560b77, f_7e8857574120, f_77ffe788d8b1, f_50a2283ae5c6, f_d9aba22a3c0f, f_40a78b14cc3b, f_748341f3e096, f_8da2dc986567, f_18e3115097f4, f_acead8993bc8, f_190411e4f5ef, f_ab3583c85337, f_5e8fdca3e7df, f_5d9daf2016f1, f_9b3336fda89e, f_e2c4fa6c3dee, f_156fe772cc09, f_6e533300b40b, f_67a6a2f26436, f_bf5a4748ebfb, f_50419ee5d7d4, f_c1b5a4eeebbc, f_f8256906a3f5, f_234c3f1dff17, f_e5fd46bba870, f_545df16a489f, f_b7b40161af84, f_ed0d0fb5c1b3, f_d00af5c11b62, f_b325360d06f8, f_24b7396d81a1, f_378f7a692264, f_4cda46a78c18, f_babb4d1f0e61, f_6219428de689, f_e99d93a9ae9e, f_bee882854221, f_45ae086d2fa0, f_9a9d61da8995, f_3a06437c11a7, f_ed98b1bcba4a, f_b79ef951ef58, f_276f5e3eed0c, f_954196aa4941, f_1e7e04d45a4c, f_101f554e0ea0, f_fe4295713b8f, f_eeb424b441d5, f_955777c07ab0, f_0648c4068cf1, f_5aa949464645, f_0f170f5e4059, f_f27174303323, f_8e3f33d8c887, f_4d00a635c315, f_3f00fccda757, f_66a20b0f50c2, f_287e4e69d0f5, f_1fc300fe73c5, f_174de3e3cfbd, f_cf6d865077f9, f_67b0c077520d, f_9f47f0cf26af, f_9d48faed501f, f_d830e87a4635, f_bd81242eb258, f_4fca9280eca5, f_be76eec8913f, f_ec7466cf64c5, f_a66930a60fc7, f_d907e263a7b1, f_7faaf84f5150, f_d092cbfeebb4, f_8db445eb1058, f_a07e7a0d6ba7, f_4093e2471222, f_ad0f3e6e76d8, f_497da9a8bc35, f_d15e2bccacaf, f_a0c116276bd4, f_49262d8d69e7, f_9681e8406ebe, f_cd17e64cc3c7, f_4cc021f7de85, f_e9c18ab7d072, f_fb2836f02f6e, f_cd6eb2cd3910, f_2cf343ddc3b8, f_eca676173233, f_4d14752445a7, f_77cf26554fb2, f_32296486f492, f_d8476d03e1d5, f_e447087d751d, f_03fdc2718f85, f_59fb32cafd63].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.CA.Faults.DanglingRef.F13

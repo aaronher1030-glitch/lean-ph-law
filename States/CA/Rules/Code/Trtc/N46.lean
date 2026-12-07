@@ -1296,17 +1296,14 @@ noncomputable def c_s18668 : Coverage :=
         ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
         ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x99, "e/2/_1", some 11⟩, [], true⟩,
-    ⟨⟨x99, "e/2/3", some 14⟩, [], true⟩,
-    ⟨⟨x99, "e/2/3/A", some 15⟩, [⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x99, "e/2/3/B", some 16⟩, [⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x99, "e/2/3/C", some 17⟩, [⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x99, "e/2/3/D", some 18⟩, [⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x99, "e/2/3/E", some 19⟩, [⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "escrow person", "provide statutory notice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x99, "e/2/_1/1", some 12⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/2", some 13⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3", some 14⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3/A", some 15⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3/B", some 16⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3/C", some 17⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3/D", some 18⟩, [], false⟩,
+    ⟨⟨x99, "e/2/_1/3/E", some 19⟩, [], false⟩,
     ⟨⟨x99, "e/3", some 20⟩, [⟨.exemption, "escrow person", "liable under subdivision", ["tax paid by due date"], [], "", "", "", [], ""⟩,
         ⟨.exemption, "escrow person", "liable under subdivision", ["tax paid by due date"], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x99, "e/4", some 21⟩, [⟨.exemption, "escrow person or transferee", "liable under subdivision", ["good faith reliance on certificate"], [], "", "", "", [], ""⟩,
@@ -1315,7 +1312,7 @@ noncomputable def c_s18668 : Coverage :=
         ⟨.penalty, "transferor", "liable for twice statutory amount", ["knowingly executing false certificate"], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x99, "f", some 23⟩, [⟨.procedure, "FTB", "assess and collect on demand", [], [], "", "", "", [], ""⟩,
         ⟨.procedure, "FTB", "assess and collect on demand", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23]⟩
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23]⟩
 
 noncomputable def c_s18669 : Coverage :=
   ⟨x100, [

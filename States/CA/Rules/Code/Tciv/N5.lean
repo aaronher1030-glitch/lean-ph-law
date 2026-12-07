@@ -1762,8 +1762,9 @@ noncomputable def c_s55_54 : Coverage :=
   ⟨x104, [
     ⟨⟨x104, "a/1", some 1⟩, [⟨.duty, "attorney serving summons and complaint", "serve application form and advisory notice on defendant", [], [], "", "", "", [⟨x104, "c", some 15⟩, ⟨x15, "", none⟩, ⟨x80, "", none⟩, ⟨x81, "", none⟩, ⟨x95, "", none⟩], ""⟩], true⟩,
     ⟨⟨x104, "a/_1", some 2⟩, [⟨.permission, "defendant without CASp report", "use and modify attached form supplemented by declaration | until: 2013-01-01", [], [], "", "", "", [], "you may use the attached form"⟩], true⟩,
-    ⟨⟨x104, "a/2", some 4⟩, [⟨.duty, "attorney filing Notice of Substitution of Counsel", "serve application form and notice upon defendant", [], [], "", "", "", [⟨x104, "a/1", some 1⟩, ⟨x104, "c", some 15⟩, ⟨x15, "", none⟩, ⟨x80, "", none⟩, ⟨x81, "", none⟩, ⟨x95, "", none⟩], "shall, at the same time, cause"⟩], true⟩,
-    ⟨⟨x104, "a/3", some 5⟩, [], true⟩,
+    ⟨⟨x104, "a/_1/1", some 3⟩, [], false⟩,
+    ⟨⟨x104, "a/_1/2", some 4⟩, [], false⟩,
+    ⟨⟨x104, "a/_1/3", some 5⟩, [], false⟩,
     ⟨⟨x104, "b/1", some 8⟩, [⟨.permission, "qualified defendant or other described defendant", "request court stay and early evaluation conference", [], [], "", "", "", [⟨x104, "b/2", some 9⟩, ⟨x15, "", none⟩, ⟨x80, "", none⟩, ⟨x81, "", none⟩, ⟨x95, "", none⟩], "may file a request for a"⟩], true⟩,
     ⟨⟨x104, "b/2", some 9⟩, [], true⟩,
     ⟨⟨x104, "b/2/A", some 10⟩, [⟨.effect, "subdivision b", "apply to defendant with permit approved 2008–2016 | until: 2018-01-01", [], [], "", "", "", [⟨x104, "b", some 7⟩], "This subdivision shall also apply to"⟩], true⟩,
@@ -1855,7 +1856,7 @@ noncomputable def c_s55_54 : Coverage :=
     ⟨⟨x104, "n", some 90⟩, [⟨.exemption, "this section", "not apply to action brought by government counsel", [], [], "", "", "", [], "section shall not apply to any action"⟩], true⟩,
     ⟨⟨x104, "o", some 91⟩, [⟨.effect, "Senate Bill 1186 amendments", "apply only to claims filed on or after operative date", [], [], "", "", "", [], "apply only to claims filed on or"⟩], true⟩,
     ⟨⟨x104, "p", some 92⟩, [⟨.effect, "this part", "not affect existing law regarding class action requirements", [], [], "", "", "", [], "Nothing in this part is intended to"⟩], true⟩],
-    [some 1, some 2, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92]⟩
+    [some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92]⟩
 
 noncomputable def c_s55_545 : Coverage :=
   ⟨x105, [

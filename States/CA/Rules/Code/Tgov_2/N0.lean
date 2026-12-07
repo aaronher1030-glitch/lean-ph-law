@@ -331,8 +331,10 @@ noncomputable def c_s1062 : Coverage :=
     ⟨⟨x21, "", none⟩, [⟨.prohibition, "state or municipal officer", "absent self over 60 days", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x21, "a", some 0⟩, [⟨.exemption, "state or municipal officer", "absence on official business", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x21, "b", some 1⟩, [⟨.exemption, "specified state officers", "60-day absence limit", [], ["residing outside state"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x21, "_1", some 2⟩, [], true⟩],
-    [none, some 0, some 1, some 2]⟩
+    ⟨⟨x21, "_1", some 2⟩, [], true⟩,
+    ⟨⟨x21, "_1/a", some 3⟩, [⟨.power, "Governor", "extend absence for state officer", ["illness or urgent necessity"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x21, "_1/b", some 4⟩, [⟨.power, "municipal governing body", "extend absence for municipal officer", ["illness or urgent necessity"], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4]⟩
 
 noncomputable def c_s1063 : Coverage :=
   ⟨x22, [

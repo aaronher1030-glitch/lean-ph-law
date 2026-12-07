@@ -806,8 +806,13 @@ noncomputable def c_s2079_16 : Coverage :=
     ⟨⟨x88, "b", some 1⟩, [⟨.duty, "seller's agent", "act with honest and fair dealing and good faith", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x88, "c", some 2⟩, [⟨.duty, "seller's agent", "disclose all known material facts not within parties' diligent attention", [], [], "", "", "", [], "duty to disclose all facts known"⟩], true⟩,
     ⟨⟨x88, "_1", some 3⟩, [], true⟩,
-    ⟨⟨x88, "_2", some 7⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 7]⟩
+    ⟨⟨x88, "_1/a", some 4⟩, [⟨.duty, "buyer's agent", "exercise diligent reasonable skill and care in performing duties", [], [], "", "", "", [], "Diligent exercise of reasonable skill and care"⟩], true⟩,
+    ⟨⟨x88, "_1/b", some 5⟩, [⟨.duty, "buyer's agent", "act with honest and fair dealing and good faith", [], [], "", "", "", [], "duty of honest and fair dealing"⟩], true⟩,
+    ⟨⟨x88, "_1/c", some 6⟩, [⟨.duty, "buyer's agent", "disclose all known material facts not within parties' diligent attention", [], [], "", "", "", [], "duty to disclose all facts known"⟩], true⟩,
+    ⟨⟨x88, "_2", some 7⟩, [], true⟩,
+    ⟨⟨x88, "_2/a", some 8⟩, [⟨.duty, "dual agent", "exercise fiduciary duty of utmost care, integrity, honesty, loyalty", [], [], "", "", "", [], "fiduciary duty of utmost care, integrity"⟩], true⟩,
+    ⟨⟨x88, "_2/b", some 9⟩, [⟨.prohibition, "dual agent", "disclose confidential information without express permission of respective party", [], ["express permission of respective party"], "", "", "", [], "may not, without the express permission"⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9]⟩
 
 noncomputable def c_s2079_17 : Coverage :=
   ⟨x89, [

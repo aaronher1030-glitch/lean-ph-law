@@ -1,8 +1,8 @@
 {
  "structure_rederived": {
-  "sections": 161454,
-  "agree": 159702,
-  "share": 0.9891,
+  "sections": 162088,
+  "agree": 160333,
+  "share": 0.9892,
   "examples": [
    "/us/ca/code/tciv/s1798.83",
    "/us/ca/code/tedc-3/s66281.8",
@@ -23,8 +23,8 @@
  },
  "broken_references": {
   "dangling-ref": {
-   "candidates": 8832,
-   "judged_fault": 3085
+   "candidates": 8978,
+   "judged_fault": 3097
   },
   "ref-to-inactive": {
    "candidates": 1015,
@@ -40,8 +40,12 @@
   }
  },
  "reference_cycles": {
-  "mutual_pairs": 6121,
+  "mutual_pairs": 6122,
   "examples": [
+   [
+    "/us/ca/admin/t2/s154",
+    "/us/ca/admin/t2/s240"
+   ],
    [
     "/us/ca/code/tbpc-1/s10131.1",
     "/us/ca/code/tbpc-1/s10232"
@@ -77,23 +81,21 @@
    [
     "/us/ca/code/tbpc-1/s10240",
     "/us/ca/code/tbpc-2/s10245"
-   ],
-   [
-    "/us/ca/code/tbpc-1/s10249",
-    "/us/ca/code/tbpc-1/s10249.1"
    ]
   ]
  },
  "uncited": {
-  "sections": 112742,
-  "share": 0.6983
+  "sections": 113266,
+  "share": 0.6988
  },
  "proof_mutations": {
   "written": 40,
   "file": "build/ca/mutations/Mutations.lean",
   "expect": "every example fails to check",
-  "run": "lean 4.35.0, 2026-12-07",
+  "run": "done",
   "rejected": 40,
-  "of": 40
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.CA with Faults and Rules in RAM (2724 jobs)"
  }
 }

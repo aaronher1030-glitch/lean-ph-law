@@ -1,56 +1,133 @@
 import UsLaw.Kernel.Fault
 import States.CA.Code.Tbpc_1.S3
 import States.CA.Code.Tbpc_1.S4
+import States.CA.Code.Tedc_1.S4
 import States.CA.Code.Tedc_2.S5
-import States.CA.Code.Tfin.S7
+import States.CA.Code.Tfac_3.S2
 import States.CA.Code.Tgov_1.S1
 import States.CA.Code.Tgov_1.S11
 import States.CA.Code.Tgov_1.S6
+import States.CA.Code.Tgov_3.S9
 import States.CA.Code.Tgov_4.S4
-import States.CA.Code.Tgov_5.S11
+import States.CA.Code.Tgov_5.S0
 import States.CA.Code.Tgov_6.S1
+import States.CA.Code.Thnc.S4
 import States.CA.Code.Thsc_3.S0
-import States.CA.Code.Thsc_3.S9
-import States.CA.Code.Thsc_4.S11
-import States.CA.Code.Thsc_5.S5
+import States.CA.Code.Thsc_5.S4
 import States.CA.Code.Tins.S13
-import States.CA.Code.Tins.S7
-import States.CA.Code.Tins.S8
-import States.CA.Code.Tlab.S4
+import States.CA.Code.Tpcc.S2
 import States.CA.Code.Tpen.S1
-import States.CA.Code.Tpen.S15
 import States.CA.Code.Tprc_2.S1
 import States.CA.Code.Tprc_2.S2
 import States.CA.Code.Tprc_2.S8
+import States.CA.Code.Tprob.Index
 import States.CA.Code.Tpuc.Index
+import States.CA.Code.Tpuc.S10
+import States.CA.Code.Tpuc.S11
+import States.CA.Code.Tpuc.S14
 import States.CA.Code.Tpuc.S15
 import States.CA.Code.Tpuc.S16
 import States.CA.Code.Tpuc.S17
+import States.CA.Code.Tpuc.S18
 import States.CA.Code.Tpuc.S19
 import States.CA.Code.Tpuc.S22
 import States.CA.Code.Tpuc.S24
+import States.CA.Code.Tpuc.S4
 import States.CA.Code.Tpuc.S6
+import States.CA.Code.Tpuc.S9
 import States.CA.Code.Trtc.Index
 import States.CA.Code.Trtc.S0
 import States.CA.Code.Trtc.S1
 import States.CA.Code.Trtc.S10
-import States.CA.Code.Trtc.S2
 import States.CA.Code.Trtc.S21
 import States.CA.Code.Trtc.S22
 import States.CA.Code.Trtc.S24
 import States.CA.Code.Trtc.S3
 import States.CA.Code.Trtc.S6
 import States.CA.Code.Trtc.S8
-import States.CA.Code.Tuic.S2
 import States.CA.Code.Tveh.S12
 import States.CA.Code.Tveh.S8
 import States.CA.Code.Twat_2.S11
-import States.CA.Code.Twic.S1
+import States.CA.Code.Twic.S16
 import States.CA.Code.Twic.S3
 
 namespace States.CA.Faults.DanglingRef.F22
 open UsLaw
 
+/-- /us/ca/code/twic/s366.4/b: Probate Code Section 2851 was repealed. -/
+noncomputable def f_c12977619d42 : Fault := { id := "c12977619d42", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s366.4», "b", some 1⟩, words := "2851 of the Probate Code", evidence := .notAmong "2851" "/us/ca/code/tprob/s" States.CA.Code.Tprob.Idx.index 5 1, note := "Probate Code Section 2851 was repealed." }
+/-- /us/ca/code/tpuc/s99303: Public Utilities Code Section 120265 was repealed. -/
+noncomputable def f_88b9de5a1df2 : Fault := { id := "88b9de5a1df2", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s99303», "", none⟩, words := "Section 120265", evidence := .notAmong "120265" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 3 1, note := "Public Utilities Code Section 120265 was repealed." }
+/-- /us/ca/code/tgov-3/s65080.2: Public Utilities Code Section 120353 does not exist in the code. -/
+noncomputable def f_ba06604646c2 : Fault := { id := "ba06604646c2", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_3.«s65080.2», "", none⟩, words := "Section 120353 of the Public Utilities Code", evidence := .notAmong "120353" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 3 1, note := "Public Utilities Code Section 120353 does not exist in the code." }
+/-- /us/ca/code/tpcc/s20216/a: Public Utilities Code Section 125228 does not exist. -/
+noncomputable def f_bd8915c958d5 : Fault := { id := "bd8915c958d5", kind := .danglingRef, site := ⟨States.CA.Code.Tpcc.«s20216», "a", some 0⟩, words := "125228", evidence := .notAmong "125228" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 4 1, note := "Public Utilities Code Section 125228 does not exist." }
+/-- /us/ca/code/tpuc/s12751/a: Public Utilities Code Section 12751.5 was repealed, leaving a dangling exception. -/
+noncomputable def f_bc326c062f99 : Fault := { id := "bc326c062f99", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s12751», "a", some 0⟩, words := "Section 12751.5", evidence := .notAmong "12751.5" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 4 1, note := "Public Utilities Code Section 12751.5 was repealed, leaving a dangling exception." }
+/-- /us/ca/code/tpuc/s240003: Public Utilities Code Section 130054 does not exist. -/
+noncomputable def f_14ea5100feac : Fault := { id := "14ea5100feac", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s240003», "", none⟩, words := "Section 130054", evidence := .notAmong "130054" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 5 1, note := "Public Utilities Code Section 130054 does not exist." }
+/-- /us/ca/code/tpuc/s180052/b: Pub. Util. Code § 180112 does not exist. -/
+noncomputable def f_08948d43f733 : Fault := { id := "08948d43f733", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s180052», "b", some 1⟩, words := "Section 180112", evidence := .notAmong "180112" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 9 1, note := "Pub. Util. Code § 180112 does not exist." }
+/-- /us/ca/code/tpuc/s185032/b: Subdivision (b) of Pub. Util. Code § 185032 has no paragraph (2). -/
+noncomputable def f_02255f4faec1 : Fault := { id := "02255f4faec1", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s185032», "b", some 1⟩, words := "paragraph (2)", evidence := .missing States.CA.Code.Tpuc.«s185032» "b/2", note := "Subdivision (b) of Pub. Util. Code § 185032 has no paragraph (2)." }
+/-- /us/ca/code/thnc/s759/d: Public Utilities Code section 211 no longer has a subdivision (b). -/
+noncomputable def f_16b6d42c9220 : Fault := { id := "16b6d42c9220", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s759», "d", some 3⟩, words := "subdivision (b) of Section 211 of the Public Utilities Code", evidence := .missing States.CA.Code.Tpuc.«s211» "b", note := "Public Utilities Code section 211 no longer has a subdivision (b)." }
+/-- /us/ca/code/tpuc/s620: Public Utilities Code section 211 no longer has a subdivision (b). -/
+noncomputable def f_aff715947ece : Fault := { id := "aff715947ece", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s620», "", none⟩, words := "subdivision (b) of Section 211", evidence := .missing States.CA.Code.Tpuc.«s211» "b", note := "Public Utilities Code section 211 no longer has a subdivision (b)." }
+/-- /us/ca/code/tpuc/s21632/e: Public Utilities Code Section 21606 was repealed, leaving a dangling reference. -/
+noncomputable def f_1dd6b293f078 : Fault := { id := "1dd6b293f078", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s21632», "e", some 4⟩, words := "Section 21606", evidence := .notAmong "21606" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 10 1, note := "Public Utilities Code Section 21606 was repealed, leaving a dangling reference." }
+/-- /us/ca/code/tpuc/s21692: Public Utilities Code Section 21691 was repealed, leaving a dangling exception. -/
+noncomputable def f_4234bc84759c : Fault := { id := "4234bc84759c", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s21692», "", none⟩, words := "Section 21691", evidence := .notAmong "21691" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 10 1, note := "Public Utilities Code Section 21691 was repealed, leaving a dangling exception." }
+/-- /us/ca/code/thsc-5/s39047.5: Public Utilities Code Section 228.5 no longer exists. -/
+noncomputable def f_ae9cd9d60f50 : Fault := { id := "ae9cd9d60f50", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s39047.5», "", none⟩, words := "Section 228.5 of the Public Utilities Code", evidence := .notAmong "228.5" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 10 1, note := "Public Utilities Code Section 228.5 no longer exists." }
+/-- /us/ca/code/tpuc/s24357/a: Public Utilities Code Section 24330 does not exist. -/
+noncomputable def f_f34048d7927a : Fault := { id := "f34048d7927a", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s24357», "a", some 0⟩, words := "subdivision (c) of Section 24330", evidence := .notAmong "24330" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 11 1, note := "Public Utilities Code Section 24330 does not exist." }
+/-- /us/ca/code/tpuc/s24357/b: Public Utilities Code Section 24330 does not exist. -/
+noncomputable def f_ff3f4217d3b8 : Fault := { id := "ff3f4217d3b8", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s24357», "b", some 1⟩, words := "subdivision (c) of Section 24330", evidence := .notAmong "24330" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 11 1, note := "Public Utilities Code Section 24330 does not exist." }
+/-- /us/ca/code/tpuc/s24451: Pub. Util. Code § 24550 does not exist; likely a typo for § 24450. -/
+noncomputable def f_6207e4063f97 : Fault := { id := "6207e4063f97", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s24451», "", none⟩, words := "Section 24550", evidence := .notAmong "24550" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 11 1, note := "Pub. Util. Code § 24550 does not exist; likely a typo for § 24450." }
+/-- /us/ca/code/tpuc/s26424: Typo for Section 26423; Section 25423 does not exist. -/
+noncomputable def f_1f8421f3d2f2 : Fault := { id := "1f8421f3d2f2", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s26424», "", none⟩, words := "Section 25423", evidence := .notAmong "25423" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 11 1, note := "Typo for Section 26423; Section 25423 does not exist." }
+/-- /us/ca/code/tpuc/s399.8/e: Omits 'of the Public Resources Code' for Section 25743 (which was also repealed). -/
+noncomputable def f_375fe56a12be : Fault := { id := "375fe56a12be", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s399.8», "e", some 10⟩, words := "subdivision (b) of Section 25743", evidence := .notAmong "25743" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 11 1, note := "Omits 'of the Public Resources Code' for Section 25743 (which was also repealed)." }
+/-- /us/ca/code/tedc-1/s35332: Live references to repealed Public Utilities Code Section 2741. -/
+noncomputable def f_b6973e3b4f40 : Fault := { id := "b6973e3b4f40", kind := .danglingRef, site := ⟨States.CA.Code.Tedc_1.«s35332», "", none⟩, words := "Section 2741 of the Public Utilities Code", evidence := .notAmong "2741" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 12 1, note := "Live references to repealed Public Utilities Code Section 2741." }
+/-- /us/ca/code/tpuc/s561/d: Live references to repealed Public Utilities Code Section 2741. -/
+noncomputable def f_0be48f77c83f : Fault := { id := "0be48f77c83f", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s561», "d", some 3⟩, words := "Sections 2741", evidence := .notAmong "2741" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 12 1, note := "Live references to repealed Public Utilities Code Section 2741." }
+/-- /us/ca/code/tpuc/s561/d: Public Utilities Code Section 2743 has been repealed. -/
+noncomputable def f_3f03e9c5dfcc : Fault := { id := "3f03e9c5dfcc", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s561», "d", some 3⟩, words := "2743", evidence := .notAmong "2743" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 12 1, note := "Public Utilities Code Section 2743 has been repealed." }
+/-- /us/ca/code/tpuc/s30225: Public Utilities Code Section 30251 was repealed. -/
+noncomputable def f_6cfa34383b17 : Fault := { id := "6cfa34383b17", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s30225», "", none⟩, words := "Section 30251", evidence := .notAmong "30251" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 14 1, note := "Public Utilities Code Section 30251 was repealed." }
+/-- /us/ca/code/tpuc/s31000: Public Utilities Code Section 30251 was repealed. -/
+noncomputable def f_48ade0c75180 : Fault := { id := "48ade0c75180", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s31000», "", none⟩, words := "Section 30251", evidence := .notAmong "30251" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 14 1, note := "Public Utilities Code Section 30251 was repealed." }
+/-- /us/ca/code/tpuc/s30706/f: Public Utilities Code Section 30802 was repealed, leaving a live reference to a nonexistent section. -/
+noncomputable def f_b9e65573cf1e : Fault := { id := "b9e65573cf1e", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s30706», "f", some 5⟩, words := "Section 30802", evidence := .notAmong "30802" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 14 1, note := "Public Utilities Code Section 30802 was repealed, leaving a live reference to a nonexistent section." }
+/-- /us/ca/code/tpuc/s30960/e: Public Utilities Code Section 30803 was repealed, leaving a dangling reference. -/
+noncomputable def f_e4bf94ef3613 : Fault := { id := "e4bf94ef3613", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s30960», "e", some 4⟩, words := "Section 30803", evidence := .notAmong "30803" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 14 1, note := "Public Utilities Code Section 30803 was repealed, leaving a dangling reference." }
+/-- /us/ca/code/tpuc/s30706/f: Public Utilities Code Section 30820 was repealed, leaving a live reference to a nonexistent section. -/
+noncomputable def f_c1f5cc22b5b7 : Fault := { id := "c1f5cc22b5b7", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s30706», "f", some 5⟩, words := "Section 30820", evidence := .notAmong "30820" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 14 1, note := "Public Utilities Code Section 30820 was repealed, leaving a live reference to a nonexistent section." }
+/-- /us/ca/code/tpuc/s336/c: Subdivision (c) of Pub. Util. Code § 336 has no paragraph (1). -/
+noncomputable def f_548a9a6eb994 : Fault := { id := "548a9a6eb994", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s336», "c", some 5⟩, words := "paragraph (1)", evidence := .missing States.CA.Code.Tpuc.«s336» "c/1", note := "Subdivision (c) of Pub. Util. Code § 336 has no paragraph (1)." }
+/-- /us/ca/code/tfac-3/s61411/d/1: Public Utilities Code Section 3511 was repealed. -/
+noncomputable def f_b6a8b6effad0 : Fault := { id := "b6a8b6effad0", kind := .danglingRef, site := ⟨States.CA.Code.Tfac_3.«s61411», "d/1", some 4⟩, words := "Section 3511 of the Public Utilities Code", evidence := .notAmong "3511" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 15 1, note := "Public Utilities Code Section 3511 was repealed." }
+/-- /us/ca/code/tpuc/s2104.7/a: Public Utilities Code Section 380.6 was repealed, leaving a live reference to a nonexistent section. -/
+noncomputable def f_e93e1f66da53 : Fault := { id := "e93e1f66da53", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s2104.7», "a", some 0⟩, words := "Sections 380.6", evidence := .notAmong "380.6" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 16 1, note := "Public Utilities Code Section 380.6 was repealed, leaving a live reference to a nonexistent section." }
+/-- /us/ca/code/tpuc/s365/b/2: Public Utilities Code Section 383 was repealed. -/
+noncomputable def f_96a825e59019 : Fault := { id := "96a825e59019", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s365», "b/2", some 3⟩, words := "Section 383", evidence := .notAmong "383" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 16 1, note := "Public Utilities Code Section 383 was repealed." }
+/-- /us/ca/code/tpuc/s399.22/b: Public Utilities Code Section 387.6 was repealed. -/
+noncomputable def f_fff5e96beaec : Fault := { id := "fff5e96beaec", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s399.22», "b", some 1⟩, words := "Section 387.6", evidence := .notAmong "387.6" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 16 1, note := "Public Utilities Code Section 387.6 was repealed." }
+/-- /us/ca/code/tpuc/s5353/n/2/A: Pub. Util. Code § 4005 was repealed. -/
+noncomputable def f_75cec0acd052 : Fault := { id := "75cec0acd052", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s5353», "n/2/A", some 22⟩, words := "Section 4005", evidence := .notAmong "4005" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 16 1, note := "Pub. Util. Code § 4005 was repealed." }
+/-- /us/ca/code/tpuc/s40071: Pub. Util. Code § 40050 was repealed. -/
+noncomputable def f_1eb4bba38f21 : Fault := { id := "1eb4bba38f21", kind := .danglingRef, site := ⟨States.CA.Code.Tpuc.«s40071», "", none⟩, words := "Section 40050", evidence := .notAmong "40050" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 16 1, note := "Pub. Util. Code § 40050 was repealed." }
+/-- /us/ca/code/thnc/s773.2/a: Public Utilities Code Section 4661 was repealed. -/
+noncomputable def f_97e47eedce38 : Fault := { id := "97e47eedce38", kind := .danglingRef, site := ⟨States.CA.Code.Thnc.«s773.2», "a", some 0⟩, words := "Section 4661 of the Public Utilities Code", evidence := .notAmong "4661" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 17 1, note := "Public Utilities Code Section 4661 was repealed." }
+/-- /us/ca/code/tgov-5/s11125.1/a: Public Utilities Code Section 489.1 does not exist. -/
+noncomputable def f_34ed04787f94 : Fault := { id := "34ed04787f94", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s11125.1», "a", some 0⟩, words := "Section 489.1", evidence := .notAmong "489.1" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 17 1, note := "Public Utilities Code Section 489.1 does not exist." }
+/-- /us/ca/code/tbpc-1/s19288/b/2: Public Utilities Code Section 5002 was repealed, yet is cited as a live definition. -/
+noncomputable def f_7672f1bf7ac8 : Fault := { id := "7672f1bf7ac8", kind := .danglingRef, site := ⟨States.CA.Code.Tbpc_1.«s19288», "b/2", some 3⟩, words := "Section 5002 of the Public Utilities Code", evidence := .notAmong "5002" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 17 1, note := "Public Utilities Code Section 5002 was repealed, yet is cited as a live definition." }
+/-- /us/ca/code/tbpc-1/s19288/b/2: Public Utilities Code Section 5003.1 was repealed; BPC Sections 19288 and 19288.1 still cite it. -/
+noncomputable def f_08297dab9f2a : Fault := { id := "08297dab9f2a", kind := .danglingRef, site := ⟨States.CA.Code.Tbpc_1.«s19288», "b/2", some 3⟩, words := "Section 5003.1 of the Public Utilities Code", evidence := .notAmong "5003.1" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 17 1, note := "Public Utilities Code Section 5003.1 was repealed; BPC Sections 19288 and 19288.1 still cite it." }
 /-- /us/ca/code/tbpc-1/s19288.1: Public Utilities Code Section 5003.1 was repealed; BPC Sections 19288 and 19288.1 still cite it. -/
 noncomputable def f_776a0b85af29 : Fault := { id := "776a0b85af29", kind := .danglingRef, site := ⟨States.CA.Code.Tbpc_1.«s19288.1», "", none⟩, words := "Sections 5003.1", evidence := .notAmong "5003.1" "/us/ca/code/tpuc/s" States.CA.Code.Tpuc.Idx.index 17 1, note := "Public Utilities Code Section 5003.1 was repealed; BPC Sections 19288 and 19288.1 still cite it." }
 /-- /us/ca/code/tbpc-1/s19288.1: Public Utilities Code Section 5003.2 was repealed, leaving a dead reference. -/
@@ -177,94 +254,20 @@ noncomputable def f_b7684bfb1cd2 : Fault := { id := "b7684bfb1cd2", kind := .dan
 noncomputable def f_3a763429d824 : Fault := { id := "3a763429d824", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_1.«s7190», "a/1", some 1⟩, words := "16063", evidence := .notAmong "16063" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 16063 was repealed; Gov. Code 7150.5(d) cites it live." }
 /-- /us/ca/code/tgov-1/s7191: Revenue and Taxation Code Section 16063 was repealed; Gov. Code 7150.5(d) cites it live. -/
 noncomputable def f_87a59d98016d : Fault := { id := "87a59d98016d", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_1.«s7191», "", none⟩, words := "16063", evidence := .notAmong "16063" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 16063 was repealed; Gov. Code 7150.5(d) cites it live." }
-/-- /us/ca/code/tgov-5/s7162: Revenue and Taxation Code Section 16063 was repealed; Gov. Code 7150.5(d) cites it live. -/
-noncomputable def f_15e9b4f7e9da : Fault := { id := "15e9b4f7e9da", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s7162», "", none⟩, words := "16063", evidence := .notAmong "16063" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 16063 was repealed; Gov. Code 7150.5(d) cites it live." }
-/-- /us/ca/code/trtc/s18036/b/3: Revenue and Taxation Code Section 17052.13 was repealed, leaving a live reference to a nonexistent section. -/
-noncomputable def f_c97c251b4205 : Fault := { id := "c97c251b4205", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18036», "b/3", some 4⟩, words := "Section 17052.13", evidence := .notAmong "17052.13" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17052.13 was repealed, leaving a live reference to a nonexistent section." }
-/-- /us/ca/code/thsc-4/s50199.17/a: Revenue and Taxation Code Section 17053.14 was repealed; live law still cites it. -/
-noncomputable def f_e2941d61fc73 : Fault := { id := "e2941d61fc73", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s50199.17», "a", some 0⟩, words := "17053.14", evidence := .notAmong "17053.14" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.14 was repealed; live law still cites it." }
-/-- /us/ca/code/thsc-4/s50199.17/d: Revenue and Taxation Code Section 17053.14 was repealed; live law still cites it. -/
-noncomputable def f_9983810a529d : Fault := { id := "9983810a529d", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s50199.17», "d", some 3⟩, words := "17053.14", evidence := .notAmong "17053.14" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.14 was repealed; live law still cites it." }
-/-- /us/ca/code/trtc/s6902.2/a/1: Revenue and Taxation Code Section 17053.49 was repealed. -/
-noncomputable def f_85dfe46baad1 : Fault := { id := "85dfe46baad1", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.2», "a/1", some 1⟩, words := "Section 17053.49", evidence := .notAmong "17053.49" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.49 was repealed." }
-/-- /us/ca/code/trtc/s6902.2/a/3: Revenue and Taxation Code Section 17053.49 was repealed. -/
-noncomputable def f_ef830b00fda5 : Fault := { id := "ef830b00fda5", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.2», "a/3", some 7⟩, words := "Section 17053.49", evidence := .notAmong "17053.49" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.49 was repealed." }
-/-- /us/ca/code/tfin/s32301/e: Revenue and Taxation Code Section 17053.57 was repealed, leaving live references. -/
-noncomputable def f_8cbaa1b977be : Fault := { id := "8cbaa1b977be", kind := .danglingRef, site := ⟨States.CA.Code.Tfin.«s32301», "e", some 7⟩, words := "17053.57", evidence := .notAmong "17053.57" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.57 was repealed, leaving live references." }
-/-- /us/ca/code/tins/s12939.1/a: Revenue and Taxation Code Section 17053.57 was repealed, leaving live references. -/
-noncomputable def f_6546c87159ad : Fault := { id := "6546c87159ad", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s12939.1», "a", some 0⟩, words := "17053.57", evidence := .notAmong "17053.57" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.57 was repealed, leaving live references." }
-/-- /us/ca/code/tins/s12939.1/c: Revenue and Taxation Code Section 17053.57 was repealed, leaving live references. -/
-noncomputable def f_c649689bc9b1 : Fault := { id := "c649689bc9b1", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s12939.1», "c", some 2⟩, words := "17053.57", evidence := .notAmong "17053.57" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.57 was repealed, leaving live references." }
-/-- /us/ca/code/tpen/s6046.3/b/2/E: Revenue and Taxation Code Section 17053.57 was repealed, leaving live references. -/
-noncomputable def f_415f337fc7c3 : Fault := { id := "415f337fc7c3", kind := .danglingRef, site := ⟨States.CA.Code.Tpen.«s6046.3», "b/2/E", some 11⟩, words := "17053.57", evidence := .notAmong "17053.57" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.57 was repealed, leaving live references." }
-/-- /us/ca/code/trtc/s6902.7/a/2: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_432b61c5fa9b : Fault := { id := "432b61c5fa9b", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.7», "a/2", some 2⟩, words := "Section 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.7/f: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_1b87ab81e3f3 : Fault := { id := "1b87ab81e3f3", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.7», "f", some 13⟩, words := "Sections 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/a: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_dd91031d3304 : Fault := { id := "dd91031d3304", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "a", some 0⟩, words := "Sections 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/b: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_ec517cc38f46 : Fault := { id := "ec517cc38f46", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "b", some 1⟩, words := "Section 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/c/2/B: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_83b20d6ddaf5 : Fault := { id := "83b20d6ddaf5", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "c/2/B", some 6⟩, words := "Section 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/e/1: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_1749fca1d87a : Fault := { id := "1749fca1d87a", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "e/1", some 13⟩, words := "17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/e/4: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_7878c0f74564 : Fault := { id := "7878c0f74564", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "e/4", some 16⟩, words := "17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/e/5: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_37dc632db074 : Fault := { id := "37dc632db074", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "e/5", some 17⟩, words := "17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.8/f: Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it. -/
-noncomputable def f_72badc5222cc : Fault := { id := "72badc5222cc", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "f", some 18⟩, words := "Sections 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 was repealed by sunset; Section 6902.7 still cites it." }
-/-- /us/ca/code/trtc/s6902.7/a/1: Live definition cites repealed Revenue and Taxation Code Section 17053.72. -/
-noncomputable def f_b075b9c18695 : Fault := { id := "b075b9c18695", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.7», "a/1", some 1⟩, words := "subdivision (b) of Section 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Live definition cites repealed Revenue and Taxation Code Section 17053.72." }
-/-- /us/ca/code/trtc/s6902.8/c/1: Revenue and Taxation Code Section 17053.72 has been repealed. -/
-noncomputable def f_6baa21d0d226 : Fault := { id := "6baa21d0d226", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s6902.8», "c/1", some 3⟩, words := "subdivision (c) of Section 17053.72", evidence := .notAmong "17053.72" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17053.72 has been repealed." }
-/-- /us/ca/code/trtc/s17054.1/c/2: Section 17054.6 of the Revenue and Taxation Code was repealed. -/
-noncomputable def f_c4ddb9c8156c : Fault := { id := "c4ddb9c8156c", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s17054.1», "c/2", some 12⟩, words := "Section 17054.6", evidence := .notAmong "17054.6" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Section 17054.6 of the Revenue and Taxation Code was repealed." }
-/-- /us/ca/code/tuic/s3013: Revenue and Taxation Code Section 17061.5 was repealed. -/
-noncomputable def f_99d03b427b4c : Fault := { id := "99d03b427b4c", kind := .danglingRef, site := ⟨States.CA.Code.Tuic.«s3013», "", none⟩, words := "17061.5 of the Revenue and Taxation Code", evidence := .notAmong "17061.5" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 2 1, note := "Revenue and Taxation Code Section 17061.5 was repealed." }
-/-- /us/ca/code/trtc/s18171/a/1: Revenue and Taxation Code Section 17251 has been repealed. -/
-noncomputable def f_218c05c145ad : Fault := { id := "218c05c145ad", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18171», "a/1", some 1⟩, words := "Section 17251", evidence := .notAmong "17251" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code Section 17251 has been repealed." }
-/-- /us/ca/code/trtc/s18036/a: RTC Section 17252.5 was repealed, leaving live references without indicating former law. -/
-noncomputable def f_7b813cb2b558 : Fault := { id := "7b813cb2b558", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18036», "a", some 0⟩, words := "Section 17252.5", evidence := .notAmong "17252.5" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "RTC Section 17252.5 was repealed, leaving live references without indicating former law." }
-/-- /us/ca/code/trtc/s18165/a: RTC Section 17252.5 was repealed, leaving live references without indicating former law. -/
-noncomputable def f_f728a4fbbd1f : Fault := { id := "f728a4fbbd1f", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18165», "a", some 0⟩, words := "Sections 17252.5", evidence := .notAmong "17252.5" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "RTC Section 17252.5 was repealed, leaving live references without indicating former law." }
-/-- /us/ca/code/tins/s12640.02/b/3: Revenue and Taxation Code section 17265 was repealed. -/
-noncomputable def f_57279f5ca6fc : Fault := { id := "57279f5ca6fc", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s12640.02», "b/3", some 12⟩, words := "Section 17265 of the Revenue and Taxation Code", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code section 17265 was repealed." }
-/-- /us/ca/code/trtc/s18036/a: Revenue and Taxation Code section 17265 was repealed. -/
-noncomputable def f_1a2fdc672bae : Fault := { id := "1a2fdc672bae", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18036», "a", some 0⟩, words := "17265", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code section 17265 was repealed." }
-/-- /us/ca/code/trtc/s18165/a: Revenue and Taxation Code section 17265 was repealed. -/
-noncomputable def f_20235824532e : Fault := { id := "20235824532e", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18165», "a", some 0⟩, words := "17265", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code section 17265 was repealed." }
-/-- /us/ca/code/thsc-3/s37922/d/1: Revenue and Taxation Code Section 17265 was repealed and no longer exists. -/
-noncomputable def f_7f7216da20e7 : Fault := { id := "7f7216da20e7", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s37922», "d/1", some 9⟩, words := "subdivision (a) of Section 17265 of the Revenue and Taxation Code", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code Section 17265 was repealed and no longer exists." }
-/-- /us/ca/code/thsc-3/s37922/e/1: Revenue and Taxation Code Section 17265 was repealed and no longer exists. -/
-noncomputable def f_ab7fabdd207a : Fault := { id := "ab7fabdd207a", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s37922», "e/1", some 15⟩, words := "subdivision (a) of Section 17265 of the Revenue and Taxation Code", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code Section 17265 was repealed and no longer exists." }
-/-- /us/ca/code/thsc-3/s37922/f/3: Revenue and Taxation Code Section 17265 was repealed and no longer exists. -/
-noncomputable def f_ac71ef987eea : Fault := { id := "ac71ef987eea", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s37922», "f/3", some 20⟩, words := "subdivision (a) of Section 17265 of the Revenue and Taxation Code", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code Section 17265 was repealed and no longer exists." }
-/-- /us/ca/code/thsc-5/s50091: Revenue and Taxation Code Section 17265 was repealed and no longer exists. -/
-noncomputable def f_938248f6b2dc : Fault := { id := "938248f6b2dc", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s50091», "", none⟩, words := "subdivision (a) of Section 17265 of the Revenue and Taxation Code", evidence := .notAmong "17265" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code Section 17265 was repealed and no longer exists." }
-/-- /us/ca/code/trtc/s18036/a: RTC Section 17266 was repealed, leaving live references without indicating former law. -/
-noncomputable def f_adc63b1f6a97 : Fault := { id := "adc63b1f6a97", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18036», "a", some 0⟩, words := "17266", evidence := .notAmong "17266" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "RTC Section 17266 was repealed, leaving live references without indicating former law." }
-/-- /us/ca/code/trtc/s18165/a: RTC Section 17266 was repealed, leaving live references without indicating former law. -/
-noncomputable def f_3b395f860f58 : Fault := { id := "3b395f860f58", kind := .danglingRef, site := ⟨States.CA.Code.Trtc.«s18165», "a", some 0⟩, words := "17266", evidence := .notAmong "17266" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "RTC Section 17266 was repealed, leaving live references without indicating former law." }
-/-- /us/ca/code/tlab/s3717/c: Revenue and Taxation Code § 17384 was repealed. -/
-noncomputable def f_2a3b1cc45a62 : Fault := { id := "2a3b1cc45a62", kind := .danglingRef, site := ⟨States.CA.Code.Tlab.«s3717», "c", some 4⟩, words := "Section 17384 of the Revenue and Taxation Code", evidence := .notAmong "17384" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Revenue and Taxation Code § 17384 was repealed." }
-/-- /us/ca/code/twic/s10618.7/b/3/A: Typo: Revenue and Taxation Code 17502.2 does not exist; foster youth tax credit is 17052.2. -/
-noncomputable def f_7f9ac6391790 : Fault := { id := "7f9ac6391790", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s10618.7», "b/3/A", some 5⟩, words := "Section 17502.2 of the Revenue and Taxation Code", evidence := .notAmong "17502.2" "/us/ca/code/trtc/s" States.CA.Code.Trtc.Idx.index 3 1, note := "Typo: Revenue and Taxation Code 17502.2 does not exist; foster youth tax credit is 17052.2." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_776a0b85af29, f_53ddde031e9c, f_0566f623b437, f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16, f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef, f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511, f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf, f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c, f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d, f_15e9b4f7e9da, f_c97c251b4205, f_e2941d61fc73, f_9983810a529d, f_85dfe46baad1, f_ef830b00fda5, f_8cbaa1b977be].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_6546c87159ad, f_c649689bc9b1, f_415f337fc7c3, f_432b61c5fa9b, f_1b87ab81e3f3, f_dd91031d3304, f_ec517cc38f46, f_83b20d6ddaf5, f_1749fca1d87a, f_7878c0f74564].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_37dc632db074, f_72badc5222cc, f_b075b9c18695, f_6baa21d0d226, f_c4ddb9c8156c, f_99d03b427b4c, f_218c05c145ad, f_7b813cb2b558, f_f728a4fbbd1f, f_57279f5ca6fc].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_1a2fdc672bae, f_20235824532e, f_7f7216da20e7, f_ab7fabdd207a, f_ac71ef987eea, f_938248f6b2dc, f_adc63b1f6a97, f_3b395f860f58, f_2a3b1cc45a62, f_7f9ac6391790].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_776a0b85af29, f_53ddde031e9c, f_0566f623b437, f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f, f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16, f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f, f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef, f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b, f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511, f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96, f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf, f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a, f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c, f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3, f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d, f_15e9b4f7e9da, f_c97c251b4205, f_e2941d61fc73, f_9983810a529d, f_85dfe46baad1, f_ef830b00fda5, f_8cbaa1b977be, f_6546c87159ad, f_c649689bc9b1, f_415f337fc7c3, f_432b61c5fa9b, f_1b87ab81e3f3, f_dd91031d3304, f_ec517cc38f46, f_83b20d6ddaf5, f_1749fca1d87a, f_7878c0f74564, f_37dc632db074, f_72badc5222cc, f_b075b9c18695, f_6baa21d0d226, f_c4ddb9c8156c, f_99d03b427b4c, f_218c05c145ad, f_7b813cb2b558, f_f728a4fbbd1f, f_57279f5ca6fc, f_1a2fdc672bae, f_20235824532e, f_7f7216da20e7, f_ab7fabdd207a, f_ac71ef987eea, f_938248f6b2dc, f_adc63b1f6a97, f_3b395f860f58, f_2a3b1cc45a62, f_7f9ac6391790]
+theorem ok0 : [f_c12977619d42, f_88b9de5a1df2, f_ba06604646c2, f_bd8915c958d5, f_bc326c062f99, f_14ea5100feac, f_08948d43f733, f_02255f4faec1, f_16b6d42c9220, f_aff715947ece].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_1dd6b293f078, f_4234bc84759c, f_ae9cd9d60f50, f_f34048d7927a, f_ff3f4217d3b8, f_6207e4063f97, f_1f8421f3d2f2, f_375fe56a12be, f_b6973e3b4f40, f_0be48f77c83f].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_3f03e9c5dfcc, f_6cfa34383b17, f_48ade0c75180, f_b9e65573cf1e, f_e4bf94ef3613, f_c1f5cc22b5b7, f_548a9a6eb994, f_b6a8b6effad0, f_e93e1f66da53, f_96a825e59019].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_fff5e96beaec, f_75cec0acd052, f_1eb4bba38f21, f_97e47eedce38, f_34ed04787f94, f_7672f1bf7ac8, f_08297dab9f2a, f_776a0b85af29, f_53ddde031e9c, f_0566f623b437].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f, f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f, f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b, f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96, f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a, f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3, f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_c12977619d42, f_88b9de5a1df2, f_ba06604646c2, f_bd8915c958d5, f_bc326c062f99, f_14ea5100feac, f_08948d43f733, f_02255f4faec1, f_16b6d42c9220, f_aff715947ece, f_1dd6b293f078, f_4234bc84759c, f_ae9cd9d60f50, f_f34048d7927a, f_ff3f4217d3b8, f_6207e4063f97, f_1f8421f3d2f2, f_375fe56a12be, f_b6973e3b4f40, f_0be48f77c83f, f_3f03e9c5dfcc, f_6cfa34383b17, f_48ade0c75180, f_b9e65573cf1e, f_e4bf94ef3613, f_c1f5cc22b5b7, f_548a9a6eb994, f_b6a8b6effad0, f_e93e1f66da53, f_96a825e59019, f_fff5e96beaec, f_75cec0acd052, f_1eb4bba38f21, f_97e47eedce38, f_34ed04787f94, f_7672f1bf7ac8, f_08297dab9f2a, f_776a0b85af29, f_53ddde031e9c, f_0566f623b437, f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f, f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16, f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f, f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef, f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b, f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511, f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96, f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf, f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a, f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c, f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3, f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_776a0b85af29, f_53ddde031e9c, f_0566f623b437, f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f, f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16, f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f, f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef, f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b, f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511, f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96, f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf, f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a, f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c, f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3, f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d, f_15e9b4f7e9da, f_c97c251b4205, f_e2941d61fc73, f_9983810a529d, f_85dfe46baad1, f_ef830b00fda5, f_8cbaa1b977be, f_6546c87159ad, f_c649689bc9b1, f_415f337fc7c3, f_432b61c5fa9b, f_1b87ab81e3f3, f_dd91031d3304, f_ec517cc38f46, f_83b20d6ddaf5, f_1749fca1d87a, f_7878c0f74564, f_37dc632db074, f_72badc5222cc, f_b075b9c18695, f_6baa21d0d226, f_c4ddb9c8156c, f_99d03b427b4c, f_218c05c145ad, f_7b813cb2b558, f_f728a4fbbd1f, f_57279f5ca6fc, f_1a2fdc672bae, f_20235824532e, f_7f7216da20e7, f_ab7fabdd207a, f_ac71ef987eea, f_938248f6b2dc, f_adc63b1f6a97, f_3b395f860f58, f_2a3b1cc45a62, f_7f9ac6391790].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_c12977619d42, f_88b9de5a1df2, f_ba06604646c2, f_bd8915c958d5, f_bc326c062f99, f_14ea5100feac, f_08948d43f733, f_02255f4faec1, f_16b6d42c9220, f_aff715947ece, f_1dd6b293f078, f_4234bc84759c, f_ae9cd9d60f50, f_f34048d7927a, f_ff3f4217d3b8, f_6207e4063f97, f_1f8421f3d2f2, f_375fe56a12be, f_b6973e3b4f40, f_0be48f77c83f, f_3f03e9c5dfcc, f_6cfa34383b17, f_48ade0c75180, f_b9e65573cf1e, f_e4bf94ef3613, f_c1f5cc22b5b7, f_548a9a6eb994, f_b6a8b6effad0, f_e93e1f66da53, f_96a825e59019, f_fff5e96beaec, f_75cec0acd052, f_1eb4bba38f21, f_97e47eedce38, f_34ed04787f94, f_7672f1bf7ac8, f_08297dab9f2a, f_776a0b85af29, f_53ddde031e9c, f_0566f623b437, f_81ad03fdbba0, f_0f590cbcff5b, f_b677a27756fe, f_4d1e75c486e9, f_4efaba3fe13e, f_64308ef5792c, f_68165728a74f, f_5f224ecf60e8, f_da8abb67b86b, f_ce0637ba0b16, f_c1b501a606db, f_6744ad3d5de6, f_88a50dccdd75, f_dce5bb7e25c7, f_6c03a0be59a2, f_edb5abe3013a, f_0d2e47ca7d1f, f_8f9486f73b21, f_a9920a52a209, f_900d612fe6ef, f_490fbee4c3fe, f_433c9e86d8db, f_fd0cfa006916, f_41d82e7ab9f8, f_5958ecf2c43d, f_2e8fde7e8423, f_82f997c3795b, f_8c7699a91f77, f_d7f9cec39a5c, f_298b5d42c511, f_5600f90246fc, f_de86928bb4d1, f_379e8d45b607, f_14753bf3d88c, f_711e53797d8d, f_32c9a33faa8f, f_58f026f7ef96, f_efa810d0c89d, f_dd34398e1b08, f_a5755774d1bf, f_156ab0f40e87, f_fc9ae329e1ac, f_ff2a4061b2b9, f_5f9ab3f15a8b, f_350596ac4073, f_904f9645611a, f_9685193e887a, f_6517aebd3a8d, f_eb5b47145932, f_eaee152ee00c, f_cab7b0d8e352, f_a8d4c6efbd83, f_445febb8ae07, f_ff12939591f8, f_e7ebdca9bef9, f_734edfc09bd6, f_fc784446c0e3, f_b7684bfb1cd2, f_3a763429d824, f_87a59d98016d].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.CA.Faults.DanglingRef.F22

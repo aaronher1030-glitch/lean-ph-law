@@ -527,8 +527,12 @@ noncomputable def c_s205 : Coverage :=
     ⟨⟨x41, "x", some 23⟩, [⟨.definition, "wars", "World War II", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x41, "y", some 24⟩, [⟨.definition, "wars", "Korean War campaign", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x41, "z", some 25⟩, [⟨.definition, "wars", "Vietnam War campaign", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x41, "_1", some 26⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26]⟩
+    ⟨⟨x41, "_1", some 26⟩, [], true⟩,
+    ⟨⟨x41, "_1/a", some 27⟩, [⟨.definition, "campaigns", "First Nicaraguan campaign", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "_1/b", some 28⟩, [⟨.definition, "campaigns", "Second Nicaraguan campaign", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "_1/c", some 29⟩, [⟨.definition, "campaigns", "Yangtze River campaign", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x41, "_1/d", some 30⟩, [⟨.definition, "campaigns", "congressional medal campaigns", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30]⟩
 
 noncomputable def c_s205_1 : Coverage :=
   ⟨x42, [

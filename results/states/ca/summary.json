@@ -1,24 +1,24 @@
 {
  "state": "ca",
  "name": "California",
- "sections": 162611,
- "sections_in_force": 161454,
- "subdivisions": 593778,
- "references_proved": 264922,
- "references_section_level": 2951,
- "rules": 690261,
- "faults": 11983,
+ "sections": 163245,
+ "sections_in_force": 162088,
+ "subdivisions": 596020,
+ "references_proved": 266116,
+ "references_section_level": 2985,
+ "rules": 694484,
+ "faults": 11881,
  "by_family": {
-  "reference": 3484,
-  "structure": 127,
-  "text": 2528,
-  "logic": 152,
-  "currency": 5692
+  "reference": 3363,
+  "structure": 97,
+  "text": 2480,
+  "logic": 145,
+  "currency": 5796
  },
  "by_basis": {
-  "proved": 3109,
-  "mechanical": 2077,
-  "reading": 6797
+  "proved": 3106,
+  "mechanical": 2088,
+  "reading": 6687
  },
  "rows": [
   {
@@ -31,13 +31,13 @@
    "family": "currency",
    "kind": "expired",
    "basis": "reading",
-   "count": 3654
+   "count": 3758
   },
   {
    "family": "logic",
    "kind": "circular",
    "basis": "reading",
-   "count": 34
+   "count": 32
   },
   {
    "family": "logic",
@@ -49,37 +49,43 @@
    "family": "logic",
    "kind": "contradiction",
    "basis": "reading",
-   "count": 27
+   "count": 22
   },
   {
    "family": "logic",
    "kind": "impossibleCondition",
    "basis": "reading",
-   "count": 10
+   "count": 13
   },
   {
    "family": "logic",
    "kind": "numericInconsistency",
    "basis": "reading",
-   "count": 68
+   "count": 69
   },
   {
    "family": "logic",
    "kind": "undefinedTerm",
    "basis": "reading",
-   "count": 12
+   "count": 8
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 9
   },
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "count": 2979
+   "count": 2989
   },
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "reading",
-   "count": 51
+   "count": 78
   },
   {
    "family": "reference",
@@ -91,19 +97,19 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "reading",
-   "count": 150
+   "count": 105
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "mechanical",
-   "count": 7
+   "count": 9
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "reading",
-   "count": 266
+   "count": 142
   },
   {
    "family": "structure",
@@ -119,21 +125,15 @@
   },
   {
    "family": "structure",
-   "kind": "designationGap",
-   "basis": "reading",
-   "count": 5
-  },
-  {
-   "family": "structure",
    "kind": "duplicateDesignation",
    "basis": "proved",
-   "count": 33
+   "count": 17
   },
   {
    "family": "structure",
    "kind": "duplicateDesignation",
    "basis": "reading",
-   "count": 14
+   "count": 2
   },
   {
    "family": "structure",
@@ -145,7 +145,7 @@
    "family": "structure",
    "kind": "unbalancedParens",
    "basis": "proved",
-   "count": 52
+   "count": 55
   },
   {
    "family": "text",
@@ -157,13 +157,13 @@
    "family": "text",
    "kind": "missingWord",
    "basis": "reading",
-   "count": 633
+   "count": 413
   },
   {
    "family": "text",
    "kind": "punctuation",
    "basis": "reading",
-   "count": 191
+   "count": 264
   },
   {
    "family": "text",
@@ -175,7 +175,7 @@
    "family": "text",
    "kind": "typo",
    "basis": "reading",
-   "count": 1681
+   "count": 1780
   }
  ],
  "sources": [
@@ -194,12 +194,20 @@
    "fetched": "2026-12-07",
    "current_through": "weekly snapshot of 2026-11-30",
    "notes": "law code CONS"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://github.com/lexifina/united-states-california-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "commit": "3bd1f45c",
+   "notes": "California Code of Regulations titles 1 and 2 as kept in the global-law repository united-states-california-law (a secondary copy of the Legal Information Institute's pages); appendices left out"
   }
  ],
  "gaps": [
   {
    "corpus": "admin",
-   "why": "California Code of Regulations: the official host (govt.westlaw.com/calregs) answers automated requests with a JavaScript challenge; no official bulk copy"
+   "why": "California Code of Regulations titles 3 to 28: not in the global-law repository (the official host answers automated requests with a JavaScript challenge); titles 1 and 2 are a secondary copy that drops some paragraphs, so their numbering is not checked, and holds only the notes of 166 sections, which are left out"
   }
  ]
 }

@@ -714,11 +714,14 @@ noncomputable def c_s66342 : Coverage :=
     ⟨⟨x31, "d/3/E", some 13⟩, [⟨.duty, "county recorder", "record lienholder consent", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x31, "e", some 14⟩, [⟨.duty, "local agency", "include statutory notice on materials", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x31, "_1", some 15⟩, [], false⟩,
-    ⟨⟨x31, "f", some 19⟩, [⟨.duty, "local government", "require utility notifications", ["established as condominium"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x31, "g/1", some 21⟩, [⟨.prohibition, "property owner", "record condominium plan", [], ["authorized by association"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x31, "g/2", some 22⟩, [⟨.definition, "written authorization", "board approval and membership approval", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x31, "h", some 23⟩, [⟨.prohibition, "owner", "sell separately", [], ["under conditions of article"], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19, some 21, some 22, some 23]⟩
+    ⟨⟨x31, "_1/a", some 16⟩, [], false⟩,
+    ⟨⟨x31, "_1/b", some 17⟩, [], false⟩,
+    ⟨⟨x31, "_1/c", some 18⟩, [], false⟩,
+    ⟨⟨x31, "_1/f", some 19⟩, [], false⟩,
+    ⟨⟨x31, "_1/g/1", some 21⟩, [], false⟩,
+    ⟨⟨x31, "_1/g/2", some 22⟩, [], false⟩,
+    ⟨⟨x31, "_1/h", some 23⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23]⟩
 
 noncomputable def c_s66345_1 : Coverage :=
   ⟨x32, [
@@ -1407,7 +1410,7 @@ noncomputable def c_s66499_23 : Coverage :=
 noncomputable def all : List Coverage := [c_s66013, c_s66014, c_s66016_5, c_s66016_6, c_s66017, c_s6602, c_s66021, c_s66022, c_s66023, c_s6603, c_s66031, c_s66032, c_s66034, c_s66101, c_s66102, c_s66103, c_s66201, c_s66202, c_s66203, c_s66300_6, c_s66300_6_5, c_s66311, c_s66311_5, c_s66311_7, c_s66315, c_s66316, c_s66317, c_s66333_5, c_s66334, c_s66335, c_s66341, c_s66342, c_s66345_1, c_s66345_2, c_s66345_3, c_s66411, c_s66411_1, c_s66411_5, c_s66415, c_s66416, c_s66416_5, c_s66426, c_s66426_5, c_s66427, c_s66434, c_s66434_1, c_s66434_2, c_s66445, c_s66447, c_s66448, c_s66451_1, c_s66451_11, c_s66451_12, c_s66451_13, c_s66451_2, c_s66451_3, c_s66451_301, c_s66451_302, c_s66451_31, c_s66452_1, c_s66452_2, c_s66452_3, c_s66452_51, c_s66454, c_s66455, c_s66455_1, c_s66456_1, c_s66456_2, c_s66457, c_s66463_1, c_s66463_5, c_s66465, c_s66466, c_s66467, c_s66470, c_s66471, c_s66472, c_s66473_1, c_s66473_3, c_s66473_5, c_s66474_61, c_s66474_62, c_s66474_63, c_s66475_1, c_s66475_2, c_s66475_3, c_s66478_2, c_s66478_3, c_s66478_4, c_s66480, c_s66481, c_s66482, c_s66483_1, c_s66483_2, c_s66484, c_s66486, c_s66487, c_s66488, c_s66491, c_s66493, c_s66494, c_s66494_1, c_s66496, c_s66497, c_s66498, c_s66498_2, c_s66498_3, c_s66498_4, c_s66499_1, c_s66499_12, c_s66499_13, c_s66499_14, c_s66499_2, c_s66499_22, c_s66499_23]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
 theorem ok0 : [c_s66013, c_s66014, c_s66016_5, c_s66016_6, c_s66017, c_s6602, c_s66021, c_s66022, c_s66023, c_s6603, c_s66031, c_s66032, c_s66034, c_s66101, c_s66102, c_s66103, c_s66201, c_s66202, c_s66203, c_s66300_6, c_s66300_6_5, c_s66311, c_s66311_5, c_s66311_7, c_s66315, c_s66316, c_s66317, c_s66333_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s66334, c_s66335, c_s66341, c_s66342, c_s66345_1, c_s66345_2, c_s66345_3, c_s66411, c_s66411_1, c_s66411_5, c_s66415, c_s66416, c_s66416_5, c_s66426, c_s66426_5, c_s66427, c_s66434, c_s66434_1, c_s66434_2, c_s66445, c_s66447, c_s66448, c_s66451_1, c_s66451_11, c_s66451_12, c_s66451_13, c_s66451_2, c_s66451_3, c_s66451_301, c_s66451_302, c_s66451_31, c_s66452_1, c_s66452_2, c_s66452_3, c_s66452_51, c_s66454, c_s66455, c_s66455_1, c_s66456_1, c_s66456_2, c_s66457, c_s66463_1, c_s66463_5, c_s66465, c_s66466, c_s66467, c_s66470, c_s66471, c_s66472, c_s66473_1, c_s66473_3, c_s66473_5, c_s66474_61, c_s66474_62, c_s66474_63, c_s66475_1, c_s66475_2, c_s66475_3, c_s66478_2, c_s66478_3, c_s66478_4, c_s66480, c_s66481, c_s66482, c_s66483_1, c_s66483_2, c_s66484, c_s66486, c_s66487].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s66488, c_s66491, c_s66493, c_s66494, c_s66494_1, c_s66496, c_s66497, c_s66498, c_s66498_2, c_s66498_3, c_s66498_4, c_s66499_1, c_s66499_12, c_s66499_13, c_s66499_14, c_s66499_2, c_s66499_22, c_s66499_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s66334, c_s66335, c_s66341, c_s66342, c_s66345_1, c_s66345_2, c_s66345_3, c_s66411, c_s66411_1, c_s66411_5, c_s66415, c_s66416, c_s66416_5, c_s66426, c_s66426_5, c_s66427, c_s66434, c_s66434_1, c_s66434_2, c_s66445, c_s66447, c_s66448, c_s66451_1, c_s66451_11, c_s66451_12, c_s66451_13, c_s66451_2, c_s66451_3, c_s66451_301, c_s66451_302, c_s66451_31, c_s66452_1, c_s66452_2, c_s66452_3, c_s66452_51, c_s66454, c_s66455, c_s66455_1, c_s66456_1, c_s66456_2, c_s66457, c_s66463_1, c_s66463_5, c_s66465, c_s66466, c_s66467, c_s66470, c_s66471, c_s66472, c_s66473_1, c_s66473_3, c_s66473_5, c_s66474_61, c_s66474_62, c_s66474_63, c_s66475_1, c_s66475_2, c_s66475_3, c_s66478_2, c_s66478_3, c_s66478_4, c_s66480, c_s66481, c_s66482, c_s66483_1, c_s66483_2, c_s66484, c_s66486].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s66487, c_s66488, c_s66491, c_s66493, c_s66494, c_s66494_1, c_s66496, c_s66497, c_s66498, c_s66498_2, c_s66498_3, c_s66498_4, c_s66499_1, c_s66499_12, c_s66499_13, c_s66499_14, c_s66499_2, c_s66499_22, c_s66499_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end States.CA.Rules.Code.Tgov_2.N32

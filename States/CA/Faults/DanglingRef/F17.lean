@@ -1,53 +1,125 @@
 import UsLaw.Kernel.Fault
 import States.CA.Code.Tbpc_1.S8
+import States.CA.Code.Tccp.S1
 import States.CA.Code.Tgov_4.S4
-import States.CA.Code.Tgov_5.S0
 import States.CA.Code.Tgov_5.S5
 import States.CA.Code.Thsc_1.S10
 import States.CA.Code.Thsc_1.S12
-import States.CA.Code.Thsc_1.S13
+import States.CA.Code.Thsc_1.S2
 import States.CA.Code.Thsc_1.S3
 import States.CA.Code.Thsc_1.S8
+import States.CA.Code.Thsc_2.S1
+import States.CA.Code.Thsc_2.S10
+import States.CA.Code.Thsc_2.S11
 import States.CA.Code.Thsc_2.S12
 import States.CA.Code.Thsc_2.S2
 import States.CA.Code.Thsc_2.S6
 import States.CA.Code.Thsc_2.S9
+import States.CA.Code.Thsc_3.S0
 import States.CA.Code.Thsc_3.S10
 import States.CA.Code.Thsc_3.S12
 import States.CA.Code.Thsc_3.S2
 import States.CA.Code.Thsc_3.S4
+import States.CA.Code.Thsc_4.Index
 import States.CA.Code.Thsc_4.S0
 import States.CA.Code.Thsc_4.S1
 import States.CA.Code.Thsc_4.S13
 import States.CA.Code.Thsc_4.S2
-import States.CA.Code.Thsc_4.S7
+import States.CA.Code.Thsc_4.S9
 import States.CA.Code.Thsc_5.Index
 import States.CA.Code.Thsc_5.S1
 import States.CA.Code.Thsc_5.S2
+import States.CA.Code.Thsc_5.S4
 import States.CA.Code.Thsc_5.S5
-import States.CA.Code.Tins.Index
-import States.CA.Code.Tins.S0
-import States.CA.Code.Tins.S1
-import States.CA.Code.Tins.S11
-import States.CA.Code.Tins.S13
-import States.CA.Code.Tins.S2
-import States.CA.Code.Tins.S4
-import States.CA.Code.Tins.S5
-import States.CA.Code.Tins.S8
-import States.CA.Code.Tlab.S3
+import States.CA.Code.Tpen.S16
 import States.CA.Code.Tpen.S4
+import States.CA.Code.Tprc_2.S2
 import States.CA.Code.Tpuc.S20
 import States.CA.Code.Twic.S12
+import States.CA.Code.Twic.S15
 import States.CA.Code.Twic.S16
 import States.CA.Code.Twic.S17
 import States.CA.Code.Twic.S19
 import States.CA.Code.Twic.S20
 import States.CA.Code.Twic.S5
-import States.CA.Code.Twic.S9
 
 namespace States.CA.Faults.DanglingRef.F17
 open UsLaw
 
+/-- /us/ca/code/thsc-4/s33682/b/1/B: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_5aa9df5cf2c3 : Fault := { id := "5aa9df5cf2c3", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682», "b/1/B", some 14⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682/b/2: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_3de9cd66eff4 : Fault := { id := "3de9cd66eff4", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682», "b/2", some 15⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682/c/1: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_3d19bab6073c : Fault := { id := "3d19bab6073c", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682», "c/1", some 17⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682/d: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_db2d15d7cbcb : Fault := { id := "db2d15d7cbcb", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682», "d", some 22⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/a/2: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_b2bf0043a7da : Fault := { id := "b2bf0043a7da", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "a/2", some 9⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/b: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_e0d77a076e35 : Fault := { id := "e0d77a076e35", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "b", some 11⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/b/1: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_ea8d9a7bd7a9 : Fault := { id := "ea8d9a7bd7a9", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "b/1", some 12⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/b/2: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_936b6778352a : Fault := { id := "936b6778352a", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "b/2", some 13⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/c/1: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_5ce6811c46c1 : Fault := { id := "5ce6811c46c1", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "c/1", some 15⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/d/1: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_8d6089f12061 : Fault := { id := "8d6089f12061", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "d/1", some 22⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33682~1993-06-30/e: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_287f56f94422 : Fault := { id := "287f56f94422", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33682~1993-06-30», "e", some 25⟩, words := "subdivision (a) of Section 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-4/s33683: Health and Safety Code Section 33681 was repealed; cited without 'former'. -/
+noncomputable def f_4e1fe669aad2 : Fault := { id := "4e1fe669aad2", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s33683», "", none⟩, words := "subdivision (a) of Sections 33681", evidence := .notAmong "33681" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33681 was repealed; cited without 'former'." }
+/-- /us/ca/code/thsc-3/s52013.5/a/1: Health and Safety Code Section 33702 has been repealed. -/
+noncomputable def f_502ab0909c52 : Fault := { id := "502ab0909c52", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s52013.5», "a/1", some 3⟩, words := "Section 33702", evidence := .notAmong "33702" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33702 has been repealed." }
+/-- /us/ca/code/thsc-1/s33051: Health and Safety Code Section 33724 has been repealed, leaving a live reference to a nonexistent section. -/
+noncomputable def f_8e1d95893a70 : Fault := { id := "8e1d95893a70", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s33051», "", none⟩, words := "33724", evidence := .notAmong "33724" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Health and Safety Code Section 33724 has been repealed, leaving a live reference to a nonexistent section." }
+/-- /us/ca/code/thsc-2/s34163/c/5: Section 34168.5 does not exist in the Health and Safety Code. -/
+noncomputable def f_993a84bd6eee : Fault := { id := "993a84bd6eee", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s34163», "c/5", some 10⟩, words := "Section 34168.5", evidence := .notAmong "34168.5" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 9 1, note := "Section 34168.5 does not exist in the Health and Safety Code." }
+/-- /us/ca/code/tccp/s1245.320/d: Health and Safety Code Section 34874 was repealed. -/
+noncomputable def f_164340750a85 : Fault := { id := "164340750a85", kind := .danglingRef, site := ⟨States.CA.Code.Tccp.«s1245.320», "d", some 3⟩, words := "Section 34874 of the Health and Safety Code", evidence := .notAmong "34874" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 10 1, note := "Health and Safety Code Section 34874 was repealed." }
+/-- /us/ca/code/thsc-5/s40717.9/a: Health and Safety Code Section 40717.1 was repealed; still cited in Section 40717.9(a). -/
+noncomputable def f_8722b877b137 : Fault := { id := "8722b877b137", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s40717.9», "a", some 0⟩, words := "40717.1", evidence := .notAmong "40717.1" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 10 1, note := "Health and Safety Code Section 40717.1 was repealed; still cited in Section 40717.9(a)." }
+/-- /us/ca/code/thsc-1/s43000.5/d: Section 40902 does not exist; context (Sections 40911 and 40925) shows a typo for a district plan section. -/
+noncomputable def f_e417b9f6f611 : Fault := { id := "e417b9f6f611", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s43000.5», "d", some 3⟩, words := "40902", evidence := .notAmong "40902" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 10 1, note := "Section 40902 does not exist; context (Sections 40911 and 40925) shows a typo for a district plan section." }
+/-- /us/ca/code/thsc-2/s41982: Section 41981 was repealed and no longer exists in the Health and Safety Code. -/
+noncomputable def f_20d5adba9347 : Fault := { id := "20d5adba9347", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s41982», "", none⟩, words := "Section 41981", evidence := .notAmong "41981" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 10 1, note := "Section 41981 was repealed and no longer exists in the Health and Safety Code." }
+/-- /us/ca/code/tprc-2/s25523/d/2: Health and Safety Code Section 42314.3 was repealed and no longer exists. -/
+noncomputable def f_91f81f467b4d : Fault := { id := "91f81f467b4d", kind := .danglingRef, site := ⟨States.CA.Code.Tprc_2.«s25523», "d/2", some 5⟩, words := "Section 42314.3 of the Health and Safety Code", evidence := .notAmong "42314.3" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health and Safety Code Section 42314.3 was repealed and no longer exists." }
+/-- /us/ca/code/thsc-5/s43018.5/i/1: Health and Safety Code Section 42801.1 was repealed. -/
+noncomputable def f_37952c2ea008 : Fault := { id := "37952c2ea008", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s43018.5», "i/1", some 34⟩, words := "subdivision (g) of Section 42801.1", evidence := .notAmong "42801.1" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health and Safety Code Section 42801.1 was repealed." }
+/-- /us/ca/code/thsc-1/s43200.1/h/1: Health and Safety Code Section 42801.1 has been repealed, leaving a live definitional cross-reference to a nonexistent section. -/
+noncomputable def f_1dc2a2f55648 : Fault := { id := "1dc2a2f55648", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s43200.1», "h/1", some 19⟩, words := "subdivision (h) of Section 42801.1", evidence := .notAmong "42801.1" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health and Safety Code Section 42801.1 has been repealed, leaving a live definitional cross-reference to a nonexistent section." }
+/-- /us/ca/code/thsc-5/s43018.5/c/5/A: Health and Safety Code Section 42823 was repealed. -/
+noncomputable def f_728e84d300cd : Fault := { id := "728e84d300cd", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s43018.5», "c/5/A", some 18⟩, words := "subdivision (j) of Section 42823", evidence := .notAmong "42823" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health and Safety Code Section 42823 was repealed." }
+/-- /us/ca/code/thsc-2/s44254/b: Health & Safety Code § 43705 was repealed and no longer exists. -/
+noncomputable def f_4e16d37cdef4 : Fault := { id := "4e16d37cdef4", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s44254», "b", some 1⟩, words := "subdivision (c) of Section 43705", evidence := .notAmong "43705" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health & Safety Code § 43705 was repealed and no longer exists." }
+/-- /us/ca/code/thsc-3/s43802~1989-09-29/a: Health and Safety Code Section 43804.3 was repealed. -/
+noncomputable def f_754a5d3f27a8 : Fault := { id := "754a5d3f27a8", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s43802~1989-09-29», "a", some 0⟩, words := "Section 43804.3", evidence := .notAmong "43804.3" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Health and Safety Code Section 43804.3 was repealed." }
+/-- /us/ca/code/thsc-2/s44081.6/c: Section 44021 was repealed and no longer exists in the Health and Safety Code. -/
+noncomputable def f_d0ac49ea417c : Fault := { id := "d0ac49ea417c", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s44081.6», "c", some 7⟩, words := "Section 44021", evidence := .notAmong "44021" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Section 44021 was repealed and no longer exists in the Health and Safety Code." }
+/-- /us/ca/code/thsc-2/s43701/a/1: Section 44021 was repealed and no longer exists in the Health and Safety Code. -/
+noncomputable def f_058b534478e3 : Fault := { id := "058b534478e3", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s43701», "a/1", some 1⟩, words := "subdivision (a) of Section 44021", evidence := .notAmong "44021" "/us/ca/code/thsc-4/s" States.CA.Code.Thsc_4.Idx.index 11 1, note := "Section 44021 was repealed and no longer exists in the Health and Safety Code." }
+/-- /us/ca/code/thsc-3/s103795: Former Section 10056.5 was recodified in the 1995 Health and Safety Code reorganization. -/
+noncomputable def f_fd1b5b7b5d80 : Fault := { id := "fd1b5b7b5d80", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_3.«s103795», "", none⟩, words := "subdivision (a) of Section 10056.5", evidence := .notAmong "10056.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 0, note := "Former Section 10056.5 was recodified in the 1995 Health and Safety Code reorganization." }
+/-- /us/ca/code/thsc-1/s11300/a: Typo for Section 11401, which defines controlled substance analog. -/
+noncomputable def f_d40ecd296f85 : Fault := { id := "d40ecd296f85", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s11300», "a", some 0⟩, words := "Section 11041", evidence := .notAmong "11041" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Typo for Section 11401, which defines controlled substance analog." }
+/-- /us/ca/code/twic/s272/b: Health and Safety Code Section 11140 does not exist. -/
+noncomputable def f_9f2ec8cac820 : Fault := { id := "9f2ec8cac820", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s272», "b", some 3⟩, words := "Section 11140", evidence := .notAmong "11140" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11140 does not exist." }
+/-- /us/ca/code/thsc-2/s11150.6: Health and Safety Code Section 11150.5 was repealed. -/
+noncomputable def f_a9b4a4638bc4 : Fault := { id := "a9b4a4638bc4", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s11150.6», "", none⟩, words := "Section 11150.5", evidence := .notAmong "11150.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11150.5 was repealed." }
+/-- /us/ca/code/thsc-4/s11107.2/b/2: Health and Safety Code Section 11362.775 was repealed by sunset. -/
+noncomputable def f_b38a0645ec41 : Fault := { id := "b38a0645ec41", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s11107.2», "b/2", some 3⟩, words := "subdivision (b) of Section 11362.775 of this code", evidence := .notAmong "11362.775" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11362.775 was repealed by sunset." }
+/-- /us/ca/code/thsc-4/s11372.5/a: Health and Safety Code Section 11380.5 was repealed and no longer exists. -/
+noncomputable def f_b6cec0a14021 : Fault := { id := "b6cec0a14021", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s11372.5», "a", some 0⟩, words := "11380.5", evidence := .notAmong "11380.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11380.5 was repealed and no longer exists." }
+/-- /us/ca/code/thsc-4/s11372.5/b: Health and Safety Code Section 11380.5 was repealed and no longer exists. -/
+noncomputable def f_3febd2ade800 : Fault := { id := "3febd2ade800", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s11372.5», "b", some 1⟩, words := "11380.5", evidence := .notAmong "11380.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11380.5 was repealed and no longer exists." }
+/-- /us/ca/code/tpen/s667.75: Health and Safety Code Section 11380.5 was repealed and no longer exists. -/
+noncomputable def f_3da15bac6342 : Fault := { id := "3da15bac6342", kind := .danglingRef, site := ⟨States.CA.Code.Tpen.«s667.75», "", none⟩, words := "11380.5 of the Health and Safety Code", evidence := .notAmong "11380.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11380.5 was repealed and no longer exists." }
+/-- /us/ca/code/thsc-5/s1517.5/e: Omits 'of the Welfare and Institutions Code'; no H&S Code Section 11461 exists. -/
+noncomputable def f_01f144f60e3a : Fault := { id := "01f144f60e3a", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1517.5», "e", some 32⟩, words := "Section 11461", evidence := .notAmong "11461" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Omits 'of the Welfare and Institutions Code'; no H&S Code Section 11461 exists." }
+/-- /us/ca/code/twic/s272/b: Health and Safety Code Section 11590 was repealed. -/
+noncomputable def f_c3f405a8cc3c : Fault := { id := "c3f405a8cc3c", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s272», "b", some 3⟩, words := "11590 of the Health and Safety Code", evidence := .notAmong "11590" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11590 was repealed." }
 /-- /us/ca/code/twic/s14021.9/a: Health and Safety Code Section 11758.42 has been repealed and no longer exists. -/
 noncomputable def f_31e85ef62705 : Fault := { id := "31e85ef62705", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s14021.9», "a", some 0⟩, words := "Section 11758.42 of the Health and Safety Code", evidence := .notAmong "11758.42" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 0 1, note := "Health and Safety Code Section 11758.42 has been repealed and no longer exists." }
 /-- /us/ca/code/twic/s14021.9/b/1: Health and Safety Code Section 11758.42 has been repealed and no longer exists. -/
@@ -174,94 +246,20 @@ noncomputable def f_4e08ab70abb2 : Fault := { id := "4e08ab70abb2", kind := .dan
 noncomputable def f_3c0a6667605d : Fault := { id := "3c0a6667605d", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s7182», "", none⟩, words := "Section 7155.5", evidence := .notAmong "7155.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 5 1, note := "Health and Safety Code Section 7155.5 is repealed." }
 /-- /us/ca/code/thsc-1/s7100/d: Health and Safety Code Section 7155.5 was repealed with the old Uniform Anatomical Gift Act. -/
 noncomputable def f_dca972df5849 : Fault := { id := "dca972df5849", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s7100», "d", some 21⟩, words := "subdivision (a) of Section 7155.5", evidence := .notAmong "7155.5" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 5 1, note := "Health and Safety Code Section 7155.5 was repealed with the old Uniform Anatomical Gift Act." }
-/-- /us/ca/code/thsc-4/s24179.5: Health and Safety Code Section 7188 (Natural Death Act) was repealed. -/
-noncomputable def f_0a2b85c07589 : Fault := { id := "0a2b85c07589", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_4.«s24179.5», "", none⟩, words := "Section 7188", evidence := .notAmong "7188" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 5 1, note := "Health and Safety Code Section 7188 (Natural Death Act) was repealed." }
-/-- /us/ca/code/thsc-2/s7002.7/d: No Section 7714.3 exists in the Health and Safety Code; omits code name or misstates section number. -/
-noncomputable def f_10109484b1ef : Fault := { id := "10109484b1ef", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_2.«s7002.7», "d", some 6⟩, words := "Section 7714.3", evidence := .notAmong "7714.3" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 5 1, note := "No Section 7714.3 exists in the Health and Safety Code; omits code name or misstates section number." }
-/-- /us/ca/code/thsc-1/s8301.5/a: Health and Safety Code Section 8301 is repealed. -/
-noncomputable def f_d2f47fdf745f : Fault := { id := "d2f47fdf745f", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_1.«s8301.5», "a", some 0⟩, words := "Section 8301", evidence := .notAmong "8301" "/us/ca/code/thsc-5/s" States.CA.Code.Thsc_5.Idx.index 5 1, note := "Health and Safety Code Section 8301 is repealed." }
-/-- /us/ca/code/tins/s10112.300/c/1/D: Insurance Code Section 10112.285 does not exist. -/
-noncomputable def f_09353c1aa764 : Fault := { id := "09353c1aa764", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10112.300», "c/1/D", some 13⟩, words := "Section 10112.285", evidence := .notAmong "10112.285" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 0 1, note := "Insurance Code Section 10112.285 does not exist." }
-/-- /us/ca/code/tins/s10128.57/a/3: Insurance Code Section 10116.51 does not exist; appears to be a typo for Section 10128.51. -/
-noncomputable def f_1dae1f1c93d0 : Fault := { id := "1dae1f1c93d0", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10128.57», "a/3", some 3⟩, words := "subdivision (d) of Section 10116.51", evidence := .notAmong "10116.51" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 0 1, note := "Insurance Code Section 10116.51 does not exist; appears to be a typo for Section 10128.51." }
-/-- /us/ca/code/tins/s10270.507: Insurance Code Section 10195 was repealed. -/
-noncomputable def f_f085bd721d84 : Fault := { id := "f085bd721d84", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10270.507», "", none⟩, words := "Section 10195", evidence := .notAmong "10195" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 1 1, note := "Insurance Code Section 10195 was repealed." }
-/-- /us/ca/code/tins/s10128.55/h/2: Insurance Code Section 10198.7 has only subdivisions (a) through (c); subdivision (e) no longer exists. -/
-noncomputable def f_13ad2553257a : Fault := { id := "13ad2553257a", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10128.55», "h/2", some 22⟩, words := "subdivision (e) of Section 10198.7", evidence := .missing States.CA.Code.Tins.«s10198.7» "e", note := "Insurance Code Section 10198.7 has only subdivisions (a) through (c); subdivision (e) no longer exists." }
-/-- /us/ca/code/tins/s10128: Insurance Code Section 10202.7 was repealed. -/
-noncomputable def f_15d17d02c18d : Fault := { id := "15d17d02c18d", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10128», "", none⟩, words := "10202.7", evidence := .notAmong "10202.7" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10202.7 was repealed." }
-/-- /us/ca/code/tins/s10204: Insurance Code Section 10203.6 was repealed, leaving a dead reference in live definitional text. -/
-noncomputable def f_36e21311c296 : Fault := { id := "36e21311c296", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10204», "", none⟩, words := "10203.6", evidence := .notAmong "10203.6" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10203.6 was repealed, leaving a dead reference in live definitional text." }
-/-- /us/ca/code/tins/s10232/c: Insurance Code Section 10233.9 was repealed. -/
-noncomputable def f_a20ff22ef188 : Fault := { id := "a20ff22ef188", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10232», "c", some 13⟩, words := "Section 10233.9", evidence := .notAmong "10233.9" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10233.9 was repealed." }
-/-- /us/ca/code/tins/s785/d: Insurance Code Section 10296 was repealed and no longer exists. -/
-noncomputable def f_1f3b7f3f0bac : Fault := { id := "1f3b7f3f0bac", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s785», "d", some 12⟩, words := "Section 10296", evidence := .notAmong "10296" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10296 was repealed and no longer exists." }
-/-- /us/ca/code/tins/s10270.9: Insurance Code Section 10314 was repealed, leaving a live exception citing it. -/
-noncomputable def f_9dc4dabcf4cb : Fault := { id := "9dc4dabcf4cb", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10270.9», "", none⟩, words := "Section 10314", evidence := .notAmong "10314" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10314 was repealed, leaving a live exception citing it." }
-/-- /us/ca/code/tins/s10270.93: Insurance Code Section 10314 was repealed, leaving a live exception citing it. -/
-noncomputable def f_0d6ac8de7868 : Fault := { id := "0d6ac8de7868", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10270.93», "", none⟩, words := "Section 10314", evidence := .notAmong "10314" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10314 was repealed, leaving a live exception citing it." }
-/-- /us/ca/code/tins/s10126.65/a/1: Insurance Code Section 10352 does not exist in the code. -/
-noncomputable def f_2d769780f95a : Fault := { id := "2d769780f95a", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10126.65», "a/1", some 1⟩, words := "Section 10352", evidence := .notAmong "10352" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 2 1, note := "Insurance Code Section 10352 does not exist in the code." }
-/-- /us/ca/code/tgov-5/s100504.5/a/4: Insurance Code Section 10961 does not exist in live law. -/
-noncomputable def f_37532133e86e : Fault := { id := "37532133e86e", kind := .danglingRef, site := ⟨States.CA.Code.Tgov_5.«s100504.5», "a/4", some 4⟩, words := "Section 10961 of the Insurance Code", evidence := .notAmong "10961" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 4 1, note := "Insurance Code Section 10961 does not exist in live law." }
-/-- /us/ca/code/tins/s1011.1/a: Typo for Section 1011; Section 1101 has only subdivisions (a) through (c). -/
-noncomputable def f_84c272b78d7e : Fault := { id := "84c272b78d7e", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s1011.1», "a", some 0⟩, words := "subdivision (j) of Section 1101", evidence := .missing States.CA.Code.Tins.«s1101» "j", note := "Typo for Section 1011; Section 1101 has only subdivisions (a) through (c)." }
-/-- /us/ca/code/tins/s11134/b: Insurance Code Section 11136.1 does not exist. -/
-noncomputable def f_f567e23cc51e : Fault := { id := "f567e23cc51e", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s11134», "b", some 1⟩, words := "11136.1", evidence := .notAmong "11136.1" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11136.1 does not exist." }
-/-- /us/ca/code/thsc-5/s1373.18: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_3fcdf9ee58fe : Fault := { id := "3fcdf9ee58fe", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1373.18», "", none⟩, words := "11512 of the Insurance Code", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/thsc-5/s1373.9/a: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_b0cc3af40389 : Fault := { id := "b0cc3af40389", kind := .danglingRef, site := ⟨States.CA.Code.Thsc_5.«s1373.9», "a", some 0⟩, words := "11512 of the Insurance Code", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s10123.67/b: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_e09326add995 : Fault := { id := "e09326add995", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10123.67», "b", some 1⟩, words := "11512", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s10133.2: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_28357e766da1 : Fault := { id := "28357e766da1", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10133.2», "", none⟩, words := "11512 of the Insurance Code", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s10133.3: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_c977dafa3a1a : Fault := { id := "c977dafa3a1a", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10133.3», "", none⟩, words := "11512 of the Insurance Code", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s10133.6: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_9fe5a09eabf2 : Fault := { id := "9fe5a09eabf2", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10133.6», "", none⟩, words := "11512", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s10402: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_d091a1330447 : Fault := { id := "d091a1330447", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10402», "", none⟩, words := "11512 of this code", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tins/s1861.08/a: Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it. -/
-noncomputable def f_45bb3643b681 : Fault := { id := "45bb3643b681", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s1861.08», "a", some 0⟩, words := "Sections 11512", evidence := .notAmong "11512" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512 was repealed; Health and Safety Code sections still cite it." }
-/-- /us/ca/code/tlab/s2800.2/b: Insurance Code Section 11512.03 was repealed and no longer exists. -/
-noncomputable def f_8a8405b7f286 : Fault := { id := "8a8405b7f286", kind := .danglingRef, site := ⟨States.CA.Code.Tlab.«s2800.2», "b", some 1⟩, words := "11512.03 of the Insurance Code", evidence := .notAmong "11512.03" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512.03 was repealed and no longer exists." }
-/-- /us/ca/code/tins/s10128: Insurance Code Section 11512.2 was repealed. -/
-noncomputable def f_0f9780b7aa97 : Fault := { id := "0f9780b7aa97", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10128», "", none⟩, words := "Section 11512.2", evidence := .notAmong "11512.2" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11512.2 was repealed." }
-/-- /us/ca/code/tins/s10191/a: Insurance Code Section 11513 was repealed. -/
-noncomputable def f_643850dd277c : Fault := { id := "643850dd277c", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10191», "a", some 0⟩, words := "11513", evidence := .notAmong "11513" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11513 was repealed." }
-/-- /us/ca/code/twic/s14206/b: Insurance Code Section 11513 was repealed. -/
-noncomputable def f_a4a50212dd7d : Fault := { id := "a4a50212dd7d", kind := .danglingRef, site := ⟨States.CA.Code.Twic.«s14206», "b", some 1⟩, words := "Section 11513 of the Insurance Code", evidence := .notAmong "11513" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11513 was repealed." }
-/-- /us/ca/code/tins/s10191/a: Insurance Code Section 11513.1 was repealed. -/
-noncomputable def f_740ad2e577e5 : Fault := { id := "740ad2e577e5", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10191», "a", some 0⟩, words := "11513.1", evidence := .notAmong "11513.1" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11513.1 was repealed." }
-/-- /us/ca/code/tins/s10191/a: Insurance Code Section 11513.2 was repealed. -/
-noncomputable def f_9ed9bdc1c127 : Fault := { id := "9ed9bdc1c127", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10191», "a", some 0⟩, words := "11513.2", evidence := .notAmong "11513.2" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11513.2 was repealed." }
-/-- /us/ca/code/tins/s10191/a: Insurance Code Section 11515 was repealed. -/
-noncomputable def f_76611894a862 : Fault := { id := "76611894a862", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10191», "a", some 0⟩, words := "11515", evidence := .notAmong "11515" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11515 was repealed." }
-/-- /us/ca/code/tins/s10270.98: Insurance Code Section 11515.5 was repealed. -/
-noncomputable def f_46f895e9b5c7 : Fault := { id := "46f895e9b5c7", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10270.98», "", none⟩, words := "11515.5", evidence := .notAmong "11515.5" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11515.5 was repealed." }
-/-- /us/ca/code/tins/s11626.1/a: Insurance Code Section 11622.1 does not exist, leaving a live prohibition citing it. -/
-noncomputable def f_658aa06c4ed6 : Fault := { id := "658aa06c4ed6", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s11626.1», "a", some 0⟩, words := "Section 11622.1", evidence := .notAmong "11622.1" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 5 1, note := "Insurance Code Section 11622.1 does not exist, leaving a live prohibition citing it." }
-/-- /us/ca/code/tins/s1373.1/b: Insurance Code Section 1176 was repealed. -/
-noncomputable def f_2a258ad82a6f : Fault := { id := "2a258ad82a6f", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s1373.1», "b", some 1⟩, words := "Section 1176", evidence := .notAmong "1176" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 6 1, note := "Insurance Code Section 1176 was repealed." }
-/-- /us/ca/code/tins/s10123.5/b/1/B: Omits 'of the Health and Safety Code' when citing Section 120164 in the Insurance Code. -/
-noncomputable def f_2ba5dd7e67d8 : Fault := { id := "2ba5dd7e67d8", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10123.5», "b/1/B", some 4⟩, words := "Section 120164", evidence := .notAmong "120164" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 6 1, note := "Omits 'of the Health and Safety Code' when citing Section 120164 in the Insurance Code." }
-/-- /us/ca/code/tins/s10123.55/b/1/B: Omits 'of the Health and Safety Code' when citing Section 120164 in the Insurance Code. -/
-noncomputable def f_b6ed55477a56 : Fault := { id := "b6ed55477a56", kind := .danglingRef, site := ⟨States.CA.Code.Tins.«s10123.55», "b/1/B", some 4⟩, words := "Section 120164", evidence := .notAmong "120164" "/us/ca/code/tins/s" States.CA.Code.Tins.Idx.index 6 1, note := "Omits 'of the Health and Safety Code' when citing Section 120164 in the Insurance Code." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_31e85ef62705, f_cd853a4da39e, f_5638530b9167, f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59, f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16, f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8, f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7, f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572, f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849, f_0a2b85c07589, f_10109484b1ef, f_d2f47fdf745f, f_09353c1aa764, f_1dae1f1c93d0, f_f085bd721d84, f_13ad2553257a].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_15d17d02c18d, f_36e21311c296, f_a20ff22ef188, f_1f3b7f3f0bac, f_9dc4dabcf4cb, f_0d6ac8de7868, f_2d769780f95a, f_37532133e86e, f_84c272b78d7e, f_f567e23cc51e].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_3fcdf9ee58fe, f_b0cc3af40389, f_e09326add995, f_28357e766da1, f_c977dafa3a1a, f_9fe5a09eabf2, f_d091a1330447, f_45bb3643b681, f_8a8405b7f286, f_0f9780b7aa97].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_643850dd277c, f_a4a50212dd7d, f_740ad2e577e5, f_9ed9bdc1c127, f_76611894a862, f_46f895e9b5c7, f_658aa06c4ed6, f_2a258ad82a6f, f_2ba5dd7e67d8, f_b6ed55477a56].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_31e85ef62705, f_cd853a4da39e, f_5638530b9167, f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246, f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59, f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758, f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16, f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4, f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8, f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7, f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7, f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf, f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572, f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9, f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849, f_0a2b85c07589, f_10109484b1ef, f_d2f47fdf745f, f_09353c1aa764, f_1dae1f1c93d0, f_f085bd721d84, f_13ad2553257a, f_15d17d02c18d, f_36e21311c296, f_a20ff22ef188, f_1f3b7f3f0bac, f_9dc4dabcf4cb, f_0d6ac8de7868, f_2d769780f95a, f_37532133e86e, f_84c272b78d7e, f_f567e23cc51e, f_3fcdf9ee58fe, f_b0cc3af40389, f_e09326add995, f_28357e766da1, f_c977dafa3a1a, f_9fe5a09eabf2, f_d091a1330447, f_45bb3643b681, f_8a8405b7f286, f_0f9780b7aa97, f_643850dd277c, f_a4a50212dd7d, f_740ad2e577e5, f_9ed9bdc1c127, f_76611894a862, f_46f895e9b5c7, f_658aa06c4ed6, f_2a258ad82a6f, f_2ba5dd7e67d8, f_b6ed55477a56]
+theorem ok0 : [f_5aa9df5cf2c3, f_3de9cd66eff4, f_3d19bab6073c, f_db2d15d7cbcb, f_b2bf0043a7da, f_e0d77a076e35, f_ea8d9a7bd7a9, f_936b6778352a, f_5ce6811c46c1, f_8d6089f12061].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_287f56f94422, f_4e1fe669aad2, f_502ab0909c52, f_8e1d95893a70, f_993a84bd6eee, f_164340750a85, f_8722b877b137, f_e417b9f6f611, f_20d5adba9347, f_91f81f467b4d].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_37952c2ea008, f_1dc2a2f55648, f_728e84d300cd, f_4e16d37cdef4, f_754a5d3f27a8, f_d0ac49ea417c, f_058b534478e3, f_fd1b5b7b5d80, f_d40ecd296f85, f_9f2ec8cac820].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_a9b4a4638bc4, f_b38a0645ec41, f_b6cec0a14021, f_3febd2ade800, f_3da15bac6342, f_01f144f60e3a, f_c3f405a8cc3c, f_31e85ef62705, f_cd853a4da39e, f_5638530b9167].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246, f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758, f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4, f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7, f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf, f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9, f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_5aa9df5cf2c3, f_3de9cd66eff4, f_3d19bab6073c, f_db2d15d7cbcb, f_b2bf0043a7da, f_e0d77a076e35, f_ea8d9a7bd7a9, f_936b6778352a, f_5ce6811c46c1, f_8d6089f12061, f_287f56f94422, f_4e1fe669aad2, f_502ab0909c52, f_8e1d95893a70, f_993a84bd6eee, f_164340750a85, f_8722b877b137, f_e417b9f6f611, f_20d5adba9347, f_91f81f467b4d, f_37952c2ea008, f_1dc2a2f55648, f_728e84d300cd, f_4e16d37cdef4, f_754a5d3f27a8, f_d0ac49ea417c, f_058b534478e3, f_fd1b5b7b5d80, f_d40ecd296f85, f_9f2ec8cac820, f_a9b4a4638bc4, f_b38a0645ec41, f_b6cec0a14021, f_3febd2ade800, f_3da15bac6342, f_01f144f60e3a, f_c3f405a8cc3c, f_31e85ef62705, f_cd853a4da39e, f_5638530b9167, f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246, f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59, f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758, f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16, f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4, f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8, f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7, f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7, f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf, f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572, f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9, f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_31e85ef62705, f_cd853a4da39e, f_5638530b9167, f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246, f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59, f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758, f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16, f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4, f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8, f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7, f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7, f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf, f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572, f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9, f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849, f_0a2b85c07589, f_10109484b1ef, f_d2f47fdf745f, f_09353c1aa764, f_1dae1f1c93d0, f_f085bd721d84, f_13ad2553257a, f_15d17d02c18d, f_36e21311c296, f_a20ff22ef188, f_1f3b7f3f0bac, f_9dc4dabcf4cb, f_0d6ac8de7868, f_2d769780f95a, f_37532133e86e, f_84c272b78d7e, f_f567e23cc51e, f_3fcdf9ee58fe, f_b0cc3af40389, f_e09326add995, f_28357e766da1, f_c977dafa3a1a, f_9fe5a09eabf2, f_d091a1330447, f_45bb3643b681, f_8a8405b7f286, f_0f9780b7aa97, f_643850dd277c, f_a4a50212dd7d, f_740ad2e577e5, f_9ed9bdc1c127, f_76611894a862, f_46f895e9b5c7, f_658aa06c4ed6, f_2a258ad82a6f, f_2ba5dd7e67d8, f_b6ed55477a56].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_5aa9df5cf2c3, f_3de9cd66eff4, f_3d19bab6073c, f_db2d15d7cbcb, f_b2bf0043a7da, f_e0d77a076e35, f_ea8d9a7bd7a9, f_936b6778352a, f_5ce6811c46c1, f_8d6089f12061, f_287f56f94422, f_4e1fe669aad2, f_502ab0909c52, f_8e1d95893a70, f_993a84bd6eee, f_164340750a85, f_8722b877b137, f_e417b9f6f611, f_20d5adba9347, f_91f81f467b4d, f_37952c2ea008, f_1dc2a2f55648, f_728e84d300cd, f_4e16d37cdef4, f_754a5d3f27a8, f_d0ac49ea417c, f_058b534478e3, f_fd1b5b7b5d80, f_d40ecd296f85, f_9f2ec8cac820, f_a9b4a4638bc4, f_b38a0645ec41, f_b6cec0a14021, f_3febd2ade800, f_3da15bac6342, f_01f144f60e3a, f_c3f405a8cc3c, f_31e85ef62705, f_cd853a4da39e, f_5638530b9167, f_aacf99297898, f_24e9791b30e7, f_e01411b6068d, f_d5a32b5feb96, f_deda3443a057, f_9a711a5c7cd2, f_406a0e4d9246, f_9b2ee0994463, f_41bf4a4d2ec9, f_e942d4ba4a59, f_84443ad1a1ee, f_83f4ec51f28c, f_e4e1ae89dea1, f_b23e2b45463a, f_258dcbba2f25, f_838b622b75a2, f_6b3623c3e758, f_83bc00a8798b, f_4aedd48107b1, f_5a490b57fa16, f_e3e54c89412c, f_4bf919cd757f, f_e76e638a51d3, f_8dbf9ec0a901, f_248d0adab71a, f_1e5726027d94, f_8c53e6316fb4, f_2094d1edf8a1, f_28a681d0725f, f_cb1153de83e8, f_6acc5fab1ab2, f_0ff640108012, f_b6863fac6992, f_95136b977c31, f_2c2d1dae6744, f_3e82659c602a, f_a619f4bc27d7, f_3d7eb38d7873, f_5b2da45c5290, f_8b6556e0c2d7, f_d105ed3f419d, f_6184f8d31a85, f_0e5779b39d96, f_b3193f474925, f_bc5c68945d29, f_0577777be09e, f_a3f87e0becbf, f_f2df05ff511d, f_f0c7033a03de, f_e1d8555a5572, f_b4459ba7d209, f_cd5021bcaa92, f_350e1442539a, f_f6bdc93189fd, f_2b1bb8e505bc, f_717dc3041e7e, f_0cf708091ae9, f_4e08ab70abb2, f_3c0a6667605d, f_dca972df5849].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.CA.Faults.DanglingRef.F17

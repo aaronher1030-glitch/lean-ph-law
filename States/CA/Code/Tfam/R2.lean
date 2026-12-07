@@ -41,6 +41,9 @@ namespace States.CA.Code.Tfam.Refs2
 open UsLaw States.CA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s3457», "", none⟩, ⟨«s3456», "", none⟩⟩,
+  ⟨⟨«s3457», "", none⟩, ⟨«s3134», "", none⟩⟩,
+  ⟨⟨«s7911.1», "a", some 0⟩, ⟨«s7910», "b", some 1⟩⟩,
   ⟨⟨«s7911.1», "c/2/A", some 5⟩, ⟨Twic.«s16010.9», "e", some 10⟩⟩,
   ⟨⟨«s7911.1», "d", some 22⟩, ⟨Thsc_2.«s1562.01», "", none⟩⟩,
   ⟨⟨«s7911.1», "g/3", some 28⟩, ⟨Tccp.«s1085», "", none⟩⟩,
@@ -157,13 +160,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s17325», "a/3", some 9⟩, ⟨«s17325», "a/2", some 2⟩⟩,
   ⟨⟨«s17325», "b", some 10⟩, ⟨«s17325», "a/2", some 2⟩⟩,
   ⟨⟨«s17325», "b", some 10⟩, ⟨«s17325», "a", some 0⟩⟩,
-  ⟨⟨«s17414», "", none⟩, ⟨«s17400», "", none⟩⟩,
-  ⟨⟨«s17523», "a", some 0⟩, ⟨«s17400», "", none⟩⟩,
-  ⟨⟨«s17523», "a", some 0⟩, ⟨«s17402», "", none⟩⟩,
-  ⟨⟨«s17523», "b", some 3⟩, ⟨Tccp.«s697.510», "", none⟩⟩]
+  ⟨⟨«s17414», "", none⟩, ⟨«s17400», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s17523», "a", some 0⟩, ⟨«s17400», "", none⟩⟩,
+  ⟨⟨«s17523», "a", some 0⟩, ⟨«s17402», "", none⟩⟩,
+  ⟨⟨«s17523», "b", some 3⟩, ⟨Tccp.«s697.510», "", none⟩⟩,
   ⟨⟨«s17523», "c/1", some 5⟩, ⟨Tccp.«s697.530», "", none⟩⟩,
   ⟨⟨«s17523», "c/3", some 7⟩, ⟨Tccp.«s697.530», "", none⟩⟩,
   ⟨⟨«s17523», "e", some 11⟩, ⟨Tgov_2.«s7171», "", none⟩⟩,
@@ -280,13 +283,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s8620», "a/1", some 1⟩, ⟨«s8801.3», "", none⟩⟩,
   ⟨⟨«s8620», "b", some 11⟩, ⟨«s8700», "", none⟩⟩,
   ⟨⟨«s8620», "c", some 12⟩, ⟨«s8700», "", none⟩⟩,
-  ⟨⟨«s8620», "d", some 13⟩, ⟨«s180», "", none⟩⟩,
-  ⟨⟨«s8620», "a/3/A", some 9⟩, ⟨«s8620», "a/2", some 2⟩⟩,
-  ⟨⟨«s8620», "a/3/B", some 10⟩, ⟨«s8620», "a/3/A", some 9⟩⟩,
-  ⟨⟨«s8620», "h", some 21⟩, ⟨«s8620», "g", some 16⟩⟩]
+  ⟨⟨«s8620», "d", some 13⟩, ⟨«s180», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s8620», "a/3/A", some 9⟩, ⟨«s8620», "a/2", some 2⟩⟩,
+  ⟨⟨«s8620», "a/3/B", some 10⟩, ⟨«s8620», "a/3/A", some 9⟩⟩,
+  ⟨⟨«s8620», "h", some 21⟩, ⟨«s8620», "g", some 16⟩⟩,
   ⟨⟨«s17430», "a", some 0⟩, ⟨«s17400», "", none⟩⟩,
   ⟨⟨«s17430», "a", some 0⟩, ⟨«s17402», "", none⟩⟩,
   ⟨⟨«s17430», "a", some 0⟩, ⟨«s17404», "", none⟩⟩,

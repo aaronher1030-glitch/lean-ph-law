@@ -446,10 +446,14 @@ noncomputable def c_s16322 : Coverage :=
     ⟨⟨x43, "c", some 2⟩, [⟨.duty, "State Department of Education", "provide review and evaluation service", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x43, "d", some 3⟩, [⟨.duty, "State Department of Education", "provide communication media and guides", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x43, "_1", some 4⟩, [], true⟩,
-    ⟨⟨x43, "e", some 12⟩, [], false⟩,
-    ⟨⟨x43, "f", some 13⟩, [], false⟩,
-    ⟨⟨x43, "g", some 14⟩, [], false⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 12, some 13, some 14]⟩
+    ⟨⟨x43, "_1/a", some 8⟩, [⟨.duty, "applicant school district", "include educational programs and goals", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/b", some 9⟩, [⟨.duty, "applicant school district", "include evaluation and preliminary plans", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/c", some 10⟩, [⟨.duty, "applicant school district", "include demographic study", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/d", some 11⟩, [⟨.duty, "applicant school district", "include human problems policy statement", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/e", some 12⟩, [⟨.duty, "applicant school district", "include housing problems priority statement", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/f", some 13⟩, [⟨.duty, "applicant school district", "include community cooperation policy statement", [], ["exempted by State Allocation Board"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x43, "_1/g", some 14⟩, [⟨.duty, "director", "report findings to board", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 8, some 9, some 10, some 11, some 12, some 13, some 14]⟩
 
 noncomputable def c_s16323 : Coverage :=
   ⟨x44, [

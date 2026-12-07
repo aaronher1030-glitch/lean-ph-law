@@ -860,13 +860,18 @@ noncomputable def c_s111071 : Coverage :=
     ⟨⟨x68, "d/8", some 13⟩, [⟨.duty, "bottled water plant", "include vulnerable population statement", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x68, "d/9", some 14⟩, [⟨.duty, "bottled water plant", "include water sources statement", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x68, "d/_1", some 15⟩, [], true⟩,
-    ⟨⟨x68, "d/10", some 21⟩, [⟨.duty, "bottled water plant", "include regulatory oversight statement", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x68, "d/11/A", some 23⟩, [⟨.duty, "bottled water plant", "include nitrate warning statement", ["nitrate detected at specified levels"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x68, "d/11/B", some 24⟩, [⟨.duty, "bottled water plant", "update nitrate statement upon revision", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x68, "d/12/A", some 26⟩, [⟨.duty, "bottled water plant", "include arsenic warning statement", ["arsenic detected at specified levels"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x68, "d/12/B", some 27⟩, [⟨.duty, "bottled water plant", "update arsenic statement upon revision", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x68, "d/13", some 28⟩, [⟨.duty, "bottled water plant", "disclose exemptions or variances", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 21, some 23, some 24, some 26, some 27, some 28]⟩
+    ⟨⟨x68, "d/_1/1", some 16⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/2", some 17⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/3", some 18⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/4", some 19⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/5", some 20⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/10", some 21⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/11/A", some 23⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/11/B", some 24⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/12/A", some 26⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/12/B", some 27⟩, [], false⟩,
+    ⟨⟨x68, "d/_1/13", some 28⟩, [], false⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27, some 28]⟩
 
 noncomputable def c_s111075 : Coverage :=
   ⟨x69, [

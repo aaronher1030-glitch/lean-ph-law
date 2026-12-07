@@ -532,8 +532,11 @@ noncomputable def c_s26060 : Coverage :=
     ⟨⟨x59, "a", some 0⟩, [⟨.duty, "board of supervisors", "fix election day", [], [], "within 60 days of order", "", "", [], ""⟩], true⟩,
     ⟨⟨x59, "b", some 1⟩, [⟨.duty, "board of supervisors", "show proposed district boundaries", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x59, "c", some 2⟩, [⟨.duty, "board of supervisors", "state election for commission member", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x59, "_1", some 3⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3]⟩
+    ⟨⟨x59, "_1", some 3⟩, [], true⟩,
+    ⟨⟨x59, "_1/a", some 4⟩, [⟨.effect, "order", "conclusive evidence of petition presentation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x59, "_1/b", some 5⟩, [⟨.effect, "order", "conclusive evidence petitioners were freeholders", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x59, "_1/c", some 6⟩, [⟨.effect, "order", "conclusive evidence preliminary steps taken", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
 
 noncomputable def c_s26061 : Coverage :=
   ⟨x60, [
@@ -860,8 +863,12 @@ noncomputable def c_s263_2 : Coverage :=
     ⟨⟨x114, "f", some 5⟩, [⟨.effect, "state scenic highway system", "includes specified route segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x114, "g", some 6⟩, [⟨.effect, "state scenic highway system", "includes specified route segments", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x114, "_1", some 7⟩, [], true⟩,
-    ⟨⟨x114, "_2", some 10⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10]⟩
+    ⟨⟨x114, "_1/a", some 8⟩, [], false⟩,
+    ⟨⟨x114, "_1/b", some 9⟩, [], false⟩,
+    ⟨⟨x114, "_2", some 10⟩, [], true⟩,
+    ⟨⟨x114, "_2/a", some 11⟩, [], false⟩,
+    ⟨⟨x114, "_2/b", some 12⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
 
 noncomputable def c_s263_3 : Coverage :=
   ⟨x115, [
@@ -874,12 +881,29 @@ noncomputable def c_s263_3 : Coverage :=
     ⟨⟨x115, "f", some 5⟩, [], true⟩,
     ⟨⟨x115, "g", some 6⟩, [], true⟩,
     ⟨⟨x115, "_1", some 7⟩, [⟨.effect, "Routes 9 12 13 14", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "_1/a", some 8⟩, [], false⟩,
+    ⟨⟨x115, "_1/b", some 9⟩, [], false⟩,
+    ⟨⟨x115, "_1/c", some 10⟩, [], false⟩,
+    ⟨⟨x115, "_1/d", some 11⟩, [], false⟩,
+    ⟨⟨x115, "_1/e", some 12⟩, [], false⟩,
     ⟨⟨x115, "_2", some 13⟩, [⟨.effect, "Routes 15 16 17 18", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "_2/a", some 14⟩, [], false⟩,
+    ⟨⟨x115, "_2/b", some 15⟩, [], false⟩,
     ⟨⟨x115, "_3", some 16⟩, [⟨.effect, "Routes 20 24 25 27", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "_3/a", some 17⟩, [], false⟩,
+    ⟨⟨x115, "_3/b", some 18⟩, [], false⟩,
+    ⟨⟨x115, "_3/c", some 19⟩, [], false⟩,
     ⟨⟨x115, "_4", some 20⟩, [⟨.effect, "Route 29", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "_4/a", some 21⟩, [], false⟩,
+    ⟨⟨x115, "_4/b", some 22⟩, [], false⟩,
     ⟨⟨x115, "_5", some 23⟩, [⟨.effect, "Route 33", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x115, "_6", some 27⟩, [⟨.effect, "Route 36", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 13, some 16, some 20, some 23, some 27]⟩
+    ⟨⟨x115, "_5/a", some 24⟩, [], false⟩,
+    ⟨⟨x115, "_5/b", some 25⟩, [], false⟩,
+    ⟨⟨x115, "_5/c", some 26⟩, [], false⟩,
+    ⟨⟨x115, "_6", some 27⟩, [⟨.effect, "Route 36", "included in scenic highway system", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "_6/a", some 28⟩, [], false⟩,
+    ⟨⟨x115, "_6/b", some 29⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29]⟩
 
 noncomputable def c_s263_4 : Coverage :=
   ⟨x116, [
@@ -887,18 +911,27 @@ noncomputable def c_s263_4 : Coverage :=
     ⟨⟨x116, "a", some 0⟩, [⟨.effect, "scenic highway system", "include Route 37 Nicasio segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x116, "b", some 1⟩, [⟨.effect, "scenic highway system", "include Route 37 Ignacio segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x116, "_1", some 2⟩, [], true⟩,
-    ⟨⟨x116, "c", some 5⟩, [], false⟩,
+    ⟨⟨x116, "_1/a", some 3⟩, [⟨.effect, "scenic highway system", "include Route 41 Morro Bay segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_1/b", some 4⟩, [⟨.effect, "scenic highway system", "include Route 41 Cholame segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_1/c", some 5⟩, [⟨.effect, "scenic highway system", "include Route 41 Oakhurst segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x116, "_2", some 6⟩, [], true⟩,
-    ⟨⟨x116, "_3", some 9⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 5, some 6, some 9]⟩
+    ⟨⟨x116, "_2/a", some 7⟩, [⟨.effect, "scenic highway system", "include Route 46 Cambria segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_2/b", some 8⟩, [⟨.effect, "scenic highway system", "include Route 46 Paso Robles segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_3", some 9⟩, [], true⟩,
+    ⟨⟨x116, "_3/a", some 10⟩, [⟨.effect, "scenic highway system", "include Route 49 Oakhurst segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_3/b", some 11⟩, [⟨.effect, "scenic highway system", "include Route 49 Moccasin segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x116, "_3/c", some 12⟩, [⟨.effect, "scenic highway system", "include Route 49 Nevada City segment", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
 
 noncomputable def c_s263_5 : Coverage :=
   ⟨x117, [
     ⟨⟨x117, "", none⟩, [⟨.effect, "scenic highway system", "Route 78, 79 included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x117, "a", some 0⟩, [⟨.effect, "scenic highway system", "Route 79 segment included", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x117, "b", some 1⟩, [⟨.effect, "scenic highway system", "Route 79 segment included", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x117, "_1", some 2⟩, [⟨.effect, "scenic highway system", "Route 80, 84, 88-94 included", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2]⟩
+    ⟨⟨x117, "_1", some 2⟩, [⟨.effect, "scenic highway system", "Route 80, 84, 88-94 included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x117, "_1/a", some 3⟩, [⟨.effect, "scenic highway system", "Route 80 segment included", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x117, "_1/b", some 4⟩, [⟨.effect, "scenic highway system", "Route 80 segment included", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4]⟩
 
 noncomputable def c_s263_6 : Coverage :=
   ⟨x118, [
@@ -911,9 +944,15 @@ noncomputable def c_s263_6 : Coverage :=
     ⟨⟨x118, "f", some 5⟩, [], true⟩,
     ⟨⟨x118, "g", some 6⟩, [], true⟩,
     ⟨⟨x118, "_1", some 7⟩, [], true⟩,
+    ⟨⟨x118, "_1/a", some 8⟩, [], true⟩,
+    ⟨⟨x118, "_1/b", some 9⟩, [], true⟩,
     ⟨⟨x118, "_2", some 10⟩, [], true⟩,
-    ⟨⟨x118, "_3", some 13⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 13]⟩
+    ⟨⟨x118, "_2/a", some 11⟩, [], true⟩,
+    ⟨⟨x118, "_2/b", some 12⟩, [], true⟩,
+    ⟨⟨x118, "_3", some 13⟩, [], true⟩,
+    ⟨⟨x118, "_3/a", some 14⟩, [], true⟩,
+    ⟨⟨x118, "_3/b", some 15⟩, [], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15]⟩
 
 noncomputable def c_s263_7 : Coverage :=
   ⟨x119, [
@@ -921,9 +960,13 @@ noncomputable def c_s263_7 : Coverage :=
     ⟨⟨x119, "a", some 0⟩, [⟨.effect, "state scenic highway system", "includes Route 152 segment", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x119, "b", some 1⟩, [⟨.effect, "state scenic highway system", "includes Route 152 to 166", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x119, "_1", some 2⟩, [], true⟩,
-    ⟨⟨x119, "c", some 5⟩, [], false⟩,
-    ⟨⟨x119, "_2", some 6⟩, [], true⟩],
-    [none, some 0, some 1, some 2, some 5, some 6]⟩
+    ⟨⟨x119, "_1/a", some 3⟩, [⟨.effect, "state scenic highway system", "includes Route 168 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x119, "_1/b", some 4⟩, [⟨.effect, "state scenic highway system", "includes Route 168 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x119, "_1/c", some 5⟩, [⟨.effect, "state scenic highway system", "includes Route 168 to 178", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x119, "_2", some 6⟩, [], true⟩,
+    ⟨⟨x119, "_2/a", some 7⟩, [⟨.effect, "state scenic highway system", "includes Route 180 segment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x119, "_2/b", some 8⟩, [⟨.effect, "state scenic highway system", "includes Route 180 to 266", [], [], "", "", "", [], ""⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
 
 noncomputable def all : List Coverage := [c_s2550, c_s2551, c_s2551_5, c_s2551_6, c_s2552, c_s25520, c_s25521, c_s2553, c_s2554, c_s2555, c_s2555_1, c_s2556, c_s2557, c_s2558, c_s2559, c_s256_1, c_s2560, c_s2560_5, c_s2561, c_s2561_3, c_s2561_5, c_s2562_1, c_s2562_2, c_s2562_3, c_s2562_5, c_s2563, c_s2564, c_s2565, c_s257, c_s2570, c_s2571, c_s2572, c_s2573, c_s2574, c_s2575, c_s2576, c_s2577, c_s2578, c_s2579, c_s2580, c_s2581, c_s26, c_s260, c_s26000, c_s26001, c_s26002, c_s26003, c_s26004, c_s26020, c_s26021, c_s26022, c_s26023, c_s26024, c_s26025, c_s26026, c_s26040, c_s26041, c_s26042, c_s26043, c_s26060, c_s26061, c_s26062, c_s26063, c_s26064, c_s26065, c_s26066, c_s26080, c_s26081, c_s26082, c_s26083, c_s26084, c_s26085, c_s26086, c_s26087, c_s26088, c_s261, c_s26110, c_s26111, c_s26112, c_s26113, c_s26114, c_s26115, c_s26130, c_s26131, c_s26160, c_s26161, c_s26162, c_s26163, c_s26164, c_s26165, c_s26166, c_s26180, c_s26181, c_s26182, c_s26183, c_s26184, c_s262, c_s262_1, c_s262_5, c_s26200, c_s26201, c_s26202, c_s26203, c_s26220, c_s26221, c_s26222, c_s26225, c_s26230, c_s26240, c_s26241, c_s26242, c_s26260, c_s263, c_s263_1, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s263_6, c_s263_7]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
