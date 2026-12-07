@@ -122,6 +122,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | State | Sections | References proved | Rules | Reference | Structure | Text | Logic | Currency | Results |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | California | 162,611 | 264,922 | 690,261 | 3,484 | 127 | 2,528 | 152 | 5,692 | [ca](results/states/ca/) |
+| Connecticut | 42,453 | 74,904 | pending reading | 0 | 2 | 3 | pending reading | 0 | [ct](results/states/ct/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | South Dakota | 84,350 | 78,875 | 160,443 (partial) | 1,236 | 241 | 22 | 0 | 0 | [sd](results/states/sd/) |
 | Virginia | 33,702 | 58,745 | 187,317 | 301 | 20 | 631 | 48 | 150 | [va](results/states/va/) |

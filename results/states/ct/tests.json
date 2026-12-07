@@ -1,0 +1,97 @@
+{
+ "structure_rederived": {
+  "sections": 25903,
+  "agree": 25756,
+  "share": 0.9943,
+  "examples": [
+   "/us/ct/code/t12/s12-701",
+   "/us/ct/code/t20/s20-327b",
+   "/us/ct/code/t7/s7-148",
+   "/us/ct/code/t12/s12-430",
+   "/us/ct/code/t38a/s38a-38",
+   "/us/ct/code/t53/s53-202a",
+   "/us/ct/code/t46b/s46b-121n",
+   "/us/ct/code/t38a/s38a-92a",
+   "/us/ct/code/t38a/s38a-78",
+   "/us/ct/code/t38a/s38a-472l"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 215,
+   "judged_fault": 0
+  },
+  "dangling-ref": {
+   "candidates": 636,
+   "judged_fault": 0
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 511,
+  "judged": {
+   "not judged": 511
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 2646,
+  "examples": [
+   [
+    "/us/ct/code/t1/s1-101nn",
+    "/us/ct/code/t1/s1-82"
+   ],
+   [
+    "/us/ct/code/t1/s1-101qq",
+    "/us/ct/code/t10a/s10a-151h"
+   ],
+   [
+    "/us/ct/code/t1/s1-121",
+    "/us/ct/code/t12/s12-802"
+   ],
+   [
+    "/us/ct/code/t1/s1-1h",
+    "/us/ct/code/t30/s30-86"
+   ],
+   [
+    "/us/ct/code/t1/s1-1k",
+    "/us/ct/code/t1/s1-56r"
+   ],
+   [
+    "/us/ct/code/t1/s1-206",
+    "/us/ct/code/t1/s1-210"
+   ],
+   [
+    "/us/ct/code/t1/s1-206",
+    "/us/ct/code/t1/s1-214"
+   ],
+   [
+    "/us/ct/code/t1/s1-210",
+    "/us/ct/code/t1/s1-212"
+   ],
+   [
+    "/us/ct/code/t1/s1-210",
+    "/us/ct/code/t4/s4-276"
+   ],
+   [
+    "/us/ct/code/t1/s1-210",
+    "/us/ct/code/t4/s4-61dd"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 13614,
+  "share": 0.5256
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/ct/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.CT States.CT.Faults in RAM (521 jobs, 165 s)"
+ }
+}

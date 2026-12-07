@@ -1,0 +1,149 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.CT.Code.T1
+open UsLaw
+
+noncomputable def «s1-53» : Sec := ⟨"/us/ct/code/t1/s1-53", .repealed, []⟩
+noncomputable def «s1-54» : Sec := ⟨"/us/ct/code/t1/s1-54", .repealed, []⟩
+noncomputable def «s1-54a» : Sec := ⟨"/us/ct/code/t1/s1-54a", .repealed, []⟩
+noncomputable def «s1-55_and_1-56» : Sec := ⟨"/us/ct/code/t1/s1-55_and_1-56", .repealed, []⟩
+noncomputable def «s1-56a» : Sec := ⟨"/us/ct/code/t1/s1-56a", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s1-56b» : Sec := ⟨"/us/ct/code/t1/s1-56b", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «s1-56c» : Sec := ⟨"/us/ct/code/t1/s1-56c", .reserved, []⟩
+noncomputable def «s1-56d» : Sec := ⟨"/us/ct/code/t1/s1-56d", .reserved, []⟩
+noncomputable def «s1-56e» : Sec := ⟨"/us/ct/code/t1/s1-56e", .reserved, []⟩
+noncomputable def «s1-56f» : Sec := ⟨"/us/ct/code/t1/s1-56f", .reserved, []⟩
+noncomputable def «s1-56g» : Sec := ⟨"/us/ct/code/t1/s1-56g", .reserved, []⟩
+noncomputable def «s1-56h» : Sec := ⟨"/us/ct/code/t1/s1-56h", .repealed, []⟩
+noncomputable def «s1-56i» : Sec := ⟨"/us/ct/code/t1/s1-56i", .repealed, []⟩
+noncomputable def «s1-56j» : Sec := ⟨"/us/ct/code/t1/s1-56j", .repealed, []⟩
+noncomputable def «s1-56k» : Sec := ⟨"/us/ct/code/t1/s1-56k", .repealed, []⟩
+noncomputable def «s1-56l» : Sec := ⟨"/us/ct/code/t1/s1-56l", .reserved, []⟩
+noncomputable def «s1-56m» : Sec := ⟨"/us/ct/code/t1/s1-56m", .reserved, []⟩
+noncomputable def «s1-56n» : Sec := ⟨"/us/ct/code/t1/s1-56n", .reserved, []⟩
+noncomputable def «s1-56o» : Sec := ⟨"/us/ct/code/t1/s1-56o", .reserved, []⟩
+noncomputable def «s1-56p» : Sec := ⟨"/us/ct/code/t1/s1-56p", .reserved, []⟩
+noncomputable def «s1-56q» : Sec := ⟨"/us/ct/code/t1/s1-56q", .reserved, []⟩
+noncomputable def «s1-56r» : Sec := ⟨"/us/ct/code/t1/s1-56r", .inForce, [("a", .inForce), ("a/a", .inForce), ("a/b", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s1-57» : Sec := ⟨"/us/ct/code/t1/s1-57", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s1-58» : Sec := ⟨"/us/ct/code/t1/s1-58", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("c/a", .inForce), ("c/b", .inForce), ("d", .inForce)]⟩
+noncomputable def «s1-59» : Sec := ⟨"/us/ct/code/t1/s1-59", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s1-6» : Sec := ⟨"/us/ct/code/t1/s1-6", .inForce, []⟩
+noncomputable def «s1-60» : Sec := ⟨"/us/ct/code/t1/s1-60", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s1-61» : Sec := ⟨"/us/ct/code/t1/s1-61", .inForce, [("A", .inForce), ("B", .inForce), ("C", .inForce), ("D", .inForce), ("E", .inForce)]⟩
+noncomputable def «s1-62» : Sec := ⟨"/us/ct/code/t1/s1-62", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s1-63» : Sec := ⟨"/us/ct/code/t1/s1-63", .inForce, []⟩
+noncomputable def «s1-64» : Sec := ⟨"/us/ct/code/t1/s1-64", .inForce, []⟩
+noncomputable def «s1-65» : Sec := ⟨"/us/ct/code/t1/s1-65", .inForce, []⟩
+noncomputable def «s1-65a» : Sec := ⟨"/us/ct/code/t1/s1-65a", .reserved, []⟩
+noncomputable def «s1-65aa» : Sec := ⟨"/us/ct/code/t1/s1-65aa", .inForce, []⟩
+noncomputable def «s1-65b» : Sec := ⟨"/us/ct/code/t1/s1-65b", .reserved, []⟩
+noncomputable def «s1-65bb» : Sec := ⟨"/us/ct/code/t1/s1-65bb", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/A", .inForce), ("4/B", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s1-65c» : Sec := ⟨"/us/ct/code/t1/s1-65c", .reserved, []⟩
+noncomputable def «s1-65cc» : Sec := ⟨"/us/ct/code/t1/s1-65cc", .inForce, []⟩
+noncomputable def «s1-65d» : Sec := ⟨"/us/ct/code/t1/s1-65d", .reserved, []⟩
+noncomputable def «s1-65dd» : Sec := ⟨"/us/ct/code/t1/s1-65dd", .inForce, []⟩
+noncomputable def «s1-65e» : Sec := ⟨"/us/ct/code/t1/s1-65e", .reserved, []⟩
+noncomputable def «s1-65ee» : Sec := ⟨"/us/ct/code/t1/s1-65ee", .inForce, []⟩
+noncomputable def «s1-65f» : Sec := ⟨"/us/ct/code/t1/s1-65f", .reserved, []⟩
+noncomputable def «s1-65ff» : Sec := ⟨"/us/ct/code/t1/s1-65ff", .inForce, []⟩
+noncomputable def «s1-65g» : Sec := ⟨"/us/ct/code/t1/s1-65g", .reserved, []⟩
+noncomputable def «s1-65gg» : Sec := ⟨"/us/ct/code/t1/s1-65gg", .inForce, []⟩
+noncomputable def «s1-65h» : Sec := ⟨"/us/ct/code/t1/s1-65h", .reserved, []⟩
+noncomputable def «s1-65hh» : Sec := ⟨"/us/ct/code/t1/s1-65hh", .inForce, []⟩
+noncomputable def «s1-65i» : Sec := ⟨"/us/ct/code/t1/s1-65i", .reserved, []⟩
+noncomputable def «s1-65j» : Sec := ⟨"/us/ct/code/t1/s1-65j", .reserved, []⟩
+noncomputable def «s1-65k» : Sec := ⟨"/us/ct/code/t1/s1-65k", .reserved, []⟩
+noncomputable def «s1-65l» : Sec := ⟨"/us/ct/code/t1/s1-65l", .reserved, []⟩
+noncomputable def «s1-65m» : Sec := ⟨"/us/ct/code/t1/s1-65m", .reserved, []⟩
+noncomputable def «s1-65n» : Sec := ⟨"/us/ct/code/t1/s1-65n", .reserved, []⟩
+noncomputable def «s1-65o» : Sec := ⟨"/us/ct/code/t1/s1-65o", .reserved, []⟩
+noncomputable def «s1-65p» : Sec := ⟨"/us/ct/code/t1/s1-65p", .reserved, []⟩
+noncomputable def «s1-65q» : Sec := ⟨"/us/ct/code/t1/s1-65q", .reserved, []⟩
+noncomputable def «s1-65r» : Sec := ⟨"/us/ct/code/t1/s1-65r", .reserved, []⟩
+noncomputable def «s1-65s» : Sec := ⟨"/us/ct/code/t1/s1-65s", .reserved, []⟩
+noncomputable def «s1-65t» : Sec := ⟨"/us/ct/code/t1/s1-65t", .reserved, []⟩
+noncomputable def «s1-65u» : Sec := ⟨"/us/ct/code/t1/s1-65u", .reserved, []⟩
+noncomputable def «s1-65v» : Sec := ⟨"/us/ct/code/t1/s1-65v", .reserved, []⟩
+noncomputable def «s1-65w» : Sec := ⟨"/us/ct/code/t1/s1-65w", .reserved, []⟩
+noncomputable def «s1-65x» : Sec := ⟨"/us/ct/code/t1/s1-65x", .reserved, []⟩
+noncomputable def «s1-65y» : Sec := ⟨"/us/ct/code/t1/s1-65y", .reserved, []⟩
+noncomputable def «s1-65z» : Sec := ⟨"/us/ct/code/t1/s1-65z", .reserved, []⟩
+noncomputable def «s1-66» : Sec := ⟨"/us/ct/code/t1/s1-66", .transferred, []⟩
+noncomputable def «s1-67» : Sec := ⟨"/us/ct/code/t1/s1-67", .repealed, []⟩
+noncomputable def «s1-68» : Sec := ⟨"/us/ct/code/t1/s1-68", .transferred, []⟩
+noncomputable def «s1-69» : Sec := ⟨"/us/ct/code/t1/s1-69", .repealed, []⟩
+noncomputable def «s1-7» : Sec := ⟨"/us/ct/code/t1/s1-7", .inForce, []⟩
+noncomputable def «s1-70» : Sec := ⟨"/us/ct/code/t1/s1-70", .repealed, []⟩
+noncomputable def «s1-71» : Sec := ⟨"/us/ct/code/t1/s1-71", .repealed, []⟩
+noncomputable def «s1-72» : Sec := ⟨"/us/ct/code/t1/s1-72", .repealed, []⟩
+noncomputable def «s1-73» : Sec := ⟨"/us/ct/code/t1/s1-73", .repealed, []⟩
+noncomputable def «s1-74» : Sec := ⟨"/us/ct/code/t1/s1-74", .repealed, []⟩
+noncomputable def «s1-75» : Sec := ⟨"/us/ct/code/t1/s1-75", .repealed, []⟩
+noncomputable def «s1-76» : Sec := ⟨"/us/ct/code/t1/s1-76", .repealed, []⟩
+noncomputable def «s1-77» : Sec := ⟨"/us/ct/code/t1/s1-77", .repealed, []⟩
+noncomputable def «s1-78» : Sec := ⟨"/us/ct/code/t1/s1-78", .repealed, []⟩
+noncomputable def «s1-79» : Sec := ⟨"/us/ct/code/t1/s1-79", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/A", .inForce), ("5/B", .inForce), ("5/C", .inForce), ("5/D", .inForce), ("5/D/i", .inForce), ("5/D/ii", .inForce), ("5/D/iii", .inForce), ("5/E", .inForce), ("5/E/i", .inForce), ("5/E/ii", .inForce), ("5/F", .inForce), ("5/G", .inForce), ("5/H", .inForce), ("5/I", .inForce), ("5/J", .inForce), ("5/J/i", .inForce), ("5/J/ii", .inForce), ("5/K", .inForce), ("5/K/i", .inForce), ("5/K/ii", .inForce), ("5/L", .inForce), ("5/M", .inForce), ("5/N", .inForce), ("5/O", .inForce), ("5/O/i", .inForce), ("5/O/ii", .inForce), ("5/O/iii", .inForce), ("5/P", .inForce), ("5/Q", .inForce), ("5/R", .inForce), ("5/S", .inForce), ("5/T", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("8/A", .inForce), ("8/B", .inForce), ("8/C", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce), ("20", .inForce), ("21", .inForce), ("21/A", .inForce), ("21/B", .inForce), ("22", .inForce)]⟩
+noncomputable def «s1-79a» : Sec := ⟨"/us/ct/code/t1/s1-79a", .inForce, []⟩
+noncomputable def «s1-8» : Sec := ⟨"/us/ct/code/t1/s1-8", .inForce, []⟩
+noncomputable def «s1-80» : Sec := ⟨"/us/ct/code/t1/s1-80", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("c", .inForce), ("d", .inForce), ("d/a", .inForce), ("d/b", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("h/1", .inForce), ("h/2", .inForce), ("h/3", .inForce), ("h/4", .inForce), ("h/5", .inForce), ("h/6", .inForce), ("h/7", .inForce), ("h/8", .inForce), ("h/9", .inForce), ("h/10", .inForce), ("h/11", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce)]⟩
+noncomputable def «s1-80a» : Sec := ⟨"/us/ct/code/t1/s1-80a", .repealed, []⟩
+noncomputable def «s1-80b» : Sec := ⟨"/us/ct/code/t1/s1-80b", .repealed, []⟩
+noncomputable def «s1-80c» : Sec := ⟨"/us/ct/code/t1/s1-80c", .repealed, []⟩
+noncomputable def «s1-80d» : Sec := ⟨"/us/ct/code/t1/s1-80d", .repealed, []⟩
+noncomputable def «s1-80e» : Sec := ⟨"/us/ct/code/t1/s1-80e", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s1-81» : Sec := ⟨"/us/ct/code/t1/s1-81", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("a/5", .inForce), ("a/6", .inForce), ("a/7", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce)]⟩
+noncomputable def «s1-81a» : Sec := ⟨"/us/ct/code/t1/s1-81a", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «s1-81b» : Sec := ⟨"/us/ct/code/t1/s1-81b", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s1-81c» : Sec := ⟨"/us/ct/code/t1/s1-81c", .inForce, []⟩
+noncomputable def «s1-82» : Sec := ⟨"/us/ct/code/t1/s1-82", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s1-82a» : Sec := ⟨"/us/ct/code/t1/s1-82a", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s1-82b» : Sec := ⟨"/us/ct/code/t1/s1-82b", .repealed, []⟩
+noncomputable def «s1-83» : Sec := ⟨"/us/ct/code/t1/s1-83", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/1/A", .inForce), ("b/1/B", .inForce), ("b/1/C", .inForce), ("b/1/D", .inForce), ("b/1/E", .inForce), ("b/1/F", .inForce), ("b/1/G", .inForce), ("b/1/H", .inForce), ("b/1/H/i", .inForce), ("b/1/H/ii", .inForce), ("b/1/H/iii", .inForce), ("b/2", .inForce), ("b/2/A", .inForce), ("b/2/B", .inForce), ("b/2/C", .inForce), ("b/2/D", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("d", .inForce)]⟩
+noncomputable def «s1-84» : Sec := ⟨"/us/ct/code/t1/s1-84", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("d/1", .inForce), ("d/2", .inForce), ("d/3", .inForce), ("d/4", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce), ("h", .inForce), ("h/1", .inForce), ("h/2", .inForce), ("i", .inForce), ("i/1", .inForce), ("i/1/A", .inForce), ("i/1/A/i", .inForce), ("i/1/A/ii", .inForce), ("i/1/B", .inForce), ("i/1/B/i", .inForce), ("i/1/B/ii", .inForce), ("i/1/B/iii", .inForce), ("i/1/B/iv", .inForce), ("i/1/B/v", .inForce), ("i/2", .inForce), ("j", .inForce), ("k", .inForce), ("l", .inForce), ("m", .inForce), ("m/1", .inForce), ("m/2", .inForce), ("m/3", .inForce), ("n", .inForce), ("n/1", .inForce), ("n/1/A", .inForce), ("n/1/B", .inForce), ("n/1/B/i", .inForce), ("n/1/B/ii", .inForce), ("n/1/B/iii", .inForce), ("n/1/B/iv", .inForce), ("n/1/B/v", .inForce), ("n/2", .inForce), ("n/2/A", .inForce), ("n/2/B", .inForce), ("o", .inForce), ("o/A", .inForce), ("o/B", .inForce), ("p", .inForce), ("p/1", .inForce), ("p/2", .inForce), ("p/3", .inForce), ("p/3/1", .inForce), ("p/3/2", .inForce), ("q", .inForce), ("r", .inForce), ("r/1", .inForce), ("r/2", .inForce), ("r/2/A", .inForce), ("r/2/B", .inForce), ("r/2/C", .inForce), ("r/2/C/i", .inForce), ("r/2/C/ii", .inForce), ("r/2/C/iii", .inForce), ("r/3", .inForce), ("r/3/A", .inForce), ("r/3/B", .inForce), ("r/3/C", .inForce), ("r/3/D", .inForce), ("r/3/E", .inForce), ("r/3/E/i", .inForce), ("r/3/E/ii", .inForce), ("r/3/E/iii", .inForce), ("r/4", .inForce), ("s", .inForce)]⟩
+noncomputable def «s1-84a» : Sec := ⟨"/us/ct/code/t1/s1-84a", .inForce, []⟩
+noncomputable def «s1-84b» : Sec := ⟨"/us/ct/code/t1/s1-84b", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("d", .inForce), ("d/A", .inForce), ("d/A/i", .inForce), ("d/A/ii", .inForce), ("d/B", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/1/A", .inForce), ("e/1/A/i", .inForce), ("e/1/A/ii", .inForce), ("e/1/B", .inForce), ("e/2", .inForce), ("e/2/A", .inForce), ("e/2/A/i", .inForce), ("e/2/A/ii", .inForce), ("e/2/B", .inForce), ("e/3", .inForce), ("f", .inForce), ("f/A", .inForce), ("f/B", .inForce), ("g", .inForce), ("h", .inForce), ("i", .inForce), ("j", .inForce), ("k", .inForce)]⟩
+noncomputable def «s1-84c» : Sec := ⟨"/us/ct/code/t1/s1-84c", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce)]⟩
+noncomputable def «s1-84d» : Sec := ⟨"/us/ct/code/t1/s1-84d", .inForce, []⟩
+noncomputable def «s1-85» : Sec := ⟨"/us/ct/code/t1/s1-85", .inForce, []⟩
+noncomputable def «s1-86» : Sec := ⟨"/us/ct/code/t1/s1-86", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce)]⟩
+noncomputable def «s1-86a» : Sec := ⟨"/us/ct/code/t1/s1-86a", .reserved, []⟩
+noncomputable def «s1-86b» : Sec := ⟨"/us/ct/code/t1/s1-86b", .reserved, []⟩
+noncomputable def «s1-86c» : Sec := ⟨"/us/ct/code/t1/s1-86c", .reserved, []⟩
+noncomputable def «s1-86d» : Sec := ⟨"/us/ct/code/t1/s1-86d", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/1/A", .inForce), ("b/1/B", .inForce), ("b/2", .inForce), ("b/3", .inForce)]⟩
+noncomputable def «s1-86e» : Sec := ⟨"/us/ct/code/t1/s1-86e", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce)]⟩
+noncomputable def «s1-87» : Sec := ⟨"/us/ct/code/t1/s1-87", .inForce, []⟩
+noncomputable def «s1-88» : Sec := ⟨"/us/ct/code/t1/s1-88", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce)]⟩
+noncomputable def «s1-89» : Sec := ⟨"/us/ct/code/t1/s1-89", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+noncomputable def «s1-89a» : Sec := ⟨"/us/ct/code/t1/s1-89a", .repealed, []⟩
+noncomputable def «s1-9» : Sec := ⟨"/us/ct/code/t1/s1-9", .inForce, []⟩
+noncomputable def «s1-9a» : Sec := ⟨"/us/ct/code/t1/s1-9a", .inForce, []⟩
+noncomputable def «s1-9b» : Sec := ⟨"/us/ct/code/t1/s1-9b", .repealed, []⟩
+noncomputable def «s1-90» : Sec := ⟨"/us/ct/code/t1/s1-90", .repealed, []⟩
+noncomputable def «s1-90a» : Sec := ⟨"/us/ct/code/t1/s1-90a", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce)]⟩
+noncomputable def «s1-91» : Sec := ⟨"/us/ct/code/t1/s1-91", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/A", .inForce), ("6/B", .inForce), ("6/C", .inForce), ("6/D", .inForce), ("7", .inForce), ("7/A", .inForce), ("7/B", .inForce), ("7/C", .inForce), ("7/D", .inForce), ("7/D/i", .inForce), ("7/D/ii", .inForce), ("7/D/iii", .inForce), ("7/E", .inForce), ("7/E/i", .inForce), ("7/E/ii", .inForce), ("7/F", .inForce), ("7/G", .inForce), ("7/H", .inForce), ("7/I", .inForce), ("7/J", .inForce), ("7/J/i", .inForce), ("7/J/ii", .inForce), ("7/K", .inForce), ("7/K/i", .inForce), ("7/K/ii", .inForce), ("7/L", .inForce), ("7/M", .inForce), ("7/N", .inForce), ("7/O", .inForce), ("7/O/i", .inForce), ("7/O/ii", .inForce), ("7/O/iii", .inForce), ("7/P", .inForce), ("7/Q", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("11/A", .inForce), ("11/B", .inForce), ("11/C", .inForce), ("11/D", .inForce), ("12", .inForce), ("12/A", .inForce), ("12/B", .inForce), ("12/C", .inForce), ("12/D", .inForce), ("12/E", .inForce), ("12/F", .inForce), ("12/G", .inForce), ("12/G/i", .inForce), ("12/G/ii", .inForce), ("12/H", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce), ("20", .inForce), ("21", .inForce), ("22", .inForce), ("23", .inForce), ("24", .inForce)]⟩
+noncomputable def «s1-92» : Sec := ⟨"/us/ct/code/t1/s1-92", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("f", .inForce), ("g", .inForce)]⟩
+noncomputable def «s1-93» : Sec := ⟨"/us/ct/code/t1/s1-93", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s1-93a» : Sec := ⟨"/us/ct/code/t1/s1-93a", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce)]⟩
+noncomputable def «s1-94» : Sec := ⟨"/us/ct/code/t1/s1-94", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s1-95» : Sec := ⟨"/us/ct/code/t1/s1-95", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("a/4", .inForce), ("a/5", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce), ("d/A", .inForce), ("d/B", .inForce), ("d/C", .inForce), ("d/D", .inForce), ("d/E", .inForce), ("d/F", .inForce)]⟩
+noncomputable def «s1-96» : Sec := ⟨"/us/ct/code/t1/s1-96", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("c", .inForce), ("d", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/2", .inForce), ("f", .inForce), ("g", .inForce), ("g/1", .inForce), ("g/2", .inForce), ("h", .inForce)]⟩
+noncomputable def «s1-96a» : Sec := ⟨"/us/ct/code/t1/s1-96a", .inForce, [("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «s1-96b» : Sec := ⟨"/us/ct/code/t1/s1-96b", .inForce, []⟩
+noncomputable def «s1-96c» : Sec := ⟨"/us/ct/code/t1/s1-96c", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s1-96d» : Sec := ⟨"/us/ct/code/t1/s1-96d", .inForce, []⟩
+noncomputable def «s1-96e» : Sec := ⟨"/us/ct/code/t1/s1-96e", .inForce, []⟩
+noncomputable def «s1-97» : Sec := ⟨"/us/ct/code/t1/s1-97", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce), ("d", .inForce)]⟩
+noncomputable def «s1-98» : Sec := ⟨"/us/ct/code/t1/s1-98", .inForce, []⟩
+noncomputable def «s1-99» : Sec := ⟨"/us/ct/code/t1/s1-99", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("a/3", .inForce), ("b", .inForce), ("c", .inForce), ("d", .inForce)]⟩
+
+namespace S2
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s1-53», «s1-54», «s1-54a», «s1-55_and_1-56», «s1-56a», «s1-56b», «s1-56c», «s1-56d», «s1-56e», «s1-56f», «s1-56g», «s1-56h», «s1-56i», «s1-56j», «s1-56k», «s1-56l», «s1-56m», «s1-56n», «s1-56o», «s1-56p», «s1-56q», «s1-56r», «s1-57», «s1-58», «s1-59», «s1-6», «s1-60», «s1-61», «s1-62», «s1-63», «s1-64», «s1-65», «s1-65a», «s1-65aa», «s1-65b», «s1-65bb», «s1-65c», «s1-65cc», «s1-65d», «s1-65dd», «s1-65e», «s1-65ee», «s1-65f», «s1-65ff», «s1-65g», «s1-65gg», «s1-65h», «s1-65hh», «s1-65i», «s1-65j», «s1-65k», «s1-65l», «s1-65m», «s1-65n», «s1-65o», «s1-65p», «s1-65q», «s1-65r», «s1-65s», «s1-65t», «s1-65u», «s1-65v», «s1-65w», «s1-65x», «s1-65y», «s1-65z», «s1-66», «s1-67», «s1-68», «s1-69», «s1-7», «s1-70», «s1-71», «s1-72», «s1-73», «s1-74», «s1-75», «s1-76», «s1-77», «s1-78», «s1-79», «s1-79a», «s1-8», «s1-80», «s1-80a», «s1-80b», «s1-80c», «s1-80d», «s1-80e», «s1-81», «s1-81a», «s1-81b», «s1-81c», «s1-82», «s1-82a», «s1-82b», «s1-83», «s1-84», «s1-84a», «s1-84b», «s1-84c», «s1-84d», «s1-85», «s1-86», «s1-86a», «s1-86b», «s1-86c», «s1-86d», «s1-86e», «s1-87», «s1-88», «s1-89», «s1-89a», «s1-9», «s1-9a», «s1-9b», «s1-90», «s1-90a», «s1-91», «s1-92», «s1-93», «s1-93a», «s1-94», «s1-95», «s1-96», «s1-96a», «s1-96b», «s1-96c», «s1-96d», «s1-96e», «s1-97», «s1-98», «s1-99»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ct/code/t1/s1-", "/us/ct/code/t1/s1-52", "", secs,
+  [⟨"53", ["53"]⟩, ⟨"54", ["54", "54a"]⟩, ⟨"55", ["55_and_1-56"]⟩, ⟨"56", ["56a", "56b", "56c", "56d", "56e", "56f", "56g", "56h", "56i", "56j", "56k", "56l", "56m", "56n", "56o", "56p", "56q", "56r"]⟩, ⟨"57", ["57"]⟩, ⟨"58", ["58"]⟩, ⟨"59", ["59"]⟩, ⟨"6", ["6"]⟩, ⟨"60", ["60"]⟩, ⟨"61", ["61"]⟩, ⟨"62", ["62"]⟩, ⟨"63", ["63"]⟩, ⟨"64", ["64"]⟩, ⟨"65", ["65", "65a", "65aa", "65b", "65bb", "65c", "65cc", "65d", "65dd", "65e", "65ee", "65f", "65ff", "65g", "65gg", "65h", "65hh", "65i", "65j", "65k", "65l", "65m", "65n", "65o", "65p", "65q", "65r", "65s", "65t", "65u", "65v", "65w", "65x", "65y", "65z"]⟩, ⟨"66", ["66"]⟩, ⟨"67", ["67"]⟩, ⟨"68", ["68"]⟩, ⟨"69", ["69"]⟩, ⟨"7", ["7"]⟩, ⟨"70", ["70"]⟩, ⟨"71", ["71"]⟩, ⟨"72", ["72"]⟩, ⟨"73", ["73"]⟩, ⟨"74", ["74"]⟩, ⟨"75", ["75"]⟩, ⟨"76", ["76"]⟩, ⟨"77", ["77"]⟩, ⟨"78", ["78"]⟩, ⟨"79", ["79", "79a"]⟩, ⟨"8", ["8"]⟩, ⟨"80", ["80", "80a", "80b", "80c", "80d", "80e"]⟩, ⟨"81", ["81", "81a", "81b", "81c"]⟩, ⟨"82", ["82", "82a", "82b"]⟩, ⟨"83", ["83"]⟩, ⟨"84", ["84", "84a", "84b", "84c", "84d"]⟩, ⟨"85", ["85"]⟩, ⟨"86", ["86", "86a", "86b", "86c", "86d", "86e"]⟩, ⟨"87", ["87"]⟩, ⟨"88", ["88"]⟩, ⟨"89", ["89", "89a"]⟩, ⟨"9", ["9", "9a", "9b"]⟩, ⟨"90", ["90", "90a"]⟩, ⟨"91", ["91"]⟩, ⟨"92", ["92"]⟩, ⟨"93", ["93", "93a"]⟩, ⟨"94", ["94"]⟩, ⟨"95", ["95"]⟩, ⟨"96", ["96", "96a", "96b", "96c", "96d", "96e"]⟩, ⟨"97", ["97"]⟩, ⟨"98", ["98"]⟩, ⟨"99", ["99"]⟩], by decide +kernel⟩
+end S2
+
+end States.CT.Code.T1

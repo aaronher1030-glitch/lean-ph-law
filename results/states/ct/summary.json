@@ -1,0 +1,63 @@
+{
+ "state": "ct",
+ "name": "Connecticut",
+ "sections": 42453,
+ "sections_in_force": 25903,
+ "subdivisions": 163442,
+ "references_proved": 74904,
+ "references_section_level": 938,
+ "rules": 0,
+ "faults": 5,
+ "by_family": {
+  "reference": 0,
+  "structure": 2,
+  "text": 3,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 1,
+  "mechanical": 4,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 3
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.cga.ct.gov/current/pub/titles.htm",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "General Statutes of Connecticut revised to January 1, 2025, with the 2026 Supplement (revised to January 1, 2026: acts of the 2025 sessions)",
+   "notes": "one page per chapter (chap_*.htm; art_*.htm for title 42a) from the Legislative Commissioners' Office; Supplement sections replace the 2025 text; acts of the 2026 session are not yet in either"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "Regulations of Connecticut State Agencies: the eRegulations portal (eregulations.ct.gov) builds its pages in the browser; no bulk or plain HTML source"
+  },
+  {
+   "corpus": "const",
+   "why": "not parsed (the Constitution page was not found at the legislature's address)"
+  }
+ ]
+}
