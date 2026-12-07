@@ -1,0 +1,19 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.WI.Code.T9
+open UsLaw
+
+noncomputable def «s9.01» : Sec := ⟨"/us/wi/code/t9/s9.01", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/1", .inForce), ("1/a/2", .inForce), ("1/a/2/a", .inForce), ("1/a/2/b", .inForce), ("1/a/2/c", .inForce), ("1/a/3", .inForce), ("1/a/4", .inForce), ("1/a/5", .inForce), ("1/a/5/a", .inForce), ("1/a/5/b", .inForce), ("1/ad", .inForce), ("1/ag", .inForce), ("1/ag/1", .inForce), ("1/ag/2", .inForce), ("1/ag/3", .inForce), ("1/ag/3m", .inForce), ("1/ag/4", .inForce), ("1/ag/5", .inForce), ("1/am", .inForce), ("1/ar", .inForce), ("1/ar/1", .inForce), ("1/ar/2", .inForce), ("1/ar/3", .inForce), ("1/ar/4", .inForce), ("1/b", .inForce), ("1/b/1", .inForce), ("1/b/2", .inForce), ("1/b/3", .inForce), ("1/b/4", .inForce), ("1/b/4/a", .inForce), ("1/b/4/b", .inForce), ("1/b/4/c", .inForce), ("1/b/4/d", .inForce), ("1/b/4/e", .inForce), ("1/b/5", .inForce), ("1/b/5m", .inForce), ("1/b/6", .inForce), ("1/b/7", .inForce), ("1/b/8", .inForce), ("1/b/8m", .inForce), ("1/b/8s", .inForce), ("1/b/9", .inForce), ("1/b/10", .inForce), ("1/b/11", .inForce), ("1/b/12", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/bm", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/am", .inForce), ("6/b", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/a/1", .inForce), ("7/a/2", .inForce), ("7/b", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce), ("8/c", .inForce), ("8/d", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/am", .inForce), ("9/b", .inForce), ("9/c", .inForce), ("9/cm", .inForce), ("9m", .inForce), ("9m/a", .inForce), ("9m/b", .inForce), ("9m/c", .inForce), ("9m/d", .inForce), ("9m/e", .inForce), ("9m/f", .inForce), ("10", .inForce), ("11", .inForce)]⟩
+noncomputable def «s9.10» : Sec := ⟨"/us/wi/code/t9/s9.10", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/c/1", .inForce), ("1/c/2", .inForce), ("1/c/3", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/e/1", .inForce), ("2/e/2", .inForce), ("2/e/3", .inForce), ("2/e/4", .inForce), ("2/e/5", .inForce), ("2/e/6", .inForce), ("2/e/7", .inForce), ("2/e/8", .inForce), ("2/em", .inForce), ("2/em/1", .inForce), ("2/em/2", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("2/k", .inForce), ("2/L", .inForce), ("2/m", .inForce), ("2/n", .inForce), ("2/p", .inForce), ("2/q", .inForce), ("2/r", .inForce), ("2/r/4", .inForce), ("2/r/5", .inForce), ("2/s", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/bm", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("4/g", .inForce), ("4/h", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s9.20» : Sec := ⟨"/us/wi/code/t9/s9.20", .inForce, [("1", .inForce), ("2", .inForce), ("2m", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s9.01», «s9.10», «s9.20»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/wi/code/t9/s9.", "", "", secs,
+  [⟨"01", ["01"]⟩, ⟨"10", ["10"]⟩, ⟨"20", ["20"]⟩], by decide +kernel⟩
+end S0
+
+end States.WI.Code.T9

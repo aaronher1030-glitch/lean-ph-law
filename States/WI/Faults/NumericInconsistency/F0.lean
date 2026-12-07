@@ -1,0 +1,23 @@
+import UsLaw.Kernel.Fault
+import States.WI.Code.T115.S0
+import States.WI.Code.T177.S0
+import States.WI.Code.T234.S0
+import States.WI.Code.T70.S0
+
+namespace States.WI.Faults.NumericInconsistency.F0
+open UsLaw
+
+/-- /us/wi/code/t115/s115.437/2/a: The multiplier reads "by $679 and $63 in each school year thereafter", stating two conflicting per-pupil amounts for the same school years without indicating how they apply or combine. -/
+noncomputable def f_D7492e5ddf13d : Fault := { id := "D7492e5ddf13d", kind := .numericInconsistency, site := ⟨States.WI.Code.T115.«s115.437», "2/a", some 2⟩, words := "by $679 and $63 in each school year thereafter", evidence := .reading "by $679 and $63 in each school year thereafter" "The multiplier reads \"by $679 and $63 in each school year thereafter\", stating two conflicting per-pupil amounts for the same school years without indicating how they apply or combine.", note := "The multiplier reads \"by $679 and $63 in each school year thereafter\", stating two conflicting per-pupil amounts for the same school years without indicating how they apply or combine." }
+/-- /us/wi/code/t177/s177.0201/10: Sub. (3) sets "3 years" for a "municipal bond" while sub. (10) sets "5 years" for "municipal bond interest and unredeemed principal under the administration of a paying agent or indenture trustee," wi -/
+noncomputable def f_D51e28012f139 : Fault := { id := "D51e28012f139", kind := .numericInconsistency, site := ⟨States.WI.Code.T177.«s177.0201», "10", some 11⟩, words := "including municipal bond interest and unredeemed principal under the administration of a paying agent or indenture trustee, 5 years after the property may be distributed.", evidence := .reading "including municipal bond interest and unredeemed principal under the administration of a paying agent or indenture trustee, 5 years after the property may be distributed." "Sub. (3) sets \"3 years\" for a \"municipal bond\" while sub. (10) sets \"5 years\" for \"municipal bond interest and unredeemed principal under the administration of a paying agent or indenture trustee,\" with no priority rule.", note := "Sub. (3) sets \"3 years\" for a \"municipal bond\" while sub. (10) sets \"5 years\" for \"municipal bond interest and unredeemed principal under the administration of a paying agent or indenture trustee,\" with no priority rule." }
+/-- /us/wi/code/t234/s234.622/7: The provision lists four distinct arrangements—"a condominium", "a cooperative", "an unincorporated cooperative association", and "a multiunit dwelling with 4 or fewer units"—but then refers to "all o -/
+noncomputable def f_Da9ed356b99ca : Fault := { id := "Da9ed356b99ca", kind := .numericInconsistency, site := ⟨States.WI.Code.T234.«s234.622», "7", some 11⟩, words := "in all of these 3 cases", evidence := .reading "in all of these 3 cases" "The provision lists four distinct arrangements—\"a condominium\", \"a cooperative\", \"an unincorporated cooperative association\", and \"a multiunit dwelling with 4 or fewer units\"—but then refers to \"all of these 3 cases\".", note := "The provision lists four distinct arrangements—\"a condominium\", \"a cooperative\", \"an unincorporated cooperative association\", and \"a multiunit dwelling with 4 or fewer units\"—but then refers to \"all of these 3 cases\"." }
+/-- /us/wi/code/t70/s70.113/2/b: Par. (a) covers land "acquired after June 30, 1969", including July 1, 1969, whereas par. (b) sets the first payment only for "an acquisition after July 1, 1969", creating a one-day conflict. -/
+noncomputable def f_D457bf45ab784 : Fault := { id := "D457bf45ab784", kind := .numericInconsistency, site := ⟨States.WI.Code.T70.«s70.113», "2/b", some 5⟩, words := "The first payment on an acquisition after July 1, 1969, shall be determined", evidence := .reading "The first payment on an acquisition after July 1, 1969, shall be determined" "Par. (a) covers land \"acquired after June 30, 1969\", including July 1, 1969, whereas par. (b) sets the first payment only for \"an acquisition after July 1, 1969\", creating a one-day conflict.", note := "Par. (a) covers land \"acquired after June 30, 1969\", including July 1, 1969, whereas par. (b) sets the first payment only for \"an acquisition after July 1, 1969\", creating a one-day conflict." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_D7492e5ddf13d, f_D51e28012f139, f_Da9ed356b99ca, f_D457bf45ab784].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_D7492e5ddf13d, f_D51e28012f139, f_Da9ed356b99ca, f_D457bf45ab784]
+
+end States.WI.Faults.NumericInconsistency.F0

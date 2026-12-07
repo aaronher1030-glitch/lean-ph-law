@@ -1,0 +1,100 @@
+import States.WI.Admin.TJus_9.S0
+import States.WI.Code.T165.S0
+import States.WI.Code.T46.S0
+import States.WI.Code.T51.S0
+import States.WI.Code.T938.S0
+import States.WI.Code.T946.S0
+import States.WI.Code.T970.S0
+import States.WI.Code.T971.S0
+import States.WI.Code.T973.S0
+import States.WI.Code.T980.S0
+
+namespace States.WI.Admin.TJus_9.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T165.«s165.76», "4", some 24⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T165.«s165.77», "8", some 34⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T938.«s938.34», "15", some 135⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T973.«s973.047», "2", some 2⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T980.«s980.063», "2", some 3⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T165.«s165.76», "", none⟩⟩,
+  ⟨⟨«sJus_9.01», "", none⟩, ⟨States.WI.Code.T165.«s165.77», "", none⟩⟩,
+  ⟨⟨«sJus_9.02», "", none⟩, ⟨States.WI.Code.T165.«s165.76», "1", some 0⟩⟩,
+  ⟨⟨«sJus_9.02», "", none⟩, ⟨States.WI.Code.T938.«s938.34», "15", some 135⟩⟩,
+  ⟨⟨«sJus_9.02», "", none⟩, ⟨States.WI.Code.T973.«s973.047», "1f", some 0⟩⟩,
+  ⟨⟨«sJus_9.03», "2m", some 2⟩, ⟨States.WI.Code.T938.«s938.02», "10m", some 30⟩⟩,
+  ⟨⟨«sJus_9.03», "4", some 4⟩, ⟨States.WI.Code.T165.«s165.76», "1", some 0⟩⟩,
+  ⟨⟨«sJus_9.03», "4", some 4⟩, ⟨States.WI.Code.T938.«s938.34», "15", some 135⟩⟩,
+  ⟨⟨«sJus_9.03», "4", some 4⟩, ⟨States.WI.Code.T973.«s973.047», "1f", some 0⟩⟩,
+  ⟨⟨«sJus_9.03», "5", some 5⟩, ⟨States.WI.Code.T165.«s165.83», "1/e", some 7⟩⟩,
+  ⟨⟨«sJus_9.03», "6", some 6⟩, ⟨States.WI.Code.T165.«s165.84», "7/ab", some 7⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/1", some 2⟩, ⟨States.WI.Code.T165.«s165.76», "1/a", some 1⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/2", some 3⟩, ⟨States.WI.Code.T165.«s165.76», "1/ag", some 2⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/3", some 4⟩, ⟨States.WI.Code.T165.«s165.76», "1/am", some 3⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/4", some 5⟩, ⟨States.WI.Code.T165.«s165.76», "1/ar", some 4⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/5", some 6⟩, ⟨States.WI.Code.T165.«s165.76», "1/as", some 5⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/6", some 7⟩, ⟨States.WI.Code.T165.«s165.76», "1/av/1", some 7⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/7", some 8⟩, ⟨States.WI.Code.T165.«s165.76», "1/av/2", some 8⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/8", some 9⟩, ⟨States.WI.Code.T165.«s165.76», "1/bg", some 10⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/9", some 10⟩, ⟨States.WI.Code.T165.«s165.76», "1/bm", some 11⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/10", some 11⟩, ⟨States.WI.Code.T165.«s165.76», "1/br", some 12⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/11", some 12⟩, ⟨States.WI.Code.T165.«s165.76», "1/c", some 13⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/12", some 13⟩, ⟨States.WI.Code.T165.«s165.76», "1/cr", some 14⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/13", some 14⟩, ⟨States.WI.Code.T165.«s165.76», "1/d", some 15⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/14", some 15⟩, ⟨States.WI.Code.T165.«s165.76», "1/e", some 16⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/15", some 16⟩, ⟨States.WI.Code.T165.«s165.76», "1/f", some 17⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/16", some 17⟩, ⟨States.WI.Code.T165.«s165.76», "1/g", some 19⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/17", some 18⟩, ⟨States.WI.Code.T165.«s165.84», "7/ab", some 7⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/17", some 18⟩, ⟨States.WI.Code.T165.«s165.76», "1/gm", some 20⟩⟩,
+  ⟨⟨«sJus_9.04», "1/a/18", some 19⟩, ⟨States.WI.Code.T165.«s165.76», "1/h", some 21⟩⟩,
+  ⟨⟨«sJus_9.04», "1/b", some 20⟩, ⟨«sJus_9.04», "1/a", some 1⟩⟩,
+  ⟨⟨«sJus_9.04», "2/a", some 22⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/b", some 23⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/c", some 24⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/d", some 25⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/e", some 26⟩, ⟨States.WI.Code.T51.«s51.20», "", none⟩⟩,
+  ⟨⟨«sJus_9.04», "2/e", some 26⟩, ⟨States.WI.Code.T971.«s971.17», "", none⟩⟩,
+  ⟨⟨«sJus_9.04», "2/e", some 26⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/f", some 27⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "2/g", some 28⟩, ⟨«sJus_9.04», "2/a", some 22⟩⟩,
+  ⟨⟨«sJus_9.04», "2/g", some 28⟩, ⟨«sJus_9.04», "3", some 29⟩⟩,
+  ⟨⟨«sJus_9.04», "3/c", some 32⟩, ⟨«sJus_9.04», "1", some 0⟩⟩,
+  ⟨⟨«sJus_9.04», "3/c/1", some 33⟩, ⟨«sJus_9.04», "1/a/3", some 4⟩⟩,
+  ⟨⟨«sJus_9.04», "3/c/1", some 33⟩, ⟨«sJus_9.04», "3/c/2", some 34⟩⟩,
+  ⟨⟨«sJus_9.04», "3/c/1", some 33⟩, ⟨«sJus_9.04», "3/c/3", some 35⟩⟩,
+  ⟨⟨«sJus_9.04», "3/c/2", some 34⟩, ⟨«sJus_9.04», "3/c/3", some 35⟩⟩,
+  ⟨⟨«sJus_9.05», "", none⟩, ⟨«sJus_9.04», "1/a/17", some 18⟩⟩,
+  ⟨⟨«sJus_9.05», "2", some 0⟩, ⟨«sJus_9.04», "1/a/17", some 18⟩⟩,
+  ⟨⟨«sJus_9.05», "2", some 0⟩, ⟨States.WI.Code.T165.«s165.84», "7/bm", some 20⟩⟩,
+  ⟨⟨«sJus_9.05», "3", some 1⟩, ⟨«sJus_9.04», "1/a/17", some 18⟩⟩,
+  ⟨⟨«sJus_9.05», "3", some 1⟩, ⟨States.WI.Code.T165.«s165.84», "7/bm", some 20⟩⟩,
+  ⟨⟨«sJus_9.06», "1", some 0⟩, ⟨States.WI.Code.T971.«s971.23», "9", some 31⟩⟩,
+  ⟨⟨«sJus_9.06», "2/a/1", some 3⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/1", some 19⟩⟩,
+  ⟨⟨«sJus_9.06», "2/a/2", some 4⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/2", some 20⟩⟩,
+  ⟨⟨«sJus_9.06», "2/a/2", some 4⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/2/a", some 21⟩⟩,
+  ⟨⟨«sJus_9.06», "2/a/3", some 5⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/3", some 25⟩⟩,
+  ⟨⟨«sJus_9.06», "2/a/3", some 5⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/3/a", some 26⟩⟩,
+  ⟨⟨«sJus_9.06», "2/b", some 6⟩, ⟨«sJus_9.06», "2/a", some 2⟩⟩,
+  ⟨⟨«sJus_9.06», "2/b", some 6⟩, ⟨«sJus_9.06», "2/a/1", some 3⟩⟩,
+  ⟨⟨«sJus_9.06», "2/c", some 7⟩, ⟨«sJus_9.06», "2/a", some 2⟩⟩,
+  ⟨⟨«sJus_9.06», "2/c", some 7⟩, ⟨States.WI.Code.T165.«s165.77», "4/bm", some 30⟩⟩,
+  ⟨⟨«sJus_9.06», "2/d", some 8⟩, ⟨States.WI.Code.T165.«s165.84», "7/am/2m", some 19⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T165.«s165.84», "7/ah", some 12⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T938.«s938.21», "1m", some 8⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T938.«s938.30», "2m", some 2⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T970.«s970.02», "8", some 10⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T165.«s165.84», "1", some 0⟩⟩,
+  ⟨⟨«sJus_9.06», "2/e", some 9⟩, ⟨States.WI.Code.T165.«s165.77», "4/am/2", some 20⟩⟩,
+  ⟨⟨«sJus_9.06», "2/f", some 10⟩, ⟨States.WI.Code.T165.«s165.77», "4/bm", some 30⟩⟩,
+  ⟨⟨«sJus_9.06», "3", some 11⟩, ⟨States.WI.Code.T165.«s165.77», "", none⟩⟩,
+  ⟨⟨«sJus_9.07», "", none⟩, ⟨States.WI.Code.T946.«s946.52», "", none⟩⟩,
+  ⟨⟨«sJus_9.08», "1", some 0⟩, ⟨States.WI.Code.T973.«s973.046», "", none⟩⟩,
+  ⟨⟨«sJus_9.08», "2", some 1⟩, ⟨«sJus_9.08», "1", some 0⟩⟩,
+  ⟨⟨«sJus_9.09», "", none⟩, ⟨States.WI.Code.T46.«s46.215», "", none⟩⟩,
+  ⟨⟨«sJus_9.09», "", none⟩, ⟨States.WI.Code.T46.«s46.22», "", none⟩⟩,
+  ⟨⟨«sJus_9.09», "", none⟩, ⟨States.WI.Code.T46.«s46.23», "", none⟩⟩,
+  ⟨⟨«sJus_9.10», "", none⟩, ⟨States.WI.Code.T165.«s165.76», "4/d", some 28⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TJus_9.Refs0

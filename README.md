@@ -147,6 +147,9 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
 | Utah | 47,785 | 150,182 | pending reading | 0 | 594 | 50 | pending reading | 0 | [ut](results/states/ut/) |
 | Virginia | 67,494 | 121,120 | 413,494 | 2,327 | 134 | 1,769 | 96 | 542 | [va](results/states/va/) |
+| Wisconsin | 37,904 | 210,589 | 235,101 (partial) | 237 | 10 | 335 | 42 | 213 | [wi](results/states/wi/) |
 | West Virginia | 32,011 | 33,942 | 205,054 | 1,097 | 213 | 1,458 | 78 | 235 | [wv](results/states/wv/) |
+
+(partial): part of the state's law is read; the rest waits for its reading (see the state's results page).
 
 <!-- states:end -->

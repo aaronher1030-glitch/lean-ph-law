@@ -1,0 +1,112 @@
+import States.WI.Admin.TATCP_34.S0
+import States.WI.Admin.TNR_500.S0
+import States.WI.Admin.TNR_660.S0
+import States.WI.Admin.TNR_661.S0
+import States.WI.Admin.TNR_662.S0
+import States.WI.Code.T20.S0
+import States.WI.Code.T287.S0
+import States.WI.Code.T291.S0
+import States.WI.Code.T450.S0
+import States.WI.Code.T89.S0
+import States.WI.Code.T93.S0
+import States.WI.Code.T94.S0
+
+namespace States.WI.Admin.TATCP_34.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sATCP_34.01», "", none⟩, ⟨States.WI.Code.T93.«s93.55», "", none⟩⟩,
+  ⟨⟨«sATCP_34.01», "", none⟩, ⟨States.WI.Code.T93.«s93.57», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "4", some 3⟩, ⟨States.WI.Code.T93.«s93.55», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "4", some 3⟩, ⟨States.WI.Code.T93.«s93.57», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "5", some 4⟩, ⟨States.WI.Code.T93.«s93.55», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "5", some 4⟩, ⟨States.WI.Code.T93.«s93.57», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "5/a", some 5⟩, ⟨«sATCP_34.04», "4", some 31⟩⟩,
+  ⟨⟨«sATCP_34.02», "11", some 13⟩, ⟨States.WI.Code.T291.«s291.01», "7", some 5⟩⟩,
+  ⟨⟨«sATCP_34.02», "13", some 15⟩, ⟨TNR_661.«sNR_661.0004», "2/a", some 181⟩⟩,
+  ⟨⟨«sATCP_34.02», "13", some 15⟩, ⟨TNR_661.«sNR_661.0004», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "15", some 19⟩, ⟨States.WI.Code.T94.«s94.67», "25", some 44⟩⟩,
+  ⟨⟨«sATCP_34.02», "16", some 20⟩, ⟨States.WI.Code.T291.«s291.01», "", none⟩⟩,
+  ⟨⟨«sATCP_34.02», "17g", some 22⟩, ⟨«sATCP_34.04», "2", some 7⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/a", some 24⟩, ⟨«sATCP_34.02», "17r/b", some 30⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/a/1", some 25⟩, ⟨States.WI.Code.T450.«s450.01», "20", some 95⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/a/2", some 26⟩, ⟨States.WI.Code.T450.«s450.01», "13m", some 49⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/a/3", some 27⟩, ⟨States.WI.Code.T89.«s89.02», "11", some 26⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/a/4", some 28⟩, ⟨States.WI.Code.T89.«s89.02», "10", some 25⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/b/2", some 32⟩, ⟨TNR_500.«sNR_500.03», "237m", some 314⟩⟩,
+  ⟨⟨«sATCP_34.02», "17r/b/4", some 34⟩, ⟨States.WI.Code.T287.«s287.07», "7/c/1/c", some 58⟩⟩,
+  ⟨⟨«sATCP_34.02», "18", some 35⟩, ⟨TNR_660.«sNR_660.10», "139", some 263⟩⟩,
+  ⟨⟨«sATCP_34.04», "1/a/1", some 2⟩, ⟨«sATCP_34.04», "4", some 31⟩⟩,
+  ⟨⟨«sATCP_34.04», "1/c", some 6⟩, ⟨«sATCP_34.04», "1/a", some 1⟩⟩,
+  ⟨⟨«sATCP_34.04», "2", some 7⟩, ⟨«sATCP_34.04», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.04», "3", some 15⟩, ⟨«sATCP_34.04», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.04», "3/f", some 21⟩, ⟨«sATCP_34.04», "4", some 31⟩⟩,
+  ⟨⟨«sATCP_34.04», "3/g/3", some 25⟩, ⟨«sATCP_34.04», "3/g/2", some 24⟩⟩,
+  ⟨⟨«sATCP_34.04», "3/g/4", some 26⟩, ⟨«sATCP_34.04», "3/g/2", some 24⟩⟩,
+  ⟨⟨«sATCP_34.04», "3/h", some 27⟩, ⟨States.WI.Code.T287.«s287.07», "7/c/1/c", some 58⟩⟩,
+  ⟨⟨«sATCP_34.04», "4", some 31⟩, ⟨«sATCP_34.04», "1/a", some 1⟩⟩,
+  ⟨⟨«sATCP_34.04», "4/b/1", some 34⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.04», "4/b/2", some 35⟩, ⟨«sATCP_34.14», "", none⟩⟩,
+  ⟨⟨«sATCP_34.04», "5/a", some 37⟩, ⟨«sATCP_34.04», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.04», "5/a", some 37⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.04», "5/b", some 38⟩, ⟨«sATCP_34.04», "5/a", some 37⟩⟩,
+  ⟨⟨«sATCP_34.04», "6", some 41⟩, ⟨«sATCP_34.04», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.04», "6", some 41⟩, ⟨«sATCP_34.04», "4", some 31⟩⟩,
+  ⟨⟨«sATCP_34.04», "6", some 41⟩, ⟨«sATCP_34.04», "2", some 7⟩⟩,
+  ⟨⟨«sATCP_34.04», "6", some 41⟩, ⟨«sATCP_34.04», "5", some 36⟩⟩,
+  ⟨⟨«sATCP_34.06», "1", some 0⟩, ⟨«sATCP_34.06», "3", some 9⟩⟩,
+  ⟨⟨«sATCP_34.06», "2", some 1⟩, ⟨«sATCP_34.06», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.06», "2/a", some 2⟩, ⟨States.WI.Code.T20.«s20.115», "7/va", some 90⟩⟩,
+  ⟨⟨«sATCP_34.06», "2/d", some 5⟩, ⟨«sATCP_34.04», "5", some 36⟩⟩,
+  ⟨⟨«sATCP_34.06», "2/f", some 7⟩, ⟨«sATCP_34.08», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.06», "3", some 9⟩, ⟨«sATCP_34.06», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.06», "3", some 9⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.06», "3/L", some 24⟩, ⟨«sATCP_34.04», "5", some 36⟩⟩,
+  ⟨⟨«sATCP_34.06», "3/n", some 26⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.08», "1", some 0⟩, ⟨«sATCP_34.06», "3", some 9⟩⟩,
+  ⟨⟨«sATCP_34.08», "1", some 0⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.08», "2", some 1⟩, ⟨«sATCP_34.06», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.08», "2", some 1⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.10», "1", some 0⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.10», "2", some 1⟩, ⟨«sATCP_34.08», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.10», "3", some 2⟩, ⟨«sATCP_34.08», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.10», "3", some 2⟩, ⟨States.WI.Code.T20.«s20.115», "7/va", some 90⟩⟩,
+  ⟨⟨«sATCP_34.10», "3m", some 3⟩, ⟨«sATCP_34.08», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.10», "4", some 4⟩, ⟨States.WI.Code.T20.«s20.115», "7/va", some 90⟩⟩,
+  ⟨⟨«sATCP_34.10», "4", some 4⟩, ⟨«sATCP_34.10», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.12», "1", some 0⟩, ⟨«sATCP_34.10», "", none⟩⟩,
+  ⟨⟨«sATCP_34.12», "2", some 1⟩, ⟨«sATCP_34.12», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.12», "2/b", some 3⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.12», "2/c", some 4⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.12», "2/d", some 5⟩, ⟨«sATCP_34.04», "5", some 36⟩⟩,
+  ⟨⟨«sATCP_34.12», "2/e", some 6⟩, ⟨«sATCP_34.16», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.14», "1/c", some 2⟩, ⟨TNR_662.«sNR_662.014», "", none⟩⟩,
+  ⟨⟨«sATCP_34.14», "2", some 4⟩, ⟨«sATCP_34.14», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.14», "3", some 7⟩, ⟨«sATCP_34.18», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.16», "1/a", some 1⟩, ⟨«sATCP_34.16», "1/b", some 2⟩⟩,
+  ⟨⟨«sATCP_34.16», "1/a", some 1⟩, ⟨States.WI.Code.T291.«s291.21», "", none⟩⟩,
+  ⟨⟨«sATCP_34.16», "1/b", some 2⟩, ⟨«sATCP_34.16», "1/a", some 1⟩⟩,
+  ⟨⟨«sATCP_34.16», "1/b", some 2⟩, ⟨States.WI.Code.T291.«s291.21», "", none⟩⟩,
+  ⟨⟨«sATCP_34.16», "1/c", some 3⟩, ⟨«sATCP_34.16», "1/a", some 1⟩⟩,
+  ⟨⟨«sATCP_34.16», "3", some 5⟩, ⟨«sATCP_34.16», "2", some 4⟩⟩,
+  ⟨⟨«sATCP_34.16», "4/a", some 7⟩, ⟨«sATCP_34.16», "2", some 4⟩⟩,
+  ⟨⟨«sATCP_34.16», "4/a/5", some 12⟩, ⟨«sATCP_34.04», "3/g", some 22⟩⟩,
+  ⟨⟨«sATCP_34.16», "4/a/7", some 14⟩, ⟨«sATCP_34.14», "", none⟩⟩,
+  ⟨⟨«sATCP_34.16», "4/a/8", some 15⟩, ⟨«sATCP_34.06», "2", some 1⟩⟩,
+  ⟨⟨«sATCP_34.16», "4/b", some 17⟩, ⟨«sATCP_34.16», "4/a", some 7⟩⟩,
+  ⟨⟨«sATCP_34.18», "1/g", some 6⟩, ⟨«sATCP_34.14», "3", some 7⟩⟩,
+  ⟨⟨«sATCP_34.18», "2/a", some 8⟩, ⟨«sATCP_34.18», "2/b", some 9⟩⟩,
+  ⟨⟨«sATCP_34.18», "2/a", some 8⟩, ⟨«sATCP_34.18», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.18», "2/a", some 8⟩, ⟨«sATCP_34.20», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.18», "2/b", some 9⟩, ⟨«sATCP_34.18», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.20», "2", some 5⟩, ⟨«sATCP_34.20», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.20», "3", some 6⟩, ⟨«sATCP_34.20», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.20», "3", some 6⟩, ⟨«sATCP_34.20», "2", some 5⟩⟩,
+  ⟨⟨«sATCP_34.20», "4/a", some 12⟩, ⟨«sATCP_34.20», "2", some 5⟩⟩,
+  ⟨⟨«sATCP_34.20», "4/b", some 13⟩, ⟨«sATCP_34.20», "4/a", some 12⟩⟩,
+  ⟨⟨«sATCP_34.20», "4/b", some 13⟩, ⟨«sATCP_34.20», "1", some 0⟩⟩,
+  ⟨⟨«sATCP_34.20», "5", some 14⟩, ⟨«sATCP_34.20», "4/b", some 13⟩⟩,
+  ⟨⟨«sATCP_34.20», "5", some 14⟩, ⟨«sATCP_34.20», "3/a", some 7⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TATCP_34.Refs0

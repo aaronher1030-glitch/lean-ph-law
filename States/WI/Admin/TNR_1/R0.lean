@@ -1,0 +1,210 @@
+import States.WI.Admin.TATCP_10.S0
+import States.WI.Admin.TNR_1.S0
+import States.WI.Admin.TNR_10.S0
+import States.WI.Admin.TNR_103.S0
+import States.WI.Admin.TNR_107.S0
+import States.WI.Admin.TNR_13.S0
+import States.WI.Admin.TNR_19.S0
+import States.WI.Admin.TNR_27.S0
+import States.WI.Admin.TNR_40.S0
+import States.WI.Admin.TNR_44.S0
+import States.WI.Admin.TNR_45.S0
+import States.WI.Admin.TNR_51.S0
+import States.WI.Code.T1.S0
+import States.WI.Code.T15.S0
+import States.WI.Code.T169.S0
+import States.WI.Code.T20.S0
+import States.WI.Code.T23.S0
+import States.WI.Code.T236.S0
+import States.WI.Code.T26.S0
+import States.WI.Code.T28.S0
+import States.WI.Code.T281.S0
+import States.WI.Code.T29.S0
+import States.WI.Code.T299.S0
+import States.WI.Code.T30.S0
+import States.WI.Code.T31.S0
+import States.WI.Code.T59.S0
+import States.WI.Code.T66.S0
+import States.WI.Code.T823.S0
+
+namespace States.WI.Admin.TNR_1.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sNR_1.01», "3", some 2⟩, ⟨States.WI.Code.T29.«s29.604», "", none⟩⟩,
+  ⟨⟨«sNR_1.015», "1", some 0⟩, ⟨States.WI.Code.T23.«s23.09», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.02», "4/b", some 5⟩, ⟨TNR_40.«sNR_40.02», "30", some 34⟩⟩,
+  ⟨⟨«sNR_1.02», "7/d", some 29⟩, ⟨«sNR_1.02», "7/c", some 28⟩⟩,
+  ⟨⟨«sNR_1.02», "7/e", some 30⟩, ⟨«sNR_1.02», "7/b", some 18⟩⟩,
+  ⟨⟨«sNR_1.05», "1", some 0⟩, ⟨States.WI.Code.T30.«s30.01», "1am", some 0⟩⟩,
+  ⟨⟨«sNR_1.05», "2", some 1⟩, ⟨States.WI.Code.T30.«s30.12», "1g/a", some 4⟩⟩,
+  ⟨⟨«sNR_1.05», "3", some 2⟩, ⟨States.WI.Code.T30.«s30.01», "1am", some 0⟩⟩,
+  ⟨⟨«sNR_1.05», "3/a", some 3⟩, ⟨States.WI.Code.T23.«s23.27», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "3/b", some 4⟩, ⟨«sNR_1.02», "7", some 10⟩⟩,
+  ⟨⟨«sNR_1.05», "3/c", some 5⟩, ⟨States.WI.Code.T281.«s281.15», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "4/c", some 9⟩, ⟨TNR_103.«sNR_103.04», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "4/e", some 11⟩, ⟨States.WI.Code.T30.«s30.26», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "4/e", some 11⟩, ⟨States.WI.Code.T30.«s30.27», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "5/a", some 13⟩, ⟨«sNR_1.05», "6", some 15⟩⟩,
+  ⟨⟨«sNR_1.05», "6", some 15⟩, ⟨«sNR_1.06», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "6", some 15⟩, ⟨«sNR_1.07», "", none⟩⟩,
+  ⟨⟨«sNR_1.05», "7", some 16⟩, ⟨«sNR_1.05», "6", some 15⟩⟩,
+  ⟨⟨«sNR_1.06», "1", some 0⟩, ⟨States.WI.Code.T30.«s30.12», "1p/a/3", some 63⟩⟩,
+  ⟨⟨«sNR_1.06», "2", some 1⟩, ⟨States.WI.Code.T30.«s30.12», "1g/km", some 29⟩⟩,
+  ⟨⟨«sNR_1.06», "2", some 1⟩, ⟨States.WI.Code.T30.«s30.20», "1g/b/2", some 9⟩⟩,
+  ⟨⟨«sNR_1.06», "2", some 1⟩, ⟨«sNR_1.06», "5", some 4⟩⟩,
+  ⟨⟨«sNR_1.06», "3", some 2⟩, ⟨«sNR_1.06», "5", some 4⟩⟩,
+  ⟨⟨«sNR_1.06», "4", some 3⟩, ⟨«sNR_1.06», "5", some 4⟩⟩,
+  ⟨⟨«sNR_1.06», "4", some 3⟩, ⟨«sNR_1.06», "6", some 9⟩⟩,
+  ⟨⟨«sNR_1.06», "7/c", some 16⟩, ⟨«sNR_1.06», "7/b", some 15⟩⟩,
+  ⟨⟨«sNR_1.06», "8", some 18⟩, ⟨TNR_107.«sNR_107.05», "3/i", some 13⟩⟩,
+  ⟨⟨«sNR_1.07», "1", some 0⟩, ⟨States.WI.Code.T30.«s30.19», "1b/c/4", some 11⟩⟩,
+  ⟨⟨«sNR_1.07», "1", some 0⟩, ⟨States.WI.Code.T30.«s30.19», "1b/c", some 7⟩⟩,
+  ⟨⟨«sNR_1.07», "2", some 1⟩, ⟨States.WI.Code.T30.«s30.19», "1d", some 13⟩⟩,
+  ⟨⟨«sNR_1.07», "3", some 2⟩, ⟨States.WI.Code.T30.«s30.19», "1b/c/1", some 8⟩⟩,
+  ⟨⟨«sNR_1.07», "3/a", some 3⟩, ⟨States.WI.Code.T281.«s281.15», "", none⟩⟩,
+  ⟨⟨«sNR_1.07», "3/b", some 4⟩, ⟨«sNR_1.02», "7", some 10⟩⟩,
+  ⟨⟨«sNR_1.07», "4", some 6⟩, ⟨States.WI.Code.T30.«s30.19», "1b/c/4", some 11⟩⟩,
+  ⟨⟨«sNR_1.07», "4/a", some 7⟩, ⟨«sNR_1.05», "", none⟩⟩,
+  ⟨⟨«sNR_1.07», "4/b", some 8⟩, ⟨«sNR_1.06», "", none⟩⟩,
+  ⟨⟨«sNR_1.07», "4/f", some 12⟩, ⟨«sNR_1.02», "7", some 10⟩⟩,
+  ⟨⟨«sNR_1.12», "", none⟩, ⟨States.WI.Code.T29.«s29.001», "39", some 24⟩⟩,
+  ⟨⟨«sNR_1.14», "3/a", some 8⟩, ⟨«sNR_1.12», "2/d", some 13⟩⟩,
+  ⟨⟨«sNR_1.15», "2/a/9", some 19⟩, ⟨«sNR_1.15», "2/am", some 20⟩⟩,
+  ⟨⟨«sNR_1.15», "2/am/1", some 21⟩, ⟨States.WI.Code.T29.«s29.889», "", none⟩⟩,
+  ⟨⟨«sNR_1.15», "2/am/2", some 22⟩, ⟨States.WI.Code.T29.«s29.889», "", none⟩⟩,
+  ⟨⟨«sNR_1.15», "2/am/3", some 23⟩, ⟨States.WI.Code.T29.«s29.889», "", none⟩⟩,
+  ⟨⟨«sNR_1.15», "2/am/4", some 24⟩, ⟨States.WI.Code.T29.«s29.889», "", none⟩⟩,
+  ⟨⟨«sNR_1.15», "2/at", some 25⟩, ⟨TNR_10.«sNR_10.104», "3", some 10⟩⟩,
+  ⟨⟨«sNR_1.15», "2/d", some 28⟩, ⟨States.WI.Code.T29.«s29.889», "", none⟩⟩,
+  ⟨⟨«sNR_1.15», "2/d", some 28⟩, ⟨«sNR_1.15», "2/a", some 10⟩⟩,
+  ⟨⟨«sNR_1.16», "1/a", some 1⟩, ⟨«sNR_1.12», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.16», "4/a", some 9⟩, ⟨States.WI.Code.T29.«s29.885», "", none⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T29.«s29.604», "", none⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T23.«s23.09», "", none⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T23.«s23.11», "", none⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T29.«s29.011», "", none⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T29.«s29.014», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.17», "2", some 3⟩, ⟨States.WI.Code.T29.«s29.041», "", none⟩⟩,
+  ⟨⟨«sNR_1.18», "7", some 29⟩, ⟨TNR_27.«sNR_27.03», "", none⟩⟩,
+  ⟨⟨«sNR_1.18», "7", some 29⟩, ⟨States.WI.Code.T29.«s29.604», "6", some 24⟩⟩,
+  ⟨⟨«sNR_1.18», "8", some 30⟩, ⟨States.WI.Code.T29.«s29.614», "", none⟩⟩,
+  ⟨⟨«sNR_1.18», "8", some 30⟩, ⟨States.WI.Code.T169.«s169.25», "", none⟩⟩,
+  ⟨⟨«sNR_1.18», "8", some 30⟩, ⟨TNR_19.«sNR_19.11», "", none⟩⟩,
+  ⟨⟨«sNR_1.20», "2/g", some 8⟩, ⟨«sNR_1.20», "2/h", some 9⟩⟩,
+  ⟨⟨«sNR_1.20», "2/g", some 8⟩, ⟨States.WI.Code.T28.«s28.06», "2", some 1⟩⟩,
+  ⟨⟨«sNR_1.20», "2/j", some 11⟩, ⟨States.WI.Code.T28.«s28.11», "", none⟩⟩,
+  ⟨⟨«sNR_1.20», "2/j", some 11⟩, ⟨States.WI.Code.T28.«s28.06», "2", some 1⟩⟩,
+  ⟨⟨«sNR_1.21», "1", some 0⟩, ⟨«sNR_1.211», "", none⟩⟩,
+  ⟨⟨«sNR_1.21», "1", some 0⟩, ⟨States.WI.Code.T26.«s26.35», "", none⟩⟩,
+  ⟨⟨«sNR_1.21», "1", some 0⟩, ⟨States.WI.Code.T28.«s28.01», "", none⟩⟩,
+  ⟨⟨«sNR_1.21», "1", some 0⟩, ⟨States.WI.Code.T28.«s28.07», "", none⟩⟩,
+  ⟨⟨«sNR_1.21», "2", some 1⟩, ⟨«sNR_1.211», "", none⟩⟩,
+  ⟨⟨«sNR_1.212», "1", some 0⟩, ⟨«sNR_1.212», "2", some 9⟩⟩,
+  ⟨⟨«sNR_1.212», "1/e", some 5⟩, ⟨States.WI.Code.T26.«s26.38», "", none⟩⟩,
+  ⟨⟨«sNR_1.212», "2/a", some 10⟩, ⟨«sNR_1.212», "3", some 17⟩⟩,
+  ⟨⟨«sNR_1.212», "3/b", some 23⟩, ⟨«sNR_1.212», "3/a", some 18⟩⟩,
+  ⟨⟨«sNR_1.25», "1", some 0⟩, ⟨States.WI.Code.T823.«s823.075», "1/d", some 4⟩⟩,
+  ⟨⟨«sNR_1.26», "1", some 0⟩, ⟨States.WI.Code.T28.«s28.025», "", none⟩⟩,
+  ⟨⟨«sNR_1.26», "2", some 1⟩, ⟨«sNR_1.21», "2/b", some 3⟩⟩,
+  ⟨⟨«sNR_1.26», "6", some 5⟩, ⟨States.WI.Code.T28.«s28.05», "", none⟩⟩,
+  ⟨⟨«sNR_1.26», "6", some 5⟩, ⟨States.WI.Code.T20.«s20.370», "2/cy", some 64⟩⟩,
+  ⟨⟨«sNR_1.27», "1", some 0⟩, ⟨States.WI.Code.T28.«s28.025», "", none⟩⟩,
+  ⟨⟨«sNR_1.27», "2", some 1⟩, ⟨«sNR_1.21», "2/b", some 3⟩⟩,
+  ⟨⟨«sNR_1.27», "5", some 4⟩, ⟨States.WI.Code.T28.«s28.05», "3/am", some 4⟩⟩,
+  ⟨⟨«sNR_1.29», "3/a", some 5⟩, ⟨TNR_45.«sNR_45.03», "9c", some 19⟩⟩,
+  ⟨⟨«sNR_1.29», "3/b", some 6⟩, ⟨States.WI.Code.T23.«s23.17», "2", some 3⟩⟩,
+  ⟨⟨«sNR_1.29», "3/c", some 7⟩, ⟨TNR_44.«sNR_44.03», "8", some 7⟩⟩,
+  ⟨⟨«sNR_1.29», "3/d", some 8⟩, ⟨States.WI.Code.T23.«s23.09», "2/d/10", some 14⟩⟩,
+  ⟨⟨«sNR_1.29», "5/a", some 11⟩, ⟨TNR_45.«sNR_45.14», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.29», "5/b", some 12⟩, ⟨TNR_45.«sNR_45.14», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.29», "7/a", some 15⟩, ⟨«sNR_1.29», "2/a", some 2⟩⟩,
+  ⟨⟨«sNR_1.29», "7/a", some 15⟩, ⟨«sNR_1.29», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/1", some 17⟩, ⟨«sNR_1.29», "7/b/2", some 18⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/2", some 18⟩, ⟨«sNR_1.29», "6", some 13⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/3", some 19⟩, ⟨«sNR_1.29», "6", some 13⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/4", some 20⟩, ⟨«sNR_1.29», "5", some 10⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/5", some 21⟩, ⟨States.WI.Code.T29.«s29.089», "", none⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/5", some 21⟩, ⟨States.WI.Code.T29.«s29.089», "1m", some 1⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/6", some 22⟩, ⟨«sNR_1.29», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.29», "7/b/6", some 22⟩, ⟨«sNR_1.29», "2/a", some 2⟩⟩,
+  ⟨⟨«sNR_1.29», "7/d/1", some 25⟩, ⟨«sNR_1.29», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.29», "7/d/1/d", some 28⟩, ⟨«sNR_1.29», "5", some 10⟩⟩,
+  ⟨⟨«sNR_1.30», "1/e", some 5⟩, ⟨TNR_51.«sNR_51.73», "", none⟩⟩,
+  ⟨⟨«sNR_1.32», "1", some 0⟩, ⟨States.WI.Code.T15.«s15.347», "4", some 5⟩⟩,
+  ⟨⟨«sNR_1.32», "1", some 0⟩, ⟨States.WI.Code.T23.«s23.27», "", none⟩⟩,
+  ⟨⟨«sNR_1.32», "1", some 0⟩, ⟨States.WI.Code.T23.«s23.092», "", none⟩⟩,
+  ⟨⟨«sNR_1.40», "2/b/6", some 9⟩, ⟨«sNR_1.40», "2/b/1", some 4⟩⟩,
+  ⟨⟨«sNR_1.445», "1", some 0⟩, ⟨States.WI.Code.T23.«s23.0917», "8/d", some 226⟩⟩,
+  ⟨⟨«sNR_1.445», "2/b", some 3⟩, ⟨States.WI.Code.T66.«s66.0131», "1/a", some 1⟩⟩,
+  ⟨⟨«sNR_1.445», "2/c", some 4⟩, ⟨States.WI.Code.T59.«s59.001», "2m", some 2⟩⟩,
+  ⟨⟨«sNR_1.445», "2/e", some 6⟩, ⟨States.WI.Code.T23.«s23.11», "4", some 2⟩⟩,
+  ⟨⟨«sNR_1.445», "3/a", some 8⟩, ⟨States.WI.Code.T23.«s23.0917», "8/d", some 226⟩⟩,
+  ⟨⟨«sNR_1.445», "3/b", some 9⟩, ⟨States.WI.Code.T23.«s23.0917», "8/d", some 226⟩⟩,
+  ⟨⟨«sNR_1.445», "3/b/4", some 13⟩, ⟨States.WI.Code.T23.«s23.09», "2/d", some 4⟩⟩,
+  ⟨⟨«sNR_1.445», "3/c", some 14⟩, ⟨«sNR_1.445», "3/b", some 9⟩⟩,
+  ⟨⟨«sNR_1.445», "3/c", some 14⟩, ⟨States.WI.Code.T23.«s23.0917», "8/d", some 226⟩⟩,
+  ⟨⟨«sNR_1.445», "4", some 15⟩, ⟨States.WI.Code.T20.«s20.866», "2/ta", some 9⟩⟩,
+  ⟨⟨«sNR_1.483», "6/a", some 20⟩, ⟨«sNR_1.483», "4/a", some 6⟩⟩,
+  ⟨⟨«sNR_1.483», "6/b", some 21⟩, ⟨«sNR_1.483», "4/c", some 14⟩⟩,
+  ⟨⟨«sNR_1.50», "3/b/1", some 13⟩, ⟨«sNR_1.50», "3/a", some 11⟩⟩,
+  ⟨⟨«sNR_1.51», "", none⟩, ⟨States.WI.Code.T23.«s23.09», "2/d/3", some 7⟩⟩,
+  ⟨⟨«sNR_1.51», "", none⟩, ⟨States.WI.Code.T23.«s23.11», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.51», "", none⟩, ⟨States.WI.Code.T23.«s23.30», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
+  ⟨⟨«sNR_1.52», "1", some 0⟩, ⟨States.WI.Code.T299.«s299.01», "4", some 1⟩⟩,
+  ⟨⟨«sNR_1.52», "3", some 2⟩, ⟨«sNR_1.52», "4", some 3⟩⟩,
+  ⟨⟨«sNR_1.60», "1", some 0⟩, ⟨States.WI.Code.T23.«s23.091», "", none⟩⟩,
+  ⟨⟨«sNR_1.60», "1", some 0⟩, ⟨States.WI.Code.T28.«s28.04», "", none⟩⟩,
+  ⟨⟨«sNR_1.60», "5", some 6⟩, ⟨TNR_13.«sNR_13.02», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.91», "1", some 0⟩, ⟨«sNR_1.91», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "2", some 1⟩, ⟨«sNR_1.90», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "2/f", some 7⟩, ⟨«sNR_1.91», "6", some 40⟩⟩,
+  ⟨⟨«sNR_1.91», "2/g", some 8⟩, ⟨«sNR_1.92», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "2/h", some 9⟩, ⟨«sNR_1.91», "7", some 72⟩⟩,
+  ⟨⟨«sNR_1.91», "2/n", some 19⟩, ⟨«sNR_1.91», "4", some 25⟩⟩,
+  ⟨⟨«sNR_1.91», "3/b", some 22⟩, ⟨«sNR_1.91», "4", some 25⟩⟩,
+  ⟨⟨«sNR_1.91», "3/d", some 24⟩, ⟨«sNR_1.91», "4", some 25⟩⟩,
+  ⟨⟨«sNR_1.91», "4/d/4", some 32⟩, ⟨«sNR_1.91», "11", some 84⟩⟩,
+  ⟨⟨«sNR_1.91», "5/a", some 37⟩, ⟨«sNR_1.91», "4", some 25⟩⟩,
+  ⟨⟨«sNR_1.91», "5/a", some 37⟩, ⟨«sNR_1.91», "5/b", some 38⟩⟩,
+  ⟨⟨«sNR_1.91», "5/c", some 39⟩, ⟨«sNR_1.91», "4", some 25⟩⟩,
+  ⟨⟨«sNR_1.91», "6/a", some 41⟩, ⟨«sNR_1.91», "4/d", some 29⟩⟩,
+  ⟨⟨«sNR_1.91», "6/a", some 41⟩, ⟨«sNR_1.91», "5/b", some 38⟩⟩,
+  ⟨⟨«sNR_1.91», "6/b", some 42⟩, ⟨«sNR_1.90», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "6/b/3", some 67⟩, ⟨«sNR_1.91», "6/b/1", some 43⟩⟩,
+  ⟨⟨«sNR_1.91», "6/c", some 69⟩, ⟨«sNR_1.90», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "6/c", some 69⟩, ⟨«sNR_1.91», "6/b", some 42⟩⟩,
+  ⟨⟨«sNR_1.91», "7", some 72⟩, ⟨«sNR_1.91», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "7/a", some 73⟩, ⟨«sNR_1.91», "11", some 84⟩⟩,
+  ⟨⟨«sNR_1.91», "7/c", some 75⟩, ⟨«sNR_1.91», "8", some 76⟩⟩,
+  ⟨⟨«sNR_1.91», "8", some 76⟩, ⟨«sNR_1.90», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "9", some 82⟩, ⟨«sNR_1.90», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "11", some 84⟩, ⟨States.WI.Code.T30.«s30.77», "", none⟩⟩,
+  ⟨⟨«sNR_1.91», "11", some 84⟩, ⟨«sNR_1.91», "7", some 72⟩⟩,
+  ⟨⟨«sNR_1.91», "11/e", some 94⟩, ⟨«sNR_1.91», "11/b", some 86⟩⟩,
+  ⟨⟨«sNR_1.91», "11/f", some 95⟩, ⟨«sNR_1.91», "11/a", some 85⟩⟩,
+  ⟨⟨«sNR_1.91», "11/g", some 96⟩, ⟨«sNR_1.91», "11/b/4", some 90⟩⟩,
+  ⟨⟨«sNR_1.92», "1/a", some 1⟩, ⟨States.WI.Code.T66.«s66.1006», "", none⟩⟩,
+  ⟨⟨«sNR_1.92», "1/a", some 1⟩, ⟨States.WI.Code.T31.«s31.06», "", none⟩⟩,
+  ⟨⟨«sNR_1.92», "1/a", some 1⟩, ⟨«sNR_1.92», "2", some 3⟩⟩,
+  ⟨⟨«sNR_1.92», "1/b", some 2⟩, ⟨«sNR_1.92», "2", some 3⟩⟩,
+  ⟨⟨«sNR_1.93», "", none⟩, ⟨States.WI.Code.T236.«s236.16», "3", some 2⟩⟩,
+  ⟨⟨«sNR_1.95», "2/b", some 3⟩, ⟨States.WI.Code.T281.«s281.11», "", none⟩⟩,
+  ⟨⟨«sNR_1.95», "2/c", some 4⟩, ⟨States.WI.Code.T1.«s1.11», "", none⟩⟩,
+  ⟨⟨«sNR_1.95», "2/d", some 5⟩, ⟨States.WI.Code.T23.«s23.09», "", none⟩⟩,
+  ⟨⟨«sNR_1.95», "2/d", some 5⟩, ⟨States.WI.Code.T29.«s29.011», "", none⟩⟩,
+  ⟨⟨«sNR_1.95», "2/d", some 5⟩, ⟨«sNR_1.015», "", none⟩⟩,
+  ⟨⟨«sNR_1.95», "4/b", some 22⟩, ⟨States.WI.Code.T23.«s23.32», "1", some 0⟩⟩,
+  ⟨⟨«sNR_1.95», "4/d/2", some 29⟩, ⟨«sNR_1.95», "2/d", some 5⟩⟩,
+  ⟨⟨«sNR_1.98», "1/d", some 4⟩, ⟨States.WI.Code.T23.«s23.09», "2/o", some 31⟩⟩,
+  ⟨⟨«sNR_1.98», "2", some 5⟩, ⟨States.WI.Code.T23.«s23.09», "2/k", some 27⟩⟩,
+  ⟨⟨«sNR_1.98», "4/b/2", some 14⟩, ⟨«sNR_1.98», "4/c", some 15⟩⟩,
+  ⟨⟨«sNR_1.98», "4/e", some 23⟩, ⟨«sNR_1.98», "4/c", some 15⟩⟩,
+  ⟨⟨«sNR_1.98», "5/c", some 29⟩, ⟨«sNR_1.98», "4", some 10⟩⟩,
+  ⟨⟨«sNR_1.985», "3", some 2⟩, ⟨TATCP_10.«sATCP_10.65», "", none⟩⟩]
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TNR_1.Refs0

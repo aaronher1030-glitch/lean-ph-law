@@ -1,0 +1,37 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.WI.Admin.TDHS_133
+open UsLaw
+
+noncomputable def «sDHS_133.01» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.01", .inForce, []⟩
+noncomputable def «sDHS_133.02» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.02", .inForce, [("1", .inForce), ("1e", .inForce), ("1m", .inForce), ("1s", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5g", .inForce), ("5m", .inForce), ("5m/a", .inForce), ("5m/b", .inForce), ("5m/c", .inForce), ("5m/d", .inForce), ("6", .inForce), ("6g", .inForce), ("6m", .inForce), ("7", .inForce), ("8", .inForce), ("8m", .inForce), ("8m/a", .inForce), ("8m/b", .inForce), ("8m/c", .inForce), ("9", .inForce), ("9m", .inForce), ("10", .inForce), ("10m", .inForce), ("11", .inForce), ("12", .inForce), ("12m", .inForce), ("13", .inForce)]⟩
+noncomputable def «sDHS_133.03» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.03", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/g", .inForce), ("3/h", .inForce), ("3/i", .inForce), ("3/i/1", .inForce), ("3/i/2", .inForce), ("3/i/3", .inForce), ("3/i/4", .inForce), ("3/i/5", .inForce), ("3/i/6", .inForce), ("3/i/7", .inForce), ("3/i/8", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/b/1", .inForce), ("4/b/1/a", .inForce), ("4/b/1/b", .inForce), ("4/b/2", .inForce), ("4/b/3", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/b/1", .inForce), ("6/b/2", .inForce), ("6/b/3", .inForce), ("6/b/4", .inForce), ("7", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/a/1", .inForce), ("8/a/2", .inForce), ("8/b", .inForce), ("9", .inForce)]⟩
+noncomputable def «sDHS_133.04» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.04", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/b/1", .inForce), ("4/b/2", .inForce), ("4/b/3", .inForce), ("4/b/4", .inForce), ("4/c", .inForce), ("4/c/1", .inForce), ("4/c/2", .inForce), ("4/c/3", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sDHS_133.05» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.05", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «sDHS_133.06» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.06", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/1", .inForce), ("4/a/2", .inForce), ("4/a/3", .inForce), ("4/a/4", .inForce), ("4/a/5", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/d/1", .inForce), ("4/d/2", .inForce), ("4/d/3", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("4/g", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce)]⟩
+noncomputable def «sDHS_133.07» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.07", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «sDHS_133.08» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.08", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("3", .inForce)]⟩
+noncomputable def «sDHS_133.09» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.09", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/1", .inForce), ("3/a/2", .inForce), ("3/a/2/a", .inForce), ("3/a/2/b", .inForce), ("3/a/3", .inForce), ("3/a/3/a", .inForce), ("3/a/3/b", .inForce), ("3/a/3/c", .inForce), ("3/a/4", .inForce), ("3/a/5", .inForce), ("3/a/5/a", .inForce), ("3/a/5/b", .inForce), ("3/b", .inForce)]⟩
+noncomputable def «sDHS_133.10» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.10", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sDHS_133.11» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.11", .inForce, []⟩
+noncomputable def «sDHS_133.12» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.12", .inForce, []⟩
+noncomputable def «sDHS_133.13» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.13", .inForce, []⟩
+noncomputable def «sDHS_133.14» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.14", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("2/j", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sDHS_133.15» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.15", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «sDHS_133.16» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.16", .inForce, []⟩
+noncomputable def «sDHS_133.17» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.17", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/1", .inForce), ("4/a/2", .inForce), ("4/a/3", .inForce), ("4/a/4", .inForce), ("4/a/5", .inForce), ("4/a/6", .inForce), ("4/a/7", .inForce), ("4/a/8", .inForce), ("4/a/9", .inForce), ("4/b", .inForce)]⟩
+noncomputable def «sDHS_133.18» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.18", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sDHS_133.19» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.19", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("2", .inForce)]⟩
+noncomputable def «sDHS_133.20» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.20", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «sDHS_133.21» : Sec := ⟨"/us/wi/admin/tDHS_133/sDHS_133.21", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("5/d", .inForce), ("5/e", .inForce), ("5/f", .inForce), ("5/g", .inForce), ("5/h", .inForce), ("5/i", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«sDHS_133.01», «sDHS_133.02», «sDHS_133.03», «sDHS_133.04», «sDHS_133.05», «sDHS_133.06», «sDHS_133.07», «sDHS_133.08», «sDHS_133.09», «sDHS_133.10», «sDHS_133.11», «sDHS_133.12», «sDHS_133.13», «sDHS_133.14», «sDHS_133.15», «sDHS_133.16», «sDHS_133.17», «sDHS_133.18», «sDHS_133.19», «sDHS_133.20», «sDHS_133.21»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/wi/admin/tDHS_133/sDHS_133.", "", "", secs,
+  [⟨"01", ["01"]⟩, ⟨"02", ["02"]⟩, ⟨"03", ["03"]⟩, ⟨"04", ["04"]⟩, ⟨"05", ["05"]⟩, ⟨"06", ["06"]⟩, ⟨"07", ["07"]⟩, ⟨"08", ["08"]⟩, ⟨"09", ["09"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"17", ["17"]⟩, ⟨"18", ["18"]⟩, ⟨"19", ["19"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩], by decide +kernel⟩
+end S0
+
+end States.WI.Admin.TDHS_133

@@ -1,0 +1,87 @@
+import States.WI.Admin.TPSC_128.S0
+import States.WI.Admin.TPSC_4.S0
+import States.WI.Code.T1.S0
+import States.WI.Code.T196.S0
+import States.WI.Code.T227.S0
+import States.WI.Code.T32.S0
+import States.WI.Code.T990.S0
+
+namespace States.WI.Admin.TPSC_4.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sPSC_4.05», "12", some 17⟩, ⟨States.WI.Code.T990.«s990.01», "26", some 47⟩⟩,
+  ⟨⟨«sPSC_4.05», "16", some 21⟩, ⟨States.WI.Code.T1.«s1.11», "", none⟩⟩,
+  ⟨⟨«sPSC_4.10», "1", some 0⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.10», "2", some 1⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.10», "3", some 2⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.10», "3m/a", some 4⟩, ⟨«sPSC_4.10», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_4.10», "3m/a", some 4⟩, ⟨«sPSC_4.10», "3m/b", some 5⟩⟩,
+  ⟨⟨«sPSC_4.10», "3m/b", some 5⟩, ⟨«sPSC_4.10», "3m/a", some 4⟩⟩,
+  ⟨⟨«sPSC_4.10», "3m/b/1", some 6⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.10», "3m/b/2", some 7⟩, ⟨States.WI.Code.T1.«s1.11», "2/e", some 10⟩⟩,
+  ⟨⟨«sPSC_4.10», "5/a", some 10⟩, ⟨«sPSC_4.10», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_4.10», "5/a", some 10⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.10», "5/b", some 11⟩, ⟨«sPSC_4.10», "5/a", some 10⟩⟩,
+  ⟨⟨«sPSC_4.10», "5/b", some 11⟩, ⟨«sPSC_4.10», "3", some 2⟩⟩,
+  ⟨⟨«sPSC_4.10», "5/b", some 11⟩, ⟨«sPSC_4.10», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_4.20», "1", some 0⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.20», "3/a", some 34⟩, ⟨«sPSC_4.20», "2", some 13⟩⟩,
+  ⟨⟨«sPSC_4.20», "3/c", some 36⟩, ⟨«sPSC_4.20», "3/b", some 35⟩⟩,
+  ⟨⟨«sPSC_4.20», "4/a", some 38⟩, ⟨States.WI.Code.T1.«s1.11», "2/c", some 2⟩⟩,
+  ⟨⟨«sPSC_4.20», "4/a", some 38⟩, ⟨«sPSC_4.20», "2", some 13⟩⟩,
+  ⟨⟨«sPSC_4.20», "4/a", some 38⟩, ⟨«sPSC_4.20», "3", some 33⟩⟩,
+  ⟨⟨«sPSC_4.30», "3/e", some 20⟩, ⟨States.WI.Code.T1.«s1.12», "", none⟩⟩,
+  ⟨⟨«sPSC_4.30», "3/g", some 22⟩, ⟨States.WI.Code.T32.«s32.035», "4", some 5⟩⟩,
+  ⟨⟨«sPSC_4.30», "3/g", some 22⟩, ⟨States.WI.Code.T32.«s32.035», "3", some 4⟩⟩,
+  ⟨⟨«sPSC_4.30», "4/b", some 26⟩, ⟨«sPSC_4.30», "3", some 9⟩⟩,
+  ⟨⟨«sPSC_4.30», "4/d/4/a", some 56⟩, ⟨«sPSC_4.30», "4/c/10", some 41⟩⟩,
+  ⟨⟨«sPSC_4.30», "4/e/1", some 61⟩, ⟨«sPSC_4.30», "4/e/2", some 62⟩⟩,
+  ⟨⟨«sPSC_4.30», "4/e/2", some 62⟩, ⟨«sPSC_4.30», "4/e/1", some 61⟩⟩,
+  ⟨⟨«sPSC_4.30», "4/e/2", some 62⟩, ⟨«sPSC_4.30», "4/d", some 46⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/a", some 64⟩, ⟨«sPSC_4.30», "3", some 9⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/b", some 65⟩, ⟨«sPSC_4.30», "4/c", some 27⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/c", some 66⟩, ⟨«sPSC_4.30», "4/d", some 46⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/d/1", some 68⟩, ⟨«sPSC_4.30», "5/d/2", some 69⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/d/2", some 69⟩, ⟨«sPSC_4.30», "5/d/1", some 68⟩⟩,
+  ⟨⟨«sPSC_4.30», "5/d/2", some 69⟩, ⟨«sPSC_4.30», "5/c", some 66⟩⟩,
+  ⟨⟨«sPSC_4.35», "1/b", some 4⟩, ⟨«sPSC_4.20», "", none⟩⟩,
+  ⟨⟨«sPSC_4.35», "1/b", some 4⟩, ⟨«sPSC_4.35», "1/a", some 1⟩⟩,
+  ⟨⟨«sPSC_4.35», "1/c", some 5⟩, ⟨«sPSC_4.35», "1/a", some 1⟩⟩,
+  ⟨⟨«sPSC_4.35», "2/b", some 10⟩, ⟨«sPSC_4.30», "", none⟩⟩,
+  ⟨⟨«sPSC_4.35», "2/b", some 10⟩, ⟨«sPSC_4.35», "2/a", some 7⟩⟩,
+  ⟨⟨«sPSC_4.35», "2/c", some 11⟩, ⟨«sPSC_4.35», "2/a/1", some 8⟩⟩,
+  ⟨⟨«sPSC_4.40», "1", some 0⟩, ⟨«sPSC_4.20», "", none⟩⟩,
+  ⟨⟨«sPSC_4.40», "1", some 0⟩, ⟨«sPSC_4.30», "", none⟩⟩,
+  ⟨⟨«sPSC_4.50», "1/a/1", some 2⟩, ⟨«sPSC_4.50», "1/a/2", some 3⟩⟩,
+  ⟨⟨«sPSC_4.50», "1/a/1", some 2⟩, ⟨«sPSC_4.30», "5/b", some 65⟩⟩,
+  ⟨⟨«sPSC_4.50», "1/a/2", some 3⟩, ⟨«sPSC_4.30», "5/d/2", some 69⟩⟩,
+  ⟨⟨«sPSC_4.50», "1/b", some 4⟩, ⟨States.WI.Code.T1.«s1.11», "2/d", some 9⟩⟩,
+  ⟨⟨«sPSC_4.50», "2", some 5⟩, ⟨States.WI.Code.T1.«s1.11», "2/d", some 9⟩⟩,
+  ⟨⟨«sPSC_4.50», "2/a", some 6⟩, ⟨«sPSC_4.30», "4/d", some 46⟩⟩,
+  ⟨⟨«sPSC_4.50», "3", some 8⟩, ⟨States.WI.Code.T227.«s227.44», "", none⟩⟩,
+  ⟨⟨«sPSC_4.50», "3", some 8⟩, ⟨States.WI.Code.T227.«s227.18», "", none⟩⟩,
+  ⟨⟨«sPSC_4.60», "4/a", some 4⟩, ⟨«sPSC_4.20», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.60», "4/b", some 5⟩, ⟨«sPSC_4.30», "4", some 24⟩⟩,
+  ⟨⟨«sPSC_4.70», "1", some 0⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.70», "1", some 0⟩, ⟨States.WI.Code.T196.«s196.491», "3/a/3/a", some 53⟩⟩,
+  ⟨⟨«sPSC_4.70», "1/d", some 4⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/a", some 6⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/a", some 6⟩, ⟨«sPSC_4.30», "3", some 9⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/a", some 6⟩, ⟨«sPSC_4.10», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/a", some 6⟩, ⟨«sPSC_4.20», "2", some 13⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/b", some 7⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/b/2", some 9⟩, ⟨«sPSC_4.70», "1/c", some 3⟩⟩,
+  ⟨⟨«sPSC_4.70», "2/c", some 10⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.80», "1/c", some 3⟩, ⟨«sPSC_4.10», "", none⟩⟩,
+  ⟨⟨«sPSC_4.80», "1/d", some 4⟩, ⟨«sPSC_4.10», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_4.80», "1/e", some 5⟩, ⟨«sPSC_4.10», "3", some 2⟩⟩,
+  ⟨⟨«sPSC_4.80», "1/f", some 6⟩, ⟨States.WI.Code.T1.«s1.11», "", none⟩⟩,
+  ⟨⟨«sPSC_4.80», "1/g", some 7⟩, ⟨«sPSC_4.20», "1m", some 1⟩⟩,
+  ⟨⟨«sPSC_4.80», "2", some 8⟩, ⟨«sPSC_4.10», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_4.80», "2/h", some 17⟩, ⟨States.WI.Code.T196.«s196.52», "", none⟩⟩,
+  ⟨⟨«sPSC_4.80», "2/h", some 17⟩, ⟨TPSC_128.«sPSC_128.51», "", none⟩⟩,
+  ⟨⟨«sPSC_4.80», "2/h", some 17⟩, ⟨States.WI.Code.T196.«s196.491», "3m/a", some 100⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TPSC_4.Refs0

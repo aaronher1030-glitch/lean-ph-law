@@ -1,0 +1,73 @@
+import States.WI.Admin.TNR_440.S0
+
+/-! References whose subdivision is not placed in the structure: each is checked at its section
+(the section exists and is in force), so these theorems claim less than those in the R modules. -/
+
+namespace States.WI.Admin.TNR_440.Coarse0
+open UsLaw States.WI.Admin
+
+noncomputable def c0 : List Ref := [
+  ⟨⟨«sNR_440.17», "2/e/3", some 57⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.17», "2/h/1", some 63⟩, ⟨«sNR_440.216», "", none⟩⟩,
+  ⟨⟨«sNR_440.17», "2/h/2", some 64⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.17», "2/h/3", some 65⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.17», "2/k", some 72⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.18», "6/c", some 17⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.19», "6/f/5/a", some 63⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.19», "6/f/5/b", some 64⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.19», "7/c/2", some 90⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.205», "2/y/2", some 39⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.207», "2/q/2", some 23⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.216», "12/a/1/c", some 195⟩, ⟨«sNR_440.216», "", none⟩⟩,
+  ⟨⟨«sNR_440.216», "12/i/2", some 308⟩, ⟨«sNR_440.216», "", none⟩⟩,
+  ⟨⟨«sNR_440.216», "13/d/12/a", some 403⟩, ⟨«sNR_440.216», "", none⟩⟩,
+  ⟨⟨«sNR_440.28», "1/c/2", some 5⟩, ⟨«sNR_440.28», "", none⟩⟩,
+  ⟨⟨«sNR_440.285», "1/e/2", some 16⟩, ⟨«sNR_440.285», "", none⟩⟩,
+  ⟨⟨«sNR_440.285», "2/f/3", some 28⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.285», "7/e/3/b", some 146⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.50», "5/b/3/c", some 62⟩, ⟨«sNR_440.50», "", none⟩⟩,
+  ⟨⟨«sNR_440.50», "5/h/1", some 73⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.62», "1/e/2", some 14⟩, ⟨«sNR_440.62», "", none⟩⟩,
+  ⟨⟨«sNR_440.62», "6/g/6", some 259⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.647», "1/j/2", some 25⟩, ⟨«sNR_440.647», "", none⟩⟩,
+  ⟨⟨«sNR_440.647», "6/f/3", some 196⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.647», "6/j/1/a", some 209⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.675», "1/d/2", some 9⟩, ⟨«sNR_440.675», "", none⟩⟩,
+  ⟨⟨«sNR_440.675», "5/e/5", some 83⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.682», "1/b", some 3⟩, ⟨«sNR_440.682», "", none⟩⟩,
+  ⟨⟨«sNR_440.682», "4/b/1", some 29⟩, ⟨«sNR_440.682», "", none⟩⟩,
+  ⟨⟨«sNR_440.686», "1/d/2", some 15⟩, ⟨«sNR_440.686», "", none⟩⟩,
+  ⟨⟨«sNR_440.686», "5/e/4", some 90⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.705», "1/a", some 1⟩, ⟨«sNR_440.705», "", none⟩⟩,
+  ⟨⟨«sNR_440.705», "1/d/2", some 17⟩, ⟨«sNR_440.705», "", none⟩⟩,
+  ⟨⟨«sNR_440.705», "2/m", some 33⟩, ⟨«sNR_440.705», "", none⟩⟩,
+  ⟨⟨«sNR_440.705», "2/n", some 34⟩, ⟨«sNR_440.705», "", none⟩⟩,
+  ⟨⟨«sNR_440.705», "5/d/4", some 105⟩, ⟨«sNR_440.17», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "2", some 63⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "2/om", some 106⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "3/i/1", some 198⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "5/b/2", some 263⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "6/a/2", some 299⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "9/h/4", some 390⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "9/h/5", some 391⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "11/e/4", some 444⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "13/a/2", some 559⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "13/h/7", some 635⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.76», "13/h/8", some 636⟩, ⟨«sNR_440.76», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "3/b/2", some 119⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/e/2", some 157⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/f/2", some 169⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/f/2/a", some 170⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/f/2/b", some 171⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/f/3/a", some 173⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/g/1", some 177⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "5/g/2/b/1", some 181⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "10/a", some 228⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "11/a/8", some 256⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "11/a/13", some 261⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "11/h/9", some 291⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "13/b/a", some 322⟩, ⟨«sNR_440.77», "", none⟩⟩,
+  ⟨⟨«sNR_440.77», "13/d/17/s", some 349⟩, ⟨«sNR_440.77», "", none⟩⟩]
+theorem c0_ok : c0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TNR_440.Coarse0

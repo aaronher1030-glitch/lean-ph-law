@@ -1,0 +1,40 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.WI.Admin.TNR_446
+open UsLaw
+
+noncomputable def «sNR_446.01» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.01", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sNR_446.02» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.02", .inForce, [("1", .inForce), ("1c", .inForce), ("1e", .inForce), ("1g", .inForce), ("1n", .inForce), ("1r", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6e", .inForce), ("6m", .inForce), ("6s", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("10m", .inForce), ("11", .inForce), ("12", .inForce)]⟩
+noncomputable def «sNR_446.03» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.03", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «sNR_446.04» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.04", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/c/1", .inForce), ("1/c/1/a", .inForce), ("1/c/1/b", .inForce), ("1/c/1/c", .inForce), ("1/c/2", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «sNR_446.05» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.05", .inForce, []⟩
+noncomputable def «sNR_446.06» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.06", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «sNR_446.07» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.07", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce)]⟩
+noncomputable def «sNR_446.08» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.08", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/c/1", .inForce), ("1/c/2", .inForce), ("1/c/3", .inForce), ("1/c/4", .inForce), ("1/d", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sNR_446.09» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.09", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «sNR_446.10» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.10", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("11/a", .inForce), ("11/b", .inForce), ("11/c", .inForce)]⟩
+noncomputable def «sNR_446.11» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.11", .inForce, []⟩
+noncomputable def «sNR_446.12» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.12", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sNR_446.13» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.13", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «sNR_446.14» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.14", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/c/1", .inForce), ("1/c/2", .inForce), ("1/c/3", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «sNR_446.15» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.15", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «sNR_446.16» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.16", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("5", .inForce)]⟩
+noncomputable def «sNR_446.165» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.165", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «sNR_446.17» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.17", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce)]⟩
+noncomputable def «sNR_446.18» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.18", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/a/1", .inForce), ("5/a/2", .inForce), ("5/a/3", .inForce), ("5/b", .inForce)]⟩
+noncomputable def «sNR_446.185» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.185", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/f/1", .inForce), ("1/f/2", .inForce), ("1/f/3", .inForce), ("1/g", .inForce), ("1/g/1", .inForce), ("1/g/2", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce)]⟩
+noncomputable def «sNR_446.19» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.19", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «sNR_446.20» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.20", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sNR_446.21» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.21", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("4/f/1", .inForce), ("4/f/2", .inForce), ("4/f/3", .inForce), ("4/f/4", .inForce), ("4/f/5", .inForce), ("4/f/6", .inForce), ("4/f/7", .inForce)]⟩
+noncomputable def «sNR_446.22» : Sec := ⟨"/us/wi/admin/tNR_446/sNR_446.22", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("2/b/3", .inForce), ("2/b/4", .inForce), ("2/b/5", .inForce), ("2/b/6", .inForce), ("2/b/7", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/d/1", .inForce), ("2/d/2", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/f/1", .inForce), ("2/f/2", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/g", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«sNR_446.01», «sNR_446.02», «sNR_446.03», «sNR_446.04», «sNR_446.05», «sNR_446.06», «sNR_446.07», «sNR_446.08», «sNR_446.09», «sNR_446.10», «sNR_446.11», «sNR_446.12», «sNR_446.13», «sNR_446.14», «sNR_446.15», «sNR_446.16», «sNR_446.165», «sNR_446.17», «sNR_446.18», «sNR_446.185», «sNR_446.19», «sNR_446.20», «sNR_446.21», «sNR_446.22»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/wi/admin/tNR_446/sNR_446.", "", "", secs,
+  [⟨"01", ["01"]⟩, ⟨"02", ["02"]⟩, ⟨"03", ["03"]⟩, ⟨"04", ["04"]⟩, ⟨"05", ["05"]⟩, ⟨"06", ["06"]⟩, ⟨"07", ["07"]⟩, ⟨"08", ["08"]⟩, ⟨"09", ["09"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"165", ["165"]⟩, ⟨"17", ["17"]⟩, ⟨"18", ["18"]⟩, ⟨"185", ["185"]⟩, ⟨"19", ["19"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩, ⟨"22", ["22"]⟩], by decide +kernel⟩
+end S0
+
+end States.WI.Admin.TNR_446

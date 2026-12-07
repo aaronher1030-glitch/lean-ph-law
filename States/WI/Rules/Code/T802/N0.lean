@@ -1,0 +1,393 @@
+import UsLaw.Kernel.Norm
+import States.WI.Code.T802.S0
+
+namespace States.WI.Rules.Code.T802.N0
+open UsLaw
+
+noncomputable abbrev x0 : Sec := States.WI.Code.T802.«s802.01»
+noncomputable abbrev x1 : Sec := States.WI.Code.T802.«s802.02»
+noncomputable abbrev x2 : Sec := States.WI.Code.T802.«s802.025»
+noncomputable abbrev x3 : Sec := States.WI.Code.T802.«s802.03»
+noncomputable abbrev x4 : Sec := States.WI.Code.T802.«s802.04»
+noncomputable abbrev x5 : Sec := States.WI.Code.T802.«s802.045»
+noncomputable abbrev x6 : Sec := States.WI.Code.T802.«s802.05»
+noncomputable abbrev x7 : Sec := States.WI.Code.T802.«s802.06»
+noncomputable abbrev x8 : Sec := States.WI.Code.T802.«s802.07»
+noncomputable abbrev x9 : Sec := States.WI.Code.T802.«s802.08»
+noncomputable abbrev x10 : Sec := States.WI.Code.T802.«s802.09»
+noncomputable abbrev x11 : Sec := States.WI.Code.T802.«s802.10»
+noncomputable abbrev x12 : Sec := States.WI.Code.T802.«s802.12»
+
+noncomputable def c_s802_01 : Coverage :=
+  ⟨x0, [
+    ⟨⟨x0, "1", some 0⟩, [⟨.effect, "civil pleadings", "complaint and answer required", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "civil pleadings", "reply to counterclaim and answer to cross claim", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "civil pleadings", "third-party complaint and answer allowed", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "parties", "file pleadings not enumerated", [], ["court orders further pleading"], "", "", "", [], ""⟩,
+        ⟨.power, "court", "order further pleading to reply or answer", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2", some 1⟩, [], true⟩,
+    ⟨⟨x0, "2/a", some 2⟩, [⟨.procedure, "applicant", "make application for order by motion", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "moving party", "make written motion stating grounds with particularity", [], ["made during hearing or trial"], "", "", "", [], ""⟩,
+        ⟨.prohibition, "parties", "use orders to show cause", [], ["specifically authorized by statute"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2/b", some 3⟩, [⟨.duty, "moving party", "serve supporting papers with notice of motion", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "moving party", "refer to already filed papers as theretofore filed", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "allow presentation of additional papers at hearing", ["opposing counsel given reasonable time to meet"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2/c", some 4⟩, [⟨.effect, "orders", "deemed based on papers used and proceedings had", [], ["otherwise provided"], "", "", "", [], ""⟩,
+        ⟨.duty, "order", "recite nature of motion, appearances, dates, signature", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2/d", some 5⟩, [⟨.effect, "pleading form rules", "apply to motions and papers", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "affidavits in support of motion", "need not be separately captioned", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "written motion caption", "include party name and brief description of relief", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2/e", some 6⟩, [⟨.effect, "motion requiring notice", "deemed made when served with notice of motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "3", some 7⟩, [⟨.prohibition, "parties", "use demurrers and pleas", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+
+noncomputable def c_s802_02 : Coverage :=
+  ⟨x1, [
+    ⟨⟨x1, "1", some 0⟩, [], true⟩,
+    ⟨⟨x1, "1/a", some 1⟩, [⟨.duty, "pleader", "state claim showing entitlement to relief", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "1/b", some 2⟩, [⟨.duty, "pleader", "demand judgment for relief sought", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "1m", some 3⟩, [], true⟩,
+    ⟨⟨x1, "1m/a", some 4⟩, [⟨.permission, "pleader", "demand relief in alternative or different types", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "pleader", "specify dollar amount sought", [], [], "", "", "tort claim for money", [], ""⟩], true⟩,
+    ⟨⟨x1, "1m/b", some 5⟩, [⟨.right, "party", "specify to jury or court amount sought", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "2", some 6⟩, [⟨.duty, "party", "state defenses; admit or deny averments", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "party", "state lack of knowledge or info", [], [], "", "", "operates as denial", [], ""⟩,
+        ⟨.duty, "party", "substantially meet averments denied; make specific", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "specify true parts and deny remainder", ["good faith partial denial"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "3", some 7⟩, [⟨.duty, "party", "set forth affirmative defenses affirmatively", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "court", "permit amendment conforming defense or counterclaim designation", ["justice requires"], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "party", "omit affirmative defense raised by motion", ["raised under s. 802.06(2)"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "4", some 8⟩, [⟨.effect, "averment not denied", "admitted", [], ["damages averments", "certain contribution pleadings"], "", "", "", [], ""⟩,
+        ⟨.effect, "averment requiring no response", "taken as denied or avoided", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "5", some 9⟩, [], true⟩,
+    ⟨⟨x1, "5/a", some 10⟩, [⟨.duty, "pleader", "make averments simple, concise, and direct", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "pleader", "no technical forms required", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "5/b", some 11⟩, [⟨.permission, "party", "set forth alternative or hypothetical statements", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "alternative statements", "insufficiency of one does not invalidate pleading", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "party", "state separate claims or defenses regardless consistency", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "make statements subject to s. 802.05", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x1, "6", some 12⟩, [⟨.duty, "court", "construe pleadings to do substantial justice", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
+
+noncomputable def c_s802_025 : Coverage :=
+  ⟨x2, [
+    ⟨⟨x2, "1", some 0⟩, [], true⟩,
+    ⟨⟨x2, "1/a", some 1⟩, [⟨.definition, "Asbestos trust", "settlement trust fund or claims facility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "1/b", some 2⟩, [⟨.definition, "Personal injury claim", "claim related to asbestos exposure injury", [], ["compensation fund, worker's comp, veterans benefits"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "1/c", some 3⟩, [⟨.definition, "Trust claims materials", "documents and info related to asbestos claim", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "1/d", some 4⟩, [⟨.definition, "Trust governance document", "document determining asbestos trust eligibility and payments", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2", some 5⟩, [], true⟩,
+    ⟨⟨x2, "2/a", some 6⟩, [⟨.duty, "plaintiff", "provide sworn statement of asbestos claims", [], [], "later of 45 days March 2014 or joinder", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/b", some 7⟩, [], true⟩,
+    ⟨⟨x2, "2/b/1", some 8⟩, [⟨.duty, "plaintiff", "provide executed proof and trust documents", [], [], "later of 60 days March 2014 or joinder", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/b/2", some 9⟩, [⟨.duty, "plaintiff", "provide list of anticipated asbestos trust claims", [], [], "later of 60 days March 2014 or joinder", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/c", some 10⟩, [⟨.duty, "plaintiff", "supplement par. (a) and (b) disclosures", [], [], "within 30 days of addition", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "3", some 11⟩, [], true⟩,
+    ⟨⟨x2, "3/a", some 12⟩, [⟨.effect, "trust materials and governance documents", "admissible in evidence; no privilege applies", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "3/b", some 13⟩, [⟨.permission, "defendant", "seek discovery against identified asbestos trust", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "plaintiff", "claim privilege or confidentiality to bar discovery", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "plaintiff", "provide required consents to release materials", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "4", some 14⟩, [], true⟩,
+    ⟨⟨x2, "4/a", some 15⟩, [⟨.power, "court", "determine whether plaintiff must file trust claim", ["motion by defendant"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "defendant", "provide supporting documentation with motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "4/b", some 16⟩, [⟨.duty, "court", "establish motion deadline affording adequate investigation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "4/c", some 17⟩, [⟨.duty, "court", "stay action until plaintiff files claim", ["court orders plaintiff to file"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "plaintiff", "provide final proof and trust materials", ["ordered to file trust claim"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "4/d", some 18⟩, [⟨.power, "court", "allow discovery time or stay proceedings", ["good cause shown"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "4/e", some 19⟩, [⟨.duty, "court", "enter trust claims document into record", [], [], "at least 30 days before trial", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "5", some 20⟩, [⟨.effect, "sufficient trust claim materials", "may support causation and exposure finding", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "6", some 21⟩, [], true⟩,
+    ⟨⟨x2, "6/a", some 22⟩, [⟨.prohibition, "plaintiff", "collect damages before assigning all trust claims", ["defendant 51 percent or more negligent"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "6/b", some 23⟩, [⟨.prohibition, "plaintiff", "collect damages before assigning future trust claims", ["defendant under 51 percent negligent"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "7", some 24⟩, [⟨.effect, "noncompliant plaintiff", "subject to statutory sanctions", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24]⟩
+
+noncomputable def c_s802_03 : Coverage :=
+  ⟨x3, [
+    ⟨⟨x3, "1", some 0⟩, [⟨.exemption, "party", "need not aver capacity, authority, legal existence", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "raise capacity or existence by specific averment", [], ["motion under s. 802.06(2)"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2", some 1⟩, [⟨.duty, "party", "state circumstances of fraud or mistake particularly", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "party", "aver condition of mind generally", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "3", some 2⟩, [⟨.exemption, "party", "need not state facts showing contract conditions", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "party", "state generally conditions precedent performed or occurred", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "deny condition performance specifically and with particularity", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "establish facts showing condition performance at trial", ["averment controverted"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "4", some 3⟩, [⟨.permission, "pleader", "aver official document or act complied law", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "5", some 4⟩, [⟨.permission, "pleader", "aver judgment without showing jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "6", some 5⟩, [⟨.duty, "plaintiff", "set forth complained words in complaint", [], [], "", "", "libel or slander action", [], ""⟩,
+        ⟨.permission, "plaintiff", "state publication and application generally", [], [], "", "", "libel or slander action", [], ""⟩], true⟩,
+    ⟨⟨x3, "7", some 6⟩, [⟨.permission, "plaintiff", "number claim items and reasonable values", [], [], "", "", "sales, labor, services, materials", [], ""⟩,
+        ⟨.duty, "defendant", "indicate specifically disputed items and grounds", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "plaintiff", "deliver statement of items and values", ["demanded", "within 10 days of service"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "8", some 7⟩, [⟨.effect, "averments of time and place", "material for testing pleading sufficiency", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "9", some 8⟩, [⟨.prohibition, "plaintiff", "name residential tenant as defendant", [], ["tenant has lien or ownership"], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
+
+noncomputable def c_s802_04 : Coverage :=
+  ⟨x4, [
+    ⟨⟨x4, "1", some 0⟩, [⟨.duty, "pleader", "include required caption information in pleading", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "pleader", "indicate motions, cross claims, or counterclaims", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "pleader", "include classification code and party details", [], [], "", "", "in complaint", [], ""⟩,
+        ⟨.permission, "pleader", "state first party name with other indication", [], [], "", "", "pleadings other than complaint", [], ""⟩,
+        ⟨.duty, "pleader", "state whether amount exceeds s. 799.01(1)(d)", [], [], "", "", "specified actions claiming money", [], ""⟩], true⟩,
+    ⟨⟨x4, "2", some 1⟩, [⟨.duty, "pleader", "make averments in numbered single-circumstance paragraphs", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "pleader", "state separate claims and separate defenses separately", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "pleader", "plead counterclaim as such and demand judgment", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "3", some 2⟩, [⟨.permission, "pleader", "adopt pleading statements by reference", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "exhibit copy of written instrument", "part of pleading for all purposes", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2]⟩
+
+noncomputable def c_s802_045 : Coverage :=
+  ⟨x5, [
+    ⟨⟨x5, "1", some 0⟩, [⟨.power, "attorney", "limit role in action to specific proceedings", ["stated in filed and served notice"], [], "", "", "", [], ""⟩,
+        ⟨.effect, "limited scope representation", "does not constitute general appearance", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "2", some 1⟩, [], true⟩,
+    ⟨⟨x5, "2/a", some 2⟩, [⟨.duty, "attorney", "state client name and party designation", [], [], "", "", "notice of limited appearance", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/b", some 3⟩, [⟨.duty, "attorney", "state specific proceedings or issues covered", [], [], "", "", "notice of limited appearance", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/c", some 4⟩, [⟨.duty, "attorney", "state notice of termination will be filed", [], [], "", "", "notice of limited appearance", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/d", some 5⟩, [⟨.duty, "attorney", "state attorney shall be served during representation", [], [], "", "", "notice of limited appearance", [], ""⟩], true⟩,
+    ⟨⟨x5, "2/e", some 6⟩, [⟨.duty, "attorney", "state client contact info", [], [], "", "", "notice of limited appearance", [], ""⟩], true⟩,
+    ⟨⟨x5, "3", some 7⟩, [⟨.procedure, "party", "serve under s. 801.14(2m)", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "4", some 8⟩, [⟨.effect, "attorney role", "terminates without court order upon notice filing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "4/a", some 9⟩, [⟨.duty, "attorney", "state completion of limited scope services", [], [], "", "", "notice of termination", [], ""⟩], true⟩,
+    ⟨⟨x5, "4/b", some 10⟩, [⟨.duty, "attorney", "state completion of court ordered acts", [], [], "", "", "notice of termination", [], ""⟩], true⟩,
+    ⟨⟨x5, "4/c", some 11⟩, [⟨.duty, "attorney", "state service on all parties and client", [], [], "", "", "notice of termination", [], ""⟩], true⟩,
+    ⟨⟨x5, "4/d", some 12⟩, [⟨.duty, "attorney", "state client contact info", [], [], "", "", "notice of termination", [], ""⟩], true⟩,
+    ⟨⟨x5, "5", some 13⟩, [⟨.duty, "director of state courts", "provide forms to circuit court clerks", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13]⟩
+
+noncomputable def c_s802_05 : Coverage :=
+  ⟨x6, [
+    ⟨⟨x6, "1", some 0⟩, [⟨.duty, "attorney or unrepresented party", "sign every pleading, motion, or paper", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "signer", "state address, phone, email, bar number", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "signing attorney or party", "designate primary email address to court", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "signing attorney or party", "ensure accuracy and changes to email", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "pleadings", "need not be verified or with affidavit", [], ["specifically provided by rule or statute"], "", "", "", [], ""⟩,
+        ⟨.duty, "court", "strike unsigned paper", [], ["omission corrected promptly"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2", some 1⟩, [], true⟩,
+    ⟨⟨x6, "2/a", some 2⟩, [⟨.effect, "presenting party or attorney", "certifies paper not for improper purpose", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2/b", some 3⟩, [⟨.effect, "presenting party or attorney", "certifies legal contentions warranted by law", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2/c", some 4⟩, [⟨.effect, "presenting party or attorney", "certifies factual allegations have evidentiary support", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2/d", some 5⟩, [⟨.effect, "presenting party or attorney", "certifies factual denials warranted on evidence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2m", some 6⟩, [⟨.permission, "attorney", "draft or assist drafting for self-represented person", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "attorney", "not required to sign drafted document", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "self-represented person", "include adjacent statement of lawyer assistance", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "assisting attorney", "rely on person's factual representations", [], ["reason to believe false or insufficient"], "", "", "", [], ""⟩,
+        ⟨.duty, "assisting attorney", "make independent reasonable factual inquiry", ["reason to believe false or insufficient"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3", some 7⟩, [⟨.power, "court", "impose sanction for violating sub. (2)", [], [], "after notice and opportunity to respond", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/a", some 8⟩, [], true⟩,
+    ⟨⟨x6, "3/a/1", some 9⟩, [⟨.procedure, "moving party", "serve separate sanctions motion describing violation", [], [], "", "", "s. 801.14", [], ""⟩,
+        ⟨.prohibition, "moving party", "file motion with court within 21 days", [], [], "within 21 days of service; u:paper corrected or withdrawn", "", "", [], ""⟩,
+        ⟨.power, "court", "award reasonable expenses and attorney fees", ["warranted to prevailing party"], [], "", "", "", [], ""⟩,
+        ⟨.effect, "law firm", "held jointly responsible for violations", [], ["exceptional circumstances"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/a/2", some 10⟩, [⟨.power, "court", "enter order to show cause", [], [], "", "", "on own initiative", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/b", some 11⟩, [⟨.effect, "sanction for violation", "limited to what deters repetition", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "court", "impose nonmonetary directives, penalty, or fees", [], ["subds. 1. and 2."], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/b/1", some 12⟩, [⟨.prohibition, "court", "award monetary sanctions against represented party", [], [], "", "", "for violation of sub. (2) (b)", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/b/2", some 13⟩, [⟨.prohibition, "court", "award monetary sanctions on court's initiative", [], ["order issued before dismissal or settlement"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/c", some 14⟩, [⟨.duty, "court", "describe violation and explain sanction basis", [], [], "when imposing sanctions", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4", some 15⟩, [], true⟩,
+    ⟨⟨x6, "4/a", some 16⟩, [⟨.duty, "court", "review prisoner initial pleading", [], [], "as soon as practicable", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/b", some 17⟩, [], true⟩,
+    ⟨⟨x6, "4/b/1", some 18⟩, [⟨.power, "court", "dismiss action without requiring answer", ["action is frivolous under sub. (2)"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/b/2", some 19⟩, [⟨.power, "court", "dismiss action without requiring answer", ["action used for improper purpose"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/b/3", some 20⟩, [⟨.power, "court", "dismiss action without requiring answer", ["seeks monetary damages from immune defendant"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/b/4", some 21⟩, [⟨.power, "court", "dismiss action without requiring answer", ["fails to state claim upon relief"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/c", some 22⟩, [⟨.duty, "court", "notify department of justice or attorney", ["court dismisses under par. (b)"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/d", some 23⟩, [⟨.duty, "prisoner", "pay full filing fee", ["action dismissed under par. (b)"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "5", some 24⟩, [⟨.exemption, "disclosures, discovery requests, responses, motions", "subsections (1) to (3) do not apply", [], [], "", "", "ss. 804.01 to 804.12", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24]⟩
+
+noncomputable def c_s802_06 : Coverage :=
+  ⟨x7, [
+    ⟨⟨x7, "1", some 0⟩, [], true⟩,
+    ⟨⟨x7, "1/a", some 1⟩, [⟨.duty, "defendant", "serve answer within 20 days", [], [], "within 20 days of complaint service; u:dismissed under s. 802.05 (4)", "", "", [], ""⟩,
+        ⟨.duty, "guardian ad litem", "serve answer within 20 days", [], [], "within 20 days after appointment", "", "", [], ""⟩,
+        ⟨.duty, "cross-claim defendant", "serve answer within 20 days", [], [], "within 20 days after service", "", "", [], ""⟩,
+        ⟨.duty, "plaintiff", "serve reply to counterclaim within 20 days", [], [], "within 20 days after service", "", "", [], ""⟩,
+        ⟨.duty, "state or state entity", "serve answer or reply within 45 days", [], [], "within 45 days after service", "", "", [], ""⟩,
+        ⟨.duty, "party", "serve court-ordered pleading within 20 days", [], [], "within 20 days of order; u:order otherwise directs", "", "", [], ""⟩,
+        ⟨.duty, "party", "serve reply or answer within 45 days", ["insurance defendant or tort claim"], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "responsive pleader", "serve pleading within 10 days", [], [], "10 days after notice or statement; i:motion denied, postponed, or granted", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "1/b", some 2⟩, [⟨.effect, "discovery and other proceedings", "stayed for 180 days or until ruling", [], ["court finds good cause"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2", some 3⟩, [], true⟩,
+    ⟨⟨x7, "2/a", some 4⟩, [], true⟩,
+    ⟨⟨x7, "2/a/1", some 5⟩, [⟨.permission, "pleader", "raise lack of capacity by motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/2", some 6⟩, [⟨.permission, "pleader", "raise lack of subject matter jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/3", some 7⟩, [⟨.permission, "pleader", "raise lack of personal jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/4", some 8⟩, [⟨.permission, "pleader", "raise insufficiency of summons or process", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/5", some 9⟩, [⟨.permission, "pleader", "raise untimeliness or insufficiency of service", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/6", some 10⟩, [⟨.permission, "pleader", "raise failure to state claim", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/7", some 11⟩, [⟨.permission, "pleader", "raise failure to join party", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/8", some 12⟩, [⟨.permission, "pleader", "raise res judicata by motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/9", some 13⟩, [⟨.permission, "pleader", "raise statute of limitations by motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/a/10", some 14⟩, [⟨.permission, "pleader", "raise another action pending by motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2/b", some 15⟩, [⟨.duty, "moving party", "make motion before pleading", ["further pleading is permitted"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "moving party", "make venue objection under s. 801.51", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "adverse party", "assert any defense at trial", ["no responsive pleading required"], [], "", "", "", [], ""⟩,
+        ⟨.effect, "motion", "treated as summary judgment motion", ["matters outside pleadings presented and not excluded"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3", some 16⟩, [⟨.permission, "party", "move for judgment on pleadings", [], [], "after issue joined; before delaying trial", "", "", [], ""⟩,
+        ⟨.duty, "prohibited party", "specify amount sought to court and parties", [], [], "prior to hearing on motion", "", "", [], ""⟩,
+        ⟨.effect, "motion for judgment on pleadings", "treated as summary judgment motion", ["matters outside pleadings presented and not excluded"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "4", some 17⟩, [⟨.duty, "court", "hear and determine defenses before trial", [], ["judge orders deferred until trial"], "", "", "", [], ""⟩,
+        ⟨.procedure, "court", "conduct personal jurisdiction hearing under s. 801.08", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "5", some 18⟩, [⟨.permission, "party", "move for more definite statement", [], [], "before interposing responsive pleading; i:pleading vague or ambiguous", "", "", [], ""⟩,
+        ⟨.duty, "moving party", "point out defects and details desired", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "strike pleading or make just order", ["motion granted and order not obeyed"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "6", some 19⟩, [⟨.power, "court", "strike insufficient defense or improper matter", [], [], "before response or within 20 days", "", "", [], ""⟩,
+        ⟨.effect, "20-day time period", "increased to 45 days", ["insurance defendant, tort claim, or state"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "7", some 20⟩, [⟨.permission, "party", "join available motions under this section", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "party", "make omitted defense or objection by motion", [], ["motion provided in sub. (8) (b)–(d)"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "8", some 21⟩, [], true⟩,
+    ⟨⟨x7, "8/a", some 22⟩, [], true⟩,
+    ⟨⟨x7, "8/a/1", some 23⟩, [⟨.effect, "specified defenses", "waived if omitted from sub. (7) motion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "8/a/2", some 24⟩, [⟨.effect, "specified defenses", "waived if not in motion or pleading", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "8/b", some 25⟩, [⟨.permission, "party", "raise indispensable party or res judicata", [], [], "", "", "in pleading or before final pretrial order", [], ""⟩,
+        ⟨.permission, "party", "raise limitations, failure to state claim or defense", [], [], "", "", "in pleading, judgment on pleadings, or motion", [], ""⟩], true⟩,
+    ⟨⟨x7, "8/c", some 26⟩, [⟨.duty, "court", "dismiss action", ["court lacks subject matter jurisdiction"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "8/d", some 27⟩, [⟨.permission, "party", "raise lack of capacity defense", [], [], "", "", "within time under s. 803.01", [], ""⟩], true⟩,
+    ⟨⟨x7, "9", some 28⟩, [⟨.permission, "court", "hear oral argument under s. 807.13 (1)", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28]⟩
+
+noncomputable def c_s802_07 : Coverage :=
+  ⟨x8, [
+    ⟨⟨x8, "1", some 0⟩, [⟨.permission, "defendant", "counterclaim against plaintiff for any claim", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "counterclaim", "may or may not diminish recovery sought", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "counterclaimant", "claim relief exceeding or differing from opposing", [], ["prohibited by s. 802.02 (1m)"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "2", some 1⟩, [⟨.permission, "pleader", "present matured or acquired counterclaim", [], [], "", "", "by supplemental pleading with court permission", [], ""⟩], true⟩,
+    ⟨⟨x8, "3", some 2⟩, [⟨.permission, "party", "state cross claim against coparty", ["same transaction or relates to property"], [], "", "", "", [], ""⟩,
+        ⟨.permission, "cross claimant", "claim coparty is or may be liable", [], ["prohibited by s. 802.02 (1m)"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4", some 3⟩, [⟨.power, "parties", "join additional parties under ss. 803.03–803.05", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "5", some 4⟩, [⟨.power, "court", "render judgment on counterclaim or cross claim", ["separate trials ordered under s. 805.05 (2)"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4]⟩
+
+noncomputable def c_s802_08 : Coverage :=
+  ⟨x9, [
+    ⟨⟨x9, "1", some 0⟩, [⟨.permission, "party", "move for summary judgment", [], [], "within 8 months or per scheduling order", "", "", [], ""⟩,
+        ⟨.effect, "amendment of pleadings", "allowed as in motion to dismiss", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2", some 1⟩, [⟨.duty, "moving party", "serve motion at least 20 days before", [], [], "at least 20 days before hearing; u:scheduling order specifies earlier", "", "", [], ""⟩,
+        ⟨.duty, "adverse party", "serve opposing affidavits at least 5 days", [], [], "at least 5 days before hearing; u:scheduling order specifies earlier", "", "", [], ""⟩,
+        ⟨.duty, "prohibited party", "specify amount sought to court and parties", [], [], "prior to hearing on motion", "", "", [], ""⟩,
+        ⟨.duty, "court", "render summary judgment", ["no genuine issue and moving party entitled"], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "render interlocutory summary judgment on liability alone", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3", some 2⟩, [⟨.duty, "affiant", "make affidavits on personal knowledge with facts", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "filing party", "attach and serve copies of referred papers", [], ["already of record"], "", "", "", [], ""⟩,
+        ⟨.power, "court", "permit affidavits to be supplemented or opposed", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "adverse party", "set forth specific facts in response", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "court", "enter summary judgment against nonresponding adverse party", ["appropriate"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "4", some 3⟩, [⟨.power, "court", "refuse judgment, order continuance, or make order", ["opposing party cannot present essential facts"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5", some 4⟩, [⟨.duty, "court", "order payment of reasonable expenses and fees", ["affidavit presented in bad faith or delay"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6", some 5⟩, [⟨.power, "court", "award summary judgment to nonmoving opponent", ["opponent appears entitled to summary judgment"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "7", some 6⟩, [⟨.permission, "court", "hear oral argument under s. 807.13 (1)", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+
+noncomputable def c_s802_09 : Coverage :=
+  ⟨x10, [
+    ⟨⟨x10, "1", some 0⟩, [⟨.permission, "party", "amend pleading once as matter of course", [], [], "within 6 months or scheduling order", "", "", [], ""⟩,
+        ⟨.permission, "party", "amend pleading by leave or consent", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "court", "freely give leave to amend pleading", ["justice so requires"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "party", "plead in response to amended pleading", [], ["court orders", "no response required", "permitted"], "within 20 days after service", "", "", [], ""⟩,
+        ⟨.effect, "response time period", "increased to 45 days", ["insurer, tort, or state party involved"], [], "", "45 days", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2", some 1⟩, [⟨.effect, "unraised issues tried by consent", "treated as raised in pleadings", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "party", "move to amend pleadings to conform", [], [], "at any time, even after judgment", "", "", [], ""⟩,
+        ⟨.effect, "failure to amend to conform", "does not affect result of trial", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "allow pleadings amended to conform", ["presentation of merits subserved", "no prejudice"], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "grant continuance to meet evidence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "3", some 2⟩, [⟨.effect, "claim arising from original transaction", "amendment relates back to filing date", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "amendment changing party", "relates back", ["conditions and notice requirements satisfied"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "4", some 3⟩, [⟨.power, "court", "permit party to serve supplemental pleading", ["upon motion of a party"], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "grant permission despite defective original pleading", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "court", "order adverse party to plead", ["court deems advisable"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "5", some 4⟩, [⟨.procedure, "oral argument on motions", "heard as prescribed in s. 807.13 (1)", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4]⟩
+
+noncomputable def c_s802_10 : Coverage :=
+  ⟨x11, [
+    ⟨⟨x11, "1", some 0⟩, [⟨.effect, "section", "applies to actions and special proceedings", [], ["exempted actions and statutory proceedings"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3", some 1⟩, [⟨.power, "circuit court", "enter scheduling order", [], ["sub. (1) actions", "proceedings"], "", "", "", [], ""⟩,
+        ⟨.duty, "circuit court", "consult attorneys and unrepresented party", [], [], "before entering scheduling order", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/a", some 2⟩, [⟨.power, "circuit court", "address time to join other parties", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/b", some 3⟩, [⟨.power, "circuit court", "address time to amend pleadings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/c", some 4⟩, [⟨.power, "circuit court", "address time to file motions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/d", some 5⟩, [⟨.power, "circuit court", "address time to complete discovery", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/e", some 6⟩, [⟨.power, "circuit court", "address time to determine mode of trial", [], [], "not more than 30 days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/f", some 7⟩, [⟨.power, "circuit court", "limit, control, and schedule discovery", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/g", some 8⟩, [⟨.power, "circuit court", "schedule conference dates and trial dates", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/h", some 9⟩, [⟨.power, "circuit court", "address summary judgment adjudication timing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/i", some 10⟩, [⟨.power, "circuit court", "address advisability of settlement attempt", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/j", some 11⟩, [⟨.power, "circuit court", "adopt special management procedures", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/jm", some 12⟩, [⟨.power, "circuit court", "address need for discovery of ESI", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "3/k", some 13⟩, [⟨.power, "circuit court", "address other appropriate matters", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "5", some 14⟩, [⟨.power, "court", "consider matters facilitating disposition", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/a", some 15⟩, [⟨.power, "court", "formulate and simplify issues", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/b", some 16⟩, [⟨.power, "court", "eliminate frivolous claims or defenses", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/c", some 17⟩, [⟨.power, "court", "obtain party admissions or stipulations", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/d", some 18⟩, [⟨.power, "court", "make pretrial evidentiary rulings", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/e", some 19⟩, [⟨.power, "court", "identify witnesses, exhibits, and evidence", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/f", some 20⟩, [⟨.power, "court", "address pretrial briefs schedule", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/g", some 21⟩, [⟨.power, "court", "set dates for conferences and trial", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "5/h", some 22⟩, [⟨.power, "court", "dispose of pending motions", [], [], "", "", "pretrial conference", [], ""⟩], true⟩,
+    ⟨⟨x11, "6", some 23⟩, [⟨.duty, "attorney participating in conference", "have authority to stipulate and admit", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "court", "require party presence or phone availability", [], [], "", "", "settlement consideration", [], ""⟩], true⟩,
+    ⟨⟨x11, "7", some 24⟩, [⟨.effect, "violations of scheduling or pretrial order", "subject to statutory sanctions", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24]⟩
+
+noncomputable def c_s802_12 : Coverage :=
+  ⟨x12, [
+    ⟨⟨x12, "1", some 0⟩, [], true⟩,
+    ⟨⟨x12, "1/a", some 1⟩, [], true⟩,
+    ⟨⟨x12, "1/a/1", some 2⟩, [⟨.definition, "binding arbitration", "dispute resolution where neutral renders binding decision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/2", some 3⟩, [⟨.definition, "binding arbitration", "dispute resolution used only with consent", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/3", some 4⟩, [⟨.definition, "binding arbitration", "dispute resolution where parties present evidence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/4", some 5⟩, [⟨.definition, "binding arbitration", "dispute resolution where contract/neutral determines evidence rules", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/a/5", some 6⟩, [⟨.definition, "binding arbitration", "dispute resolution where award subject to review", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/b", some 7⟩, [⟨.definition, "direct negotiation", "dispute resolution involving offer exchanges without third person", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/c", some 8⟩, [⟨.definition, "early neutral evaluation", "dispute resolution where neutral provides initial appraisal", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/d", some 9⟩, [⟨.definition, "focus group", "dispute resolution where citizen panel renders advisory opinion", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/e", some 10⟩, [⟨.definition, "mediation", "dispute resolution where neutral helps reach agreement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/f", some 11⟩, [⟨.definition, "mini-trial", "dispute resolution with presentations to authorized panel", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/g", some 12⟩, [⟨.definition, "moderated settlement conference", "dispute resolution where neutrals receive brief presentations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/h", some 13⟩, [⟨.definition, "nonbinding arbitration", "dispute resolution where neutral renders nonbinding decision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/i", some 14⟩, [⟨.definition, "settlement alternative", "enumerated dispute resolution processes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/j", some 15⟩, [], true⟩,
+    ⟨⟨x12, "1/j/1", some 16⟩, [⟨.definition, "summary jury trial", "dispute resolution with abbreviated presentations to jury", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/j/2", some 17⟩, [⟨.definition, "summary jury trial", "dispute resolution where judge presides over jury", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/j/3", some 18⟩, [⟨.definition, "summary jury trial", "dispute resolution where parties discuss advisory verdict", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "1/j/4", some 19⟩, [⟨.definition, "summary jury trial", "dispute resolution where jury assessment aids negotiations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/a", some 21⟩, [⟨.power, "judge", "order parties to select settlement alternative", ["judge determines action appropriate"], [], "", "", "", [], ""⟩,
+        ⟨.power, "judge", "require parties participate personally", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "aggrieved party", "hearing to show cause", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "court", "delay trial date, discovery, or proceedings", [], ["all parties consent"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/b", some 22⟩, [⟨.duty, "parties", "inform judge of alternative and provider", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "judge", "specify least costly settlement alternative", ["parties cannot agree"], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "judge", "order arbitration, summary jury, or multiple alternatives", [], ["all parties consent"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/c", some 23⟩, [⟨.power, "judge", "appoint provider of settlement alternative", ["parties cannot agree on provider"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "2/d", some 24⟩, [⟨.duty, "judge", "direct parties pay provider fees", ["parties disagree on payment"], [], "", "", "", [], ""⟩,
+        ⟨.power, "judge", "order payment into escrow account", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3", some 25⟩, [], true⟩,
+    ⟨⟨x12, "3/a", some 26⟩, [⟨.effect, "settlement alternatives", "available in family actions", [], ["focus group", "mini-trial", "summary jury"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/b", some 27⟩, [⟨.duty, "guardian ad litem", "be party to settlement alternative", [], [], "", "", "actions affecting family", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/c", some 28⟩, [⟨.duty, "court", "confirm award and incorporate into judgment", ["parties agree to binding arbitration"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/c/1", some 29⟩, [], true⟩,
+    ⟨⟨x12, "3/c/2", some 30⟩, [], true⟩,
+    ⟨⟨x12, "3/c/3", some 31⟩, [], true⟩,
+    ⟨⟨x12, "3/c/4", some 32⟩, [], true⟩,
+    ⟨⟨x12, "3/d", some 33⟩, [⟨.right, "parties and GAL", "agree to binding arbitration of issues", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/d/1", some 34⟩, [], true⟩,
+    ⟨⟨x12, "3/d/2", some 35⟩, [], true⟩,
+    ⟨⟨x12, "3/d/3", some 36⟩, [], true⟩,
+    ⟨⟨x12, "3/d/4", some 37⟩, [], true⟩,
+    ⟨⟨x12, "3/e", some 38⟩, [⟨.prohibition, "court", "confirm arbitration award under par. (d)", [], ["all conditions under 3/e met"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/e/1", some 39⟩, [⟨.effect, "arbitrator's award", "must set forth detailed factual findings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/e/2", some 40⟩, [⟨.effect, "arbitrator", "must certify statutory requirements satisfied", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/e/3", some 41⟩, [⟨.effect, "court", "must find custody determined under statutes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/e/4", some 42⟩, [⟨.effect, "court", "must find visitation determined under statutes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "3/e/5", some 43⟩, [⟨.effect, "court", "must find child support determined under statutes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x12, "4", some 44⟩, [⟨.effect, "settlement alternatives", "treated as compromise negotiations and mediation", [], ["binding arbitration"], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44]⟩
+
+noncomputable def all : List Coverage := [c_s802_01, c_s802_02, c_s802_025, c_s802_03, c_s802_04, c_s802_045, c_s802_05, c_s802_06, c_s802_07, c_s802_08, c_s802_09, c_s802_10, c_s802_12]
+/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
+theorem ok0 : [c_s802_01, c_s802_02, c_s802_025, c_s802_03, c_s802_04, c_s802_045, c_s802_05, c_s802_06, c_s802_07, c_s802_08, c_s802_09, c_s802_10, c_s802_12].all (fun c => c.ok && c.complete) = true := by decide +kernel
+
+end States.WI.Rules.Code.T802.N0

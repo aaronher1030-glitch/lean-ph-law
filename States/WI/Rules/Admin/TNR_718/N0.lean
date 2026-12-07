@@ -1,0 +1,291 @@
+import UsLaw.Kernel.Norm
+import States.WI.Admin.TNR_718.S0
+
+namespace States.WI.Rules.Admin.TNR_718.N0
+open UsLaw
+
+noncomputable abbrev x0 : Sec := States.WI.Admin.TNR_718.«sNR_718.01»
+noncomputable abbrev x1 : Sec := States.WI.Admin.TNR_718.«sNR_718.02»
+noncomputable abbrev x2 : Sec := States.WI.Admin.TNR_718.«sNR_718.03»
+noncomputable abbrev x3 : Sec := States.WI.Admin.TNR_718.«sNR_718.05»
+noncomputable abbrev x4 : Sec := States.WI.Admin.TNR_718.«sNR_718.07»
+noncomputable abbrev x5 : Sec := States.WI.Admin.TNR_718.«sNR_718.09»
+noncomputable abbrev x6 : Sec := States.WI.Admin.TNR_718.«sNR_718.12»
+noncomputable abbrev x7 : Sec := States.WI.Admin.TNR_718.«sNR_718.15»
+noncomputable abbrev x8 : Sec := States.WI.Admin.TNR_718.«sNR_718.17»
+
+noncomputable def c_sNR_718_01 : Coverage :=
+  ⟨x0, [
+    ⟨⟨x0, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_sNR_718_02 : Coverage :=
+  ⟨x1, [
+    ⟨⟨x1, "1", some 0⟩, [], false⟩,
+    ⟨⟨x1, "1/a", some 1⟩, [], false⟩,
+    ⟨⟨x1, "1/a/1", some 2⟩, [], false⟩,
+    ⟨⟨x1, "1/a/2", some 3⟩, [], false⟩,
+    ⟨⟨x1, "1/b", some 4⟩, [], false⟩,
+    ⟨⟨x1, "1/b/1", some 5⟩, [], false⟩,
+    ⟨⟨x1, "1/b/2", some 6⟩, [], false⟩,
+    ⟨⟨x1, "1/b/3", some 7⟩, [], false⟩,
+    ⟨⟨x1, "2", some 8⟩, [], false⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
+
+noncomputable def c_sNR_718_03 : Coverage :=
+  ⟨x2, [
+    ⟨⟨x2, "", none⟩, [], false⟩,
+    ⟨⟨x2, "1", some 0⟩, [], false⟩,
+    ⟨⟨x2, "2", some 1⟩, [], false⟩,
+    ⟨⟨x2, "3", some 2⟩, [], false⟩,
+    ⟨⟨x2, "4", some 3⟩, [], false⟩,
+    ⟨⟨x2, "5", some 4⟩, [], false⟩,
+    ⟨⟨x2, "6", some 5⟩, [], false⟩,
+    ⟨⟨x2, "7", some 6⟩, [], false⟩,
+    ⟨⟨x2, "8", some 7⟩, [], false⟩,
+    ⟨⟨x2, "9", some 8⟩, [], false⟩,
+    ⟨⟨x2, "10", some 9⟩, [], false⟩,
+    ⟨⟨x2, "11", some 10⟩, [], false⟩,
+    ⟨⟨x2, "12", some 11⟩, [], false⟩,
+    ⟨⟨x2, "13", some 12⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
+
+noncomputable def c_sNR_718_05 : Coverage :=
+  ⟨x3, [
+    ⟨⟨x3, "1", some 0⟩, [], false⟩,
+    ⟨⟨x3, "2", some 1⟩, [], false⟩,
+    ⟨⟨x3, "2/a", some 2⟩, [], false⟩,
+    ⟨⟨x3, "2/a/1", some 3⟩, [], false⟩,
+    ⟨⟨x3, "2/a/2", some 4⟩, [], false⟩,
+    ⟨⟨x3, "2/a/3", some 5⟩, [], false⟩,
+    ⟨⟨x3, "2/a/4", some 6⟩, [], false⟩,
+    ⟨⟨x3, "2/b", some 7⟩, [], false⟩,
+    ⟨⟨x3, "2/b/1", some 8⟩, [], false⟩,
+    ⟨⟨x3, "2/b/2", some 9⟩, [], false⟩,
+    ⟨⟨x3, "2/b/3", some 10⟩, [], false⟩,
+    ⟨⟨x3, "2/b/4", some 11⟩, [], false⟩,
+    ⟨⟨x3, "2/b/5", some 12⟩, [], false⟩,
+    ⟨⟨x3, "2/c", some 13⟩, [], false⟩,
+    ⟨⟨x3, "2/d", some 14⟩, [], false⟩,
+    ⟨⟨x3, "2/d/1", some 15⟩, [], false⟩,
+    ⟨⟨x3, "2/d/2", some 16⟩, [], false⟩,
+    ⟨⟨x3, "2/e", some 17⟩, [], false⟩,
+    ⟨⟨x3, "2/f", some 18⟩, [], false⟩,
+    ⟨⟨x3, "2/g", some 19⟩, [], false⟩,
+    ⟨⟨x3, "2/h", some 20⟩, [], false⟩,
+    ⟨⟨x3, "2/h/1", some 21⟩, [], false⟩,
+    ⟨⟨x3, "2/h/2", some 22⟩, [], false⟩,
+    ⟨⟨x3, "2/h/3", some 23⟩, [], false⟩,
+    ⟨⟨x3, "2/h/4", some 24⟩, [], false⟩,
+    ⟨⟨x3, "2/h/5", some 25⟩, [], false⟩,
+    ⟨⟨x3, "2/h/6", some 26⟩, [], false⟩,
+    ⟨⟨x3, "2/h/7", some 27⟩, [], false⟩,
+    ⟨⟨x3, "2/i", some 28⟩, [], false⟩,
+    ⟨⟨x3, "2/i/1", some 29⟩, [], false⟩,
+    ⟨⟨x3, "2/i/2", some 30⟩, [], false⟩,
+    ⟨⟨x3, "2/i/3", some 31⟩, [], false⟩,
+    ⟨⟨x3, "2/i/4", some 32⟩, [], false⟩,
+    ⟨⟨x3, "2/i/5", some 33⟩, [], false⟩,
+    ⟨⟨x3, "2/i/6", some 34⟩, [], false⟩,
+    ⟨⟨x3, "3", some 35⟩, [], false⟩,
+    ⟨⟨x3, "3/a", some 36⟩, [], false⟩,
+    ⟨⟨x3, "3/b", some 37⟩, [], false⟩,
+    ⟨⟨x3, "3/c", some 38⟩, [], false⟩,
+    ⟨⟨x3, "3/d", some 39⟩, [], false⟩,
+    ⟨⟨x3, "3/e", some 40⟩, [], false⟩,
+    ⟨⟨x3, "4", some 41⟩, [], false⟩,
+    ⟨⟨x3, "4/a", some 42⟩, [], false⟩,
+    ⟨⟨x3, "4/b", some 43⟩, [], false⟩,
+    ⟨⟨x3, "4/c", some 44⟩, [], false⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44]⟩
+
+noncomputable def c_sNR_718_07 : Coverage :=
+  ⟨x4, [
+    ⟨⟨x4, "1", some 0⟩, [], false⟩,
+    ⟨⟨x4, "2", some 1⟩, [], false⟩],
+    [some 0, some 1]⟩
+
+noncomputable def c_sNR_718_09 : Coverage :=
+  ⟨x5, [
+    ⟨⟨x5, "1", some 0⟩, [], false⟩,
+    ⟨⟨x5, "2", some 1⟩, [], false⟩,
+    ⟨⟨x5, "2/a", some 2⟩, [], false⟩,
+    ⟨⟨x5, "2/a/1", some 3⟩, [], false⟩,
+    ⟨⟨x5, "2/a/2", some 4⟩, [], false⟩,
+    ⟨⟨x5, "2/a/3", some 5⟩, [], false⟩,
+    ⟨⟨x5, "2/a/4", some 6⟩, [], false⟩,
+    ⟨⟨x5, "2/b", some 7⟩, [], false⟩,
+    ⟨⟨x5, "2/b/1", some 8⟩, [], false⟩,
+    ⟨⟨x5, "2/b/2", some 9⟩, [], false⟩,
+    ⟨⟨x5, "2/b/3", some 10⟩, [], false⟩,
+    ⟨⟨x5, "2/b/4", some 11⟩, [], false⟩,
+    ⟨⟨x5, "2/b/5", some 12⟩, [], false⟩,
+    ⟨⟨x5, "3", some 13⟩, [], false⟩,
+    ⟨⟨x5, "4", some 14⟩, [], false⟩,
+    ⟨⟨x5, "4/a", some 15⟩, [], false⟩,
+    ⟨⟨x5, "4/a/1", some 16⟩, [], false⟩,
+    ⟨⟨x5, "4/a/2", some 17⟩, [], false⟩,
+    ⟨⟨x5, "4/a/3", some 18⟩, [], false⟩,
+    ⟨⟨x5, "4/a/4", some 19⟩, [], false⟩,
+    ⟨⟨x5, "4/b", some 20⟩, [], false⟩,
+    ⟨⟨x5, "4/b/1", some 21⟩, [], false⟩,
+    ⟨⟨x5, "4/b/2", some 22⟩, [], false⟩,
+    ⟨⟨x5, "4/b/3", some 23⟩, [], false⟩,
+    ⟨⟨x5, "4/b/4", some 24⟩, [], false⟩,
+    ⟨⟨x5, "4/b/5", some 25⟩, [], false⟩,
+    ⟨⟨x5, "4/b/6", some 26⟩, [], false⟩,
+    ⟨⟨x5, "4/b/7", some 27⟩, [], false⟩,
+    ⟨⟨x5, "4/b/8", some 28⟩, [], false⟩,
+    ⟨⟨x5, "4/b/9", some 29⟩, [], false⟩,
+    ⟨⟨x5, "5", some 30⟩, [], false⟩,
+    ⟨⟨x5, "5/a", some 31⟩, [], false⟩,
+    ⟨⟨x5, "5/b", some 32⟩, [], false⟩,
+    ⟨⟨x5, "5/c", some 33⟩, [], false⟩,
+    ⟨⟨x5, "5/c/1", some 34⟩, [], false⟩,
+    ⟨⟨x5, "5/c/2", some 35⟩, [], false⟩,
+    ⟨⟨x5, "5/c/3", some 36⟩, [], false⟩,
+    ⟨⟨x5, "5/c/4", some 37⟩, [], false⟩,
+    ⟨⟨x5, "5/c/5", some 38⟩, [], false⟩,
+    ⟨⟨x5, "5/d", some 39⟩, [], false⟩,
+    ⟨⟨x5, "5/e", some 40⟩, [], false⟩,
+    ⟨⟨x5, "6", some 41⟩, [], false⟩,
+    ⟨⟨x5, "6/a", some 42⟩, [], false⟩,
+    ⟨⟨x5, "6/b", some 43⟩, [], false⟩,
+    ⟨⟨x5, "6/b/1", some 44⟩, [], false⟩,
+    ⟨⟨x5, "6/b/2", some 45⟩, [], false⟩,
+    ⟨⟨x5, "6/b/3", some 46⟩, [], false⟩,
+    ⟨⟨x5, "6/b/4", some 47⟩, [], false⟩,
+    ⟨⟨x5, "7", some 48⟩, [], false⟩,
+    ⟨⟨x5, "7/a", some 49⟩, [], false⟩,
+    ⟨⟨x5, "7/b", some 50⟩, [], false⟩,
+    ⟨⟨x5, "7/c", some 51⟩, [], false⟩,
+    ⟨⟨x5, "8", some 52⟩, [], false⟩,
+    ⟨⟨x5, "8/a", some 53⟩, [], false⟩,
+    ⟨⟨x5, "8/b", some 54⟩, [], false⟩,
+    ⟨⟨x5, "8/b/1", some 55⟩, [], false⟩,
+    ⟨⟨x5, "8/b/1/a", some 56⟩, [], false⟩,
+    ⟨⟨x5, "8/b/1/b", some 57⟩, [], false⟩,
+    ⟨⟨x5, "8/b/1/c", some 58⟩, [], false⟩,
+    ⟨⟨x5, "8/b/1/d", some 59⟩, [], false⟩,
+    ⟨⟨x5, "8/b/2", some 60⟩, [], false⟩,
+    ⟨⟨x5, "8/b/2/a", some 61⟩, [], false⟩,
+    ⟨⟨x5, "8/b/2/b", some 62⟩, [], false⟩,
+    ⟨⟨x5, "8/b/2/c", some 63⟩, [], false⟩,
+    ⟨⟨x5, "8/c", some 64⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1", some 65⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/a", some 66⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/b", some 67⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/c", some 68⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/d", some 69⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/e", some 70⟩, [], false⟩,
+    ⟨⟨x5, "8/c/1/f", some 71⟩, [], false⟩,
+    ⟨⟨x5, "8/c/2/a", some 73⟩, [], false⟩,
+    ⟨⟨x5, "8/c/2/b", some 74⟩, [], false⟩,
+    ⟨⟨x5, "8/c/2/c", some 75⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3", some 76⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/a", some 77⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/b", some 78⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/c", some 79⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/d", some 80⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/e", some 81⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/f", some 82⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/g", some 83⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/h", some 84⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/i", some 85⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/j", some 86⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/k", some 87⟩, [], false⟩,
+    ⟨⟨x5, "8/c/3/L", some 88⟩, [], false⟩,
+    ⟨⟨x5, "8/d", some 89⟩, [], false⟩,
+    ⟨⟨x5, "8/d/1", some 90⟩, [], false⟩,
+    ⟨⟨x5, "8/d/1/a", some 91⟩, [], false⟩,
+    ⟨⟨x5, "8/d/1/b", some 92⟩, [], false⟩,
+    ⟨⟨x5, "8/d/1/c", some 93⟩, [], false⟩,
+    ⟨⟨x5, "8/d/2", some 94⟩, [], false⟩,
+    ⟨⟨x5, "8/d/2/a", some 95⟩, [], false⟩,
+    ⟨⟨x5, "8/d/2/b", some 96⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3", some 97⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/a", some 98⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/b", some 99⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/c", some 100⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/d", some 101⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/e", some 102⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/f", some 103⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/g", some 104⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/h", some 105⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/i", some 106⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/j", some 107⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/k", some 108⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/L", some 109⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/m", some 110⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/n", some 111⟩, [], false⟩,
+    ⟨⟨x5, "8/d/3/o", some 112⟩, [], false⟩,
+    ⟨⟨x5, "8/d/4", some 113⟩, [], false⟩,
+    ⟨⟨x5, "8/e", some 114⟩, [], false⟩,
+    ⟨⟨x5, "8/e/1", some 115⟩, [], false⟩,
+    ⟨⟨x5, "8/e/2", some 116⟩, [], false⟩,
+    ⟨⟨x5, "8/e/2/a", some 117⟩, [], false⟩,
+    ⟨⟨x5, "8/e/2/b", some 118⟩, [], false⟩,
+    ⟨⟨x5, "8/e/3", some 119⟩, [], false⟩,
+    ⟨⟨x5, "8/e/4", some 120⟩, [], false⟩,
+    ⟨⟨x5, "8/e/5", some 121⟩, [], false⟩,
+    ⟨⟨x5, "9", some 122⟩, [], false⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122]⟩
+
+noncomputable def c_sNR_718_12 : Coverage :=
+  ⟨x6, [
+    ⟨⟨x6, "1", some 0⟩, [], false⟩,
+    ⟨⟨x6, "1/a", some 1⟩, [], false⟩,
+    ⟨⟨x6, "1/b", some 2⟩, [], false⟩,
+    ⟨⟨x6, "1/c", some 3⟩, [], false⟩,
+    ⟨⟨x6, "1/c/1", some 4⟩, [], false⟩,
+    ⟨⟨x6, "1/c/2", some 5⟩, [], false⟩,
+    ⟨⟨x6, "1/c/3", some 6⟩, [], false⟩,
+    ⟨⟨x6, "1/c/4", some 7⟩, [], false⟩,
+    ⟨⟨x6, "1/c/5", some 8⟩, [], false⟩,
+    ⟨⟨x6, "1/c/6", some 9⟩, [], false⟩,
+    ⟨⟨x6, "1/c/7", some 10⟩, [], false⟩,
+    ⟨⟨x6, "1/d", some 11⟩, [], false⟩,
+    ⟨⟨x6, "1/d/1", some 12⟩, [], false⟩,
+    ⟨⟨x6, "1/d/2", some 13⟩, [], false⟩,
+    ⟨⟨x6, "1/d/3", some 14⟩, [], false⟩,
+    ⟨⟨x6, "1/d/4", some 15⟩, [], false⟩,
+    ⟨⟨x6, "1/d/5", some 16⟩, [], false⟩,
+    ⟨⟨x6, "1/e", some 17⟩, [], false⟩,
+    ⟨⟨x6, "1/e/1", some 18⟩, [], false⟩,
+    ⟨⟨x6, "1/e/2", some 19⟩, [], false⟩,
+    ⟨⟨x6, "1/e/3", some 20⟩, [], false⟩,
+    ⟨⟨x6, "1/e/4", some 21⟩, [], false⟩,
+    ⟨⟨x6, "2", some 22⟩, [], false⟩,
+    ⟨⟨x6, "2/a", some 23⟩, [], false⟩,
+    ⟨⟨x6, "2/b", some 24⟩, [], false⟩,
+    ⟨⟨x6, "2/b/1", some 25⟩, [], false⟩,
+    ⟨⟨x6, "2/b/2", some 26⟩, [], false⟩,
+    ⟨⟨x6, "2/b/3", some 27⟩, [], false⟩,
+    ⟨⟨x6, "2/b/4", some 28⟩, [], false⟩,
+    ⟨⟨x6, "2/b/5", some 29⟩, [], false⟩,
+    ⟨⟨x6, "2/b/6", some 30⟩, [], false⟩,
+    ⟨⟨x6, "2/b/7", some 31⟩, [], false⟩,
+    ⟨⟨x6, "2/b/8", some 32⟩, [], false⟩,
+    ⟨⟨x6, "2/c", some 33⟩, [], false⟩,
+    ⟨⟨x6, "2/c/1", some 34⟩, [], false⟩,
+    ⟨⟨x6, "2/c/2", some 35⟩, [], false⟩,
+    ⟨⟨x6, "2/c/3", some 36⟩, [], false⟩,
+    ⟨⟨x6, "2/d", some 37⟩, [], false⟩,
+    ⟨⟨x6, "2/e", some 38⟩, [], false⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38]⟩
+
+noncomputable def c_sNR_718_15 : Coverage :=
+  ⟨x7, [
+    ⟨⟨x7, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_sNR_718_17 : Coverage :=
+  ⟨x8, [
+    ⟨⟨x8, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def all : List Coverage := [c_sNR_718_01, c_sNR_718_02, c_sNR_718_03, c_sNR_718_05, c_sNR_718_07, c_sNR_718_09, c_sNR_718_12, c_sNR_718_15, c_sNR_718_17]
+/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
+theorem ok0 : [c_sNR_718_01, c_sNR_718_02, c_sNR_718_03, c_sNR_718_05, c_sNR_718_07, c_sNR_718_09, c_sNR_718_12, c_sNR_718_15, c_sNR_718_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
+
+end States.WI.Rules.Admin.TNR_718.N0

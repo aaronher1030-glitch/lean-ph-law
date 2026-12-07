@@ -1,0 +1,96 @@
+{
+ "structure_rederived": {
+  "sections": 37872,
+  "agree": 37717,
+  "share": 0.9959,
+  "examples": [
+   "/us/wi/code/t20/s20.866",
+   "/us/wi/code/t20/s20.370",
+   "/us/wi/code/t409/s409.102",
+   "/us/wi/code/t20/s20.005",
+   "/us/wi/code/t71/s71.49",
+   "/us/wi/code/t71/s71.30",
+   "/us/wi/code/t71/s71.10",
+   "/us/wi/code/t23/s23.335",
+   "/us/wi/admin/tIns_3/sIns_3.39",
+   "/us/wi/code/t25/s25.17"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 38,
+   "judged_fault": 0
+  },
+  "dangling-ref": {
+   "candidates": 1474,
+   "judged_fault": 200
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 239,
+  "judged": {
+   "fault": 55,
+   "intended": 18,
+   "misread": 14,
+   "not judged": 152
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 6850,
+  "examples": [
+   [
+    "/us/wi/admin/tA-E_13/sA-E_13.09",
+    "/us/wi/admin/tA-E_4/sA-E_4.08"
+   ],
+   [
+    "/us/wi/admin/tATCP_1/sATCP_1.01",
+    "/us/wi/admin/tATCP_1/sATCP_1.03"
+   ],
+   [
+    "/us/wi/admin/tATCP_1/sATCP_1.05",
+    "/us/wi/admin/tATCP_1/sATCP_1.20"
+   ],
+   [
+    "/us/wi/admin/tATCP_1/sATCP_1.20",
+    "/us/wi/admin/tATCP_1/sATCP_1.21"
+   ],
+   [
+    "/us/wi/admin/tATCP_1/sATCP_1.31",
+    "/us/wi/admin/tATCP_1/sATCP_1.32"
+   ],
+   [
+    "/us/wi/admin/tATCP_10/sATCP_10.025",
+    "/us/wi/admin/tATCP_10/sATCP_10.07"
+   ],
+   [
+    "/us/wi/admin/tATCP_10/sATCP_10.025",
+    "/us/wi/admin/tATCP_10/sATCP_10.46"
+   ],
+   [
+    "/us/wi/admin/tATCP_10/sATCP_10.40",
+    "/us/wi/admin/tATCP_10/sATCP_10.41"
+   ],
+   [
+    "/us/wi/admin/tATCP_10/sATCP_10.46",
+    "/us/wi/admin/tATCP_10/sATCP_10.47"
+   ],
+   [
+    "/us/wi/admin/tATCP_10/sATCP_10.46",
+    "/us/wi/admin/tATCP_10/sATCP_10.52"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 19570,
+  "share": 0.5167
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/wi/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "pending the build server"
+ }
+}

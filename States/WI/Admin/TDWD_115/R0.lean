@@ -1,0 +1,68 @@
+import States.WI.Admin.TDWD_110.S0
+import States.WI.Admin.TDWD_115.S0
+import States.WI.Code.T108.S0
+
+namespace States.WI.Admin.TDWD_115.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sDWD_115.001», "1", some 0⟩, ⟨«sDWD_115.001», "2", some 1⟩⟩,
+  ⟨⟨«sDWD_115.01», "1", some 0⟩, ⟨States.WI.Code.T108.«s108.16», "8/a", some 59⟩⟩,
+  ⟨⟨«sDWD_115.01», "5", some 4⟩, ⟨States.WI.Code.T108.«s108.16», "8/a", some 59⟩⟩,
+  ⟨⟨«sDWD_115.01», "6", some 16⟩, ⟨«sDWD_115.09», "", none⟩⟩,
+  ⟨⟨«sDWD_115.03», "", none⟩, ⟨«sDWD_115.01», "", none⟩⟩,
+  ⟨⟨«sDWD_115.03», "", none⟩, ⟨States.WI.Code.T108.«s108.16», "8/k", some 82⟩⟩,
+  ⟨⟨«sDWD_115.03», "3", some 1⟩, ⟨States.WI.Code.T108.«s108.14», "2", some 1⟩⟩,
+  ⟨⟨«sDWD_115.03», "4", some 2⟩, ⟨States.WI.Code.T108.«s108.09», "", none⟩⟩,
+  ⟨⟨«sDWD_115.03», "4", some 2⟩, ⟨States.WI.Code.T108.«s108.095», "", none⟩⟩,
+  ⟨⟨«sDWD_115.03», "4", some 2⟩, ⟨States.WI.Code.T108.«s108.10», "", none⟩⟩,
+  ⟨⟨«sDWD_115.04», "1", some 0⟩, ⟨States.WI.Code.T108.«s108.16», "8", some 58⟩⟩,
+  ⟨⟨«sDWD_115.04», "1/a", some 1⟩, ⟨«sDWD_115.01», "", none⟩⟩,
+  ⟨⟨«sDWD_115.04», "1/b", some 2⟩, ⟨«sDWD_115.05», "", none⟩⟩,
+  ⟨⟨«sDWD_115.04», "2", some 3⟩, ⟨«sDWD_115.04», "1", some 0⟩⟩,
+  ⟨⟨«sDWD_115.04», "2", some 3⟩, ⟨«sDWD_115.11», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "", none⟩, ⟨States.WI.Code.T108.«s108.16», "8/e", some 71⟩⟩,
+  ⟨⟨«sDWD_115.05», "", none⟩, ⟨«sDWD_115.01», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "1", some 0⟩, ⟨«sDWD_115.08», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "2", some 1⟩, ⟨«sDWD_115.08», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "3", some 2⟩, ⟨States.WI.Code.T108.«s108.15», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "3", some 2⟩, ⟨States.WI.Code.T108.«s108.151», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "3", some 2⟩, ⟨States.WI.Code.T108.«s108.152», "", none⟩⟩,
+  ⟨⟨«sDWD_115.05», "3", some 2⟩, ⟨States.WI.Code.T108.«s108.18», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "1", some 0⟩, ⟨States.WI.Code.T108.«s108.16», "8/c", some 65⟩⟩,
+  ⟨⟨«sDWD_115.06», "1/b", some 2⟩, ⟨«sDWD_115.08», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "1/c", some 3⟩, ⟨States.WI.Code.T108.«s108.15», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "1/c", some 3⟩, ⟨States.WI.Code.T108.«s108.151», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "1/c", some 3⟩, ⟨States.WI.Code.T108.«s108.152», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "1/c", some 3⟩, ⟨States.WI.Code.T108.«s108.18», "", none⟩⟩,
+  ⟨⟨«sDWD_115.06», "2", some 4⟩, ⟨«sDWD_115.06», "1", some 0⟩⟩,
+  ⟨⟨«sDWD_115.06», "2", some 4⟩, ⟨States.WI.Code.T108.«s108.16», "8/d", some 70⟩⟩,
+  ⟨⟨«sDWD_115.06», "2", some 4⟩, ⟨«sDWD_115.04», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1", some 0⟩, ⟨States.WI.Code.T108.«s108.16», "8/b", some 60⟩⟩,
+  ⟨⟨«sDWD_115.07», "1", some 0⟩, ⟨«sDWD_115.01», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/a", some 1⟩, ⟨«sDWD_115.09», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/b", some 2⟩, ⟨States.WI.Code.T108.«s108.15», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/b", some 2⟩, ⟨States.WI.Code.T108.«s108.151», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/b", some 2⟩, ⟨States.WI.Code.T108.«s108.152», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/b", some 2⟩, ⟨States.WI.Code.T108.«s108.18», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "1/c", some 3⟩, ⟨«sDWD_115.08», "", none⟩⟩,
+  ⟨⟨«sDWD_115.07», "2/a", some 6⟩, ⟨«sDWD_115.07», "1/d", some 4⟩⟩,
+  ⟨⟨«sDWD_115.07», "2/a", some 6⟩, ⟨«sDWD_115.07», "2/b", some 7⟩⟩,
+  ⟨⟨«sDWD_115.08», "1", some 0⟩, ⟨«sDWD_115.05», "1", some 0⟩⟩,
+  ⟨⟨«sDWD_115.08», "3", some 7⟩, ⟨«sDWD_115.05», "2", some 1⟩⟩,
+  ⟨⟨«sDWD_115.08», "3", some 7⟩, ⟨«sDWD_115.06», "1/b", some 2⟩⟩,
+  ⟨⟨«sDWD_115.08», "3", some 7⟩, ⟨«sDWD_115.07», "1/c", some 3⟩⟩,
+  ⟨⟨«sDWD_115.10», "2/a", some 4⟩, ⟨States.WI.Code.T108.«s108.16», "8/f", some 76⟩⟩,
+  ⟨⟨«sDWD_115.10», "2/b", some 5⟩, ⟨States.WI.Code.T108.«s108.16», "8/f", some 76⟩⟩,
+  ⟨⟨«sDWD_115.10», "3/a", some 7⟩, ⟨States.WI.Code.T108.«s108.16», "8/g", some 77⟩⟩,
+  ⟨⟨«sDWD_115.10», "3/b", some 8⟩, ⟨States.WI.Code.T108.«s108.18», "", none⟩⟩,
+  ⟨⟨«sDWD_115.10», "4", some 9⟩, ⟨States.WI.Code.T108.«s108.16», "8/i", some 79⟩⟩,
+  ⟨⟨«sDWD_115.10», "5", some 10⟩, ⟨States.WI.Code.T108.«s108.16», "8/f", some 76⟩⟩,
+  ⟨⟨«sDWD_115.10», "6/a", some 12⟩, ⟨States.WI.Code.T108.«s108.16», "8/i", some 79⟩⟩,
+  ⟨⟨«sDWD_115.11», "1", some 0⟩, ⟨States.WI.Code.T108.«s108.16», "8/j", some 81⟩⟩,
+  ⟨⟨«sDWD_115.11», "1/a", some 1⟩, ⟨«sDWD_115.01», "", none⟩⟩,
+  ⟨⟨«sDWD_115.11», "2/b", some 5⟩, ⟨States.WI.Code.T108.«s108.18», "2", some 3⟩⟩,
+  ⟨⟨«sDWD_115.11», "2/c", some 6⟩, ⟨TDWD_110.«sDWD_110.07», "3", some 4⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TDWD_115.Refs0

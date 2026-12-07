@@ -1,0 +1,88 @@
+import States.WI.Admin.TDOC_371.S0
+import States.WI.Admin.TDOC_373.S0
+import States.WI.Admin.TDOC_396.S0
+import States.WI.Code.T227.S0
+import States.WI.Code.T48.S0
+import States.WI.Code.T938.S0
+import States.WI.Code.T973.S0
+
+namespace States.WI.Admin.TDOC_371.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sDOC_371.01», "1", some 0⟩, ⟨States.WI.Code.T227.«s227.11», "2/a", some 2⟩⟩,
+  ⟨⟨«sDOC_371.01», "1", some 0⟩, ⟨States.WI.Code.T938.«s938.48», "16", some 12⟩⟩,
+  ⟨⟨«sDOC_371.03», "3", some 2⟩, ⟨States.WI.Code.T938.«s938.34», "4n", some 47⟩⟩,
+  ⟨⟨«sDOC_371.03», "3", some 2⟩, ⟨States.WI.Code.T938.«s938.357», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "3m", some 3⟩, ⟨States.WI.Code.T938.«s938.357», "4g", some 106⟩⟩,
+  ⟨⟨«sDOC_371.03», "4", some 4⟩, ⟨States.WI.Code.T938.«s938.34», "4n", some 47⟩⟩,
+  ⟨⟨«sDOC_371.03», "5", some 5⟩, ⟨States.WI.Code.T938.«s938.533», "3/b", some 9⟩⟩,
+  ⟨⟨«sDOC_371.03», "5", some 5⟩, ⟨States.WI.Code.T938.«s938.538», "4", some 18⟩⟩,
+  ⟨⟨«sDOC_371.03», "5", some 5⟩, ⟨States.WI.Code.T938.«s938.539», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "8", some 8⟩, ⟨States.WI.Code.T938.«s938.533», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "9", some 9⟩, ⟨States.WI.Code.T938.«s938.02», "2g", some 8⟩⟩,
+  ⟨⟨«sDOC_371.03», "15", some 15⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "16", some 16⟩, ⟨States.WI.Code.T938.«s938.365», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "21", some 21⟩, ⟨States.WI.Code.T938.«s938.549», "1/b", some 2⟩⟩,
+  ⟨⟨«sDOC_371.03», "23", some 23⟩, ⟨States.WI.Code.T938.«s938.02», "13", some 38⟩⟩,
+  ⟨⟨«sDOC_371.03», "27", some 27⟩, ⟨States.WI.Code.T938.«s938.34», "4h", some 38⟩⟩,
+  ⟨⟨«sDOC_371.03», "30", some 30⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "30", some 30⟩, ⟨States.WI.Code.T938.«s938.505», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "32", some 32⟩, ⟨States.WI.Code.T938.«s938.02», "19", some 53⟩⟩,
+  ⟨⟨«sDOC_371.03», "33", some 33⟩, ⟨States.WI.Code.T938.«s938.02», "20", some 55⟩⟩,
+  ⟨⟨«sDOC_371.03», "34", some 34⟩, ⟨States.WI.Code.T938.«s938.18», "", none⟩⟩,
+  ⟨⟨«sDOC_371.03», "34", some 34⟩, ⟨States.WI.Code.T973.«s973.013», "3m", some 5⟩⟩,
+  ⟨⟨«sDOC_371.05», "1/d", some 4⟩, ⟨TDOC_373.«sDOC_373.05», "", none⟩⟩,
+  ⟨⟨«sDOC_371.05», "2", some 6⟩, ⟨«sDOC_371.05», "1", some 0⟩⟩,
+  ⟨⟨«sDOC_371.06», "2/a", some 2⟩, ⟨«sDOC_371.07», "", none⟩⟩,
+  ⟨⟨«sDOC_371.06», "2/b", some 3⟩, ⟨«sDOC_371.08», "", none⟩⟩,
+  ⟨⟨«sDOC_371.06», "2/c", some 4⟩, ⟨«sDOC_371.09», "", none⟩⟩,
+  ⟨⟨«sDOC_371.07», "2", some 1⟩, ⟨«sDOC_371.10», "", none⟩⟩,
+  ⟨⟨«sDOC_371.07», "3/a", some 3⟩, ⟨«sDOC_371.07», "1", some 0⟩⟩,
+  ⟨⟨«sDOC_371.08», "3", some 10⟩, ⟨States.WI.Code.T938.«s938.33», "", none⟩⟩,
+  ⟨⟨«sDOC_371.08», "5", some 16⟩, ⟨«sDOC_371.10», "", none⟩⟩,
+  ⟨⟨«sDOC_371.09», "3", some 7⟩, ⟨«sDOC_371.10», "", none⟩⟩,
+  ⟨⟨«sDOC_371.10», "3/d", some 6⟩, ⟨«sDOC_371.01», "", none⟩⟩,
+  ⟨⟨«sDOC_371.10», "4/a", some 12⟩, ⟨«sDOC_371.10», "4/b", some 13⟩⟩,
+  ⟨⟨«sDOC_371.10», "4/a", some 12⟩, ⟨«sDOC_371.21», "", none⟩⟩,
+  ⟨⟨«sDOC_371.10», "5/b", some 20⟩, ⟨«sDOC_371.10», "3/d", some 6⟩⟩,
+  ⟨⟨«sDOC_371.10», "5/c", some 21⟩, ⟨«sDOC_371.10», "5/a", some 19⟩⟩,
+  ⟨⟨«sDOC_371.10», "5/d", some 22⟩, ⟨«sDOC_371.10», "5/b", some 20⟩⟩,
+  ⟨⟨«sDOC_371.10», "6", some 23⟩, ⟨«sDOC_371.10», "5", some 18⟩⟩,
+  ⟨⟨«sDOC_371.11», "3", some 9⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.12», "3/b", some 8⟩, ⟨«sDOC_371.12», "1", some 0⟩⟩,
+  ⟨⟨«sDOC_371.12», "4/b", some 12⟩, ⟨«sDOC_371.12», "1", some 0⟩⟩,
+  ⟨⟨«sDOC_371.12», "4/c", some 13⟩, ⟨«sDOC_371.12», "4/b", some 12⟩⟩,
+  ⟨⟨«sDOC_371.12», "5/b", some 16⟩, ⟨«sDOC_371.12», "4/b", some 12⟩⟩,
+  ⟨⟨«sDOC_371.12», "5/c", some 17⟩, ⟨«sDOC_371.12», "5/b", some 16⟩⟩,
+  ⟨⟨«sDOC_371.12», "7", some 19⟩, ⟨«sDOC_371.10», "5", some 18⟩⟩,
+  ⟨⟨«sDOC_371.13», "1", some 0⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.13», "3", some 2⟩, ⟨«sDOC_371.12», "", none⟩⟩,
+  ⟨⟨«sDOC_371.13», "4", some 3⟩, ⟨«sDOC_371.11», "3", some 9⟩⟩,
+  ⟨⟨«sDOC_371.13», "5", some 4⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.13», "5/b", some 6⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.13», "5/c", some 7⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.14», "1", some 0⟩, ⟨States.WI.Code.T938.«s938.18», "", none⟩⟩,
+  ⟨⟨«sDOC_371.14», "1", some 0⟩, ⟨States.WI.Code.T938.«s938.183», "", none⟩⟩,
+  ⟨⟨«sDOC_371.14», "4", some 5⟩, ⟨«sDOC_371.11», "3", some 9⟩⟩,
+  ⟨⟨«sDOC_371.15», "2", some 1⟩, ⟨TDOC_396.«sDOC_396.12», "", none⟩⟩,
+  ⟨⟨«sDOC_371.15», "3", some 2⟩, ⟨«sDOC_371.12», "3", some 6⟩⟩,
+  ⟨⟨«sDOC_371.15», "3", some 2⟩, ⟨«sDOC_371.16», "", none⟩⟩,
+  ⟨⟨«sDOC_371.15», "4", some 3⟩, ⟨«sDOC_371.12», "", none⟩⟩,
+  ⟨⟨«sDOC_371.15», "4", some 3⟩, ⟨«sDOC_371.15», "3", some 2⟩⟩,
+  ⟨⟨«sDOC_371.15», "5/b", some 6⟩, ⟨«sDOC_371.15», "4", some 3⟩⟩,
+  ⟨⟨«sDOC_371.15», "6", some 7⟩, ⟨«sDOC_371.15», "4", some 3⟩⟩,
+  ⟨⟨«sDOC_371.16», "1/b", some 2⟩, ⟨«sDOC_371.16», "1/a", some 1⟩⟩,
+  ⟨⟨«sDOC_371.16», "1/b/2", some 4⟩, ⟨States.WI.Code.T48.«s48.366», "", none⟩⟩,
+  ⟨⟨«sDOC_371.16», "1/c", some 6⟩, ⟨«sDOC_371.16», "1/b", some 2⟩⟩,
+  ⟨⟨«sDOC_371.17», "", none⟩, ⟨States.WI.Code.T938.«s938.38», "", none⟩⟩,
+  ⟨⟨«sDOC_371.20», "1/a", some 1⟩, ⟨States.WI.Code.T938.«s938.53», "", none⟩⟩,
+  ⟨⟨«sDOC_371.20», "1/a", some 1⟩, ⟨«sDOC_371.12», "3", some 6⟩⟩,
+  ⟨⟨«sDOC_371.20», "1/c", some 3⟩, ⟨«sDOC_371.13», "5", some 4⟩⟩,
+  ⟨⟨«sDOC_371.20», "3", some 6⟩, ⟨States.WI.Code.T938.«s938.538», "5/b", some 23⟩⟩,
+  ⟨⟨«sDOC_371.21», "1", some 0⟩, ⟨States.WI.Code.T938.«s938.34», "4h", some 38⟩⟩,
+  ⟨⟨«sDOC_371.21», "4/a", some 4⟩, ⟨States.WI.Code.T938.«s938.538», "5/a", some 22⟩⟩,
+  ⟨⟨«sDOC_371.21», "4/b", some 5⟩, ⟨«sDOC_371.21», "4/a", some 4⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TDOC_371.Refs0

@@ -1,0 +1,60 @@
+import States.WI.Admin.TPSC_6.S0
+import States.WI.Code.T196.S0
+
+namespace States.WI.Admin.TPSC_6.Refs0
+open UsLaw States.WI.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sPSC_6.01», "", none⟩, ⟨States.WI.Code.T196.«s196.84», "", none⟩⟩,
+  ⟨⟨«sPSC_6.01», "", none⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.02», "1", some 0⟩, ⟨States.WI.Code.T196.«s196.795», "1/h", some 15⟩⟩,
+  ⟨⟨«sPSC_6.02», "2", some 1⟩, ⟨States.WI.Code.T196.«s196.795», "1/j", some 22⟩⟩,
+  ⟨⟨«sPSC_6.02», "3", some 2⟩, ⟨States.WI.Code.T196.«s196.795», "1/L", some 24⟩⟩,
+  ⟨⟨«sPSC_6.02», "4", some 3⟩, ⟨States.WI.Code.T196.«s196.795», "1/i", some 21⟩⟩,
+  ⟨⟨«sPSC_6.02», "5", some 4⟩, ⟨States.WI.Code.T196.«s196.85», "", none⟩⟩,
+  ⟨⟨«sPSC_6.02», "5", some 4⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.02», "5", some 4⟩, ⟨«sPSC_6.03», "", none⟩⟩,
+  ⟨⟨«sPSC_6.02», "6", some 5⟩, ⟨«sPSC_6.05», "", none⟩⟩,
+  ⟨⟨«sPSC_6.02», "7", some 6⟩, ⟨«sPSC_6.06», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "", none⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "4", some 3⟩, ⟨States.WI.Code.T196.«s196.795», "3", some 51⟩⟩,
+  ⟨⟨«sPSC_6.03», "8", some 7⟩, ⟨States.WI.Code.T196.«s196.795», "5", some 53⟩⟩,
+  ⟨⟨«sPSC_6.03», "9", some 8⟩, ⟨States.WI.Code.T196.«s196.795», "5/i", some 63⟩⟩,
+  ⟨⟨«sPSC_6.03», "12", some 11⟩, ⟨States.WI.Code.T196.«s196.795», "5/n", some 78⟩⟩,
+  ⟨⟨«sPSC_6.03», "13", some 12⟩, ⟨States.WI.Code.T196.«s196.795», "6m/b", some 115⟩⟩,
+  ⟨⟨«sPSC_6.03», "14", some 13⟩, ⟨States.WI.Code.T196.«s196.795», "5/g", some 61⟩⟩,
+  ⟨⟨«sPSC_6.03», "15", some 14⟩, ⟨States.WI.Code.T196.«s196.795», "5/r", some 92⟩⟩,
+  ⟨⟨«sPSC_6.03», "16", some 15⟩, ⟨States.WI.Code.T196.«s196.795», "5/s", some 93⟩⟩,
+  ⟨⟨«sPSC_6.03», "17", some 16⟩, ⟨States.WI.Code.T196.«s196.795», "6", some 94⟩⟩,
+  ⟨⟨«sPSC_6.03», "18", some 17⟩, ⟨States.WI.Code.T196.«s196.795», "7", some 135⟩⟩,
+  ⟨⟨«sPSC_6.03», "19", some 18⟩, ⟨States.WI.Code.T196.«s196.795», "5/b", some 55⟩⟩,
+  ⟨⟨«sPSC_6.03», "19", some 18⟩, ⟨States.WI.Code.T196.«s196.795», "7/b", some 147⟩⟩,
+  ⟨⟨«sPSC_6.03», "20", some 19⟩, ⟨States.WI.Code.T196.«s196.795», "5/b", some 55⟩⟩,
+  ⟨⟨«sPSC_6.03», "21", some 20⟩, ⟨States.WI.Code.T196.«s196.795», "7/c", some 148⟩⟩,
+  ⟨⟨«sPSC_6.03», "22", some 21⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "22", some 21⟩, ⟨States.WI.Code.T196.«s196.795», "10", some 154⟩⟩,
+  ⟨⟨«sPSC_6.03», "23", some 22⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "23", some 22⟩, ⟨States.WI.Code.T196.«s196.795», "10m", some 155⟩⟩,
+  ⟨⟨«sPSC_6.03», "24", some 23⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "25", some 24⟩, ⟨States.WI.Code.T196.«s196.84», "", none⟩⟩,
+  ⟨⟨«sPSC_6.03», "26", some 25⟩, ⟨States.WI.Code.T196.«s196.795», "11/b", some 158⟩⟩,
+  ⟨⟨«sPSC_6.03», "27", some 26⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.04», "4", some 3⟩, ⟨«sPSC_6.04», "3", some 2⟩⟩,
+  ⟨⟨«sPSC_6.05», "3/a", some 8⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.05», "3/b", some 9⟩, ⟨«sPSC_6.05», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_6.05», "4", some 13⟩, ⟨States.WI.Code.T196.«s196.85», "1", some 0⟩⟩,
+  ⟨⟨«sPSC_6.05», "4", some 13⟩, ⟨States.WI.Code.T196.«s196.84», "", none⟩⟩,
+  ⟨⟨«sPSC_6.06», "2", some 1⟩, ⟨States.WI.Code.T196.«s196.795», "2/b", some 31⟩⟩,
+  ⟨⟨«sPSC_6.06», "2", some 1⟩, ⟨States.WI.Code.T196.«s196.795», "5/o", some 79⟩⟩,
+  ⟨⟨«sPSC_6.06», "2", some 1⟩, ⟨States.WI.Code.T196.«s196.795», "6", some 94⟩⟩,
+  ⟨⟨«sPSC_6.06», "3", some 2⟩, ⟨States.WI.Code.T196.«s196.85», "2", some 11⟩⟩,
+  ⟨⟨«sPSC_6.07», "1", some 0⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.07», "2/b/1", some 6⟩, ⟨States.WI.Code.T196.«s196.795», "", none⟩⟩,
+  ⟨⟨«sPSC_6.07», "2/b/1", some 6⟩, ⟨«sPSC_6.05», "", none⟩⟩,
+  ⟨⟨«sPSC_6.07», "2/b/2", some 7⟩, ⟨«sPSC_6.06», "2", some 1⟩⟩,
+  ⟨⟨«sPSC_6.07», "3/a", some 11⟩, ⟨States.WI.Code.T196.«s196.85», "4", some 14⟩⟩,
+  ⟨⟨«sPSC_6.07», "3/b/1", some 13⟩, ⟨States.WI.Code.T196.«s196.85», "4", some 14⟩⟩,
+  ⟨⟨«sPSC_6.07», "3/c", some 15⟩, ⟨States.WI.Code.T196.«s196.85», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WI.Admin.TPSC_6.Refs0

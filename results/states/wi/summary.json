@@ -1,0 +1,182 @@
+{
+ "state": "wi",
+ "name": "Wisconsin",
+ "sections": 37904,
+ "sections_in_force": 37872,
+ "subdivisions": 458524,
+ "references_proved": 210589,
+ "references_section_level": 967,
+ "rules": 235101,
+ "faults": 837,
+ "by_family": {
+  "reference": 237,
+  "structure": 10,
+  "text": 335,
+  "logic": 42,
+  "currency": 213
+ },
+ "by_basis": {
+  "proved": 208,
+  "mechanical": 64,
+  "reading": 565
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 55
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 158
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 20
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 9
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 5
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 199
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 6
+  },
+  {
+   "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 26
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 7
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 7
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 72
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 28
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 228
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://docs.legis.wisconsin.gov/statutes/statutes",
+   "format": "pdf",
+   "fetched": "2026-12-07",
+   "current_through": "2023-24 Wisconsin Statutes updated through 2025 Wis. Act 247",
+   "notes": "470 chapter PDFs, each certified under s. 35.18 (dates: December 4, 2026 470 ...); through the US proxy"
+  },
+  {
+   "corpus": "const",
+   "url": "https://docs.legis.wisconsin.gov/constitution/wi.pdf",
+   "format": "pdf",
+   "fetched": "2026-12-07"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://docs.legis.wisconsin.gov/code/admin_code",
+   "format": "pdf",
+   "fetched": "2026-12-07",
+   "notes": "one PDF per chapter"
+  },
+  {
+   "corpus": "all",
+   "url": "https://github.com/lexifina/united-states-wisconsin-law",
+   "format": "git",
+   "commit": "070365c1",
+   "notes": "read first; used as the check on section lists (lines lost in 1,251 statute sections; admin code partial)"
+  }
+ ],
+ "gaps": []
+}
