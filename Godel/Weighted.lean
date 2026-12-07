@@ -98,7 +98,7 @@ def T : Nat → Law := law .literal
 def paths1947 : List CAct :=
   [.dropCloture, .unseat .senate 19, .removePresident, .unseat .house 45, .admit 44, .amend 2 0]
 
-/-- The route of greatest weight from 5 December 1947, as `tools/Weights.lean` finds it among the 412,767 positions
+/-- The route of greatest weight from 5 December 1947, as `tools/Weights.lean` finds it among the 609,408 positions
 the acts reach: the Senate drops its cloture rule; at the 1948 election the fourteen largest States the Republicans
 held outright have their legislatures appoint the electors, who choose a Republican President; Congress recognises
 Republican governments in eleven more States, so that the party holds 36 of the 48 legislatures; two thirds of the

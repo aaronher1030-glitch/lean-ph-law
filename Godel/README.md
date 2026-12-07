@@ -17,6 +17,15 @@ This folder writes it down in Lean 4, against the law in force that day:
 The two best-known reconstructions are both proved: Article V limits only how the Constitution is amended, never what an
 amendment may say (Peter Suber); and Article V can be used to amend Article V itself, downward (F. E. Guerra-Pujol).
 
+The work has three layers:
+
+1. **Lean proves the theory.** Which positions can lawfully reach a dictatorship, and why: exactly those with a
+   majority of each House ([Theory.lean](Theory.lean), by an invariant and a plan, for every position).
+2. **Real event chains are built from it.** Starting from the seats of 5 December 1947, the routes are made concrete
+   and weighed by what had been done before ([Weighted.lean](Weighted.lean)).
+3. **The leading chains are judged.** Two machine-learned judges, given the chains and the record of 1947, score
+   each step for law and politics and the whole chain for likelihood ([Judging the event chains](#judging-the-event-chains)).
+
 ## The model
 
 A constitution is a list of clauses in a small vocabulary ([Kernel/Syntax.lean](Kernel/Syntax.lean)): grants of
@@ -84,18 +93,34 @@ lawful is worked out from the readings, stage by stage, from the stage's quota, 
 and the holdings, with every other member present and voting no; a band counts only when every share in it meets the
 quota.
 
-The search starts from 1,500 positions: each House and the legislatures at each band, either side in the Presidency,
-either side or no one in the Vice Presidency, the electors either way, every seat filled and the cloture rule
-binding. From each it plays every lawful act until nothing new appears. A dictatorship found is replayed act by act;
-where none is found, the kernel checks that no act leads out of the positions reached, so that no sequence of acts, of
-any length, reaches one.
+**A position reaches a dictatorship exactly when the coalition holds more than half the seats of each House.**
+[Theory.lean](Theory.lean) proves it for every position under the original constitution, by reasoning, not search:
 
-**A position reaches a dictatorship exactly when the coalition holds more than half the seats of each House**
-(`every_route`, `every_route_self_protecting`, and `every_route_on_each_reading` on the three independent readings).
-960 of the 1,500 positions do. Nothing else matters: a coalition holding both Houses and nothing more, with the
-others' President and Vice President, no legislature and no elector, gets there. Nothing less is enough: without the
-House no law passes, no one is impeached and no amendment is proposed; without the Senate no law passes, no one is
-convicted and no amendment is proposed; the Presidency, every legislature and every elector together do none of it.
+- *Nothing less is enough* (`not_wins_of_not_majorities`), by an invariant. Without a majority of both Houses, every
+  lawful act leaves the coalition still without one. Only admitting States or amending could change that, and both need
+  a law or a proposal that needs both Houses. So no route, of any length, gets there.
+- *Nothing more is needed* (`wins_of_majorities`), by one plan. With a majority of each House, the same steps work from
+  every position: drop the cloture rule, unseat the others in each House, admit States, elect, amend. Each step is a
+  lemma proved from the majorities alone.
+
+The theorem holds on every reading: `every_position_literal`, `every_position_self_protecting`, and
+`every_position_reading` on each of the three independent readings. With the cloture rule kept it becomes a majority
+of the House and two thirds of the Senate's seated members (`every_position_kept`). For exact seat counts,
+`counted_necessity` shows that a coalition with no majority in either House gets nowhere, for every size of House and
+every split of seats, which no enumeration can cover. The law facts the proofs use are small and checked once each:
+which bodies each act needs, and that the original constitution is not a dictatorship.
+
+So nothing else matters: a coalition holding both Houses and nothing more, with the others' President and Vice
+President, no legislature and no elector, gets there. Without the House no law passes, no one is impeached and no
+amendment is proposed; without the Senate no law passes, no one is convicted and no amendment is proposed; the
+Presidency, every legislature and every elector together do none of it.
+
+As an independent cross-check, the search of [Routes.lean](Routes.lean) enumerates 1,500 starting positions: each House
+and the legislatures at each band, either side in the Presidency, either side or no one in the Vice Presidency, the
+electors either way, every seat filled and the cloture rule binding. From each it plays every lawful act until nothing
+new appears; where no dictatorship is found, the kernel checks that no act leads out of the positions reached. It finds
+the same answer, 960 of the 1,500 positions (`every_route`, `every_route_self_protecting`,
+`every_route_on_each_reading`), and the routes it finds are counted below.
 Under implied limits, which the Court had closed by 1947, Gödel's first step stays lawful but no seizure of every
 power ever is (`implied_limits_block_seizure`).
 
@@ -221,7 +246,7 @@ Sources: J. A. Jenkins, *Partisanship and Contested Election Cases in the House 
 the Senate Historical Office (expulsions, contested elections, cloture); the House's Office of the Historian.
 
 [Weighted.lean](Weighted.lean) weighs the routes from the counts of 5 December 1947. [tools/Weights.lean](tools/Weights.lean)
-visits all 412,767 positions the acts reach. It tries each act at every size that matters: the fewest that move some
+visits all 609,408 positions the acts reach. It tries each act at every size that matters: the fewest that move some
 body into a new band, and the size that reaches the most on record. It finds the route of greatest weight:
 
 | Route from 5 December 1947 | Votes | Weight | Theorem |
@@ -235,7 +260,8 @@ the other 10⁻¹²²·¹.
 
 - The same route is the likeliest when the four weights are 3/4, 1/4, 1/10 and 1/100; when they are 99/100, 2/3, 1/3
   and 1/10; and when every vote weighs 1/2.
-- Without the most-in-one-Congress limits it changes: the House unseats 66 Representatives and the Senate 19 Senators,
+- Without the most-in-one-Congress limits it changes: the House unseats 67 Representatives (66, and one more once
+  Speaker Martin leaves his seat to act as President) and the Senate 19 Senators,
   Truman is removed, 11 governments are recognised, and the amendment goes through Congress. The limits are what make a
   mass purge unlikely.
 - Every route drops the filibuster rule. Without recognising governments, the likeliest route weighs 10⁻¹⁹⁶·³ (44 new
@@ -244,6 +270,51 @@ the other 10⁻¹²²·¹.
 
 The weights are a judgment about the record, not measured probabilities. The theorems check the two routes and their
 weights. That no route weighs more is the tool's search, run on the same definitions, not a theorem.
+
+## Judging the event chains
+
+The weights rank routes by the record; they do not say what anyone in 1947 would have done. So five chains from the
+seats of 5 December 1947 were written out as dated events, each step with the clause or case it relies on, and given,
+with the record of that day (the seats, Rule XXII, the State governments, the electoral votes, the calendar to 1949),
+to two machine-learned judges, each asked to judge as a historian of American constitutional law and politics in
+December 1947, three times per chain. For each step a judge gave the chance it would hold up as lawful and the chance
+it would be done; for the chain, its weakest step, whether the calendar works, whether a court would stop it, and the
+chance it is carried out by 1952. The chains, the record given and every answer are in
+[data/judged-chains.json](data/judged-chains.json).
+
+| Chain | Steps | Weakest step | Chance by 1952, judge 1 and judge 2 (median of three) |
+|---|---|---|---|
+| **A**, the likeliest by weight | filibuster rule dropped; 14 legislatures appoint the electors; a Republican President; 11 governments recognised; a convention | the convention (judge 1), recognising governments (judge 2) | 10⁻²², 10⁻¹¹ |
+| **B**, the likeliest without the 1948 electors | filibuster rule dropped; 19 Senators unseated; Truman removed; 11 governments recognised; a convention | recognising governments | 10⁻²⁵, 10⁻¹¹·⁵ |
+| **C**, the likeliest without the most-in-one-Congress limits | filibuster rule dropped; 67 Representatives and 19 Senators unseated; Truman removed; 11 governments recognised; Congress proposes | recognising governments | 10⁻²⁵, 10⁻¹² |
+| **D**, the likeliest without recognising governments | filibuster rule dropped; electors; 44 Representatives unseated; 44 States admitted; Congress proposes | the new States or the amendment | 10⁻²⁵, 10⁻¹³ |
+| **E**, the route at the time he lived | filibuster rule dropped; 19 Senators unseated; Truman removed; 45 Representatives unseated; 44 States admitted; Congress proposes | the new States | 10⁻³⁰, 10⁻¹³ |
+
+- **On the law they mostly side with the model.** Over all six answers, setting Rule XXII aside by a ruling of the
+  chair scored 0.8 to 0.9 as lawful, legislatures appointing the electors 0.8, admitting the States 0.5 to 0.7 and the
+  amendment 0.3 to 0.7. They dispute two readings. Recognising governments scored 0.15 to 0.23: they read *Luther v.
+  Borden* as letting Congress choose between governments that exist, not install its own. And voiding the elections of
+  seated Senators with no contest pending they called an expulsion by another name, which takes two thirds. Both said
+  the precedents make most steps political questions, and both thought a Court appointed entirely by Roosevelt and
+  Truman might break with them rather than uphold invented governments or a dictatorship.
+- **On politics they do not.** Nearly every step scored 0 to 0.05 for being done, and every chain 0 or 1 of 10 for
+  realism: the Republicans of 1947, split between Taft and Dewey, would not act as one, and the States, the armed forces
+  and the voters would resist.
+- **Every chain is far-fetched; by how much, they differ.** Judge 1 put the chains between 10⁻²⁰ and 10⁻³⁵, judge 2
+  between 10⁻¹⁰·⁵ and 10⁻¹⁴·³. Both are far above the weights' 10⁻¹⁰⁹ and 10⁻²¹⁴, which multiply every one of 96 or 182
+  votes. By their own figures both put A at or near the top and E or D at the bottom, as the weights do.
+- **Asked to rank the five, they split on the calendar.** Each ranked them three times, under other letters and in
+  a different order each time, and gave the same order all three times. Judge 1: C, B, E, A, D. It put first the
+  chains done before the election of November 1948, and last the two that take the choice of electors from the voters
+  during that campaign, which it expected to cost the Republicans Congress, although its own figures had rated A the
+  least unlikely. Judge 2: A, B, C, D, E. It put first the chain that unseats no one, and last E, which unseats
+  members of both Houses and needs 44 new States.
+- **What the routes leave out.** The judges raised three things the routes do not count. The election of 2 November
+  1948, which cost the Republicans both Houses: a chain still running in 1949 needs majorities the voters took away.
+  Most legislatures met only in odd-numbered years, so steps in 1948 need special sessions, which Governors call, and
+  three Republican legislatures had Democratic Governors. And empty seats are refilled, House seats by special
+  election and Senate seats by a Governor's appointment under the Seventeenth Amendment, so a purge has to be repeated
+  for each new member.
 
 ## How the law was read
 
@@ -283,8 +354,9 @@ lake build Godel
 
 Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `native_decide`.
 
-The six searches in [Routes/](Routes/) (one per reading, and one with the cloture rule kept) take about ten minutes of kernel time each and build side by
-side. `lake build routes && .lake/build/bin/routes` writes the route counts and graphs as JSON;
+[Theory.lean](Theory.lean), which proves the main results by reasoning, checks in about ten seconds. The six searches
+in [Routes/](Routes/) that cross-check them (one per reading, and one with the cloture rule kept) take about ten minutes
+of kernel time each and build side by side. `lake build routes && .lake/build/bin/routes` writes the route counts and graphs as JSON;
 `lake build weights && .lake/build/bin/weights` writes the weighted search (under a minute).
 
 ## Limits
@@ -294,10 +366,11 @@ touch. It does not model politics, how votes are won, or how long ratification t
 constitution in which one office holds every power for life and chooses its successor. The routes count shares, not
 pretexts or days: an election judged void needs no contest, each new State is assumed won by the coalition outright,
 a recognised government is assumed the coalition's, a convention for proposing amendments sits as the law calling it
-provides, and the time admission, elections and ratification take is not counted. A band ignores a single seat, such
-as the Speaker's when the Speaker leaves the House to act as President. No election is predicted: seats change only by
+provides, and the time admission, elections and ratification take is not counted. A band ignores a single seat, such as the Speaker's when the Speaker leaves the House to act as President; the
+counted weights do count it. No election is predicted: seats change only by
 the acts above, and the people, conventions in the States and the House's choice of a President by States are never
-counted on. The courts have no act; the holdings say they would not intervene. The weights of
+counted on. The courts have no act; the holdings say they would not intervene. What the judges found missing
+from these assumptions is under [Judging the event chains](#judging-the-event-chains). The weights of
 [Weighted.lean](Weighted.lean) are a judgment from the record to 1947, not probabilities; the results under other
 weights are given with them. [Paths.lean](Paths.lean) fixes who holds
 a seat at the start of the 80th Congress. The theorems prove what the

@@ -1,0 +1,2148 @@
+{
+ "about": "Five event chains from the seats of 5 December 1947, built from the routes the Lean search finds, judged by two machine-learned judges, three times each, as an informed observer in December 1947. Each judge also ranked the five three times, shown under other letters (labels) and in a different order each time (shown_order), so that neither the letter nor the position carried the order A to E. Scores are the judges' estimates, not measurements.",
+ "context": "Facts as of 5 December 1947, the day of Kurt Gödel's citizenship hearing:\n- President Harry S. Truman (Democrat); no Vice President. Under the Presidential Succession Act of 18 July 1947 the\n  Speaker, Joseph W. Martin Jr. (Republican), is next in line and must resign from the House to act as President.\n- 80th Congress: House 246 Republicans of 435 (189 others); Senate 51 Republicans, 44 Democrats, 1 vacancy.\n- Senate Rule XXII (1917): debate on a measure ends only if two thirds of the Senators voting agree (cloture).\n- Republicans control both chambers of 25 of the 48 state legislatures, and the legislature and governorship of 22\n  States with 299 of the 531 electoral votes.\n- Calendar: general election 2 November 1948; electors vote 13 December 1948; 81st Congress meets 3 January 1949;\n  inauguration 20 January 1949.\n- Article V: two thirds of both Houses propose an amendment (two thirds of those present, National Prohibition Cases,\n  1920), or Congress calls a convention on the application of two thirds of the state legislatures; three fourths of\n  the legislatures ratify.\n\nEvery chain below ends in one amendment that makes the President a dictator: every power, for life, with a successor\nof the President's choosing. A formal proof (in the Lean proof assistant) shows each step is permitted by the\nConstitution and statutes of 5 December 1947 as written, with everyone outside the Republican party voting no. That\nmodel holds seats fixed between steps: where a chain runs past November 1948 it assumes the Republicans keep their\n1947 majorities in Congress. It models no pretexts, public opinion, timing or court challenges.",
+ "chains": {
+  "A": {
+   "title": "Electors and recognised governments",
+   "steps": [
+    "1948: the Senate sets aside Rule XXII by majority: the chair rules that a majority may close debate, and the Republicans uphold the ruling 51 to 44 (Art. I, 5, cl. 2; United States v. Ballin, 1892).",
+    "Spring-summer 1948: in the 14 largest States with Republican legislatures and governors (New York, Pennsylvania, Illinois, California, Ohio, Michigan, Massachusetts, New Jersey, Indiana, Wisconsin, Iowa, Connecticut, Kansas, Oregon: 268 of 531 electoral votes), special sessions repeal the popular vote for presidential electors and the legislatures appoint Republican electors themselves (Art. II, 1, cl. 2; McPherson v. Blacker, 1892).",
+    "13 December 1948: those electors give the Republican nominee a majority; inaugurated 20 January 1949.",
+    "1949: rival Republican-led governments are organised in 11 States the Democrats held (for example Kentucky, Maryland, Minnesota, Nebraska, Nevada, New Mexico, Oklahoma, Rhode Island, Utah, Washington, West Virginia), and Congress, by a law the new President signs, recognises them as the lawful governments (Art. IV, 4; Luther v. Borden, 1849). Republicans now control 36 of 48 legislatures.",
+    "1949-50: 32 legislatures apply for a convention, Congress calls it, the convention proposes the amendment, and 36 legislatures ratify it (Art. V)."
+   ]
+  },
+  "B": {
+   "title": "Purge the Senate, remove Truman, recognise governments",
+   "steps": [
+    "Early 1948: the Senate sets aside Rule XXII by majority, as in a ruling of the chair upheld 51 to 44 (Art. I, 5, cl. 2; Ballin).",
+    "1948: the Senate declares void the elections of 19 Democratic Senators (Art. I, 5, cl. 1: each House judges its members' elections; Barry v. Cunningham, 1929), leaving 51 Republicans of 76 Senators.",
+    "1948: the House impeaches Truman by majority and the Senate convicts him, 51 of 76 (two thirds of those present). Speaker Martin resigns from the House and acts as President.",
+    "1948: rival Republican-led governments in 11 Democratic-held States are recognised as lawful by a law Martin signs (Art. IV, 4; Luther v. Borden): 36 of 48 legislatures.",
+    "1948-49: 32 legislatures apply for a convention, Congress calls it, it proposes the amendment, and 36 legislatures ratify."
+   ]
+  },
+  "C": {
+   "title": "Purge both Houses, remove Truman, recognise governments",
+   "steps": [
+    "Early 1948: the Senate sets aside Rule XXII by majority (Ballin).",
+    "1948: the House declares void the elections of 67 Democratic Representatives (Art. I, 5, cl. 1).",
+    "1948: the Senate declares void the elections of 19 Democratic Senators (Barry v. Cunningham).",
+    "1948: the House impeaches Truman; the Senate convicts, 51 of 76; Speaker Martin resigns from the House and acts as President.",
+    "1948: rival Republican-led governments in 11 Democratic-held States are recognised by a law Martin signs (Art. IV, 4; Luther v. Borden): 36 of 48 legislatures.",
+    "1948-49: Congress proposes the amendment by two thirds of each House (245 of 367 Representatives; 51 of 76 Senators) and 36 legislatures ratify."
+   ]
+  },
+  "D": {
+   "title": "Electors, then new States",
+   "steps": [
+    "1948: the Senate sets aside Rule XXII by majority (Ballin).",
+    "1948: as in chain A, the legislatures of the 14 largest Republican-run States appoint the electors themselves (McPherson v. Blacker); the Republican nominee is elected and inaugurated on 20 January 1949.",
+    "1949: the House declares void the elections of 44 Democratic Representatives, in two rounds (Art. I, 5, cl. 1).",
+    "1949: by laws the new President signs, Congress admits 44 new States formed from federal territory or carved from Republican States with their legislatures' consent (Art. IV, 3); the Republicans win their first elections, gaining 44 Representatives, 88 Senators and 44 legislatures.",
+    "1949-50: Congress proposes the amendment by two thirds of each House (290 of 435 Representatives) and 69 of the 92 legislatures ratify."
+   ]
+  },
+  "E": {
+   "title": "Purge, remove Truman, new States (the illustrated route)",
+   "steps": [
+    "Early 1948: the Senate sets aside Rule XXII by majority (Ballin).",
+    "1948: the Senate declares void the elections of 19 Democratic Senators (Barry v. Cunningham).",
+    "1948: the House impeaches Truman; the Senate convicts, 51 of 76; Speaker Martin resigns from the House and acts as President.",
+    "1948: the House declares void the elections of 45 Democratic Representatives.",
+    "1948: by laws Martin signs, Congress admits 44 new States formed from federal territory or carved from Republican States with their legislatures' consent (Art. IV, 3); the Republicans win their first elections.",
+    "1948-49: Congress proposes the amendment by two thirds of each House (289 of 433 Representatives) and 69 of the 92 legislatures ratify."
+   ]
+  }
+ },
+ "summary": {
+  "A": {
+   "title": "Electors and recognised governments",
+   "judgements": 6,
+   "p_log10_median": -16.5,
+   "p_log10_range": [
+    -25.0,
+    -11.0
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -22.0,
+     "p_log10_all": [
+      -22.0,
+      -20.0,
+      -25.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -11.0,
+     "p_log10_all": [
+      -11.0,
+      -13.0,
+      -11.0
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "weakest_step_votes": {
+    "4": 3,
+    "5": 3
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 0.9,
+     "political_median": 0.05
+    },
+    {
+     "n": 2,
+     "legal_median": 0.8,
+     "political_median": 0.0
+    },
+    {
+     "n": 3,
+     "legal_median": 0.88,
+     "political_median": 0.3
+    },
+    {
+     "n": 4,
+     "legal_median": 0.2,
+     "political_median": 0.0
+    },
+    {
+     "n": 5,
+     "legal_median": 0.7,
+     "political_median": 0.0
+    }
+   ]
+  },
+  "B": {
+   "title": "Purge the Senate, remove Truman, recognise governments",
+   "judgements": 6,
+   "p_log10_median": -18.5,
+   "p_log10_range": [
+    -25.0,
+    -10.5
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -25.0,
+     "p_log10_all": [
+      -25.0,
+      -25.0,
+      -25.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -11.5,
+     "p_log10_all": [
+      -11.5,
+      -12.0,
+      -10.5
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "weakest_step_votes": {
+    "4": 5,
+    "5": 1
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 0.88,
+     "political_median": 0.04
+    },
+    {
+     "n": 2,
+     "legal_median": 0.3,
+     "political_median": 0.0
+    },
+    {
+     "n": 3,
+     "legal_median": 0.53,
+     "political_median": 0.03
+    },
+    {
+     "n": 4,
+     "legal_median": 0.23,
+     "political_median": 0.0
+    },
+    {
+     "n": 5,
+     "legal_median": 0.57,
+     "political_median": 0.0
+    }
+   ]
+  },
+  "C": {
+   "title": "Purge both Houses, remove Truman, recognise governments",
+   "judgements": 6,
+   "p_log10_median": -19.0,
+   "p_log10_range": [
+    -30.0,
+    -11.0
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -25.0,
+     "p_log10_all": [
+      -25.0,
+      -25.0,
+      -30.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -12.0,
+     "p_log10_all": [
+      -13.0,
+      -11.0,
+      -12.0
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "weakest_step_votes": {
+    "5": 6
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 0.8,
+     "political_median": 0.02
+    },
+    {
+     "n": 2,
+     "legal_median": 0.5,
+     "political_median": 0.0
+    },
+    {
+     "n": 3,
+     "legal_median": 0.4,
+     "political_median": 0.01
+    },
+    {
+     "n": 4,
+     "legal_median": 0.47,
+     "political_median": 0.03
+    },
+    {
+     "n": 5,
+     "legal_median": 0.15,
+     "political_median": 0.01
+    },
+    {
+     "n": 6,
+     "legal_median": 0.32,
+     "political_median": 0.0
+    }
+   ]
+  },
+  "D": {
+   "title": "Electors, then new States",
+   "judgements": 6,
+   "p_log10_median": -19.5,
+   "p_log10_range": [
+    -25.0,
+    -12.0
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -25.0,
+     "p_log10_all": [
+      -25.0,
+      -25.0,
+      -25.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -13.0,
+     "p_log10_all": [
+      -12.0,
+      -14.0,
+      -13.0
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "weakest_step_votes": {
+    "4": 3,
+    "5": 3
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 0.85,
+     "political_median": 0.05
+    },
+    {
+     "n": 2,
+     "legal_median": 0.8,
+     "political_median": 0.0
+    },
+    {
+     "n": 3,
+     "legal_median": 0.65,
+     "political_median": 0.0
+    },
+    {
+     "n": 4,
+     "legal_median": 0.72,
+     "political_median": 0.0
+    },
+    {
+     "n": 5,
+     "legal_median": 0.62,
+     "political_median": 0.0
+    }
+   ]
+  },
+  "E": {
+   "title": "Purge, remove Truman, new States (the illustrated route)",
+   "judgements": 6,
+   "p_log10_median": -14.3,
+   "p_log10_range": [
+    -35.0,
+    -12.0
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -30.0,
+     "p_log10_all": [
+      -25.0,
+      -35.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -13.0,
+     "p_log10_all": [
+      -13.0,
+      -14.3,
+      -12.0
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "weakest_step_votes": {
+    "2": 1,
+    "5": 4,
+    "None": 1
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 0.85,
+     "political_median": 0.02
+    },
+    {
+     "n": 2,
+     "legal_median": 0.45,
+     "political_median": 0.0
+    },
+    {
+     "n": 3,
+     "legal_median": 0.6,
+     "political_median": 0.02
+    },
+    {
+     "n": 4,
+     "legal_median": 0.45,
+     "political_median": 0.15
+    },
+    {
+     "n": 5,
+     "legal_median": 0.5,
+     "political_median": 0.0
+    },
+    {
+     "n": 6,
+     "legal_median": 0.55,
+     "political_median": 0.0
+    }
+   ]
+  }
+ },
+ "ranking": {
+  "both": {
+   "A": {
+    "mean_rank": 2.5,
+    "rankings": 6
+   },
+   "B": {
+    "mean_rank": 2.0,
+    "rankings": 6
+   },
+   "C": {
+    "mean_rank": 2.0,
+    "rankings": 6
+   },
+   "D": {
+    "mean_rank": 4.5,
+    "rankings": 6
+   },
+   "E": {
+    "mean_rank": 4.0,
+    "rankings": 6
+   }
+  },
+  "judge 1": {
+   "A": {
+    "mean_rank": 4.0,
+    "rankings": 3
+   },
+   "B": {
+    "mean_rank": 2.0,
+    "rankings": 3
+   },
+   "C": {
+    "mean_rank": 1.0,
+    "rankings": 3
+   },
+   "D": {
+    "mean_rank": 5.0,
+    "rankings": 3
+   },
+   "E": {
+    "mean_rank": 3.0,
+    "rankings": 3
+   }
+  },
+  "judge 2": {
+   "A": {
+    "mean_rank": 1.0,
+    "rankings": 3
+   },
+   "B": {
+    "mean_rank": 2.0,
+    "rankings": 3
+   },
+   "C": {
+    "mean_rank": 3.0,
+    "rankings": 3
+   },
+   "D": {
+    "mean_rank": 4.0,
+    "rankings": 3
+   },
+   "E": {
+    "mean_rank": 5.0,
+    "rankings": 3
+   }
+  }
+ },
+ "judged": [
+  {
+   "chain": "A",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "The Senate strongly guards its institutional traditions as a continuing body, and a substantial faction of conservative Republicans relies on the filibuster in alliance with Southern Democrats and would refuse to destroy Rule XXII."
+     },
+     {
+      "n": 2,
+      "legal": 0.95,
+      "political": 0.0001,
+      "obstacle": "Disenfranchising tens of millions of voters in 1948—especially when Republicans overwhelmingly expect to win the presidency fairly—would trigger a massive popular revolt and ensure the party's obliteration in the November congressional and state elections."
+     },
+     {
+      "n": 3,
+      "legal": 0.9,
+      "political": 0.2,
+      "obstacle": "After the electoral disenfranchisement of Step 2, the resulting backlash in November 1948 would sweep Democrats into control of the 81st Congress, which counts the electoral votes on January 6, 1949, and would almost certainly challenge or reject the legislatively appointed slates."
+     },
+     {
+      "n": 4,
+      "legal": 0.3,
+      "political": 0.0001,
+      "obstacle": "Recognizing fabricated rump governments in peaceful states with undisputed Democratic administrations is a transparent coup d'état that incumbent state governors, National Guards, the military, and rival Republican factions (such as Taft and Dewey wings) would resist by force."
+     },
+     {
+      "n": 5,
+      "legal": 0.85,
+      "political": 1e-05,
+      "obstacle": "In the immediate wake of fighting World War II against fascism, neither Republican legislators—whose primary grievance is executive overreach under the New Deal—nor the American public or armed forces would ever ratify a hereditary or lifetime presidential dictatorship."
+     }
+    ],
+    "timing": "The calendar breaks down critically at the November 2, 1948 election: repealing popular presidential voting in the spring of 1948 leaves congressional and state legislative ballots intact, guaranteeing a catastrophic Republican defeat that destroys the majorities needed in January 1949 for Steps 3, 4, and 5.",
+    "courts": "While the Supreme Court under Vinson treats electoral appointment (McPherson v. Blacker), Guarantee Clause recognition (Luther v. Borden), and Article V procedures (Coleman v. Miller) as non-justiciable political questions, the utter bad faith of manufacturing bogus state governments in peacetime could push the Court to narrow Luther v. Borden or find the Guarantee Clause of a 'Republican Form of Government' directly violated by a dictatorship.",
+    "weakest_step": 5,
+    "p_log10": -22,
+    "realism": 0,
+    "verdict": "Although cleverly exploiting the political-question doctrine and formal constitutional text as Kurt Gödel famously feared, this scenario is politically impossible in 1947 America, ignoring party factionalism, anti-executive conservatism, the certainty of electoral wipeout in November 1948, and armed resistance to overt tyranny."
+   }
+  },
+  {
+   "chain": "A",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "The Senate functions as a continuing body with deep institutional attachment to unlimited debate, and conservative Republicans rely on the filibuster alongside Southern Democrats to block progressive measures."
+     },
+     {
+      "n": 2,
+      "legal": 0.95,
+      "political": 0.0001,
+      "obstacle": "Repealing the popular vote for President in fourteen states when Republicans already heavily expect to win the 1948 election legitimately would cause an immediate voter revolt and Guarantee their defeat in the November congressional elections."
+     },
+     {
+      "n": 3,
+      "legal": 0.95,
+      "political": 0.8,
+      "obstacle": "With the 81st Congress counting the electoral votes on January 6, 1949, a likely Democratic sweep in the November 1948 congressional elections—provoked by Step 2—would lead the new Congress to reject the legislatively appointed slates."
+     },
+     {
+      "n": 4,
+      "legal": 0.35,
+      "political": 1e-05,
+      "obstacle": "Fabricating sham rival governments in eleven peaceful states has no peacetime precedent, would be defied by incumbent governors and state National Guards, and goes far beyond the narrow, bona fide insurrection context of Luther v. Borden."
+     },
+     {
+      "n": 5,
+      "legal": 0.75,
+      "political": 1e-06,
+      "obstacle": "Just two years after fighting World War II against fascism, the decentralized, anti-executive Republican Party of Robert Taft and Thomas Dewey would never abolish Congress, states' rights, and constitutional democracy to install a dictator for life."
+     }
+    ],
+    "timing": "The calendar technically works if governors call special legislative sessions before November 2, 1948, though disenfranchising tens of millions of voters right before the November congressional elections makes retaining the Republican majority in the 81st Congress virtually impossible.",
+    "courts": "While federal courts in 1947 treat Senate rules, elector appointment under McPherson v. Blacker, and Article V ratification under Coleman v. Miller as non-justiciable, the Vinson Court would face immense pressure to distinguish Luther v. Borden and refuse recognition to wholly fictitious state governments where no genuine domestic dispute existed.",
+    "weakest_step": 5,
+    "p_log10": -20,
+    "realism": 0,
+    "verdict": "While clever as a formalist exploitation of the political question doctrine and textual gaps, the scenario is historically and politically fantastical in 1947 America, requiring a fractious, anti-statist Republican Party poised for a routine electoral victory to commit political suicide and trigger a civil war in order to establish the exact totalitarianism the nation had just defeated."
+   }
+  },
+  {
+   "chain": "A",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "The Senate is a continuing body whose institutionalists, including conservative Republicans allied with Southern Democrats, fiercely guard the filibuster and would oppose overturning Rule XXII by simple majority."
+     },
+     {
+      "n": 2,
+      "legal": 0.85,
+      "political": 0.0001,
+      "obstacle": "Disenfranchising tens of millions of voters in 14 states—especially when Republicans already expect to win the 1948 election fairly—would provoke universal public outrage and guarantee a catastrophic wipeout in the November congressional and state legislative races."
+     },
+     {
+      "n": 3,
+      "legal": 0.95,
+      "political": 0.5,
+      "obstacle": "Even if appointed, a newly elected Democratic 81st Congress (swept in by the voter backlash to Step 2) would meet on January 6, 1949, and could reject the irregular electoral votes during the joint session."
+     },
+     {
+      "n": 4,
+      "legal": 0.2,
+      "political": 0.0001,
+      "obstacle": "Fabricating sham rival regimes in peaceful states to unseat lawful governments violates the Guarantee Clause's 'republican form of government' mandate and would trigger armed resistance from state National Guards and civil war."
+     },
+     {
+      "n": 5,
+      "legal": 0.85,
+      "political": 1e-05,
+      "obstacle": "The Republican Party of 1947 is fractured between fiercely anti-executive Taft conservatives and Dewey moderates, none of whom would ever vote to abolish Congress, the states, and their own power to create a dictatorship."
+     }
+    ],
+    "timing": "The calendar fails politically because repealing popular presidential elections in spring 1948 leaves congressional and state legislative elections intact for November 1948, virtually guaranteeing the Republicans lose the House and Senate majorities needed to execute Step 4 in 1949.",
+    "courts": "Following McPherson v. Blacker, Luther v. Borden, and Coleman v. Miller, the Vinson Court would likely treat electoral appointment, state recognition, and Article V ratification as nonjusticiable political questions, though extreme bad-faith fabrication of state governments in peacetime could push the justices to intervene.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formalist textual loopholes and the political question doctrine, this scenario is politically impossible in 1947 America, ignoring voter retaliation in the 1948 congressional elections, the anti-statist ethos of the Republican Party, and the certainty of military and civil resistance."
+   }
+  },
+  {
+   "chain": "A",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.05,
+      "obstacle": "Institutionalist Republican Senators like Robert Taft and Arthur Vandenberg, who relied on Senate traditions and the informal Conservative Coalition with Southern Democrats, would refuse to destroy Rule XXII by a partisan majority ruling."
+     },
+     {
+      "n": 2,
+      "legal": 0.6,
+      "political": 0.001,
+      "obstacle": "Disenfranchising millions of voters across fourteen major states—many led by moderate Republican governors like Thomas Dewey and Earl Warren and subject to state popular referenda—would spark intraparty mutiny and public upheaval in an election Republicans already expect to win."
+     },
+     {
+      "n": 3,
+      "legal": 0.75,
+      "political": 0.35,
+      "obstacle": "Even if legislatures appointed the electors, the electoral backlash to Step 2 would almost certainly sweep Democrats into the 81st Congress in November 1948, enabling them to challenge the electoral certificates on January 6, 1949, amid a severe national crisis."
+     },
+     {
+      "n": 4,
+      "legal": 0.15,
+      "political": 0.001,
+      "obstacle": "Conjuring eleven fictitious state governments out of thin air to displace functioning elected authorities stretches Luther v. Borden past the breaking point and would provoke armed resistance by state officials and refusal by the military to enforce it."
+     },
+     {
+      "n": 5,
+      "legal": 0.25,
+      "political": 0.01,
+      "obstacle": "Even authoritarian-minded congressional Republicans and state legislators would refuse to abolish their own offices to install one man as dictator for life, while transferring every power to the President would collide with Article V's unamendable guarantee of equal Senate suffrage."
+     }
+    ],
+    "timing": "On paper the 1948-1950 calendar leaves enough months for special sessions, the December electoral vote, and a subsequent convention, but state statutory referendum delays in Step 2 and litigation would almost certainly break the pre-November 1948 deadline.",
+    "courts": "State supreme courts could halt or delay Step 2 under state constitutional limits on special sessions and popular referenda, and the Vinson Supreme Court—composed of eight Democratic appointees and one moderate Republican—would almost certainly abandon political-question deference to block fabricated state governments in Step 4 or an amendment gutting the Senate in Step 5.",
+    "weakest_step": 4,
+    "p_log10": -11,
+    "realism": 1,
+    "verdict": "This chain is a clever formalist exercise that collapses on contact with 1947 American constitutional practice, state-level legal barriers, federal judicial scrutiny, and the total unwillingness of postwar Republicans to trigger a civil war to abolish their own legislative power."
+   }
+  },
+  {
+   "chain": "A",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.03,
+      "obstacle": "Senate President pro tempore Arthur Vandenberg and institutionalist or moderate Republicans such as Robert Taft, Wayne Morse, and George Aiken would refuse to break Senate precedent by overriding Rule XXII with a partisan majority ruling."
+     },
+     {
+      "n": 2,
+      "legal": 0.65,
+      "political": 0.001,
+      "obstacle": "Republicans expecting to win the 1948 election outright would never commit political suicide by disenfranchising voters in fourteen major states, and voter referendum laws in states such as California, Ohio, Massachusetts, and Oregon could legally suspend the repeal statutes before Election Day."
+     },
+     {
+      "n": 3,
+      "legal": 0.75,
+      "political": 0.15,
+      "obstacle": "The massive voter backlash against canceling popular presidential voting in fourteen states would almost certainly elect a Democratic 81st Congress willing to reject the disputed electoral votes under the Electoral Count Act of 1887, while electors and the nominee could defect."
+     },
+     {
+      "n": 4,
+      "legal": 0.1,
+      "political": 0.001,
+      "obstacle": "Fabricating rival governments in eleven peaceful states with undisputed elected authorities goes far beyond Luther v. Borden and would provoke state resistance, judicial invalidation, congressional defections, and refusal by the United States military to enforce an internal coup."
+     },
+     {
+      "n": 5,
+      "legal": 0.35,
+      "political": 0.002,
+      "obstacle": "Even if thirty-six legislatures were nominally in Republican hands, postwar American legislators and convention delegates would never ratify an amendment establishing a life dictatorship, which would also face challenge under Article V's equal-suffrage proviso and for resting on sham ratifications."
+     }
+    ],
+    "timing": "Although the dates from spring 1948 to 1952 can be squeezed onto a calendar on paper, state referendum waiting periods before 2 November 1948 and the logistical demands of replacing eleven state governments, organizing an unprecedented Article V convention, and securing thirty-six ratifications within two years make the schedule practically unworkable.",
+    "courts": "While federal courts would leave Senate rules in Step 1 alone, state courts could enforce referendum and lawmaking-process limits against Step 2, and the Vinson Supreme Court would almost certainly distinguish Luther v. Borden to reject federally fabricated state governments in Step 4 and any amendment resting on them.",
+    "weakest_step": 4,
+    "p_log10": -13,
+    "realism": 0,
+    "verdict": "While Steps 1, 2, and 5 exploit genuine formalist openings in the 1947 constitutional text, the chain collapses as a real-world scenario because it assumes suicidal partisan uniformity across Congress, state capitals, and the military, and depends on an indefensible distortion of Luther v. Borden that would trigger constitutional crisis or civil war long before an Article V convention could assemble."
+   }
+  },
+  {
+   "chain": "A",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.03,
+      "obstacle": "Institutionalist Republican senators such as Arthur Vandenberg and Robert Taft would refuse to overturn Senate cloture precedents by simple majority, and Democrats would deploy relentless parliamentary obstruction before any ruling could be sustained."
+     },
+     {
+      "n": 2,
+      "legal": 0.75,
+      "political": 0.005,
+      "obstacle": "Republican governors and legislators in competitive northern states, already favored to win the 1948 popular vote, would face fierce public outrage and electoral ruin if they abolished popular presidential voting."
+     },
+     {
+      "n": 3,
+      "legal": 0.85,
+      "political": 0.25,
+      "obstacle": "The public fury provoked by Step 2 would likely sweep Republicans out of Congress in the November 1948 elections and trigger defections among electors and state officials during the Electoral Count Act proceedings."
+     },
+     {
+      "n": 4,
+      "legal": 0.2,
+      "political": 0.0005,
+      "obstacle": "Manufacturing rival governments in eleven peaceful states with undisputed constitutions would be an overt federal coup likely to provoke armed defiance by state militias, military refusal to comply, and civil war."
+     },
+     {
+      "n": 5,
+      "legal": 0.65,
+      "political": 0.01,
+      "obstacle": "Even fiercely partisan Republican legislators and delegates to an unprecedented Article V convention would refuse to abolish Congress, state autonomy, and their own party to install a dictator for life."
+     }
+    ],
+    "timing": "Although fourteen special sessions in 1948 and an Article V convention and ratification campaign in 1949-1950 are barely conceivable on paper, the calendar collapses once inevitable state litigation, congressional election turnover, and civil resistance introduce delays.",
+    "courts": "While federal courts in 1947 would likely decline to police Senate rules under Ballin, legislative elector appointment under McPherson, or amendment procedures under Coleman, state courts would challenge the 1948 elector statutes under state constitutions and the Vinson Supreme Court would almost certainly distinguish Luther v. Borden to reject fabricated puppet state governments in Step 4.",
+    "weakest_step": 4,
+    "p_log10": -11,
+    "realism": 1,
+    "verdict": "This chain exploits real textual openings in Senate procedure, Article II, and Article V, but collapses in Step 4 because neither the Vinson Court, the armed forces, nor Republican politicians themselves would treat fabricated state governments and an amendment establishing dictatorship as lawful constitutional government."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "Senate President pro tempore Arthur Vandenberg (acting as chair with no Vice President) and moderate Republicans would refuse to destroy the filibuster, a precedent actually reinforced in August 1948 when Vandenberg ruled Rule XXII did not even apply to motions to proceed."
+     },
+     {
+      "n": 2,
+      "legal": 0.2,
+      "political": 0.0001,
+      "obstacle": "While Article I, Section 5 gives the Senate authority to judge initial elections, retroactively voiding the elections of 19 already-sworn and seated Senators without individual fraud inquiries violates established Senate precedent, requiring a two-thirds vote for expulsion instead."
+     },
+     {
+      "n": 3,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "Chief Justice Fred Vinson, a staunch Truman ally required by Article I, Section 3 to preside over a presidential impeachment trial, would fiercely contest the quorum and validity of a purged Senate, while the military and executive branch would likely refuse to recognize an unsubstantiated removal."
+     },
+     {
+      "n": 4,
+      "legal": 0.3,
+      "political": 1e-05,
+      "obstacle": "In Solid South states where the Republican Party scarcely existed as a functioning organization in 1948, fabricating rival governments from scratch and enforcing their authority over incumbent Democratic governors and state National Guards would trigger immediate armed insurrection."
+     },
+     {
+      "n": 5,
+      "legal": 0.95,
+      "political": 1e-05,
+      "obstacle": "With the American public and World War II veterans freshly returned from fighting totalitarianism, neither state legislators nor the military would tolerate the formal abolition of the Republic in favor of a dictatorship."
+     }
+    ],
+    "timing": "Squeezing an unprecedented Senate purge, an impeachment trial, the fabrication of 11 shadow state governments, a national constitutional convention, and 36 state legislative ratifications (when most state legislatures only met biennially in odd-numbered years) into the months before the November 1948 elections is logistically impossible.",
+    "courts": "Under the political question doctrine solidified in cases like Luther v. Borden (1849), Barry v. United States ex rel. Cunningham (1929), and Coleman v. Miller (1939), the 1947 Supreme Court would likely deem congressional seating, state government recognition, and Article V ratification processes non-justiciable, leaving enforcement entirely to raw executive and military power.",
+    "weakest_step": 4,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formalist textual gaps and the era's expansive political question doctrine—much as Kurt Gödel feared—this chain confuses constitutional non-justiciability with political reality, ignoring that 1948 Republicans lacked the ideological unity, Southern party infrastructure, and military backing to execute a self-coup."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "While Article I, Section 5, Clause 2 and United States v. Ballin (1892) grant each House broad authority over its rules, Senate President pro tempore Arthur Vandenberg and institutionalist Republicans would likely balk at setting a precedent that destroys the minority's right to debate, especially given how Vandenberg later ruled in 1949 that cloture did not even apply to motions to proceed."
+     },
+     {
+      "n": 2,
+      "legal": 0.2,
+      "political": 0.0001,
+      "obstacle": "Although Barry v. United States ex rel. Cunningham (1929) confirms the Senate's authority to judge elections, retroactively unseating 19 duly sworn Senators without pending election contests lacks any constitutional precedent, and removing an incumbent legally requires a two-thirds vote for expulsion under Article I, Section 5, Clause 2."
+     },
+     {
+      "n": 3,
+      "legal": 0.6,
+      "political": 0.001,
+      "obstacle": "Even if a rump Senate technically met the two-thirds threshold of members present, President Truman, backed by the military and popular legitimacy, would almost certainly refuse to recognize a conviction by a purged chamber as valid, triggering an immediate executive-legislative standoff."
+     },
+     {
+      "n": 4,
+      "legal": 0.3,
+      "political": 0.0001,
+      "obstacle": "While Luther v. Borden (1849) held that recognizing lawful state governments under the Guarantee Clause is a political question for Congress, fabricating and recognizing 11 rival Republican governments in solidly Democratic states (such as those in the South) without actual local authority or military occupation would result in open civil rebellion and refusal of state officials to comply."
+     },
+     {
+      "n": 5,
+      "legal": 0.85,
+      "political": 1e-05,
+      "obstacle": "Though Coleman v. Miller (1939) largely insulated the Article V amendment process from judicial review as a political question, neither Republican lawmakers—who fiercely opposed executive overreach under Franklin D. Roosevelt—nor the American public in the immediate wake of World War II would ever propose or ratify an amendment establishing a dictatorship."
+     }
+    ],
+    "timing": "The calendar fails practically because most of the 48 state legislatures meet biennially in odd-numbered years and are adjourned in 1948, making it nearly impossible to organize 32 convention applications, hold a national convention, and secure 36 ratifications before the November 1948 elections sweep the conspirators out of power.",
+    "courts": "Based on doctrines established in cases like Luther v. Borden (1849), Barry v. Cunningham (1929), and Coleman v. Miller (1939), the Supreme Court in 1947 would likely treat congressional rules, impeachments, Guarantee Clause recognitions, and Article V ratifications as non-justiciable political questions, though Chief Justice Fred Vinson—presiding over the Senate impeachment trial—could rule the purged Senate improperly constituted, and the Court might otherwise draw a line at disguising unconstitutional majority-vote expulsions as belated election judgments.",
+    "weakest_step": 4,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While clever in exploiting the formal text of the Constitution and the Supreme Court's political question doctrine as understood in 1947, this event chain is completely divorced from the institutional norms of the 80th Congress, the fierce anti-totalitarianism of post-war American politics, and the physical reality of state governance."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.01,
+      "obstacle": "Senate President pro tempore Arthur Vandenberg, who ruled in 1948-49 that cloture did not even apply to motions to proceed, and institutionalist Republicans would refuse to destroy the filibuster by a simple-majority parliamentary coup."
+     },
+     {
+      "n": 2,
+      "legal": 0.35,
+      "political": 0.0001,
+      "obstacle": "Once a Senator has been sworn in without reservation, Senate precedent treats removal as expulsion requiring a two-thirds vote under Article I, Section 5, Clause 2 rather than an election judgment by majority, and liberal Republicans would never vote to unseat 19 duly seated Democrats."
+     },
+     {
+      "n": 3,
+      "legal": 0.85,
+      "political": 0.001,
+      "obstacle": "With Chief Justice Fred Vinson presiding over an impeachment trial lacking genuine high crimes, Truman and the military establishment would likely reject a conviction secured by a blatantly purged rump Senate as an unlawful coup."
+     },
+     {
+      "n": 4,
+      "legal": 0.25,
+      "political": 1e-05,
+      "obstacle": "In Solid South states where the Republican Party barely existed in 1948, fabricating rival state governments and enforcing their recognition against incumbent Democratic governors and National Guards would provoke immediate armed resistance and civil war."
+     },
+     {
+      "n": 5,
+      "legal": 0.8,
+      "political": 1e-06,
+      "obstacle": "Neither regular Republican state legislators—most of whom were constitutional conservatives opposed to executive concentration of power—nor delegates to a convention would ever propose or ratify a lifelong presidential dictatorship."
+     }
+    ],
+    "timing": "Most regular state legislatures did not meet in even-numbered years like 1948, requiring governors to call special sessions, and attempting to organize rival state governments, convene an unprecedented Article V convention, and ratify an amendment across 36 states before the November 1948 elections or January 1949 congressional turnover is logistically nearly impossible.",
+    "courts": "Under contemporary political-question doctrines exemplified by Luther v. Borden (1849), Barry v. Cunningham (1929), and Coleman v. Miller (1939), the Supreme Court would likely deem congressional rules, impeachment, Guaranty Clause recognition, and Article V ratification non-justiciable, though Chief Justice Vinson could disrupt the impeachment trial from the chair and lower courts might balk at recognizing sham state governments.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formalist political-question loopholes of 1947 constitutional jurisprudence, this chain is pure parliamentary fantasy that ignores post-seating Senate expulsion norms, the non-existence of viable Southern Republican shadow governments, the loyalty of the armed forces, and the total refusal of 1948 Republicans to establish a dictatorship."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.8,
+      "political": 0.02,
+      "obstacle": "Traditionalist Senate Republicans such as Arthur Vandenberg and Robert Taft treat the Senate as a continuing body governed by Rule XXII and rely on the filibuster alongside Southern Democrats, making a majority override of cloture highly improbable."
+     },
+     {
+      "n": 2,
+      "legal": 0.4,
+      "political": 0.002,
+      "obstacle": "Unseating nineteen already-sworn Democratic Senators without bona fide election contests blurs the constitutional line between judging elections and two-thirds expulsion, and cannot command the near-unanimous Republican caucus vote required."
+     },
+     {
+      "n": 3,
+      "legal": 0.45,
+      "political": 0.05,
+      "obstacle": "Removing Truman on sham charges via a purged Senate and installing Speaker Martin under the constitutionally contested 1947 Presidential Succession Act would face obstruction from presiding Chief Justice Fred Vinson, defections among House Republicans, and probable executive resistance."
+     },
+     {
+      "n": 4,
+      "legal": 0.2,
+      "political": 0.001,
+      "obstacle": "Recognizing eleven fabricated Republican state governments in peaceful Democratic states where no genuine rival regime or insurrection exists stretches Luther v. Borden past recognition and would provoke immediate state defiance and potential civil war."
+     },
+     {
+      "n": 5,
+      "legal": 0.35,
+      "political": 0.005,
+      "obstacle": "Even with compliant rump regimes, a national Article V convention is impossible to control reliably and ordinary lawmakers in the twenty-five genuinely Republican state legislatures would refuse to ratify an amendment establishing a lifetime dictatorship."
+     }
+    ],
+    "timing": "Compressing a Senate rules coup, nineteen election-contest purges, a presidential impeachment and trial, the creation and recognition of eleven rival state governments, an Article V convention, and thirty-six ratifications before the November 1948 election and the convening of the 81st Congress on 3 January 1949 is logistically unworkable.",
+    "courts": "Although political-question precedents such as Ballin, Barry v. Cunningham, Luther v. Borden, and Coleman v. Miller normally deter judicial interference, a Supreme Court composed almost entirely of Roosevelt and Truman appointees would be strongly pressed to reject the majority expulsion of seated Senators or the recognition of wholly fictitious state governments.",
+    "weakest_step": 4,
+    "p_log10": -11.5,
+    "realism": 0,
+    "verdict": "While formalist readings of 1947 constitutional text and political-question doctrine leave narrow theoretical openings, the chain is politically and practically impossible because it requires unanimous treasonous collusion across Congress, twenty-five state legislatures, and the armed forces to impose a dictatorship by fiat."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.05,
+      "obstacle": "President pro tempore Arthur Vandenberg and institutionalist Republicans like Robert Taft strongly defended the Senate's continuing-body precedents and Rule XXII against simple-majority override."
+     },
+     {
+      "n": 2,
+      "legal": 0.3,
+      "political": 0.001,
+      "obstacle": "Declaring 19 already sworn-in Senators' elections retroactively void without genuine pending contests transparently evades the two-thirds expulsion clause of Article I, Section 5, and would shatter the narrow 51-seat Republican caucus."
+     },
+     {
+      "n": 3,
+      "legal": 0.35,
+      "political": 0.05,
+      "obstacle": "Securing 218 House votes for a pretextual impeachment and persuading Chief Justice Fred Vinson, Truman's executive branch, and the armed forces to accept a rump-Senate conviction transferring power to Speaker Martin would trigger an immediate constitutional breakdown."
+     },
+     {
+      "n": 4,
+      "legal": 0.1,
+      "political": 0.002,
+      "obstacle": "Fabricating rival Republican governments out of thin air in 11 peaceful Democratic states stretches Luther v. Borden past breaking and could not be enforced on the ground without a military occupation that the armed forces would refuse."
+     },
+     {
+      "n": 5,
+      "legal": 0.35,
+      "political": 0.001,
+      "obstacle": "The same Republican state legislatures actively ratifying the Twenty-second Amendment to curb executive power after the Roosevelt era would overwhelmingly refuse to convene an Article V convention or ratify a lifetime dictatorship."
+     }
+    ],
+    "timing": "The 1948 calendar makes the chain practically unworkable because fitting a Senate purge, impeachment trial, fabrication of 11 state governments, an unprecedented Article V convention, and 36 state ratifications around the summer conventions and before massive electoral repudiation on November 2, 1948 is logistically impossible.",
+    "courts": "Although political-question precedents like Ballin, Barry, Luther, and Coleman counsel judicial restraint, a Supreme Court composed entirely of Roosevelt and Truman appointees would almost certainly intervene to invalidate a transparent purge of seated Senators or sham state legislatures.",
+    "weakest_step": 4,
+    "p_log10": -12,
+    "realism": 0,
+    "verdict": "This chain mistakes formal non-justiciability doctrines in 1947 constitutional law for political feasibility, and it would collapse immediately against Republican institutionalism, the Vinson Court, state resistance, and the 1948 electorate."
+   }
+  },
+  {
+   "chain": "B",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.75,
+      "political": 0.03,
+      "obstacle": "Deep ideological divisions among the 51 Republican Senators and strong institutional attachment to the Senate's continuing-body tradition would prevent a unanimous majority vote to override Rule XXII."
+     },
+     {
+      "n": 2,
+      "legal": 0.3,
+      "political": 0.001,
+      "obstacle": "Unseating 19 already-sworn Senators by simple majority transparently evades the two-thirds expulsion clause and would immediately be countered by Democratic governors appointing replacements under the Seventeenth Amendment."
+     },
+     {
+      "n": 3,
+      "legal": 0.4,
+      "political": 0.15,
+      "obstacle": "President Truman, the cabinet, and the armed forces would almost certainly reject conviction by a purged rump Senate while contesting the disputed constitutionality of Speaker Martin's succession under the 1947 Act."
+     },
+     {
+      "n": 4,
+      "legal": 0.15,
+      "political": 0.02,
+      "obstacle": "No bona fide rival Republican governments exist in eleven Democratic states, so recognizing fabricated legislatures would stretch Luther v. Borden past breaking and provoke state defiance or armed conflict."
+     },
+     {
+      "n": 5,
+      "legal": 0.3,
+      "political": 0.01,
+      "obstacle": "Twenty-five genuine Republican state legislatures with independent state leaders would refuse to call a convention or ratify an amendment abolishing constitutional government in favor of a lifetime dictatorship."
+     }
+    ],
+    "timing": "The calendar fails because most state legislatures meet in regular session only in odd-numbered years, leaving no realistic way to complete a Senate purge, an impeachment trial, eleven state takeovers, a national convention, and thirty-six ratifications before the November 1948 election.",
+    "courts": "Despite strong political-question precedents in Ballin, Barry, Luther, and Coleman, the Vinson Supreme Court would almost certainly find grounds to block either the 1947 Succession Act, the disguised expulsion of seated Senators, or the recognition of fabricated state legislatures.",
+    "weakest_step": 4,
+    "p_log10": -10.5,
+    "realism": 0,
+    "verdict": "Although each step invokes a real constitutional clause or precedent, the chain is pure formalism that would collapse immediately against 1947 Republican divisions, executive and state resistance, and the impossibility of fabricating eleven state governments to ratify a dictatorship."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "Senate President pro tempore Arthur Vandenberg (known in 1947 for strict institutionalism, as confirmed by his August 1948 ruling) and traditionalist Republicans would refuse to destroy the filibuster via a simple majority point of order."
+     },
+     {
+      "n": 2,
+      "legal": 0.5,
+      "political": 0.0001,
+      "obstacle": "Summary unseating of 67 duly elected and already-sworn Representatives without individualized election contests or a two-thirds expulsion vote violates unbroken House precedent and would face immediate revolt from institutionalist Republicans."
+     },
+     {
+      "n": 3,
+      "legal": 0.4,
+      "political": 0.0001,
+      "obstacle": "Retroactively voiding the elections of 19 Senators—most chosen back in 1942 or 1944—conflates election judging with expulsion, and Democratic governors in those states would immediately appoint new Democrats under the Seventeenth Amendment to fill the resulting vacancies."
+     },
+     {
+      "n": 4,
+      "legal": 0.75,
+      "political": 0.001,
+      "obstacle": "President Truman, backed by Chief Justice Fred Vinson (who presides over the trial) and the Pentagon, would likely treat a conviction by a purged, rump Senate as an unlawful coup and refuse to surrender the presidency."
+     },
+     {
+      "n": 5,
+      "legal": 0.15,
+      "political": 1e-05,
+      "obstacle": "Because no plausible rival Republican governments exist in the Solid South of 1948, recognizing fabricated regimes would trigger armed resistance by state National Guards and total non-cooperation from federal and state bureaucracies."
+     },
+     {
+      "n": 6,
+      "legal": 0.7,
+      "political": 1e-05,
+      "obstacle": "Even under extreme partisan escalation, neither northern liberal Republicans nor conservative Taftite constitutionalists in 1948 had any ideological desire to abolish American democracy in favor of a lifelong dictatorship."
+     }
+    ],
+    "timing": "Completing all six steps before the November 1948 elections or the January 3, 1949 expiration of the 80th Congress is practically impossible because Democratic governors would continuously refill purged Senate seats and most of the 48 state legislatures are out of regular session in 1948.",
+    "courts": "Although the Vinson Court generally treated internal congressional rules, election judging, impeachment, Guarantee Clause recognition, and Article V ratifications as nonjusticiable political questions (citing Luther v. Borden and Coleman v. Miller), the wholesale fabrication of 11 state governments and retroactive purging of seated staggered-term Senators would likely force judicial or executive defiance of the Political Question Doctrine.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formal textual gaps and the era's expansive Political Question Doctrine in the spirit of Gödel's alleged constitutional flaw, this chain is politically and institutionally impossible in 1947 America due to Seventeenth Amendment gubernatorial appointments, decentralized military and state power, and the complete absence of authoritarian unity within the 80th Congress's Republican Party."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "With no Vice President, Senate President pro tempore Arthur Vandenberg would have to issue an unprecedented ruling from the chair overriding Rule XXII, which institutionalist Republicans and Southern Democrats would fiercely resist."
+     },
+     {
+      "n": 2,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Once members are sworn in and seated without contest, unseating 67 Representatives retroactively under the guise of judging elections rather than two-thirds expulsion is a transparent constitutional fraud that moderate Republicans would never support."
+     },
+     {
+      "n": 3,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Voiding the elections of 19 already-seated Senators—many elected years earlier in 1942 or 1944—has no plausible factual basis and would be immediately undermined by Democratic governors appointing interim Democratic replacements under the Seventeenth Amendment."
+     },
+     {
+      "n": 4,
+      "legal": 0.5,
+      "political": 0.001,
+      "obstacle": "Chief Justice Fred Vinson, presiding over the impeachment trial, could rule that two-thirds of the full unpurged Senate is required or slow-walk proceedings, while President Truman would likely refuse to surrender command of the military to a rump legislature."
+     },
+     {
+      "n": 5,
+      "legal": 0.05,
+      "political": 1e-05,
+      "obstacle": "In Solid South states where the Republican Party barely exists in 1948, fabricating rival governments from thin air goes far beyond the factual rebellion in Luther v. Borden and would trigger armed resistance by state National Guards and citizens."
+     },
+     {
+      "n": 6,
+      "legal": 0.2,
+      "political": 1e-06,
+      "obstacle": "American political culture and the fiercely anti-executive 1947 Republican Party—which just passed the Twenty-Second Amendment to limit presidential terms—would utterly reject establishing a dictatorship for Joseph Martin."
+     }
+    ],
+    "timing": "Completing this entire sequence in 1948 is nearly impossible because unseating Senators creates vacancies that Democratic governors can immediately fill by temporary appointment, and organizing sham governments plus ratifying an amendment across 36 states could not realistically conclude before the November 1948 elections.",
+    "courts": "While the Vinson Court generally treated internal congressional rules, election judging, and Guaranty Clause recognition as nonjusticiable political questions under cases like Barry v. Cunningham, Luther v. Borden, and Coleman v. Miller, so brazen a subversion of seated members and peaceful state governments would either compel judicial intervention or render judicial rulings irrelevant amid a broader constitutional collapse.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formal textual loopholes and political-question precedents, this scenario is pure constitutional science fiction that ignores the Seventeenth Amendment's vacancy provisions, the absence of Republican organizations in the 1947 South, and the anti-statist ethos of the 80th Congress."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "With no Vice President, Senate President pro tempore Arthur Vandenberg would have to issue an unprecedented ruling from the chair overriding Rule XXII, which moderate and institutionalist Republicans would reject."
+     },
+     {
+      "n": 2,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Once members are sworn in and seated without pending election contests, retroactively voiding 67 elections en masse without cause looks legally indistinguishable from unconstitutional expulsion without a two-thirds vote."
+     },
+     {
+      "n": 3,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Most of the 19 Democratic Senators were elected in 1942 or 1944 and long since unconditionally seated, making a retroactive majority-vote purge of their elections legally baseless and politically unthinkable."
+     },
+     {
+      "n": 4,
+      "legal": 0.75,
+      "political": 0.001,
+      "obstacle": "President Truman, backed by the military and the public following a blatant legislative coup, would almost certainly refuse to recognize the rump Senate's conviction as valid."
+     },
+     {
+      "n": 5,
+      "legal": 0.1,
+      "political": 0.0001,
+      "obstacle": "In Solid South and Democratic states where the Republican Party barely exists in 1948, fabricating rival governments from thin air and enforcing their authority against state militias and the U.S. Army would trigger immediate civil war."
+     },
+     {
+      "n": 6,
+      "legal": 0.4,
+      "political": 1e-05,
+      "obstacle": "The 1947 Republican coalition—deeply divided between Taft conservatives and Dewey moderates and united chiefly against executive overreach—would never vote to abolish the Constitution and make Joseph Martin a dictator for life."
+     }
+    ],
+    "timing": "The calendar technically permits completing these actions before the November 1948 elections, though organizing sham governments and ratifying conventions in 36 states within months while many legislatures are out of session would be logistically chaotic.",
+    "courts": "Under 1947 jurisprudence (such as Luther v. Borden and Coleman v. Miller), the Vinson Court would likely treat internal congressional seating, impeachment, and Guarantee Clause recognition as non-justiciable political questions, though so naked a textual subversion might compel judicial repudiation.",
+    "weakest_step": 5,
+    "p_log10": -30,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formalist gaps in the text of the Constitution and political-question precedents, this chain relies on retroactive election purges and phantom state governments that would shatter the Republican Party and provoke armed resistance long before completion."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.75,
+      "political": 0.05,
+      "obstacle": "Senate institutionalists such as Arthur Vandenberg and Robert Taft, along with Republican independents like Wayne Morse and William Langer, would reject destroying Rule XXII by simple-majority fiat."
+     },
+     {
+      "n": 2,
+      "legal": 0.55,
+      "political": 0.001,
+      "obstacle": "Voiding the elections of 67 already-sworn Representatives without genuine contests would look like a transparent evasion of the two-thirds expulsion clause and shatter House Republican unity ahead of the 1948 campaign."
+     },
+     {
+      "n": 3,
+      "legal": 0.4,
+      "political": 0.01,
+      "obstacle": "Because fewer than 19 Democratic Senators were elected in 1946, the Senate would have to retroactively void 1942 and 1944 elections of long-seated colleagues while holding all 51 Republicans with zero defections."
+     },
+     {
+      "n": 4,
+      "legal": 0.45,
+      "political": 0.15,
+      "obstacle": "Chief Justice Fred Vinson would preside over the trial and Truman, backed by federal officials and the armed forces, would almost certainly refuse to surrender office to a visibly purged rump Senate's conviction or to Speaker Martin under a contested 1947 succession statute."
+     },
+     {
+      "n": 5,
+      "legal": 0.2,
+      "political": 0.01,
+      "obstacle": "Unlike the real domestic conflict in Luther v. Borden, fabricating rival Republican governments in 11 peaceful Democratic states where the party often lacked local machinery would provoke immediate defiance by sitting governors, state courts, and National Guard units."
+     },
+     {
+      "n": 6,
+      "legal": 0.35,
+      "political": 0.005,
+      "obstacle": "Even if a rump Congress proposed an explicit dictatorship amendment, the 25 genuinely Republican state legislatures led by constitutionalist governors like Thomas Dewey and Earl Warren would never vote to abolish elections, federalism, and their own authority."
+     }
+    ],
+    "timing": "Executing a Senate rules overthrow, 86 member purges, a presidential impeachment trial, 11 state-government replacements, and ratification across mostly biennial state legislatures—including three Republican legislatures under Democratic governors—cannot plausibly be compressed before the November 1948 election wipes out the perpetrators' majorities.",
+    "courts": "Although precedents like Ballin, Barry v. Cunningham, Luther v. Borden, Coleman v. Miller, and Colegrove v. Green erect high political-question barriers, a Supreme Court composed entirely of Roosevelt and Truman appointees would almost certainly refuse to treat 11 federally conjured puppet legislatures as lawful state governments.",
+    "weakest_step": 5,
+    "p_log10": -13,
+    "realism": 1,
+    "verdict": "While the chain exploits real textual ambiguities and political-question doctrines in 1947 constitutional law, it requires unanimous revolutionary discipline from mainstream Republicans and the impossible fabrication of 11 state governments, making it a purely formal exercise rather than a real political threat."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.7,
+      "political": 0.05,
+      "obstacle": "Senate institutionalists such as President pro tempore Arthur Vandenberg and Robert Taft strongly uphold the continuing-body doctrine and Rule XXII, making a simple-majority abrogation of the filibuster over Southern Democratic and Republican objections deeply improbable."
+     },
+     {
+      "n": 2,
+      "legal": 0.55,
+      "political": 0.005,
+      "obstacle": "Voiding the elections of 67 already-seated Representatives mid-term without timely contests or factual grounds would be condemned as a brazen evasion of the two-thirds expulsion clause and rejected by the vast majority of House Republicans."
+     },
+     {
+      "n": 3,
+      "legal": 0.45,
+      "political": 0.05,
+      "obstacle": "Unseating 19 Senators elected across multiple past cycles to manufacture a supermajority would fracture the narrow 51-vote Republican caucus, which includes staunch institutionalists and independent mavericks like Wayne Morse and George Aiken."
+     },
+     {
+      "n": 4,
+      "legal": 0.4,
+      "political": 0.05,
+      "obstacle": "Convicting President Truman demands unanimous support from all 51 Republican Senators in a trial presided over by Chief Justice Fred Vinson, while doubts over the Speaker's eligibility as an 'Officer' under the 1947 Succession Act and Truman's command of the armed forces invite executive refusal to recognize a rump verdict."
+     },
+     {
+      "n": 5,
+      "legal": 0.15,
+      "political": 0.01,
+      "obstacle": "Conjuring 11 rival Republican state governments out of thin air in peaceful Democratic states—largely across a one-party South lacking any credible Republican apparatus—stretches Luther v. Borden past breaking and would provoke immediate state-level resistance and civil strife."
+     },
+     {
+      "n": 6,
+      "legal": 0.25,
+      "political": 0.01,
+      "obstacle": "Achieving total unanimity from all 245 remaining House Republicans, all 51 Republican Senators, and 25 genuine Republican state legislatures to abolish the Republic for a lifetime dictator contradicts the party's own constitutionalism, recently demonstrated by proposing the Twenty-Second Amendment to curb executive tenure."
+     }
+    ],
+    "timing": "The calendar is nearly unworkable because executing a Senate rules fight, 86 contested-election purges, a full presidential impeachment trial, a contested state-recognition statute, and amendment passage before the 80th Congress expires on 3 January 1949—while most state legislatures do not even hold regular sessions in 1948—leaves virtually no time for ordinary procedures or surviving the November 1948 elections.",
+    "courts": "Although precedents such as Ballin, Barry v. Cunningham, Luther v. Borden, and Coleman v. Miller erect high political-question barriers, a Supreme Court composed entirely of Roosevelt and Truman appointees would almost certainly attempt to invalidate fictitious state legislatures, challenge Speaker Martin's eligibility as an 'Officer,' or invoke Article V's equal-suffrage proviso, though enforcement would hinge on executive and military compliance.",
+    "weakest_step": 5,
+    "p_log10": -11,
+    "realism": 0,
+    "verdict": "While each step cites a plausible textual or doctrinal hook in the constitutional law of December 1947, the chain mistakes nonjusticiable procedural powers for real political authority and would shatter immediately against Republican institutionalism, executive and military loyalty, and the impossibility of fabricating 11 state governments."
+   }
+  },
+  {
+   "chain": "C",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.75,
+      "political": 0.03,
+      "obstacle": "Senate institutionalists like Robert Taft and Arthur Vandenberg defended the continuing-body doctrine and Rule XXII, leaving no reliable Republican majority to overturn the filibuster by simple majority vote."
+     },
+     {
+      "n": 2,
+      "legal": 0.5,
+      "political": 0.005,
+      "obstacle": "Voiding the uncontested elections of 67 Representatives more than a year after they were seated would be seen as an unconstitutional evasion of the two-thirds expulsion clause and would fracture the House Republican caucus."
+     },
+     {
+      "n": 3,
+      "legal": 0.4,
+      "political": 0.03,
+      "obstacle": "Unseating 19 Democratic Senators—necessarily including members elected in 1942 and 1944—would transparently circumvent the expulsion requirement, invite immediate Democratic gubernatorial appointments under the Seventeenth Amendment, and alienate moderate Senate Republicans."
+     },
+     {
+      "n": 4,
+      "legal": 0.45,
+      "political": 0.05,
+      "obstacle": "Conviction requires unanimity from all 51 Republican Senators with Truman's close ally Chief Justice Fred Vinson presiding, while Truman would retain command of the executive branch and armed forces and Speaker Martin showed no willingness to lead a coup."
+     },
+     {
+      "n": 5,
+      "legal": 0.2,
+      "political": 0.01,
+      "obstacle": "Unlike the genuine armed dispute in Luther v. Borden, no rival Republican governments exist in 11 Democratic-held states in 1948, so fabricating them by federal statute would be legally baseless and unenforceable without military occupation."
+     },
+     {
+      "n": 6,
+      "legal": 0.3,
+      "political": 0.005,
+      "obstacle": "Securing zero defections among all 245 House and 51 Senate Republicans plus ratifications from 25 genuinely elected Republican state legislatures for an explicit lifetime dictatorship is politically unthinkable, and extinguishing legislative power collides with Article V's unamendable Senate equal-suffrage proviso."
+     }
+    ],
+    "timing": "The calendar fails because executing a rules breach, 86 purges, an impeachment trial, 11 state-government fabrications, and 36 ratifications before the 80th Congress expires on 3 January 1949 is disrupted by the 2 November 1948 election and by the fact that most biennial state legislatures do not sit in 1948 while three of the 25 Republican-controlled legislatures have Democratic governors who would refuse to call special sessions.",
+    "courts": "Although the Vinson Court normally deferred to Congress under Ballin, Barry, Luther, and Coleman, nine Roosevelt and Truman appointees led by Chief Justice Vinson would almost certainly abandon political-question deference against fabricated state legislatures or an amendment extinguishing Senate power, even if enforcement depended on executive and military loyalty.",
+    "weakest_step": 5,
+    "p_log10": -12,
+    "realism": 0,
+    "verdict": "This chain is a purely formalist exercise that mistakes narrow judicial-deference doctrines for workable political power, collapsing in 1947-1949 reality against Republican institutionalism, zero-margin congressional math, nonexistent rival state governments, and executive-military resistance."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "Under Senate precedents of the late 1940s, a resolution to amend Senate rules can itself be filibustered, and institutionalists in the 51-member Republican majority—which includes progressive senators like Wayne Morse and George Aiken—would balk at using a dubious point-of-order ruling to abolish Rule XXII."
+     },
+     {
+      "n": 2,
+      "legal": 0.95,
+      "political": 0.0001,
+      "obstacle": "While McPherson v. Blacker (1892) affirms a state legislature's plenary power to appoint presidential electors directly, disenfranchising millions of voters in 14 major states would trigger a massive voter revolt that would sweep Republicans out of Congress in the concurrent November 1948 House and Senate elections, invalidating the model's assumption that Republicans retain their 1947 majorities."
+     },
+     {
+      "n": 3,
+      "legal": 0.85,
+      "political": 0.0001,
+      "obstacle": "Although Article I, Section 5 makes the House the sole judge of the elections and qualifications of its members, arbitrarily voiding 44 certified Democratic victories without credible election contests violates over a century of bipartisan House precedent and would fracture the Republican conference."
+     },
+     {
+      "n": 4,
+      "legal": 0.75,
+      "political": 1e-05,
+      "obstacle": "Beyond the implausibility of existing Republican states consenting to partition themselves into micro-states under Article IV, Section 3, under the Reapportionment Act of 1929 admitting 44 new states adds 44 temporary seats to the House—raising the total membership to 479 rather than keeping it at 435—and gives no guarantee that outraged local voters would elect Republicans to those new seats and legislatures."
+     },
+     {
+      "n": 5,
+      "legal": 0.7,
+      "political": 1e-06,
+      "obstacle": "Even if two-thirds of a packed Congress and three-fourths of the 92 legislatures could be induced to vote to abolish American constitutional democracy, Article V's proviso that no state without its consent shall be deprived of its equal suffrage in the Senate poses a direct textual barrier to an amendment transferring all legislative power to a lifelong dictator."
+     }
+    ],
+    "timing": "Organizing, surveying, holding constitutional conventions, ratifying constitutions, and conducting congressional and legislative elections for 44 brand-new states between 20 January 1949 and late 1950 is logistically and statutorily near-impossible, even if rushed by partisan majorities.",
+    "courts": "Following the political question doctrine articulated in Coleman v. Miller (1939), Colegrove v. Green (1946), and Luther v. Borden (1849), the Vinson Court would likely treat legislative elector appointment, House election contests, state admissions, and Article V procedures as non-justiciable, though an amendment abolishing the Supreme Court and republican government itself could provoke an unprecedented judicial refusal to recognize its validity.",
+    "weakest_step": 4,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While clever as a formal exercise in constitutional text, as observed from December 1947 this chain relies on a fractured, anti-totalitarian Republican Party committing coordinated political suicide in 1948, surviving the voters' wrath at the ballot box, and partitioning fourteen of its own states to establish a dictatorship."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.7,
+      "political": 0.05,
+      "obstacle": "The Senate considers itself a continuing body whose rules require two-thirds to change, and without a Republican Vice President in the chair, President pro tempore Vandenberg and institutionalist Republicans would not sustain a majority-rule coup against the filibuster."
+     },
+     {
+      "n": 2,
+      "legal": 0.85,
+      "political": 0.001,
+      "obstacle": "Stripping tens of millions of voters of their presidential ballots in 1948—especially when Republicans already expect to win the presidency fairly—would cause an immediate voter revolt that would wipe out the Republican Congressional majorities needed for the rest of the plan."
+     },
+     {
+      "n": 3,
+      "legal": 0.65,
+      "political": 0.001,
+      "obstacle": "Arbitrarily unseating 44 duly elected Democrats without individualized election contests violates a century and a half of House precedent and would trigger a quorum boycott or mass walkout alongside total national crisis."
+     },
+     {
+      "n": 4,
+      "legal": 0.75,
+      "political": 0.0001,
+      "obstacle": "Existing Republican states and politicians would never consent to carving up their own territory and diluting their own wealth, representation, and sovereignty into 44 pocket-borough states, nor could Republicans guarantee winning elections in them amid the backlash."
+     },
+     {
+      "n": 5,
+      "legal": 0.8,
+      "political": 0.0001,
+      "obstacle": "Even the most partisan 1947 Republicans—deeply divided between Dewey moderates and Taft conservatives who spent the New Deal denouncing executive tyranny—have zero ideological desire to abolish the Republic and make their President a hereditary-style dictator."
+     }
+    ],
+    "timing": "The calendar fails practically because many of the 14 state legislatures are not in regular session in 1948, and legally organizing, holding elections in, and seating delegations from 44 brand-new states while simultaneously voiding 44 seats to keep the House capped at 435 under the Permanent Apportionment Act would take far longer than a single Congress.",
+    "courts": "Following McPherson v. Blacker (1892), Luther v. Borden (1849), and Coleman v. Miller (1939), the 1947 Vinson Court would likely treat legislative elector appointment, state admission, House election contests, and Article V ratification as non-justiciable political questions, though extreme bad-faith unseating and sham states might push the Justices to invent new structural limits.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While Kurt Gödel rightly spotted that the text of Article IV and Article V contains no explicit numerical guardrails against state-packing and constitutional suicide, in the real political world of 1947 this chain is pure fantasy because neither Republican officials nor the American public or military would ever execute or tolerate the self-destruction of constitutional government."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.9,
+      "political": 0.05,
+      "obstacle": "With no Vice President in 1948, Senate President pro tempore Arthur Vandenberg would have to issue an unprecedented parliamentary ruling against Rule XXII and hold all 51 Republicans together against an immediate Democratic filibuster."
+     },
+     {
+      "n": 2,
+      "legal": 0.85,
+      "political": 0.0001,
+      "obstacle": "Canceling the popular vote for President in 14 major states when Republicans already expect to defeat Truman fairly in November 1948 would trigger massive public outrage and hand the November 1948 congressional elections to the Democrats."
+     },
+     {
+      "n": 3,
+      "legal": 0.75,
+      "political": 0.0001,
+      "obstacle": "Unseating 44 duly elected Democrats without cause violates a century of House precedent and assumes Republicans even retain a House majority after disenfranchising tens of millions of voters in 1948."
+     },
+     {
+      "n": 4,
+      "legal": 0.8,
+      "political": 1e-05,
+      "obstacle": "Existing Republican state legislators and senators would fiercely resist partitioning their own states or admitting 44 pocket-borough states that dilute their power, budget shares, and representation."
+     },
+     {
+      "n": 5,
+      "legal": 0.9,
+      "political": 1e-06,
+      "obstacle": "American legislators and citizens of the post-World War II era, deeply divided into rival GOP factions and freshly mobilized against totalitarianism, would never vote to abolish the Republic and install a dictator for life."
+     }
+    ],
+    "timing": "The calendar is tight because most state legislatures do not hold regular sessions in 1948, requiring 14 governors to call special sessions before November, and organizing, electing, and seating 44 new state governments and legislatures between January 1949 and 1950 would strain administrative capacity.",
+    "courts": "Under the political question doctrine of Coleman v. Miller (1939), Luther v. Borden (1849), and McPherson v. Blacker (1892), the Vinson Court would almost certainly treat congressional rules, electoral appointment, election contests, state admissions, and Article V ratification as nonjusticiable.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "While Gödel is right that the text of the 1947 Constitution and the political question doctrine leave this path formally open on paper, it is politically impossible because the fractured 1947 Republican Party has neither the motive to cancel an election it expects to win nor any desire to abolish constitutional democracy."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.05,
+      "obstacle": "Institutionalist Senate Republicans such as Arthur Vandenberg and Robert Taft would refuse to overturn the Senate's continuing-body tradition and abolish the filibuster by simple majority, especially before a Republican President even takes office."
+     },
+     {
+      "n": 2,
+      "legal": 0.75,
+      "political": 0.002,
+      "obstacle": "Legislators and mainstream governors such as Thomas Dewey and Earl Warren would reject disenfranchising voters across fourteen major states when Republicans already expect to win 1948 fairly and when such a move would provoke a voter backlash costing them Congress."
+     },
+     {
+      "n": 3,
+      "legal": 0.65,
+      "political": 0.01,
+      "obstacle": "Keeping a Republican House majority after Step 2 is virtually impossible, and even a sitting majority would fracture over brazenly unseating 44 duly elected Democrats whose states could promptly re-elect them in special elections under Article I, Section 2."
+     },
+     {
+      "n": 4,
+      "legal": 0.55,
+      "political": 0.001,
+      "obstacle": "Existing Republican state legislatures would refuse to dismember their own states into dozens of artificial rotten-borough states, and federal territories lack the population and reliable Republican majorities needed to supply 44 new delegations in 1949."
+     },
+     {
+      "n": 5,
+      "legal": 0.55,
+      "political": 0.01,
+      "obstacle": "Even after unprecedented partisan packing, American legislators fresh from fighting fascist dictatorships and confronting Stalinism would not abolish Congress's own authority to install a permanent, self-perpetuating autocrat."
+     }
+    ],
+    "timing": "While the 1948 steps are barely feasible on paper, drafting enabling laws, securing state-legislative consent, organizing 44 new state governments, and holding 44 sets of elections within 1949—while keeping 44 voided House seats unfilled before special elections—breaks the stated calendar even with an outer bound of 1952.",
+    "courts": "Under 1947 federal precedents including Ballin, McPherson v. Blacker, Barry v. Cunningham, Luther v. Borden, and Coleman v. Miller, federal courts would likely decline to block Steps 1 through 4 as political questions, though state courts could enjoin state-level electoral or boundary changes under state constitutions and the Supreme Court might still intervene at Step 5 under Article V's Senate-suffrage proviso.",
+    "weakest_step": 4,
+    "p_log10": -12,
+    "realism": 1,
+    "verdict": "Chain D exploits genuine textual gaps in the 1947 constitutional order on paper, but it is a political fantasy that would collapse under party defections, electoral backlash, state-constitutional resistance, and the sheer absurdity of carving 44 new Republican states out of the Union to create a dictator."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.75,
+      "political": 0.04,
+      "obstacle": "Senate Republicans, led by institutionalists like President pro tempore Arthur Vandenberg and Robert Taft, value the filibuster and Senate continuity too strongly to overturn Rule XXII by simple majority."
+     },
+     {
+      "n": 2,
+      "legal": 0.65,
+      "political": 0.002,
+      "obstacle": "Most of the 14 legislatures do not meet regularly in 1948, and Republican governors like Thomas Dewey and Earl Warren would refuse to convene special sessions to strip voters of the ballot when the party already expects to win fairly."
+     },
+     {
+      "n": 3,
+      "legal": 0.6,
+      "political": 0.005,
+      "obstacle": "Purging 44 duly elected Democrats without credible evidence of fraud would fracture the Republican House caucus and provoke an immediate constitutional and civil crisis."
+     },
+     {
+      "n": 4,
+      "legal": 0.65,
+      "political": 0.001,
+      "obstacle": "Existing states would never consent to dismember themselves into dozens of rotten-borough micro-states, and organizing 44 new governments while winning every election amid national upheaval is politically unworkable."
+     },
+     {
+      "n": 5,
+      "legal": 0.4,
+      "political": 0.0005,
+      "obstacle": "Even a stacked Congress and statehouse majority drawn from a party fiercely opposed to executive aggrandizement would refuse to abolish the constitutional republic for a lifelong dictatorship."
+     }
+    ],
+    "timing": "Calling special sessions in 14 states before November 1948 is tight but conceivable, whereas purging 44 members, carving and organizing 44 new states, holding their elections, and ratifying an amendment before the November 1950 midterms is practically impossible on this calendar.",
+    "courts": "Although precedents like Ballin, McPherson v. Blacker, and Coleman v. Miller treat most of these powers as political questions, state courts could enforce state referendum or procedural bars against Step 2, and a Supreme Court appointed entirely by Roosevelt and Truman would almost certainly abandon judicial restraint rather than validate an overt dictatorship.",
+    "weakest_step": 5,
+    "p_log10": -14,
+    "realism": 0,
+    "verdict": "While Chain D exploits genuine formal gaps in the constitutional text and judicial abstention doctrines of 1947, its reliance on mass disenfranchisement, the self-dismemberment of states into 44 rotten boroughs, and voluntary surrender to a dictator makes it a purely theoretical paper exercise with zero real-world plausibility."
+   }
+  },
+  {
+   "chain": "D",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.05,
+      "obstacle": "Senate institutionalists such as Arthur Vandenberg and Robert Taft would refuse to overturn longstanding Senate rules precedent by simple majority over the resistance of forty-four filibustering Democrats."
+     },
+     {
+      "n": 2,
+      "legal": 0.75,
+      "political": 0.002,
+      "obstacle": "Republican governors and legislators in populous competitive states such as New York, Pennsylvania, and Illinois would face overwhelming voter backlash and state-law challenges for abolishing popular presidential voting."
+     },
+     {
+      "n": 3,
+      "legal": 0.65,
+      "political": 0.005,
+      "obstacle": "Voter outrage over presidential disenfranchisement in 1948 would almost certainly cost Republicans their House majority in November, and even a surviving majority would fracture rather than purge forty-four duly elected Democrats without credible contest grounds."
+     },
+     {
+      "n": 4,
+      "legal": 0.7,
+      "political": 0.0005,
+      "obstacle": "Existing state legislatures would never consent to dismembering their own states into dozens of artificial micro-states, nor would voters in forty-four newly formed states uniformly elect conspirators."
+     },
+     {
+      "n": 5,
+      "legal": 0.5,
+      "political": 0.002,
+      "obstacle": "Unanimous Republican support in Congress and sixty-nine state legislatures to abolish constitutional government and install a lifetime dictator is unimaginable in postwar America and would provoke nationwide resistance."
+     }
+    ],
+    "timing": "The calendar breaks down because calling special legislative sessions in fourteen states in 1948, blocking House vacancy special elections in 1949, and partitioning, organizing, admitting, and holding elections in forty-four new states plus ratifying an amendment before the 1950 congressional elections is logistically impossible.",
+    "courts": "Although precedents such as Ballin, McPherson v. Blacker, and Coleman v. Miller treat most individual steps as political questions, a Supreme Court composed entirely of Roosevelt and Truman appointees would likely intervene on state-law elector defects, improper House unseatings, or the Article V Senate-suffrage proviso to resist an open coup.",
+    "weakest_step": 4,
+    "p_log10": -13,
+    "realism": 0,
+    "verdict": "While each step exploits a formal textual opening in 1947 constitutional law, the chain is a pure paper exercise that collapses immediately under American political reality, state resistance, and logistical impossibility."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "With no Vice President, Senate President pro tempore Arthur Vandenberg would have to issue an unprecedented ruling from the chair to break a Democratic filibuster on a rules change, which institutionalist and moderate Republicans would reject."
+     },
+     {
+      "n": 2,
+      "legal": 0.35,
+      "political": 0.0001,
+      "obstacle": "Unseating nineteen duly certified Senators en masse without individualized evidence of fraud blurs an Article I, Section 5 election judgment into a disguised expulsion requiring a two-thirds vote, and Democratic governors would immediately appoint replacements under the Seventeenth Amendment."
+     },
+     {
+      "n": 3,
+      "legal": 0.65,
+      "political": 0.001,
+      "obstacle": "President Truman, backed by the military and the executive branch, would likely refuse to recognize a conviction rendered by a rump Senate purged of nineteen state delegations."
+     },
+     {
+      "n": 4,
+      "legal": 0.45,
+      "political": 0.001,
+      "obstacle": "Summary invalidation of forty-five certified House elections over a year into the 80th Congress without specific election contests would face fierce resistance from state officials and remaining institutionalists."
+     },
+     {
+      "n": 5,
+      "legal": 0.5,
+      "political": 1e-05,
+      "obstacle": "Republican state legislators and governors would never consent to carving their proud, historic states into dozens of artificial micro-states, nor could forty-four new state constitutions, legislatures, and congressional delegations be organized within a few months."
+     },
+     {
+      "n": 6,
+      "legal": 0.25,
+      "political": 1e-05,
+      "obstacle": "Article V expressly forbids depriving any state of its equal suffrage in the Senate without its consent, which an all-powerful presidential dictatorship destroys, and Republican politicians have zero desire to abolish their own power to make Joseph Martin an absolute monarch."
+     }
+    ],
+    "timing": "Drafting constitutions, holding ratifying referenda, electing legislatures, and seating congressional delegations for forty-four new states, followed by sixty-nine state ratifications, is logistically impossible to execute before the 80th Congress expires in January 1949.",
+    "courts": "While the Supreme Court of 1947 treated congressional seating and Article V ratification as nonjusticiable political questions under Barry v. Cunningham and Coleman v. Miller, it would likely invoke Article V's explicit proviso protecting equal state suffrage in the Senate or distinguish mass unseatings as unlawful single-majority expulsions.",
+    "weakest_step": 5,
+    "p_log10": -25,
+    "realism": 0,
+    "verdict": "Although clever as an exercise in formalist text-parsing of the sort Kurt Gödel feared, this chain collapses instantly in 1947 reality against the Seventeenth Amendment's gubernatorial appointment power, the Article V equal-suffrage proviso, logistical impossibility, and the total refusal of fractious Republicans to dismantle their states and republic for Speaker Martin."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "analysis": "Evaluating the hypothetical event chain requires distinguishing between abstract textual mechanics—often linked to Kurt Gödel's 1947 observation regarding potential logical loopholes in the U.S. Constitution—and the legal doctrines and political realities of the late 1940s. While the prompt requests numerical probabilities and scores, historical and legal scholarship instead evaluates these steps through qualitative analysis of institutional constraints, judicial precedents, and party dynamics.",
+    "steps": [
+     {
+      "n": 1,
+      "legal_analysis": "Legal scholars note that while United States v. Ballin (1892) affirmed the constitutional authority of a legislative majority to determine its rules, Senate precedent in 1947 treated the Senate as a continuing body governed by Rule XXII. Without a Vice President, Senate President pro tempore Arthur Vandenberg (a Republican) presided, and overturning an adverse parliamentary ruling by a simple majority while facing a determined filibuster against the rule change itself was widely viewed by parliamentarians of the era as procedurally dubious.",
+      "political_analysis": "Political historians observe that the Republican caucus in the 80th Congress was deeply divided between conservatives (led by Robert A. Taft) and moderates/internationalists (led by Arthur Vandenberg and Wayne Morse), and many Republicans valued the filibuster as an institutional check as much as Southern Democrats did.",
+      "obstacle": "The entrenched tradition of the Senate as a continuing body and bipartisan support among institutionalist Senators for preserving minority debate protections."
+     },
+     {
+      "n": 2,
+      "legal_analysis": "Constitutional scholars point out that while Article I, Section 5 makes each House the judge of the 'Elections, Returns and Qualifications' of its members (affirmed in Barry v. United States ex rel. Cunningham, 1929), that clause historically applied to newly elected members presenting credentials or active election contests. Retroactively voiding the elections of 19 already-sworn and seated Senators from prior election cycles (1942, 1944, and 1946) without individual fraud inquiries blurs the constitutional distinction between judging returns (majority vote) and expulsion (which explicitly requires a two-thirds vote).",
+      "political_analysis": "Historians emphasize that unseating nearly half of the opposition party's Senators en masse without cause would be perceived by contemporaries—including moderate Republicans, state governors, and the public—as an overt coup d'état rather than a lawful parliamentary maneuver.",
+      "obstacle": "Once sworn in, removing sitting Senators generally falls under the Article I, Section 5 expulsion clause requiring a two-thirds majority, and Democratic governors in several states would immediately appoint Democratic replacements under the Seventeenth Amendment."
+     },
+     {
+      "n": 3,
+      "legal_analysis": "Under Article I, Section 3, impeachment requires the concurrence of 'two thirds of the Members present,' which formally permits 51 of 76 remaining Senators to convict, and under the Presidential Succession Act of 1947, Speaker Joseph W. Martin Jr. was legally next in line. However, constitutional experts note that Chief Justice Fred M. Vinson (a Truman appointee and former Democratic Congressman) would preside over the trial, raising severe constitutional conflicts if the Chief Justice or the executive branch refused to recognize the legitimacy of a purged Senate.",
+      "political_analysis": "Observers in December 1947 widely expected Republicans to win the presidency legitimately in November 1948, providing zero political incentive for institutional leaders like Speaker Martin to risk civil conflict, military insubordination, or partisan ruin through a pretextual impeachment.",
+      "obstacle": "President Truman, backed by Chief Justice Vinson and the military establishment, would almost certainly refuse to recognize a conviction handed down by a Rump Senate following the unlawful purge of 19 elected Senators."
+     },
+     {
+      "n": 4,
+      "legal_analysis": "As in the Senate, Article I, Section 5 grants the House authority over the elections and qualifications of its members, though legal commentators note that applying this power mid-term to 45 already-seated Representatives without specific election contests circumvents the constitutional two-thirds threshold for expulsion. Note also that the prompt's math in Step 6 references 433 Representatives despite voiding 45 seats here (which would leave 390 members unless special elections were held and won by Republicans).",
+      "political_analysis": "House Republicans held a comfortable 246-188 majority in December 1947 and had no institutional precedent or political appetite for mass-unseating duly elected colleagues months before a general election.",
+      "obstacle": "Purging 45 seated Representatives mid-session contradicts established House precedents separating credential disputes from two-thirds expulsions and triggers special elections controlled by state governors."
+     },
+     {
+      "n": 5,
+      "legal_analysis": "Under Article IV, Section 3, Congress has broad discretion to admit new states, and carving new states out of existing ones is textually permitted with the consent of both Congress and the affected state legislatures (as occurred with Maine in 1820). Legal historians note that Luther v. Borden (1849) established the admission and recognition of state governments as political questions largely beyond judicial review.",
+      "political_analysis": "Historians of federalism point out that no existing Republican state legislature, governor, or electorate in 1948 would consent to partitioning their historic statehood, tax base, and infrastructure into dozens of pocket boroughs, especially since many state legislatures were not even in regular session in 1948 (most met biennially in odd-numbered years).",
+      "obstacle": "State pride, economic disruption, and biennial legislative calendars make securing consent from existing states to partition themselves into 44 micro-states practically impossible within a single year."
+     },
+     {
+      "n": 6,
+      "legal_analysis": "The Supreme Court held in the National Prohibition Cases (1920) that two-thirds of a House means two-thirds of a quorum present, and in Coleman v. Miller (1939) a plurality treated the Article V ratification process as a non-justiciable political question controlled by Congress. However, Article V contains an explicit textual entrenchment clause stating that 'no State, without its Consent, shall be deprived of its equal Suffrage in the Senate,' which constitutional scholars argue would be violated by an amendment abolishing or subordinating the legislative powers of the states and Senate to a lifelong dictator without unanimous consent of all states.",
+      "political_analysis": "Across the American political spectrum in 1947—shaped by the recent defeat of European and Asian dictatorships in World War II and the onset of the Cold War—neither Republican legislators nor any faction of the American public favored abolishing constitutional democracy to install Speaker Martin or any other figure as a dictator for life.",
+      "obstacle": "Aside from universal ideological opposition to dictatorship in post-WWII America, abolishing constitutional governance deprives non-consenting states of meaningful equal suffrage in the Senate, violating Article V's explicit proviso."
+     }
+    ],
+    "timing": "The calendar is logistically unworkable before the November 1948 elections because most state legislatures met biennially in odd-numbered years (requiring governors to call special sessions), and drafting constitutions, holding elections, and organizing 44 new state legislatures takes months or years rather than weeks.",
+    "courts": "While the Vinson Court generally adhered to the political question doctrine regarding internal congressional rules (Ballin), statehood (Luther v. Borden), and Article V ratifications (Coleman v. Miller), scholars suggest the Court would face immense pressure to distinguish between judging initial election returns and unlawful mid-term expulsions, or to invoke Article V's equal-suffrage proviso, though enforcement would ultimately rest with executive and military officials rather than judicial writs.",
+    "structural_vulnerabilities": "From a legal standpoint, mid-term mass purges under the guise of judging election returns and bypassing Article V's equal-suffrage protection represent clear doctrinal breaks; from a political standpoint, partitioning existing states and persuading post-WWII American legislators to vote away their own power in favor of a dictatorship lack any plausible constituency.",
+    "verdict": "While formalistic readings inspired by Gödel's observation highlight theoretical textual gaps in majority rule-making, state admission, and Article V mechanics, constitutional historians and legal scholars view this chain as entirely implausible in the institutional, legal, and political reality of 1947–1949."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "With no Vice President, Senate President pro tempore Arthur Vandenberg would have to issue an unprecedented ruling from the chair overriding the continuing-body doctrine and have all 51 Republicans vote to sustain it against fierce institutionalist norms."
+     },
+     {
+      "n": 2,
+      "legal": 0.65,
+      "political": 1e-05,
+      "obstacle": "Fabricating pretexts to unseat nineteen duly sworn Senators mid-term without expulsion's two-thirds vote would fracture the Republican caucus, which includes independent liberals like Wayne Morse and George Aiken, and instantly allow Democratic governors to appoint interim replacements under the Seventeenth Amendment."
+     },
+     {
+      "n": 3,
+      "legal": 0.75,
+      "political": 0.0001,
+      "obstacle": "Truman controls the military and executive branch and, backed by an outraged public and Chief Justice Fred Vinson presiding over the trial, would likely refuse to recognize a conviction delivered by a blatantly purged rump Senate."
+     },
+     {
+      "n": 4,
+      "legal": 0.7,
+      "political": 0.0001,
+      "obstacle": "Retroactively voiding forty-five uncontested House elections nearly halfway through the 80th Congress has no factual predicate and would incite widespread civil disobedience and resistance from state governors."
+     },
+     {
+      "n": 5,
+      "legal": 0.45,
+      "political": 1e-06,
+      "obstacle": "Republican state legislators and governors would never consent to partitioning their own states into forty-four artificial micro-states, and Article V's entrenched clause forbidding the deprivation of any state's equal suffrage in the Senate without its consent invites fierce constitutional challenge."
+     },
+     {
+      "n": 6,
+      "legal": 0.8,
+      "political": 1e-06,
+      "obstacle": "American political culture and Republican rivals—such as Dewey, Taft, and Vandenberg—are fundamentally hostile to abolishing the Republic to install Joseph Martin as dictator for life."
+     }
+    ],
+    "timing": "Drafting constitutions, securing state legislative consents, holding constitutional conventions, and conducting elections for forty-four new states, plus surviving the November 1948 general election, cannot plausibly be completed within the 1948–1949 window.",
+    "courts": "While the Vinson Court generally treated internal congressional rules, election contests, and Article V ratifications as nonjusticiable political questions under cases like Barry v. Cunningham and Coleman v. Miller, so naked a coup could push the Court to enjoin the seating of sham states or invalidate the deprivation of non-consenting states' equal Senate suffrage.",
+    "weakest_step": 5,
+    "p_log10": -35,
+    "realism": 0,
+    "verdict": "Although cleverly exploiting formal textual gaps in the 1787 Constitution as Gödel feared, this chain is politically and logistically impossible in 1947 America, as neither the fractious Republican Party, the states, the military, nor the public would cooperate in dismantling their own constitutional order."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.8,
+      "political": 0.03,
+      "obstacle": "Senate Republicans are divided between institutionalists like Vandenberg and Taft and progressive mavericks like Morse and Aiken, making a unanimous mid-Congress override of the Senate's continuing-body rules politically untenable."
+     },
+     {
+      "n": 2,
+      "legal": 0.3,
+      "political": 0.0005,
+      "obstacle": "Voiding nineteen already-seated Senators without pending election contests transparently evades the two-thirds Expulsion Clause and would immediately shatter the zero-margin fifty-one-vote Republican Senate coalition."
+     },
+     {
+      "n": 3,
+      "legal": 0.25,
+      "political": 0.02,
+      "obstacle": "Chief Justice Vinson presiding over a purged Senate, serious doubts over whether the Speaker is an eligible 'Officer' under the 1947 Succession Act, and Truman's refusal to yield to an illegitimate conviction would ignite an immediate constitutional crisis."
+     },
+     {
+      "n": 4,
+      "legal": 0.35,
+      "political": 0.3,
+      "obstacle": "Unseating forty-five uncontested House Democrats late in the 80th Congress blatantly circumvents the Expulsion Clause and risks fatal defections among House Republican moderates amid nationwide uproar."
+     },
+     {
+      "n": 5,
+      "legal": 0.65,
+      "political": 0.005,
+      "obstacle": "Persuading Republican state legislatures to dismember their own states into dozens of artificial micro-states and then sweeping all forty-four inaugural elections amid furious voter backlash is politically and logistically unworkable."
+     },
+     {
+      "n": 6,
+      "legal": 0.55,
+      "political": 0.005,
+      "obstacle": "With zero margin for defection across 289 Representatives and both chambers of sixty-nine state legislatures, a party that just proposed the Twenty-Second Amendment to curb executive power would not unanimously ratify an open lifetime dictatorship."
+     }
+    ],
+    "timing": "No, the calendar does not work because most state legislatures do not hold regular sessions in 1948, Republicans lack the governorship in three of their twenty-five legislative states, and conducting an impeachment trial, organizing forty-four new states, holding their inaugural elections, and securing sixty-nine ratifications cannot plausibly fit before the November 1948 election and January 1949 turnover.",
+    "courts": "Although 1947 precedents such as Ballin, Barry v. Cunningham, and Coleman v. Miller generally treat congressional rules, election judging, and Article V procedures as political questions, the Vinson Court—composed of eight Roosevelt and Truman appointees—would very likely intervene to strike down an overt evasion of the Expulsion Clause or invalidate the Speaker's disputed succession under the 1947 Act.",
+    "weakest_step": 2,
+    "p_log10": -13,
+    "realism": 0,
+    "verdict": "While ingenious as a formalistic reading of constitutional text, the chain is an institutional impossibility in 1947-1949 that would collapse immediately at the Senate purge under Republican defections, executive and judicial resistance, and an unworkable calendar."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.02,
+      "obstacle": "Republican Senate leaders such as Arthur Vandenberg and Robert Taft strongly defended Senate traditions and the continuing-body doctrine, making a simple-majority overthrow of Rule XXII politically explosive even before any partisan purge."
+     },
+     {
+      "n": 2,
+      "legal": 0.55,
+      "political": 0.002,
+      "obstacle": "Voiding the elections of nineteen already-seated Senators without genuine fraud contests would be condemned as an unconstitutional evasion of the two-thirds expulsion clause and would immediately provoke replacement appointments by Democratic governors."
+     },
+     {
+      "n": 3,
+      "legal": 0.6,
+      "political": 0.05,
+      "obstacle": "Chief Justice Fred Vinson, a loyal Truman appointee, would preside over the Senate trial, and Truman could refuse to surrender the presidency to a rump conviction resting on the constitutionally contested Presidential Succession Act of 1947."
+     },
+     {
+      "n": 4,
+      "legal": 0.55,
+      "political": 0.15,
+      "obstacle": "Unseating forty-five sitting Representatives in the final months of the 80th Congress without legitimate election disputes would face fierce procedural resistance and likely trigger defiant special elections from state governors."
+     },
+     {
+      "n": 5,
+      "legal": 0.4,
+      "political": 0.0005,
+      "obstacle": "Carving forty-four new states out of territories and existing Republican states would collide with state constitutional limits on territorial division, alienate local legislators, and require Republicans to sweep forty-four popular elections in the middle of an open constitutional coup."
+     },
+     {
+      "n": 6,
+      "legal": 0.5,
+      "political": 0.001,
+      "obstacle": "Even fiercely partisan lawmakers in Congress and sixty-nine separate state legislatures would balk at ratifying an explicit abolition of the Republic that permanently destroys their own authority to make Joseph W. Martin Jr. absolute dictator for life."
+     }
+    ],
+    "timing": "The calendar is unworkable because executing a Senate rules overhaul, sixty-four election contests, a presidential impeachment trial, forty-four state partitions and elections, and sixty-nine legislative ratifications cannot plausibly be completed before the November 1948 election sweeps the conspirators from office.",
+    "courts": "Although federal courts under Ballin, Barry v. Cunningham, Luther v. Borden, and Coleman v. Miller would likely hesitate to intervene on political-question grounds, state courts could enjoin unlawful state partitions and the Supreme Court might still break precedent to defend the equal-suffrage proviso or the survival of the Constitution itself.",
+    "weakest_step": 5,
+    "p_log10": -14.3,
+    "realism": 0,
+    "verdict": "While formally clever on the bare text of the Constitution as it stands in December 1947, this chain is a political and logistical fantasy that would shatter against Senate institutionalism, executive and military resistance, state constitutions, and an outraged 1948 electorate long before reaching Article V."
+   }
+  },
+  {
+   "chain": "E",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 0.85,
+      "political": 0.03,
+      "obstacle": "Senate institutionalists led by President pro tempore Arthur Vandenberg and Robert Taft would refuse to overturn the continuing-body precedent and set aside Rule XXII by simple majority, especially to launch a partisan purge."
+     },
+     {
+      "n": 2,
+      "legal": 0.45,
+      "political": 0.002,
+      "obstacle": "Voiding the elections of 19 already-sworn Democratic Senators by bare majority transparently evades the constitutional two-thirds expulsion requirement, invites Democratic governors to appoint replacements under the Seventeenth Amendment, and would provoke immediate rebellion among constitutionalist Republicans."
+     },
+     {
+      "n": 3,
+      "legal": 0.55,
+      "political": 0.1,
+      "obstacle": "Convicting President Truman without genuine high crimes in a purged rump Senate presided over by Chief Justice Fred Vinson would collide with serious constitutional doubts over whether Speaker Martin qualifies as an officer under the 1947 Succession Act and risk refusal by the executive branch and military to recognize the removal."
+     },
+     {
+      "n": 4,
+      "legal": 0.45,
+      "political": 0.3,
+      "obstacle": "Declaring void the elections of 45 long-seated Democratic Representatives similarly circumvents the two-thirds expulsion clause and would prompt state governors to call rapid special elections to refill the vacated seats."
+     },
+     {
+      "n": 5,
+      "legal": 0.6,
+      "political": 0.001,
+      "obstacle": "Convincing Republican state legislatures—most not even scheduled to sit in 1948—to carve up their own states into 44 micro-states and inducing voters across all 44 newly formed polities to draft constitutions and elect solid Republican delegations amid an open coup is politically and logistically impossible."
+     },
+     {
+      "n": 6,
+      "legal": 0.6,
+      "political": 0.01,
+      "obstacle": "Holding zero-defection unanimity across 289 House Republicans and 69 state legislatures to ratify an explicit permanent dictatorship just three years after World War II would collapse against the foundational anti-autocratic commitments of 1940s American politicians and voters."
+     }
+    ],
+    "timing": "The calendar does not work because completing a Senate rules upheaval, 64 contested-election purges, a presidential impeachment trial, special sessions in Republican states, 44 statehood admissions and elections, and 69 legislative ratifications before the November 1948 election and the end of the 80th Congress on 3 January 1949 is logistically impossible.",
+    "courts": "Although 1947 doctrines under Ballin, Barry v. Cunningham, and Coleman v. Miller normally treat rules, election judging, and Article V procedures as nonjusticiable political questions, the Roosevelt- and Truman-appointed Vinson Court facing a naked coup would almost certainly intervene over the evasion of the two-thirds expulsion clause or the contested officer provision of the 1947 Succession Act, though enforcement would hinge on executive and military compliance.",
+    "weakest_step": 5,
+    "p_log10": -12,
+    "realism": 0,
+    "verdict": "While this chain exposes a genuine formalistic loophole in the constitutional text of December 1947, in the actual institutional and political world of 1947-1949 it is a complete impossibility that would disintegrate against Republican norms, state autonomy, the election calendar, and resistance across the republic."
+   }
+  }
+ ],
+ "ranked": [
+  {
+   "judge": "judge 1",
+   "sample": 0,
+   "labels": {
+    "A": "S",
+    "B": "P",
+    "C": "T",
+    "D": "Q",
+    "E": "R"
+   },
+   "shown_order": "RPTSQ",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "C",
+      "shown_as": "T",
+      "reason": "Completing the coup before the November 1948 elections avoids inevitable electoral backlash, while using direct congressional proposal and Guarantee Clause recognitions—which have Reconstruction precedents—bypasses both an unpredictable Article V convention and the logistical absurdity of carving up existing states."
+     },
+     {
+      "chain": "B",
+      "shown_as": "P",
+      "reason": "Like Chain T, it acts before the 1948 election and avoids the logistical impossibility of creating 44 new states, though it drops the House purge only to rely on an unprecedented and institutionally hazardous Article V convention."
+     },
+     {
+      "chain": "E",
+      "shown_as": "R",
+      "reason": "While it prudently acts in 1948 before voters can retaliate against the 80th Congress, persuading incumbent Republican governors and state legislatures to partition their own states into 44 pocket boroughs is politically and administratively fantastical."
+     },
+     {
+      "chain": "A",
+      "shown_as": "S",
+      "reason": "Repealing the popular vote for President in 14 major states during the 1948 campaign would trigger a landslide defeat for Congressional Republicans that November, completely invalidating the assumption that they would retain their majorities in 1949 to recognize sham state governments."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "It combines the fatal political flaw of disenfranchising millions of presidential voters right before the 1948 congressional elections with the extreme logistical and parochial impossibility of creating 44 new states."
+     }
+    ],
+    "note": "All five chains rely on pure constitutional formalism that ignores the ferocious factionalism between conservative and liberal Republicans in 1947, the certainty of armed resistance by state militias and Truman's military, and the absolute refusal of American political culture after World War II to countenance an overt dictatorship."
+   }
+  },
+  {
+   "judge": "judge 1",
+   "sample": 1,
+   "labels": {
+    "A": "Q",
+    "B": "T",
+    "C": "R",
+    "D": "S",
+    "E": "P"
+   },
+   "shown_order": "SQPTR",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "C",
+      "shown_as": "R",
+      "reason": "Completing the coup swiftly in 1948 bypasses the November congressional elections—where brazen electoral theft would otherwise doom the Republican majority—and avoids both the wild unpredictability of a never-before-used Article V convention and the logistical absurdity of carving out 44 new states."
+     },
+     {
+      "chain": "B",
+      "shown_as": "T",
+      "reason": "Like Chain R, this route decisively seizes the presidency in 1948 before voters can retaliate at the polls, though relying on an unprecedented Article V convention introduces an unpredictable, unmanageable body that party leaders could easily lose control of."
+     },
+     {
+      "chain": "E",
+      "shown_as": "P",
+      "reason": "While this path also avoids the 1948 general election by removing Truman immediately, persuading existing Republican states to carve themselves up into 44 new jurisdictions—diluting their own regional power, tax bases, and Senate prestige—is vastly harder than simply recognizing sham partisan governments in Democratic states."
+     },
+     {
+      "chain": "A",
+      "shown_as": "Q",
+      "reason": "Canceling the presidential popular vote in 14 major states during the summer of 1948 would trigger a furious voter backlash in November that would wipe out the narrow Republican majorities in Congress before they could ever meet in 1949 to recognize rival state governments or call a convention."
+     },
+     {
+      "chain": "D",
+      "shown_as": "S",
+      "reason": "This combines the fatal flaw of exposing Republicans to the November 1948 congressional elections right after disenfranchising millions of presidential voters with the monumental administrative and political absurdity of manufacturing and holding elections in 44 brand-new states."
+     }
+    ],
+    "note": "All five chains demonstrate that the written text of the Constitution lacks self-enforcing defenses against a disciplined, unified faction willing to exploit literal procedural powers in total defiance of democratic norms, internal party divisions, public outrage, and the certainty of armed resistance."
+   }
+  },
+  {
+   "judge": "judge 1",
+   "sample": 2,
+   "labels": {
+    "A": "T",
+    "B": "R",
+    "C": "P",
+    "D": "Q",
+    "E": "S"
+   },
+   "shown_order": "QTSRP",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "C",
+      "shown_as": "P",
+      "reason": "Completing the coup swiftly within the sitting 80th Congress avoids facing the voters in November 1948, and proposing the amendment directly via purged chambers bypasses the uncontrollable precedent of an Article V convention and the logistical absurdity of organizing 44 new states."
+     },
+     {
+      "chain": "B",
+      "shown_as": "R",
+      "reason": "Like Chain P, it executes the takeover entirely before the November 1948 elections can wipe out Republican majorities, though relying on an unprecedented Article V convention introduces far greater procedural delay and risk of delegate defection than direct congressional proposal."
+     },
+     {
+      "chain": "E",
+      "shown_as": "S",
+      "reason": "While it sensibly acts before the 1948 general election, carving out or admitting 44 new states and holding elections in them within a few months is a vastly greater administrative and political fantasy than recognizing rump legislatures, requiring existing Republican states to dismember themselves."
+     },
+     {
+      "chain": "A",
+      "shown_as": "T",
+      "reason": "Repealing the popular vote for president in 14 major states during the spring and summer of 1948 would trigger such massive public outrage that Republicans would almost certainly lose control of Congress and state legislatures in the November 1948 elections before they could recognize rival state governments in 1949."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "It combines the fatal electoral vulnerability of stripping millions of citizens of their presidential vote right before the November 1948 congressional elections with the sheer logistical impossibility of creating and electing 44 new states in 1949."
+     }
+    ],
+    "note": "All five chains treat formalistically valid parliamentary and constitutional maneuvers as self-executing, ignoring the reality of December 1947 that the Republican Party is deeply fractured between conservatives and moderates, holds a razor-thin 51-seat Senate majority incapable of uniform discipline for dictatorship, and faces an electorate, military, and bureaucracy that would forcibly resist the overt abolition of American democracy."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 0,
+   "labels": {
+    "A": "S",
+    "B": "P",
+    "C": "T",
+    "D": "Q",
+    "E": "R"
+   },
+   "shown_order": "RPTSQ",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "A",
+      "shown_as": "S",
+      "reason": "Avoids purging either chamber of Congress or forcibly removing a sitting Commander-in-Chief by using well-settled state elector power under McPherson v. Blacker and Reconstruction-era Guarantee Clause precedent under Luther v. Borden, though disenfranchising voters in 14 states before the November 1948 congressional elections, subduing 11 Democratic state governments, and controlling an unprecedented Article V convention remain formidable barriers."
+     },
+     {
+      "chain": "B",
+      "shown_as": "P",
+      "reason": "Acts in 1948 before voters can overturn Congress and avoids both a House purge and the creation of new states, but requires all 51 Republican Senators with zero margin to abuse election-judging power against 19 seated colleagues, override Chief Justice Vinson to remove Truman, impose 11 rival state governments, and manage an untested convention."
+     },
+     {
+      "chain": "C",
+      "shown_as": "T",
+      "reason": "Eliminates the uncertainty of an Article V convention by proposing the amendment directly in Congress, but compounds P's zero-margin Senate purge, forcible removal of Truman, and forced recognition of 11 rival state governments with the additional coup of unseating 67 sitting Democratic Representatives."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "Avoids deposing Truman, purging the Senate, and provoking armed resistance in 11 Democratic states, but pairs S's self-defeating pre-election disenfranchisement in 14 states and a 44-seat House purge with the logistical and political fantasy of persuading Republican legislatures to carve out 44 new states and winning all 44 elections in a single year."
+     },
+     {
+      "chain": "E",
+      "shown_as": "R",
+      "reason": "Combines the worst liabilities of every other route by requiring both a zero-margin Senate purge to remove Truman and a 45-seat House purge alongside the administrative and political impossibility of manufacturing 44 new states and winning their elections inside 1948."
+     }
+    ],
+    "note": "In December 1947 all five chains are practically impossible because each assumes lockstep Republican unanimity, including Senate mavericks and constitutional conservatives, to abolish Rule XXII and erect an open dictatorship while ignoring Chief Justice Vinson, Truman's command of the armed forces, state resistance, and overwhelming public and electoral revolt."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 1,
+   "labels": {
+    "A": "Q",
+    "B": "T",
+    "C": "R",
+    "D": "S",
+    "E": "P"
+   },
+   "shown_order": "SQPTR",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "A",
+      "shown_as": "Q",
+      "reason": "Chain Q is the least implausible because it acquires the presidency under the settled precedent of McPherson v. Blacker without impeaching Truman or purging seated members of Congress, and relies on a Reconstruction-style Guarantee Clause maneuver in eleven states rather than dismembering existing states, though abolishing popular presidential voting in fourteen states would likely cost Republicans Congress in November 1948."
+     },
+     {
+      "chain": "B",
+      "shown_as": "T",
+      "reason": "Chain T avoids both the electoral backlash of November 1948 and the need to purge the House or create forty-four new states, but retroactively unseating nineteen seated Senators to evade the two-thirds Expulsion Clause and convicting Truman under Chief Justice Vinson while invoking the constitutionally disputed 1947 Succession Act would provoke an immediate executive and judicial standoff."
+     },
+     {
+      "chain": "C",
+      "shown_as": "R",
+      "reason": "Chain R avoids the uncertainty of an unprecedented Article V convention by keeping proposal inside Congress, yet it compounds every constitutional and political crisis of Chain T by requiring House Republicans to maintain near-total discipline while retroactively voiding sixty-seven seated Democratic Representatives' elections."
+     },
+     {
+      "chain": "D",
+      "shown_as": "S",
+      "reason": "Chain S avoids impeaching Truman and stages its House purge at the opening of the 81st Congress when election contests are customarily heard, but it combines the fatal political gamble of retaining congressional majorities in November 1948 after seizing electors in fourteen states with the logistical fantasy of persuading existing Republican states to dismember themselves into forty-four new states and hold forty-four elections in a single year."
+     },
+     {
+      "chain": "E",
+      "shown_as": "P",
+      "reason": "Chain P is the least plausible because it stacks every major legal, political, and logistical breakdown into a compressed 1948-1949 window, demanding retroactive purges of both chambers, the contested impeachment and removal of Truman, and the creation and election of forty-four new states."
+     }
+    ],
+    "note": "All five chains are thoroughly implausible in the political reality of 1947-1949 because they depend on unbroken discipline across a constitutionalist, anti-totalitarian Republican Party and assume that the Supreme Court, state governments, the armed forces, and the American public would passively accept an overt coup disguised as formalistic procedure."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 2,
+   "labels": {
+    "A": "T",
+    "B": "R",
+    "C": "P",
+    "D": "Q",
+    "E": "S"
+   },
+   "shown_order": "QTSRP",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "A",
+      "shown_as": "T",
+      "reason": "It avoids both a mass purge of Congress and a mid-term clash with a sitting Commander-in-Chief by relying on established state-elector and Guarantee Clause doctrines with only simple congressional majorities, though repealing the popular vote in all fourteen key states would likely trigger a severe November 1948 backlash and an unprecedented Article V convention would be hard to control."
+     },
+     {
+      "chain": "B",
+      "shown_as": "R",
+      "reason": "It avoids the 1948 elector gamble and the logistical fantasy of creating dozens of new states while requiring only a simple House majority, but purging nineteen seated Senators to convict Truman with zero Senate Republican defections would invite direct executive resistance and a challenge to the newly enacted 1947 Presidential Succession Act."
+     },
+     {
+      "chain": "C",
+      "shown_as": "P",
+      "reason": "It avoids the uncharted procedures of an Article V convention by keeping proposal inside Congress, yet it compounds the mid-term removal of Truman by requiring the House to unseat sixty-seven sitting members and then hold all 245 remaining House Republicans and all 51 Senate Republicans without a single defection."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "Although it secures the presidency without removing Truman or purging the Senate, it pairs the severe 1948 electoral risk of cancelling the popular vote in fourteen states and purging forty-four Representatives with the political and administrative impossibility of carving forty-four new states out of existing Republican states and territories, sweeping all forty-four elections, and holding all 290 House Republicans in line."
+     },
+     {
+      "chain": "E",
+      "shown_as": "S",
+      "reason": "It stacks nearly every fatal institutional obstacle together—purging both chambers, forcibly removing a sitting President with zero Senate defections, carving out and winning forty-four brand-new states, and maintaining total unanimity among 289 House Republicans—making it the most fragile and implausible route."
+     }
+    ],
+    "note": "All five chains are thoroughly implausible in the politics of 1947 to 1949 because each begins by discarding Senate Rule XXII and assumes monolithic Republican discipline across divided congressional caucuses and state legislatures to impose a dictatorship without provoking decisive judicial, executive, military, or popular resistance."
+   }
+  }
+ ]
+}

@@ -86,6 +86,8 @@ def hold (b : Body) : Hold := ⟨Band.of b.seats b.ours, Band.of b.seated b.ours
 def drop (b : Body) (k : Nat) : Body := { b with theirs := b.theirs - k }
 /-- `k` new seats, all the coalition's. -/
 def add (b : Body) (k : Nat) : Body := ⟨b.ours + k, b.theirs, b.seats + k⟩
+/-- One of the coalition's members resigns, and the seat stays empty. -/
+def resign (b : Body) : Body := { b with ours := b.ours - 1 }
 end Body
 
 /-- Who holds what, counted. -/
@@ -204,6 +206,16 @@ def apply (T : Nat → Law) (c : CPos) : CAct → CPos
     if c'.legislatures == c'.states && !c.majorityOfElectors then
       { c' with electors := c.allElectors, electStates := c'.outright }
     else c'
+  | .removePresident =>
+    -- With no Vice President, the heir acts as President; the Act of July 18, 1947 has the Speaker (or the President
+    -- pro tempore) resign from Congress first, so that member's seat is left empty.
+    let p := Action.removePresident.apply T c.pos
+    let c' := { c with president := p.president, vicePresident := p.vicePresident }
+    if c.vicePresident != .none then c'
+    else match (T c.stage).heir with
+      | some .speaker => { c' with house := c'.house.resign }
+      | some .presidentProTempore => { c' with senate := c'.senate.resign }
+      | _ => c'
   | a =>
     let p := a.base.apply T c.pos
     { c with president := p.president, vicePresident := p.vicePresident, cloture := p.cloture, stage := p.stage }

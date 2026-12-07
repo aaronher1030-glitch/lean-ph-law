@@ -15,3 +15,4 @@ import Godel.Kernel.Search
 import Godel.Routes
 import Godel.Kernel.Weight
 import Godel.Weighted
+import Godel.Theory
