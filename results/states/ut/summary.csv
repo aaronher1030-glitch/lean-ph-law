@@ -1,0 +1,8 @@
+family,kind,basis,count
+structure,designationGap,mechanical,23
+structure,designationGap,proved,144
+structure,duplicateDesignation,proved,340
+structure,unbalancedParens,mechanical,7
+structure,unbalancedParens,proved,80
+text,compilerFlagged,mechanical,1
+text,typo,mechanical,49

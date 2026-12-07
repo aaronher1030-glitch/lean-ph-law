@@ -1,0 +1,105 @@
+import States.UT.Admin.TR698.S0
+import States.UT.Code.T15A.S0
+import States.UT.Code.T41.S1
+import States.UT.Code.T52.S0
+import States.UT.Code.T53.S0
+import States.UT.Code.T53.S1
+import States.UT.Code.T53.S2
+import States.UT.Code.T53G.S1
+import States.UT.Code.T58.S0
+import States.UT.Code.T63G.S0
+import States.UT.Code.T77.S2
+
+namespace States.UT.Admin.TR698.Refs0
+open UsLaw States.UT.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sR698-1-1», "1", some 0⟩, ⟨States.UT.Code.T63G.«s63G-4-503», "", none⟩⟩,
+  ⟨⟨«sR698-1-2», "1", some 0⟩, ⟨States.UT.Code.T63G.«s63G-4-103», "", none⟩⟩,
+  ⟨⟨«sR698-1-2», "1/d", some 4⟩, ⟨States.UT.Code.T63G.«s63G-3-102», "", none⟩⟩,
+  ⟨⟨«sR698-1-5», "", none⟩, ⟨States.UT.Code.T63G.«s63G-4-207», "", none⟩⟩,
+  ⟨⟨«sR698-1-5», "", none⟩, ⟨«sR698-1-3», "", none⟩⟩,
+  ⟨⟨«sR698-1-6», "2", some 4⟩, ⟨States.UT.Code.T63G.«s63G-4-503», "6", some 16⟩⟩,
+  ⟨⟨«sR698-1-6», "3", some 5⟩, ⟨States.UT.Code.T63G.«s63G-4-503», "6", some 16⟩⟩,
+  ⟨⟨«sR698-1-6», "3/a", some 6⟩, ⟨«sR698-1-5», "", none⟩⟩,
+  ⟨⟨«sR698-1-6», "3/b", some 7⟩, ⟨«sR698-1-5», "", none⟩⟩,
+  ⟨⟨«sR698-2-4», "", none⟩, ⟨«sR698-2-5», "", none⟩⟩,
+  ⟨⟨«sR698-4-1», "", none⟩, ⟨States.UT.Code.T53.«s53-19-103», "", none⟩⟩,
+  ⟨⟨«sR698-4-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-1-102», "", none⟩⟩,
+  ⟨⟨«sR698-4-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-13-103», "", none⟩⟩,
+  ⟨⟨«sR698-4-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-19-102», "", none⟩⟩,
+  ⟨⟨«sR698-4-4», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-19-201», "4", some 7⟩⟩,
+  ⟨⟨«sR698-4-5», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-19-202», "", none⟩⟩,
+  ⟨⟨«sR698-4-6», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-19-302», "", none⟩⟩,
+  ⟨⟨«sR698-4-6», "6", some 5⟩, ⟨States.UT.Code.T63G.«s63G-4-206», "", none⟩⟩,
+  ⟨⟨«sR698-4-7», "2", some 1⟩, ⟨«sR698-4-5», "", none⟩⟩,
+  ⟨⟨«sR698-4-8», "2", some 1⟩, ⟨States.UT.Code.T53.«s53-19-204», "", none⟩⟩,
+  ⟨⟨«sR698-4-8», "5", some 7⟩, ⟨«sR698-4-5», "", none⟩⟩,
+  ⟨⟨«sR698-4-9», "14", some 13⟩, ⟨States.UT.Code.T77.«s77-9-3», "", none⟩⟩,
+  ⟨⟨«sR698-4-10», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-6-202», "4/a", some 13⟩⟩,
+  ⟨⟨«sR698-4-10», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-6-205», "1/a", some 1⟩⟩,
+  ⟨⟨«sR698-4-10», "3", some 2⟩, ⟨States.UT.Code.T53.«s53-6-202», "4/a", some 13⟩⟩,
+  ⟨⟨«sR698-4-10», "6/g/i", some 13⟩, ⟨States.UT.Code.T53.«s53-6-211», "", none⟩⟩,
+  ⟨⟨«sR698-4-10», "7", some 17⟩, ⟨States.UT.Code.T53.«s53-10-202», "2", some 5⟩⟩,
+  ⟨⟨«sR698-4-10», "9", some 19⟩, ⟨States.UT.Code.T53.«s53-6-211», "", none⟩⟩,
+  ⟨⟨«sR698-5-2», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-702», "2", some 6⟩⟩,
+  ⟨⟨«sR698-5-5», "5", some 17⟩, ⟨«sR698-5-4», "2", some 1⟩⟩,
+  ⟨⟨«sR698-5-5», "5", some 17⟩, ⟨«sR698-5-4», "4", some 22⟩⟩,
+  ⟨⟨«sR698-5-6», "1", some 0⟩, ⟨States.UT.Code.T63G.«s63G-4-201», "", none⟩⟩,
+  ⟨⟨«sR698-5-6», "4", some 7⟩, ⟨States.UT.Code.T63G.«s63G-4-203», "", none⟩⟩,
+  ⟨⟨«sR698-5-6», "5", some 8⟩, ⟨States.UT.Code.T63G.«s63G-4-302», "", none⟩⟩,
+  ⟨⟨«sR698-5-6», "6", some 9⟩, ⟨States.UT.Code.T63G.«s63G-4-402», "", none⟩⟩,
+  ⟨⟨«sR698-7-2», "", none⟩, ⟨States.UT.Code.T41.«s41-6a-310», "", none⟩⟩,
+  ⟨⟨«sR698-7-2», "", none⟩, ⟨States.UT.Code.T53.«s53-1-108», "1/c", some 3⟩⟩,
+  ⟨⟨«sR698-7-3», "1", some 0⟩, ⟨States.UT.Code.T41.«s41-6a-102», "", none⟩⟩,
+  ⟨⟨«sR698-7-3», "2/a", some 2⟩, ⟨States.UT.Code.T41.«s41-6a-212», "2", some 3⟩⟩,
+  ⟨⟨«sR698-8-2», "", none⟩, ⟨States.UT.Code.T53.«s53-17-301», "", none⟩⟩,
+  ⟨⟨«sR698-8-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-17-102», "", none⟩⟩,
+  ⟨⟨«sR698-8-3», "2/b", some 3⟩, ⟨States.UT.Code.T53.«s53-17-102», "", none⟩⟩,
+  ⟨⟨«sR698-8-4», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-17-301», "", none⟩⟩,
+  ⟨⟨«sR698-8-4», "2", some 4⟩, ⟨«sR698-8-4», "1", some 0⟩⟩,
+  ⟨⟨«sR698-8-6», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-17-201», "", none⟩⟩,
+  ⟨⟨«sR698-8-6», "2", some 1⟩, ⟨«sR698-8-6», "1", some 0⟩⟩,
+  ⟨⟨«sR698-8-6», "5", some 8⟩, ⟨«sR698-8-4», "", none⟩⟩,
+  ⟨⟨«sR698-8-7», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-17-201», "", none⟩⟩,
+  ⟨⟨«sR698-8-7», "2", some 5⟩, ⟨«sR698-8-7», "1", some 0⟩⟩,
+  ⟨⟨«sR698-9-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-1-102», "", none⟩⟩,
+  ⟨⟨«sR698-10-1», "", none⟩, ⟨States.UT.Code.T52.«s52-4-207», "", none⟩⟩,
+  ⟨⟨«sR698-10-3», "1", some 0⟩, ⟨States.UT.Code.T52.«s52-4-103», "", none⟩⟩,
+  ⟨⟨«sR698-11-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-1-102», "", none⟩⟩,
+  ⟨⟨«sR698-11-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-10-102», "", none⟩⟩,
+  ⟨⟨«sR698-11-3», "2/a", some 2⟩, ⟨States.UT.Code.T53.«s53-10-201», "", none⟩⟩,
+  ⟨⟨«sR698-11-4», "2", some 4⟩, ⟨«sR698-11-5», "", none⟩⟩,
+  ⟨⟨«sR698-12-1», "", none⟩, ⟨States.UT.Code.T53.«s53-17a-101», "", none⟩⟩,
+  ⟨⟨«sR698-12-2», "", none⟩, ⟨States.UT.Code.T53.«s53-17a-101», "", none⟩⟩,
+  ⟨⟨«sR698-12-3», "", none⟩, ⟨States.UT.Code.T53.«s53-17a-101», "", none⟩⟩,
+  ⟨⟨«sR698-12-5», "1/a", some 1⟩, ⟨States.UT.Code.T53.«s53-17a-101», "", none⟩⟩,
+  ⟨⟨«sR698-12-5», "3/c", some 7⟩, ⟨States.UT.Code.T53.«s53-17a-101», "6", some 25⟩⟩,
+  ⟨⟨«sR698-13-1», "", none⟩, ⟨States.UT.Code.T53.«s53-22-102», "", none⟩⟩,
+  ⟨⟨«sR698-13-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-1-102», "", none⟩⟩,
+  ⟨⟨«sR698-13-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-22-101», "", none⟩⟩,
+  ⟨⟨«sR698-13-3», "2/i", some 12⟩, ⟨States.UT.Code.T53G.«s53G-9-205.1», "", none⟩⟩,
+  ⟨⟨«sR698-13-5», "1", some 0⟩, ⟨«sR698-13-4», "", none⟩⟩,
+  ⟨⟨«sR698-13-5», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-22-102», "", none⟩⟩,
+  ⟨⟨«sR698-13-6», "2", some 1⟩, ⟨States.UT.Code.T15A.«s15A-5-103», "", none⟩⟩,
+  ⟨⟨«sR698-13-6», "3", some 2⟩, ⟨«sR698-13-6», "2", some 1⟩⟩,
+  ⟨⟨«sR698-13-9», "1", some 0⟩, ⟨«sR698-13-4», "", none⟩⟩,
+  ⟨⟨«sR698-13-9», "2", some 5⟩, ⟨«sR698-13-9», "1", some 0⟩⟩,
+  ⟨⟨«sR698-13-9», "2/c", some 8⟩, ⟨«sR698-13-9», "2/b", some 7⟩⟩,
+  ⟨⟨«sR698-13-9», "2/c", some 8⟩, ⟨States.UT.Code.T53.«s53-1-108», "", none⟩⟩,
+  ⟨⟨«sR698-13-10», "", none⟩, ⟨States.UT.Code.T53.«s53-22-105», "", none⟩⟩,
+  ⟨⟨«sR698-13-14», "2", some 1⟩, ⟨States.UT.Code.T63G.«s63G-4-202», "", none⟩⟩,
+  ⟨⟨«sR698-13-15», "2", some 1⟩, ⟨States.UT.Code.T63G.«s63G-4-204», "", none⟩⟩,
+  ⟨⟨«sR698-13-16», "3", some 4⟩, ⟨States.UT.Code.T63G.«s63G-4-206», "", none⟩⟩,
+  ⟨⟨«sR698-13-20», "2", some 1⟩, ⟨States.UT.Code.T63G.«s63G-4-401», "", none⟩⟩,
+  ⟨⟨«sR698-13-20», "2", some 1⟩, ⟨States.UT.Code.T63G.«s63G-4-403», "", none⟩⟩,
+  ⟨⟨«sR698-14-2», "", none⟩, ⟨States.UT.Code.T53.«s53-30-201», "", none⟩⟩,
+  ⟨⟨«sR698-14-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-1-102», "", none⟩⟩,
+  ⟨⟨«sR698-14-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-30-101», "", none⟩⟩,
+  ⟨⟨«sR698-14-4», "", none⟩, ⟨States.UT.Code.T53.«s53-30-201», "1", some 0⟩⟩,
+  ⟨⟨«sR698-14-4», "1", some 0⟩, ⟨States.UT.Code.T58.«s58-22-302», "2", some 9⟩⟩,
+  ⟨⟨«sR698-14-6», "", none⟩, ⟨«sR698-14-4», "8", some 9⟩⟩,
+  ⟨⟨«sR698-14-7», "", none⟩, ⟨States.UT.Code.T53.«s53-30-301», "1", some 0⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.UT.Admin.TR698.Refs0

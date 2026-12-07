@@ -1,0 +1,65 @@
+import States.UT.Admin.TR704.S0
+import States.UT.Code.T53.S0
+import States.UT.Code.T63G.S0
+
+namespace States.UT.Admin.TR704.Refs0
+open UsLaw States.UT.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«sR704-1-2», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-1102», "7", some 32⟩⟩,
+  ⟨⟨«sR704-1-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-1102», "", none⟩⟩,
+  ⟨⟨«sR704-1-3», "2/a", some 2⟩, ⟨States.UT.Code.T53.«s53-2a-1103», "", none⟩⟩,
+  ⟨⟨«sR704-1-3», "2/b", some 3⟩, ⟨States.UT.Code.T53.«s53-2a-103», "", none⟩⟩,
+  ⟨⟨«sR704-1-3», "2/c", some 4⟩, ⟨States.UT.Code.T53.«s53-2a-1102», "1", some 0⟩⟩,
+  ⟨⟨«sR704-1-3», "2/c", some 4⟩, ⟨«sR704-1-5», "", none⟩⟩,
+  ⟨⟨«sR704-1-5», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-1104», "", none⟩⟩,
+  ⟨⟨«sR704-2-2», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-104», "", none⟩⟩,
+  ⟨⟨«sR704-2-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-102», "", none⟩⟩,
+  ⟨⟨«sR704-2-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-203», "", none⟩⟩,
+  ⟨⟨«sR704-2-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-302», "", none⟩⟩,
+  ⟨⟨«sR704-2-3», "2/e", some 6⟩, ⟨States.UT.Code.T53.«s53-2a-402», "", none⟩⟩,
+  ⟨⟨«sR704-2-3», "2/z", some 27⟩, ⟨States.UT.Code.T53.«s53-2a-302», "2", some 14⟩⟩,
+  ⟨⟨«sR704-2-3», "2/cc", some 30⟩, ⟨States.UT.Code.T53.«s53-2a-301», "", none⟩⟩,
+  ⟨⟨«sR704-2-4», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-206», "", none⟩⟩,
+  ⟨⟨«sR704-2-4», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-208», "", none⟩⟩,
+  ⟨⟨«sR704-2-5», "1/d", some 4⟩, ⟨«sR704-2-5», "1/c", some 3⟩⟩,
+  ⟨⟨«sR704-2-10», "3/b", some 16⟩, ⟨«sR704-2-10», "3", some 14⟩⟩,
+  ⟨⟨«sR704-2-10», "3/b", some 16⟩, ⟨«sR704-2-10», "4", some 18⟩⟩,
+  ⟨⟨«sR704-2-10», "4", some 18⟩, ⟨«sR704-2-10», "3", some 14⟩⟩,
+  ⟨⟨«sR704-2-10», "5", some 26⟩, ⟨«sR704-2-10», "4", some 18⟩⟩,
+  ⟨⟨«sR704-2-10», "7/a", some 32⟩, ⟨«sR704-2-10», "7", some 31⟩⟩,
+  ⟨⟨«sR704-2-10», "7/b/iii", some 36⟩, ⟨«sR704-2-10», "4/a", some 19⟩⟩,
+  ⟨⟨«sR704-2-10», "7/f", some 40⟩, ⟨States.UT.Code.T63G.«s63G-4-202», "", none⟩⟩,
+  ⟨⟨«sR704-2-11», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-308», "", none⟩⟩,
+  ⟨⟨«sR704-3-1», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-609», "", none⟩⟩,
+  ⟨⟨«sR704-3-2», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-607», "", none⟩⟩,
+  ⟨⟨«sR704-3-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-102», "", none⟩⟩,
+  ⟨⟨«sR704-3-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-203», "", none⟩⟩,
+  ⟨⟨«sR704-3-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-602», "", none⟩⟩,
+  ⟨⟨«sR704-3-3», "2", some 1⟩, ⟨«sR704-3-3», "1", some 0⟩⟩,
+  ⟨⟨«sR704-3-3», "2/b", some 3⟩, ⟨States.UT.Code.T53.«s53-2a-602», "", none⟩⟩,
+  ⟨⟨«sR704-3-4», "1/c/ii", some 5⟩, ⟨States.UT.Code.T53.«s53-2a-605», "", none⟩⟩,
+  ⟨⟨«sR704-3-5», "1/b", some 2⟩, ⟨States.UT.Code.T53.«s53-2a-607», "", none⟩⟩,
+  ⟨⟨«sR704-3-5», "1/b", some 2⟩, ⟨States.UT.Code.T53.«s53-2a-608», "", none⟩⟩,
+  ⟨⟨«sR704-3-6», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-609», "2", some 1⟩⟩,
+  ⟨⟨«sR704-3-6», "1/e", some 5⟩, ⟨States.UT.Code.T53.«s53-2a-608», "", none⟩⟩,
+  ⟨⟨«sR704-3-8», "2", some 1⟩, ⟨States.UT.Code.T53.«s53-2a-608», "", none⟩⟩,
+  ⟨⟨«sR704-3-9», "2", some 1⟩, ⟨«sR704-3-9», "1", some 0⟩⟩,
+  ⟨⟨«sR704-4-1», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-1305», "", none⟩⟩,
+  ⟨⟨«sR704-4-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-102», "", none⟩⟩,
+  ⟨⟨«sR704-4-3», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-1301», "", none⟩⟩,
+  ⟨⟨«sR704-4-3», "2/d", some 5⟩, ⟨States.UT.Code.T53.«s53-2a-602», "", none⟩⟩,
+  ⟨⟨«sR704-4-4», "2", some 1⟩, ⟨«sR704-4-6», "", none⟩⟩,
+  ⟨⟨«sR704-4-8», "2/a", some 5⟩, ⟨States.UT.Code.T53.«s53-2a-1304», "1/a", some 1⟩⟩,
+  ⟨⟨«sR704-4-8», "2/c", some 7⟩, ⟨«sR704-4-12», "", none⟩⟩,
+  ⟨⟨«sR704-4-9», "1", some 0⟩, ⟨«sR704-4-7», "2", some 11⟩⟩,
+  ⟨⟨«sR704-4-9», "2/c", some 6⟩, ⟨«sR704-4-12», "", none⟩⟩,
+  ⟨⟨«sR704-4-10», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-1302», "", none⟩⟩,
+  ⟨⟨«sR704-4-10», "", none⟩, ⟨States.UT.Code.T53.«s53-2a-1305», "", none⟩⟩,
+  ⟨⟨«sR704-4-11», "3", some 2⟩, ⟨States.UT.Code.T53.«s53-2a-1302», "7", some 20⟩⟩,
+  ⟨⟨«sR704-4-12», "1", some 0⟩, ⟨States.UT.Code.T53.«s53-2a-1304», "", none⟩⟩,
+  ⟨⟨«sR704-4-12», "1/a", some 1⟩, ⟨States.UT.Code.T53.«s53-2a-602», "", none⟩⟩,
+  ⟨⟨«sR704-4-12», "2/a", some 5⟩, ⟨States.UT.Code.T53.«s53-2a-602», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.UT.Admin.TR704.Refs0

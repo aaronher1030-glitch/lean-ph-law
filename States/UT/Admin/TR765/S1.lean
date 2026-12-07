@@ -1,0 +1,56 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.UT.Admin.TR765
+open UsLaw
+
+noncomputable def «sR765-628-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-1", .inForce, []⟩
+noncomputable def «sR765-628-2» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-2", .inForce, []⟩
+noncomputable def «sR765-628-3» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-628-4» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «sR765-628-5» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/i", .inForce), ("4/a/ii", .inForce), ("4/a/iii", .inForce), ("4/a/iv", .inForce), ("4/b", .inForce), ("4/b/i", .inForce), ("4/b/ii", .inForce), ("4/b/iii", .inForce), ("4/b/iv", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «sR765-628-6» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «sR765-628-7» : Sec := ⟨"/us/ut/admin/tR765/sR765-628-7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-800-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-800-1", .inForce, [("1", .inForce), ("2", .inForce), ("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce)]⟩
+noncomputable def «sR765-800-5» : Sec := ⟨"/us/ut/admin/tR765/sR765-800-5", .inForce, [("1", .inForce), ("2", .inForce), ("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/i", .inForce), ("1/b/ii", .inForce), ("1/b/iii", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/e/i", .inForce), ("1/e/ii", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/g/i", .inForce), ("1/g/ii", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("1/k", .inForce), ("1/l", .inForce), ("1/m", .inForce), ("1/m/i", .inForce), ("1/m/ii", .inForce), ("1/m/iii", .inForce)]⟩
+noncomputable def «sR765-802-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-802-1", .inForce, []⟩
+noncomputable def «sR765-802-2» : Sec := ⟨"/us/ut/admin/tR765/sR765-802-2", .inForce, []⟩
+noncomputable def «sR765-802-3» : Sec := ⟨"/us/ut/admin/tR765/sR765-802-3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «sR765-802-4» : Sec := ⟨"/us/ut/admin/tR765/sR765-802-4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/d/i", .inForce), ("1/d/ii", .inForce)]⟩
+noncomputable def «sR765-901-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-1", .inForce, []⟩
+noncomputable def «sR765-901-10» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-10", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("1/i", .inForce), ("1/j", .inForce), ("1/k", .inForce), ("1/l", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce)]⟩
+noncomputable def «sR765-901-2» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-2", .inForce, []⟩
+noncomputable def «sR765-901-3» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-3", .inForce, []⟩
+noncomputable def «sR765-901-4» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «sR765-901-5» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/i", .inForce), ("3/ii", .inForce), ("3/iii", .inForce), ("3/iv", .inForce)]⟩
+noncomputable def «sR765-901-6» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-901-7» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-901-8» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)]⟩
+noncomputable def «sR765-901-9» : Sec := ⟨"/us/ut/admin/tR765/sR765-901-9", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce)]⟩
+noncomputable def «sR765-902-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-1", .inForce, []⟩
+noncomputable def «sR765-902-10» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-10", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("4", .inForce)]⟩
+noncomputable def «sR765-902-11» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-11", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce)]⟩
+noncomputable def «sR765-902-2» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «sR765-902-3» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-3", .inForce, []⟩
+noncomputable def «sR765-902-4» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce)]⟩
+noncomputable def «sR765-902-5» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/b/i", .inForce), ("6/b/ii", .inForce), ("6/b/iii", .inForce), ("6/b/iv", .inForce), ("6/b/v", .inForce), ("6/c", .inForce), ("7", .inForce)]⟩
+noncomputable def «sR765-902-6» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/f/i", .inForce), ("3/f/ii", .inForce), ("3/f/iii", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("4/g", .inForce), ("4/h", .inForce), ("4/i", .inForce), ("5", .inForce)]⟩
+noncomputable def «sR765-902-7» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-7", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/i", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("3/f", .inForce), ("3/g", .inForce), ("3/g/i", .inForce), ("3/g/ii", .inForce), ("3/g/iii", .inForce), ("3/g/iv", .inForce), ("3/g/v", .inForce), ("3/g/vi", .inForce), ("3/h", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-902-8» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-902-9» : Sec := ⟨"/us/ut/admin/tR765/sR765-902-9", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-905-1» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-1", .inForce, []⟩
+noncomputable def «sR765-905-2» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-2", .inForce, []⟩
+noncomputable def «sR765-905-3» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «sR765-905-4» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/b/i", .inForce), ("5/b/ii", .inForce), ("5/b/iii", .inForce), ("5/b/iv", .inForce), ("5/b/v", .inForce), ("5/b/vi", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «sR765-905-5» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «sR765-905-6» : Sec := ⟨"/us/ut/admin/tR765/sR765-905-6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+
+namespace S1
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«sR765-628-1», «sR765-628-2», «sR765-628-3», «sR765-628-4», «sR765-628-5», «sR765-628-6», «sR765-628-7», «sR765-800-1», «sR765-800-5», «sR765-802-1», «sR765-802-2», «sR765-802-3», «sR765-802-4», «sR765-901-1», «sR765-901-10», «sR765-901-2», «sR765-901-3», «sR765-901-4», «sR765-901-5», «sR765-901-6», «sR765-901-7», «sR765-901-8», «sR765-901-9», «sR765-902-1», «sR765-902-10», «sR765-902-11», «sR765-902-2», «sR765-902-3», «sR765-902-4», «sR765-902-5», «sR765-902-6», «sR765-902-7», «sR765-902-8», «sR765-902-9», «sR765-905-1», «sR765-905-2», «sR765-905-3», «sR765-905-4», «sR765-905-5», «sR765-905-6»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ut/admin/tR765/sR765-", "/us/ut/admin/tR765/sR765-627-9", "", secs,
+  [⟨"628", ["628-1", "628-2", "628-3", "628-4", "628-5", "628-6", "628-7"]⟩, ⟨"800", ["800-1", "800-5"]⟩, ⟨"802", ["802-1", "802-2", "802-3", "802-4"]⟩, ⟨"901", ["901-1", "901-10", "901-2", "901-3", "901-4", "901-5", "901-6", "901-7", "901-8", "901-9"]⟩, ⟨"902", ["902-1", "902-10", "902-11", "902-2", "902-3", "902-4", "902-5", "902-6", "902-7", "902-8", "902-9"]⟩, ⟨"905", ["905-1", "905-2", "905-3", "905-4", "905-5", "905-6"]⟩], by decide +kernel⟩
+end S1
+
+end States.UT.Admin.TR765
