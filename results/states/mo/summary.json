@@ -1,0 +1,67 @@
+{
+ "state": "mo",
+ "name": "Missouri",
+ "sections": 41153,
+ "sections_in_force": 30684,
+ "subdivisions": 136506,
+ "references_proved": 52968,
+ "references_section_level": 326,
+ "rules": 0,
+ "faults": 805,
+ "by_family": {
+  "reference": 0,
+  "structure": 7,
+  "text": 798,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 7,
+  "mechanical": 798,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 6
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 798
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://revisor.mo.gov/main/Home.aspx",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Revised Statutes of Missouri as published by the Missouri Revisor of Statutes, December 2026",
+   "notes": "one full-text page per chapter (ViewChapter.aspx?chapter=N) and the repealers/transfers index (OneChapter.aspx?chapter=N&rt=y)"
+  },
+  {
+   "corpus": "const",
+   "url": "https://revisor.mo.gov/main/Home.aspx?constit=y",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Missouri Constitution as published by the Missouri Revisor of Statutes, December 2026",
+   "notes": "one page per article (ViewChapter.aspx?chapter=<article>&constit=y)"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "Code of State Regulations (sos.mo.gov/adrules/csr): rule text only as one PDF per chapter; no HTML, XML or bulk source"
+  }
+ ]
+}

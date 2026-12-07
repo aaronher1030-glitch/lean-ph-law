@@ -1,0 +1,14 @@
+import States.MO.Code.TXI.C0
+import States.MO.Code.TXI.Index
+import States.MO.Code.TXI.R0
+import States.MO.Code.TXI.R1
+import States.MO.Code.TXI.R2
+import States.MO.Code.TXI.S0
+import States.MO.Code.TXI.S1
+import States.MO.Code.TXI.S2
+import States.MO.Code.TXI.S3
+import States.MO.Code.TXI.S4
+import States.MO.Code.TXI.S5
+import States.MO.Code.TXI.S6
+import States.MO.Code.TXI.S7
+import States.MO.Code.TXI.S8

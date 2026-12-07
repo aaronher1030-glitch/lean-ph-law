@@ -1,0 +1,97 @@
+{
+ "structure_rederived": {
+  "sections": 30684,
+  "agree": 30631,
+  "share": 0.9983,
+  "examples": [
+   "/us/mo/code/tXL/s643.600",
+   "/us/mo/code/tVI/s70.327",
+   "/us/mo/code/tX/s137.1055",
+   "/us/mo/code/tXII/s195.017",
+   "/us/mo/code/tXXVII/s427.300",
+   "/us/mo/const/tVIII/s23",
+   "/us/mo/code/tXXIV/s374.352",
+   "/us/mo/code/tXXII/s324.128",
+   "/us/mo/code/tV/s44.415",
+   "/us/mo/const/tIII/s39(c)"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 326,
+   "judged_fault": 0
+  },
+  "ref-to-inactive": {
+   "candidates": 745,
+   "judged_fault": 0
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 230,
+  "judged": {
+   "not judged": 230
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1248,
+  "examples": [
+   [
+    "/us/mo/code/tII/s8.235",
+    "/us/mo/code/tII/s8.237"
+   ],
+   [
+    "/us/mo/code/tII/s8.805",
+    "/us/mo/code/tII/s8.807"
+   ],
+   [
+    "/us/mo/code/tII/s9.154",
+    "/us/mo/code/tXII/s191.596"
+   ],
+   [
+    "/us/mo/code/tIII/s21.140",
+    "/us/mo/code/tVIII/s105.005"
+   ],
+   [
+    "/us/mo/code/tIII/s21.795",
+    "/us/mo/code/tXIX/s301.3150"
+   ],
+   [
+    "/us/mo/code/tIII/s23.265",
+    "/us/mo/code/tIII/s23.271"
+   ],
+   [
+    "/us/mo/code/tIV/s26.010",
+    "/us/mo/code/tVIII/s105.005"
+   ],
+   [
+    "/us/mo/code/tIV/s27.010",
+    "/us/mo/code/tVIII/s105.005"
+   ],
+   [
+    "/us/mo/code/tIV/s28.010",
+    "/us/mo/code/tVIII/s105.005"
+   ],
+   [
+    "/us/mo/code/tIV/s30.010",
+    "/us/mo/code/tVIII/s105.005"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 21149,
+  "share": 0.6893
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/mo/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.MO States.MO.Faults in RAM (408 jobs, about 150 s)"
+ }
+}

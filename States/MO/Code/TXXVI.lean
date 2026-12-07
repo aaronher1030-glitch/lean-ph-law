@@ -1,0 +1,12 @@
+import States.MO.Code.TXXVI.C0
+import States.MO.Code.TXXVI.Index
+import States.MO.Code.TXXVI.R0
+import States.MO.Code.TXXVI.R1
+import States.MO.Code.TXXVI.R2
+import States.MO.Code.TXXVI.S0
+import States.MO.Code.TXXVI.S1
+import States.MO.Code.TXXVI.S2
+import States.MO.Code.TXXVI.S3
+import States.MO.Code.TXXVI.S4
+import States.MO.Code.TXXVI.S5
+import States.MO.Code.TXXVI.S6

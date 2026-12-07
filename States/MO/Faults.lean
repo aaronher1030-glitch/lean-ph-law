@@ -1,0 +1,10 @@
+import States.MO.Faults.CompilerFlagged.F0
+import States.MO.Faults.CompilerFlagged.F1
+import States.MO.Faults.CompilerFlagged.F2
+import States.MO.Faults.CompilerFlagged.F3
+import States.MO.Faults.CompilerFlagged.F4
+import States.MO.Faults.CompilerFlagged.F5
+import States.MO.Faults.CompilerFlagged.F6
+import States.MO.Faults.CompilerFlagged.F7
+import States.MO.Faults.DuplicateDesignation.F0
+import States.MO.Faults.UnbalancedParens.F0

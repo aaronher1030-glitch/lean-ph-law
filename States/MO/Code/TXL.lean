@@ -1,0 +1,10 @@
+import States.MO.Code.TXL.C0
+import States.MO.Code.TXL.Index
+import States.MO.Code.TXL.R0
+import States.MO.Code.TXL.R1
+import States.MO.Code.TXL.R2
+import States.MO.Code.TXL.S0
+import States.MO.Code.TXL.S1
+import States.MO.Code.TXL.S2
+import States.MO.Code.TXL.S3
+import States.MO.Code.TXL.S4

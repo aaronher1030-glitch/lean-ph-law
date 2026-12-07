@@ -1,0 +1,4 @@
+family,kind,basis,count
+structure,duplicateDesignation,proved,1
+structure,unbalancedParens,proved,6
+text,compilerFlagged,mechanical,798
