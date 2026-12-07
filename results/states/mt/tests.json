@@ -1,0 +1,95 @@
+{
+ "structure_rederived": {
+  "sections": 44235,
+  "agree": 44225,
+  "share": 0.9998,
+  "examples": [
+   "/us/mt/code/t5/s5-11-222",
+   "/us/mt/code/t30/s30-9A-102",
+   "/us/mt/admin/t37/s37.114.203",
+   "/us/mt/admin/t23/s23.12.601",
+   "/us/mt/code/t50/s50-32-226",
+   "/us/mt/code/t50/s50-32-222",
+   "/us/mt/code/t50/s50-32-229",
+   "/us/mt/admin/t23/s23.12.701",
+   "/us/mt/code/t85/s85-20-401",
+   "/us/mt/admin/t38/s38.5.2818"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 721,
+   "judged_fault": 12
+  },
+  "ref-to-inactive": {
+   "candidates": 280,
+   "judged_fault": 10
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 48,
+  "judged": {
+   "fault": 19,
+   "intended": 8,
+   "not judged": 21
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 2580,
+  "examples": [
+   [
+    "/us/mt/admin/t10/s10.10.301",
+    "/us/mt/admin/t10/s10.16.3818"
+   ],
+   [
+    "/us/mt/admin/t10/s10.15.101",
+    "/us/mt/admin/t10/s10.20.102"
+   ],
+   [
+    "/us/mt/admin/t10/s10.16.3660",
+    "/us/mt/admin/t10/s10.16.3662"
+   ],
+   [
+    "/us/mt/admin/t10/s10.16.3805",
+    "/us/mt/admin/t10/s10.16.3806"
+   ],
+   [
+    "/us/mt/admin/t10/s10.16.3805",
+    "/us/mt/admin/t10/s10.16.3807"
+   ],
+   [
+    "/us/mt/admin/t10/s10.20.102",
+    "/us/mt/admin/t10/s10.20.104"
+   ],
+   [
+    "/us/mt/admin/t10/s10.55.601",
+    "/us/mt/admin/t10/s10.55.602"
+   ],
+   [
+    "/us/mt/admin/t10/s10.55.601",
+    "/us/mt/admin/t10/s10.55.603"
+   ],
+   [
+    "/us/mt/admin/t10/s10.55.601",
+    "/us/mt/admin/t10/s10.55.701"
+   ],
+   [
+    "/us/mt/admin/t10/s10.55.601",
+    "/us/mt/admin/t10/s10.55.714"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 26034,
+  "share": 0.5885
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/mt/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "pending the build server"
+ }
+}

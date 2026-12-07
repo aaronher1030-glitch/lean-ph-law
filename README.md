@@ -143,6 +143,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Illinois | 128,234 | 177,821 | 910,620 | 3,439 | 883 | 4,353 | 231 | 1,321 | [il](results/states/il/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | Missouri | 52,534 | 82,103 | 363,821 | 1,424 | 33 | 2,261 | 69 | 446 | [mo](results/states/mo/) |
+| Montana | 55,861 | 114,217 | 182,867 (partial) | 42 | 10 | 251 | 72 | 129 | [mt](results/states/mt/) |
 | South Carolina | 38,076 | 43,331 | 241,846 | 1,284 | 87 | 1,078 | 81 | 186 | [sc](results/states/sc/) |
 | South Dakota | 84,350 | 78,875 | 211,669 | 1,679 | 46 | 959 | 39 | 117 | [sd](results/states/sd/) |
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
