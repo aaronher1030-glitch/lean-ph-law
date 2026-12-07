@@ -108,9 +108,9 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 ## Gödel's loophole
 
-[Godel/](Godel/): in 1947 Kurt Gödel told the judge at his citizenship hearing that the Constitution had a lawful path to
-dictatorship, and never wrote it down. We did, in Lean, against the law of that day, then searched every route. The
-answer: a majority in both Houses is enough; the President, the States and the electors all follow.
+[Godel/](Godel/): in 1947 [Kurt Gödel](https://en.wikipedia.org/wiki/Kurt_G%C3%B6del) famously told the judge at his
+citizenship hearing that the Constitution had a lawful path to dictatorship, and never wrote it down. We did, in Lean,
+against the law of that day, searching every possible route to that eventuality.
 
 ## More
 
