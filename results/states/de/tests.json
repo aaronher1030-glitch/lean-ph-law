@@ -1,0 +1,97 @@
+{
+ "structure_rederived": {
+  "sections": 32505,
+  "agree": 32409,
+  "share": 0.997,
+  "examples": [
+   "/us/de/admin/t7/s1130-2.0",
+   "/us/de/code/t6/s9-102",
+   "/us/de/admin/t7/s1138-12.0",
+   "/us/de/code/t19/s3302",
+   "/us/de/admin/t7/s1141-4.0",
+   "/us/de/admin/t7/s1120-9.0",
+   "/us/de/code/t25/s81-303",
+   "/us/de/code/t25/s81-103",
+   "/us/de/admin/t7/s7202-7.0",
+   "/us/de/admin/t7/s1138-11.0"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 2648,
+   "judged_fault": 0
+  },
+  "ref-to-inactive": {
+   "candidates": 243,
+   "judged_fault": 0
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 235,
+  "judged": {
+   "not judged": 235
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1101,
+  "examples": [
+   [
+    "/us/de/admin/t1/s104-3.0",
+    "/us/de/admin/t1/s104-4.0"
+   ],
+   [
+    "/us/de/admin/t1/s1601-3.0",
+    "/us/de/admin/t1/s1601-9.0"
+   ],
+   [
+    "/us/de/admin/t1/s501-4.0",
+    "/us/de/admin/t1/s501-6.0"
+   ],
+   [
+    "/us/de/admin/t1/s705-5-4.0",
+    "/us/de/admin/t1/s705-5-6.0"
+   ],
+   [
+    "/us/de/admin/t14/s1503-3.0",
+    "/us/de/admin/t14/s1503-4.0"
+   ],
+   [
+    "/us/de/admin/t14/s1503-7.0",
+    "/us/de/admin/t14/s1503-8.0"
+   ],
+   [
+    "/us/de/admin/t14/s1504-3.0",
+    "/us/de/admin/t14/s1504-4.0"
+   ],
+   [
+    "/us/de/admin/t14/s1504-3.0",
+    "/us/de/admin/t14/s1504-5.0"
+   ],
+   [
+    "/us/de/admin/t14/s1506-3.0",
+    "/us/de/admin/t14/s1506-4.0"
+   ],
+   [
+    "/us/de/admin/t14/s1506-3.0",
+    "/us/de/admin/t14/s1506-5.0"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 23279,
+  "share": 0.7162
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/de/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.DE States.DE.Faults in RAM (427 jobs, 178 s)"
+ }
+}

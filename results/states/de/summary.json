@@ -1,0 +1,94 @@
+{
+ "state": "de",
+ "name": "Delaware",
+ "sections": 34211,
+ "sections_in_force": 32505,
+ "subdivisions": 283857,
+ "references_proved": 52162,
+ "references_section_level": 397,
+ "rules": 0,
+ "faults": 365,
+ "by_family": {
+  "reference": 0,
+  "structure": 345,
+  "text": 20,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 324,
+  "mechanical": 41,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 74
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 51
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 20
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 199
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 6
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 14
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://delcode.delaware.gov/",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Delaware Code Online (Delaware Code Revisors / Division of Research), as published 7 Dec 2026",
+   "notes": "one HTML page per chapter (or subchapter); history notes list the session laws (Del. Laws volume and chapter)"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://regulations.delaware.gov/AdminCode/",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Delaware Administrative Code as published by the Registrar of Regulations",
+   "notes": "one HTML body per regulation from the site's public listing; numbered sections n.0 are sections; history from Delaware Register notes"
+  },
+  {
+   "corpus": "const",
+   "url": "https://delcode.delaware.gov/constitution/index.html",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Delaware Constitution of 1897 as amended, Delaware Code Online",
+   "notes": "one page per article"
+  }
+ ],
+ "gaps": []
+}

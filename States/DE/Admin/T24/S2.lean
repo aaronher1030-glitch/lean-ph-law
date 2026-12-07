@@ -1,0 +1,50 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.DE.Admin.T24
+open UsLaw
+
+noncomputable def «s8800-3-5.0» : Sec := ⟨"/us/de/admin/t24/s8800-3-5.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s8800-3-6.0» : Sec := ⟨"/us/de/admin/t24/s8800-3-6.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-3-7.0» : Sec := ⟨"/us/de/admin/t24/s8800-3-7.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-3-8.0» : Sec := ⟨"/us/de/admin/t24/s8800-3-8.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s8800-3-9.0» : Sec := ⟨"/us/de/admin/t24/s8800-3-9.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-4-1.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-1.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/8", .inForce), ("1/9", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("2/5", .inForce), ("2/6", .inForce), ("2/7", .inForce), ("2/8", .inForce), ("2/9", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("8", .inForce), ("9", .inForce), ("9/1", .inForce), ("9/2", .inForce)]⟩
+noncomputable def «s8800-4-10.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-10.0", .inForce, []⟩
+noncomputable def «s8800-4-11.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-11.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("10/1", .inForce), ("10/2", .inForce), ("10/3", .inForce), ("10/4", .inForce), ("11", .inForce), ("11/1", .inForce), ("11/1/1", .inForce), ("11/1/2", .inForce), ("11/2", .inForce), ("11/2/1", .inForce), ("11/2/2", .inForce), ("11/3", .inForce)]⟩
+noncomputable def «s8800-4-12.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-12.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce)]⟩
+noncomputable def «s8800-4-13.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-13.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/8", .inForce), ("1/9", .inForce), ("1/10", .inForce), ("1/11", .inForce), ("1/12", .inForce), ("1/13", .inForce), ("1/14", .inForce), ("1/15", .inForce), ("1/16", .inForce), ("1/17", .inForce), ("1/18", .inForce), ("1/19", .inForce), ("1/20", .inForce), ("1/21", .inForce), ("1/22", .inForce), ("1/23", .inForce), ("1/24", .inForce), ("1/25", .inForce), ("1/26", .inForce), ("1/27", .inForce), ("1/28", .inForce), ("1/29", .inForce), ("1/30", .inForce), ("1/31", .inForce), ("1/32", .inForce), ("1/33", .inForce), ("1/34", .inForce), ("1/35", .inForce), ("1/36", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("5/4", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("6/3", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «s8800-4-14.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-14.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce)]⟩
+noncomputable def «s8800-4-15.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-15.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «s8800-4-16.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-16.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce)]⟩
+noncomputable def «s8800-4-17.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-17.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-4-18.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-18.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s8800-4-19.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-19.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce)]⟩
+noncomputable def «s8800-4-2.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-2.0", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce), ("3/6", .inForce)]⟩
+noncomputable def «s8800-4-20.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-20.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("8/3", .inForce), ("8/4", .inForce), ("8/5", .inForce), ("8/6", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce), ("20", .inForce)]⟩
+noncomputable def «s8800-4-21.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-21.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce)]⟩
+noncomputable def «s8800-4-22.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-22.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s8800-4-3.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-3.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «s8800-4-4.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-4.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s8800-4-5.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-5.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s8800-4-6.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-6.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s8800-4-7.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-7.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-4-8.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-8.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s8800-4-9.0» : Sec := ⟨"/us/de/admin/t24/s8800-4-9.0", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-5-1.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-1.0", .inForce, []⟩
+noncomputable def «s8800-5-2.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-2.0", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s8800-5-3.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-3.0", .inForce, []⟩
+noncomputable def «s8800-5-4.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-4.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce)]⟩
+noncomputable def «s8800-5-5.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-5.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce)]⟩
+noncomputable def «s8800-5-6.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-6.0", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/3/1", .inForce), ("1/3/2", .inForce), ("1/3/3", .inForce), ("1/4", .inForce), ("2", .inForce)]⟩
+noncomputable def «s8800-5-7.0» : Sec := ⟨"/us/de/admin/t24/s8800-5-7.0", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+
+namespace S2
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s8800-3-5.0», «s8800-3-6.0», «s8800-3-7.0», «s8800-3-8.0», «s8800-3-9.0», «s8800-4-1.0», «s8800-4-10.0», «s8800-4-11.0», «s8800-4-12.0», «s8800-4-13.0», «s8800-4-14.0», «s8800-4-15.0», «s8800-4-16.0», «s8800-4-17.0», «s8800-4-18.0», «s8800-4-19.0», «s8800-4-2.0», «s8800-4-20.0», «s8800-4-21.0», «s8800-4-22.0», «s8800-4-3.0», «s8800-4-4.0», «s8800-4-5.0», «s8800-4-6.0», «s8800-4-7.0», «s8800-4-8.0», «s8800-4-9.0», «s8800-5-1.0», «s8800-5-2.0», «s8800-5-3.0», «s8800-5-4.0», «s8800-5-5.0», «s8800-5-6.0», «s8800-5-7.0»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/de/admin/t24/s", "/us/de/admin/t24/s8800-3-4.0", "", secs,
+  [⟨"8800", ["8800-3-5.0", "8800-3-6.0", "8800-3-7.0", "8800-3-8.0", "8800-3-9.0", "8800-4-1.0", "8800-4-10.0", "8800-4-11.0", "8800-4-12.0", "8800-4-13.0", "8800-4-14.0", "8800-4-15.0", "8800-4-16.0", "8800-4-17.0", "8800-4-18.0", "8800-4-19.0", "8800-4-2.0", "8800-4-20.0", "8800-4-21.0", "8800-4-22.0", "8800-4-3.0", "8800-4-4.0", "8800-4-5.0", "8800-4-6.0", "8800-4-7.0", "8800-4-8.0", "8800-4-9.0", "8800-5-1.0", "8800-5-2.0", "8800-5-3.0", "8800-5-4.0", "8800-5-5.0", "8800-5-6.0", "8800-5-7.0"]⟩], by decide +kernel⟩
+end S2
+
+end States.DE.Admin.T24
