@@ -1,5 +1,5 @@
 state,name,sections,sections_in_force,references_proved,rules,faults,reference,structure,text,logic,currency,logic_reading,results,readings
-ak,Alaska,43744,33232,78534,pending reading,43,0,39,4,pending reading,0,pending reading,results/states/ak/,pending
+ak,Alaska,43960,33446,78612,240855,1739,686,48,868,70,67,70,results/states/ak/,complete
 al,Alabama,69424,61340,82008,465786,7623,2142,1165,3703,131,482,131,results/states/al/,complete
 ca,California,163245,162088,266116,694484,11881,3363,97,2480,145,5796,145,results/states/ca/,complete
 ct,Connecticut,42453,25903,74904,pending reading,5,0,2,3,pending reading,0,pending reading,results/states/ct/,pending

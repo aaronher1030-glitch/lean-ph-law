@@ -38,6 +38,7 @@ namespace States.AK.Admin.T11.Refs2
 open UsLaw States.AK.Admin
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s11_AAC_84.860», "a", some 0⟩, ⟨«s11_AAC_84.815», "", none⟩⟩,
   ⟨⟨«s11_AAC_84.860», "c", some 2⟩, ⟨«s11_AAC_84.815», "", none⟩⟩,
   ⟨⟨«s11_AAC_84.865», "a", some 0⟩, ⟨«s11_AAC_84.875», "", none⟩⟩,
   ⟨⟨«s11_AAC_84.865», "a", some 0⟩, ⟨«s11_AAC_84.815», "", none⟩⟩,
@@ -156,11 +157,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s11_AAC_86.121», "b/3", some 4⟩, ⟨States.AK.Code.T38.«s38.05.190», "b", some 8⟩⟩,
   ⟨⟨«s11_AAC_86.121», "c", some 5⟩, ⟨States.AK.Code.T38.«s38.05.190», "b", some 8⟩⟩,
   ⟨⟨«s11_AAC_86.121», "c", some 5⟩, ⟨States.AK.Code.T38.«s38.05.185», "", none⟩⟩,
-  ⟨⟨«s11_AAC_86.121», "c", some 5⟩, ⟨«s11_AAC_86.121», "a", some 0⟩⟩,
-  ⟨⟨«s11_AAC_86.121», "d", some 6⟩, ⟨States.AK.Code.T38.«s38.05.190», "", none⟩⟩]
+  ⟨⟨«s11_AAC_86.121», "c", some 5⟩, ⟨«s11_AAC_86.121», "a", some 0⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s11_AAC_86.121», "d", some 6⟩, ⟨States.AK.Code.T38.«s38.05.190», "", none⟩⟩,
   ⟨⟨«s11_AAC_86.135», "a", some 0⟩, ⟨States.AK.Code.T38.«s38.05.185», "", none⟩⟩,
   ⟨⟨«s11_AAC_86.135», "a", some 0⟩, ⟨«s11_AAC_86.135», "c", some 2⟩⟩,
   ⟨⟨«s11_AAC_86.135», "b", some 1⟩, ⟨States.AK.Code.T38.«s38.05.185», "a", some 0⟩⟩,
@@ -279,11 +280,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s11_AAC_86.500», "c", some 2⟩, ⟨«s11_AAC_86.500», "b", some 1⟩⟩,
   ⟨⟨«s11_AAC_86.500», "e", some 6⟩, ⟨«s11_AAC_86.500», "d", some 5⟩⟩,
   ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.035», "e", some 49⟩⟩,
-  ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.830», "", none⟩⟩,
-  ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.945», "", none⟩⟩]
+  ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.830», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.945», "", none⟩⟩,
   ⟨⟨«s11_AAC_86.500», "g", some 11⟩, ⟨States.AK.Code.T38.«s38.05.946», "", none⟩⟩,
   ⟨⟨«s11_AAC_86.500», "h", some 12⟩, ⟨States.AK.Code.T38.«s38.05.185», "", none⟩⟩,
   ⟨⟨«s11_AAC_86.505», "", none⟩, ⟨«s11_AAC_82.675», "", none⟩⟩,
@@ -402,11 +403,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s11_AAC_90.023», "i", some 46⟩, ⟨«s11_AAC_90.913», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.025», "c", some 7⟩, ⟨States.AK.Code.T27.«s27.21.180», "c/6", some 12⟩⟩,
   ⟨⟨«s11_AAC_90.103», "a/1", some 1⟩, ⟨«s11_AAC_90.023», "a", some 0⟩⟩,
-  ⟨⟨«s11_AAC_90.103», "a/2", some 2⟩, ⟨«s11_AAC_90.023», "f", some 23⟩⟩,
-  ⟨⟨«s11_AAC_90.103», "b", some 3⟩, ⟨«s11_AAC_90.103», "a", some 0⟩⟩]
+  ⟨⟨«s11_AAC_90.103», "a/2", some 2⟩, ⟨«s11_AAC_90.023», "f", some 23⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s11_AAC_90.103», "b", some 3⟩, ⟨«s11_AAC_90.103», "a", some 0⟩⟩,
   ⟨⟨«s11_AAC_90.103», "c/3", some 7⟩, ⟨«s11_AAC_90.023», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.103», "d", some 9⟩, ⟨«s11_AAC_90.123», "a", some 0⟩⟩,
   ⟨⟨«s11_AAC_90.103», "d", some 9⟩, ⟨«s11_AAC_90.103», "b", some 3⟩⟩,
@@ -525,11 +526,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s11_AAC_90.124», "f/2", some 38⟩, ⟨States.AK.Code.T27.«s27.21.260», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.124», "h", some 40⟩, ⟨«s11_AAC_90.124», "c", some 2⟩⟩,
   ⟨⟨«s11_AAC_90.124», "h", some 40⟩, ⟨«s11_AAC_90.124», "e", some 23⟩⟩,
-  ⟨⟨«s11_AAC_90.124», "i", some 41⟩, ⟨«s11_AAC_90.123», "", none⟩⟩,
-  ⟨⟨«s11_AAC_90.124», "i", some 41⟩, ⟨«s11_AAC_90.124», "d", some 22⟩⟩]
+  ⟨⟨«s11_AAC_90.124», "i", some 41⟩, ⟨«s11_AAC_90.123», "", none⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s11_AAC_90.124», "i", some 41⟩, ⟨«s11_AAC_90.124», "d", some 22⟩⟩,
   ⟨⟨«s11_AAC_90.124», "i", some 41⟩, ⟨«s11_AAC_90.124», "h", some 40⟩⟩,
   ⟨⟨«s11_AAC_90.124», "j", some 42⟩, ⟨«s11_AAC_90.123», "c", some 2⟩⟩,
   ⟨⟨«s11_AAC_90.124», "j", some 42⟩, ⟨«s11_AAC_90.124», "i", some 41⟩⟩,
@@ -648,11 +649,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s11_AAC_90.911», "128", some 180⟩, ⟨States.AK.Code.T27.«s27.21.998», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.911», "146", some 201⟩, ⟨States.AK.Code.T27.«s27.21.260», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.911», "146", some 201⟩, ⟨«s11_AAC_90.121», "", none⟩⟩,
-  ⟨⟨«s11_AAC_90.913», "", none⟩, ⟨States.AK.Code.T27.«s27.21.110», "", none⟩⟩,
-  ⟨⟨«s11_AAC_90.913», "", none⟩, ⟨States.AK.Code.T27.«s27.21.180», "", none⟩⟩]
+  ⟨⟨«s11_AAC_90.913», "", none⟩, ⟨States.AK.Code.T27.«s27.21.110», "", none⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s11_AAC_90.913», "", none⟩, ⟨States.AK.Code.T27.«s27.21.180», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.913», "2/B", some 3⟩, ⟨«s11_AAC_90.613», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.913», "2/C", some 4⟩, ⟨«s11_AAC_90.625», "", none⟩⟩,
   ⟨⟨«s11_AAC_90.913», "2/C", some 4⟩, ⟨«s11_AAC_90.635», "", none⟩⟩,
@@ -771,11 +772,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s11_AAC_93.171», "f/1/F/i", some 19⟩, ⟨«s11_AAC_93.195», "b", some 4⟩⟩,
   ⟨⟨«s11_AAC_93.171», "f/1/F/ii", some 20⟩, ⟨«s11_AAC_93.171», "c", some 8⟩⟩,
   ⟨⟨«s11_AAC_93.171», "f/2/B", some 25⟩, ⟨«s11_AAC_93.157», "", none⟩⟩,
-  ⟨⟨«s11_AAC_93.171», "f/2/C", some 26⟩, ⟨«s11_AAC_93.157», "", none⟩⟩,
-  ⟨⟨«s11_AAC_93.171», "f/2/C/i", some 27⟩, ⟨«s11_AAC_93.151», "", none⟩⟩]
+  ⟨⟨«s11_AAC_93.171», "f/2/C", some 26⟩, ⟨«s11_AAC_93.157», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s11_AAC_93.171», "f/2/C/i", some 27⟩, ⟨«s11_AAC_93.151», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.171», "f/2/C/ii", some 28⟩, ⟨«s11_AAC_93.172», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.171», "f/2/H", some 33⟩, ⟨«s11_AAC_93.171», "f/1/F/ii", some 20⟩⟩,
   ⟨⟨«s11_AAC_93.171», "f/2/H", some 33⟩, ⟨«s11_AAC_93.171», "c", some 8⟩⟩,
@@ -894,11 +895,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s11_AAC_93.530», "b/8", some 14⟩, ⟨States.AK.Code.T46.«s46.15.256», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.540», "", none⟩, ⟨«s11_AAC_93.520», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.910», "a", some 0⟩, ⟨«s11_AAC_93.040», "", none⟩⟩,
-  ⟨⟨«s11_AAC_93.930», "a", some 0⟩, ⟨«s11_AAC_05.260», "", none⟩⟩,
-  ⟨⟨«s11_AAC_93.930», "b", some 1⟩, ⟨States.AK.Code.T44.«s44.62.175», "", none⟩⟩]
+  ⟨⟨«s11_AAC_93.930», "a", some 0⟩, ⟨«s11_AAC_05.260», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s11_AAC_93.930», "b", some 1⟩, ⟨States.AK.Code.T44.«s44.62.175», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.930», "b", some 1⟩, ⟨«s11_AAC_93.080», "", none⟩⟩,
   ⟨⟨«s11_AAC_93.930», "d", some 3⟩, ⟨«s11_AAC_93.120», "b", some 1⟩⟩,
   ⟨⟨«s11_AAC_93.930», "g", some 6⟩, ⟨«s11_AAC_93.120», "h", some 31⟩⟩,
@@ -1017,11 +1018,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s11_AAC_95.265», "h/2", some 21⟩, ⟨States.AK.Code.T41.«s41.17.950», "35", some 55⟩⟩,
   ⟨⟨«s11_AAC_95.275», "a", some 0⟩, ⟨States.AK.Code.T41.«s41.17.087», "", none⟩⟩,
   ⟨⟨«s11_AAC_95.275», "a/1", some 1⟩, ⟨«s11_AAC_95.285», "b", some 10⟩⟩,
-  ⟨⟨«s11_AAC_95.275», "a/2", some 2⟩, ⟨«s11_AAC_95.300», "", none⟩⟩,
-  ⟨⟨«s11_AAC_95.275», "a/4", some 4⟩, ⟨«s11_AAC_95.325», "", none⟩⟩]
+  ⟨⟨«s11_AAC_95.275», "a/2", some 2⟩, ⟨«s11_AAC_95.300», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s11_AAC_95.275», "a/4", some 4⟩, ⟨«s11_AAC_95.325», "", none⟩⟩,
   ⟨⟨«s11_AAC_95.275», "a/8", some 8⟩, ⟨States.AK.Code.T41.«s41.17.118», "", none⟩⟩,
   ⟨⟨«s11_AAC_95.275», "a/8", some 8⟩, ⟨States.AK.Code.T41.«s41.17.119», "", none⟩⟩,
   ⟨⟨«s11_AAC_95.275», "b", some 9⟩, ⟨«s11_AAC_95.275», "a/1", some 1⟩⟩,
@@ -1140,11 +1141,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s11_AAC_96.014», "b/22/A/i", some 50⟩, ⟨«s11_AAC_96.014», "b/22/A/ii", some 51⟩⟩,
   ⟨⟨«s11_AAC_96.014», "b/22/B", some 52⟩, ⟨«s11_AAC_20.990», "", none⟩⟩,
   ⟨⟨«s11_AAC_96.014», "b/24/B", some 72⟩, ⟨«s11_AAC_96.020», "a/1/D", some 5⟩⟩,
-  ⟨⟨«s11_AAC_96.014», "b/25", some 75⟩, ⟨«s11_AAC_96.016», "c", some 22⟩⟩,
-  ⟨⟨«s11_AAC_96.014», "b/26/D/ii", some 82⟩, ⟨«s11_AAC_96.250», "", none⟩⟩]
+  ⟨⟨«s11_AAC_96.014», "b/25", some 75⟩, ⟨«s11_AAC_96.016», "c", some 22⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s11_AAC_96.014», "b/26/D/ii", some 82⟩, ⟨«s11_AAC_96.250», "", none⟩⟩,
   ⟨⟨«s11_AAC_96.014», "b/26/E", some 83⟩, ⟨T5.«s5_AAC_77.540», "", none⟩⟩,
   ⟨⟨«s11_AAC_96.014», "b/26/F", some 87⟩, ⟨«s11_AAC_96.020», "a/4", some 24⟩⟩,
   ⟨⟨«s11_AAC_96.016», "a", some 0⟩, ⟨«s11_AAC_96.016», "b", some 1⟩⟩,
@@ -1263,8 +1264,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s11_AAC_97.300», "h", some 11⟩, ⟨States.AK.Code.T27.«s27.19.030», "b", some 1⟩⟩,
   ⟨⟨«s11_AAC_97.300», "h", some 11⟩, ⟨States.AK.Code.T27.«s27.19.020», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.300», "i", some 12⟩, ⟨States.AK.Code.T27.«s27.19.030», "b", some 1⟩⟩,
-  ⟨⟨«s11_AAC_97.300», "i", some 12⟩, ⟨States.AK.Code.T38.«s38.04.065», "", none⟩⟩,
-  ⟨⟨«s11_AAC_97.310», "a", some 0⟩, ⟨States.AK.Code.T27.«s27.19.030», "", none⟩⟩]
+  ⟨⟨«s11_AAC_97.300», "i", some 12⟩, ⟨States.AK.Code.T38.«s38.04.065», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.AK.Admin.T11.Refs2

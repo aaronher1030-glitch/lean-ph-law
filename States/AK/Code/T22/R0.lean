@@ -26,6 +26,7 @@ import States.AK.Code.T44.S1
 import States.AK.Code.T44.S2
 import States.AK.Code.T44.S3
 import States.AK.Code.T47.S0
+import States.AK.Const.TIV.S0
 
 namespace States.AK.Code.T22.Refs0
 open UsLaw States.AK.Code
@@ -124,6 +125,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s22.25.010», "c", some 2⟩, ⟨«s22.25.010», "b", some 1⟩⟩,
   ⟨⟨«s22.25.010», "d", some 3⟩, ⟨«s22.25.010», "b", some 1⟩⟩,
   ⟨⟨«s22.25.011», "", none⟩, ⟨«s22.25.048», "", none⟩⟩,
+  ⟨⟨«s22.25.012», "a", some 0⟩, ⟨States.AK.Const.TIV.«s16», "", none⟩⟩,
   ⟨⟨«s22.25.012», "c", some 2⟩, ⟨«s22.25.012», "b", some 1⟩⟩,
   ⟨⟨«s22.25.020», "", none⟩, ⟨«s22.25.023», "b", some 1⟩⟩,
   ⟨⟨«s22.25.021», "e", some 8⟩, ⟨«s22.25.021», "c", some 2⟩⟩,
@@ -149,11 +151,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s22.25.048», "b/1", some 2⟩, ⟨«s22.25.011», "", none⟩⟩,
   ⟨⟨«s22.25.048», "b/4", some 5⟩, ⟨«s22.25.048», "b/2", some 3⟩⟩,
   ⟨⟨«s22.25.048», "c", some 6⟩, ⟨T37.«s37.10.220», "", none⟩⟩,
-  ⟨⟨«s22.25.048», "d", some 7⟩, ⟨«s22.25.048», "b/1", some 2⟩⟩,
-  ⟨⟨«s22.25.048», "d", some 7⟩, ⟨«s22.25.048», "b/2", some 3⟩⟩]
+  ⟨⟨«s22.25.048», "d", some 7⟩, ⟨«s22.25.048», "b/1", some 2⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s22.25.048», "d", some 7⟩, ⟨«s22.25.048», "b/2", some 3⟩⟩,
   ⟨⟨«s22.25.048», "d", some 7⟩, ⟨«s22.25.048», "b/3", some 4⟩⟩,
   ⟨⟨«s22.25.048», "f", some 9⟩, ⟨«s22.25.048», "b/3", some 4⟩⟩,
   ⟨⟨«s22.25.048», "f", some 9⟩, ⟨«s22.25.048», "b/2", some 3⟩⟩,

@@ -5,6 +5,7 @@ import States.AK.Code.T18.S3
 import States.AK.Code.T24.S1
 import States.AK.Code.T39.S0
 import States.AK.Code.T44.S0
+import States.AK.Const.TI.S0
 
 namespace States.AK.Admin.T23.Refs0
 open UsLaw States.AK.Admin
@@ -54,6 +55,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s23_AAC_10.260», "b", some 1⟩, ⟨«s23_AAC_10.240», "a", some 0⟩⟩,
   ⟨⟨«s23_AAC_10.260», "b", some 1⟩, ⟨States.AK.Code.T24.«s24.65.150», "", none⟩⟩,
   ⟨⟨«s23_AAC_10.260», "b", some 1⟩, ⟨«s23_AAC_10.260», "a", some 0⟩⟩,
+  ⟨⟨«s23_AAC_20.200», "a", some 0⟩, ⟨States.AK.Const.TI.«s24», "", none⟩⟩,
   ⟨⟨«s23_AAC_20.200», "b", some 4⟩, ⟨«s23_AAC_20.200», "a/1", some 1⟩⟩,
   ⟨⟨«s23_AAC_20.210», "b", some 1⟩, ⟨«s23_AAC_10.010», "", none⟩⟩,
   ⟨⟨«s23_AAC_20.210», "b", some 1⟩, ⟨«s23_AAC_20.210», "a", some 0⟩⟩,

@@ -36,6 +36,7 @@ import States.AK.Code.T44.S0
 import States.AK.Code.T44.S2
 import States.AK.Code.T44.S3
 import States.AK.Code.T47.S2
+import States.AK.Const.TI.S0
 
 namespace States.AK.Admin.T2.Refs0
 open UsLaw States.AK.Admin
@@ -836,6 +837,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s2_AAC_37.010», "b", some 4⟩, ⟨«s2_AAC_37.010», "a", some 0⟩⟩,
   ⟨⟨«s2_AAC_37.010», "c", some 5⟩, ⟨«s2_AAC_37.010», "a", some 0⟩⟩,
   ⟨⟨«s2_AAC_37.010», "d", some 6⟩, ⟨States.AK.Code.T44.«s44.62.310», "", none⟩⟩,
+  ⟨⟨«s2_AAC_37.010», "d", some 6⟩, ⟨States.AK.Const.TI.«s22», "", none⟩⟩,
   ⟨⟨«s2_AAC_37.010», "d", some 6⟩, ⟨«s2_AAC_37.010», "a", some 0⟩⟩,
   ⟨⟨«s2_AAC_37.010», "e/2", some 9⟩, ⟨«s2_AAC_37.010», "a", some 0⟩⟩,
   ⟨⟨«s2_AAC_37.010», "f", some 10⟩, ⟨States.AK.Code.T22.«s22.25.010», "", none⟩⟩,
@@ -897,11 +899,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s2_AAC_39.060», "a", some 0⟩, ⟨«s2_AAC_39.060», "b", some 1⟩⟩,
   ⟨⟨«s2_AAC_39.070», "a", some 0⟩, ⟨«s2_AAC_39.070», "b", some 1⟩⟩,
   ⟨⟨«s2_AAC_39.100», "", none⟩, ⟨«s2_AAC_39.010», "", none⟩⟩,
-  ⟨⟨«s2_AAC_39.100», "5", some 4⟩, ⟨States.AK.Code.T14.«s14.25.130», "", none⟩⟩,
-  ⟨⟨«s2_AAC_39.100», "5", some 4⟩, ⟨States.AK.Code.T39.«s39.35.400», "", none⟩⟩]
+  ⟨⟨«s2_AAC_39.100», "5", some 4⟩, ⟨States.AK.Code.T14.«s14.25.130», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s2_AAC_39.100», "5", some 4⟩, ⟨States.AK.Code.T39.«s39.35.400», "", none⟩⟩,
   ⟨⟨«s2_AAC_39.100», "5", some 4⟩, ⟨States.AK.Code.T39.«s39.35.410», "", none⟩⟩,
   ⟨⟨«s2_AAC_39.100», "6", some 5⟩, ⟨States.AK.Code.T14.«s14.25.155», "", none⟩⟩,
   ⟨⟨«s2_AAC_39.100», "6", some 5⟩, ⟨States.AK.Code.T14.«s14.25.157», "", none⟩⟩,
@@ -1020,11 +1022,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s2_AAC_39.500», "", none⟩, ⟨States.AK.Code.T39.«s39.30.090», "", none⟩⟩,
   ⟨⟨«s2_AAC_39.510», "", none⟩, ⟨«s2_AAC_39.500», "", none⟩⟩,
   ⟨⟨«s2_AAC_39.510», "", none⟩, ⟨States.AK.Code.T39.«s39.30.090», "", none⟩⟩,
-  ⟨⟨«s2_AAC_39.520», "d", some 3⟩, ⟨«s2_AAC_39.530», "", none⟩⟩,
-  ⟨⟨«s2_AAC_39.530», "a", some 0⟩, ⟨«s2_AAC_39.520», "c", some 2⟩⟩]
+  ⟨⟨«s2_AAC_39.520», "d", some 3⟩, ⟨«s2_AAC_39.530», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s2_AAC_39.530», "a", some 0⟩, ⟨«s2_AAC_39.520», "c", some 2⟩⟩,
   ⟨⟨«s2_AAC_39.530», "a", some 0⟩, ⟨«s2_AAC_39.530», "b", some 1⟩⟩,
   ⟨⟨«s2_AAC_39.530», "e", some 4⟩, ⟨«s2_AAC_39.530», "d", some 3⟩⟩,
   ⟨⟨«s2_AAC_39.590», "2", some 1⟩, ⟨States.AK.Code.T39.«s39.35.535», "", none⟩⟩,
@@ -1143,11 +1145,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s2_AAC_40.175», "h", some 11⟩, ⟨«s2_AAC_40.130», "", none⟩⟩,
   ⟨⟨«s2_AAC_40.175», "h", some 11⟩, ⟨«s2_AAC_40.065», "", none⟩⟩,
   ⟨⟨«s2_AAC_40.300», "2", some 1⟩, ⟨States.AK.Code.T47.«s47.45.150», "1", some 0⟩⟩,
-  ⟨⟨«s2_AAC_40.300», "6", some 5⟩, ⟨States.AK.Code.T08.«s08.70.180», "5", some 4⟩⟩,
-  ⟨⟨«s2_AAC_45.010», "b/2", some 5⟩, ⟨«s2_AAC_45.010», "b/1", some 2⟩⟩]
+  ⟨⟨«s2_AAC_40.300», "6", some 5⟩, ⟨States.AK.Code.T08.«s08.70.180», "5", some 4⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s2_AAC_45.010», "b/2", some 5⟩, ⟨«s2_AAC_45.010», "b/1", some 2⟩⟩,
   ⟨⟨«s2_AAC_45.010», "b/2/B", some 7⟩, ⟨«s2_AAC_45.010», "b/2/A", some 6⟩⟩,
   ⟨⟨«s2_AAC_45.010», "b/2/B/ii", some 9⟩, ⟨«s2_AAC_45.010», "b/1", some 2⟩⟩,
   ⟨⟨«s2_AAC_45.010», "d/1", some 15⟩, ⟨«s2_AAC_45.010», "c", some 10⟩⟩,
@@ -1266,8 +1268,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s2_AAC_50.321», "c", some 28⟩, ⟨States.AK.Code.T15.«s15.13.040», "j", some 30⟩⟩,
   ⟨⟨«s2_AAC_50.321», "c", some 28⟩, ⟨States.AK.Code.T15.«s15.13.040», "c", some 11⟩⟩,
   ⟨⟨«s2_AAC_50.321», "c", some 28⟩, ⟨«s2_AAC_50.321», "b/1", some 26⟩⟩,
-  ⟨⟨«s2_AAC_50.321», "c", some 28⟩, ⟨«s2_AAC_50.321», "b/2", some 27⟩⟩,
-  ⟨⟨«s2_AAC_50.321», "g", some 34⟩, ⟨States.AK.Code.T15.«s15.13.110», "", none⟩⟩]
+  ⟨⟨«s2_AAC_50.321», "c", some 28⟩, ⟨«s2_AAC_50.321», "b/2", some 27⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.AK.Admin.T2.Refs0

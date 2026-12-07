@@ -1,49 +1,151 @@
 {
  "state": "ak",
  "name": "Alaska",
- "sections": 43744,
- "sections_in_force": 33232,
- "subdivisions": 234742,
- "references_proved": 78534,
+ "sections": 43960,
+ "sections_in_force": 33446,
+ "subdivisions": 234753,
+ "references_proved": 78612,
  "references_section_level": 550,
- "rules": 0,
- "faults": 43,
+ "rules": 240855,
+ "faults": 1739,
  "by_family": {
-  "reference": 0,
-  "structure": 39,
-  "text": 4,
-  "logic": 0,
-  "currency": 0
+  "reference": 686,
+  "structure": 48,
+  "text": 868,
+  "logic": 70,
+  "currency": 67
  },
  "by_basis": {
-  "proved": 39,
-  "mechanical": 4,
-  "reading": 0
+  "proved": 655,
+  "mechanical": 19,
+  "reading": 1065
  },
  "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 5
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 62
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 33
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 14
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 6
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 16
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 368
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 38
+  },
+  {
+   "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 240
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 33
+  },
   {
    "family": "structure",
    "kind": "designationGap",
    "basis": "proved",
-   "count": 7
+   "count": 13
   },
   {
    "family": "structure",
    "kind": "duplicateDesignation",
    "basis": "proved",
-   "count": 8
+   "count": 3
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 1
   },
   {
    "family": "structure",
    "kind": "unbalancedParens",
    "basis": "proved",
-   "count": 24
+   "count": 31
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 146
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 124
   },
   {
    "family": "text",
    "kind": "typo",
    "basis": "mechanical",
-   "count": 4
+   "count": 9
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 589
   }
  ],
  "sources": [
@@ -62,6 +164,14 @@
    "fetched": "2026-12-07",
    "current_through": "Alaska Administrative Code as published by the Alaska Legislature, December 2026",
    "notes": "one print page per title (aac.asp?media=print&secStart=T.00.000&secEnd=T.99.999)"
+  },
+  {
+   "corpus": "const",
+   "url": "https://github.com/lexifina/united-states-alaska-law/tree/main/constitution",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "commit": "47c2f2c05dcb8cb78ce77ddbfb385a206402d1be",
+   "notes": "Constitution of the State of Alaska as kept in the global-law repository united-states-alaska-law (from the Legislature's PDF), one file per section"
   }
  ],
  "gaps": [
@@ -72,10 +182,6 @@
   {
    "corpus": "admin",
    "why": "the print pages carry no history or authority notes"
-  },
-  {
-   "corpus": "const",
-   "why": "not parsed"
   }
  ]
 }

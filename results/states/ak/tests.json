@@ -1,8 +1,8 @@
 {
  "structure_rederived": {
-  "sections": 33232,
-  "agree": 32518,
-  "share": 0.9785,
+  "sections": 33446,
+  "agree": 32732,
+  "share": 0.9787,
   "examples": [
    "/us/ak/admin/t20/s20_AAC_25.283",
    "/us/ak/admin/t8/s8_AAC_77.005",
@@ -22,17 +22,18 @@
  "broken_references": {
   "dangling-ref": {
    "candidates": 657,
-   "judged_fault": 0
+   "judged_fault": 412
   },
   "ref-to-inactive": {
    "candidates": 275,
-   "judged_fault": 0
+   "judged_fault": 209
   }
  },
  "deadlines_passed": {
   "candidates": 9,
   "judged": {
-   "not judged": 9
+   "fault": 5,
+   "intended": 4
   }
  },
  "reference_cycles": {
@@ -81,8 +82,8 @@
   ]
  },
  "uncited": {
-  "sections": 19550,
-  "share": 0.5883
+  "sections": 19734,
+  "share": 0.59
  },
  "proof_mutations": {
   "written": 40,
@@ -92,6 +93,6 @@
   "rejected": 40,
   "of": 40,
   "when": "2026-12-07",
-  "where": "lake env lean Mutations.lean after lake build States.AK States.AK.Faults in RAM (470 jobs, 206 s)"
+  "where": "lake env lean Mutations.lean after lake build States.AK with Faults and Rules in RAM (946 jobs)"
  }
 }

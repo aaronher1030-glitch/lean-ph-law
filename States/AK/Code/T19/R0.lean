@@ -14,6 +14,7 @@ import States.AK.Code.T39.S0
 import States.AK.Code.T40.S0
 import States.AK.Code.T44.S2
 import States.AK.Code.T44.S3
+import States.AK.Const.TVIII.S0
 
 namespace States.AK.Code.T19.Refs0
 open UsLaw States.AK.Code
@@ -155,6 +156,8 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s19.30.420», "b", some 1⟩, ⟨«s19.10.020», "", none⟩⟩,
   ⟨⟨«s19.30.420», "b", some 1⟩, ⟨T09.«s09.50.250», "", none⟩⟩,
   ⟨⟨«s19.30.420», "b", some 1⟩, ⟨T09.«s09.65.070», "", none⟩⟩,
+  ⟨⟨«s19.40.010», "a/1", some 1⟩, ⟨States.AK.Const.TVIII.«s1», "", none⟩⟩,
+  ⟨⟨«s19.40.010», "a/5", some 5⟩, ⟨States.AK.Const.TVIII.«s2», "", none⟩⟩,
   ⟨⟨«s19.40.020», "a", some 0⟩, ⟨«s19.40.020», "b", some 1⟩⟩,
   ⟨⟨«s19.40.020», "b", some 1⟩, ⟨«s19.40.020», "a", some 0⟩⟩,
   ⟨⟨«s19.40.030», "", none⟩, ⟨T36.«s36.25.010», "", none⟩⟩,

@@ -13,11 +13,13 @@ import States.AK.Code.T44.S2
 import States.AK.Code.T44.S3
 import States.AK.Code.T47.S1
 import States.AK.Code.T47.S2
+import States.AK.Const.TX.S0
 
 namespace States.AK.Admin.T11.Refs3
 open UsLaw States.AK.Admin
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s11_AAC_97.310», "a", some 0⟩, ⟨States.AK.Code.T27.«s27.19.030», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.310», "a", some 0⟩, ⟨States.AK.Code.T27.«s27.19.040», "d", some 3⟩⟩,
   ⟨⟨«s11_AAC_97.310», "b/6", some 7⟩, ⟨States.AK.Code.T27.«s27.19.020», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.310», "b/6", some 7⟩, ⟨«s11_AAC_97.200», "", none⟩⟩,
@@ -66,6 +68,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s11_AAC_97.640», "b", some 1⟩, ⟨«s11_AAC_97.405», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.640», "b", some 1⟩, ⟨«s11_AAC_97.410», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.700», "a", some 0⟩, ⟨States.AK.Code.T27.«s27.19.060», "", none⟩⟩,
+  ⟨⟨«s11_AAC_97.700», "a", some 0⟩, ⟨States.AK.Const.TX.«s13», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.700», "a", some 0⟩, ⟨«s11_AAC_97.700», "b", some 3⟩⟩,
   ⟨⟨«s11_AAC_97.900», "", none⟩, ⟨«s11_AAC_97.435», "", none⟩⟩,
   ⟨⟨«s11_AAC_97.990», "2", some 1⟩, ⟨States.AK.Code.T27.«s27.19.100», "2", some 1⟩⟩,
@@ -135,12 +138,12 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s11_AAC_99.130», "c", some 2⟩, ⟨«s11_AAC_05.270», "", none⟩⟩,
   ⟨⟨«s11_AAC_99.130», "c", some 2⟩, ⟨«s11_AAC_99.020», "", none⟩⟩,
   ⟨⟨«s11_AAC_99.990», "", none⟩, ⟨States.AK.Code.T38.«s38.05.801», "", none⟩⟩,
-  ⟨⟨«s11_AAC_99.990», "1", some 0⟩, ⟨States.AK.Code.T37.«s37.14.001», "", none⟩⟩,
-  ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T29.«s29.25.030», "", none⟩⟩,
-  ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T29.«s29.45.030», "", none⟩⟩]
+  ⟨⟨«s11_AAC_99.990», "1", some 0⟩, ⟨States.AK.Code.T37.«s37.14.001», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T29.«s29.25.030», "", none⟩⟩,
+  ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T29.«s29.45.030», "", none⟩⟩,
   ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T37.«s37.05.146», "", none⟩⟩,
   ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T37.«s37.05.540», "b", some 1⟩⟩,
   ⟨⟨«s11_AAC_99.990», "1/C", some 4⟩, ⟨States.AK.Code.T37.«s37.13.030», "", none⟩⟩,

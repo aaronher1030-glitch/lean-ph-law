@@ -11,6 +11,8 @@ import States.AK.Code.T44.S2
 import States.AK.Code.T44.S4
 import States.AK.Code.T45.S3
 import States.AK.Code.T47.S2
+import States.AK.Const.TI.S0
+import States.AK.Const.TVIII.S0
 
 namespace States.AK.Code.T44.Refs1
 open UsLaw States.AK.Code
@@ -114,6 +116,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s44.88.900», "21", some 42⟩, ⟨T45.«s45.50.940», "", none⟩⟩,
   ⟨⟨«s44.99.030», "b/1", some 15⟩, ⟨T24.«s24.45.121», "", none⟩⟩,
   ⟨⟨«s44.99.030», "b/2", some 16⟩, ⟨T24.«s24.45.121», "", none⟩⟩,
+  ⟨⟨«s44.99.110», "", none⟩, ⟨States.AK.Const.TVIII.«s1», "", none⟩⟩,
   ⟨⟨«s44.99.205», "c/3", some 7⟩, ⟨T47.«s47.45.010», "", none⟩⟩,
   ⟨⟨«s44.99.205», "c/4", some 8⟩, ⟨«s44.99.240», "2/A", some 2⟩⟩,
   ⟨⟨«s44.99.220», "a/2", some 2⟩, ⟨«s44.99.220», "a/1", some 1⟩⟩,
@@ -122,6 +125,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s44.99.220», "b", some 8⟩, ⟨T37.«s37.07.020», "a", some 0⟩⟩,
   ⟨⟨«s44.99.220», "b", some 8⟩, ⟨«s44.99.220», "a", some 0⟩⟩,
   ⟨⟨«s44.99.240», "", none⟩, ⟨«s44.99.200», "", none⟩⟩,
+  ⟨⟨«s44.99.500», "e", some 4⟩, ⟨States.AK.Const.TI.«s19», "", none⟩⟩,
+  ⟨⟨«s44.99.500», "f", some 7⟩, ⟨States.AK.Const.TI.«s19», "", none⟩⟩,
   ⟨⟨«s44.99.510», "a", some 0⟩, ⟨T26.«s26.23.020», "", none⟩⟩,
   ⟨⟨«s44.99.510», "a/5", some 7⟩, ⟨T18.«s18.65.700», "", none⟩⟩,
   ⟨⟨«s44.99.510», "a/5", some 7⟩, ⟨T18.«s18.65.735», "", none⟩⟩,
