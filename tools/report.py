@@ -145,9 +145,9 @@ w("| Family | " + " | ".join(names[c] for c in cols) + " |\n|---|" + "---:|" * l
 for fa in ["reference", "structure", "text", "logic", "currency"]:
     w(f"| {fa} | " + " | ".join(fmt(corp[(c, fa)]) for c in cols) + " |")
 w("")
-w("Sources of faults: the mechanical checks (references, designations, parentheses), judged by a second reader where the structure alone "
+w("Sources of faults: the mechanical checks (references, designations, parentheses), judged on a reading of the words where the structure alone "
   "could mislead; the official compiler's own \"So in original\" notes; a reading of every section, each reported fault confirmed by a "
-  "second reviewer; and a comparison of every definition with every other of the same term.\n")
+  "second reading; and a comparison of every definition with every other of the same term.\n")
 w("## Lean\n")
 w("| Layer | Files | Theorems |\n|---|---:|---:|")
 for k in ["Kernel", "Constitution", "Structure and references", "Beyond the codes", "Rules", "Faults"]:
@@ -234,6 +234,7 @@ CHANGES = [
     "11246, 12898 and 13583; 14182 to 14076 and 14079; 14236 to 13994; 13138 to 12961; 13345 to 12757); and 3 references of spent "
     "orders (13142 to 12958, twice, and 12935 to 37 U.S.C. 402(e)(1)). The 34 spent orders are no longer read into rules (49 rules). "
     "No reference became a new candidate.",
+    "**Logic faults read again** (7 December 2026). Each of the 417 logic faults was read again against the official words; the whole corpus was searched for the shapes logic faults take (a figure and its conversion, a stated count and its list, parts and their total, two time limits or amounts for one duty, a duty and a prohibition for one act, one term defined twice where both definitions apply, and others); earlier flags were read again with both provisions in view; and 33,895 sections were read afresh, to find what the searches miss. Every fault added was confirmed by a second reading. Withdrawn, 77: 66 conflicting definitions where one definition's scope lies inside the other's, so the narrower governs; 3 against a definition in a part that expired in 2017; 2 not faults on the words; 2 that the words leave open; 4 the same defect counted twice (among them 42 U.S.C. 8803(a)(2), listed already from the Code's own note). Changed, 106: 75 are not logic faults (44 to `wrongReference`, 11 to `typo`, 11 to `definitionRefMissing`, 6 to `expired`, 2 to `missingWord`, 1 to `duplicateDesignation`), 29 take another logic kind, and 3 are filed under the provision that holds their words. Added, 2,885: 2,025 logic faults (`numericInconsistency` 801, `contradiction` 679, `circular` 342, `impossibleCondition` 160, `conflictingDefinition` 43) and 860 faults of other families found on the way. Faults 64,614 to 67,422; logic 417 to 2,290. The judgments are in data/verify/round3.jsonl.zst. Each fault's source now names the second reading as such.",
 ]
 if CHANGES:
     w("## Changes\n")

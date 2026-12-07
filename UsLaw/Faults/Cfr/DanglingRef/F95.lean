@@ -1,30 +1,30 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T10.S12
-import UsLaw.Cfr.T10.S13
-import UsLaw.Cfr.T10.S2
 import UsLaw.Cfr.T12.S14
 import UsLaw.Cfr.T12.S2
 import UsLaw.Cfr.T12.S23
 import UsLaw.Cfr.T13.S3
-import UsLaw.Cfr.T14.S4
-import UsLaw.Cfr.T15.S0
 import UsLaw.Cfr.T18.S1
 import UsLaw.Cfr.T19.S8
-import UsLaw.Cfr.T22.S9
-import UsLaw.Cfr.T24.S2
+import UsLaw.Cfr.T20.S14
 import UsLaw.Cfr.T25.S15
-import UsLaw.Cfr.T25.S6
 import UsLaw.Cfr.T26.S20
+import UsLaw.Cfr.T26.S8
 import UsLaw.Cfr.T28.S0
 import UsLaw.Cfr.T28.S9
 import UsLaw.Cfr.T29.S1
 import UsLaw.Cfr.T29.S13
+import UsLaw.Cfr.T29.S14
+import UsLaw.Cfr.T29.S19
+import UsLaw.Cfr.T29.S2
+import UsLaw.Cfr.T29.S5
+import UsLaw.Cfr.T29.S7
+import UsLaw.Cfr.T29.S9
 import UsLaw.Cfr.T32.S6
-import UsLaw.Cfr.T34.S1
 import UsLaw.Cfr.T36.S1
 import UsLaw.Cfr.T36.S7
 import UsLaw.Cfr.T36.S8
-import UsLaw.Cfr.T39.S3
+import UsLaw.Cfr.T40.S24
 import UsLaw.Cfr.T41.S2
 import UsLaw.Cfr.T41.S5
 import UsLaw.Cfr.T41.S9
@@ -41,23 +41,93 @@ import UsLaw.Cfr.T48.S24
 import UsLaw.Cfr.T48.S26
 import UsLaw.Cfr.T48.S3
 import UsLaw.Cfr.T48.S30
-import UsLaw.Cfr.T48.S32
-import UsLaw.Cfr.T48.S35
 import UsLaw.Cfr.T48.S36
 import UsLaw.Cfr.T48.S37
 import UsLaw.Cfr.T48.S38
 import UsLaw.Cfr.T48.S8
-import UsLaw.Cfr.T5.S1
-import UsLaw.Cfr.T5.S4
+import UsLaw.Cfr.T5.S12
 import UsLaw.Cfr.T5.S5
 import UsLaw.Cfr.T5.S6
-import UsLaw.Cfr.T7.S0
 import UsLaw.Cfr.T7.S21
 import UsLaw.Usc.T41.Index
 
 namespace UsLaw.Faults.Cfr.DanglingRef.F95
 open UsLaw
 
+/-- /us/cfr/t41/s50-201.1: Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011. -/
+noncomputable def f_d6fdb5e8a634 : Fault := { id := "d6fdb5e8a634", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-201.1», "", none⟩, words := "41 U.S.C. 35-45", evidence := .notAmong "35-45" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011." }
+/-- /us/cfr/t41/s50-203.1/a: Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011. -/
+noncomputable def f_1a9de42e0f6d : Fault := { id := "1a9de42e0f6d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-203.1», "a", some 0⟩, words := "41 U.S.C. 35-45", evidence := .notAmong "35-45" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011." }
+/-- /us/cfr/t41/s50-203.8/e: Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011. -/
+noncomputable def f_05763b670540 : Fault := { id := "05763b670540", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-203.8», "e", some 4⟩, words := "41 U.S.C. 35-45", evidence := .notAmong "35-45" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011." }
+/-- /us/cfr/t41/s50-210.0/a: Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011. -/
+noncomputable def f_5829f622801f : Fault := { id := "5829f622801f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-210.0», "a", some 0⟩, words := "41 U.S.C. 35-45", evidence := .notAmong "35-45" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011." }
+/-- /us/cfr/t41/s50-210.0/b: Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011. -/
+noncomputable def f_202b2e128566 : Fault := { id := "202b2e128566", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-210.0», "b", some 1⟩, words := "41 U.S.C. 35-45", evidence := .notAmong "35-45" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 35-45 was recodified at 41 U.S.C. 6501 et seq. in 2011." }
+/-- /us/cfr/t41/s50-204.1/a: 41 U.S.C. 35 was recodified to 41 U.S.C. 6502 in 2011. -/
+noncomputable def f_5027be2c2258 : Fault := { id := "5027be2c2258", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-204.1», "a", some 0⟩, words := "41 U.S.C. 35(e)", evidence := .notAmong "35" "/us/usc/t41, leading number 35" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 35 was recodified to 41 U.S.C. 6502 in 2011." }
+/-- /us/cfr/t20/s655.731/b/3/i: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_25e6c7f235ff : Fault := { id := "25e6c7f235ff", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/i", some 38⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t20/s656.40/b/4: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_68f69f4516ec : Fault := { id := "68f69f4516ec", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s656.40», "b/4", some 5⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s1911.2/d: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_cbc73cfe9b4e : Fault := { id := "cbc73cfe9b4e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1911.2», "d", some 3⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s1925.1/a: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_b0c6b76ce0a9 : Fault := { id := "b0c6b76ce0a9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1925.1», "a", some 0⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s2.13/b: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_fb89941f393c : Fault := { id := "fb89941f393c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s2.13», "b", some 1⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s4.103: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_b8be387336b1 : Fault := { id := "b8be387336b1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.103», "", none⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s4.6/a: 41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq. -/
+noncomputable def f_af2a7908aa9a : Fault := { id := "af2a7908aa9a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.6», "a", some 0⟩, words := "41 U.S.C. 351", evidence := .notAmong "351" "/us/usc/t41, leading number 351" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 351 et seq. was recodified at 41 U.S.C. 6701 et seq." }
+/-- /us/cfr/t29/s2.12/b: 41 U.S.C. 353 was recodified as 41 U.S.C. 6707 in 2011. -/
+noncomputable def f_13b5804f5a81 : Fault := { id := "13b5804f5a81", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s2.12», "b", some 3⟩, words := "41 U.S.C. 353", evidence := .notAmong "353" "/us/usc/t41, leading number 353" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 353 was recodified as 41 U.S.C. 6707 in 2011." }
+/-- /us/cfr/t29/s2.12/c: 41 U.S.C. 353 was recodified as 41 U.S.C. 6707 in 2011. -/
+noncomputable def f_cc68f29ff780 : Fault := { id := "cc68f29ff780", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s2.12», "c", some 4⟩, words := "41 U.S.C. 353", evidence := .notAmong "353" "/us/usc/t41, leading number 353" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 353 was recodified as 41 U.S.C. 6707 in 2011." }
+/-- /us/cfr/t41/s50-203.10/a: 41 U.S.C. 37 was recodified as 41 U.S.C. 6504 in 2011 -/
+noncomputable def f_e0da453f113d : Fault := { id := "e0da453f113d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-203.10», "a", some 0⟩, words := "41 U.S.C. 37", evidence := .notAmong "37" "/us/usc/t41, leading number 37" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 37 was recodified as 41 U.S.C. 6504 in 2011" }
+/-- /us/cfr/t41/s50-203.11/f: 41 U.S.C. 37 was recodified as 41 U.S.C. 6504 in 2011 -/
+noncomputable def f_cbb86054e026 : Fault := { id := "cbb86054e026", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-203.11», "f", some 5⟩, words := "41 U.S.C. 37", evidence := .notAmong "37" "/us/usc/t41, leading number 37" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 37 was recodified as 41 U.S.C. 6504 in 2011" }
+/-- /us/cfr/t29/s4.10/c: 41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011. -/
+noncomputable def f_95a5a357202f : Fault := { id := "95a5a357202f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.10», "c", some 13⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "38" "/us/usc/t41, leading number 38" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011." }
+/-- /us/cfr/t29/s4.102: 41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011. -/
+noncomputable def f_b02795aaac81 : Fault := { id := "b02795aaac81", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.102», "", none⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "38" "/us/usc/t41, leading number 38" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011." }
+/-- /us/cfr/t29/s4.11/d: 41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011. -/
+noncomputable def f_b02f722e9ada : Fault := { id := "b02f722e9ada", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.11», "d", some 16⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "38" "/us/usc/t41, leading number 38" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011." }
+/-- /us/cfr/t29/s4.12/e: 41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011. -/
+noncomputable def f_f7c32c80c523 : Fault := { id := "f7c32c80c523", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.12», "e", some 13⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "38" "/us/usc/t41, leading number 38" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 38 was recodified as 41 U.S.C. 6506-6507 in 2011." }
+/-- /us/cfr/t29/s16.104/a/2/ii: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_a21ee047222e : Fault := { id := "a21ee047222e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s16.104», "a/2/ii", some 4⟩, words := "41 U.S.C. 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s1921.21/f: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_06df35dda9ea : Fault := { id := "06df35dda9ea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1921.21», "f", some 16⟩, words := "41 U.S.C. 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s4.10/c: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_9dcafd0865bc : Fault := { id := "9dcafd0865bc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.10», "c", some 13⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s4.102: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_46d1eae1c00a : Fault := { id := "46d1eae1c00a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.102», "", none⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s4.11/d: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_9f9345aa4f32 : Fault := { id := "9f9345aa4f32", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.11», "d", some 16⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s4.12/e: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_661aa06c77b1 : Fault := { id := "661aa06c77b1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.12», "e", some 13⟩, words := "41 U.S.C. 38, 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s6.6/b: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_adf48a406fa8 : Fault := { id := "adf48a406fa8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s6.6», "b", some 1⟩, words := "41 U.S.C. 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t41/s50-203.8/l: Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification. -/
+noncomputable def f_fe0800bb15ba : Fault := { id := "fe0800bb15ba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T41.«s50-203.8», "l", some 11⟩, words := "41 U.S.C. 39", evidence := .notAmong "39" "/us/usc/t41, leading number 39" UsLaw.Usc.T41.Idx.index 0 1, note := "Former 41 U.S.C. 39 was recodified at 41 U.S.C. 6507 in the 2011 Title 41 recodification." }
+/-- /us/cfr/t29/s4.123/a: Title 41 recodified in 2011; former 41 U.S.C. 40 is now 41 U.S.C. 6508. -/
+noncomputable def f_bbb0cb64c89c : Fault := { id := "bbb0cb64c89c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4.123», "a", some 0⟩, words := "41 U.S.C. 40", evidence := .notAmong "40" "/us/usc/t41, leading number 40" UsLaw.Usc.T41.Idx.index 0 1, note := "Title 41 recodified in 2011; former 41 U.S.C. 40 is now 41 U.S.C. 6508." }
+/-- /us/cfr/t25/s900.115/b/1: 41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq. -/
+noncomputable def f_b7725b6a371a : Fault := { id := "b7725b6a371a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T25.«s900.115», "b/1", some 2⟩, words := "41 U.S.C. 401", evidence := .notAmong "401" "/us/usc/t41, leading number 401" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq." }
+/-- /us/cfr/t26/s1.6050M-1/d/5/i: 41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq. -/
+noncomputable def f_92aa26f5c10f : Fault := { id := "92aa26f5c10f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s1.6050M-1», "d/5/i", some 53⟩, words := "41 U.S.C. 401", evidence := .notAmong "401" "/us/usc/t41, leading number 401" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq." }
+/-- /us/cfr/t7/s2.24/a/6/xvi: 41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq. -/
+noncomputable def f_4d0044600aea : Fault := { id := "4d0044600aea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.24», "a/6/xvi", some 138⟩, words := "41 U.S.C. 401", evidence := .notAmong "401" "/us/usc/t41, leading number 401" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq." }
+/-- /us/cfr/t7/s2.93/a/12: 41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq. -/
+noncomputable def f_4a9398b541d9 : Fault := { id := "4a9398b541d9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.93», "a/12", some 39⟩, words := "41 U.S.C. 401", evidence := .notAmong "401" "/us/usc/t41, leading number 401" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 401 et seq. was recodified to 41 U.S.C. 1101 et seq." }
+/-- /us/cfr/t5/s831.301/a/3/i: Section 202 of the Social Security Act is 42 U.S.C. 402, not 41 U.S.C. 402. -/
+noncomputable def f_c394e70e721a : Fault := { id := "c394e70e721a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s831.301», "a/3/i", some 4⟩, words := "41 U.S.C. 402", evidence := .notAmong "402" "/us/usc/t41, leading number 402" UsLaw.Usc.T41.Idx.index 0 1, note := "Section 202 of the Social Security Act is 42 U.S.C. 402, not 41 U.S.C. 402." }
+/-- /us/cfr/t5/s831.301/a/3/ii: Section 202 of the Social Security Act is 42 U.S.C. 402, not 41 U.S.C. 402. -/
+noncomputable def f_10a8a65dbb99 : Fault := { id := "10a8a65dbb99", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s831.301», "a/3/ii", some 5⟩, words := "41 U.S.C. 402", evidence := .notAmong "402" "/us/usc/t41, leading number 402" UsLaw.Usc.T41.Idx.index 0 1, note := "Section 202 of the Social Security Act is 42 U.S.C. 402, not 41 U.S.C. 402." }
+/-- /us/cfr/t40/s35.6015/a/vii: 41 U.S.C. 403 was recodified into 41 U.S.C. chapter 1 by Pub. L. 111-350. -/
+noncomputable def f_066efcad7172 : Fault := { id := "066efcad7172", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s35.6015», "a/vii", some 7⟩, words := "41 U.S.C. 403", evidence := .notAmong "403" "/us/usc/t41, leading number 403" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 403 was recodified into 41 U.S.C. chapter 1 by Pub. L. 111-350." }
 /-- /us/cfr/t48/s926.7104: 41 U.S.C. 403 was recodified into 41 U.S.C. chapter 1 by Pub. L. 111-350. -/
 noncomputable def f_90bf3558af99 : Fault := { id := "90bf3558af99", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s926.7104», "", none⟩, words := "41 U.S.C. 403", evidence := .notAmong "403" "/us/usc/t41, leading number 403" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 403 was recodified into 41 U.S.C. chapter 1 by Pub. L. 111-350." }
 /-- /us/cfr/t48/s952.226-74: 41 U.S.C. 403 was recodified into 41 U.S.C. chapter 1 by Pub. L. 111-350. -/
@@ -184,94 +254,20 @@ noncomputable def f_5f2c68537237 : Fault := { id := "5f2c68537237", kind := .dan
 noncomputable def f_f9095d20aa8f : Fault := { id := "f9095d20aa8f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s9903.201-4», "a/2", some 2⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
 /-- /us/cfr/t48/s9903.201-4/c/2: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
 noncomputable def f_91e517567100 : Fault := { id := "91e517567100", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s9903.201-4», "c/2", some 6⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t48/s9903.201-4/e/2: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_6f3757b8813e : Fault := { id := "6f3757b8813e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s9903.201-4», "e/2", some 10⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t48/s9903.201-4/f/2: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_0b0ae2e40bb9 : Fault := { id := "0b0ae2e40bb9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s9903.201-4», "f/2", some 13⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t5/s1315.10/a/5/i: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_459c9b13cf3a : Fault := { id := "459c9b13cf3a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s1315.10», "a/5/i", some 6⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t5/s1315.10/c/1: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_4865622efb09 : Fault := { id := "4865622efb09", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s1315.10», "c/1", some 20⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t5/s1315.13/c: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_2e367a6aee38 : Fault := { id := "2e367a6aee38", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s1315.13», "c", some 5⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t7/s2.31/a/19/iii: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_0101fc51f9c1 : Fault := { id := "0101fc51f9c1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.31», "a/19/iii", some 30⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t7/s2.31/a/3: Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011. -/
-noncomputable def f_9f1f6dda9eb4 : Fault := { id := "9f1f6dda9eb4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.31», "a/3", some 3⟩, words := "41 U.S.C. 601", evidence := .notAmong "601" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified at 41 U.S.C. 7101 et seq. in 2011." }
-/-- /us/cfr/t25/s170.934/b/2: Contract Disputes Act was recodified from 41 U.S.C. 601-613 to 41 U.S.C. 7101-7109. -/
-noncomputable def f_abde04d2425d : Fault := { id := "abde04d2425d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T25.«s170.934», "b/2", some 3⟩, words := "41 U.S.C. 601-613", evidence := .notAmong "601-613" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified from 41 U.S.C. 601-613 to 41 U.S.C. 7101-7109." }
-/-- /us/cfr/t48/s701.602-1: Contract Disputes Act was recodified from 41 U.S.C. 601-613 to 41 U.S.C. 7101-7109. -/
-noncomputable def f_2b33a2aa12f3 : Fault := { id := "2b33a2aa12f3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s701.602-1», "", none⟩, words := "41 U.S.C. 601-613", evidence := .notAmong "601-613" "/us/usc/t41, leading number 601" UsLaw.Usc.T41.Idx.index 0 1, note := "Contract Disputes Act was recodified from 41 U.S.C. 601-613 to 41 U.S.C. 7101-7109." }
-/-- /us/cfr/t10/s12.103/a/2: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_54db180a068e : Fault := { id := "54db180a068e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s12.103», "a/2", some 2⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t10/s708.39: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_279d545ddc0e : Fault := { id := "279d545ddc0e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s708.39», "", none⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t14/s1262.101/b/1/ii: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_61dae6cf7431 : Fault := { id := "61dae6cf7431", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1262.101», "b/1/ii", some 4⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t14/s1262.103/a/2: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_5383af83a047 : Fault := { id := "5383af83a047", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1262.103», "a/2", some 2⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t15/s18.4/a: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_bd2ef0189f75 : Fault := { id := "bd2ef0189f75", kind := .danglingRef, site := ⟨UsLaw.Cfr.T15.«s18.4», "a", some 0⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t22/s512.2/b: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_e0f295056032 : Fault := { id := "e0f295056032", kind := .danglingRef, site := ⟨UsLaw.Cfr.T22.«s512.2», "b", some 1⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t24/s14.115/a/9: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_bb21c6525e64 : Fault := { id := "bb21c6525e64", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s14.115», "a/9", some 9⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t24/s14.50/b: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_afc5fdd0d61a : Fault := { id := "afc5fdd0d61a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s14.50», "b", some 0⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t29/s1450.2/b: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_b17ece42beba : Fault := { id := "b17ece42beba", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1450.2», "b", some 1⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t34/s21.10/f/3: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_bdcbe003dd12 : Fault := { id := "bdcbe003dd12", kind := .danglingRef, site := ⟨UsLaw.Cfr.T34.«s21.10», "f/3", some 8⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t39/s960.3/a/2: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_292fbae9260c : Fault := { id := "292fbae9260c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T39.«s960.3», "a/2", some 2⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t48/s903.970/b: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_187b07ef1e24 : Fault := { id := "187b07ef1e24", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s903.970», "b", some 1⟩, words := "41 U.S.C. 605 and 606", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t5/s1315.16/a/1: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_200ac1ee5220 : Fault := { id := "200ac1ee5220", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s1315.16», "a/1", some 1⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t5/s2610.101/c/2: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_3b2efb6c8424 : Fault := { id := "3b2efb6c8424", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s2610.101», "c/2", some 4⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t5/s2610.104/a/2: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_09bbd5287b52 : Fault := { id := "09bbd5287b52", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s2610.104», "a/2", some 2⟩, words := "41 U.S.C. 605, 607", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t7/s1.183/a/1/ii: 41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011. -/
-noncomputable def f_b056ef438619 : Fault := { id := "b056ef438619", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1.183», "a/1/ii", some 3⟩, words := "41 U.S.C. 605", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605 was recodified as 41 U.S.C. 7103 in 2011." }
-/-- /us/cfr/t22/s512.2/b: 41 U.S.C. 605(a) was recodified as 41 U.S.C. 7103. -/
-noncomputable def f_5a8ac53f18c9 : Fault := { id := "5a8ac53f18c9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T22.«s512.2», "b", some 1⟩, words := "41 U.S.C. 605(a)", evidence := .notAmong "605" "/us/usc/t41, leading number 605" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 605(a) was recodified as 41 U.S.C. 7103." }
-/-- /us/cfr/t10/s708.39: 41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a). -/
-noncomputable def f_7624b012072c : Fault := { id := "7624b012072c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s708.39», "", none⟩, words := "41 U.S.C. 606", evidence := .notAmong "606" "/us/usc/t41, leading number 606" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a)." }
-/-- /us/cfr/t24/s14.120/c: 41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a). -/
-noncomputable def f_724200038cd1 : Fault := { id := "724200038cd1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s14.120», "c", some 7⟩, words := "41 U.S.C. 606", evidence := .notAmong "606" "/us/usc/t41, leading number 606" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a)." }
-/-- /us/cfr/t48/s903.970/b: 41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a). -/
-noncomputable def f_b28ef52ad624 : Fault := { id := "b28ef52ad624", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s903.970», "b", some 1⟩, words := "41 U.S.C. 605 and 606", evidence := .notAmong "606" "/us/usc/t41, leading number 606" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a)." }
-/-- /us/cfr/t5/s2610.105/c: 41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a). -/
-noncomputable def f_dec6fd71c37f : Fault := { id := "dec6fd71c37f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s2610.105», "c", some 8⟩, words := "41 U.S.C. 606", evidence := .notAmong "606" "/us/usc/t41, leading number 606" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a)." }
-/-- /us/cfr/t7/s1.184/c: 41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a). -/
-noncomputable def f_019788548de1 : Fault := { id := "019788548de1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1.184», "c", some 10⟩, words := "41 U.S.C. 606", evidence := .notAmong "606" "/us/usc/t41, leading number 606" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 606 was recodified to 41 U.S.C. 7104(a)." }
-/-- /us/cfr/t10/s12.103/a/2: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_ff6988751800 : Fault := { id := "ff6988751800", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s12.103», "a/2", some 2⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
-/-- /us/cfr/t14/s1262.101/b/1/ii: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_f10e80770702 : Fault := { id := "f10e80770702", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1262.101», "b/1/ii", some 4⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
-/-- /us/cfr/t14/s1262.103/a/2: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_3a6ddc34058d : Fault := { id := "3a6ddc34058d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T14.«s1262.103», "a/2", some 2⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
-/-- /us/cfr/t15/s18.4/a: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_38996efcb0fe : Fault := { id := "38996efcb0fe", kind := .danglingRef, site := ⟨UsLaw.Cfr.T15.«s18.4», "a", some 0⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
-/-- /us/cfr/t24/s14.115/a/9: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_87aa9ccb3eae : Fault := { id := "87aa9ccb3eae", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s14.115», "a/9", some 9⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
-/-- /us/cfr/t24/s14.50/b: 41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011. -/
-noncomputable def f_38f3548ddc49 : Fault := { id := "38f3548ddc49", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s14.50», "b", some 0⟩, words := "41 U.S.C. 607", evidence := .notAmong "607" "/us/usc/t41, leading number 607" UsLaw.Usc.T41.Idx.index 0 1, note := "41 U.S.C. 607 was recodified as 41 U.S.C. 7105 in 2011." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2, f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db, f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c, f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a, f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c, f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11, f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_5f2c68537237, f_f9095d20aa8f, f_91e517567100, f_6f3757b8813e, f_0b0ae2e40bb9, f_459c9b13cf3a, f_4865622efb09, f_2e367a6aee38, f_0101fc51f9c1, f_9f1f6dda9eb4].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_abde04d2425d, f_2b33a2aa12f3, f_54db180a068e, f_279d545ddc0e, f_61dae6cf7431, f_5383af83a047, f_bd2ef0189f75, f_e0f295056032, f_bb21c6525e64, f_afc5fdd0d61a].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_b17ece42beba, f_bdcbe003dd12, f_292fbae9260c, f_187b07ef1e24, f_200ac1ee5220, f_3b2efb6c8424, f_09bbd5287b52, f_b056ef438619, f_5a8ac53f18c9, f_7624b012072c].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_724200038cd1, f_b28ef52ad624, f_dec6fd71c37f, f_019788548de1, f_ff6988751800, f_f10e80770702, f_3a6ddc34058d, f_38996efcb0fe, f_87aa9ccb3eae, f_38f3548ddc49].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2, f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955, f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db, f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1, f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c, f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1, f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a, f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f, f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c, f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff, f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11, f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45, f_5f2c68537237, f_f9095d20aa8f, f_91e517567100, f_6f3757b8813e, f_0b0ae2e40bb9, f_459c9b13cf3a, f_4865622efb09, f_2e367a6aee38, f_0101fc51f9c1, f_9f1f6dda9eb4, f_abde04d2425d, f_2b33a2aa12f3, f_54db180a068e, f_279d545ddc0e, f_61dae6cf7431, f_5383af83a047, f_bd2ef0189f75, f_e0f295056032, f_bb21c6525e64, f_afc5fdd0d61a, f_b17ece42beba, f_bdcbe003dd12, f_292fbae9260c, f_187b07ef1e24, f_200ac1ee5220, f_3b2efb6c8424, f_09bbd5287b52, f_b056ef438619, f_5a8ac53f18c9, f_7624b012072c, f_724200038cd1, f_b28ef52ad624, f_dec6fd71c37f, f_019788548de1, f_ff6988751800, f_f10e80770702, f_3a6ddc34058d, f_38996efcb0fe, f_87aa9ccb3eae, f_38f3548ddc49]
+theorem ok0 : [f_d6fdb5e8a634, f_1a9de42e0f6d, f_05763b670540, f_5829f622801f, f_202b2e128566, f_5027be2c2258, f_25e6c7f235ff, f_68f69f4516ec, f_cbc73cfe9b4e, f_b0c6b76ce0a9].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_fb89941f393c, f_b8be387336b1, f_af2a7908aa9a, f_13b5804f5a81, f_cc68f29ff780, f_e0da453f113d, f_cbb86054e026, f_95a5a357202f, f_b02795aaac81, f_b02f722e9ada].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_f7c32c80c523, f_a21ee047222e, f_06df35dda9ea, f_9dcafd0865bc, f_46d1eae1c00a, f_9f9345aa4f32, f_661aa06c77b1, f_adf48a406fa8, f_fe0800bb15ba, f_bbb0cb64c89c].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_b7725b6a371a, f_92aa26f5c10f, f_4d0044600aea, f_4a9398b541d9, f_c394e70e721a, f_10a8a65dbb99, f_066efcad7172, f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955, f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1, f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1, f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f, f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff, f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45, f_5f2c68537237, f_f9095d20aa8f, f_91e517567100].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_d6fdb5e8a634, f_1a9de42e0f6d, f_05763b670540, f_5829f622801f, f_202b2e128566, f_5027be2c2258, f_25e6c7f235ff, f_68f69f4516ec, f_cbc73cfe9b4e, f_b0c6b76ce0a9, f_fb89941f393c, f_b8be387336b1, f_af2a7908aa9a, f_13b5804f5a81, f_cc68f29ff780, f_e0da453f113d, f_cbb86054e026, f_95a5a357202f, f_b02795aaac81, f_b02f722e9ada, f_f7c32c80c523, f_a21ee047222e, f_06df35dda9ea, f_9dcafd0865bc, f_46d1eae1c00a, f_9f9345aa4f32, f_661aa06c77b1, f_adf48a406fa8, f_fe0800bb15ba, f_bbb0cb64c89c, f_b7725b6a371a, f_92aa26f5c10f, f_4d0044600aea, f_4a9398b541d9, f_c394e70e721a, f_10a8a65dbb99, f_066efcad7172, f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2, f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955, f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db, f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1, f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c, f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1, f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a, f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f, f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c, f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff, f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11, f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45, f_5f2c68537237, f_f9095d20aa8f, f_91e517567100]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2, f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955, f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db, f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1, f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c, f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1, f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a, f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f, f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c, f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff, f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11, f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45, f_5f2c68537237, f_f9095d20aa8f, f_91e517567100, f_6f3757b8813e, f_0b0ae2e40bb9, f_459c9b13cf3a, f_4865622efb09, f_2e367a6aee38, f_0101fc51f9c1, f_9f1f6dda9eb4, f_abde04d2425d, f_2b33a2aa12f3, f_54db180a068e, f_279d545ddc0e, f_61dae6cf7431, f_5383af83a047, f_bd2ef0189f75, f_e0f295056032, f_bb21c6525e64, f_afc5fdd0d61a, f_b17ece42beba, f_bdcbe003dd12, f_292fbae9260c, f_187b07ef1e24, f_200ac1ee5220, f_3b2efb6c8424, f_09bbd5287b52, f_b056ef438619, f_5a8ac53f18c9, f_7624b012072c, f_724200038cd1, f_b28ef52ad624, f_dec6fd71c37f, f_019788548de1, f_ff6988751800, f_f10e80770702, f_3a6ddc34058d, f_38996efcb0fe, f_87aa9ccb3eae, f_38f3548ddc49].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_d6fdb5e8a634, f_1a9de42e0f6d, f_05763b670540, f_5829f622801f, f_202b2e128566, f_5027be2c2258, f_25e6c7f235ff, f_68f69f4516ec, f_cbc73cfe9b4e, f_b0c6b76ce0a9, f_fb89941f393c, f_b8be387336b1, f_af2a7908aa9a, f_13b5804f5a81, f_cc68f29ff780, f_e0da453f113d, f_cbb86054e026, f_95a5a357202f, f_b02795aaac81, f_b02f722e9ada, f_f7c32c80c523, f_a21ee047222e, f_06df35dda9ea, f_9dcafd0865bc, f_46d1eae1c00a, f_9f9345aa4f32, f_661aa06c77b1, f_adf48a406fa8, f_fe0800bb15ba, f_bbb0cb64c89c, f_b7725b6a371a, f_92aa26f5c10f, f_4d0044600aea, f_4a9398b541d9, f_c394e70e721a, f_10a8a65dbb99, f_066efcad7172, f_90bf3558af99, f_249ad5147023, f_fae53d3e89a2, f_7c5806699ef7, f_609426bb5cc3, f_5f7928694228, f_d625fb870338, f_8ea155db98f8, f_8c7babad25f7, f_6ad27dd17955, f_89e8c8b74901, f_fe1ad5df551a, f_dfbf85d080db, f_5bef4d62e2da, f_f70b20573687, f_bf1f913e0765, f_83b98e6c48c2, f_2d60198d2094, f_7bfc72cb8d99, f_e279d9d8fbe1, f_22e5fedf9b3a, f_1640512a7a72, f_ee31458dc92c, f_70045fe55b2d, f_f2e56435b37e, f_f74729084de5, f_69ec1ccef005, f_33c120addc9a, f_23473095f339, f_1e505fa4daf1, f_371df21acc4c, f_64f12a135c78, f_b77346c3c35a, f_4e0a94bd10be, f_754b450731e9, f_c178d0aecac6, f_2d448587cfb1, f_e1e89e5710c6, f_73e9fee72cef, f_55536b692b0f, f_25f32b0608d3, f_65c8f4a1043b, f_17e9ecd37b6c, f_329d287f4ce1, f_7c0fb8532309, f_d22b35299766, f_3fdb5231a7c2, f_34cdef6f04b3, f_938b2ff14489, f_1ee93dd415ff, f_3d31a14ae632, f_0fad6fb3d5ea, f_516275c55d11, f_183b2e94396b, f_c451264c441e, f_03d7d489d2d0, f_37b6be2f2420, f_e5ee02cf3c3c, f_d432c9843199, f_5e9b921eda45, f_5f2c68537237, f_f9095d20aa8f, f_91e517567100].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F95

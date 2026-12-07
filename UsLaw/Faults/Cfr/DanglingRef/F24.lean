@@ -1,9 +1,19 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T12.S19
+import UsLaw.Cfr.T20.S16
 import UsLaw.Cfr.T22.S5
+import UsLaw.Cfr.T26.S16
 import UsLaw.Cfr.T28.S0
-import UsLaw.Cfr.T29.S6
+import UsLaw.Cfr.T29.Index
+import UsLaw.Cfr.T29.S14
+import UsLaw.Cfr.T29.S17
+import UsLaw.Cfr.T29.S19
+import UsLaw.Cfr.T29.S21
+import UsLaw.Cfr.T29.S23
+import UsLaw.Cfr.T29.S8
 import UsLaw.Cfr.T30.Index
+import UsLaw.Cfr.T30.S0
+import UsLaw.Cfr.T30.S10
 import UsLaw.Cfr.T30.S12
 import UsLaw.Cfr.T30.S13
 import UsLaw.Cfr.T30.S14
@@ -11,6 +21,9 @@ import UsLaw.Cfr.T30.S17
 import UsLaw.Cfr.T30.S18
 import UsLaw.Cfr.T30.S19
 import UsLaw.Cfr.T30.S2
+import UsLaw.Cfr.T30.S3
+import UsLaw.Cfr.T30.S4
+import UsLaw.Cfr.T30.S5
 import UsLaw.Cfr.T30.S6
 import UsLaw.Cfr.T31.A0
 import UsLaw.Cfr.T31.Index
@@ -36,35 +49,89 @@ import UsLaw.Cfr.T32.S6
 import UsLaw.Cfr.T32.S7
 import UsLaw.Cfr.T32.S8
 import UsLaw.Cfr.T32.S9
-import UsLaw.Cfr.T33.A0
-import UsLaw.Cfr.T33.Index
-import UsLaw.Cfr.T33.S0
-import UsLaw.Cfr.T33.S1
-import UsLaw.Cfr.T33.S10
-import UsLaw.Cfr.T33.S11
-import UsLaw.Cfr.T33.S3
 import UsLaw.Cfr.T33.S4
-import UsLaw.Cfr.T33.S5
-import UsLaw.Cfr.T33.S6
-import UsLaw.Cfr.T33.S7
-import UsLaw.Cfr.T33.S8
-import UsLaw.Cfr.T33.S9
-import UsLaw.Cfr.T40.S4
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T46.S19
-import UsLaw.Cfr.T46.S8
 import UsLaw.Cfr.T47.S1
-import UsLaw.Cfr.T49.S6
+import UsLaw.Cfr.T50.S4
 
 namespace UsLaw.Faults.Cfr.DanglingRef.F24
 open UsLaw
 
+/-- /us/cfr/t29/s4041.42/e: Typo for 29 CFR 4041.49(d); section 4041.40 does not exist. -/
+noncomputable def f_267ec7190e00 : Fault := { id := "267ec7190e00", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4041.42», "e", some 11⟩, words := "§ 4041.40(d)", evidence := .notAmong "4041.40(d)" "/us/cfr/t29, part 4041" UsLaw.Cfr.T29.Idx.index 14 1, note := "Typo for 29 CFR 4041.49(d); section 4041.40 does not exist." }
+/-- /us/cfr/t29/s4041.44/f: 29 CFR 4041.43 has only paragraphs (a)-(c); paragraph (e) does not exist. -/
+noncomputable def f_fc0f727a2f8b : Fault := { id := "fc0f727a2f8b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4041.44», "f", some 15⟩, words := "§ 4041.43(e)", evidence := .missing UsLaw.Cfr.T29.«s4041.43» "e", note := "29 CFR 4041.43 has only paragraphs (a)-(c); paragraph (e) does not exist." }
+/-- /us/cfr/t29/s4041.46/e: 29 CFR 4041.43 has only paragraphs (a)-(c); paragraph (e) does not exist. -/
+noncomputable def f_082c64347dfe : Fault := { id := "082c64347dfe", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s4041.46», "e", some 6⟩, words := "§ 4041.43(e)", evidence := .missing UsLaw.Cfr.T29.«s4041.43» "e", note := "29 CFR 4041.43 has only paragraphs (a)-(c); paragraph (e) does not exist." }
+/-- /us/cfr/t29/s6.40: 29 CFR 5.12 has only paragraphs (a) through (c); (d) does not exist. -/
+noncomputable def f_e3cafee739cc : Fault := { id := "e3cafee739cc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s6.40», "", none⟩, words := "§ 5.12(d)", evidence := .missing UsLaw.Cfr.T29.«s5.12» "d", note := "29 CFR 5.12 has only paragraphs (a) through (c); (d) does not exist." }
+/-- /us/cfr/t20/s688.600/b: 29 CFR 5.2 removed lettered paragraph designations including (m). -/
+noncomputable def f_851ef41ce2fc : Fault := { id := "851ef41ce2fc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s688.600», "b", some 1⟩, words := "29 CFR 5.2(m)", evidence := .notAmong "5.2(m)" "/us/cfr/t29, part 5" UsLaw.Cfr.T29.Idx.index 17 1, note := "29 CFR 5.2 removed lettered paragraph designations including (m)." }
+/-- /us/cfr/t29/s779.406/b: 29 CFR 520.2 no longer exists; part 520 definitions are now in 29 CFR 520.300. -/
+noncomputable def f_a307d4b86f54 : Fault := { id := "a307d4b86f54", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s779.406», "b", some 1⟩, words := "§ 520.2 of this chapter", evidence := .notAmong "520.2" "/us/cfr/t29, part 520" UsLaw.Cfr.T29.Idx.index 18 1, note := "29 CFR 520.2 no longer exists; part 520 definitions are now in 29 CFR 520.300." }
+/-- /us/cfr/t29/s1955.40/e: 29 CFR 70.62 was removed/renumbered when part 70 was revised -/
+noncomputable def f_80b168e7a702 : Fault := { id := "80b168e7a702", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1955.40», "e", some 10⟩, words := "29 CFR 70.62(c)", evidence := .notAmong "70.62(c)" "/us/cfr/t29, part 70" UsLaw.Cfr.T29.Idx.index 20 1, note := "29 CFR 70.62 was removed/renumbered when part 70 was revised" }
+/-- /us/cfr/t29/s780.115: 29 CFR 780.160 does not exist; forestry and lumbering rules are in §§ 780.200–780.204. -/
+noncomputable def f_cad33d7c0e81 : Fault := { id := "cad33d7c0e81", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s780.115», "", none⟩, words := "§§ 780.160 through 780.164", evidence := .notAmong "780.160" "/us/cfr/t29, part 780" UsLaw.Cfr.T29.Idx.index 21 2, note := "29 CFR 780.160 does not exist; forestry and lumbering rules are in §§ 780.200–780.204." }
+/-- /us/cfr/t29/s780.115: 29 CFR 780.164 does not exist; forestry and lumbering rules are in §§ 780.200–780.204. -/
+noncomputable def f_f2302ff402e8 : Fault := { id := "f2302ff402e8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s780.115», "", none⟩, words := "§§ 780.160 through 780.164", evidence := .notAmong "780.164" "/us/cfr/t29, part 780" UsLaw.Cfr.T29.Idx.index 21 2, note := "29 CFR 780.164 does not exist; forestry and lumbering rules are in §§ 780.200–780.204." }
+/-- /us/cfr/t29/s8.9/b: 29 CFR 8.1 has only paragraphs (a) through (d); (e) does not exist. -/
+noncomputable def f_fa1987adb30b : Fault := { id := "fa1987adb30b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s8.9», "b", some 1⟩, words := "§ 8.1(e) of this title", evidence := .missing UsLaw.Cfr.T29.«s8.1» "e", note := "29 CFR 8.1 has only paragraphs (a) through (d); (e) does not exist." }
+/-- /us/cfr/t30/s1206.116/d: Live rule cites § 1206.112(j), which does not exist in 30 CFR 1206.112. -/
+noncomputable def f_4d654022eae8 : Fault := { id := "4d654022eae8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s1206.116», "d", some 6⟩, words := "§ 1206.112(j)", evidence := .missing UsLaw.Cfr.T30.«s1206.112» "j", note := "Live rule cites § 1206.112(j), which does not exist in 30 CFR 1206.112." }
+/-- /us/cfr/t50/s296.2/2: 30 CFR 250.18 no longer exists; part 250 was renumbered and split with part 550. -/
+noncomputable def f_11ba94e1f504 : Fault := { id := "11ba94e1f504", kind := .danglingRef, site := ⟨UsLaw.Cfr.T50.«s296.2», "2", some 1⟩, words := "30 CFR 250.18", evidence := .notAmong "250.18" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.18 no longer exists; part 250 was renumbered and split with part 550." }
+/-- /us/cfr/t33/s140.10/2: 30 CFR 250.2 was renumbered to 30 CFR 250.105 when part 250 was reorganized. -/
+noncomputable def f_121d68fed96d : Fault := { id := "121d68fed96d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s140.10», "2", some 1⟩, words := "30 CFR 250.2(gg)", evidence := .notAmong "250.2(gg)" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.2 was renumbered to 30 CFR 250.105 when part 250 was reorganized." }
+/-- /us/cfr/t33/s146.210/b/2: 30 CFR 250.2 was renumbered to 30 CFR 250.105 when part 250 was reorganized. -/
+noncomputable def f_f3873689ba22 : Fault := { id := "f3873689ba22", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s146.210», "b/2", some 3⟩, words := "30 CFR 250.2(gg)", evidence := .notAmong "250.2(gg)" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.2 was renumbered to 30 CFR 250.105 when part 250 was reorganized." }
+/-- /us/cfr/t30/s250.805/b: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_33f0d15c6d82 : Fault := { id := "33f0d15c6d82", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.805», "b", some 1⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.286" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t30/s250.826: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_c998e2d00950 : Fault := { id := "c998e2d00950", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.826», "", none⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.286" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t30/s250.834: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_d28f7fed71b6 : Fault := { id := "d28f7fed71b6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.834», "", none⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.286" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t30/s250.805/b: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_5f14aa53c27b : Fault := { id := "5f14aa53c27b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.805», "b", some 1⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.295" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t30/s250.826: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_d9cf4009ef7c : Fault := { id := "d9cf4009ef7c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.826», "", none⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.295" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t30/s250.834: DWOP sections 250.286–250.295 were removed/relocated in part 250. -/
+noncomputable def f_a943e20724d6 : Fault := { id := "a943e20724d6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.834», "", none⟩, words := "§§ 250.286 through 250.295", evidence := .notAmong "250.295" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "DWOP sections 250.286–250.295 were removed/relocated in part 250." }
+/-- /us/cfr/t33/s146.10/a/2: 30 CFR 250.37 was renumbered when 30 CFR part 250 was reorganized. -/
+noncomputable def f_1cc83e0c95d0 : Fault := { id := "1cc83e0c95d0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s146.10», "a/2", some 2⟩, words := "30 CFR 250.37", evidence := .notAmong "250.37" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.37 was renumbered when 30 CFR part 250 was reorganized." }
+/-- /us/cfr/t33/s146.202/a/1: 30 CFR 250.37 was renumbered when 30 CFR part 250 was reorganized. -/
+noncomputable def f_2c444e61e4b8 : Fault := { id := "2c444e61e4b8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s146.202», "a/1", some 1⟩, words := "30 CFR 250.37", evidence := .notAmong "250.37" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.37 was renumbered when 30 CFR part 250 was reorganized." }
+/-- /us/cfr/t26/s301.9001-1/a/1: 30 CFR 250.60 no longer exists after Part 250 was reorganized and renumbered. -/
+noncomputable def f_8c9039482758 : Fault := { id := "8c9039482758", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s301.9001-1», "a/1", some 1⟩, words := "30 CFR 250.60", evidence := .notAmong "250.60" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.60 no longer exists after Part 250 was reorganized and renumbered." }
+/-- /us/cfr/t26/s301.9001-1/a/1: 30 CFR 250.94 no longer exists after Part 250 was reorganized and royalty reporting moved. -/
+noncomputable def f_7dad2eb613fb : Fault := { id := "7dad2eb613fb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T26.«s301.9001-1», "a/1", some 1⟩, words := "30 CFR 250.94", evidence := .notAmong "250.94" "/us/cfr/t30, part 250" UsLaw.Cfr.T30.Idx.index 2 2, note := "30 CFR 250.94 no longer exists after Part 250 was reorganized and royalty reporting moved." }
+/-- /us/cfr/t30/s33.38/a: 30 CFR 45.44-1 no longer exists in part 45. -/
+noncomputable def f_7df511602385 : Fault := { id := "7df511602385", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s33.38», "a", some 0⟩, words := "§ 45.44-1 of this chapter", evidence := .notAmong "45.44-1" "/us/cfr/t30, part 45" UsLaw.Cfr.T30.Idx.index 5 1, note := "30 CFR 45.44-1 no longer exists in part 45." }
+/-- /us/cfr/t30/s550.167/b: 30 CFR 550.106 does not exist; intended 30 CFR 556.106(a)(1) for lease assignment fees. -/
+noncomputable def f_9b6ddf7b9e5e : Fault := { id := "9b6ddf7b9e5e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.167», "b", some 1⟩, words := "§ 550.106(a)(1)", evidence := .notAmong "550.106(a)" "/us/cfr/t30, part 550" UsLaw.Cfr.T30.Idx.index 5 2, note := "30 CFR 550.106 does not exist; intended 30 CFR 556.106(a)(1) for lease assignment fees." }
+/-- /us/cfr/t30/s252.5/a: 30 CFR part 556 was reorganized into 3-digit sections; § 556.10 no longer exists. -/
+noncomputable def f_25419af375bf : Fault := { id := "25419af375bf", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s252.5», "a", some 0⟩, words := "30 CFR 556.10", evidence := .notAmong "556.10" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit sections; § 556.10 no longer exists." }
+/-- /us/cfr/t30/s552.5/a: 30 CFR part 556 was reorganized into 3-digit sections; § 556.10 no longer exists. -/
+noncomputable def f_889e519b0ba9 : Fault := { id := "889e519b0ba9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s552.5», "a", some 0⟩, words := "30 CFR 556.10", evidence := .notAmong "556.10" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit sections; § 556.10 no longer exists." }
+/-- /us/cfr/t30/s250.1409/c: 30 CFR part 556 was reorganized into 3-digit sections; § 556.53 no longer exists. -/
+noncomputable def f_9d20a38b90c4 : Fault := { id := "9d20a38b90c4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s250.1409», "c", some 4⟩, words := "30 CFR 556.53(d)", evidence := .notAmong "556.53(d)" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit sections; § 556.53 no longer exists." }
+/-- /us/cfr/t30/s550.1409/c: 30 CFR part 556 was reorganized into 3-digit sections; § 556.53 no longer exists. -/
+noncomputable def f_f68410dad89b : Fault := { id := "f68410dad89b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.1409», "c", some 4⟩, words := "§ 556.53(d)", evidence := .notAmong "556.53(d)" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit sections; § 556.53 no longer exists." }
+/-- /us/cfr/t30/s550.1409/c: 30 CFR 556.56 was recodified in 2016 into subpart I (556.900 et seq.). -/
+noncomputable def f_38f3186a2521 : Fault := { id := "38f3186a2521", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.1409», "c", some 4⟩, words := "§ 556.56", evidence := .notAmong "556.56" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR 556.56 was recodified in 2016 into subpart I (556.900 et seq.)." }
+/-- /us/cfr/t30/s582.40/e: 30 CFR 556.58 was renumbered when part 556 was reorganized into 556.100 et seq. -/
+noncomputable def f_e27d034bb693 : Fault := { id := "e27d034bb693", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s582.40», "e", some 4⟩, words := "§ 556.58(a) of this chapter", evidence := .notAmong "556.58(a)" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR 556.58 was renumbered when part 556 was reorganized into 556.100 et seq." }
+/-- /us/cfr/t30/s550.233/b: 30 CFR part 556 was reorganized into 3-digit section numbers. -/
+noncomputable def f_a6ec7eedac78 : Fault := { id := "a6ec7eedac78", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.233», "b", some 1⟩, words := "30 CFR 556.77", evidence := .notAmong "556.77" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit section numbers." }
+/-- /us/cfr/t30/s550.270/b: 30 CFR part 556 was reorganized into 3-digit section numbers. -/
+noncomputable def f_07d77039a0f2 : Fault := { id := "07d77039a0f2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.270», "b", some 8⟩, words := "30 CFR 556.77", evidence := .notAmong "556.77" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit section numbers." }
 /-- /us/cfr/t30/s550.280/a/2: 30 CFR part 556 was reorganized into 3-digit section numbers. -/
 noncomputable def f_bd157d1ee5dd : Fault := { id := "bd157d1ee5dd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s550.280», "a/2", some 2⟩, words := "30 CFR 556.77", evidence := .notAmong "556.77" "/us/cfr/t30, part 556" UsLaw.Cfr.T30.Idx.index 6 1, note := "30 CFR part 556 was reorganized into 3-digit section numbers." }
 /-- /us/cfr/t30/s203.71/a: 30 CFR 560.114 no longer exists in part 560 (renumbered to 560.214). -/
 noncomputable def f_15ccdc2aae33 : Fault := { id := "15ccdc2aae33", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s203.71», "a", some 0⟩, words := "30 CFR 560.114", evidence := .notAmong "560.114" "/us/cfr/t30, part 560" UsLaw.Cfr.T30.Idx.index 8 1, note := "30 CFR 560.114 no longer exists in part 560 (renumbered to 560.214)." }
 /-- /us/cfr/t30/s203.71/a: 30 CFR 560.124 no longer exists after part 560 was restructured. -/
 noncomputable def f_3275c0048c92 : Fault := { id := "3275c0048c92", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s203.71», "a", some 0⟩, words := "30 CFR 560.124", evidence := .notAmong "560.124" "/us/cfr/t30, part 560" UsLaw.Cfr.T30.Idx.index 8 1, note := "30 CFR 560.124 no longer exists after part 560 was restructured." }
+/-- /us/cfr/t30/s582.6/a: Paragraph (a) cites "paragraphs (b), (c), and (d) of this section", and paragraph (b)(3) ends with "; and", but § 582.6 ends at paragraph (c) with no paragraph (d). -/
+noncomputable def f_ace6dba5fb35 : Fault := { id := "ace6dba5fb35", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s582.6», "a", some 0⟩, words := "in accordance with paragraphs (b), (c), and (d) of this section.", evidence := .reading "in accordance with paragraphs (b), (c), and (d) of this section." "Paragraph (a) cites \"paragraphs (b), (c), and (d) of this section\", and paragraph (b)(3) ends with \"; and\", but § 582.6 ends at paragraph (c) with no paragraph (d).", note := "Paragraph (a) cites \"paragraphs (b), (c), and (d) of this section\", and paragraph (b)(3) ends with \"; and\", but § 582.6 ends at paragraph (c) with no paragraph (d)." }
 /-- /us/cfr/t30/s70.2/2: 30 CFR 70.206 is reserved/removed; live definitions still cite § 70.206(b). -/
 noncomputable def f_63688b0e2dd8 : Fault := { id := "63688b0e2dd8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T30.«s70.2», "2", some 1⟩, words := "§ 70.206(b)", evidence := .notAmong "70.206(b)" "/us/cfr/t30, part 70" UsLaw.Cfr.T30.Idx.index 12 1, note := "30 CFR 70.206 is reserved/removed; live definitions still cite § 70.206(b)." }
 /-- /us/cfr/t30/s90.2/2: 30 CFR 70.206 is reserved/removed; live definitions still cite § 70.206(b). -/
@@ -189,90 +256,20 @@ noncomputable def f_98d1b91d24db : Fault := { id := "98d1b91d24db", kind := .dan
 noncomputable def f_abee40c1e711 : Fault := { id := "abee40c1e711", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«p516/app-Appendix-G-to-Part-516», "", none⟩, words := "§ 97.6(c)", evidence := .missing UsLaw.Cfr.T32.«s97.6» "c", note := "32 CFR 97.6 has no paragraph (c)." }
 /-- /us/cfr/t32/p516/app-Appendix-G-to-Part-516: 32 CFR 97.6 only has paragraphs (a) and (b); paragraph (e) no longer exists. -/
 noncomputable def f_ce451f4f01aa : Fault := { id := "ce451f4f01aa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«p516/app-Appendix-G-to-Part-516», "", none⟩, words := "§§ 97.6(e), 516.42", evidence := .missing UsLaw.Cfr.T32.«s97.6» "e", note := "32 CFR 97.6 only has paragraphs (a) and (b); paragraph (e) no longer exists." }
-/-- /us/cfr/t33/s104.110/c: 33 CFR 101.535(a) has no subparagraph (1). -/
-noncomputable def f_e717b6f313ea : Fault := { id := "e717b6f313ea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s104.110», "c", some 2⟩, words := "33 CFR 101.535(a)(1)", evidence := .missing UsLaw.Cfr.T33.«s101.535» "a/1", note := "33 CFR 101.535(a) has no subparagraph (1)." }
-/-- /us/cfr/t33/s105.110/e: 33 CFR 101.535(b) has no subparagraph (1). -/
-noncomputable def f_b54de75006cd : Fault := { id := "b54de75006cd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s105.110», "e", some 11⟩, words := "33 CFR 101.535(b)(1)", evidence := .missing UsLaw.Cfr.T33.«s101.535» "b/1", note := "33 CFR 101.535(b) has no subparagraph (1)." }
-/-- /us/cfr/t33/s101.530/d/3: 33 CFR 104.235 has only paragraphs (a) through (c); paragraph (g) does not exist. -/
-noncomputable def f_e2731f2f60da : Fault := { id := "e2731f2f60da", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s101.530», "d/3", some 13⟩, words := "§ 104.235(g) or § 105.225(g) of this subchapter", evidence := .missing UsLaw.Cfr.T33.«s104.235» "g", note := "33 CFR 104.235 has only paragraphs (a) through (c); paragraph (g) does not exist." }
-/-- /us/cfr/t33/s101.530/d/3: 33 CFR 105.225 has only paragraphs (a) through (c); paragraph (g) does not exist. -/
-noncomputable def f_507bc44c8302 : Fault := { id := "507bc44c8302", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s101.530», "d/3", some 13⟩, words := "§ 104.235(g) or § 105.225(g) of this subchapter", evidence := .missing UsLaw.Cfr.T33.«s105.225» "g", note := "33 CFR 105.225 has only paragraphs (a) through (c); paragraph (g) does not exist." }
-/-- /us/cfr/t33/s207.100/k: 33 CFR 117.235a no longer exists; C&D Canal drawbridge rules were renumbered. -/
-noncomputable def f_508fdd19239e : Fault := { id := "508fdd19239e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s207.100», "k", some 12⟩, words := "§ 117.235a", evidence := .notAmong "117.235a" "/us/cfr/t33, part 117" UsLaw.Cfr.T33.Idx.index 1 3, note := "33 CFR 117.235a no longer exists; C&D Canal drawbridge rules were renumbered." }
-/-- /us/cfr/t33/s207.160/d: 33 CFR 117.240 no longer exists after part 117 drawbridge reorganization. -/
-noncomputable def f_92a45317a429 : Fault := { id := "92a45317a429", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s207.160», "d", some 7⟩, words := "§§ 117.1, 117.240 and 117.245 of this title", evidence := .notAmong "117.240" "/us/cfr/t33, part 117" UsLaw.Cfr.T33.Idx.index 1 3, note := "33 CFR 117.240 no longer exists after part 117 drawbridge reorganization." }
-/-- /us/cfr/t49/s176.4/b/1: 33 CFR 126.05 was renumbered to 33 CFR 126.3. -/
-noncomputable def f_df764d7ffdaa : Fault := { id := "df764d7ffdaa", kind := .danglingRef, site := ⟨UsLaw.Cfr.T49.«s176.4», "b/1", some 2⟩, words := "33 CFR 126.05(b)", evidence := .notAmong "126.05(b)" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 126.05 was renumbered to 33 CFR 126.3." }
-/-- /us/cfr/t33/s110.214/a/2/ii: 33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3. -/
-noncomputable def f_f6e907bff480 : Fault := { id := "f6e907bff480", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s110.214», "a/2/ii", some 12⟩, words := "33 CFR 126.10", evidence := .notAmong "126.10" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3." }
-/-- /us/cfr/t33/s110.214/d/1: 33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3. -/
-noncomputable def f_e93cd4fa23ae : Fault := { id := "e93cd4fa23ae", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s110.214», "d/1", some 44⟩, words := "33 CFR 126.10", evidence := .notAmong "126.10" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3." }
-/-- /us/cfr/t33/s110.228/b/6: 33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3. -/
-noncomputable def f_52ac89d601b2 : Fault := { id := "52ac89d601b2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s110.228», "b/6", some 23⟩, words := "§ 126.10 of this chapter", evidence := .notAmong "126.10" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3." }
-/-- /us/cfr/t33/s207.20/f: 33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3. -/
-noncomputable def f_fe380bb0d1a7 : Fault := { id := "fe380bb0d1a7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s207.20», "f", some 15⟩, words := "33 CFR 126.10", evidence := .notAmong "126.10" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 126.10 was removed and the definition moved to 33 CFR 126.3." }
-/-- /us/cfr/t29/s1917.123/a: Typo '(1)' for '(l)' in '33 CFR 126.15(1) and (n)'. -/
-noncomputable def f_9fde877b9728 : Fault := { id := "9fde877b9728", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1917.123», "a", some 0⟩, words := "33 CFR 126.15(1)", evidence := .notAmong "126.15(1)" "/us/cfr/t33, part 126" UsLaw.Cfr.T33.Idx.index 3 1, note := "Typo '(1)' for '(l)' in '33 CFR 126.15(1) and (n)'." }
-/-- /us/cfr/t33/s136.225: 33 CFR 136.277 does not exist; this is a typo for § 136.227. -/
-noncomputable def f_e8d36009eb7d : Fault := { id := "e8d36009eb7d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s136.225», "", none⟩, words := "§ 136.277", evidence := .notAmong "136.277" "/us/cfr/t33, part 136" UsLaw.Cfr.T33.Idx.index 3 1, note := "33 CFR 136.277 does not exist; this is a typo for § 136.227." }
-/-- /us/cfr/t33/s148.715/b: 33 CFR 148.740 does not exist in part 148. -/
-noncomputable def f_4d288d6c6b3f : Fault := { id := "4d288d6c6b3f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s148.715», "b", some 1⟩, words := "§§ 148.720 through 148.740 of this subpart", evidence := .notAmong "148.740" "/us/cfr/t33, part 148" UsLaw.Cfr.T33.Idx.index 4 1, note := "33 CFR 148.740 does not exist in part 148." }
-/-- /us/cfr/t33/s149.690: 33 CFR 149.699 does not exist as a section in part 149. -/
-noncomputable def f_49c6d0782d3f : Fault := { id := "49c6d0782d3f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s149.690», "", none⟩, words := "§§ 149.691 through 149.699 of this part", evidence := .notAmong "149.699" "/us/cfr/t33, part 149" UsLaw.Cfr.T33.Idx.index 4 2, note := "33 CFR 149.699 does not exist as a section in part 149." }
-/-- /us/cfr/t33/s157.202: Typo in 33 CFR 157.202: '§ 150.10a(b)' should be '§ 157.10a(b)'. -/
-noncomputable def f_21cd33d2688c : Fault := { id := "21cd33d2688c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s157.202», "", none⟩, words := "§ 150.10a(b), § 157.10a(c)(2), or § 157.10b(a)(2)", evidence := .notAmong "150.10a(b)" "/us/cfr/t33, part 150" UsLaw.Cfr.T33.Idx.index 5 1, note := "Typo in 33 CFR 157.202: '§ 150.10a(b)' should be '§ 157.10a(b)'." }
-/-- /us/cfr/t33/s157.202: Typo in 33 CFR 157.202: '§ 150.10c(c)(2)' should be '§ 157.10c(c)(2)'. -/
-noncomputable def f_21b3b62d39ec : Fault := { id := "21b3b62d39ec", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s157.202», "", none⟩, words := "§ 150.10c(c)(2)", evidence := .notAmong "150.10c(c)" "/us/cfr/t33, part 150" UsLaw.Cfr.T33.Idx.index 5 1, note := "Typo in 33 CFR 157.202: '§ 150.10c(c)(2)' should be '§ 157.10c(c)(2)'." }
-/-- /us/cfr/t33/s165.110/b/4: 33 CFR 150.490 does not exist; transposed typo for 33 CFR 150.940. -/
-noncomputable def f_a7ab37e0dfc9 : Fault := { id := "a7ab37e0dfc9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s165.110», "b/4", some 5⟩, words := "33 CFR 150.490", evidence := .notAmong "150.490" "/us/cfr/t33, part 150" UsLaw.Cfr.T33.Idx.index 5 1, note := "33 CFR 150.490 does not exist; transposed typo for 33 CFR 150.940." }
-/-- /us/cfr/t33/s150.15/v/m/5: 33 CFR 150.632 does not exist as a section in part 150. -/
-noncomputable def f_9592a429c0f9 : Fault := { id := "9592a429c0f9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s150.15», "v/m/5", some 44⟩, words := "§§ 150.600 to 150.632 of this part", evidence := .notAmong "150.632" "/us/cfr/t33, part 150" UsLaw.Cfr.T33.Idx.index 5 1, note := "33 CFR 150.632 does not exist as a section in part 150." }
-/-- /us/cfr/t33/s158.120/5: Definitions in 33 CFR 151.05 are no longer designated by letters like (n). -/
-noncomputable def f_025baf0df830 : Fault := { id := "025baf0df830", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s158.120», "5", some 4⟩, words := "§ 151.05(n) of this chapter", evidence := .missing UsLaw.Cfr.T33.«s151.05» "n", note := "Definitions in 33 CFR 151.05 are no longer designated by letters like (n)." }
-/-- /us/cfr/t33/s151.31/a: 33 CFR 151.45 does not exist as a section in part 151. -/
-noncomputable def f_c7d217b5b604 : Fault := { id := "c7d217b5b604", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s151.31», "a", some 0⟩, words := "§§ 151.33 through 151.45", evidence := .notAmong "151.45" "/us/cfr/t33, part 151" UsLaw.Cfr.T33.Idx.index 5 2, note := "33 CFR 151.45 does not exist as a section in part 151." }
-/-- /us/cfr/t40/s117.11/e: 33 CFR 153.10(e) does not exist; part 153 sections begin at 153.101. -/
-noncomputable def f_ba9347527512 : Fault := { id := "ba9347527512", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s117.11», "e", some 4⟩, words := "33 CFR 153.10(e)", evidence := .notAmong "153.10(e)" "/us/cfr/t33, part 153" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 153.10(e) does not exist; part 153 sections begin at 153.101." }
-/-- /us/cfr/t40/s122.3/d: 33 CFR 153.10(e) does not exist; part 153 sections begin at 153.101. -/
-noncomputable def f_28f3753a68a1 : Fault := { id := "28f3753a68a1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s122.3», "d", some 3⟩, words := "33 CFR 153.10(e)", evidence := .notAmong "153.10(e)" "/us/cfr/t33, part 153" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 153.10(e) does not exist; part 153 sections begin at 153.101." }
-/-- /us/cfr/t46/s39.1003: 33 CFR 153.500 does not exist; part 153 ends at § 153.307. -/
-noncomputable def f_3e898aa2d217 : Fault := { id := "3e898aa2d217", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s39.1003», "", none⟩, words := "33 CFR 153.500", evidence := .notAmong "153.500" "/us/cfr/t33, part 153" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 153.500 does not exist; part 153 ends at § 153.307." }
-/-- /us/cfr/t33/p154/app-Appendix-C-to-Part-154/ii: 33 CFR 154.1029(b) has paragraphs (1) and (2), not (ii). -/
-noncomputable def f_fb79b1f26688 : Fault := { id := "fb79b1f26688", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«p154/app-Appendix-C-to-Part-154», "ii", some 1⟩, words := "§ 154.1029(b)(ii)", evidence := .missing UsLaw.Cfr.T33.«s154.1029» "b/ii", note := "33 CFR 154.1029(b) has paragraphs (1) and (2), not (ii)." }
-/-- /us/cfr/t33/s156.120/aa/3: 33 CFR 154.810 was removed when Subpart E was replaced by Subpart P (154.2000 et seq.). -/
-noncomputable def f_4097d403c54c : Fault := { id := "4097d403c54c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s156.120», "aa/3", some 47⟩, words := "§ 154.810(g) of this chapter", evidence := .notAmong "154.810(g)" "/us/cfr/t33, part 154" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 154.810 was removed when Subpart E was replaced by Subpart P (154.2000 et seq.)." }
-/-- /us/cfr/t46/s35.35-20/m/3: 33 CFR 154.810 was removed when Subpart E was replaced by Subpart P (154.2000 et seq.). -/
-noncomputable def f_9824696e176b : Fault := { id := "9824696e176b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s35.35-20», "m/3", some 15⟩, words := "33 CFR 154.810(g)", evidence := .notAmong "154.810(g)" "/us/cfr/t33, part 154" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 154.810 was removed when Subpart E was replaced by Subpart P (154.2000 et seq.)." }
-/-- /us/cfr/t40/s63.563/a/3: 33 CFR 154.814 was removed when 33 CFR part 154 subpart E was recodified into subpart P. -/
-noncomputable def f_5620e263eda5 : Fault := { id := "5620e263eda5", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s63.563», "a/3", some 5⟩, words := "33 CFR 154.814", evidence := .notAmong "154.814" "/us/cfr/t33, part 154" UsLaw.Cfr.T33.Idx.index 6 1, note := "33 CFR 154.814 was removed when 33 CFR part 154 subpart E was recodified into subpart P." }
-/-- /us/cfr/t33/s158.120: Definitions in 33 CFR 157.03 are no longer designated by letters like (e). -/
-noncomputable def f_72bd96009d9e : Fault := { id := "72bd96009d9e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s158.120», "", none⟩, words := "§ 157.03(e) of this chapter", evidence := .missing UsLaw.Cfr.T33.«s157.03» "e", note := "Definitions in 33 CFR 157.03 are no longer designated by letters like (e)." }
-/-- /us/cfr/t33/s158.120/5: Definitions in 33 CFR 157.03 are no longer designated by letters like (r). -/
-noncomputable def f_4cfb7ee0a5b7 : Fault := { id := "4cfb7ee0a5b7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s158.120», "5", some 4⟩, words := "§ 157.03(r) of this chapter", evidence := .missing UsLaw.Cfr.T33.«s157.03» "r", note := "Definitions in 33 CFR 157.03 are no longer designated by letters like (r)." }
-/-- /us/cfr/t33/s165.160/d: 33 CFR 165.01 does not exist; part 165 begins at § 165.1. -/
-noncomputable def f_94e056f8551a : Fault := { id := "94e056f8551a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s165.160», "d", some 11⟩, words := "§ 165.01 through 165.160", evidence := .notAmong "165.01" "/us/cfr/t33, part 165" UsLaw.Cfr.T33.Idx.index 8 2, note := "33 CFR 165.01 does not exist; part 165 begins at § 165.1." }
-/-- /us/cfr/t33/s167.1701/c: 33 CFR 165.1109 no longer exists in 33 CFR part 165. -/
-noncomputable def f_aac62ec36131 : Fault := { id := "aac62ec36131", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s167.1701», "c", some 2⟩, words := "§ 165.1109(d) of this chapter", evidence := .notAmong "165.1109(d)" "/us/cfr/t33, part 165" UsLaw.Cfr.T33.Idx.index 8 2, note := "33 CFR 165.1109 no longer exists in 33 CFR part 165." }
-/-- /us/cfr/t33/s167.501/b: 33 CFR 165.1109 no longer exists in 33 CFR part 165. -/
-noncomputable def f_9062095f307b : Fault := { id := "9062095f307b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s167.501», "b", some 1⟩, words := "33 CFR 165.1109(d)", evidence := .notAmong "165.1109(d)" "/us/cfr/t33, part 165" UsLaw.Cfr.T33.Idx.index 8 2, note := "33 CFR 165.1109 no longer exists in 33 CFR part 165." }
-/-- /us/cfr/t33/s169.15/c/4: Typo in 33 CFR 169.15; should be § 169.215, not § 165.215. -/
-noncomputable def f_67839d4fc4b8 : Fault := { id := "67839d4fc4b8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T33.«s169.15», "c/4", some 8⟩, words := "§ 165.215", evidence := .notAmong "165.215" "/us/cfr/t33, part 165" UsLaw.Cfr.T33.Idx.index 8 2, note := "Typo in 33 CFR 169.15; should be § 169.215, not § 165.215." }
-/-- /us/cfr/t46/s160.050-5/b/1/iv: 33 CFR 181.705 was removed; part 181 ends at 181.702. -/
-noncomputable def f_4fabd8091c64 : Fault := { id := "4fabd8091c64", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s160.050-5», "b/1/iv", some 6⟩, words := "33 CFR 181.705", evidence := .notAmong "181.705" "/us/cfr/t33, part 181" UsLaw.Cfr.T33.Idx.index 9 2, note := "33 CFR 181.705 was removed; part 181 ends at 181.702." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_63688b0e2dd8, f_6a7453508c61, f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04, f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1, f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace, f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c, f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327, f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa, f_e717b6f313ea, f_b54de75006cd, f_e2731f2f60da, f_507bc44c8302, f_508fdd19239e].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_92a45317a429, f_df764d7ffdaa, f_f6e907bff480, f_e93cd4fa23ae, f_52ac89d601b2, f_fe380bb0d1a7, f_9fde877b9728, f_e8d36009eb7d, f_4d288d6c6b3f, f_49c6d0782d3f].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_21cd33d2688c, f_21b3b62d39ec, f_a7ab37e0dfc9, f_9592a429c0f9, f_025baf0df830, f_c7d217b5b604, f_ba9347527512, f_28f3753a68a1, f_3e898aa2d217, f_fb79b1f26688].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_4097d403c54c, f_9824696e176b, f_5620e263eda5, f_72bd96009d9e, f_4cfb7ee0a5b7, f_94e056f8551a, f_aac62ec36131, f_9062095f307b, f_67839d4fc4b8, f_4fabd8091c64].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_63688b0e2dd8, f_6a7453508c61, f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17, f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04, f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f, f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1, f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da, f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace, f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654, f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c, f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567, f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327, f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d, f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa, f_e717b6f313ea, f_b54de75006cd, f_e2731f2f60da, f_507bc44c8302, f_508fdd19239e, f_92a45317a429, f_df764d7ffdaa, f_f6e907bff480, f_e93cd4fa23ae, f_52ac89d601b2, f_fe380bb0d1a7, f_9fde877b9728, f_e8d36009eb7d, f_4d288d6c6b3f, f_49c6d0782d3f, f_21cd33d2688c, f_21b3b62d39ec, f_a7ab37e0dfc9, f_9592a429c0f9, f_025baf0df830, f_c7d217b5b604, f_ba9347527512, f_28f3753a68a1, f_3e898aa2d217, f_fb79b1f26688, f_4097d403c54c, f_9824696e176b, f_5620e263eda5, f_72bd96009d9e, f_4cfb7ee0a5b7, f_94e056f8551a, f_aac62ec36131, f_9062095f307b, f_67839d4fc4b8, f_4fabd8091c64]
+theorem ok0 : [f_267ec7190e00, f_fc0f727a2f8b, f_082c64347dfe, f_e3cafee739cc, f_851ef41ce2fc, f_a307d4b86f54, f_80b168e7a702, f_cad33d7c0e81, f_f2302ff402e8, f_fa1987adb30b].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_4d654022eae8, f_11ba94e1f504, f_121d68fed96d, f_f3873689ba22, f_33f0d15c6d82, f_c998e2d00950, f_d28f7fed71b6, f_5f14aa53c27b, f_d9cf4009ef7c, f_a943e20724d6].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_1cc83e0c95d0, f_2c444e61e4b8, f_8c9039482758, f_7dad2eb613fb, f_7df511602385, f_9b6ddf7b9e5e, f_25419af375bf, f_889e519b0ba9, f_9d20a38b90c4, f_f68410dad89b].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_38f3186a2521, f_e27d034bb693, f_a6ec7eedac78, f_07d77039a0f2, f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_ace6dba5fb35, f_63688b0e2dd8, f_6a7453508c61].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17, f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f, f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da, f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654, f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567, f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d, f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_267ec7190e00, f_fc0f727a2f8b, f_082c64347dfe, f_e3cafee739cc, f_851ef41ce2fc, f_a307d4b86f54, f_80b168e7a702, f_cad33d7c0e81, f_f2302ff402e8, f_fa1987adb30b, f_4d654022eae8, f_11ba94e1f504, f_121d68fed96d, f_f3873689ba22, f_33f0d15c6d82, f_c998e2d00950, f_d28f7fed71b6, f_5f14aa53c27b, f_d9cf4009ef7c, f_a943e20724d6, f_1cc83e0c95d0, f_2c444e61e4b8, f_8c9039482758, f_7dad2eb613fb, f_7df511602385, f_9b6ddf7b9e5e, f_25419af375bf, f_889e519b0ba9, f_9d20a38b90c4, f_f68410dad89b, f_38f3186a2521, f_e27d034bb693, f_a6ec7eedac78, f_07d77039a0f2, f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_ace6dba5fb35, f_63688b0e2dd8, f_6a7453508c61, f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17, f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04, f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f, f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1, f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da, f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace, f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654, f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c, f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567, f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327, f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d, f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_63688b0e2dd8, f_6a7453508c61, f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17, f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04, f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f, f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1, f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da, f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace, f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654, f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c, f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567, f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327, f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d, f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa, f_e717b6f313ea, f_b54de75006cd, f_e2731f2f60da, f_507bc44c8302, f_508fdd19239e, f_92a45317a429, f_df764d7ffdaa, f_f6e907bff480, f_e93cd4fa23ae, f_52ac89d601b2, f_fe380bb0d1a7, f_9fde877b9728, f_e8d36009eb7d, f_4d288d6c6b3f, f_49c6d0782d3f, f_21cd33d2688c, f_21b3b62d39ec, f_a7ab37e0dfc9, f_9592a429c0f9, f_025baf0df830, f_c7d217b5b604, f_ba9347527512, f_28f3753a68a1, f_3e898aa2d217, f_fb79b1f26688, f_4097d403c54c, f_9824696e176b, f_5620e263eda5, f_72bd96009d9e, f_4cfb7ee0a5b7, f_94e056f8551a, f_aac62ec36131, f_9062095f307b, f_67839d4fc4b8, f_4fabd8091c64].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_267ec7190e00, f_fc0f727a2f8b, f_082c64347dfe, f_e3cafee739cc, f_851ef41ce2fc, f_a307d4b86f54, f_80b168e7a702, f_cad33d7c0e81, f_f2302ff402e8, f_fa1987adb30b, f_4d654022eae8, f_11ba94e1f504, f_121d68fed96d, f_f3873689ba22, f_33f0d15c6d82, f_c998e2d00950, f_d28f7fed71b6, f_5f14aa53c27b, f_d9cf4009ef7c, f_a943e20724d6, f_1cc83e0c95d0, f_2c444e61e4b8, f_8c9039482758, f_7dad2eb613fb, f_7df511602385, f_9b6ddf7b9e5e, f_25419af375bf, f_889e519b0ba9, f_9d20a38b90c4, f_f68410dad89b, f_38f3186a2521, f_e27d034bb693, f_a6ec7eedac78, f_07d77039a0f2, f_bd157d1ee5dd, f_15ccdc2aae33, f_3275c0048c92, f_63688b0e2dd8, f_6a7453508c61, f_cb6846fd4058, f_c361c1bfff73, f_4965d9ff00d4, f_f9f3abc1594e, f_edb876d2af17, f_a6b0435950fa, f_97f296e61f5f, f_a38350491b34, f_190793e3e9ae, f_aae5df932e04, f_2657b7ccdad6, f_7d66923f2f7e, f_95e46f0dbc0f, f_f84476405d0d, f_0b0ba174766f, f_cd4ce15b48b0, f_cd1e5aa8467d, f_31f75e637aef, f_25ef4eae2edc, f_fb1d727d63a1, f_7a596a830f0e, f_4e5d74164842, f_c4559d2f3241, f_138e22077070, f_5480d80c45da, f_28cabca5ad15, f_2cf4e5cbc95c, f_2d0a9e8d003d, f_becef5728d29, f_fde71396bace, f_0d771ac47177, f_cdda997e3ded, f_d201e88ad32e, f_bf4fdb725ad9, f_3ae4ca16d654, f_fc5d2758eecd, f_6ec6ff05944e, f_83237a8db3ce, f_42bc2b9c36ee, f_ffac3e4bf91c, f_d15252b3c8c8, f_4e46a4a1538f, f_e8f867a396f3, f_ad007c7700ad, f_39b40054b567, f_2370f24ad297, f_ef6b170990de, f_7fb1334614ca, f_5154e899a6fd, f_b4a2bd715327, f_4ee027e44b44, f_d4617410f274, f_21802da55087, f_4386c27aef1e, f_f3d08c2d124d, f_fab68a86228c, f_da7680a568cb, f_98d1b91d24db, f_abee40c1e711, f_ce451f4f01aa].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F24

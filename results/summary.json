@@ -1,19 +1,19 @@
 {
- "faults": 64614,
+ "faults": 67422,
  "by_basis": {
   "proved": 26186,
-  "mechanical": 7750,
-  "reading": 30678
+  "reading": 33486,
+  "mechanical": 7750
  },
  "by_family": {
-  "reference": 32145,
-  "structure": 2120,
-  "text": 22251,
-  "logic": 417,
-  "currency": 7681
+  "reference": 32535,
+  "structure": 2143,
+  "text": 22760,
+  "logic": 2290,
+  "currency": 7694
  },
- "in_force": 64591,
- "screened": 28,
+ "in_force": 67399,
+ "screened": 5,
  "rows": [
   {
    "family": "reference",
@@ -35,15 +35,33 @@
   },
   {
    "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "faults": 48
+  },
+  {
+   "family": "reference",
    "kind": "definitionRefMissing",
    "basis": "mechanical",
    "faults": 1
   },
   {
    "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "reading",
+   "faults": 48
+  },
+  {
+   "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
    "faults": 7964
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "faults": 9
   },
   {
    "family": "reference",
@@ -73,13 +91,19 @@
    "family": "reference",
    "kind": "wrongReference",
    "basis": "reading",
-   "faults": 5649
+   "faults": 5934
   },
   {
    "family": "structure",
    "kind": "designationGap",
    "basis": "proved",
    "faults": 71
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "faults": 10
   },
   {
    "family": "structure",
@@ -92,6 +116,12 @@
    "kind": "duplicateDesignation",
    "basis": "proved",
    "faults": 163
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "faults": 13
   },
   {
    "family": "structure",
@@ -119,9 +149,21 @@
   },
   {
    "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "faults": 92
+  },
+  {
+   "family": "text",
    "kind": "punctuation",
    "basis": "mechanical",
    "faults": 249
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "faults": 78
   },
   {
    "family": "text",
@@ -133,49 +175,43 @@
    "family": "text",
    "kind": "typo",
    "basis": "reading",
-   "faults": 16952
+   "faults": 17291
   },
   {
    "family": "logic",
    "kind": "circular",
    "basis": "reading",
-   "faults": 41
+   "faults": 346
   },
   {
    "family": "logic",
    "kind": "conflictingDefinition",
    "basis": "reading",
-   "faults": 90
+   "faults": 63
   },
   {
    "family": "logic",
    "kind": "contradiction",
    "basis": "reading",
-   "faults": 84
+   "faults": 722
   },
   {
    "family": "logic",
    "kind": "impossibleCondition",
    "basis": "reading",
-   "faults": 13
+   "faults": 167
   },
   {
    "family": "logic",
    "kind": "numericInconsistency",
    "basis": "reading",
-   "faults": 178
-  },
-  {
-   "family": "logic",
-   "kind": "undefinedTerm",
-   "basis": "reading",
-   "faults": 11
+   "faults": 992
   },
   {
    "family": "currency",
    "kind": "expired",
    "basis": "reading",
-   "faults": 6221
+   "faults": 6234
   },
   {
    "family": "currency",
@@ -191,14 +227,14 @@
   }
  ],
  "files": {
-  "faults": 64614,
-  "by-family/reference": 32145,
-  "by-family/structure": 2120,
-  "by-family/text": 22251,
-  "by-family/logic": 417,
-  "by-family/currency": 7681,
+  "faults": 67422,
+  "by-family/reference": 32535,
+  "by-family/structure": 2143,
+  "by-family/text": 22760,
+  "by-family/logic": 2290,
+  "by-family/currency": 7694,
   "mechanical": 33936,
-  "logical": 417,
+  "logical": 2290,
   "proved": 26186
  }
 }

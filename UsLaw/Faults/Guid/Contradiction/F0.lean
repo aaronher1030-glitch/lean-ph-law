@@ -1,0 +1,20 @@
+import UsLaw.Kernel.Fault
+import UsLaw.Guid.Y1997.S0
+import UsLaw.Guid.Y1998.S0
+import UsLaw.Guid.Y2011.S0
+
+namespace UsLaw.Faults.Guid.Contradiction.F0
+open UsLaw
+
+/-- /us/fr/1997/97-16457/p2: Paragraph p2 requires a BCA for projects seeking '$5 million or more' in discretionary AIP funds, whereas p7 states the requirement applies to projects requesting awards 'in excess of $5 million' (and -/
+noncomputable def f_1a4947bd7f0c : Fault := { id := "1a4947bd7f0c", kind := .contradiction, site := ⟨UsLaw.Guid.Y1997.«97-16457», "p2", some 1⟩, words := "For all projects for which airport sponsors seek $5 million or more in AIP capacity discretionary funds, a completed BCA must accompany the application", evidence := .reading "For all projects for which airport sponsors seek $5 million or more in AIP capacity discretionary funds, a completed BCA must accompany the application" "Paragraph p2 requires a BCA for projects seeking '$5 million or more' in discretionary AIP funds, whereas p7 states the requirement applies to projects requesting awards 'in excess of $5 million' (and 'above which BCAs are required, from $10 million to $5 million'), leaving an exact $5 million request uncertain.", note := "Paragraph p2 requires a BCA for projects seeking '$5 million or more' in discretionary AIP funds, whereas p7 states the requirement applies to projects requesting awards 'in excess of $5 million' (and 'above which BCAs are required, from $10 million to $5 million'), leaving an exact $5 million reque" }
+/-- /us/fr/1998/98-27261/p32: Section B.1 defines 'food processing facility' (giving FDA jurisdiction) to include any non-field location where food is packed, omitting the exception in Section A.1.b for packing-only facilities und -/
+noncomputable def f_408681c9c739 : Fault := { id := "408681c9c739", kind := .contradiction, site := ⟨UsLaw.Guid.Y1998.«98-27261», "p32", some 31⟩, words := "The term ``food processing facility'' would include those locations where food is prepared, packed, or held, except for in the field", evidence := .reading "The term ``food processing facility'' would include those locations where food is prepared, packed, or held, except for in the field" "Section B.1 defines 'food processing facility' (giving FDA jurisdiction) to include any non-field location where food is packed, omitting the exception in Section A.1.b for packing-only facilities under EPA jurisdiction in Section A.1.a.", note := "Section B.1 defines 'food processing facility' (giving FDA jurisdiction) to include any non-field location where food is packed, omitting the exception in Section A.1.b for packing-only facilities under EPA jurisdiction in Section A.1.a." }
+/-- /us/fr/2011/2011-9916/h8/p2: The preamble (h1/p1, h3/p5) states the interim policy ends when the NRC publishes a revised final rule, whereas Section 9.2 (h8/p2, h10/p1) states it remains in place until the implementation date of  -/
+noncomputable def f_c668362972e2 : Fault := { id := "c668362972e2", kind := .contradiction, site := ⟨UsLaw.Guid.Y2011.«2011-9916», "h8/p2", some 24⟩, words := "This interim policy will remain in place until the implementation date of a revised final rule", evidence := .reading "This interim policy will remain in place until the implementation date of a revised final rule" "The preamble (h1/p1, h3/p5) states the interim policy ends when the NRC publishes a revised final rule, whereas Section 9.2 (h8/p2, h10/p1) states it remains in place until the implementation date of that rule.", note := "The preamble (h1/p1, h3/p5) states the interim policy ends when the NRC publishes a revised final rule, whereas Section 9.2 (h8/p2, h10/p1) states it remains in place until the implementation date of that rule." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_1a4947bd7f0c, f_408681c9c739, f_c668362972e2].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_1a4947bd7f0c, f_408681c9c739, f_c668362972e2]
+
+end UsLaw.Faults.Guid.Contradiction.F0

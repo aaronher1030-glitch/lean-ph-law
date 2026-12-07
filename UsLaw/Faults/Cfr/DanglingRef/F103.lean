@@ -1,13 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T12.S9
-import UsLaw.Cfr.T17.S0
+import UsLaw.Cfr.T10.S3
+import UsLaw.Cfr.T12.S2
 import UsLaw.Cfr.T17.S1
-import UsLaw.Cfr.T17.S4
-import UsLaw.Cfr.T17.S6
-import UsLaw.Cfr.T19.S2
-import UsLaw.Cfr.T2.A0
 import UsLaw.Cfr.T20.S0
 import UsLaw.Cfr.T20.S3
+import UsLaw.Cfr.T20.S5
+import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T22.S5
+import UsLaw.Cfr.T24.S2
 import UsLaw.Cfr.T25.S0
 import UsLaw.Cfr.T25.S14
 import UsLaw.Cfr.T25.S3
@@ -16,49 +16,49 @@ import UsLaw.Cfr.T26.S13
 import UsLaw.Cfr.T26.S15
 import UsLaw.Cfr.T26.S18
 import UsLaw.Cfr.T26.S4
-import UsLaw.Cfr.T28.A0
+import UsLaw.Cfr.T28.S1
+import UsLaw.Cfr.T28.S2
 import UsLaw.Cfr.T29.A0
 import UsLaw.Cfr.T29.S1
 import UsLaw.Cfr.T29.S12
 import UsLaw.Cfr.T29.S16
+import UsLaw.Cfr.T29.S20
 import UsLaw.Cfr.T29.S8
-import UsLaw.Cfr.T31.S1
+import UsLaw.Cfr.T31.S0
 import UsLaw.Cfr.T31.S7
+import UsLaw.Cfr.T32.S1
 import UsLaw.Cfr.T32.S10
 import UsLaw.Cfr.T32.S4
+import UsLaw.Cfr.T32.S6
 import UsLaw.Cfr.T32.S7
 import UsLaw.Cfr.T33.S14
 import UsLaw.Cfr.T34.S8
-import UsLaw.Cfr.T37.S3
 import UsLaw.Cfr.T38.S4
 import UsLaw.Cfr.T39.S1
 import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S9
 import UsLaw.Cfr.T41.S1
 import UsLaw.Cfr.T42.S0
 import UsLaw.Cfr.T42.S9
 import UsLaw.Cfr.T43.S12
 import UsLaw.Cfr.T43.S9
-import UsLaw.Cfr.T45.S15
+import UsLaw.Cfr.T45.S0
+import UsLaw.Cfr.T45.S1
+import UsLaw.Cfr.T45.S14
 import UsLaw.Cfr.T45.S5
+import UsLaw.Cfr.T45.S9
 import UsLaw.Cfr.T48.S10
 import UsLaw.Cfr.T48.S15
 import UsLaw.Cfr.T48.S16
-import UsLaw.Cfr.T48.S22
-import UsLaw.Cfr.T48.S28
 import UsLaw.Cfr.T48.S32
-import UsLaw.Cfr.T48.S37
-import UsLaw.Cfr.T5.S1
 import UsLaw.Cfr.T5.S11
 import UsLaw.Cfr.T5.S13
 import UsLaw.Cfr.T5.S15
+import UsLaw.Cfr.T5.S5
 import UsLaw.Cfr.T5.S8
-import UsLaw.Cfr.T5.S9
+import UsLaw.Cfr.T6.S0
 import UsLaw.Cfr.T6.S1
-import UsLaw.Cfr.T7.S16
 import UsLaw.Cfr.T7.S21
-import UsLaw.Cfr.T7.S22
-import UsLaw.Cfr.T7.S23
-import UsLaw.Cfr.T7.S24
 import UsLaw.Cfr.T7.S37
 import UsLaw.Usc.T5.Index
 import UsLaw.Usc.T5.S1
@@ -72,16 +72,84 @@ import UsLaw.Usc.T52.S0
 import UsLaw.Usc.T54.Index
 import UsLaw.Usc.T6.Index
 import UsLaw.Usc.T6.S1
-import UsLaw.Usc.T7.Index
-import UsLaw.Usc.T7.S0
-import UsLaw.Usc.T7.S1
-import UsLaw.Usc.T7.S3
-import UsLaw.Usc.T7.S4
-import UsLaw.Usc.T7.S7
 
 namespace UsLaw.Faults.Cfr.DanglingRef.F103
 open UsLaw
 
+/-- /us/cfr/t6/s1001.8/e/1: 5 U.S.C. 552(a)(6)(A) has no clause (iii); tolling is in subclause (I). -/
+noncomputable def f_4b14333dc9b6 : Fault := { id := "4b14333dc9b6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T6.«s1001.8», "e/1", some 5⟩, words := "5 U.S.C. 552(a)(6)(A)(iii)(I)", evidence := .missing UsLaw.Usc.T5.«s552» "a/6/A/iii/I", note := "5 U.S.C. 552(a)(6)(A) has no clause (iii); tolling is in subclause (I)." }
+/-- /us/cfr/t21/s1401.9/c: Typo: 5 U.S.C. 552(a)(b)(B) should be 5 U.S.C. 552(a)(6)(B). -/
+noncomputable def f_3379f48708a8 : Fault := { id := "3379f48708a8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T21.«s1401.9», "c", some 5⟩, words := "5 U.S.C. 552(a)(b)(B)", evidence := .missing UsLaw.Usc.T5.«s552» "a/b/B", note := "Typo: 5 U.S.C. 552(a)(b)(B) should be 5 U.S.C. 552(a)(6)(B)." }
+/-- /us/cfr/t28/s16.101/a: '5 U.S.C. 552(a)(c)' is a typo for '5 U.S.C. 552a(c)' (Privacy Act). -/
+noncomputable def f_007db98740c4 : Fault := { id := "007db98740c4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T28.«s16.101», "a", some 0⟩, words := "5 U.S.C. 552(a)(c)", evidence := .missing UsLaw.Usc.T5.«s552» "a/c", note := "'5 U.S.C. 552(a)(c)' is a typo for '5 U.S.C. 552a(c)' (Privacy Act)." }
+/-- /us/cfr/t10/s1705.11: Typo for 5 U.S.C. 552a(c)(3) (Privacy Act), not 552(a)(c)(3). -/
+noncomputable def f_31c8161248b0 : Fault := { id := "31c8161248b0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T10.«s1705.11», "", none⟩, words := "5 U.S.C. 552(a)(c)(3)", evidence := .missing UsLaw.Usc.T5.«s552» "a/c/3", note := "Typo for 5 U.S.C. 552a(c)(3) (Privacy Act), not 552(a)(c)(3)." }
+/-- /us/cfr/t29/s1450.16/b/1: Should be 5 U.S.C. 552a(e)(4) (Privacy Act), not 552(a)(e)(4). -/
+noncomputable def f_be23de4826fd : Fault := { id := "be23de4826fd", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s1450.16», "b/1", some 2⟩, words := "5 U.S.C. 552(a)(e)(4)", evidence := .missing UsLaw.Usc.T5.«s552» "a/e/4", note := "Should be 5 U.S.C. 552a(e)(4) (Privacy Act), not 552(a)(e)(4)." }
+/-- /us/cfr/t24/s16.11/b/2: Privacy Act civil remedies are at 5 U.S.C. 552a(g), not 5 U.S.C. 552(a)(g). -/
+noncomputable def f_960b83654182 : Fault := { id := "960b83654182", kind := .danglingRef, site := ⟨UsLaw.Cfr.T24.«s16.11», "b/2", some 8⟩, words := "5 U.S.C. 552(a)(g)", evidence := .missing UsLaw.Usc.T5.«s552» "a/g", note := "Privacy Act civil remedies are at 5 U.S.C. 552a(g), not 5 U.S.C. 552(a)(g)." }
+/-- /us/cfr/t22/s215.14/c/1: Typo '5 U.S.C. 552(a)(k)' for '5 U.S.C. 552a(k)'. -/
+noncomputable def f_8ec7029ddae0 : Fault := { id := "8ec7029ddae0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T22.«s215.14», "c/1", some 10⟩, words := "5 U.S.C. 552(a)(k)", evidence := .missing UsLaw.Usc.T5.«s552» "a/k", note := "Typo '5 U.S.C. 552(a)(k)' for '5 U.S.C. 552a(k)'." }
+/-- /us/cfr/t32/s310.15/g/30/i: Typo for 5 U.S.C. 552a(k)(5); 'a' is erroneously parenthesized. -/
+noncomputable def f_3ae817558ada : Fault := { id := "3ae817558ada", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s310.15», "g/30/i", some 404⟩, words := "5 U.S.C. 552(a)(k)(5)", evidence := .missing UsLaw.Usc.T5.«s552» "a/k/5", note := "Typo for 5 U.S.C. 552a(k)(5); 'a' is erroneously parenthesized." }
+/-- /us/cfr/t40/s16.12/b/4/iii: Typo for 5 U.S.C. 552a(k)(5); 'a' is erroneously parenthesized. -/
+noncomputable def f_7246922b542c : Fault := { id := "7246922b542c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s16.12», "b/4/iii", some 32⟩, words := "5 U.S.C. 552(a)(k)(5)", evidence := .missing UsLaw.Usc.T5.«s552» "a/k/5", note := "Typo for 5 U.S.C. 552a(k)(5); 'a' is erroneously parenthesized." }
+/-- /us/cfr/t12/s1101.4/a: Letter 'l' used instead of numeral '1' in 5 U.S.C. 552(a)(1). -/
+noncomputable def f_2749fa58427f : Fault := { id := "2749fa58427f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s1101.4», "a", some 0⟩, words := "5 U.S.C. 552(a)(l)", evidence := .missing UsLaw.Usc.T5.«s552» "a/l", note := "Letter 'l' used instead of numeral '1' in 5 U.S.C. 552(a)(1)." }
+/-- /us/cfr/t7/s1980.1207/a/1: 5 U.S.C. 552(b)(2) has no subparagraph (B) -/
+noncomputable def f_233dfd793c4f : Fault := { id := "233dfd793c4f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1980.1207», "a/1", some 1⟩, words := "5 U.S.C. 552(b)(2)(B)", evidence := .missing UsLaw.Usc.T5.«s552» "b/2/B", note := "5 U.S.C. 552(b)(2) has no subparagraph (B)" }
+/-- /us/cfr/t20/s402.145/a: Uses lowercase (a) instead of uppercase (A) in 5 U.S.C. 552(b)(7)(A). -/
+noncomputable def f_87ad2ccfff83 : Fault := { id := "87ad2ccfff83", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "a", some 0⟩, words := "5 U.S.C. 552(b)(7)(a)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/a", note := "Uses lowercase (a) instead of uppercase (A) in 5 U.S.C. 552(b)(7)(A)." }
+/-- /us/cfr/t32/s1662.24/a: Uses lowercase (a) instead of uppercase (A) in 5 U.S.C. 552(b)(7)(A). -/
+noncomputable def f_327440fdd186 : Fault := { id := "327440fdd186", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "a", some 0⟩, words := "5 U.S.C. 552(b)(7)(a)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/a", note := "Uses lowercase (a) instead of uppercase (A) in 5 U.S.C. 552(b)(7)(A)." }
+/-- /us/cfr/t20/s402.145/b: Uses lowercase (b) instead of uppercase (B) in 5 U.S.C. 552(b)(7)(B). -/
+noncomputable def f_a65b54f93d95 : Fault := { id := "a65b54f93d95", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "b", some 1⟩, words := "5 U.S.C. 552(b)(7)(b)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/b", note := "Uses lowercase (b) instead of uppercase (B) in 5 U.S.C. 552(b)(7)(B)." }
+/-- /us/cfr/t32/s1662.24/b: Uses lowercase (b) instead of uppercase (B) in 5 U.S.C. 552(b)(7)(B). -/
+noncomputable def f_5045b6680e0d : Fault := { id := "5045b6680e0d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "b", some 1⟩, words := "5 U.S.C. 552(b)(7)(b)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/b", note := "Uses lowercase (b) instead of uppercase (B) in 5 U.S.C. 552(b)(7)(B)." }
+/-- /us/cfr/t20/s402.145/c: Uses lowercase (c) instead of uppercase (C) in 5 U.S.C. 552(b)(7)(C). -/
+noncomputable def f_2d87744907ee : Fault := { id := "2d87744907ee", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "c", some 2⟩, words := "5 U.S.C. 552(b)(7)(c)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/c", note := "Uses lowercase (c) instead of uppercase (C) in 5 U.S.C. 552(b)(7)(C)." }
+/-- /us/cfr/t32/s1662.24/c: Uses lowercase (c) instead of uppercase (C) in 5 U.S.C. 552(b)(7)(C). -/
+noncomputable def f_4bb24ee0aa94 : Fault := { id := "4bb24ee0aa94", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "c", some 2⟩, words := "5 U.S.C. 552(b)(7)(c)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/c", note := "Uses lowercase (c) instead of uppercase (C) in 5 U.S.C. 552(b)(7)(C)." }
+/-- /us/cfr/t20/s402.145/d: Uses lowercase (d) instead of uppercase (D) in 5 U.S.C. 552(b)(7)(D). -/
+noncomputable def f_79d766426880 : Fault := { id := "79d766426880", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "d", some 3⟩, words := "5 U.S.C. 552(b)(7)(d)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/d", note := "Uses lowercase (d) instead of uppercase (D) in 5 U.S.C. 552(b)(7)(D)." }
+/-- /us/cfr/t32/s1662.24/d: Uses lowercase (d) instead of uppercase (D) in 5 U.S.C. 552(b)(7)(D). -/
+noncomputable def f_5b3fb5d0e67e : Fault := { id := "5b3fb5d0e67e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "d", some 3⟩, words := "5 U.S.C. 552(b)(7)(d)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/d", note := "Uses lowercase (d) instead of uppercase (D) in 5 U.S.C. 552(b)(7)(D)." }
+/-- /us/cfr/t20/s402.145/e: Uses lowercase (e) instead of uppercase (E) in 5 U.S.C. 552(b)(7)(E). -/
+noncomputable def f_4c1e08c4ae1d : Fault := { id := "4c1e08c4ae1d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "e", some 4⟩, words := "5 U.S.C. 552(b)(7)(e)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/e", note := "Uses lowercase (e) instead of uppercase (E) in 5 U.S.C. 552(b)(7)(E)." }
+/-- /us/cfr/t32/s1662.24/e: Uses lowercase (e) instead of uppercase (E) in 5 U.S.C. 552(b)(7)(E). -/
+noncomputable def f_f2fa66f48fd9 : Fault := { id := "f2fa66f48fd9", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "e", some 4⟩, words := "5 U.S.C. 552(b)(7)(e)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/e", note := "Uses lowercase (e) instead of uppercase (E) in 5 U.S.C. 552(b)(7)(E)." }
+/-- /us/cfr/t20/s402.145/f: Uses lowercase (f) instead of uppercase (F) in 5 U.S.C. 552(b)(7)(F). -/
+noncomputable def f_229b430d2b2f : Fault := { id := "229b430d2b2f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T20.«s402.145», "f", some 5⟩, words := "5 U.S.C. 552(b)(7)(f)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/f", note := "Uses lowercase (f) instead of uppercase (F) in 5 U.S.C. 552(b)(7)(F)." }
+/-- /us/cfr/t32/s1662.24/f: Uses lowercase (f) instead of uppercase (F) in 5 U.S.C. 552(b)(7)(F). -/
+noncomputable def f_52934dc34708 : Fault := { id := "52934dc34708", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s1662.24», "f", some 5⟩, words := "5 U.S.C. 552(b)(7)(f)", evidence := .missing UsLaw.Usc.T5.«s552» "b/7/f", note := "Uses lowercase (f) instead of uppercase (F) in 5 U.S.C. 552(b)(7)(F)." }
+/-- /us/cfr/t31/s1.36/d/5: Missing 'a'; should be Privacy Act 5 U.S.C. 552a(c)(4). -/
+noncomputable def f_674e85961847 : Fault := { id := "674e85961847", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s1.36», "d/5", some 33⟩, words := "5 U.S.C. 552(c)(4)", evidence := .missing UsLaw.Usc.T5.«s552» "c/4", note := "Missing 'a'; should be Privacy Act 5 U.S.C. 552a(c)(4)." }
+/-- /us/cfr/t31/s1.26/c/2: Missing 'a'; should be Privacy Act 5 U.S.C. 552a(d)(5). -/
+noncomputable def f_cf0d22eeeb4e : Fault := { id := "cf0d22eeeb4e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s1.26», "c/2", some 4⟩, words := "5 U.S.C. 552(d)(5)", evidence := .missing UsLaw.Usc.T5.«s552» "d/5", note := "Missing 'a'; should be Privacy Act 5 U.S.C. 552a(d)(5)." }
+/-- /us/cfr/t31/s1.29/b/2/ii: Missing 'a'; should be Privacy Act 5 U.S.C. 552a(e)(9). -/
+noncomputable def f_0cfa685669fc : Fault := { id := "0cfa685669fc", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s1.29», "b/2/ii", some 7⟩, words := "5 U.S.C. 552(e)(9)", evidence := .missing UsLaw.Usc.T5.«s552» "e/9", note := "Missing 'a'; should be Privacy Act 5 U.S.C. 552a(e)(9)." }
+/-- /us/cfr/t29/s70.40/i: 5 U.S.C. 5521 has only (1)-(4); typo in FOIA citation. -/
+noncomputable def f_da96f3690048 : Fault := { id := "da96f3690048", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s70.40», "i", some 37⟩, words := "5 U.S.C. 5521(12)", evidence := .missing UsLaw.Usc.T5.«s5521» "12", note := "5 U.S.C. 5521 has only (1)-(4); typo in FOIA citation." }
+/-- /us/cfr/t45/s608.2/b: Typo: '5 U.S.C. 552a(3)(4)' should be '5 U.S.C. 552a(e)(4)'. -/
+noncomputable def f_1e80eb916663 : Fault := { id := "1e80eb916663", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s608.2», "b", some 1⟩, words := "5 U.S.C. 552a(3)(4)", evidence := .missing UsLaw.Usc.T5.«s552a» "3/4", note := "Typo: '5 U.S.C. 552a(3)(4)' should be '5 U.S.C. 552a(e)(4)'." }
+/-- /us/cfr/t32/s310.19/a: 5 U.S.C. 552a has subsections (j) and (k), not (3)(j) and (3)(k). -/
+noncomputable def f_cf01b1049a22 : Fault := { id := "cf01b1049a22", kind := .danglingRef, site := ⟨UsLaw.Cfr.T32.«s310.19», "a", some 0⟩, words := "5 U.S.C. 552a(3)(j)", evidence := .missing UsLaw.Usc.T5.«s552a» "3/j", note := "5 U.S.C. 552a has subsections (j) and (k), not (3)(j) and (3)(k)." }
+/-- /us/cfr/t29/s71.1/c/7: Missing '(a)': statistical record is defined in 5 U.S.C. 552a(a)(6). -/
+noncomputable def f_0072e1f6ce85 : Fault := { id := "0072e1f6ce85", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s71.1», "c/7", some 17⟩, words := "5 U.S.C. 552a(6)", evidence := .missing UsLaw.Usc.T5.«s552a» "6", note := "Missing '(a)': statistical record is defined in 5 U.S.C. 552a(a)(6)." }
+/-- /us/cfr/t29/s71.1/c/6: Missing '(a)': routine use is defined in 5 U.S.C. 552a(a)(7). -/
+noncomputable def f_13518e29631d : Fault := { id := "13518e29631d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T29.«s71.1», "c/6", some 16⟩, words := "5 U.S.C. 552a(7)", evidence := .missing UsLaw.Usc.T5.«s552a» "7", note := "Missing '(a)': routine use is defined in 5 U.S.C. 552a(a)(7)." }
+/-- /us/cfr/t45/s2508.18/a: Uses uppercase (I) instead of lowercase (i) in 5 U.S.C. 552a(i)(3). -/
+noncomputable def f_1f65594bb1b3 : Fault := { id := "1f65594bb1b3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s2508.18», "a", some 0⟩, words := "5 U.S.C. 552a(I)(3)", evidence := .missing UsLaw.Usc.T5.«s552a» "I/3", note := "Uses uppercase (I) instead of lowercase (i) in 5 U.S.C. 552a(i)(3)." }
+/-- /us/cfr/t5/s297.501/b/7/ii: Uppercase (K) instead of lowercase (k) in 5 U.S.C. 552a(k)(6). -/
+noncomputable def f_d1e03e3603c2 : Fault := { id := "d1e03e3603c2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s297.501», "b/7/ii", some 35⟩, words := "5 U.S.C. 552a(K)(6)", evidence := .missing UsLaw.Usc.T5.«s552a» "K/6", note := "Uppercase (K) instead of lowercase (k) in 5 U.S.C. 552a(k)(6)." }
+/-- /us/cfr/t45/s1159.11/e/3: Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A). -/
+noncomputable def f_2a10fe2ae208 : Fault := { id := "2a10fe2ae208", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s1159.11», "e/3", some 7⟩, words := "5 U.S.C. 552a(g)(1)(a)", evidence := .missing UsLaw.Usc.T5.«s552a» "g/1/a", note := "Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A)." }
+/-- /us/cfr/t45/s1169.8/h/5: Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A). -/
+noncomputable def f_2329f165c7e3 : Fault := { id := "2329f165c7e3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s1169.8», "h/5", some 16⟩, words := "5 U.S.C. 552a(g)(1)(a)", evidence := .missing UsLaw.Usc.T5.«s552a» "g/1/a", note := "Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A)." }
+/-- /us/cfr/t45/s1182.11/e/3: Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A). -/
+noncomputable def f_aeec994122ab : Fault := { id := "aeec994122ab", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s1182.11», "e/3", some 7⟩, words := "5 U.S.C. 552a(g)(1)(a)", evidence := .missing UsLaw.Usc.T5.«s552a» "g/1/a", note := "Lowercase (a) should be uppercase (A) in 5 U.S.C. 552a(g)(1)(A)." }
+/-- /us/cfr/t28/s16.96/g/2: '5 U.S.C. 552aG)' is a typo for '5 U.S.C. 552a(j)'. -/
+noncomputable def f_a8f38c6940f8 : Fault := { id := "a8f38c6940f8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T28.«s16.96», "g/2", some 40⟩, words := "5 U.S.C. 552aG", evidence := .notAmong "552aG" "/us/usc/t5, leading number 552" UsLaw.Usc.T5.Idx.index 1 1, note := "'5 U.S.C. 552aG)' is a typo for '5 U.S.C. 552a(j)'." }
 /-- /us/cfr/t45/s156.903/a: 5 U.S.C. 554a does not exist; likely a typo for 5 U.S.C. 554. -/
 noncomputable def f_bbd20dc0281c : Fault := { id := "bbd20dc0281c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s156.903», "a", some 0⟩, words := "5 U.S.C. 554a", evidence := .notAmong "554a" "/us/usc/t5, leading number 554" UsLaw.Usc.T5.Idx.index 1 1, note := "5 U.S.C. 554a does not exist; likely a typo for 5 U.S.C. 554." }
 /-- /us/cfr/t17/s145.7/i/6/iii/B: Cites 5 U.S.C. 555(b)(7)(A) instead of FOIA Exemption 7(A) at 5 U.S.C. 552(b)(7)(A). -/
@@ -208,94 +276,20 @@ noncomputable def f_8752091cc387 : Fault := { id := "8752091cc387", kind := .dan
 noncomputable def f_6ee04e524bea : Fault := { id := "6ee04e524bea", kind := .danglingRef, site := ⟨UsLaw.Cfr.T6.«s29.2», "3", some 2⟩, words := "6 U.S.C. 671(7)", evidence := .missing UsLaw.Usc.T6.«s671» "7", note := "6 U.S.C. 671 only has paragraphs (1) through (6); paragraph (7) does not exist." }
 /-- /us/cfr/t43/s3814.1/c: Former 6 U.S.C. 8 was recodified into 31 U.S.C. 9304-9308. -/
 noncomputable def f_970493f0122a : Fault := { id := "970493f0122a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T43.«s3814.1», "c", some 2⟩, words := "6 U.S.C. 8, 9", evidence := .notAmong "8" "/us/usc/t6, leading number 8" UsLaw.Usc.T6.Idx.index 1 1, note := "Former 6 U.S.C. 8 was recodified into 31 U.S.C. 9304-9308." }
-/-- /us/cfr/t43/s3814.1/c: Former 6 U.S.C. 9 was recodified into 31 U.S.C. 9304-9308. -/
-noncomputable def f_384fd824fc40 : Fault := { id := "384fd824fc40", kind := .danglingRef, site := ⟨UsLaw.Cfr.T43.«s3814.1», "c", some 2⟩, words := "6 U.S.C. 8, 9", evidence := .notAmong "9" "/us/usc/t6, leading number 9" UsLaw.Usc.T6.Idx.index 1 1, note := "Former 6 U.S.C. 9 was recodified into 31 U.S.C. 9304-9308." }
-/-- /us/cfr/t17/s240.15Fh-3/f/4: Typo for 7 U.S.C. 1a(18) (parenthesized 'a'). -/
-noncomputable def f_053035663a8f : Fault := { id := "053035663a8f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T17.«s240.15Fh-3», "f/4", some 38⟩, words := "7 U.S.C. 1(a)(18)", evidence := .missing UsLaw.Usc.T7.«s1» "a/18", note := "Typo for 7 U.S.C. 1a(18) (parenthesized 'a')." }
-/-- /us/cfr/t17/s229.401/f/8: Should be 7 U.S.C. 1a (now 1a(40)), not 7 U.S.C. 1(a)(29). -/
-noncomputable def f_a73236595dca : Fault := { id := "a73236595dca", kind := .danglingRef, site := ⟨UsLaw.Cfr.T17.«s229.401», "f/8", some 21⟩, words := "7 U.S.C. 1(a)(29)", evidence := .missing UsLaw.Usc.T7.«s1» "a/29", note := "Should be 7 U.S.C. 1a (now 1a(40)), not 7 U.S.C. 1(a)(29)." }
-/-- /us/cfr/t31/s1026.320/d: Should be 7 U.S.C. 1a (now 1a(40)), not 7 U.S.C. 1(a)(29). -/
-noncomputable def f_72207363688c : Fault := { id := "72207363688c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T31.«s1026.320», "d", some 17⟩, words := "7 U.S.C. 1(a)(29)", evidence := .missing UsLaw.Usc.T7.«s1» "a/29", note := "Should be 7 U.S.C. 1a (now 1a(40)), not 7 U.S.C. 1(a)(29)." }
-/-- /us/cfr/t17/s10.1/a: Typo '12(a)(11)' instead of '12a(11)' for CEA section 8a(11). -/
-noncomputable def f_76e88effead3 : Fault := { id := "76e88effead3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T17.«s10.1», "a", some 0⟩, words := "7 U.S.C. 9 and 15, 12a(2), 12a(3), 12a(4) and 12(a)(11)", evidence := .missing UsLaw.Usc.T7.«s12» "a/11", note := "Typo '12(a)(11)' instead of '12a(11)' for CEA section 8a(11)." }
-/-- /us/cfr/t19/s12.1/b: Typo uses digit 0 instead of letter o for 7 U.S.C. 136o(e). -/
-noncomputable def f_eb7346060921 : Fault := { id := "eb7346060921", kind := .danglingRef, site := ⟨UsLaw.Cfr.T19.«s12.1», "b", some 1⟩, words := "7 U.S.C. 1360(e)", evidence := .notAmong "1360" "/us/usc/t7, leading number 1360" UsLaw.Usc.T7.Idx.index 0 1, note := "Typo uses digit 0 instead of letter o for 7 U.S.C. 136o(e)." }
-/-- /us/cfr/t28/p0/app-Appendix-to-Subpart-Y-of-Part-0/i: 7 U.S.C. 1361 has no subsection (a); likely a typo for 7 U.S.C. 136l(a). -/
-noncomputable def f_79850ad792a1 : Fault := { id := "79850ad792a1", kind := .danglingRef, site := ⟨UsLaw.Cfr.T28.«p0/app-Appendix-to-Subpart-Y-of-Part-0», "i", some 39⟩, words := "7 U.S.C. 1361(a)", evidence := .missing UsLaw.Usc.T7.«s1361» "a", note := "7 U.S.C. 1361 has no subsection (a); likely a typo for 7 U.S.C. 136l(a)." }
-/-- /us/cfr/t7/s2.16/a/4/ix: 7 U.S.C. 1524(a)(1) no longer contains a subparagraph (B). -/
-noncomputable def f_d4c5a239eb86 : Fault := { id := "d4c5a239eb86", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.16», "a/4/ix", some 176⟩, words := "7 U.S.C. 1524(a)(1)(B)", evidence := .missing UsLaw.Usc.T7.«s1524» "a/1/B", note := "7 U.S.C. 1524(a)(1) no longer contains a subparagraph (B)." }
-/-- /us/cfr/t7/s2.44/a/8: 7 U.S.C. 1524(a)(1) no longer contains a subparagraph (B). -/
-noncomputable def f_b90d867bf5a3 : Fault := { id := "b90d867bf5a3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.44», "a/8", some 8⟩, words := "7 U.S.C. 1524(a)(1)(B)", evidence := .missing UsLaw.Usc.T7.«s1524» "a/1/B", note := "7 U.S.C. 1524(a)(1) no longer contains a subparagraph (B)." }
-/-- /us/cfr/t7/s201.67: Typo for 7 U.S.C. 1561(a)(25); section 1551 is only the short title. -/
-noncomputable def f_3294024298d3 : Fault := { id := "3294024298d3", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s201.67», "", none⟩, words := "7 U.S.C. 1551(a)(25)", evidence := .missing UsLaw.Usc.T7.«s1551» "a/25", note := "Typo for 7 U.S.C. 1561(a)(25); section 1551 is only the short title." }
-/-- /us/cfr/t7/s2.22/a/1/viii/ZZ: Section 4213(c) of the Agricultural Act of 2014 is codified at 42 U.S.C. 1755b(c), not 7 U.S.C. 1755b(c). -/
-noncomputable def f_32699090c12b : Fault := { id := "32699090c12b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.22», "a/1/viii/ZZ", some 64⟩, words := "7 U.S.C. 1755b(c)", evidence := .notAmong "1755b" "/us/usc/t7, leading number 1755" UsLaw.Usc.T7.Idx.index 2 1, note := "Section 4213(c) of the Agricultural Act of 2014 is codified at 42 U.S.C. 1755b(c), not 7 U.S.C. 1755b(c)." }
-/-- /us/cfr/t7/s2.79/a/8/lxxv: Section 4213(c) of the Agricultural Act of 2014 is codified at 42 U.S.C. 1755b(c), not 7 U.S.C. 1755b(c). -/
-noncomputable def f_f2d9a661ca6d : Fault := { id := "f2d9a661ca6d", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.79», "a/8/lxxv", some 60⟩, words := "7 U.S.C. 1755b(c)", evidence := .notAmong "1755b" "/us/usc/t7, leading number 1755" UsLaw.Usc.T7.Idx.index 2 1, note := "Section 4213(c) of the Agricultural Act of 2014 is codified at 42 U.S.C. 1755b(c), not 7 U.S.C. 1755b(c)." }
-/-- /us/cfr/t7/s1774.2: Missing comma between (1) and (2) in 7 U.S.C. 1926(a)(1), (2), and (24). -/
-noncomputable def f_2c45b43c2232 : Fault := { id := "2c45b43c2232", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩, words := "7 U.S.C. Section 1926(a)(1)(2)", evidence := .missing UsLaw.Usc.T7.«s1926» "a/1/2", note := "Missing comma between (1) and (2) in 7 U.S.C. 1926(a)(1), (2), and (24)." }
-/-- /us/cfr/t7/s2.17/a/21/ii/A: 7 U.S.C. 1926(a)(11) no longer contains a subparagraph (A). -/
-noncomputable def f_57f2c55a08ae : Fault := { id := "57f2c55a08ae", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.17», "a/21/ii/A", some 77⟩, words := "7 U.S.C. 1926(a)(11)(A)", evidence := .missing UsLaw.Usc.T7.«s1926» "a/11/A", note := "7 U.S.C. 1926(a)(11) no longer contains a subparagraph (A)." }
-/-- /us/cfr/t7/s2.48/a/2/i: 7 U.S.C. 1926(a)(11) no longer contains a subparagraph (A). -/
-noncomputable def f_9a758333fd9c : Fault := { id := "9a758333fd9c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.48», "a/2/i", some 3⟩, words := "7 U.S.C. 1926(a)(11)(A)", evidence := .missing UsLaw.Usc.T7.«s1926» "a/11/A", note := "7 U.S.C. 1926(a)(11) no longer contains a subparagraph (A)." }
-/-- /us/cfr/t7/s2.17/a/21/ii/I: 7 U.S.C. 2000t does not exist; section 379F was codified at 7 U.S.C. 2008t. -/
-noncomputable def f_63ae6d9f293b : Fault := { id := "63ae6d9f293b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.17», "a/21/ii/I", some 85⟩, words := "7 U.S.C. 2000t", evidence := .notAmong "2000t" "/us/usc/t7, leading number 2000" UsLaw.Usc.T7.Idx.index 3 1, note := "7 U.S.C. 2000t does not exist; section 379F was codified at 7 U.S.C. 2008t." }
-/-- /us/cfr/t7/s2.48/a/2/ix: 7 U.S.C. 2000t does not exist; section 379F was codified at 7 U.S.C. 2008t. -/
-noncomputable def f_39480c9372fb : Fault := { id := "39480c9372fb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2.48», "a/2/ix", some 11⟩, words := "7 U.S.C. 2000t", evidence := .notAmong "2000t" "/us/usc/t7, leading number 2000" UsLaw.Usc.T7.Idx.index 3 1, note := "7 U.S.C. 2000t does not exist; section 379F was codified at 7 U.S.C. 2008t." }
-/-- /us/cfr/t12/s225.7/d: 7 U.S.C. 2016(i) no longer has paragraph (11) after statutory amendments. -/
-noncomputable def f_3a229ef28b9e : Fault := { id := "3a229ef28b9e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T12.«s225.7», "d", some 14⟩, words := "7 U.S.C. 2016(i)(11)", evidence := .missing UsLaw.Usc.T7.«s2016» "i/11", note := "7 U.S.C. 2016(i) no longer has paragraph (11) after statutory amendments." }
-/-- /us/cfr/t7/s2500.103/2: 7 U.S.C. 2279 definitions moved from (e) to (a) -/
-noncomputable def f_18329c1c023a : Fault := { id := "18329c1c023a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2500.103», "2", some 1⟩, words := "7 U.S.C. 2279(e)(1)", evidence := .missing UsLaw.Usc.T7.«s2279» "e/1", note := "7 U.S.C. 2279 definitions moved from (e) to (a)" }
-/-- /us/cfr/t7/s2500.103/2: 7 U.S.C. 2279 definitions moved from (e) to (a) -/
-noncomputable def f_accff10c7114 : Fault := { id := "accff10c7114", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2500.103», "2", some 1⟩, words := "7 U.S.C. 2279(e)(2)", evidence := .missing UsLaw.Usc.T7.«s2279» "e/2", note := "7 U.S.C. 2279 definitions moved from (e) to (a)" }
-/-- /us/cfr/t7/s2500.103: 7 U.S.C. 2279 definitions moved from (e) to (a) -/
-noncomputable def f_9fd428305aad : Fault := { id := "9fd428305aad", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s2500.103», "", none⟩, words := "7 U.S.C. 2279(e)(3)", evidence := .missing UsLaw.Usc.T7.«s2279» "e/3", note := "7 U.S.C. 2279 definitions moved from (e) to (a)" }
-/-- /us/cfr/t2/p910/app-Appendix-A-to-Subpart-D-of-Part-910/a: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_e9b538571b8f : Fault := { id := "e9b538571b8f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T2.«p910/app-Appendix-A-to-Subpart-D-of-Part-910», "a", some 0⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t37/s401.14: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_c368977a674e : Fault := { id := "c368977a674e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T37.«s401.14», "", none⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t37/s401.2/d: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_a749fd92786f : Fault := { id := "a749fd92786f", kind := .danglingRef, site := ⟨UsLaw.Cfr.T37.«s401.2», "d", some 3⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t45/s650.4/a: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_cfebb0168c73 : Fault := { id := "cfebb0168c73", kind := .danglingRef, site := ⟨UsLaw.Cfr.T45.«s650.4», "a", some 0⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t48/s970.5227-10/a: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_55f611b67d1e : Fault := { id := "55f611b67d1e", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s970.5227-10», "a", some 0⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t48/s970.5227-11: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_326bb9d6e40a : Fault := { id := "326bb9d6e40a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s970.5227-11», "", none⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t48/s970.5227-12/a: 7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994. -/
-noncomputable def f_b2270b567455 : Fault := { id := "b2270b567455", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s970.5227-12», "a", some 0⟩, words := "7 U.S.C. 2401(d)", evidence := .missing UsLaw.Usc.T7.«s2401» "d", note := "7 U.S.C. 2401(d) was moved into 7 U.S.C. 2401(a) in 1994." }
-/-- /us/cfr/t7/s227.37/b/8: Typo for 7 U.S.C. 321 (Second Morrill Act is 7 U.S.C. 321-326, 328). -/
-noncomputable def f_7b83d709d8a0 : Fault := { id := "7b83d709d8a0", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s227.37», "b/8", some 15⟩, words := "7 U.S.C. 312 through 326 and 328", evidence := .notAmong "312" "/us/usc/t7, leading number 312" UsLaw.Usc.T7.Idx.index 5 1, note := "Typo for 7 U.S.C. 321 (Second Morrill Act is 7 U.S.C. 321-326, 328)." }
-/-- /us/cfr/t5/s550.101/d/6: Typo for 7 U.S.C. 394a (63 Stat. 495). -/
-noncomputable def f_04c7bda8db21 : Fault := { id := "04c7bda8db21", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s550.101», "d/6", some 29⟩, words := "7 U.S.C. 349a", evidence := .notAmong "349a" "/us/usc/t7, leading number 349" UsLaw.Usc.T7.Idx.index 6 1, note := "Typo for 7 U.S.C. 394a (63 Stat. 495)." }
-/-- /us/cfr/t17/s148.4/e: Former 7 U.S.C. 4 was transferred to 7 U.S.C. 2(a)(1)(B). -/
-noncomputable def f_ac5c3f3fef87 : Fault := { id := "ac5c3f3fef87", kind := .danglingRef, site := ⟨UsLaw.Cfr.T17.«s148.4», "e", some 9⟩, words := "7 U.S.C. 4", evidence := .notAmong "4" "/us/usc/t7, leading number 4" UsLaw.Usc.T7.Idx.index 6 1, note := "Former 7 U.S.C. 4 was transferred to 7 U.S.C. 2(a)(1)(B)." }
-/-- /us/cfr/t7/s46.45/e/1: Typo for 7 U.S.C. 499b(5). -/
-noncomputable def f_bc7d89abebb6 : Fault := { id := "bc7d89abebb6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s46.45», "e/1", some 29⟩, words := "7 U.S.C. 449b(5) and 499h", evidence := .notAmong "449b" "/us/usc/t7, leading number 449" UsLaw.Usc.T7.Idx.index 6 1, note := "Typo for 7 U.S.C. 499b(5)." }
-/-- /us/cfr/t5/s1315.4/g/3/ii: 7 U.S.C. 499 does not exist; PACA begins at 7 U.S.C. 499a. -/
-noncomputable def f_363dee8197ab : Fault := { id := "363dee8197ab", kind := .danglingRef, site := ⟨UsLaw.Cfr.T5.«s1315.4», "g/3/ii", some 25⟩, words := "7 U.S.C. 499", evidence := .notAmong "499" "/us/usc/t7, leading number 499" UsLaw.Usc.T7.Idx.index 7 1, note := "7 U.S.C. 499 does not exist; PACA begins at 7 U.S.C. 499a." }
-/-- /us/cfr/t7/s46.45/e/1: 7 U.S.C. 499 does not exist; PACA begins at 7 U.S.C. 499a. -/
-noncomputable def f_3577a40c9a0a : Fault := { id := "3577a40c9a0a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s46.45», "e/1", some 29⟩, words := "7 U.S.C. 499", evidence := .notAmong "499" "/us/usc/t7, leading number 499" UsLaw.Usc.T7.Idx.index 7 1, note := "7 U.S.C. 499 does not exist; PACA begins at 7 U.S.C. 499a." }
-/-- /us/cfr/t7/s46.46/d/1: Typo for 7 U.S.C. 499e (specifically 499e(c)). -/
-noncomputable def f_d609927e2f96 : Fault := { id := "d609927e2f96", kind := .danglingRef, site := ⟨UsLaw.Cfr.T7.«s46.46», "d/1", some 11⟩, words := "7 U.S.C. 499(e)", evidence := .notAmong "499" "/us/usc/t7, leading number 499" UsLaw.Usc.T7.Idx.index 7 1, note := "Typo for 7 U.S.C. 499e (specifically 499e(c))." }
-/-- /us/cfr/t48/s32.904/f: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
-noncomputable def f_a1ad6e3d5ac2 : Fault := { id := "a1ad6e3d5ac2", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s32.904», "f", some 50⟩, words := "7 U.S.C. 499a(4)", evidence := .missing UsLaw.Usc.T7.«s499a» "4", note := "7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4)." }
-/-- /us/cfr/t48/s52.232-25: 7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4). -/
-noncomputable def f_7dc641dab31c : Fault := { id := "7dc641dab31c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T48.«s52.232-25», "", none⟩, words := "7 U.S.C. 499a(4)", evidence := .missing UsLaw.Usc.T7.«s499a» "4", note := "7 U.S.C. 499a(4) was redesignated as 7 U.S.C. 499a(b)(4)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b, f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761, f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8, f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_9757105fe542, f_59512e8a1e98, f_c1844749469f, f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220, f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f, f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_8752091cc387, f_6ee04e524bea, f_970493f0122a, f_384fd824fc40, f_053035663a8f, f_a73236595dca, f_72207363688c, f_76e88effead3, f_eb7346060921, f_79850ad792a1].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_d4c5a239eb86, f_b90d867bf5a3, f_3294024298d3, f_32699090c12b, f_f2d9a661ca6d, f_2c45b43c2232, f_57f2c55a08ae, f_9a758333fd9c, f_63ae6d9f293b, f_39480c9372fb].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_3a229ef28b9e, f_18329c1c023a, f_accff10c7114, f_9fd428305aad, f_e9b538571b8f, f_c368977a674e, f_a749fd92786f, f_cfebb0168c73, f_55f611b67d1e, f_326bb9d6e40a].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_b2270b567455, f_7b83d709d8a0, f_04c7bda8db21, f_ac5c3f3fef87, f_bc7d89abebb6, f_363dee8197ab, f_3577a40c9a0a, f_d609927e2f96, f_a1ad6e3d5ac2, f_7dc641dab31c].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b, f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080, f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761, f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2, f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8, f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12, f_9757105fe542, f_59512e8a1e98, f_c1844749469f, f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed, f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220, f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f, f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f, f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3, f_8752091cc387, f_6ee04e524bea, f_970493f0122a, f_384fd824fc40, f_053035663a8f, f_a73236595dca, f_72207363688c, f_76e88effead3, f_eb7346060921, f_79850ad792a1, f_d4c5a239eb86, f_b90d867bf5a3, f_3294024298d3, f_32699090c12b, f_f2d9a661ca6d, f_2c45b43c2232, f_57f2c55a08ae, f_9a758333fd9c, f_63ae6d9f293b, f_39480c9372fb, f_3a229ef28b9e, f_18329c1c023a, f_accff10c7114, f_9fd428305aad, f_e9b538571b8f, f_c368977a674e, f_a749fd92786f, f_cfebb0168c73, f_55f611b67d1e, f_326bb9d6e40a, f_b2270b567455, f_7b83d709d8a0, f_04c7bda8db21, f_ac5c3f3fef87, f_bc7d89abebb6, f_363dee8197ab, f_3577a40c9a0a, f_d609927e2f96, f_a1ad6e3d5ac2, f_7dc641dab31c]
+theorem ok0 : [f_4b14333dc9b6, f_3379f48708a8, f_007db98740c4, f_31c8161248b0, f_be23de4826fd, f_960b83654182, f_8ec7029ddae0, f_3ae817558ada, f_7246922b542c, f_2749fa58427f].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_233dfd793c4f, f_87ad2ccfff83, f_327440fdd186, f_a65b54f93d95, f_5045b6680e0d, f_2d87744907ee, f_4bb24ee0aa94, f_79d766426880, f_5b3fb5d0e67e, f_4c1e08c4ae1d].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_f2fa66f48fd9, f_229b430d2b2f, f_52934dc34708, f_674e85961847, f_cf0d22eeeb4e, f_0cfa685669fc, f_da96f3690048, f_1e80eb916663, f_cf01b1049a22, f_0072e1f6ce85].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_13518e29631d, f_1f65594bb1b3, f_d1e03e3603c2, f_2a10fe2ae208, f_2329f165c7e3, f_aeec994122ab, f_a8f38c6940f8, f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080, f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2, f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12, f_9757105fe542, f_59512e8a1e98, f_c1844749469f].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed, f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f, f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3, f_8752091cc387, f_6ee04e524bea, f_970493f0122a].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_4b14333dc9b6, f_3379f48708a8, f_007db98740c4, f_31c8161248b0, f_be23de4826fd, f_960b83654182, f_8ec7029ddae0, f_3ae817558ada, f_7246922b542c, f_2749fa58427f, f_233dfd793c4f, f_87ad2ccfff83, f_327440fdd186, f_a65b54f93d95, f_5045b6680e0d, f_2d87744907ee, f_4bb24ee0aa94, f_79d766426880, f_5b3fb5d0e67e, f_4c1e08c4ae1d, f_f2fa66f48fd9, f_229b430d2b2f, f_52934dc34708, f_674e85961847, f_cf0d22eeeb4e, f_0cfa685669fc, f_da96f3690048, f_1e80eb916663, f_cf01b1049a22, f_0072e1f6ce85, f_13518e29631d, f_1f65594bb1b3, f_d1e03e3603c2, f_2a10fe2ae208, f_2329f165c7e3, f_aeec994122ab, f_a8f38c6940f8, f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b, f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080, f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761, f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2, f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8, f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12, f_9757105fe542, f_59512e8a1e98, f_c1844749469f, f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed, f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220, f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f, f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f, f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3, f_8752091cc387, f_6ee04e524bea, f_970493f0122a]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b, f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080, f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761, f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2, f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8, f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12, f_9757105fe542, f_59512e8a1e98, f_c1844749469f, f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed, f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220, f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f, f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f, f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3, f_8752091cc387, f_6ee04e524bea, f_970493f0122a, f_384fd824fc40, f_053035663a8f, f_a73236595dca, f_72207363688c, f_76e88effead3, f_eb7346060921, f_79850ad792a1, f_d4c5a239eb86, f_b90d867bf5a3, f_3294024298d3, f_32699090c12b, f_f2d9a661ca6d, f_2c45b43c2232, f_57f2c55a08ae, f_9a758333fd9c, f_63ae6d9f293b, f_39480c9372fb, f_3a229ef28b9e, f_18329c1c023a, f_accff10c7114, f_9fd428305aad, f_e9b538571b8f, f_c368977a674e, f_a749fd92786f, f_cfebb0168c73, f_55f611b67d1e, f_326bb9d6e40a, f_b2270b567455, f_7b83d709d8a0, f_04c7bda8db21, f_ac5c3f3fef87, f_bc7d89abebb6, f_363dee8197ab, f_3577a40c9a0a, f_d609927e2f96, f_a1ad6e3d5ac2, f_7dc641dab31c].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_4b14333dc9b6, f_3379f48708a8, f_007db98740c4, f_31c8161248b0, f_be23de4826fd, f_960b83654182, f_8ec7029ddae0, f_3ae817558ada, f_7246922b542c, f_2749fa58427f, f_233dfd793c4f, f_87ad2ccfff83, f_327440fdd186, f_a65b54f93d95, f_5045b6680e0d, f_2d87744907ee, f_4bb24ee0aa94, f_79d766426880, f_5b3fb5d0e67e, f_4c1e08c4ae1d, f_f2fa66f48fd9, f_229b430d2b2f, f_52934dc34708, f_674e85961847, f_cf0d22eeeb4e, f_0cfa685669fc, f_da96f3690048, f_1e80eb916663, f_cf01b1049a22, f_0072e1f6ce85, f_13518e29631d, f_1f65594bb1b3, f_d1e03e3603c2, f_2a10fe2ae208, f_2329f165c7e3, f_aeec994122ab, f_a8f38c6940f8, f_bbd20dc0281c, f_a5074d8962ab, f_9e607111af4b, f_b74998e9e761, f_9169939c64d2, f_b14a5255e9eb, f_4461ca66f82e, f_42c132b58799, f_79d691dad969, f_e57b066df080, f_3fab83941e2c, f_14a0f312a117, f_c51f6c883761, f_c73b9ff22451, f_3d90105ffcf4, f_00c39a43709d, f_4d02a15c38ee, f_933da9b8372f, f_79df41d48e28, f_283c00deceb2, f_ecd75c9f1705, f_9b9e2c2f1fc6, f_377bdad6b0d8, f_2e25ab120fdd, f_801fcc52958a, f_fbc7de8ec43a, f_52513d637ccb, f_ce6b8d9ae2b7, f_f4b5bd4e002f, f_5f543e52ea12, f_9757105fe542, f_59512e8a1e98, f_c1844749469f, f_f0d649686939, f_98293f3cbaca, f_bf50570769d1, f_d3b810bee4e4, f_cd388f811129, f_47c887cfda09, f_71ac0ffbfbed, f_53e21ff80a0f, f_dff4970df024, f_3f8a5a841220, f_572dfaf6636d, f_ae13f6915e5a, f_339e2abe25e3, f_7a3c7bea8e83, f_cf1fd4a50733, f_90594b2d5a0f, f_71a2e7089c8f, f_bbe9e3b6160d, f_6b4d9b86f63a, f_1ca6d2d7de6f, f_1b16ce54d212, f_81f7ac31c310, f_276b32ac81a1, f_c207a34714e0, f_ab687d6291ca, f_bb54855ce1f4, f_51c0a97c93e3, f_8752091cc387, f_6ee04e524bea, f_970493f0122a].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F103

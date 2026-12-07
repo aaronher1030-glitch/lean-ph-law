@@ -9,6 +9,7 @@ import UsLaw.Pres.Eo.S5
 import UsLaw.Pres.Eo.S7
 import UsLaw.Pres.Notice.S0
 import UsLaw.Pres.Proc.S0
+import UsLaw.Pres.Proc.S1
 
 namespace UsLaw.Faults.Pres.WrongReference.F0
 open UsLaw
@@ -63,6 +64,8 @@ noncomputable def f_650ec8ea977e : Fault := { id := "650ec8ea977e", kind := .wro
 noncomputable def f_0a4cb55ddf6a : Fault := { id := "0a4cb55ddf6a", kind := .wrongReference, site := ⟨UsLaw.Pres.Eo.«14421», "3/a", some 10⟩, words := "pursuant to section 1 of this", evidence := .reading "pursuant to section 1 of this" "Section 2 contains the transaction prohibitions (as shown by 2(d) and 2(e)), so section 3(a) mistakenly refers to section 1.", note := "Section 2 contains the transaction prohibitions (as shown by 2(d) and 2(e)), so section 3(a) mistakenly refers to section 1." }
 /-- /us/pres/notice/2024-10966/2/iv: 2/h states the Divestment certification is provided under subsection (f), contradicting 2/iv's reference to subsection (e). -/
 noncomputable def f_25bde15763dc : Fault := { id := "25bde15763dc", kind := .wrongReference, site := ⟨UsLaw.Pres.Notice.«2024-10966», "2/iv", some 13⟩, words := "pursuant to subsection (e) of this section", evidence := .reading "pursuant to subsection (e) of this section" "2/h states the Divestment certification is provided under subsection (f), contradicting 2/iv's reference to subsection (e).", note := "2/h states the Divestment certification is provided under subsection (f), contradicting 2/iv's reference to subsection (e)." }
+/-- /us/pres/proc/11044/3: While "nine paragraphs" is truncated, the text mistakenly cites "Proclamations 6920, 9862 and 10286" right before citing "Proclamations 6920, 9682, and 10286" for the Monument. -/
+noncomputable def f_b8b85587f278 : Fault := { id := "b8b85587f278", kind := .wrongReference, site := ⟨UsLaw.Pres.Proc.«11044», "3", some 2⟩, words := "other than those set forth in Proclamations 6920, 9862 and 10286.", evidence := .reading "other than those set forth in Proclamations 6920, 9862 and 10286." "While \"nine paragraphs\" is truncated, the text mistakenly cites \"Proclamations 6920, 9862 and 10286\" right before citing \"Proclamations 6920, 9682, and 10286\" for the Monument.", note := "While \"nine paragraphs\" is truncated, the text mistakenly cites \"Proclamations 6920, 9862 and 10286\" right before citing \"Proclamations 6920, 9682, and 10286\" for the Monument." }
 /-- /us/pres/proc/6914/5: Paragraph 3 establishes that section 404(d)(3) is in the URAA, not the Trade Act. -/
 noncomputable def f_301869ac7194 : Fault := { id := "301869ac7194", kind := .wrongReference, site := ⟨UsLaw.Pres.Proc.«6914», "5", some 4⟩, words := "section 404(d)(3) of the Trade Act", evidence := .reading "section 404(d)(3) of the Trade Act" "Paragraph 3 establishes that section 404(d)(3) is in the URAA, not the Trade Act.", note := "Paragraph 3 establishes that section 404(d)(3) is in the URAA, not the Trade Act." }
 /-- /us/pres/proc/6988/1: The preceding sentence cites section 502(c) as 19 U.S.C. 2462(c), proving 19 U.S.C. 2464(c)(5) is wrong. -/
@@ -77,7 +80,8 @@ noncomputable def f_b811cb7e178e : Fault := { id := "b811cb7e178e", kind := .wro
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_2512d87ade44, f_7e353a3b69c9, f_752da0823bb3, f_53f319817b15, f_ba02e9f2a746, f_329a6dc8673a, f_e2a0ac8bf19e, f_82b1ce9a3309, f_98c1f988f980, f_f325186734ae].all Fault.ok = true := by decide +kernel
 theorem ok1 : [f_a9c06aee5f93, f_36abd3e46b89, f_530044064c8c, f_619b92597b4f, f_4d9059da80f5, f_abae13baf73d, f_7faadf2c4e51, f_cb52bc8531af, f_9ad8f21fe694, f_c1b51a5eb216].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_a5ec7706d882, f_dd73357ae691, f_650ec8ea977e, f_0a4cb55ddf6a, f_25bde15763dc, f_301869ac7194, f_51ea6ab50dc3, f_287226c81736, f_3e44f8975564, f_b811cb7e178e].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_2512d87ade44, f_7e353a3b69c9, f_752da0823bb3, f_53f319817b15, f_ba02e9f2a746, f_329a6dc8673a, f_e2a0ac8bf19e, f_82b1ce9a3309, f_98c1f988f980, f_f325186734ae, f_a9c06aee5f93, f_36abd3e46b89, f_530044064c8c, f_619b92597b4f, f_4d9059da80f5, f_abae13baf73d, f_7faadf2c4e51, f_cb52bc8531af, f_9ad8f21fe694, f_c1b51a5eb216, f_a5ec7706d882, f_dd73357ae691, f_650ec8ea977e, f_0a4cb55ddf6a, f_25bde15763dc, f_301869ac7194, f_51ea6ab50dc3, f_287226c81736, f_3e44f8975564, f_b811cb7e178e]
+theorem ok2 : [f_a5ec7706d882, f_dd73357ae691, f_650ec8ea977e, f_0a4cb55ddf6a, f_25bde15763dc, f_b8b85587f278, f_301869ac7194, f_51ea6ab50dc3, f_287226c81736, f_3e44f8975564].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_b811cb7e178e].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_2512d87ade44, f_7e353a3b69c9, f_752da0823bb3, f_53f319817b15, f_ba02e9f2a746, f_329a6dc8673a, f_e2a0ac8bf19e, f_82b1ce9a3309, f_98c1f988f980, f_f325186734ae, f_a9c06aee5f93, f_36abd3e46b89, f_530044064c8c, f_619b92597b4f, f_4d9059da80f5, f_abae13baf73d, f_7faadf2c4e51, f_cb52bc8531af, f_9ad8f21fe694, f_c1b51a5eb216, f_a5ec7706d882, f_dd73357ae691, f_650ec8ea977e, f_0a4cb55ddf6a, f_25bde15763dc, f_b8b85587f278, f_301869ac7194, f_51ea6ab50dc3, f_287226c81736, f_3e44f8975564, f_b811cb7e178e]
 
 end UsLaw.Faults.Pres.WrongReference.F0

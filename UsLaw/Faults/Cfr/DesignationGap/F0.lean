@@ -1,6 +1,7 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T10.A0
 import UsLaw.Cfr.T10.S15
+import UsLaw.Cfr.T10.S3
 import UsLaw.Cfr.T12.S9
 import UsLaw.Cfr.T14.A0
 import UsLaw.Cfr.T17.S1
@@ -24,6 +25,7 @@ import UsLaw.Cfr.T33.S8
 import UsLaw.Cfr.T34.S7
 import UsLaw.Cfr.T36.S3
 import UsLaw.Cfr.T38.S5
+import UsLaw.Cfr.T40.S10
 import UsLaw.Cfr.T40.S14
 import UsLaw.Cfr.T40.S22
 import UsLaw.Cfr.T40.S39
@@ -58,6 +60,7 @@ import UsLaw.Cfr.T7.S21
 import UsLaw.Cfr.T7.S33
 import UsLaw.Cfr.T7.S35
 import UsLaw.Cfr.T7.S36
+import UsLaw.Cfr.T7.S49
 import UsLaw.Cfr.T8.S0
 import UsLaw.Cfr.T8.S1
 import UsLaw.Cfr.T9.S3
@@ -65,6 +68,12 @@ import UsLaw.Cfr.T9.S3
 namespace UsLaw.Faults.Cfr.DesignationGap.F0
 open UsLaw
 
+/-- /us/cfr/t10/s1703.107/b/6/iii: Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii). -/
+noncomputable def f_29084eb739f6 : Fault := { id := "29084eb739f6", kind := .designationGap, site := ⟨UsLaw.Cfr.T10.«s1703.107», "b/6/iii", some 28⟩, words := "(iii) Commercial requests.", evidence := .reading "(iii) Commercial requests." "Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii).", note := "Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii)." }
+/-- /us/cfr/t40/s167.3: In the definition of "Custom blender", the numbered conditions run "(1)", "(2)", "(3)", "(4)", "(b)", and "(6)", mislabeling item (5) as "(b)". -/
+noncomputable def f_5d26711546bf : Fault := { id := "5d26711546bf", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s167.3», "", none⟩, words := "(4) the blend is prepared from registered pesticides; (b) the blend is delivered to the end-user", evidence := .reading "(4) the blend is prepared from registered pesticides; (b) the blend is delivered to the end-user" "In the definition of \"Custom blender\", the numbered conditions run \"(1)\", \"(2)\", \"(3)\", \"(4)\", \"(b)\", and \"(6)\", mislabeling item (5) as \"(b)\".", note := "In the definition of \"Custom blender\", the numbered conditions run \"(1)\", \"(2)\", \"(3)\", \"(4)\", \"(b)\", and \"(6)\", mislabeling item (5) as \"(b)\"." }
+/-- /us/cfr/t7/s800.86/c: Paragraph (c)(2) states "Tables 1 through 24 list the breakpoints for all grains", but skips from "Table 18" directly to "Table 20", omitting Table 19 (Sunflower Seed grade limits). -/
+noncomputable def f_94fc46a4cbee : Fault := { id := "94fc46a4cbee", kind := .designationGap, site := ⟨UsLaw.Cfr.T7.«s800.86», "c", some 6⟩, words := "Tables 1 through 24 list the breakpoints for all grains.", evidence := .reading "Tables 1 through 24 list the breakpoints for all grains." "Paragraph (c)(2) states \"Tables 1 through 24 list the breakpoints for all grains\", but skips from \"Table 18\" directly to \"Table 20\", omitting Table 19 (Sunflower Seed grade limits).", note := "Paragraph (c)(2) states \"Tables 1 through 24 list the breakpoints for all grains\", but skips from \"Table 18\" directly to \"Table 20\", omitting Table 19 (Sunflower Seed grade limits)." }
 /-- /us/cfr/t10/p504/app-Appendix-II-to-Part-504: Paragraph (c) is skipped between (b) and (d) in Appendix II to Part 504. -/
 noncomputable def f_064071a98ae9 : Fault := { id := "064071a98ae9", kind := .designationGap, site := ⟨UsLaw.Cfr.T10.«p504/app-Appendix-II-to-Part-504», "", none⟩, words := "(b) then (d)", evidence := .gap UsLaw.Cfr.T10.«p504/app-Appendix-II-to-Part-504» "b" "c" "d", note := "Paragraph (c) is skipped between (b) and (d) in Appendix II to Part 504." }
 /-- /us/cfr/t10/s821.1: Paragraph (g) is skipped between (f) and (h) in 10 CFR 821.1. -/
@@ -209,15 +218,15 @@ noncomputable def f_65a30a9b3e00 : Fault := { id := "65a30a9b3e00", kind := .des
 noncomputable def f_b76ffda54074 : Fault := { id := "b76ffda54074", kind := .designationGap, site := ⟨UsLaw.Cfr.T9.«s317.313», "m", some 54⟩, words := "(1) then (3)", evidence := .gap UsLaw.Cfr.T9.«s317.313» "m/1" "m/2" "m/3", note := "Paragraph designation jumps from (1) to (3) with no (2)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_b76ffda54074].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074]
+theorem ok0 : [f_29084eb739f6, f_5d26711546bf, f_94fc46a4cbee, f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_29084eb739f6, f_5d26711546bf, f_94fc46a4cbee, f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
 theorem proved : [f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074].all (fun f => f.evidence.proves) = true := by decide +kernel
 

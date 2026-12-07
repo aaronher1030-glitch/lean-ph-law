@@ -5,6 +5,7 @@ import UsLaw.Stat.C101.S0
 import UsLaw.Stat.C102.S2
 import UsLaw.Stat.C103.S0
 import UsLaw.Stat.C106.S0
+import UsLaw.Stat.C109.S0
 import UsLaw.Stat.C113.S0
 import UsLaw.Stat.C114.S0
 import UsLaw.Stat.C116.S5
@@ -13,7 +14,13 @@ import UsLaw.Stat.C118.S0
 import UsLaw.Stat.C118.S1
 import UsLaw.Stat.C119.S0
 import UsLaw.Stat.C119.S9
+import UsLaw.Stat.C85.S0
+import UsLaw.Stat.C92.S0
 import UsLaw.Stat.C99.S0
+import UsLaw.Usc.T5.Index
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T50.Index
 import UsLaw.Usc.T50.S2
 import UsLaw.Usc.T50.S4
 import UsLaw.Usc.T52.Index
@@ -28,6 +35,14 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Faults.Stat.DanglingRef.F3
 open UsLaw
 
+/-- /us/pl/92/13/c/2: 5 U.S.C. 5703(b) was consolidated into unnumbered 5 U.S.C. 5703 in 1975. -/
+noncomputable def f_1b48d6178e6e : Fault := { id := "1b48d6178e6e", kind := .danglingRef, site := ⟨UsLaw.Stat.C92.«13», "c/2", some 10⟩, words := "section 5703(b) of title 5", evidence := .missing UsLaw.Usc.T5.«s5703» "b", note := "5 U.S.C. 5703(b) was consolidated into unnumbered 5 U.S.C. 5703 in 1975." }
+/-- /us/pl/85/40/s3: Live prospective rule cites 5 U.S.C. 691 et seq., recodified to 5 U.S.C. 8331 et seq. -/
+noncomputable def f_ee479ed59695 : Fault := { id := "ee479ed59695", kind := .danglingRef, site := ⟨UsLaw.Stat.C85.«40_s3», "", none⟩, words := "5 U.S.C. 691", evidence := .notAmong "691" "/us/usc/t5, leading number 691" UsLaw.Usc.T5.Idx.index 2 1, note := "Live prospective rule cites 5 U.S.C. 691 et seq., recodified to 5 U.S.C. 8331 et seq." }
+/-- /us/pl/109/435/s803/b/1/A: Live review provision citing 5 U.S.C. 8909a(d)(5), which was repealed in 2022. -/
+noncomputable def f_eaa590fca618 : Fault := { id := "eaa590fca618", kind := .danglingRef, site := ⟨UsLaw.Stat.C109.«435_s803», "b/1/A", some 2⟩, words := "section 8909a(d)(5) of title 5", evidence := .missing UsLaw.Usc.T5.«s8909a» "d/5", note := "Live review provision citing 5 U.S.C. 8909a(d)(5), which was repealed in 2022." }
+/-- /us/pl/119/60/dC/s3111/d/1/B: Transposition typo: 50 U.S.C. 2358a never existed; intended former 50 U.S.C. 2538a. -/
+noncomputable def f_c129062b5ded : Fault := { id := "c129062b5ded", kind := .danglingRef, site := ⟨UsLaw.Stat.C119.«60_dC_s3111», "d/1/B", some 54⟩, words := "50 U.S.C. 2358a", evidence := .notAmong "2358a" "/us/usc/t50, leading number 2358" UsLaw.Usc.T50.Idx.index 1 1, note := "Transposition typo: 50 U.S.C. 2358a never existed; intended former 50 U.S.C. 2538a." }
 /-- /us/pl/116/260/dW/s310/a/3: Redesignated as 50 U.S.C. 3024(m)(1). -/
 noncomputable def f_d5406de05280 : Fault := { id := "d5406de05280", kind := .danglingRef, site := ⟨UsLaw.Stat.C116.«260_dW_s310», "a/3", some 3⟩, words := "50 U.S.C. 3024(n)(1)", evidence := .missing UsLaw.Usc.T50.«s3024» "n/1", note := "Redesignated as 50 U.S.C. 3024(m)(1)." }
 /-- /us/pl/118/31/dA/s812/f/4/C/i: Typo transposes digits to 50 U.S.C. 4318 instead of 4813(c)(1)(A). -/
@@ -70,10 +85,11 @@ noncomputable def f_88c77111d98a : Fault := { id := "88c77111d98a", kind := .dan
 noncomputable def f_19aaff5ee6a0 : Fault := { id := "19aaff5ee6a0", kind := .danglingRef, site := ⟨UsLaw.Stat.C119.«75_dB_s109», "b", some 10⟩, words := "8 U.S.C. 1101(a)(15)(H)(ii)(B)", evidence := .missing UsLaw.Usc.T8.«s1101» "a/15/H/ii/B", note := "8 U.S.C. 1101(a)(15)(H)(ii) uses lowercase '(b)', not uppercase '(B)'." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0]
+theorem ok0 : [f_1b48d6178e6e, f_ee479ed59695, f_eaa590fca618, f_c129062b5ded, f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_1b48d6178e6e, f_ee479ed59695, f_eaa590fca618, f_c129062b5ded, f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0]
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_1b48d6178e6e, f_ee479ed59695, f_eaa590fca618, f_c129062b5ded, f_d5406de05280, f_ff7e0efcf9ba, f_ec6c76c6786c, f_f0e7d8f9b070, f_837d77c67b0a, f_53a651f07738, f_8a1a2e17773f, f_8866ec087fba, f_5bf84944fa88, f_3e69866ea17e, f_de6f7070e170, f_41b1aa91f3f8, f_c8483ea396fa, f_4c99013b05af, f_5cabbee166d7, f_7e0a7c82a086, f_9dd11c6b2c83, f_b1cfecb87ee5, f_88c77111d98a, f_19aaff5ee6a0].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Stat.DanglingRef.F3

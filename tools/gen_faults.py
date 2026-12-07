@@ -4,7 +4,7 @@
 
 Kept: mechanical candidates whose pattern the triage judged a fault (or that the record alone proves: a regulation
 citing as authority a statute section the Code marks repealed or transferred); every "So in original" note of the
-official compiler; faults the first reading reported and the second reviewer confirmed. Each becomes a `Fault` with
+official compiler; faults the first reading reported and a second reading confirmed. Each becomes a `Fault` with
 the strongest evidence available (see UsLaw/Kernel/Fault.lean); the evidence is evaluated here exactly as Lean will
 evaluate it, and a fault whose evidence would not check is written to data only, marked unproved. 300 faults a file,
 each file with a `decide +kernel` theorem that every fault in it checks.
@@ -170,8 +170,8 @@ stats = Counter()
 
 
 def check_source(v):
-    """Where a mechanical candidate's verdict came from: the record alone, or a reviewer's judgment of the words."""
-    return "check, on the record alone" if v.get("by") == "record" else "check, judged by a reviewer"
+    """Where a mechanical candidate's verdict came from: the record alone, or a judgment on a reading of the words."""
+    return "check, on the record alone" if v.get("by") == "record" else "check, judged on a reading of the words"
 
 
 def add(fid, kind, site, target, words, note, ev, ev_ok, proves, source, sev=""):
@@ -384,7 +384,7 @@ for cid, c in cand.items():
     imports_of[cid] = {index[s][1]}
     add(cid, kind, (s, p), "", "", note, f".compilerNote {lit(note)}", True, False, "official compiler")
 
-# 3. faults from reading, confirmed by the second reviewer
+# 3. faults from reading, confirmed by a second reading
 # A Code fraction printed with a superscript numerator ("<sup>5</sup>⁄<sub>10</sub>ths") was read, before the parser
 # kept the numerator, as "⁄10ths": a fault the reading found in such a fraction is the parse's, not the Code's, when the
 # words quoted stand in the section only after a figure.
@@ -473,7 +473,7 @@ for corpus in ("const", "usc", "cfr", "stat", "pres", "guid", "scotus"):
         imports_of[fid] = {index[s][1]}
         q = apart(r["sid"], r.get("q", "")) if corpus in ("usc", "cfr") else r.get("q", "")
         add(fid, kind, (s, p), "", q, r.get("why", ""), f".reading {lit(q)} {lit(r.get('why', ''))}", True, False,
-            "reading, confirmed by a second reviewer", r.get("sev", ""))
+            "reading, confirmed by a second reading", r.get("sev", ""))
 
 # 4. conflicting definitions (defs.py, triage_defs.py)
 if (B / "def_triage.jsonl").exists():
@@ -488,7 +488,7 @@ if (B / "def_triage.jsonl").exists():
         imports_of[r["cid"]] = {index[sa][1], index[sb][1]}
         add(r["cid"], "conflictingDefinition", (sb, pb), r["a"], r["term"], r.get("why", ""),
             f".overlap {lloc(sa, pa)} {lit(r['term'])} {lit(r.get('why', ''))}", True, False,
-            "definitions compared, conflict confirmed by a reviewer", r.get("sev", ""))
+            "definitions compared, conflict confirmed by a second reading", r.get("sev", ""))
 
 # 5. provisions the Supreme Court held unconstitutional that the Code still prints in force (ext_scotus.py): the kernel
 # checks that the provision is in force; the holding (the official table's entry or the opinion's) is recorded
@@ -503,11 +503,56 @@ if (EXT / "held.jsonl").exists():
             stats["held unconstitutional: provision no longer in force (not a fault)"] += 1
             continue
         if r.get("v") != "still":
-            stats[f"held unconstitutional: reviewer found the words {r.get('v')} (not a fault)"] += 1
+            stats[f"held unconstitutional: a reading found the words {r.get('v')} (not a fault)"] += 1
             continue
         imports_of[r["cid"]] = {index[s][1]}
         add(r["cid"], "heldUnconstitutional", (s, p), r.get("case_id", ""), r.get("case", ""), r.get("why", ""),
             f".held {lloc(s, p)} {lit(r['case'])} {lit(r['holding'])}", True, False, r.get("source", "official table"), r.get("sev", ""))
+
+# 6. round 3 of the logic faults (round3.jsonl, from data/verify/round3.jsonl.zst): each logic fault read again against
+# the official words. "withdraw": not a fault, or the same defect as one listed already; "kind": another kind, or the
+# provision the words are in; "add": a fault the build did not list, that a reading found (a search for a shape of
+# logic fault over the whole corpus, or a reading of a sample of sections) and a second reading confirmed
+if (B / "round3.jsonl").exists():
+    r3 = [json.loads(ln) for ln in open(B / "round3.jsonl", encoding="utf-8")]
+    gone = {r["id"] for r in r3 if r["op"] == "withdraw"}
+    n0 = len(faults)
+    faults[:] = [f for f in faults if f["id"] not in gone]
+    stats["round 3: withdrawn"] += n0 - len(faults)
+    stats["round 3: to withdraw, not listed"] += len(gone) - (n0 - len(faults))
+    byid = {f["id"]: f for f in faults}
+    for r in r3:
+        if r["op"] != "kind":
+            continue
+        f = byid.get(r["id"])
+        if not f:
+            stats["round 3: to change, not listed"] += 1
+            continue
+        f["kind"] = r["kind"]
+        if r.get("provision"):
+            s, p = site_of(r["provision"])
+            assert s and has(s, p) and live(s, p), r["provision"]
+            f["site"] = (s, p)
+            imports_of[f["id"]] = imports_of.get(f["id"], set()) | {index[s][1]}
+        stats["round 3: kind or provision changed"] += 1
+    for r in r3:
+        if r["op"] != "add":
+            continue
+        s, p = site_of(r["provision"])
+        if not s or (p and not has(s, p)):
+            stats["round 3 addition: provision not in the structure (dropped)"] += 1
+            continue
+        if not live(s, p):
+            stats["round 3 addition: provision not in force (dropped)"] += 1
+            continue
+        if r["id"] in byid:
+            stats["round 3 addition: listed already (dropped)"] += 1
+            continue
+        imports_of[r["id"]] = {index[s][1]}
+        byid[r["id"]] = r
+        add(r["id"], r["kind"], (s, p), r.get("target", ""), r["words"], r["why"], f".reading {lit(r['words'])} {lit(r['why'])}", True, False,
+            "reading, confirmed by a second reading", r.get("sev", ""))
+        stats["round 3: added"] += 1
 
 # ---- write ----
 FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongLevelWord": "reference", "refToReserved": "reference",

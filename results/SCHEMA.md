@@ -9,7 +9,7 @@ are 1 and 0.
 | `id` | the fault's id, stable across builds while the fault stands (the Lean declaration is `f_<id>`) |
 | `family` | reference, structure, text, logic or currency |
 | `kind` | the type of fault within its family (see `summary.csv` and the table on `index.html`) |
-| `basis` | how the fault is known: `proved` (a theorem checked by Lean's kernel from the official structure), `mechanical` (found by a check of the structure, the official compiler's own note or an official table, and not proved), `reading` (found in a reading of the words and confirmed by a second reviewer; never proved) |
+| `basis` | how the fault is known: `proved` (a theorem checked by Lean's kernel from the official structure), `mechanical` (found by a check of the structure, the official compiler's own note or an official table, and not proved), `reading` (found in a reading of the words and confirmed by a second reading; never proved) |
 | `citation` | the provision, as a person cites it (e.g. 42 CFR 410.79(a)) |
 | `provision_id` | the provision's id in the build (e.g. /us/cfr/t42/s410.79/a) |
 | `official_url` | the provision on the official site: govinfo for the Code and public laws, eCFR for the CFR, the Constitution Annotated, the Federal Register |
@@ -17,7 +17,7 @@ are 1 and 0.
 | `target_citation`, `target_id` | the other provision, where there is one: the provision a reference cites, or the other definition of a term |
 | `explanation` | what is wrong, in a sentence |
 | `severity` | for faults found in reading: high, medium or low; empty otherwise |
-| `source` | where the fault comes from: a check of the structure (judged by a reviewer, or on the record alone), the official compiler, an official table, or a reading confirmed by a second reviewer |
+| `source` | where the fault comes from: a check of the structure (judged on a reading of the words, or on the record alone), the official compiler, an official table, or a reading confirmed by a second reading |
 | `in_force` | whether the provision is in force in the build's structure (empty when the provision is not in it) |
 | `lean_decl`, `lean_file` | the fault's Lean declaration and the file that holds it |
 | `screen_note` | for logic faults, what a screen of the official text found that makes the fault doubtful: quoted words not in the text, a definition that applies title-wide, a section the regulation itself says expired; empty when nothing was found |
@@ -29,7 +29,7 @@ are 1 and 0.
 # The judgments behind the faults (`data/verify/`)
 
 JSON Lines packed with zstd (`zstd -d`); unpacked into `build/` as REPRODUCE.md shows, they are the build's inputs. A
-reason is short and in the reviewer's words; "the reviewed text" is the section's words as the reviewer had them (at
+reason is short and in the second reading's words; "the reviewed text" is the section's words as they were read (at
 times an excerpt).
 
 `verify_<corpus>.jsonl.zst` (`const`, `usc`, `cfr`, `stat`, `pres`, `scotus`, `guid`): the second reading of every
@@ -58,7 +58,7 @@ already judged takes the pattern's verdict.
 | `v` | `fault`; `misread` (the check misread the words); `intended` (the words are right as they stand) |
 | `t` | for a fault, its type: `dead-target`, `stale-renumbered`, `wrong-designation`, `wrong-title`, `wrong-level-word`, `skipped-designation`, `duplicate-designation`, `unbalanced-parens` or `other` |
 | `why` | the reason |
-| `by` | `record`: decided on the official record alone (a regulation's authority cites a section the Code marks repealed, omitted or transferred); `review`: judged by a reviewer from the words |
+| `by` | `record`: decided on the official record alone (a regulation's authority cites a section the Code marks repealed, omitted or transferred); `review`: judged on a reading of the words |
 | `n`, `cids` | the number of places and their candidate ids; a candidate judged a fault keeps its id in the tables |
 | `places` | for each candidate id, in order: `citing` (the provision with the words), `target` (the provision they name) and `phrase` (the words); empty where the candidate belongs to an earlier parse |
 
@@ -68,3 +68,10 @@ of a pair judged a conflict), `term`, `a` and `b` (the two definitions), `v` (`c
 
 `pres_status.jsonl.zst`: memoranda, determinations and notices of the President judged spent (what they do is done, with
 no continuing effect) or in force: `sid`, `v` (`spent` or `in-force`), `why`.
+
+`round3.jsonl.zst`: round 3 of the logic faults, each read again against the official words. `op` is `withdraw` (not a
+fault, or the same defect as a fault listed already), `kind` (another kind, and `provision` where the words stand in
+another provision) or `add` (a fault the tables did not list, found by a reading, in a search of the whole corpus for one
+shape of logic fault or in a sample of sections, and confirmed by a second reading); `id` is the fault's id in the
+tables; an addition carries `provision`, `kind`, `words`, `target` (the other provision of a pair, where there is one)
+and `why`.
