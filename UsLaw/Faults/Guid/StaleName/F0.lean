@@ -54,5 +54,7 @@ noncomputable def f_e54e22c3efbe : Fault := { id := "e54e22c3efbe", kind := .sta
 theorem ok0 : [f_7923ab672fcc, f_468b55ca792d, f_d7c334de0efb, f_f9ab529d9dca, f_04f57f0ceaba, f_b061b2e60d0e, f_1122ab2bdbcc, f_cbf08721f10e, f_86c0c15ce919, f_ad237e133dce].all Fault.ok = true := by decide +kernel
 theorem ok1 : [f_1145a3658803, f_75e3ee9f9fa4, f_0ec265cfbe9c, f_b440cc3d376c, f_2de0ece7f0f2, f_e54e22c3efbe].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_7923ab672fcc, f_468b55ca792d, f_d7c334de0efb, f_f9ab529d9dca, f_04f57f0ceaba, f_b061b2e60d0e, f_1122ab2bdbcc, f_cbf08721f10e, f_86c0c15ce919, f_ad237e133dce, f_1145a3658803, f_75e3ee9f9fa4, f_0ec265cfbe9c, f_b440cc3d376c, f_2de0ece7f0f2, f_e54e22c3efbe]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Guid.StaleName.F0

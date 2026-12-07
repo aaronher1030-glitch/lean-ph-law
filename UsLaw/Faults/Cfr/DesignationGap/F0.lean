@@ -2,13 +2,18 @@ import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T10.A0
 import UsLaw.Cfr.T10.S15
 import UsLaw.Cfr.T10.S3
+import UsLaw.Cfr.T11.S1
 import UsLaw.Cfr.T12.S9
 import UsLaw.Cfr.T14.A0
+import UsLaw.Cfr.T14.S20
+import UsLaw.Cfr.T16.S3
 import UsLaw.Cfr.T17.S1
 import UsLaw.Cfr.T17.S2
 import UsLaw.Cfr.T19.S9
 import UsLaw.Cfr.T2.S2
+import UsLaw.Cfr.T20.S14
 import UsLaw.Cfr.T20.S8
+import UsLaw.Cfr.T21.S2
 import UsLaw.Cfr.T22.S9
 import UsLaw.Cfr.T23.S2
 import UsLaw.Cfr.T25.A0
@@ -25,6 +30,7 @@ import UsLaw.Cfr.T33.S8
 import UsLaw.Cfr.T34.S7
 import UsLaw.Cfr.T36.S3
 import UsLaw.Cfr.T38.S5
+import UsLaw.Cfr.T40.S0
 import UsLaw.Cfr.T40.S10
 import UsLaw.Cfr.T40.S14
 import UsLaw.Cfr.T40.S22
@@ -33,12 +39,15 @@ import UsLaw.Cfr.T40.S4
 import UsLaw.Cfr.T40.S40
 import UsLaw.Cfr.T40.S46
 import UsLaw.Cfr.T40.S47
+import UsLaw.Cfr.T40.S52
 import UsLaw.Cfr.T40.S72
 import UsLaw.Cfr.T40.S77
 import UsLaw.Cfr.T40.S79
+import UsLaw.Cfr.T40.S81
 import UsLaw.Cfr.T41.S4
 import UsLaw.Cfr.T41.S7
 import UsLaw.Cfr.T42.S10
+import UsLaw.Cfr.T42.S7
 import UsLaw.Cfr.T43.S0
 import UsLaw.Cfr.T44.S1
 import UsLaw.Cfr.T45.S15
@@ -50,12 +59,14 @@ import UsLaw.Cfr.T47.S8
 import UsLaw.Cfr.T47.S9
 import UsLaw.Cfr.T48.S15
 import UsLaw.Cfr.T48.S16
+import UsLaw.Cfr.T48.S27
 import UsLaw.Cfr.T49.A0
 import UsLaw.Cfr.T49.S0
 import UsLaw.Cfr.T49.S12
 import UsLaw.Cfr.T49.S17
 import UsLaw.Cfr.T5.S8
 import UsLaw.Cfr.T50.S6
+import UsLaw.Cfr.T7.S16
 import UsLaw.Cfr.T7.S21
 import UsLaw.Cfr.T7.S33
 import UsLaw.Cfr.T7.S35
@@ -63,6 +74,7 @@ import UsLaw.Cfr.T7.S36
 import UsLaw.Cfr.T7.S49
 import UsLaw.Cfr.T8.S0
 import UsLaw.Cfr.T8.S1
+import UsLaw.Cfr.T9.S0
 import UsLaw.Cfr.T9.S3
 
 namespace UsLaw.Faults.Cfr.DesignationGap.F0
@@ -70,10 +82,44 @@ open UsLaw
 
 /-- /us/cfr/t10/s1703.107/b/6/iii: Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii). -/
 noncomputable def f_29084eb739f6 : Fault := { id := "29084eb739f6", kind := .designationGap, site := ⟨UsLaw.Cfr.T10.«s1703.107», "b/6/iii", some 28⟩, words := "(iii) Commercial requests.", evidence := .reading "(iii) Commercial requests." "Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii).", note := "Paragraph (b)(6) skips subparagraph (ii), jumping directly from (b)(6)(i) to (b)(6)(iii)." }
+/-- /us/cfr/t11/s4.9/a: Paragraph (a) skips directly from subparagraph (3) to subparagraph (5) with no (4). -/
+noncomputable def f_372f29684795 : Fault := { id := "372f29684795", kind := .designationGap, site := ⟨UsLaw.Cfr.T11.«s4.9», "a", some 0⟩, words := "(5) Time limit for compliance.", evidence := .reading "(5) Time limit for compliance." "Paragraph (a) skips directly from subparagraph (3) to subparagraph (5) with no (4).", note := "Paragraph (a) skips directly from subparagraph (3) to subparagraph (5) with no (4)." }
+/-- /us/cfr/t14/s91.107/a/3/iii/B/3: Paragraph (a)(3)(iii)(B)(3) lists items (ii), (iii), and (iv) with no item (i). -/
+noncomputable def f_9028fd67b662 : Fault := { id := "9028fd67b662", kind := .designationGap, site := ⟨UsLaw.Cfr.T14.«s91.107», "a/3/iii/B/3", some 13⟩, words := "(ii) That the seat was manufactured", evidence := .reading "(ii) That the seat was manufactured" "Paragraph (a)(3)(iii)(B)(3) lists items (ii), (iii), and (iv) with no item (i).", note := "Paragraph (a)(3)(iii)(B)(3) lists items (ii), (iii), and (iv) with no item (i)." }
+/-- /us/cfr/t16/s1500.86/b: Paragraph (9) is an exemption belonging under (a) after (a)(8), but was mistakenly placed after '(b) [Reserved]'. -/
+noncomputable def f_7f13b0c63735 : Fault := { id := "7f13b0c63735", kind := .designationGap, site := ⟨UsLaw.Cfr.T16.«s1500.86», "b", some 57⟩, words := "(b) [Reserved] (9) Boston Billow Nursing", evidence := .reading "(b) [Reserved] (9) Boston Billow Nursing" "Paragraph (9) is an exemption belonging under (a) after (a)(8), but was mistakenly placed after '(b) [Reserved]'.", note := "Paragraph (9) is an exemption belonging under (a) after (a)(8), but was mistakenly placed after '(b) [Reserved]'." }
+/-- /us/cfr/t20/s658.411/c: Paragraph (c) includes an inline '(2)' without a preceding '(1)'. -/
+noncomputable def f_5ac8330f2c8b : Fault := { id := "5ac8330f2c8b", kind := .designationGap, site := ⟨UsLaw.Cfr.T20.«s658.411», "c", some 22⟩, words := "(2) Any complaints received either", evidence := .reading "(2) Any complaints received either" "Paragraph (c) includes an inline '(2)' without a preceding '(1)'.", note := "Paragraph (c) includes an inline '(2)' without a preceding '(1)'." }
+/-- /us/cfr/t21/s1114.41/a/1/xi: Paragraph (a)(1) jumps from (viii) directly to (xi), skipping (ix) and (x). -/
+noncomputable def f_c1913ec2ef08 : Fault := { id := "c1913ec2ef08", kind := .designationGap, site := ⟨UsLaw.Cfr.T21.«s1114.41», "a/1/xi", some 16⟩, words := "(xi) A summary of all consumer", evidence := .reading "(xi) A summary of all consumer" "Paragraph (a)(1) jumps from (viii) directly to (xi), skipping (ix) and (x).", note := "Paragraph (a)(1) jumps from (viii) directly to (xi), skipping (ix) and (x)." }
+/-- /us/cfr/t40/s1037.560/g: Paragraph (g) contains a subparagraph '(2)' with no preceding subparagraph '(1)'. -/
+noncomputable def f_1d36abc3b9a3 : Fault := { id := "1d36abc3b9a3", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s1037.560», "g", some 32⟩, words := "(2) Record declared mean", evidence := .reading "(2) Record declared mean" "Paragraph (g) contains a subparagraph '(2)' with no preceding subparagraph '(1)'.", note := "Paragraph (g) contains a subparagraph '(2)' with no preceding subparagraph '(1)'." }
+/-- /us/cfr/t40/s1037.565/g: Paragraph (g) says 'Record the following values:' and jumps directly to '(2)' with no preceding '(1)'. -/
+noncomputable def f_3e0cdf568536 : Fault := { id := "3e0cdf568536", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s1037.565», "g", some 36⟩, words := "(2) For any operating condition not", evidence := .reading "(2) For any operating condition not" "Paragraph (g) says 'Record the following values:' and jumps directly to '(2)' with no preceding '(1)'.", note := "Paragraph (g) says 'Record the following values:' and jumps directly to '(2)' with no preceding '(1)'." }
 /-- /us/cfr/t40/s167.3: In the definition of "Custom blender", the numbered conditions run "(1)", "(2)", "(3)", "(4)", "(b)", and "(6)", mislabeling item (5) as "(b)". -/
 noncomputable def f_5d26711546bf : Fault := { id := "5d26711546bf", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s167.3», "", none⟩, words := "(4) the blend is prepared from registered pesticides; (b) the blend is delivered to the end-user", evidence := .reading "(4) the blend is prepared from registered pesticides; (b) the blend is delivered to the end-user" "In the definition of \"Custom blender\", the numbered conditions run \"(1)\", \"(2)\", \"(3)\", \"(4)\", \"(b)\", and \"(6)\", mislabeling item (5) as \"(b)\".", note := "In the definition of \"Custom blender\", the numbered conditions run \"(1)\", \"(2)\", \"(3)\", \"(4)\", \"(b)\", and \"(6)\", mislabeling item (5) as \"(b)\"." }
+/-- /us/cfr/t40/s52.1885/ii: Paragraph (3) on 8-hour ozone base year inventories belongs under (hh) but is merged into (ii). -/
+noncomputable def f_5b608b7f7274 : Fault := { id := "5b608b7f7274", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s52.1885», "ii", some 84⟩, words := "section 182(b)(1) of the Clean Air Act. (3) Approval—Ohio's 2005", evidence := .reading "section 182(b)(1) of the Clean Air Act. (3) Approval—Ohio's 2005" "Paragraph (3) on 8-hour ozone base year inventories belongs under (hh) but is merged into (ii).", note := "Paragraph (3) on 8-hour ozone base year inventories belongs under (hh) but is merged into (ii)." }
+/-- /us/cfr/t40/s62.16711/h/5: Paragraphs (h)(5) and (h)(4) are misnumbered out of sequence after paragraph (h)(3). -/
+noncomputable def f_c5d838197881 : Fault := { id := "c5d838197881", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s62.16711», "h/5", some 22⟩, words := "(5) Initial annual report specified in § 62.16724(h). (4) Initial performance test report in § 62.16724(i).", evidence := .reading "(5) Initial annual report specified in § 62.16724(h). (4) Initial performance test report in § 62.16724(i)." "Paragraphs (h)(5) and (h)(4) are misnumbered out of sequence after paragraph (h)(3).", note := "Paragraphs (h)(5) and (h)(4) are misnumbered out of sequence after paragraph (h)(3)." }
+/-- /us/cfr/t40/s98.124/o/4/ii/E: Subparagraph (o)(4)(ii)(E) immediately follows (C) with no subparagraph (D). -/
+noncomputable def f_875159220f43 : Fault := { id := "875159220f43", kind := .designationGap, site := ⟨UsLaw.Cfr.T40.«s98.124», "o/4/ii/E", some 90⟩, words := "(E) The Administrator reserves the right", evidence := .reading "(E) The Administrator reserves the right" "Subparagraph (o)(4)(ii)(E) immediately follows (C) with no subparagraph (D).", note := "Subparagraph (o)(4)(ii)(E) immediately follows (C) with no subparagraph (D)." }
+/-- /us/cfr/t42/s414.330/a/2/iv: Clause (C) ('Agrees to report...') belongs under paragraph (a)(2)(iii), not appended to paragraph (a)(2)(iv). -/
+noncomputable def f_737398df9486 : Fault := { id := "737398df9486", kind := .designationGap, site := ⟨UsLaw.Cfr.T42.«s414.330», "a/2/iv", some 15⟩, words := "(C) Agrees to report", evidence := .reading "(C) Agrees to report" "Clause (C) ('Agrees to report...') belongs under paragraph (a)(2)(iii), not appended to paragraph (a)(2)(iv).", note := "Clause (C) ('Agrees to report...') belongs under paragraph (a)(2)(iii), not appended to paragraph (a)(2)(iv)." }
+/-- /us/cfr/t43/s10.9/f/5: Paragraph (f) skips subparagraph (f)(4), jumping directly from (f)(3)(ii) to (f)(5). -/
+noncomputable def f_0b0b3e36e9ee : Fault := { id := "0b0b3e36e9ee", kind := .designationGap, site := ⟨UsLaw.Cfr.T43.«s10.9», "f/5", some 62⟩, words := "(5) At any time before", evidence := .reading "(5) At any time before" "Paragraph (f) skips subparagraph (f)(4), jumping directly from (f)(3)(ii) to (f)(5).", note := "Paragraph (f) skips subparagraph (f)(4), jumping directly from (f)(3)(ii) to (f)(5)." }
+/-- /us/cfr/t47/s80.371/e: Paragraph (4) regarding VPCSA licensees is erroneously appended inside paragraph (e) rather than under paragraph (c). -/
+noncomputable def f_6714bc766f08 : Fault := { id := "6714bc766f08", kind := .designationGap, site := ⟨UsLaw.Cfr.T47.«s80.371», "e", some 10⟩, words := "(4) Subject to the requirements of § 1.924", evidence := .reading "(4) Subject to the requirements of § 1.924" "Paragraph (4) regarding VPCSA licensees is erroneously appended inside paragraph (e) rather than under paragraph (c).", note := "Paragraph (4) regarding VPCSA licensees is erroneously appended inside paragraph (e) rather than under paragraph (c)." }
+/-- /us/cfr/t48/s52.222-23: Paragraph (d) lists items numbered (2), (i), (3), (4), and (5), placing roman numeral (i) out of sequence. -/
+noncomputable def f_18e5ef57c4e1 : Fault := { id := "18e5ef57c4e1", kind := .designationGap, site := ⟨UsLaw.Cfr.T48.«s52.222-23», "", none⟩, words := "(2) Name, address, and telephone number of the subcontractor; (i) Employer's identification number", evidence := .reading "(2) Name, address, and telephone number of the subcontractor; (i) Employer's identification number" "Paragraph (d) lists items numbered (2), (i), (3), (4), and (5), placing roman numeral (i) out of sequence.", note := "Paragraph (d) lists items numbered (2), (i), (3), (4), and (5), placing roman numeral (i) out of sequence." }
+/-- /us/cfr/t7/s1753.93/b/90: Paragraph (b)(9) is misnumbered as '(90)' between paragraphs (8) and (10). -/
+noncomputable def f_d13c1e1a1f68 : Fault := { id := "d13c1e1a1f68", kind := .designationGap, site := ⟨UsLaw.Cfr.T7.«s1753.93», "b/90", some 18⟩, words := "(90) Approval of outside plant layouts. (10) “Buy American” determinations. (11)", evidence := .reading "(90) Approval of outside plant layouts. (10) “Buy American” determinations. (11)" "Paragraph (b)(9) is misnumbered as '(90)' between paragraphs (8) and (10).", note := "Paragraph (b)(9) is misnumbered as '(90)' between paragraphs (8) and (10)." }
+/-- /us/cfr/t7/s2.21/a/1/cxlv: Paragraph (cliii) is erroneously placed immediately after (cxlv)-(cxlvi) [Reserved] and before paragraphs (cl)-(clii). -/
+noncomputable def f_d8412ac9c2a2 : Fault := { id := "d8412ac9c2a2", kind := .designationGap, site := ⟨UsLaw.Cfr.T7.«s2.21», "a/1/cxlv", some 83⟩, words := "(cxlv)-(cxlvi) [Reserved] (cliii) Establish procedures", evidence := .reading "(cxlv)-(cxlvi) [Reserved] (cliii) Establish procedures" "Paragraph (cliii) is erroneously placed immediately after (cxlv)-(cxlvi) [Reserved] and before paragraphs (cl)-(clii).", note := "Paragraph (cliii) is erroneously placed immediately after (cxlv)-(cxlvi) [Reserved] and before paragraphs (cl)-(clii)." }
 /-- /us/cfr/t7/s800.86/c: Paragraph (c)(2) states "Tables 1 through 24 list the breakpoints for all grains", but skips from "Table 18" directly to "Table 20", omitting Table 19 (Sunflower Seed grade limits). -/
 noncomputable def f_94fc46a4cbee : Fault := { id := "94fc46a4cbee", kind := .designationGap, site := ⟨UsLaw.Cfr.T7.«s800.86», "c", some 6⟩, words := "Tables 1 through 24 list the breakpoints for all grains.", evidence := .reading "Tables 1 through 24 list the breakpoints for all grains." "Paragraph (c)(2) states \"Tables 1 through 24 list the breakpoints for all grains\", but skips from \"Table 18\" directly to \"Table 20\", omitting Table 19 (Sunflower Seed grade limits).", note := "Paragraph (c)(2) states \"Tables 1 through 24 list the breakpoints for all grains\", but skips from \"Table 18\" directly to \"Table 20\", omitting Table 19 (Sunflower Seed grade limits)." }
+/-- /us/cfr/t9/s113.318/c: Paragraph (c) jumps directly to subdivision '(2)' without a subdivision '(1)'. -/
+noncomputable def f_dcfb4d8fe5ae : Fault := { id := "dcfb4d8fe5ae", kind := .designationGap, site := ⟨UsLaw.Cfr.T9.«s113.318», "c", some 8⟩, words := "this paragraph. (2) Virus titer requirements.", evidence := .reading "this paragraph. (2) Virus titer requirements." "Paragraph (c) jumps directly to subdivision '(2)' without a subdivision '(1)'.", note := "Paragraph (c) jumps directly to subdivision '(2)' without a subdivision '(1)'." }
 /-- /us/cfr/t10/p504/app-Appendix-II-to-Part-504: Paragraph (c) is skipped between (b) and (d) in Appendix II to Part 504. -/
 noncomputable def f_064071a98ae9 : Fault := { id := "064071a98ae9", kind := .designationGap, site := ⟨UsLaw.Cfr.T10.«p504/app-Appendix-II-to-Part-504», "", none⟩, words := "(b) then (d)", evidence := .gap UsLaw.Cfr.T10.«p504/app-Appendix-II-to-Part-504» "b" "c" "d", note := "Paragraph (c) is skipped between (b) and (d) in Appendix II to Part 504." }
 /-- /us/cfr/t10/s821.1: Paragraph (g) is skipped between (f) and (h) in 10 CFR 821.1. -/
@@ -218,15 +264,19 @@ noncomputable def f_65a30a9b3e00 : Fault := { id := "65a30a9b3e00", kind := .des
 noncomputable def f_b76ffda54074 : Fault := { id := "b76ffda54074", kind := .designationGap, site := ⟨UsLaw.Cfr.T9.«s317.313», "m", some 54⟩, words := "(1) then (3)", evidence := .gap UsLaw.Cfr.T9.«s317.313» "m/1" "m/2" "m/3", note := "Paragraph designation jumps from (1) to (3) with no (2)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_29084eb739f6, f_5d26711546bf, f_94fc46a4cbee, f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_29084eb739f6, f_5d26711546bf, f_94fc46a4cbee, f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074]
+theorem ok0 : [f_29084eb739f6, f_372f29684795, f_9028fd67b662, f_7f13b0c63735, f_5ac8330f2c8b, f_c1913ec2ef08, f_1d36abc3b9a3, f_3e0cdf568536, f_5d26711546bf, f_5b608b7f7274].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_c5d838197881, f_875159220f43, f_737398df9486, f_0b0b3e36e9ee, f_6714bc766f08, f_18e5ef57c4e1, f_d13c1e1a1f68, f_d8412ac9c2a2, f_94fc46a4cbee, f_dcfb4d8fe5ae].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_b76ffda54074].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_29084eb739f6, f_372f29684795, f_9028fd67b662, f_7f13b0c63735, f_5ac8330f2c8b, f_c1913ec2ef08, f_1d36abc3b9a3, f_3e0cdf568536, f_5d26711546bf, f_5b608b7f7274, f_c5d838197881, f_875159220f43, f_737398df9486, f_0b0b3e36e9ee, f_6714bc766f08, f_18e5ef57c4e1, f_d13c1e1a1f68, f_d8412ac9c2a2, f_94fc46a4cbee, f_dcfb4d8fe5ae, f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
 theorem proved : [f_064071a98ae9, f_62244ee076b2, f_31feb52fbccd, f_a858db2bc3a2, f_e31c59201df0, f_3d3f0f9a7664, f_5b93c1d896bf, f_7ae237a996e2, f_7bdb59516dfe, f_7037794a9532, f_44de77f81b66, f_1c11f7519149, f_af13d3fc3419, f_c68c33049808, f_aa96b341e1df, f_ae709982723c, f_6100af0e874d, f_825a33a2c2ed, f_1896cdffd580, f_c64d8c134960, f_437252f73777, f_d7e9779221a0, f_8b7998d7cd02, f_3fc6a1438881, f_11933dfbe83d, f_db9da454b108, f_2e419fea6376, f_6464d1d881a1, f_3bd52e6a8ab3, f_d4e3670f67ae, f_88ff4450a3f0, f_49f0995028dd, f_3255fb71a4b4, f_2109fc66f5a6, f_144502c893c0, f_ad918e2f204f, f_e2e233c127a2, f_369e6c941713, f_dda5dae37d3c, f_a0f08949b198, f_a942e49c024a, f_29212d11a80a, f_75440c542de8, f_141e657eadec, f_025a9649a6c0, f_92bb50fa686a, f_978999003466, f_17b7b69ba857, f_99e85c1cd97d, f_264789bcfce3, f_78ec69361cc7, f_4fda9d0d4f3f, f_0a0b37383ead, f_025c69286643, f_4ccc6da755df, f_bcb4400afd3b, f_6555444ad50f, f_7721ce627b7b, f_e3b93a5a0ba0, f_39773cd9b82f, f_3a10a520e7a0, f_0df3cd6d084f, f_cd1f6ffa7591, f_089c0872d07a, f_79cadb4d7406, f_f854d9cdb87d, f_12b4e0488027, f_9c1b46437bf7, f_c578eeb0d0e4, f_65a30a9b3e00, f_b76ffda54074].all (fun f => f.evidence.proves) = true := by decide +kernel
 

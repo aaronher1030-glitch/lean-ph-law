@@ -5,12 +5,15 @@ import UsLaw.Usc.T42.S8
 import UsLaw.Usc.T7.S1
 import UsLaw.Usc.T7.S10
 import UsLaw.Usc.T7.S11
+import UsLaw.Usc.T7.S8
 import UsLaw.Usc.T8.S0
 import UsLaw.Usc.T8.S1
 
 namespace UsLaw.Faults.Usc.RefToInactive.F15
 open UsLaw
 
+/-- /us/usc/t7/s87f-2/b: Live registration and grain-complaint provisions cite repealed 7 U.S.C. 612c-3. -/
+noncomputable def f_52a77481d93b : Fault := { id := "52a77481d93b", kind := .refToInactive, site := ⟨UsLaw.Usc.T7.«s87f–2», "b", some 1⟩, words := "section 612c–3 of this title", evidence := .inactive UsLaw.Usc.T7.«s612c–3» "", note := "Live registration and grain-complaint provisions cite repealed 7 U.S.C. 612c-3." }
 /-- /us/usc/t42/s16502/a: Live reference to repealed 7 USC 8605. -/
 noncomputable def f_31180d2ea242 : Fault := { id := "31180d2ea242", kind := .refToInactive, site := ⟨UsLaw.Usc.T42.«s16502», "a", some 0⟩, words := "section 8605 of title 7", evidence := .inactive UsLaw.Usc.T7.«s8605» "", note := "Live reference to repealed 7 USC 8605." }
 /-- /us/usc/t19/s2497/b/4/A/ii: Live references to 7 U.S.C. 8713, which was repealed in 2014. -/
@@ -63,11 +66,13 @@ noncomputable def f_2ebc61ca0c7f : Fault := { id := "2ebc61ca0c7f", kind := .ref
 noncomputable def f_fc478c978385 : Fault := { id := "fc478c978385", kind := .refToInactive, site := ⟨UsLaw.Usc.T28.«s751», "e", some 4⟩, words := "section 742 of Title 8", evidence := .inactive UsLaw.Usc.T8.«s742» "", note := "8 USC 742 was repealed; live reference to it remains." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038, f_9fde82af482c].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4, f_f84c3a10384c].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038, f_9fde82af482c, f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4, f_f84c3a10384c, f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385]
+theorem ok0 : [f_52a77481d93b, f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_9fde82af482c, f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_f84c3a10384c, f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_52a77481d93b, f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038, f_9fde82af482c, f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4, f_f84c3a10384c, f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038, f_9fde82af482c, f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4, f_f84c3a10384c, f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_52a77481d93b, f_31180d2ea242, f_f488f1138018, f_2a6c95b7eb5d, f_077ca843e640, f_0c1cd677d13d, f_35fbfcdf1f27, f_fc908341eb18, f_df2219bd3e92, f_83d3d1432038, f_9fde82af482c, f_4e448be1a9e4, f_68b9def708ce, f_2d2d9f71eb22, f_2d5744489c61, f_1947224980c8, f_69d4fefb0e22, f_8b9c838280e4, f_ca3e26abab9b, f_1731e78a52d4, f_f84c3a10384c, f_3fdf3e1994db, f_a85c06ba8bf2, f_d5847ab7fa01, f_2ebc61ca0c7f, f_fc478c978385].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.RefToInactive.F15

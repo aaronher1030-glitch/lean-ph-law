@@ -102,6 +102,8 @@ theorem ok1 : [f_0cce57c35edd, f_b6c9808d8dd2, f_c3fa648a0bf4, f_ad7429e1604d, f
 theorem ok2 : [f_f59459560211, f_cf16c64db972, f_bfd2287b81a6, f_b7f992b7c452, f_67d9f381f02d, f_8ef53443aa7e, f_5e047f65b3a2, f_9eecf487b788, f_9a6f47849a5f, f_cda3997b47d0].all Fault.ok = true := by decide +kernel
 theorem ok3 : [f_732e3be0cc85].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_71a110da1d48, f_62ce47991990, f_9b0cfa657819, f_3afe39f7b836, f_d5db38144524, f_74b788b8ec1d, f_4bf426858bdc, f_338cea24f080, f_6ceca7a07f8a, f_2f1750247f37, f_0cce57c35edd, f_b6c9808d8dd2, f_c3fa648a0bf4, f_ad7429e1604d, f_f3c9b5e3330e, f_e10010bea40e, f_dfffe1171347, f_d99c0630f0d2, f_865e553f933b, f_4e12fd9c0fe8, f_f59459560211, f_cf16c64db972, f_bfd2287b81a6, f_b7f992b7c452, f_67d9f381f02d, f_8ef53443aa7e, f_5e047f65b3a2, f_9eecf487b788, f_9a6f47849a5f, f_cda3997b47d0, f_732e3be0cc85]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
 theorem proved : [f_71a110da1d48, f_62ce47991990, f_9b0cfa657819, f_3afe39f7b836, f_d5db38144524, f_74b788b8ec1d, f_4bf426858bdc, f_338cea24f080, f_6ceca7a07f8a, f_2f1750247f37, f_0cce57c35edd, f_b6c9808d8dd2, f_c3fa648a0bf4, f_ad7429e1604d, f_f3c9b5e3330e, f_e10010bea40e, f_dfffe1171347, f_d99c0630f0d2, f_865e553f933b, f_4e12fd9c0fe8, f_f59459560211, f_cf16c64db972, f_bfd2287b81a6, f_b7f992b7c452, f_67d9f381f02d, f_8ef53443aa7e, f_5e047f65b3a2, f_9eecf487b788, f_9a6f47849a5f, f_cda3997b47d0, f_732e3be0cc85].all (fun f => f.evidence.proves) = true := by decide +kernel
 

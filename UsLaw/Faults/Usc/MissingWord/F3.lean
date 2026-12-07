@@ -1,149 +1,245 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T43.S4
-import UsLaw.Usc.T46.S2
-import UsLaw.Usc.T47.S0
-import UsLaw.Usc.T47.S1
-import UsLaw.Usc.T48.S2
-import UsLaw.Usc.T49.S1
-import UsLaw.Usc.T49.S3
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T5.S2
-import UsLaw.Usc.T5.S3
-import UsLaw.Usc.T50.S1
-import UsLaw.Usc.T50.S2
-import UsLaw.Usc.T50.S5
-import UsLaw.Usc.T51.S0
-import UsLaw.Usc.T52.S0
-import UsLaw.Usc.T6.S0
-import UsLaw.Usc.T6.S1
-import UsLaw.Usc.T7.S0
-import UsLaw.Usc.T7.S1
-import UsLaw.Usc.T7.S11
-import UsLaw.Usc.T7.S2
-import UsLaw.Usc.T7.S3
-import UsLaw.Usc.T7.S4
-import UsLaw.Usc.T7.S5
-import UsLaw.Usc.T7.S8
-import UsLaw.Usc.T7.S9
-import UsLaw.Usc.T8.S0
+import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T22.S0
+import UsLaw.Usc.T22.S1
+import UsLaw.Usc.T22.S10
+import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T22.S13
+import UsLaw.Usc.T22.S2
+import UsLaw.Usc.T22.S3
+import UsLaw.Usc.T22.S4
+import UsLaw.Usc.T22.S5
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T22.S8
+import UsLaw.Usc.T23.S0
+import UsLaw.Usc.T24.S0
+import UsLaw.Usc.T25.S1
+import UsLaw.Usc.T25.S2
+import UsLaw.Usc.T25.S3
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T26.S0
 
 namespace UsLaw.Faults.Usc.MissingWord.F3
 open UsLaw
 
-/-- /us/usc/t43/s547: 1 So in original. The closing quotation marks probably should follow “purposes”. -/
-noncomputable def f_d1c56d7569b1 : Fault := { id := "d1c56d7569b1", kind := .missingWord, site := ⟨UsLaw.Usc.T43.«s547», "", none⟩, words := "", evidence := .compilerNote "1 So in original. The closing quotation marks probably should follow “purposes”.", note := "1 So in original. The closing quotation marks probably should follow “purposes”." }
-/-- /us/usc/t43/s619a/a/3: 1 So in original. The word “said” probably should not appear. -/
-noncomputable def f_4d9a819cab16 : Fault := { id := "4d9a819cab16", kind := .missingWord, site := ⟨UsLaw.Usc.T43.«s619a», "a/3", some 19⟩, words := "", evidence := .compilerNote "1 So in original. The word “said” probably should not appear.", note := "1 So in original. The word “said” probably should not appear." }
-/-- /us/usc/t46/s56311/d: 1 So in original. The word “the” probably should not appear. -/
-noncomputable def f_56aeba61273c : Fault := { id := "56aeba61273c", kind := .missingWord, site := ⟨UsLaw.Usc.T46.«s56311», "d", some 3⟩, words := "", evidence := .compilerNote "1 So in original. The word “the” probably should not appear.", note := "1 So in original. The word “the” probably should not appear." }
-/-- /us/usc/t47/s227/j/1/A/ii: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_1817b9a937a6 : Fault := { id := "1817b9a937a6", kind := .missingWord, site := ⟨UsLaw.Usc.T47.«s227», "j/1/A/ii", some 199⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t47/s615a-1/f/1: 1 So in original. A comma probably should appear. -/
-noncomputable def f_b2095dcd8bb1 : Fault := { id := "b2095dcd8bb1", kind := .missingWord, site := ⟨UsLaw.Usc.T47.«s615a–1», "f/1", some 14⟩, words := "", evidence := .compilerNote "1 So in original. A comma probably should appear.", note := "1 So in original. A comma probably should appear." }
-/-- /us/usc/t47/s702/5: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_e7bf1cd2907d : Fault := { id := "e7bf1cd2907d", kind := .missingWord, site := ⟨UsLaw.Usc.T47.«s702», "5", some 4⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t48/s1804/c/2: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_6dd5e047a834 : Fault := { id := "6dd5e047a834", kind := .missingWord, site := ⟨UsLaw.Usc.T48.«s1804», "c/2", some 4⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t49/s22301/e/2: 1 So in original. The word “the” probably should not appear. -/
-noncomputable def f_7433e2fbb637 : Fault := { id := "7433e2fbb637", kind := .missingWord, site := ⟨UsLaw.Usc.T49.«s22301», "e/2", some 17⟩, words := "", evidence := .compilerNote "1 So in original. The word “the” probably should not appear.", note := "1 So in original. The word “the” probably should not appear." }
-/-- /us/usc/t49/s5103a/g/1/A/ii: 2 So in original. Comma probably should appear after “applicant”. -/
-noncomputable def f_4773abfaded8 : Fault := { id := "4773abfaded8", kind := .missingWord, site := ⟨UsLaw.Usc.T49.«s5103a», "g/1/A/ii", some 23⟩, words := "", evidence := .compilerNote "2 So in original. Comma probably should appear after “applicant”.", note := "2 So in original. Comma probably should appear after “applicant”." }
-/-- /us/usc/t5/s13105/l: 1 So in original. A closing parenthesis probably should follow “B”. -/
-noncomputable def f_9c817bb46c1c : Fault := { id := "9c817bb46c1c", kind := .missingWord, site := ⟨UsLaw.Usc.T5.«s13105», "l", some 25⟩, words := "", evidence := .compilerNote "1 So in original. A closing parenthesis probably should follow “B”.", note := "1 So in original. A closing parenthesis probably should follow “B”." }
-/-- /us/usc/t5/s5342/a/1/H: 1 So in original. The word “or” probably should not appear. -/
-noncomputable def f_8cc57371dd62 : Fault := { id := "8cc57371dd62", kind := .missingWord, site := ⟨UsLaw.Usc.T5.«s5342», "a/1/H", some 9⟩, words := "", evidence := .compilerNote "1 So in original. The word “or” probably should not appear.", note := "1 So in original. The word “or” probably should not appear." }
-/-- /us/usc/t5/s6123/a/1: 1 So in original. The word “section” probably should not appear. -/
-noncomputable def f_3e7c0ace32a8 : Fault := { id := "3e7c0ace32a8", kind := .missingWord, site := ⟨UsLaw.Usc.T5.«s6123», "a/1", some 1⟩, words := "", evidence := .compilerNote "1 So in original. The word “section” probably should not appear.", note := "1 So in original. The word “section” probably should not appear." }
-/-- /us/usc/t5/s8905/c/1: 2 So in original. The word “for” probably should precede “self and family”. -/
-noncomputable def f_9bed61c018ce : Fault := { id := "9bed61c018ce", kind := .missingWord, site := ⟨UsLaw.Usc.T5.«s8905», "c/1", some 11⟩, words := "", evidence := .compilerNote "2 So in original. The word “for” probably should precede “self and family”.", note := "2 So in original. The word “for” probably should precede “self and family”." }
-/-- /us/usc/t50/s1702/b/2: 2 So in original. The word “or” probably should not appear. -/
-noncomputable def f_5a4bacd67c71 : Fault := { id := "5a4bacd67c71", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s1702», "b/2", some 12⟩, words := "", evidence := .compilerNote "2 So in original. The word “or” probably should not appear.", note := "2 So in original. The word “or” probably should not appear." }
-/-- /us/usc/t50/s1804/a/6/E/ii: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_06392098de84 : Fault := { id := "06392098de84", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s1804», "a/6/E/ii", some 15⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t50/s1823/a/9: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_58110204c426 : Fault := { id := "58110204c426", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s1823», "a/9", some 22⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t50/s2912/b/3: 1 So in original. The word “defense” probably should not appear before “excess”. -/
-noncomputable def f_e975750f16af : Fault := { id := "e975750f16af", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s2912», "b/3", some 4⟩, words := "", evidence := .compilerNote "1 So in original. The word “defense” probably should not appear before “excess”.", note := "1 So in original. The word “defense” probably should not appear before “excess”." }
-/-- /us/usc/t50/s4567/a: 1 So in original. The word “on” probably should not appear. -/
-noncomputable def f_1e3e94369e35 : Fault := { id := "1e3e94369e35", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s4567», "a", some 0⟩, words := "", evidence := .compilerNote "1 So in original. The word “on” probably should not appear.", note := "1 So in original. The word “on” probably should not appear." }
-/-- /us/usc/t50/s4589/10/B/ii: 1 So in original. The word “to” probably should not appear. -/
-noncomputable def f_4eb299adca7e : Fault := { id := "4eb299adca7e", kind := .missingWord, site := ⟨UsLaw.Usc.T50.«s4589», "10/B/ii", some 83⟩, words := "", evidence := .compilerNote "1 So in original. The word “to” probably should not appear.", note := "1 So in original. The word “to” probably should not appear." }
-/-- /us/usc/t51/s51501/c: 1 So in original. The dash probably should follow “that” and the word “host” probably should appear at the beginning of par. (1). -/
-noncomputable def f_b5176907bca4 : Fault := { id := "b5176907bca4", kind := .missingWord, site := ⟨UsLaw.Usc.T51.«s51501», "c", some 7⟩, words := "", evidence := .compilerNote "1 So in original. The dash probably should follow “that” and the word “host” probably should appear at the beginning of par. (1).", note := "1 So in original. The dash probably should follow “that” and the word “host” probably should appear at the beginning of par. (1)." }
-/-- /us/usc/t52/s30116/a/7/B/iii: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_99f82a84a26a : Fault := { id := "99f82a84a26a", kind := .missingWord, site := ⟨UsLaw.Usc.T52.«s30116», "a/7/B/iii", some 21⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t52/s30120/a/1: 1 So in original. The word “or” probably should appear at the end of par. (2). -/
-noncomputable def f_a398036ebc11 : Fault := { id := "a398036ebc11", kind := .missingWord, site := ⟨UsLaw.Usc.T52.«s30120», "a/1", some 1⟩, words := "", evidence := .compilerNote "1 So in original. The word “or” probably should appear at the end of par. (2).", note := "1 So in original. The word “or” probably should appear at the end of par. (2)." }
-/-- /us/usc/t6/s1152/a: 1 So in original. The word “the” probably should appear. -/
-noncomputable def f_6a36de3263b0 : Fault := { id := "6a36de3263b0", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s1152», "a", some 0⟩, words := "", evidence := .compilerNote "1 So in original. The word “the” probably should appear.", note := "1 So in original. The word “the” probably should appear." }
-/-- /us/usc/t6/s1162/a/1/B: 1 So in original. The word “to” probably should not appear. -/
-noncomputable def f_f2f87a149c68 : Fault := { id := "f2f87a149c68", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s1162», "a/1/B", some 3⟩, words := "", evidence := .compilerNote "1 So in original. The word “to” probably should not appear.", note := "1 So in original. The word “to” probably should not appear." }
-/-- /us/usc/t6/s195c/e/2: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_3e91f5f8fcc8 : Fault := { id := "3e91f5f8fcc8", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s195c», "e/2", some 34⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t6/s218/e/4/A: 2 So in original. The word “the” probably should not appear. -/
-noncomputable def f_192af3fd3647 : Fault := { id := "192af3fd3647", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s218», "e/4/A", some 16⟩, words := "", evidence := .compilerNote "2 So in original. The word “the” probably should not appear.", note := "2 So in original. The word “the” probably should not appear." }
-/-- /us/usc/t6/s494/1: 1 So in original. The word “to” probably should not appear. -/
-noncomputable def f_63db9a7c866c : Fault := { id := "63db9a7c866c", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s494», "1", some 0⟩, words := "", evidence := .compilerNote "1 So in original. The word “to” probably should not appear.", note := "1 So in original. The word “to” probably should not appear." }
-/-- /us/usc/t6/s665n/b/1/D: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_24fe49ff20e7 : Fault := { id := "24fe49ff20e7", kind := .missingWord, site := ⟨UsLaw.Usc.T6.«s665n», "b/1/D", some 8⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s1373/a: 2 So in original. The word “and” probably should appear. -/
-noncomputable def f_cab9dcf4fc1b : Fault := { id := "cab9dcf4fc1b", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1373», "a", some 0⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should appear.", note := "2 So in original. The word “and” probably should appear." }
-/-- /us/usc/t7/s1378/c: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_b7a50c8db8d8 : Fault := { id := "b7a50c8db8d8", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1378», "c", some 2⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s1524/a/3/D/iii: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_31b89469d691 : Fault := { id := "31b89469d691", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1524», "a/3/D/iii", some 14⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s1638/1/A/vi: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_283a877301a1 : Fault := { id := "283a877301a1", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1638», "1/A/vi", some 7⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s1932/i/1/A: 2 So in original. The word “section” probably should appear. -/
-noncomputable def f_29362b339f7e : Fault := { id := "29362b339f7e", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1932», "i/1/A", some 147⟩, words := "", evidence := .compilerNote "2 So in original. The word “section” probably should appear.", note := "2 So in original. The word “section” probably should appear." }
-/-- /us/usc/t7/s197c/a: 1 So in original. A comma probably should appear. -/
-noncomputable def f_c3ecea1e9b8b : Fault := { id := "c3ecea1e9b8b", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s197c», "a", some 0⟩, words := "", evidence := .compilerNote "1 So in original. A comma probably should appear.", note := "1 So in original. A comma probably should appear." }
-/-- /us/usc/t7/s1a/47/B/viii/II: 5 So in original. A third closing parenthesis probably should appear. -/
-noncomputable def f_ccc1616052b7 : Fault := { id := "ccc1616052b7", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s1a», "47/B/viii/II", some 323⟩, words := "", evidence := .compilerNote "5 So in original. A third closing parenthesis probably should appear.", note := "5 So in original. A third closing parenthesis probably should appear." }
-/-- /us/usc/t7/s2/a/1/C/iv: 2 So in original. The word “or” probably should not appear. -/
-noncomputable def f_43dbd40a8b44 : Fault := { id := "43dbd40a8b44", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s2», "a/1/C/iv", some 13⟩, words := "", evidence := .compilerNote "2 So in original. The word “or” probably should not appear.", note := "2 So in original. The word “or” probably should not appear." }
-/-- /us/usc/t7/s21/b/10/ii: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_6af26c534a90 : Fault := { id := "6af26c534a90", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s21», "b/10/ii", some 29⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s2156/f/3: 2 So in original. The word “and” probably should appear. -/
-noncomputable def f_5be8e5a20623 : Fault := { id := "5be8e5a20623", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s2156», "f/3", some 12⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should appear.", note := "2 So in original. The word “and” probably should appear." }
-/-- /us/usc/t7/s25/a/1/C/ii: 1 So in original. The word “or” probably should not appear. -/
-noncomputable def f_1862b91a3682 : Fault := { id := "1862b91a3682", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s25», "a/1/C/ii", some 6⟩, words := "", evidence := .compilerNote "1 So in original. The word “or” probably should not appear.", note := "1 So in original. The word “or” probably should not appear." }
-/-- /us/usc/t7/s2904/8/C: 1 So in original. The word “from” probably should not appear. -/
-noncomputable def f_87977866efab : Fault := { id := "87977866efab", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s2904», "8/C", some 28⟩, words := "", evidence := .compilerNote "1 So in original. The word “from” probably should not appear.", note := "1 So in original. The word “from” probably should not appear." }
-/-- /us/usc/t7/s3293/a: 1 So in original. The word “for” probably should not appear. -/
-noncomputable def f_e7428b79c6cf : Fault := { id := "e7428b79c6cf", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s3293», "a", some 0⟩, words := "", evidence := .compilerNote "1 So in original. The word “for” probably should not appear.", note := "1 So in original. The word “for” probably should not appear." }
-/-- /us/usc/t7/s5925b/f/1/C: 1 So in original. The word “and” probably should not appear. -/
-noncomputable def f_f22537726be4 : Fault := { id := "f22537726be4", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s5925b», "f/1/C", some 26⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should not appear.", note := "1 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t7/s7502/d: 1 So in original. The word “be” probably should not appear. -/
-noncomputable def f_36e76d2a36a3 : Fault := { id := "36e76d2a36a3", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s7502», "d", some 7⟩, words := "", evidence := .compilerNote "1 So in original. The word “be” probably should not appear.", note := "1 So in original. The word “be” probably should not appear." }
-/-- /us/usc/t7/s935/d/2/B/ii: The numerator and denominator of the ratio are identical ('amount made available for loans under this paragraph for the fiscal year'), reducing the ratio to 1:1 instead of comparing available funds to -/
-noncomputable def f_af81d79028df : Fault := { id := "af81d79028df", kind := .missingWord, site := ⟨UsLaw.Usc.T7.«s935», "d/2/B/ii", some 47⟩, words := "as the amount made available for loans under this paragraph for the fiscal year bears to the total amount made available for loans under this paragraph", evidence := .reading "as the amount made available for loans under this paragraph for the fiscal year bears to the total amount made available for loans under this paragraph" "The numerator and denominator of the ratio are identical ('amount made available for loans under this paragraph for the fiscal year'), reducing the ratio to 1:1 instead of comparing available funds to total eligible loan requests.", note := "The numerator and denominator of the ratio are identical ('amount made available for loans under this paragraph for the fiscal year'), reducing the ratio to 1:1 instead of comparing available funds to total eligible loan requests." }
-/-- /us/usc/t8/s1184/c/9/A: 2 So in original. The word “before” probably should not appear. -/
-noncomputable def f_7073a8dfc73a : Fault := { id := "7073a8dfc73a", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1184», "c/9/A", some 80⟩, words := "", evidence := .compilerNote "2 So in original. The word “before” probably should not appear.", note := "2 So in original. The word “before” probably should not appear." }
-/-- /us/usc/t8/s1189/a/1/B: 1 So in original. The closing parenthesis probably should follow “section 1182(a)(3)(B) of this title”. -/
-noncomputable def f_a9b7330c92df : Fault := { id := "a9b7330c92df", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1189», "a/1/B", some 3⟩, words := "", evidence := .compilerNote "1 So in original. The closing parenthesis probably should follow “section 1182(a)(3)(B) of this title”.", note := "1 So in original. The closing parenthesis probably should follow “section 1182(a)(3)(B) of this title”." }
-/-- /us/usc/t8/s1229a/c/7/C: 2 So in original. A closing parenthesis probably should appear. -/
-noncomputable def f_1d2ab19ffc98 : Fault := { id := "1d2ab19ffc98", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1229a», "c/7/C", some 65⟩, words := "", evidence := .compilerNote "2 So in original. A closing parenthesis probably should appear.", note := "2 So in original. A closing parenthesis probably should appear." }
-/-- /us/usc/t8/s1288/d/2/A: 1 So in original. The word “at” probably should not appear. -/
-noncomputable def f_7d5c1dfdbda5 : Fault := { id := "7d5c1dfdbda5", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1288», "d/2/A", some 48⟩, words := "", evidence := .compilerNote "1 So in original. The word “at” probably should not appear.", note := "1 So in original. The word “at” probably should not appear." }
-/-- /us/usc/t8/s1372/c/1/D: 2 So in original. The word “and” probably should not appear. -/
-noncomputable def f_d5a12cb0d32a : Fault := { id := "d5a12cb0d32a", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1372», "c/1/D", some 20⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should not appear.", note := "2 So in original. The word “and” probably should not appear." }
-/-- /us/usc/t8/s1433/a/1: 1 So in original. The word “is” probably should appear after “parent”. -/
-noncomputable def f_87aeb5b77d75 : Fault := { id := "87aeb5b77d75", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1433», "a/1", some 1⟩, words := "", evidence := .compilerNote "1 So in original. The word “is” probably should appear after “parent”.", note := "1 So in original. The word “is” probably should appear after “parent”." }
-/-- /us/usc/t8/s1534/k/2: 2 So in original. The word “by” probably should not appear. -/
-noncomputable def f_0af40b2af63b : Fault := { id := "0af40b2af63b", kind := .missingWord, site := ⟨UsLaw.Usc.T8.«s1534», "k/2", some 51⟩, words := "", evidence := .compilerNote "2 So in original. The word “by” probably should not appear.", note := "2 So in original. The word “by” probably should not appear." }
-/-- /us/usc/t41/s3506/d/2/B: Paragraph (d)(2)(B) is an explicit exception to (d)(1), not a conflict, but omits the article "the" in "before date of agreement" (compare "before the date of agreement" in (d)(1)(B)). -/
-noncomputable def f_8c6512b24286 : Fault := { id := "8c6512b24286", kind := .missingWord, site := ⟨UsLaw.Usc.T41.«s3506», "d/2/B", some 17⟩, words := "before date of agreement on the price of the contract", evidence := .reading "before date of agreement on the price of the contract" "Paragraph (d)(2)(B) is an explicit exception to (d)(1), not a conflict, but omits the article \"the\" in \"before date of agreement\" (compare \"before the date of agreement\" in (d)(1)(B)).", note := "Paragraph (d)(2)(B) is an explicit exception to (d)(1), not a conflict, but omits the article \"the\" in \"before date of agreement\" (compare \"before the date of agreement\" in (d)(1)(B))." }
+/-- /us/usc/t21/s2224/b/3: 1 So in original. Probably should be followed by “of”. -/
+noncomputable def f_4f6d4a52f317 : Fault := { id := "4f6d4a52f317", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s2224», "b/3", some 20⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “of”.", note := "1 So in original. Probably should be followed by “of”." }
+/-- /us/usc/t21/s343/r/2/F: The preposition 'of' is omitted between 'Subclause (i)' and 'clause (A)'. -/
+noncomputable def f_92cdef80fb20 : Fault := { id := "92cdef80fb20", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s343», "r/2/F", some 151⟩, words := "Subclause (i) clause (A) does", evidence := .reading "Subclause (i) clause (A) does" "The preposition 'of' is omitted between 'Subclause (i)' and 'clause (A)'.", note := "The preposition 'of' is omitted between 'Subclause (i)' and 'clause (A)'." }
+/-- /us/usc/t21/s350f/h/1: 2 So in original. Probably should be followed by “a”. -/
+noncomputable def f_b91c70775db3 : Fault := { id := "b91c70775db3", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s350f», "h/1", some 69⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “a”.", note := "2 So in original. Probably should be followed by “a”." }
+/-- /us/usc/t21/s350l/b/1/B/ii: 1 So in original. The words “to immediately cease distribution of such article.” probably should follow cl. (ii). -/
+noncomputable def f_ab6a6e373fb0 : Fault := { id := "ab6a6e373fb0", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s350l», "b/1/B/ii", some 6⟩, words := "", evidence := .compilerNote "1 So in original. The words “to immediately cease distribution of such article.” probably should follow cl. (ii).", note := "1 So in original. The words “to immediately cease distribution of such article.” probably should follow cl. (ii)." }
+/-- /us/usc/t21/s350l/g/3: The phrase 'described in (1)' omits the word 'paragraph' before '(1)'. -/
+noncomputable def f_397de99bfd32 : Fault := { id := "397de99bfd32", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s350l», "g/3", some 31⟩, words := "described in (1).", evidence := .reading "described in (1)." "The phrase 'described in (1)' omits the word 'paragraph' before '(1)'.", note := "The phrase 'described in (1)' omits the word 'paragraph' before '(1)'." }
+/-- /us/usc/t21/s353/iii/vi/II: 2 So in original. The word “and” probably should appear. -/
+noncomputable def f_6b917930d1af : Fault := { id := "6b917930d1af", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s353», "iii/vi/II", some 193⟩, words := "", evidence := .compilerNote "2 So in original. The word “and” probably should appear.", note := "2 So in original. The word “and” probably should appear." }
+/-- /us/usc/t21/s353b/c/3/A: 1 So in original. -/
+noncomputable def f_c61117a403b2 : Fault := { id := "c61117a403b2", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s353b», "c/3/A", some 74⟩, words := "", evidence := .compilerNote "1 So in original.", note := "1 So in original." }
+/-- /us/usc/t21/s353b/c/3/A: The preposition 'in' is missing between 'described' and 'such subsection'. -/
+noncomputable def f_72aa9f74af62 : Fault := { id := "72aa9f74af62", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s353b», "c/3/A", some 74⟩, words := "conditions as described such subsection by—", evidence := .reading "conditions as described such subsection by—" "The preposition 'in' is missing between 'described' and 'such subsection'.", note := "The preposition 'in' is missing between 'described' and 'such subsection'." }
+/-- /us/usc/t21/s355/k/5/A: 3 So in original. Probably should be preceded by “the”. -/
+noncomputable def f_0b3375521064 : Fault := { id := "0b3375521064", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s355», "k/5/A", some 432⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be preceded by “the”.", note := "3 So in original. Probably should be preceded by “the”." }
+/-- /us/usc/t21/s355c/k/2: 3 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_14ceb486d20e : Fault := { id := "14ceb486d20e", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s355c», "k/2", some 184⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be preceded by “section”.", note := "3 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t21/s360ccc/k/2/B: 2 So in original. The word “subsection” probably should appear. -/
+noncomputable def f_2a551faabb11 : Fault := { id := "2a551faabb11", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s360ccc», "k/2/B", some 67⟩, words := "", evidence := .compilerNote "2 So in original. The word “subsection” probably should appear.", note := "2 So in original. The word “subsection” probably should appear." }
+/-- /us/usc/t21/s360ccc/k/3: 3 So in original. The word “section” probably should appear. -/
+noncomputable def f_c51f2ca3ad98 : Fault := { id := "c51f2ca3ad98", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s360ccc», "k/3", some 68⟩, words := "", evidence := .compilerNote "3 So in original. The word “section” probably should appear.", note := "3 So in original. The word “section” probably should appear." }
+/-- /us/usc/t21/s360eee/11/A: Subparagraph (A) defines 'package' as an 'individual saleable unit' (which under (B) may be intended by a repackager) that is also intended 'by the manufacturer' for ultimate sale, excluding units cre -/
+noncomputable def f_5f0a8ad1b8f8 : Fault := { id := "5f0a8ad1b8f8", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s360eee», "11/A", some 29⟩, words := "intended by the manufacturer for ultimate sale to the dispenser", evidence := .reading "intended by the manufacturer for ultimate sale to the dispenser" "Subparagraph (A) defines 'package' as an 'individual saleable unit' (which under (B) may be intended by a repackager) that is also intended 'by the manufacturer' for ultimate sale, excluding units created and intended solely by a repackager.", note := "Subparagraph (A) defines 'package' as an 'individual saleable unit' (which under (B) may be intended by a repackager) that is also intended 'by the manufacturer' for ultimate sale, excluding units created and intended solely by a repackager." }
+/-- /us/usc/t21/s360fff-3/b/7/B: 1 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_8220f7a606a0 : Fault := { id := "8220f7a606a0", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s360fff–3», "b/7/B", some 22⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “section”.", note := "1 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t21/s364c/d: 1 So in original. Probably should be preceded by “subsection”. -/
+noncomputable def f_ef44462fb20a : Fault := { id := "ef44462fb20a", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s364c», "d", some 30⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “subsection”.", note := "1 So in original. Probably should be preceded by “subsection”." }
+/-- /us/usc/t21/s374/b/2: Missing connective words (such as ', that') before 'is, or has been in the last 5 years' break the clause grammar. -/
+noncomputable def f_5aac82443cf9 : Fault := { id := "5aac82443cf9", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s374», "b/2", some 45⟩, words := "for which a notification has been submitted in accordance with [ref] is, or has been in the last 5 years, listed", evidence := .reading "for which a notification has been submitted in accordance with [ref] is, or has been in the last 5 years, listed" "Missing connective words (such as ', that') before 'is, or has been in the last 5 years' break the clause grammar.", note := "Missing connective words (such as ', that') before 'is, or has been in the last 5 years' break the clause grammar." }
+/-- /us/usc/t21/s379d-4/b/2: 1 So in original. Probably means subpart 2 of part C. -/
+noncomputable def f_d343133f01be : Fault := { id := "d343133f01be", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s379d–4», "b/2", some 9⟩, words := "", evidence := .compilerNote "1 So in original. Probably means subpart 2 of part C.", note := "1 So in original. Probably means subpart 2 of part C." }
+/-- /us/usc/t21/s379h-1/a/2/A: Missing indefinite article 'a' in 'shall be subject to fee established'. -/
+noncomputable def f_ae982c6f30c5 : Fault := { id := "ae982c6f30c5", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s379h–1», "a/2/A", some 18⟩, words := "shall be subject to fee established", evidence := .reading "shall be subject to fee established" "Missing indefinite article 'a' in 'shall be subject to fee established'.", note := "Missing indefinite article 'a' in 'shall be subject to fee established'." }
+/-- /us/usc/t21/s379j-13/d/5: A comma is missing between 'paragraph (4)' and 'a summary' in the list of items to transmit. -/
+noncomputable def f_5699f733a95d : Fault := { id := "5699f733a95d", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s379j–13», "d/5", some 23⟩, words := "paragraph (4) a summary", evidence := .reading "paragraph (4) a summary" "A comma is missing between 'paragraph (4)' and 'a summary' in the list of items to transmit.", note := "A comma is missing between 'paragraph (4)' and 'a summary' in the list of items to transmit." }
+/-- /us/usc/t21/s381/r/4/A: 3 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_5f8428b25112 : Fault := { id := "5f8428b25112", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s381», "r/4/A", some 142⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be preceded by “section”.", note := "3 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t21/s384d/c/2/C/ii: 1 So in original. Probably should be followed by “section”. -/
+noncomputable def f_7e668b5cedb9 : Fault := { id := "7e668b5cedb9", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s384d», "c/2/C/ii", some 34⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “section”.", note := "1 So in original. Probably should be followed by “section”." }
+/-- /us/usc/t21/s384d/d/1: 3 So in original. Probably should be followed by “the”. -/
+noncomputable def f_1edfd6b03ac6 : Fault := { id := "1edfd6b03ac6", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s384d», "d/1", some 80⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be followed by “the”.", note := "3 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t21/s823/c/1/B/iii/II: 1 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_e2b1aad8dae4 : Fault := { id := "e2b1aad8dae4", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s823», "c/1/B/iii/II", some 23⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “section”.", note := "1 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t21/s843/f/1: 3 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_f0dd2b2c1ccc : Fault := { id := "f0dd2b2c1ccc", kind := .missingWord, site := ⟨UsLaw.Usc.T21.«s843», "f/1", some 28⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be preceded by “section”.", note := "3 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t22/s10006/a: The 'that' clause after 'ensure' lacks a main verb, leaving the sentence grammatically incomplete. -/
+noncomputable def f_2c0ec346fca2 : Fault := { id := "2c0ec346fca2", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s10006», "a", some 0⟩, words := "since June 30, 1989.", evidence := .reading "since June 30, 1989." "The 'that' clause after 'ensure' lacks a main verb, leaving the sentence grammatically incomplete.", note := "The 'that' clause after 'ensure' lacks a main verb, leaving the sentence grammatically incomplete." }
+/-- /us/usc/t22/s10011/c: The definite article 'the' is missing before 'President' in 'officials that President determines'. -/
+noncomputable def f_0d2d81c9d70a : Fault := { id := "0d2d81c9d70a", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s10011», "c", some 16⟩, words := "officials that President determines meet", evidence := .reading "officials that President determines meet" "The definite article 'the' is missing before 'President' in 'officials that President determines'.", note := "The definite article 'the' is missing before 'President' in 'officials that President determines'." }
+/-- /us/usc/t22/s10431/d/1/D: The word 'of' is missing between 'Government' and 'Australia'. -/
+noncomputable def f_415ceeb9efb0 : Fault := { id := "415ceeb9efb0", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s10431», "d/1/D", some 13⟩, words := "Government Australia has the capability", evidence := .reading "Government Australia has the capability" "The word 'of' is missing between 'Government' and 'Australia'.", note := "The word 'of' is missing between 'Government' and 'Australia'." }
+/-- /us/usc/t22/s1475e/b/5: 1 So in original. The word “and” probably should appear at end of par. (6). -/
+noncomputable def f_61e05f80d139 : Fault := { id := "61e05f80d139", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s1475e», "b/5", some 6⟩, words := "", evidence := .compilerNote "1 So in original. The word “and” probably should appear at end of par. (6).", note := "1 So in original. The word “and” probably should appear at end of par. (6)." }
+/-- /us/usc/t22/s1643l: Typographical error: 'United State' is missing the final 's' in 'United States'. -/
+noncomputable def f_270336f0627b : Fault := { id := "270336f0627b", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s1643l», "", none⟩, words := "a United State district court", evidence := .reading "a United State district court" "Typographical error: 'United State' is missing the final 's' in 'United States'.", note := "Typographical error: 'United State' is missing the final 's' in 'United States'." }
+/-- /us/usc/t22/s1972/1: 1 So in original. Probably should be followed by “or”. -/
+noncomputable def f_9b207eb4725e : Fault := { id := "9b207eb4725e", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s1972», "1", some 0⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “or”.", note := "1 So in original. Probably should be followed by “or”." }
+/-- /us/usc/t22/s2151b-2/d/2/D: 4 So in original. The word “and” probably should appear. -/
+noncomputable def f_d5ca0b9c5323 : Fault := { id := "d5ca0b9c5323", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2151b–2», "d/2/D", some 56⟩, words := "", evidence := .compilerNote "4 So in original. The word “and” probably should appear.", note := "4 So in original. The word “and” probably should appear." }
+/-- /us/usc/t22/s2152f/a/1: The preposition 'in' is missing between 'living' and 'sub-Saharan Africa.' -/
+noncomputable def f_75da439bac71 : Fault := { id := "75da439bac71", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2152f», "a/1", some 1⟩, words := "orphans living sub-Saharan Africa, Asia,", evidence := .reading "orphans living sub-Saharan Africa, Asia," "The preposition 'in' is missing between 'living' and 'sub-Saharan Africa.'", note := "The preposition 'in' is missing between 'living' and 'sub-Saharan Africa.'" }
+/-- /us/usc/t22/s2321j/b/2: Text omits 'year' in 'four-period beginning on October 1, 2000'. -/
+noncomputable def f_7b67a59c49fc : Fault := { id := "7b67a59c49fc", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2321j», "b/2", some 9⟩, words := "for the four-period beginning on", evidence := .reading "for the four-period beginning on" "Text omits 'year' in 'four-period beginning on October 1, 2000'.", note := "Text omits 'year' in 'four-period beginning on October 1, 2000'." }
+/-- /us/usc/t22/s2349cc/3: Typo omits the 's' in 'United States', reading 'United State'. -/
+noncomputable def f_92fba2c5d3a1 : Fault := { id := "92fba2c5d3a1", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2349cc», "3", some 2⟩, words := "national security of the United State depends", evidence := .reading "national security of the United State depends" "Typo omits the 's' in 'United States', reading 'United State'.", note := "Typo omits the 's' in 'United States', reading 'United State'." }
+/-- /us/usc/t22/s2420/b/4: 2 So in original. The word “or” probably should appear at end of par. (6). -/
+noncomputable def f_dda37356779d : Fault := { id := "dda37356779d", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2420», "b/4", some 5⟩, words := "", evidence := .compilerNote "2 So in original. The word “or” probably should appear at end of par. (6).", note := "2 So in original. The word “or” probably should appear at end of par. (6)." }
+/-- /us/usc/t22/s2431c/a/6: 1 So in original. Probably should be preceded by “that”. -/
+noncomputable def f_dcf1e5cc91a6 : Fault := { id := "dcf1e5cc91a6", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2431c», "a/6", some 8⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “that”.", note := "1 So in original. Probably should be preceded by “that”." }
+/-- /us/usc/t22/s2507a/d/2: 1 So in original. Probably should be preceded by “the”. -/
+noncomputable def f_db76764e5829 : Fault := { id := "db76764e5829", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2507a», "d/2", some 11⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “the”.", note := "1 So in original. Probably should be preceded by “the”." }
+/-- /us/usc/t22/s2651a/f/2/A/iii: The word 'this' is missing before 'section' in 'purposes of section'. -/
+noncomputable def f_b7a06f5d05f3 : Fault := { id := "b7a06f5d05f3", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2651a», "f/2/A/iii", some 184⟩, words := "carry out the purposes of section", evidence := .reading "carry out the purposes of section" "The word 'this' is missing before 'section' in 'purposes of section'.", note := "The word 'this' is missing before 'section' in 'purposes of section'." }
+/-- /us/usc/t22/s2656f/b/1/C/iv: 2 So in original. Probably should be followed by “and”. -/
+noncomputable def f_86d5704f84e3 : Fault := { id := "86d5704f84e3", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2656f», "b/1/C/iv", some 20⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “and”.", note := "2 So in original. Probably should be followed by “and”." }
+/-- /us/usc/t22/s2656f/b/5: 4 So in original. Probably should be preceded by the word “section”. -/
+noncomputable def f_8fc6ff0084a6 : Fault := { id := "8fc6ff0084a6", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2656f», "b/5", some 40⟩, words := "", evidence := .compilerNote "4 So in original. Probably should be preceded by the word “section”.", note := "4 So in original. Probably should be preceded by the word “section”." }
+/-- /us/usc/t22/s2714/b/2: 1 So in original. Probably should be followed by “a”. -/
+noncomputable def f_b6ea36700256 : Fault := { id := "b6ea36700256", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2714», "b/2", some 5⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “a”.", note := "1 So in original. Probably should be followed by “a”." }
+/-- /us/usc/t22/s2714/b/2: Missing indefinite article 'a' in the phrase 'if the offense is misdemeanor'. -/
+noncomputable def f_525a75ee7c8e : Fault := { id := "525a75ee7c8e", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2714», "b/2", some 5⟩, words := "if the offense is misdemeanor", evidence := .reading "if the offense is misdemeanor" "Missing indefinite article 'a' in the phrase 'if the offense is misdemeanor'.", note := "Missing indefinite article 'a' in the phrase 'if the offense is misdemeanor'." }
+/-- /us/usc/t22/s2739/c: The phrase 'prior serving in the program' omits the required preposition 'to'. -/
+noncomputable def f_cb2ddc3829f2 : Fault := { id := "cb2ddc3829f2", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2739», "c", some 5⟩, words := "prior serving in the program", evidence := .reading "prior serving in the program" "The phrase 'prior serving in the program' omits the required preposition 'to'.", note := "The phrase 'prior serving in the program' omits the required preposition 'to'." }
+/-- /us/usc/t22/s2797a/c: 2 So in original. Probably should be followed by “section”. -/
+noncomputable def f_fad00560bde7 : Fault := { id := "fad00560bde7", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2797a», "c", some 13⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “section”.", note := "2 So in original. Probably should be followed by “section”." }
+/-- /us/usc/t22/s2797b/f: 2 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_b74dc8d61a06 : Fault := { id := "b74dc8d61a06", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s2797b», "f", some 27⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be preceded by “section”.", note := "2 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t22/s295/j/1/A: 2 So in original. -/
+noncomputable def f_2ff46041d55a : Fault := { id := "2ff46041d55a", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s295», "j/1/A", some 48⟩, words := "", evidence := .compilerNote "2 So in original.", note := "2 So in original." }
+/-- /us/usc/t22/s302/e: Typographical error: 'internationally-agree-upon' is missing the 'd' in 'agreed'. -/
+noncomputable def f_dd10483e5e0f : Fault := { id := "dd10483e5e0f", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s302», "e", some 9⟩, words := "internationally-agree-upon", evidence := .reading "internationally-agree-upon" "Typographical error: 'internationally-agree-upon' is missing the 'd' in 'agreed'.", note := "Typographical error: 'internationally-agree-upon' is missing the 'd' in 'agreed'." }
+/-- /us/usc/t22/s3281/a/6/B/iv/IV: 2 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_74cd1b45cddd : Fault := { id := "74cd1b45cddd", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s3281», "a/6/B/iv/IV", some 29⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be preceded by “section”.", note := "2 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t22/s4902/b/3: 1 So in original. Probably should be followed by “member”. -/
+noncomputable def f_1550e5992273 : Fault := { id := "1550e5992273", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s4902», "b/3", some 4⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “member”.", note := "1 So in original. Probably should be followed by “member”." }
+/-- /us/usc/t22/s7102/10/A/iii: 1 So in original. Probably should be followed by “of”. -/
+noncomputable def f_46a616871ccc : Fault := { id := "46a616871ccc", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7102», "10/A/iii", some 37⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “of”.", note := "1 So in original. Probably should be followed by “of”." }
+/-- /us/usc/t22/s7105/b/1/G/iv/III: The conditional clause 'If the Secretary, after receiving information...' lacks a main verb. -/
+noncomputable def f_0abf76a9cf5f : Fault := { id := "0abf76a9cf5f", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7105», "b/1/G/iv/III", some 47⟩, words := "If the Secretary, after receiving information", evidence := .reading "If the Secretary, after receiving information" "The conditional clause 'If the Secretary, after receiving information...' lacks a main verb.", note := "The conditional clause 'If the Secretary, after receiving information...' lacks a main verb." }
+/-- /us/usc/t22/s7113/a/1/A: Subparagraph (A) is missing its closing period after 'is issued'. -/
+noncomputable def f_f971bf475926 : Fault := { id := "f971bf475926", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7113», "a/1/A", some 2⟩, words := "final audit report is issued", evidence := .reading "final audit report is issued" "Subparagraph (A) is missing its closing period after 'is issued'.", note := "Subparagraph (A) is missing its closing period after 'is issued'." }
+/-- /us/usc/t22/s7114/f: 1 So in original. Probably should be preceded by “Programs”. -/
+noncomputable def f_eb9ef102e859 : Fault := { id := "eb9ef102e859", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7114», "f", some 18⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be preceded by “Programs”.", note := "1 So in original. Probably should be preceded by “Programs”." }
+/-- /us/usc/t22/s7633/d/1: 2 So in original. Probably should be followed by “the”. -/
+noncomputable def f_7a748610c3bb : Fault := { id := "7a748610c3bb", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7633», "d/1", some 9⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “the”.", note := "2 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t22/s7902/a/2/A/iii: The preposition 'of' is missing between 'description' and 'the progress'. -/
+noncomputable def f_7612589ae485 : Fault := { id := "7612589ae485", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s7902», "a/2/A/iii", some 6⟩, words := "a description the progress of any", evidence := .reading "a description the progress of any" "The preposition 'of' is missing between 'description' and 'the progress'.", note := "The preposition 'of' is missing between 'description' and 'the progress'." }
+/-- /us/usc/t22/s8301/4/F: A noun is missing after 'eligible skilled' in 'provide eligible skilled  with financial assistance'. -/
+noncomputable def f_c62d4d62d782 : Fault := { id := "c62d4d62d782", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s8301», "4/F", some 11⟩, words := "eligible skilled with financial assistance", evidence := .reading "eligible skilled with financial assistance" "A noun is missing after 'eligible skilled' in 'provide eligible skilled with financial assistance'.", note := "A noun is missing after 'eligible skilled' in 'provide eligible skilled with financial assistance'." }
+/-- /us/usc/t22/s8532/g/2: Missing the word 'term' before the quoted word 'investment' in the definition. -/
+noncomputable def f_93ae0b62e2d8 : Fault := { id := "93ae0b62e2d8", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s8532», "g/2", some 16⟩, words := "The “investment” includes—", evidence := .reading "The “investment” includes—" "Missing the word 'term' before the quoted word 'investment' in the definition.", note := "Missing the word 'term' before the quoted word 'investment' in the definition." }
+/-- /us/usc/t22/s8754a/b/5/B: The word 'to' is missing between 'authorized' and 'remain' in 'are authorized remain available'. -/
+noncomputable def f_d282c756f4e2 : Fault := { id := "d282c756f4e2", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s8754a», "b/5/B", some 32⟩, words := "are authorized remain available until expended", evidence := .reading "are authorized remain available until expended" "The word 'to' is missing between 'authorized' and 'remain' in 'are authorized remain available'.", note := "The word 'to' is missing between 'authorized' and 'remain' in 'are authorized remain available'." }
+/-- /us/usc/t22/s8902/8: 1 So in original. -/
+noncomputable def f_fe97c03ddc61 : Fault := { id := "fe97c03ddc61", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s8902», "8", some 7⟩, words := "", evidence := .compilerNote "1 So in original.", note := "1 So in original." }
+/-- /us/usc/t22/s8902/8: A location noun is missing between 'in' and 'that began' in paragraph (8). -/
+noncomputable def f_c4c003202410 : Fault := { id := "c4c003202410", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s8902», "8", some 7⟩, words := "antigovernment protests in that began on", evidence := .reading "antigovernment protests in that began on" "A location noun is missing between 'in' and 'that began' in paragraph (8).", note := "A location noun is missing between 'in' and 'that began' in paragraph (8)." }
+/-- /us/usc/t22/s9423/c: 2 So in original. Probably should be preceded by “Emergency”. -/
+noncomputable def f_9135d8b733cd : Fault := { id := "9135d8b733cd", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9423», "c", some 19⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be preceded by “Emergency”.", note := "2 So in original. Probably should be preceded by “Emergency”." }
+/-- /us/usc/t22/s9634/d/1/C: 1 So in original. Probably should be followed by “and”. -/
+noncomputable def f_84aa2e23b66e : Fault := { id := "84aa2e23b66e", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9634», "d/1/C", some 13⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “and”.", note := "1 So in original. Probably should be followed by “and”." }
+/-- /us/usc/t22/s9652/c: The word 'to' is missing between 'prepared' and 'discuss'. -/
+noncomputable def f_6a8a0a74d869 : Fault := { id := "6a8a0a74d869", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9652», "c", some 14⟩, words := "prepared discuss the standards developed", evidence := .reading "prepared discuss the standards developed" "The word 'to' is missing between 'prepared' and 'discuss'.", note := "The word 'to' is missing between 'prepared' and 'discuss'." }
+/-- /us/usc/t22/s9653/a/3: 'department' is missing its plural 's' in 'other relevant United States Government department and agencies'. -/
+noncomputable def f_0ac4f069d282 : Fault := { id := "0ac4f069d282", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9653», "a/3", some 3⟩, words := "Government department and agencies", evidence := .reading "Government department and agencies" "'department' is missing its plural 's' in 'other relevant United States Government department and agencies'.", note := "'department' is missing its plural 's' in 'other relevant United States Government department and agencies'." }
+/-- /us/usc/t22/s9721/a/3: 1 So in original. Probably should be followed by “a”. -/
+noncomputable def f_2a7f282a06ed : Fault := { id := "2a7f282a06ed", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9721», "a/3", some 5⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “a”.", note := "1 So in original. Probably should be followed by “a”." }
+/-- /us/usc/t22/s9801/2: 1 So in original. Probably should be followed by “the”. -/
+noncomputable def f_5254ff55ee5b : Fault := { id := "5254ff55ee5b", kind := .missingWord, site := ⟨UsLaw.Usc.T22.«s9801», "2", some 3⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “the”.", note := "1 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t23/s129/a/7/E: The definite article 'the' is missing between 'after' and 'date'. -/
+noncomputable def f_35086665646e : Fault := { id := "35086665646e", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s129», "a/7/E", some 37⟩, words := "5 years after date on which", evidence := .reading "5 years after date on which" "The definite article 'the' is missing between 'after' and 'date'.", note := "The definite article 'the' is missing between 'after' and 'date'." }
+/-- /us/usc/t23/s133/k/1/B/i: 3 So in original. Probably should be preceded by “section”. -/
+noncomputable def f_8e118faf4198 : Fault := { id := "8e118faf4198", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s133», "k/1/B/i", some 160⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be preceded by “section”.", note := "3 So in original. Probably should be preceded by “section”." }
+/-- /us/usc/t23/s163/f/1: Missing punctuation or conjunction between 'fiscal year 2005' and '$91,315,068' in an obsolete authorization clause. -/
+noncomputable def f_ba9eeb559f0e : Fault := { id := "ba9eeb559f0e", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s163», "f/1", some 11⟩, words := "2005 $91,315,068 for the period of", evidence := .reading "2005 $91,315,068 for the period of" "Missing punctuation or conjunction between 'fiscal year 2005' and '$91,315,068' in an obsolete authorization clause.", note := "Missing punctuation or conjunction between 'fiscal year 2005' and '$91,315,068' in an obsolete authorization clause." }
+/-- /us/usc/t23/s202/b/6/A: 1 So in original. Probably should be followed by “the”. -/
+noncomputable def f_a5e8097b0374 : Fault := { id := "a5e8097b0374", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s202», "b/6/A", some 103⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “the”.", note := "1 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t23/s203/a/1/D: 1 So in original. -/
+noncomputable def f_dd4fbb718b3b : Fault := { id := "dd4fbb718b3b", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s203», "a/1/D", some 14⟩, words := "", evidence := .compilerNote "1 So in original.", note := "1 So in original." }
+/-- /us/usc/t23/s318: The phrase 'has been may be impaired' is missing the word 'or' between 'been' and 'may'. -/
+noncomputable def f_bf572da32e62 : Fault := { id := "bf572da32e62", kind := .missingWord, site := ⟨UsLaw.Usc.T23.«s318», "", none⟩, words := "which has been may be impaired", evidence := .reading "which has been may be impaired" "The phrase 'has been may be impaired' is missing the word 'or' between 'been' and 'may'.", note := "The phrase 'has been may be impaired' is missing the word 'or' between 'been' and 'may'." }
+/-- /us/usc/t24/s225h/e: 3 So in original. Probably should be followed by “subsection”. -/
+noncomputable def f_24da934bb1e6 : Fault := { id := "24da934bb1e6", kind := .missingWord, site := ⟨UsLaw.Usc.T24.«s225h», "e", some 6⟩, words := "", evidence := .compilerNote "3 So in original. Probably should be followed by “subsection”.", note := "3 So in original. Probably should be followed by “subsection”." }
+/-- /us/usc/t25/s1305/g/1: The word 'after' is missing between '1 year' and 'March 15, 2022'. -/
+noncomputable def f_103074e54eb8 : Fault := { id := "103074e54eb8", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s1305», "g/1", some 53⟩, words := "1 year March 15, 2022", evidence := .reading "1 year March 15, 2022" "The word 'after' is missing between '1 year' and 'March 15, 2022'.", note := "The word 'after' is missing between '1 year' and 'March 15, 2022'." }
+/-- /us/usc/t25/s1613a/b/3/A/iii: 1 So in original. Probably should be followed by “or”. -/
+noncomputable def f_0a3bd2d4aed0 : Fault := { id := "0a3bd2d4aed0", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s1613a», "b/3/A/iii", some 8⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “or”.", note := "1 So in original. Probably should be followed by “or”." }
+/-- /us/usc/t25/s1616a-1/c/1/A: A word such as 'such' or specific section numbers is missing between 'pursuant to' and 'sections'. -/
+noncomputable def f_4905adda6b63 : Fault := { id := "4905adda6b63", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s1616a–1», "c/1/A", some 8⟩, words := "pursuant to sections;", evidence := .reading "pursuant to sections;" "A word such as 'such' or specific section numbers is missing between 'pursuant to' and 'sections'.", note := "A word such as 'such' or specific section numbers is missing between 'pursuant to' and 'sections'." }
+/-- /us/usc/t25/s1638f/a/2: 1 So in original. -/
+noncomputable def f_eeca25889d46 : Fault := { id := "eeca25889d46", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s1638f», "a/2", some 2⟩, words := "", evidence := .compilerNote "1 So in original.", note := "1 So in original." }
+/-- /us/usc/t25/s1680s: 1 So in original. Probably should be followed by “a report”. -/
+noncomputable def f_dc4a6c4189c9 : Fault := { id := "dc4a6c4189c9", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s1680s», "", none⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “a report”.", note := "1 So in original. Probably should be followed by “a report”." }
+/-- /us/usc/t25/s2008/l/1: 2 So in original. Probably should be preceded by “the”. -/
+noncomputable def f_36bcb6e4ce6f : Fault := { id := "36bcb6e4ce6f", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2008», "l/1", some 89⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be preceded by “the”.", note := "2 So in original. Probably should be preceded by “the”." }
+/-- /us/usc/t25/s2012/k: The flush text omits the subject identifying which law 'shall not apply' to the educator. -/
+noncomputable def f_96a9a5d4f0c1 : Fault := { id := "96a9a5d4f0c1", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2012», "k", some 125⟩, words := "who— shall not apply to such educator", evidence := .reading "who— shall not apply to such educator" "The flush text omits the subject identifying which law 'shall not apply' to the educator.", note := "The flush text omits the subject identifying which law 'shall not apply' to the educator." }
+/-- /us/usc/t25/s2205/b/2/E/ii: 1 So in original. Probably should be followed by “Amendments”. -/
+noncomputable def f_f477fb9a9973 : Fault := { id := "f477fb9a9973", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2205», "b/2/E/ii", some 22⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “Amendments”.", note := "1 So in original. Probably should be followed by “Amendments”." }
+/-- /us/usc/t25/s2206/a/2/D/iv/II/dd: 2 So in original. Probably should be followed by “Reform”. -/
+noncomputable def f_baae625bdafa : Fault := { id := "baae625bdafa", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2206», "a/2/D/iv/II/dd", some 41⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “Reform”.", note := "2 So in original. Probably should be followed by “Reform”." }
+/-- /us/usc/t25/s232: 1 So in original. Probably should be followed by “of”. -/
+noncomputable def f_4818d52007a1 : Fault := { id := "4818d52007a1", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s232», "", none⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “of”.", note := "1 So in original. Probably should be followed by “of”." }
+/-- /us/usc/t25/s2452/a: 2 So in original. Probably should be followed by “service”. -/
+noncomputable def f_0248576f638c : Fault := { id := "0248576f638c", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2452», "a", some 0⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “service”.", note := "2 So in original. Probably should be followed by “service”." }
+/-- /us/usc/t25/s2455/b: 1 So in original. Probably should be followed by “service”. -/
+noncomputable def f_6e64d14a2908 : Fault := { id := "6e64d14a2908", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2455», "b", some 1⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “service”.", note := "1 So in original. Probably should be followed by “service”." }
+/-- /us/usc/t25/s2507/b/3: 6 So in original. Probably should be followed by “the”. -/
+noncomputable def f_012e2f07b64f : Fault := { id := "012e2f07b64f", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s2507», "b/3", some 17⟩, words := "", evidence := .compilerNote "6 So in original. Probably should be followed by “the”.", note := "6 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t25/s3001/15/B: 2 So in original. Probably should be followed by “and”. -/
+noncomputable def f_c7d0e42d6889 : Fault := { id := "c7d0e42d6889", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3001», "15/B", some 23⟩, words := "", evidence := .compilerNote "2 So in original. Probably should be followed by “and”.", note := "2 So in original. Probably should be followed by “and”." }
+/-- /us/usc/t25/s3057/a: Omits words in the severability clause, nonsensically referring to 'the application of such provision or circumstance'. -/
+noncomputable def f_cd6a177c29d1 : Fault := { id := "cd6a177c29d1", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3057», "a", some 0⟩, words := "application of such provision or circumstance", evidence := .reading "application of such provision or circumstance" "Omits words in the severability clause, nonsensically referring to 'the application of such provision or circumstance'.", note := "Omits words in the severability clause, nonsensically referring to 'the application of such provision or circumstance'." }
+/-- /us/usc/t25/s3076/c/1: Missing preposition 'of' between 'repatriation' and 'cultural items'. -/
+noncomputable def f_2b1cefc37cca : Fault := { id := "2b1cefc37cca", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3076», "c/1", some 5⟩, words := "repatriation cultural items and", evidence := .reading "repatriation cultural items and" "Missing preposition 'of' between 'repatriation' and 'cultural items'.", note := "Missing preposition 'of' between 'repatriation' and 'cultural items'." }
+/-- /us/usc/t25/s3406/c: 1 So in original. -/
+noncomputable def f_b4dfa8deea97 : Fault := { id := "b4dfa8deea97", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3406», "c", some 4⟩, words := "", evidence := .compilerNote "1 So in original.", note := "1 So in original." }
+/-- /us/usc/t25/s3406/c: Missing preposition 'in' or 'under' between 'identified' and 'subsection (b)'. -/
+noncomputable def f_d383241850ef : Fault := { id := "d383241850ef", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3406», "c", some 4⟩, words := "procedure identified subsection (b).", evidence := .reading "procedure identified subsection (b)." "Missing preposition 'in' or 'under' between 'identified' and 'subsection (b)'.", note := "Missing preposition 'in' or 'under' between 'identified' and 'subsection (b)'." }
+/-- /us/usc/t25/s3504/h/3/A/v: Missing preposition 'to' in 'pursuant this subsection'. -/
+noncomputable def f_23c441a310a6 : Fault := { id := "23c441a310a6", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s3504», "h/3/A/v", some 169⟩, words := "pursuant this subsection", evidence := .reading "pursuant this subsection" "Missing preposition 'to' in 'pursuant this subsection'.", note := "Missing preposition 'to' in 'pursuant this subsection'." }
+/-- /us/usc/t25/s4161/d/1/A: No State is mentioned in the section; 'such State' lacks an antecedent and creates venue ambiguity. -/
+noncomputable def f_05a474880304 : Fault := { id := "05a474880304", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s4161», "d/1/A", some 28⟩, words := "in which such State is located", evidence := .reading "in which such State is located" "No State is mentioned in the section; 'such State' lacks an antecedent and creates venue ambiguity.", note := "No State is mentioned in the section; 'such State' lacks an antecedent and creates venue ambiguity." }
+/-- /us/usc/t25/s5322/a/3: 1 So in original. Probably should be followed by “the”. -/
+noncomputable def f_c1424541c2e8 : Fault := { id := "c1424541c2e8", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s5322», "a/3", some 3⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “the”.", note := "1 So in original. Probably should be followed by “the”." }
+/-- /us/usc/t25/s5381/a/5: 1 So in original. Probably should be followed by “or”. -/
+noncomputable def f_ebb17777c88f : Fault := { id := "ebb17777c88f", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s5381», "a/5", some 15⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be followed by “or”.", note := "1 So in original. Probably should be followed by “or”." }
+/-- /us/usc/t25/s5902/a/3/D/ii: An errant comma is placed after 'shall' instead of before it or omitted. -/
+noncomputable def f_ac44e56f4094 : Fault := { id := "ac44e56f4094", kind := .missingWord, site := ⟨UsLaw.Usc.T25.«s5902», "a/3/D/ii", some 11⟩, words := "or land mortgage shall, state", evidence := .reading "or land mortgage shall, state" "An errant comma is placed after 'shall' instead of before it or omitted.", note := "An errant comma is placed after 'shall' instead of before it or omitted." }
+/-- /us/usc/t26/s1059/b/2/B: A comma is missing between 'section 243' and '245'. -/
+noncomputable def f_944ee51c7093 : Fault := { id := "944ee51c7093", kind := .missingWord, site := ⟨UsLaw.Usc.T26.«s1059», "b/2/B", some 9⟩, words := "section 243 245, or 245A", evidence := .reading "section 243 245, or 245A" "A comma is missing between 'section 243' and '245'.", note := "A comma is missing between 'section 243' and '245'." }
+/-- /us/usc/t26/s1250/b/5/B: The word 'of' is missing in 'in the case any property'. -/
+noncomputable def f_46ebff0cdf59 : Fault := { id := "46ebff0cdf59", kind := .missingWord, site := ⟨UsLaw.Usc.T26.«s1250», "b/5/B", some 37⟩, words := "in the case any property to", evidence := .reading "in the case any property to" "The word 'of' is missing in 'in the case any property'.", note := "The word 'of' is missing in 'in the case any property'." }
+/-- /us/usc/t26/s1366/d/2/B: The word "to" is missing in "with respect such stock". -/
+noncomputable def f_d0ddde853dee : Fault := { id := "d0ddde853dee", kind := .missingWord, site := ⟨UsLaw.Usc.T26.«s1366», "d/2/B", some 13⟩, words := "(A) with respect such stock shall", evidence := .reading "(A) with respect such stock shall" "The word \"to\" is missing in \"with respect such stock\".", note := "The word \"to\" is missing in \"with respect such stock\"." }
+/-- /us/usc/t26/s139B/b/1: Missing the word 'section' before '164'. -/
+noncomputable def f_adb3ccdedd4b : Fault := { id := "adb3ccdedd4b", kind := .missingWord, site := ⟨UsLaw.Usc.T26.«s139B», "b/1", some 4⟩, words := "deduction under 164 shall", evidence := .reading "deduction under 164 shall" "Missing the word 'section' before '164'.", note := "Missing the word 'section' before '164'." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_d1c56d7569b1, f_4d9a819cab16, f_56aeba61273c, f_1817b9a937a6, f_b2095dcd8bb1, f_e7bf1cd2907d, f_6dd5e047a834, f_7433e2fbb637, f_4773abfaded8, f_9c817bb46c1c].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_8cc57371dd62, f_3e7c0ace32a8, f_9bed61c018ce, f_5a4bacd67c71, f_06392098de84, f_58110204c426, f_e975750f16af, f_1e3e94369e35, f_4eb299adca7e, f_b5176907bca4].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_99f82a84a26a, f_a398036ebc11, f_6a36de3263b0, f_f2f87a149c68, f_3e91f5f8fcc8, f_192af3fd3647, f_63db9a7c866c, f_24fe49ff20e7, f_cab9dcf4fc1b, f_b7a50c8db8d8].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_31b89469d691, f_283a877301a1, f_29362b339f7e, f_c3ecea1e9b8b, f_ccc1616052b7, f_43dbd40a8b44, f_6af26c534a90, f_5be8e5a20623, f_1862b91a3682, f_87977866efab].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_e7428b79c6cf, f_f22537726be4, f_36e76d2a36a3, f_af81d79028df, f_7073a8dfc73a, f_a9b7330c92df, f_1d2ab19ffc98, f_7d5c1dfdbda5, f_d5a12cb0d32a, f_87aeb5b77d75].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_0af40b2af63b, f_8c6512b24286].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_d1c56d7569b1, f_4d9a819cab16, f_56aeba61273c, f_1817b9a937a6, f_b2095dcd8bb1, f_e7bf1cd2907d, f_6dd5e047a834, f_7433e2fbb637, f_4773abfaded8, f_9c817bb46c1c, f_8cc57371dd62, f_3e7c0ace32a8, f_9bed61c018ce, f_5a4bacd67c71, f_06392098de84, f_58110204c426, f_e975750f16af, f_1e3e94369e35, f_4eb299adca7e, f_b5176907bca4, f_99f82a84a26a, f_a398036ebc11, f_6a36de3263b0, f_f2f87a149c68, f_3e91f5f8fcc8, f_192af3fd3647, f_63db9a7c866c, f_24fe49ff20e7, f_cab9dcf4fc1b, f_b7a50c8db8d8, f_31b89469d691, f_283a877301a1, f_29362b339f7e, f_c3ecea1e9b8b, f_ccc1616052b7, f_43dbd40a8b44, f_6af26c534a90, f_5be8e5a20623, f_1862b91a3682, f_87977866efab, f_e7428b79c6cf, f_f22537726be4, f_36e76d2a36a3, f_af81d79028df, f_7073a8dfc73a, f_a9b7330c92df, f_1d2ab19ffc98, f_7d5c1dfdbda5, f_d5a12cb0d32a, f_87aeb5b77d75, f_0af40b2af63b, f_8c6512b24286]
+theorem ok0 : [f_4f6d4a52f317, f_92cdef80fb20, f_b91c70775db3, f_ab6a6e373fb0, f_397de99bfd32, f_6b917930d1af, f_c61117a403b2, f_72aa9f74af62, f_0b3375521064, f_14ceb486d20e].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_2a551faabb11, f_c51f2ca3ad98, f_5f0a8ad1b8f8, f_8220f7a606a0, f_ef44462fb20a, f_5aac82443cf9, f_d343133f01be, f_ae982c6f30c5, f_5699f733a95d, f_5f8428b25112].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_7e668b5cedb9, f_1edfd6b03ac6, f_e2b1aad8dae4, f_f0dd2b2c1ccc, f_2c0ec346fca2, f_0d2d81c9d70a, f_415ceeb9efb0, f_61e05f80d139, f_270336f0627b, f_9b207eb4725e].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_d5ca0b9c5323, f_75da439bac71, f_7b67a59c49fc, f_92fba2c5d3a1, f_dda37356779d, f_dcf1e5cc91a6, f_db76764e5829, f_b7a06f5d05f3, f_86d5704f84e3, f_8fc6ff0084a6].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_b6ea36700256, f_525a75ee7c8e, f_cb2ddc3829f2, f_fad00560bde7, f_b74dc8d61a06, f_2ff46041d55a, f_dd10483e5e0f, f_74cd1b45cddd, f_1550e5992273, f_46a616871ccc].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_0abf76a9cf5f, f_f971bf475926, f_eb9ef102e859, f_7a748610c3bb, f_7612589ae485, f_c62d4d62d782, f_93ae0b62e2d8, f_d282c756f4e2, f_fe97c03ddc61, f_c4c003202410].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_9135d8b733cd, f_84aa2e23b66e, f_6a8a0a74d869, f_0ac4f069d282, f_2a7f282a06ed, f_5254ff55ee5b, f_35086665646e, f_8e118faf4198, f_ba9eeb559f0e, f_a5e8097b0374].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_dd4fbb718b3b, f_bf572da32e62, f_24da934bb1e6, f_103074e54eb8, f_0a3bd2d4aed0, f_4905adda6b63, f_eeca25889d46, f_dc4a6c4189c9, f_36bcb6e4ce6f, f_96a9a5d4f0c1].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_f477fb9a9973, f_baae625bdafa, f_4818d52007a1, f_0248576f638c, f_6e64d14a2908, f_012e2f07b64f, f_c7d0e42d6889, f_cd6a177c29d1, f_2b1cefc37cca, f_b4dfa8deea97].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_d383241850ef, f_23c441a310a6, f_05a474880304, f_c1424541c2e8, f_ebb17777c88f, f_ac44e56f4094, f_944ee51c7093, f_46ebff0cdf59, f_d0ddde853dee, f_adb3ccdedd4b].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_4f6d4a52f317, f_92cdef80fb20, f_b91c70775db3, f_ab6a6e373fb0, f_397de99bfd32, f_6b917930d1af, f_c61117a403b2, f_72aa9f74af62, f_0b3375521064, f_14ceb486d20e, f_2a551faabb11, f_c51f2ca3ad98, f_5f0a8ad1b8f8, f_8220f7a606a0, f_ef44462fb20a, f_5aac82443cf9, f_d343133f01be, f_ae982c6f30c5, f_5699f733a95d, f_5f8428b25112, f_7e668b5cedb9, f_1edfd6b03ac6, f_e2b1aad8dae4, f_f0dd2b2c1ccc, f_2c0ec346fca2, f_0d2d81c9d70a, f_415ceeb9efb0, f_61e05f80d139, f_270336f0627b, f_9b207eb4725e, f_d5ca0b9c5323, f_75da439bac71, f_7b67a59c49fc, f_92fba2c5d3a1, f_dda37356779d, f_dcf1e5cc91a6, f_db76764e5829, f_b7a06f5d05f3, f_86d5704f84e3, f_8fc6ff0084a6, f_b6ea36700256, f_525a75ee7c8e, f_cb2ddc3829f2, f_fad00560bde7, f_b74dc8d61a06, f_2ff46041d55a, f_dd10483e5e0f, f_74cd1b45cddd, f_1550e5992273, f_46a616871ccc, f_0abf76a9cf5f, f_f971bf475926, f_eb9ef102e859, f_7a748610c3bb, f_7612589ae485, f_c62d4d62d782, f_93ae0b62e2d8, f_d282c756f4e2, f_fe97c03ddc61, f_c4c003202410, f_9135d8b733cd, f_84aa2e23b66e, f_6a8a0a74d869, f_0ac4f069d282, f_2a7f282a06ed, f_5254ff55ee5b, f_35086665646e, f_8e118faf4198, f_ba9eeb559f0e, f_a5e8097b0374, f_dd4fbb718b3b, f_bf572da32e62, f_24da934bb1e6, f_103074e54eb8, f_0a3bd2d4aed0, f_4905adda6b63, f_eeca25889d46, f_dc4a6c4189c9, f_36bcb6e4ce6f, f_96a9a5d4f0c1, f_f477fb9a9973, f_baae625bdafa, f_4818d52007a1, f_0248576f638c, f_6e64d14a2908, f_012e2f07b64f, f_c7d0e42d6889, f_cd6a177c29d1, f_2b1cefc37cca, f_b4dfa8deea97, f_d383241850ef, f_23c441a310a6, f_05a474880304, f_c1424541c2e8, f_ebb17777c88f, f_ac44e56f4094, f_944ee51c7093, f_46ebff0cdf59, f_d0ddde853dee, f_adb3ccdedd4b]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.MissingWord.F3

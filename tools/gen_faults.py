@@ -6,10 +6,11 @@ Kept: mechanical candidates whose pattern the triage judged a fault (or that the
 citing as authority a statute section the Code marks repealed or transferred); every "So in original" note of the
 official compiler; faults the first reading reported and a second reading confirmed. Each becomes a `Fault` with
 the strongest evidence available (see UsLaw/Kernel/Fault.lean); the evidence is evaluated here exactly as Lean will
-evaluate it, and a fault whose evidence would not check is written to data only, marked unproved. 300 faults a file,
-each file with a `decide +kernel` theorem that every fault in it checks.
+evaluate it, and a fault whose evidence would not check is written to data only, marked unproved. Last, the layout
+(layout.jsonl) places each fault in the current families and kinds. 100 faults a file (40 for parenthesis counts), each
+file with `decide +kernel` theorems that every fault in it checks and is of a current kind.
 """
-import json, re, sys, hashlib, subprocess, unicodedata
+import json, re, sys, hashlib, shutil, subprocess, unicodedata
 from collections import defaultdict, Counter
 from pathlib import Path
 
@@ -554,19 +555,50 @@ if (B / "round3.jsonl").exists():
             "reading, confirmed by a second reading", r.get("sev", ""))
         stats["round 3: added"] += 1
 
+# 7. the layout (layout.jsonl, from data/verify/layout.jsonl.zst): every fault placed in the current families and kinds
+# (UsLaw/Kernel/Fault.lean). The steps above name each fault by how it was found (an authority citation, a level word,
+# a "So in original" note, a parenthesis count ...); the layout names it by what is wrong, and keeps how and where as
+# attributes: "where" (the regulation's Authority note), "cause" (why a reference fails) and "shape" (the form of a slip
+# or a logic fault). "kind": the fault's kind, from the second reading's label, or, where the label did not settle it,
+# from two readings of the fault against the official words (a third where they differed); "withdraw": the same defect
+# as another fault listed already ("same_as"), or, on those readings, not a fault after all; "set_aside": an official
+# compiler's mark (or a reading fault) whose note and words do not show what is wrong, on five readings: not counted.
+LEGACY = {"wrongLevelWord", "refToReserved", "authorityMissing", "authorityInactive", "definitionRefMissing", "unbalancedParens", "typo",
+          "compilerFlagged", "undefinedTerm", "impossibleCondition", "numericInconsistency"}
+if (B / "layout.jsonl").exists():
+    lay = {}
+    for ln in open(B / "layout.jsonl", encoding="utf-8"):
+        r = json.loads(ln)
+        lay[r["id"]] = r
+    n0 = len(faults)
+    faults[:] = [f for f in faults if lay.get(f["id"], {}).get("op") not in ("withdraw", "set_aside")]
+    stats["layout: withdrawn or set aside"] += n0 - len(faults)
+    for f in faults:
+        r = lay.get(f["id"])
+        if not r:
+            stats["layout: not in the layout"] += 1
+            continue
+        if r.get("from") != f["kind"]:
+            stats["layout: listed under another kind"] += 1
+        f["kind"] = r["kind"]
+        f["where"], f["cause"], f["shape"] = r.get("where", ""), r.get("cause", ""), r.get("shape", "")
+        stats["layout: placed"] += 1
+    left = Counter(f["kind"] for f in faults if f["kind"] in LEGACY)
+    assert not left, f"faults left in the earlier layout: {dict(left)}"
+
 # ---- write ----
-FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongLevelWord": "reference", "refToReserved": "reference",
-       "authorityMissing": "reference", "authorityInactive": "reference", "definitionRefMissing": "reference", "wrongReference": "reference",
-       "duplicateDesignation": "structure", "designationGap": "structure", "unbalancedParens": "structure",
-       "typo": "text", "missingWord": "text", "punctuation": "text", "compilerFlagged": "text",
-       "contradiction": "logic", "circular": "logic", "conflictingDefinition": "logic", "undefinedTerm": "logic", "impossibleCondition": "logic", "numericInconsistency": "logic",
-       "expired": "currency", "staleName": "currency", "heldUnconstitutional": "currency"}
+FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongReference": "reference",
+       "duplicateDesignation": "numbering", "designationGap": "numbering",
+       "wrongWord": "wording", "missingWord": "wording", "extraWord": "wording", "punctuation": "wording", "figureSlip": "wording",
+       "contradiction": "logic", "gap": "logic", "impossibleRule": "logic", "circular": "logic", "conflictingDefinition": "logic", "invertedRule": "logic",
+       "expired": "outdated", "staleName": "outdated", "heldUnconstitutional": "outdated"}
 (L / "data").mkdir(exist_ok=True)
 with open(L / "data" / "faults.jsonl", "w", encoding="utf-8") as fo:
     for f in sorted(faults, key=lambda x: (FAM[x["kind"]], x["kind"], x["site"][0], x["site"][1])):
         fo.write(json.dumps({"id": f["id"], "family": FAM[f["kind"]], "kind": f["kind"], "provision": f["site"][0] + ("/" + f["site"][1] if f["site"][1] else ""),
                              "target": f["target"], "words": f["words"], "note": f["note"], "proved_in_lean": bool(f["proves"] and f["ev_ok"]),
-                             "source": f["source"], "severity": f["sev"]}, ensure_ascii=False) + "\n")
+                             "source": f["source"], "severity": f["sev"], "where": f.get("where", ""), "cause": f.get("cause", ""),
+                             "shape": f.get("shape", "")}, ensure_ascii=False) + "\n")
 ok = [f for f in faults if f["ev_ok"]]
 by_kind = defaultdict(list)
 for f in ok:
@@ -583,15 +615,19 @@ def chars_lit(w):
 
 
 d0 = L / "UsLaw" / "Faults"
+if d0.exists():
+    shutil.rmtree(d0)          # every file below is generated here; a kind no longer used leaves no files behind
 for (corpus, kind), fs in sorted(by_kind.items()):
     d = d0 / corpus / (kind[0].upper() + kind[1:])
     d.mkdir(parents=True, exist_ok=True)
     fs.sort(key=lambda x: (x["target"], x["site"][0], x["site"][1]))   # by cited provision: fewer imports a file
-    per = 40 if kind == "unbalancedParens" else PER_FILE
-    for k in range(0, len(fs), per):
-        ch = fs[k:k + per]
+    # parenthesis faults (whose words the kernel counts character by character) 40 a file, in files of their own
+    par = [f for f in fs if f["ev"] == ".parens"]
+    rest = [f for f in fs if f["ev"] != ".parens"]
+    files = [par[k:k + 40] for k in range(0, len(par), 40)] + [rest[k:k + PER_FILE] for k in range(0, len(rest), PER_FILE)]
+    for fno, ch in enumerate(files):
         imps = sorted(set().union(*[imports_of[f["id"]] for f in ch]))
-        ns = f"UsLaw.Faults.{corpus}.{kind[0].upper() + kind[1:]}.F{k // per}"
+        ns = f"UsLaw.Faults.{corpus}.{kind[0].upper() + kind[1:]}.F{fno}"
         lines = ["import UsLaw.Kernel.Fault"] + [f"import {m}" for m in imps] + ["", f"namespace {ns}", "open UsLaw", ""]
         names, counted = [], []
         for f in ch:
@@ -605,8 +641,9 @@ for (corpus, kind), fs in sorted(by_kind.items()):
                 ev = f".parens w_{f['id']}"
                 counted.append(nm)
             lines.append(f"/-- {f['site'][0]}{'/' + p if p else ''}: {re.sub(r'/-|-/', '/ -', f['note'][:200])} -/")
+            an = ", authorityNote := true" if f.get("where") == "authority note" else ""
             lines.append(f"noncomputable def {nm} : Fault := {{ id := {lit(f['id'])}, kind := .{kind}, site := {lloc(s, p)}, "
-                         f"words := {lit(f['words'] if kind == 'unbalancedParens' else f['words'][:300])}, evidence := {ev}, note := {lit(f['note'][:300])} }}")
+                         f"words := {lit(f['words'] if f['ev'] == '.parens' else f['words'][:300])}, evidence := {ev}, note := {lit(f['note'][:300])}{an} }}")
         lines.append("")
         if counted:
             lines.append("set_option maxRecDepth 100000 in")
@@ -616,19 +653,21 @@ for (corpus, kind), fs in sorted(by_kind.items()):
                          + ("rfl" if len(counted) == 1 else "⟨" + ", ".join("rfl" for _ in counted) + "⟩"))
         # one theorem per chunk: the kernel's memory is per declaration, and a proof that a provision does not exist
         # compares against every subdivision of its section
-        cs = CHUNK_PARENS if kind == "unbalancedParens" else CHUNK
+        cs = CHUNK_PARENS if counted else CHUNK
         chunks = [names[j:j + cs] for j in range(0, len(names), cs)]
         lines.append("/-- Every fault in this file sits on an existing provision, and its evidence checks. -/")
         for j, c in enumerate(chunks):
             lines.append(f"theorem ok{j} : [{', '.join(c)}].all Fault.ok = true := by decide +kernel")
         lines.append(f"noncomputable def all : List Fault := [{', '.join(names)}]")
+        lines.append("/-- Every fault in this file is of a kind in the current layout. -/")
+        lines.append("theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel")
         proved = [n for n, f in zip(names, ch) if f["proves"]]
         if proved:
             lines.append(f"/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), "
                          "not merely recorded. -/")
             lines.append(f"theorem proved : [{', '.join(proved)}].all (fun f => f.evidence.proves) = true := by decide +kernel")
         lines += ["", f"end {ns}", ""]
-        (d / f"F{k // per}.lean").write_text("\n".join(lines), encoding="utf-8")
+        (d / f"F{fno}.lean").write_text("\n".join(lines), encoding="utf-8")
         mods.append(ns)
 (L / "UsLaw" / "Faults.lean").write_text("\n".join(f"import {m}" for m in sorted(mods)) + "\n", encoding="utf-8")
 summary = Counter((FAM[f["kind"]], f["kind"], "proved" if (f["proves"] and f["ev_ok"]) else "recorded") for f in faults)

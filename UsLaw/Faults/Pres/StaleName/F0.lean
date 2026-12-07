@@ -52,5 +52,7 @@ noncomputable def f_74f9a060b8ec : Fault := { id := "74f9a060b8ec", kind := .sta
 theorem ok0 : [f_b4ec6a7b91ee, f_724fe10a2e85, f_7c60fd4e4d82, f_9eeba776775e, f_a9e38acd726c, f_3981229acc37, f_b58a114ec0b5, f_3d5e8eda56a5, f_fdd9f30f6ba6, f_3fbb85f6c03a].all Fault.ok = true := by decide +kernel
 theorem ok1 : [f_1545b150104b, f_ad458869273c, f_56f0c8159eda, f_6d4862bccfbd, f_ef61f9d751fd, f_36dda1b4b9f8, f_d43c73743183, f_74f9a060b8ec].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_b4ec6a7b91ee, f_724fe10a2e85, f_7c60fd4e4d82, f_9eeba776775e, f_a9e38acd726c, f_3981229acc37, f_b58a114ec0b5, f_3d5e8eda56a5, f_fdd9f30f6ba6, f_3fbb85f6c03a, f_1545b150104b, f_ad458869273c, f_56f0c8159eda, f_6d4862bccfbd, f_ef61f9d751fd, f_36dda1b4b9f8, f_d43c73743183, f_74f9a060b8ec]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Pres.StaleName.F0

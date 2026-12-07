@@ -1,4 +1,17 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Usc.T19.S3
+import UsLaw.Usc.T2.S5
+import UsLaw.Usc.T20.S5
+import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T22.S13
+import UsLaw.Usc.T22.S3
+import UsLaw.Usc.T22.S4
+import UsLaw.Usc.T22.S5
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T25.S2
+import UsLaw.Usc.T25.S4
+import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S2
 import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
@@ -45,22 +58,48 @@ import UsLaw.Usc.T47.S1
 import UsLaw.Usc.T48.S2
 import UsLaw.Usc.T49.S3
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T5.S2
-import UsLaw.Usc.T5.S3
-import UsLaw.Usc.T50.S3
-import UsLaw.Usc.T50.S4
-import UsLaw.Usc.T6.S0
-import UsLaw.Usc.T7.S1
-import UsLaw.Usc.T7.S2
-import UsLaw.Usc.T7.S3
-import UsLaw.Usc.T7.S4
-import UsLaw.Usc.T7.S7
-import UsLaw.Usc.T7.S9
 
 namespace UsLaw.Faults.Usc.DuplicateDesignation.F1
 open UsLaw
 
+/-- /us/usc/t19/s3804/d/3/C/iv: 19 U.S.C. 3804(d)(3)(C) has two in-force clauses designated (iv). -/
+noncomputable def f_fc5735d6b9ac : Fault := { id := "fc5735d6b9ac", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s3804», "d/3/C/iv", some 43⟩, words := "iv", evidence := .duplicate UsLaw.Usc.T19.«s3804» "d/3/C/iv", note := "19 U.S.C. 3804(d)(3)(C) has two in-force clauses designated (iv)." }
+/-- /us/usc/t19/s4206/c: 19 U.S.C. 4206 has two in-force subsections designated (c). -/
+noncomputable def f_5c6ea1eb150b : Fault := { id := "5c6ea1eb150b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s4206», "c", some 9⟩, words := "c", evidence := .duplicate UsLaw.Usc.T19.«s4206» "c", note := "19 U.S.C. 4206 has two in-force subsections designated (c)." }
+/-- /us/usc/t2/s6634/c/3: Two in-force paragraphs are designated (3) under 2 U.S.C. 6634(c). -/
+noncomputable def f_7837a4dd7e65 : Fault := { id := "7837a4dd7e65", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T2.«s6634», "c/3", some 7⟩, words := "3", evidence := .duplicate UsLaw.Usc.T2.«s6634» "c/3", note := "Two in-force paragraphs are designated (3) under 2 U.S.C. 6634(c)." }
+/-- /us/usc/t20/s4707/d: Two in-force subsections are designated (d) under 20 U.S.C. 4707. -/
+noncomputable def f_c54a14ea51d3 : Fault := { id := "c54a14ea51d3", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T20.«s4707», "d", some 5⟩, words := "d", evidence := .duplicate UsLaw.Usc.T20.«s4707» "d", note := "Two in-force subsections are designated (d) under 20 U.S.C. 4707." }
+/-- /us/usc/t21/s353b/d: Two in-force subsections are designated (d) under 21 U.S.C. 353b. -/
+noncomputable def f_81a381c2c8e2 : Fault := { id := "81a381c2c8e2", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T21.«s353b», "d", some 82⟩, words := "d", evidence := .duplicate UsLaw.Usc.T21.«s353b» "d", note := "Two in-force subsections are designated (d) under 21 U.S.C. 353b." }
+/-- /us/usc/t21/s355/z: Two in-force subsections are designated (z) under 21 U.S.C. 355. -/
+noncomputable def f_83e6bdc70b5c : Fault := { id := "83e6bdc70b5c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T21.«s355», "z", some 655⟩, words := "z", evidence := .duplicate UsLaw.Usc.T21.«s355» "z", note := "Two in-force subsections are designated (z) under 21 U.S.C. 355." }
+/-- /us/usc/t22/s2151n/b: Two in-force subsections are designated (b) under 22 U.S.C. 2151n. -/
+noncomputable def f_d292632196ac : Fault := { id := "d292632196ac", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2151n», "b", some 1⟩, words := "b", evidence := .duplicate UsLaw.Usc.T22.«s2151n» "b", note := "Two in-force subsections are designated (b) under 22 U.S.C. 2151n." }
+/-- /us/usc/t22/s2304/i: Two in-force subsections are designated (i) under 22 U.S.C. 2304. -/
+noncomputable def f_3a47e64dd2d0 : Fault := { id := "3a47e64dd2d0", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2304», "i", some 54⟩, words := "i", evidence := .duplicate UsLaw.Usc.T22.«s2304» "i", note := "Two in-force subsections are designated (i) under 22 U.S.C. 2304." }
+/-- /us/usc/t22/s2460/a/10: Two in-force paragraphs are designated (10) under 22 U.S.C. 2460(a). -/
+noncomputable def f_bda6eb3b24e4 : Fault := { id := "bda6eb3b24e4", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2460», "a/10", some 10⟩, words := "10", evidence := .duplicate UsLaw.Usc.T22.«s2460» "a/10", note := "Two in-force paragraphs are designated (10) under 22 U.S.C. 2460(a)." }
+/-- /us/usc/t22/s262s/b: Two in-force subsections are designated (b) under 22 U.S.C. 262s. -/
+noncomputable def f_14fcd8271d6c : Fault := { id := "14fcd8271d6c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s262s», "b", some 1⟩, words := "b", evidence := .duplicate UsLaw.Usc.T22.«s262s» "b", note := "Two in-force subsections are designated (b) under 22 U.S.C. 262s." }
+/-- /us/usc/t22/s2656f/b/3: Two in-force paragraphs are designated (3) under 22 U.S.C. 2656f(b). -/
+noncomputable def f_acc87aa873cb : Fault := { id := "acc87aa873cb", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2656f», "b/3", some 28⟩, words := "3", evidence := .duplicate UsLaw.Usc.T22.«s2656f» "b/3", note := "Two in-force paragraphs are designated (3) under 22 U.S.C. 2656f(b)." }
+/-- /us/usc/t22/s2656f/b/4: Two in-force paragraphs are designated (4) under 22 U.S.C. 2656f(b). -/
+noncomputable def f_03e8bdd38008 : Fault := { id := "03e8bdd38008", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2656f», "b/4", some 35⟩, words := "4", evidence := .duplicate UsLaw.Usc.T22.«s2656f» "b/4", note := "Two in-force paragraphs are designated (4) under 22 U.S.C. 2656f(b)." }
+/-- /us/usc/t22/s2765/d: Two in-force subsections are designated (d) under 22 U.S.C. 2765. -/
+noncomputable def f_4b1669af9b8c : Fault := { id := "4b1669af9b8c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2765», "d", some 24⟩, words := "d", evidence := .duplicate UsLaw.Usc.T22.«s2765» "d", note := "Two in-force subsections are designated (d) under 22 U.S.C. 2765." }
+/-- /us/usc/t22/s7105/f: Two in-force subsections designated (f) under 22 U.S.C. 7105. -/
+noncomputable def f_d1cd4bb5a197 : Fault := { id := "d1cd4bb5a197", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s7105», "f", some 99⟩, words := "f", evidence := .duplicate UsLaw.Usc.T22.«s7105» "f", note := "Two in-force subsections designated (f) under 22 U.S.C. 7105." }
+/-- /us/usc/t22/s8908/e: Two in-force subsections designated (e) under 22 U.S.C. 8908. -/
+noncomputable def f_723ce9c1c0eb : Fault := { id := "723ce9c1c0eb", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩, words := "e", evidence := .duplicate UsLaw.Usc.T22.«s8908» "e", note := "Two in-force subsections designated (e) under 22 U.S.C. 8908." }
+/-- /us/usc/t25/s1809/c: Two in-force subsections designated (c) under 25 U.S.C. 1809. -/
+noncomputable def f_70bbf49d3559 : Fault := { id := "70bbf49d3559", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s1809», "c", some 5⟩, words := "c", evidence := .duplicate UsLaw.Usc.T25.«s1809» "c", note := "Two in-force subsections designated (c) under 25 U.S.C. 1809." }
+/-- /us/usc/t25/s2206/a/2: Two in-force paragraphs designated (2) under 25 U.S.C. 2206(a). -/
+noncomputable def f_208a82d3a51b : Fault := { id := "208a82d3a51b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s2206», "a/2", some 6⟩, words := "2", evidence := .duplicate UsLaw.Usc.T25.«s2206» "a/2", note := "Two in-force paragraphs designated (2) under 25 U.S.C. 2206(a)." }
+/-- /us/usc/t25/s4131/b/6: Two in-force paragraphs designated (6) under 25 U.S.C. 4131(b). -/
+noncomputable def f_854f8c69632b : Fault := { id := "854f8c69632b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s4131», "b/6", some 18⟩, words := "6", evidence := .duplicate UsLaw.Usc.T25.«s4131» "b/6", note := "Two in-force paragraphs designated (6) under 25 U.S.C. 4131(b)." }
+/-- /us/usc/t26/s1202/b/4: Two in-force paragraphs designated (4) under 26 U.S.C. 1202(b). -/
+noncomputable def f_28c4136aed54 : Fault := { id := "28c4136aed54", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T26.«s1202», "b/4", some 30⟩, words := "4", evidence := .duplicate UsLaw.Usc.T26.«s1202» "b/4", note := "Two in-force paragraphs designated (4) under 26 U.S.C. 1202(b)." }
 /-- /us/usc/t26/s45X/d/4: Two in-force paragraphs designated (4) under 26 U.S.C. 45X(d). -/
 noncomputable def f_615aad1b839b : Fault := { id := "615aad1b839b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T26.«s45X», "d/4", some 283⟩, words := "4", evidence := .duplicate UsLaw.Usc.T26.«s45X» "d/4", note := "Two in-force paragraphs designated (4) under 26 U.S.C. 45X(d)." }
 /-- /us/usc/t26/s45Y/b/1/E: Two in-force subparagraphs designated (E) under 26 U.S.C. 45Y(b)(1). -/
@@ -223,58 +262,22 @@ noncomputable def f_dc01404f82b4 : Fault := { id := "dc01404f82b4", kind := .dup
 noncomputable def f_dfaa31e975fa : Fault := { id := "dfaa31e975fa", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T49.«s44935», "l", some 70⟩, words := "l", evidence := .duplicate UsLaw.Usc.T49.«s44935» "l", note := "49 U.S.C. 44935 contains two in-force subsections designated (l)." }
 /-- /us/usc/t5/s3318/d: 5 U.S.C. 3318 contains two separate in-force subsections designated (d). -/
 noncomputable def f_a160e4029f35 : Fault := { id := "a160e4029f35", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s3318», "d", some 18⟩, words := "d", evidence := .duplicate UsLaw.Usc.T5.«s3318» "d", note := "5 U.S.C. 3318 contains two separate in-force subsections designated (d)." }
-/-- /us/usc/t5/s3598: Title 5 contains two separate in-force sections designated 3598. -/
-noncomputable def f_66cb6467129c : Fault := { id := "66cb6467129c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s3598», "", none⟩, words := "3598", evidence := .reading "3598" "2 in-force provisions designated (3598) under one parent", note := "Title 5 contains two separate in-force sections designated 3598." }
-/-- /us/usc/t5/s5373/a/4: 5 U.S.C. 5373(a) contains two separate in-force paragraphs designated (4). -/
-noncomputable def f_8d7c8d42359d : Fault := { id := "8d7c8d42359d", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s5373», "a/4", some 4⟩, words := "4", evidence := .duplicate UsLaw.Usc.T5.«s5373» "a/4", note := "5 U.S.C. 5373(a) contains two separate in-force paragraphs designated (4)." }
-/-- /us/usc/t5/s5584/g: 5 U.S.C. 5584 contains two separate in-force subsections designated (g). -/
-noncomputable def f_e08986d1edb1 : Fault := { id := "e08986d1edb1", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s5584», "g", some 16⟩, words := "g", evidence := .duplicate UsLaw.Usc.T5.«s5584» "g", note := "5 U.S.C. 5584 contains two separate in-force subsections designated (g)." }
-/-- /us/usc/t5/s5757: Title 5 contains two separate in-force sections designated 5757. -/
-noncomputable def f_6018788cf0d1 : Fault := { id := "6018788cf0d1", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s5757», "", none⟩, words := "5757", evidence := .reading "5757" "2 in-force provisions designated (5757) under one parent", note := "Title 5 contains two separate in-force sections designated 5757." }
-/-- /us/usc/t5/s604/a/6: 5 U.S.C. 604(a) contains two separate in-force paragraphs designated (6). -/
-noncomputable def f_5810c1e15828 : Fault := { id := "5810c1e15828", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s604», "a/6", some 6⟩, words := "6", evidence := .duplicate UsLaw.Usc.T5.«s604» "a/6", note := "5 U.S.C. 604(a) contains two separate in-force paragraphs designated (6)." }
-/-- /us/usc/t5/s6304/f/1/H: 5 U.S.C. 6304(f)(1) contains two separate in-force subparagraphs designated (H). -/
-noncomputable def f_c3e19c97108e : Fault := { id := "c3e19c97108e", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s6304», "f/1/H", some 39⟩, words := "H", evidence := .duplicate UsLaw.Usc.T5.«s6304» "f/1/H", note := "5 U.S.C. 6304(f)(1) contains two separate in-force subparagraphs designated (H)." }
-/-- /us/usc/t5/s6307/d: 5 U.S.C. 6307 contains two separate in-force subsections designated (d). -/
-noncomputable def f_af414abc76e6 : Fault := { id := "af414abc76e6", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s6307», "d", some 3⟩, words := "d", evidence := .duplicate UsLaw.Usc.T5.«s6307» "d", note := "5 U.S.C. 6307 contains two separate in-force subsections designated (d)." }
-/-- /us/usc/t5/s8339/s: 5 U.S.C. 8339 contains two separate in-force subsections designated (s). -/
-noncomputable def f_bd816193f8e1 : Fault := { id := "bd816193f8e1", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s8339», "s", some 127⟩, words := "s", evidence := .duplicate UsLaw.Usc.T5.«s8339» "s", note := "5 U.S.C. 8339 contains two separate in-force subsections designated (s)." }
-/-- /us/usc/t5/s8411/i: 5 U.S.C. 8411 contains two separate in-force subsections designated (i). -/
-noncomputable def f_26890be2bf29 : Fault := { id := "26890be2bf29", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s8411», "i", some 46⟩, words := "i", evidence := .duplicate UsLaw.Usc.T5.«s8411» "i", note := "5 U.S.C. 8411 contains two separate in-force subsections designated (i)." }
-/-- /us/usc/t50/s3334/j: 50 U.S.C. 3334 contains two separate in-force subsections designated (j). -/
-noncomputable def f_9819f658b745 : Fault := { id := "9819f658b745", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T50.«s3334», "j", some 50⟩, words := "j", evidence := .duplicate UsLaw.Usc.T50.«s3334» "j", note := "50 U.S.C. 3334 contains two separate in-force subsections designated (j)." }
-/-- /us/usc/t50/s4235/c: 50 U.S.C. 4235 contains two separate in-force subsections designated (c). -/
-noncomputable def f_1ce23ddb13d6 : Fault := { id := "1ce23ddb13d6", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T50.«s4235», "c", some 4⟩, words := "c", evidence := .duplicate UsLaw.Usc.T50.«s4235» "c", note := "50 U.S.C. 4235 contains two separate in-force subsections designated (c)." }
-/-- /us/usc/t6/s341/e: 6 U.S.C. 341 contains two separate in-force subsections designated (e). -/
-noncomputable def f_53ad11e92319 : Fault := { id := "53ad11e92319", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T6.«s341», "e", some 81⟩, words := "e", evidence := .duplicate UsLaw.Usc.T6.«s341» "e", note := "6 U.S.C. 341 contains two separate in-force subsections designated (e)." }
-/-- /us/usc/t7/s1431/b/7/D/ii/II: Two in-force subclauses are designated (II) under 7 U.S.C. 1431(b)(7)(D)(ii). -/
-noncomputable def f_ec1ddd293c2a : Fault := { id := "ec1ddd293c2a", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s1431», "b/7/D/ii/II", some 32⟩, words := "II", evidence := .duplicate UsLaw.Usc.T7.«s1431» "b/7/D/ii/II", note := "Two in-force subclauses are designated (II) under 7 U.S.C. 1431(b)(7)(D)(ii)." }
-/-- /us/usc/t7/s1446/d/2/F: Two in-force subparagraphs are designated (F) under 7 U.S.C. 1446(d)(2). -/
-noncomputable def f_5f16507be1e2 : Fault := { id := "5f16507be1e2", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s1446», "d/2/F", some 27⟩, words := "F", evidence := .duplicate UsLaw.Usc.T7.«s1446» "d/2/F", note := "Two in-force subparagraphs are designated (F) under 7 U.S.C. 1446(d)(2)." }
-/-- /us/usc/t7/s1631/c/5: Two in-force paragraphs are designated (5) under 7 U.S.C. 1631(c). -/
-noncomputable def f_f20f86dd9e09 : Fault := { id := "f20f86dd9e09", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s1631», "c/5", some 45⟩, words := "5", evidence := .duplicate UsLaw.Usc.T7.«s1631» "c/5", note := "Two in-force paragraphs are designated (5) under 7 U.S.C. 1631(c)." }
-/-- /us/usc/t7/s21/q: 7 U.S.C. 21 contains two separate in-force subsections designated (q). -/
-noncomputable def f_ef88905bd667 : Fault := { id := "ef88905bd667", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s21», "q", some 87⟩, words := "q", evidence := .duplicate UsLaw.Usc.T7.«s21» "q", note := "7 U.S.C. 21 contains two separate in-force subsections designated (q)." }
-/-- /us/usc/t7/s2143/f: Two in-force subsections are designated (f) under 7 U.S.C. 2143. -/
-noncomputable def f_2ae46651edda : Fault := { id := "2ae46651edda", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s2143», "f", some 68⟩, words := "f", evidence := .duplicate UsLaw.Usc.T7.«s2143» "f", note := "Two in-force subsections are designated (f) under 7 U.S.C. 2143." }
-/-- /us/usc/t7/s4808/a/2: Two in-force paragraphs are designated (2) under 7 U.S.C. 4808(a). -/
-noncomputable def f_fe8f789e1e7b : Fault := { id := "fe8f789e1e7b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s4808», "a/2", some 2⟩, words := "2", evidence := .duplicate UsLaw.Usc.T7.«s4808» "a/2", note := "Two in-force paragraphs are designated (2) under 7 U.S.C. 4808(a)." }
-/-- /us/usc/t7/s7517/f/2/C: Two in-force subparagraphs are designated (C) under 7 U.S.C. 7517(f)(2). -/
-noncomputable def f_897b1817752f : Fault := { id := "897b1817752f", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s7517», "f/2/C", some 139⟩, words := "C", evidence := .duplicate UsLaw.Usc.T7.«s7517» "f/2/C", note := "Two in-force subparagraphs are designated (C) under 7 U.S.C. 7517(f)(2)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_615aad1b839b, f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_849eb52fdf55, f_5a46c5f0048f].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_c0e26b6115e5, f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_307d84904ee7, f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_d852e66281e2, f_b5cfa00a37fa, f_e37702437718].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_25539d565769, f_97fc113a85fa, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_70c27d673eea, f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_86a8352cdf07, f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_60857366d5b6, f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_34ae7975597b, f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_a160e4029f35, f_66cb6467129c, f_8d7c8d42359d, f_e08986d1edb1, f_6018788cf0d1, f_5810c1e15828, f_c3e19c97108e, f_af414abc76e6, f_bd816193f8e1, f_26890be2bf29].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_9819f658b745, f_1ce23ddb13d6, f_53ad11e92319, f_ec1ddd293c2a, f_5f16507be1e2, f_f20f86dd9e09, f_ef88905bd667, f_2ae46651edda, f_fe8f789e1e7b, f_897b1817752f].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_615aad1b839b, f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_849eb52fdf55, f_5a46c5f0048f, f_c0e26b6115e5, f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024, f_307d84904ee7, f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_d852e66281e2, f_b5cfa00a37fa, f_e37702437718, f_25539d565769, f_97fc113a85fa, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02, f_70c27d673eea, f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2, f_86a8352cdf07, f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319, f_60857366d5b6, f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf, f_34ae7975597b, f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa, f_a160e4029f35, f_66cb6467129c, f_8d7c8d42359d, f_e08986d1edb1, f_6018788cf0d1, f_5810c1e15828, f_c3e19c97108e, f_af414abc76e6, f_bd816193f8e1, f_26890be2bf29, f_9819f658b745, f_1ce23ddb13d6, f_53ad11e92319, f_ec1ddd293c2a, f_5f16507be1e2, f_f20f86dd9e09, f_ef88905bd667, f_2ae46651edda, f_fe8f789e1e7b, f_897b1817752f]
+theorem ok0 : [f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4, f_14fcd8271d6c].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54, f_615aad1b839b].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_849eb52fdf55, f_5a46c5f0048f, f_c0e26b6115e5].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024, f_307d84904ee7].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_d852e66281e2, f_b5cfa00a37fa, f_e37702437718, f_25539d565769].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_97fc113a85fa, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02, f_70c27d673eea].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2, f_86a8352cdf07].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319, f_60857366d5b6].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf, f_34ae7975597b].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa, f_a160e4029f35].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4, f_14fcd8271d6c, f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54, f_615aad1b839b, f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_849eb52fdf55, f_5a46c5f0048f, f_c0e26b6115e5, f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024, f_307d84904ee7, f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_d852e66281e2, f_b5cfa00a37fa, f_e37702437718, f_25539d565769, f_97fc113a85fa, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02, f_70c27d673eea, f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2, f_86a8352cdf07, f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319, f_60857366d5b6, f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf, f_34ae7975597b, f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa, f_a160e4029f35]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_615aad1b839b, f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_5a46c5f0048f, f_c0e26b6115e5, f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024, f_307d84904ee7, f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_b5cfa00a37fa, f_e37702437718, f_25539d565769, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02, f_70c27d673eea, f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2, f_86a8352cdf07, f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319, f_60857366d5b6, f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf, f_34ae7975597b, f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa, f_a160e4029f35, f_8d7c8d42359d, f_e08986d1edb1, f_5810c1e15828, f_c3e19c97108e, f_af414abc76e6, f_bd816193f8e1, f_26890be2bf29, f_9819f658b745, f_1ce23ddb13d6, f_53ad11e92319, f_ec1ddd293c2a, f_5f16507be1e2, f_f20f86dd9e09, f_ef88905bd667, f_2ae46651edda, f_fe8f789e1e7b, f_897b1817752f].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4, f_14fcd8271d6c, f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54, f_615aad1b839b, f_61c5eeca0a88, f_0c69375522aa, f_e66de733dc91, f_22438ab00630, f_9d9eeb15ec58, f_0e6f5fb5c56e, f_a1db062aadcb, f_5a46c5f0048f, f_c0e26b6115e5, f_fd49da3fd07e, f_7800928074f3, f_74bfba66aa60, f_5d84f151e979, f_467c16b76baf, f_3434babd0924, f_bfbc9434bd60, f_13c620a81c29, f_926bea188024, f_307d84904ee7, f_41c1b3a46afa, f_6a66e47a142e, f_07970a35e7ef, f_fd793b504e84, f_a900e23fb80f, f_5bd44ccb2b61, f_b5cfa00a37fa, f_e37702437718, f_25539d565769, f_01a0b355cb5e, f_e7eda6e238f7, f_52414541d8d1, f_7c3ad7a04446, f_9c799b378011, f_01524dcc8401, f_d03aa475721e, f_53b20cd5ea02, f_70c27d673eea, f_8b1159db0c36, f_1651dda7df2a, f_a1125a883cce, f_573061abcdb3, f_8b530122ed04, f_3601e9e39faf, f_046d7548af6a, f_65400f1c72f8, f_727f4abc62b2, f_86a8352cdf07, f_d258ca353205, f_0d407bc64bf9, f_10daeecd6391, f_c6f8d0e2230b, f_83c4b201fdeb, f_1d4d969c4fb0, f_557e0f43d734, f_3aec7c202d56, f_58401dcf0319, f_60857366d5b6, f_0b583fb1bbeb, f_507eb7ed0f4d, f_e29fa7707af8, f_b6c1d15fe402, f_e6db3533c151, f_2a1b81003668, f_d2f8d2fa00b1, f_ee7815090442, f_e8648a848aaf, f_34ae7975597b, f_17e7dbfbd8fb, f_48e2a1d53051, f_d681a711b173, f_a065fdb9a3d3, f_e4ab8f462c99, f_0018a177b64a, f_819f66fb3669, f_dc01404f82b4, f_dfaa31e975fa, f_a160e4029f35].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.DuplicateDesignation.F1

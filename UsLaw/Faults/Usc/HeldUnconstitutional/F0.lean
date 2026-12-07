@@ -68,5 +68,7 @@ theorem ok0 : [f_5f4d76e68294, f_7e305366934a, f_18daf86d02c7, f_7c59ee9f7b2e, f
 theorem ok1 : [f_b18bd44e0ec2, f_b8f11d3a0f9a, f_eb4dda6e4a45, f_5a07fa083ad4, f_ee47c12249fd, f_912537a7ead6, f_42111d460c72, f_420cd55abe94, f_ff42d0360fc0, f_6d6f81292d1e].all Fault.ok = true := by decide +kernel
 theorem ok2 : [f_ad3eb067264a].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_5f4d76e68294, f_7e305366934a, f_18daf86d02c7, f_7c59ee9f7b2e, f_1c4b1e775f35, f_ef78c84e4541, f_0d2cbf4d4727, f_3318810f5a96, f_31993d37c6b2, f_77c0eabfacfa, f_b18bd44e0ec2, f_b8f11d3a0f9a, f_eb4dda6e4a45, f_5a07fa083ad4, f_ee47c12249fd, f_912537a7ead6, f_42111d460c72, f_420cd55abe94, f_ff42d0360fc0, f_6d6f81292d1e, f_ad3eb067264a]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.HeldUnconstitutional.F0

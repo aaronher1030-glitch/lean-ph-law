@@ -54,16 +54,18 @@ proved = Counter((f["family"], f["kind"]) for f in faults if f["proved_in_lean"]
 CORP = {"usc": "usc", "cfr": "cfr", "pl": "stat", "pres": "pres", "scotus": "scotus", "fr": "guid"}
 corp = Counter((CORP.get(f["provision"].split("/")[2], "const"), f["family"]) for f in faults)
 KDESC = {
-    "danglingRef": "cites a provision that does not exist", "refToInactive": "cites a provision that is repealed, omitted or transferred",
-    "wrongLevelWord": "names the wrong level (\"paragraph (b)\" for a subsection)", "refToReserved": "cites a reserved CFR part or section",
-    "authorityMissing": "a regulation's statutory authority cites no existing section", "authorityInactive": "a regulation's statutory authority cites a repealed or transferred section",
-    "definitionRefMissing": "a definition points to a definition that is not there", "wrongReference": "a reference that exists but cannot be the one meant",
+    "danglingRef": "cites something that does not exist", "refToInactive": "cites law that is repealed, reserved or moved",
+    "wrongReference": "cites something that exists but cannot be the one meant",
     "duplicateDesignation": "two subdivisions under one parent with one designation", "designationGap": "a designation skipped in a sequence",
-    "unbalancedParens": "parentheses that do not balance", "typo": "wrong word or spelling (incl. official \"probably should be\" notes)",
-    "missingWord": "a word missing", "punctuation": "wrong or missing punctuation", "compilerFlagged": "other words the official compiler marks \"So in original\"",
-    "contradiction": "two rules that cannot both be followed", "circular": "a definition or condition that depends on itself",
-    "undefinedTerm": "a term used as defined but never defined", "impossibleCondition": "a condition that can never hold",
-    "numericInconsistency": "figures that disagree", "conflictingDefinition": "one term given two meanings in overlapping scopes, with no rule of priority",
+    "wrongWord": "a wrong word or word form", "missingWord": "a word missing", "extraWord": "a word extra or repeated",
+    "punctuation": "wrong or missing punctuation, capitals or parentheses",
+    "figureSlip": "a figure that disagrees with its own conversion, sum, count, range or words",
+    "contradiction": "two rules that cannot both be followed, nothing deciding which wins",
+    "gap": "a case the rule plainly means to cover that none of its branches reaches",
+    "impossibleRule": "a rule, condition or exception that can never apply or never be met",
+    "circular": "a definition that depends on itself, so its meaning cannot be settled",
+    "conflictingDefinition": "one term given two meanings in overlapping scopes, with no rule of priority",
+    "invertedRule": "words that say the opposite of what the provision plainly means",
     "expired": "a deadline or period long passed, still worded as live", "staleName": "an office, agency or Act named as current that no longer exists under that name",
     "heldUnconstitutional": "a provision the Supreme Court held unconstitutional, still in the Code as it stood",
 }
@@ -115,7 +117,7 @@ if ext_refs:
     w("| Faults | " + " | ".join(fmt(sum(v for (k, fa), v in corp.items() if k == c)) for c in cs) + " |")
     w("")
     cand = {c: sum(v for k, v in ext_refs[c].items() if k.startswith("candidate ")) for c in cs}
-    held_n = kind.get(("currency", "heldUnconstitutional"), 0)
+    held_n = kind.get(("outdated", "heldUnconstitutional"), 0)
     if any(cand.values()) and not (B / "ext/triage.jsonl").exists():
         w("References that resolve to no provision in force (" + "; ".join(f"{dict(EXT)[c]} {fmt(cand[c])}" for c in cs if cand[c])
           + ") await the second reading that the codes' candidates had, and are not counted as faults yet.\n")
@@ -135,16 +137,20 @@ w(f"{fmt(len(faults))} faults, {fmt(sum(1 for f in faults if f['proved_in_lean']
   "Every fault is a `Fault` value in `UsLaw/Faults` (with a theorem that it sits on an existing provision and its evidence checks) "
   "and a line in `data/faults.jsonl`.\n")
 w("| Family | Kind | What | Faults | Proved |\n|---|---|---|---:|---:|")
-for (fa, k), v in sorted(kind.items(), key=lambda kv: (["reference", "structure", "text", "logic", "currency"].index(kv[0][0]), -kv[1])):
+for (fa, k), v in sorted(kind.items(), key=lambda kv: (["reference", "numbering", "wording", "logic", "outdated"].index(kv[0][0]), -kv[1])):
     w(f"| {fa} | {k} | {KDESC.get(k, '')} | {fmt(v)} | {fmt(proved[(fa, k)])} |")
 w(f"| **all** | | | **{fmt(len(faults))}** | **{fmt(sum(proved.values()))}** |\n")
 cols = (["const"] if any(k == "const" for k, _ in corp) else []) + ["usc", "cfr"] + [c for c, _ in EXT if any(k == c for k, _ in corp)]
 names = {"const": "Constitution", "usc": "US Code", "cfr": "CFR", "stat": "Statutes", "pres": "Presidential", "scotus": "Supreme Court",
          "guid": "Guidance"}
 w("| Family | " + " | ".join(names[c] for c in cols) + " |\n|---|" + "---:|" * len(cols))
-for fa in ["reference", "structure", "text", "logic", "currency"]:
+for fa in ["reference", "numbering", "wording", "logic", "outdated"]:
     w(f"| {fa} | " + " | ".join(fmt(corp[(c, fa)]) for c in cols) + " |")
 w("")
+w("Each family answers one question a reader asks of a fault: does the citation lead where it should (reference), is the law's own numbering "
+  "sound (numbering), are the words as meant (wording: a slip whose meaning is still clear), read as meant, does the law work (logic), has the "
+  "law been overtaken (outdated). How a fault is known (its evidence and source), where it sits (`where`), why a reference fails (`cause`) and "
+  "the form of a slip or logic fault (`shape`) are recorded with each fault, not made into kinds.\n")
 w("Sources of faults: the mechanical checks (references, designations, parentheses), judged on a reading of the words where the structure alone "
   "could mislead; the official compiler's own \"So in original\" notes; a reading of every section, each reported fault confirmed by a "
   "second reading; and a comparison of every definition with every other of the same term.\n")
@@ -235,6 +241,7 @@ CHANGES = [
     "orders (13142 to 12958, twice, and 12935 to 37 U.S.C. 402(e)(1)). The 34 spent orders are no longer read into rules (49 rules). "
     "No reference became a new candidate.",
     "**Logic faults read again** (7 December 2026). Each of the 417 logic faults was read again against the official words; the whole corpus was searched for the shapes logic faults take (a figure and its conversion, a stated count and its list, parts and their total, two time limits or amounts for one duty, a duty and a prohibition for one act, one term defined twice where both definitions apply, and others); earlier flags were read again with both provisions in view; and 33,895 sections were read afresh, to find what the searches miss. Every fault added was confirmed by a second reading. Withdrawn, 77: 66 conflicting definitions where one definition's scope lies inside the other's, so the narrower governs; 3 against a definition in a part that expired in 2017; 2 not faults on the words; 2 that the words leave open; 4 the same defect counted twice (among them 42 U.S.C. 8803(a)(2), listed already from the Code's own note). Changed, 106: 75 are not logic faults (44 to `wrongReference`, 11 to `typo`, 11 to `definitionRefMissing`, 6 to `expired`, 2 to `missingWord`, 1 to `duplicateDesignation`), 29 take another logic kind, and 3 are filed under the provision that holds their words. Added, 2,885: 2,025 logic faults (`numericInconsistency` 801, `contradiction` 679, `circular` 342, `impossibleCondition` 160, `conflictingDefinition` 43) and 860 faults of other families found on the way. Faults 64,614 to 67,422; logic 417 to 2,290. The judgments are in data/verify/round3.jsonl.zst. Each fault's source now names the second reading as such.",
+    "**Families and kinds rearranged** (7 December 2026). Each family now answers one question a reader asks of a fault, and each kind is a different answer with its own fix: reference (does the citation lead where it should?), numbering (is the law's own numbering sound?, formerly structure), wording (are the words as meant? a slip whose meaning is still clear; formerly text), logic (read as meant, does the law work?) and outdated (has the law been overtaken?, formerly currency). How a fault was found or where it sits is no longer a kind: `authorityMissing` and `authorityInactive` become `danglingRef` and `refToInactive` with `where` = authority note; `wrongLevelWord`, `refToReserved` and `definitionRefMissing` fold into reference kinds with a `cause`; `unbalancedParens` becomes `punctuation` (still proved, shape parentheses); `typo` and `compilerFlagged` are split by what is wrong (`wrongWord`, `missingWord`, `extraWord`, `punctuation`, a reference kind ...), the official compiler's note staying the source; `numericInconsistency` leaves logic: a figure that disagrees with its own conversion, sum, count, range or words is `figureSlip` (wording), shares that cannot add up are `impossibleRule` (renamed from `impossibleCondition`), two figures for one thing were read again. New logic kinds: `gap` (a case none of a rule's branches reaches), `invertedRule` (109, words that say the opposite of what the text shows is meant). `circular` is narrowed to definitions whose meaning cannot be settled. Each fault's kind comes from the second reading's label; 3,502 faults were read twice more against the official words, blind, with a third reading where the two differed: those the label did not settle, every circular definition, every figure fault and every candidate for an inverted rule. Withdrawn: 1,876 faults that repeated another (the same defect, listed twice), 243 circular definitions that still read clearly, 31 figures that do not disagree, 2 words that are right as printed. Set aside, 39: 37 of the official compiler's \"So in original\" marks and 2 reading faults whose note and words do not show what is wrong, on five readings; they are listed in the layout file and not counted. Faults 67,422 to 65,231; by family, reference 32,535 to 33,984, numbering 2,143 to 350, wording 22,760 to 21,688, logic 2,290 to 1,516, outdated 7,694 to 7,693. No proof changed: every fault keeps its evidence, and each fault file proves its faults are of a current kind. The placements are in data/verify/layout.jsonl.zst.",
 ]
 if CHANGES:
     w("## Changes\n")

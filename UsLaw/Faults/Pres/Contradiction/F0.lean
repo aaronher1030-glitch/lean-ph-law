@@ -12,5 +12,7 @@ noncomputable def f_a1cbe25f9c3c : Fault := { id := "a1cbe25f9c3c", kind := .con
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_799307e5a414, f_a1cbe25f9c3c].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_799307e5a414, f_a1cbe25f9c3c]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Pres.Contradiction.F0

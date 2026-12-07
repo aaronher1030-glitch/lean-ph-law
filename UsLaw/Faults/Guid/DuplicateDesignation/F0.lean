@@ -13,5 +13,7 @@ noncomputable def f_cb8eca246959 : Fault := { id := "cb8eca246959", kind := .dup
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_51fee37a28ee, f_cb8eca246959].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_51fee37a28ee, f_cb8eca246959]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Guid.DuplicateDesignation.F0

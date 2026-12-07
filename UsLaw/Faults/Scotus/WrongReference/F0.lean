@@ -5,6 +5,7 @@ import UsLaw.Scotus.OT2013.S0
 import UsLaw.Scotus.OT2015.S0
 import UsLaw.Scotus.OT2020.S0
 import UsLaw.Scotus.OT2024.S0
+import UsLaw.Scotus.OT2025.S0
 
 namespace UsLaw.Faults.Scotus.WrongReference.F0
 open UsLaw
@@ -21,9 +22,13 @@ noncomputable def f_555ccd6a237e : Fault := { id := "555ccd6a237e", kind := .wro
 noncomputable def f_82f0a80a7e38 : Fault := { id := "82f0a80a7e38", kind := .wrongReference, site := ⟨UsLaw.Scotus.OT2020.«20-437», "held/b", some 3⟩, words := "available” for purposes of § 1326(a)", evidence := .reading "available” for purposes of § 1326(a)" "The text shows the exhaustion requirement for 'available' remedies is in § 1326(d), not § 1326(a).", note := "The text shows the exhaustion requirement for 'available' remedies is in § 1326(d), not § 1326(a)." }
 /-- /us/scotus/2024/23-867/held/c: The Second Hickenlooper Amendment is codified at 22 U.S.C. §2370(e)(2); Title 23 (Highways) has no §2370. -/
 noncomputable def f_ddab0fa4d55d : Fault := { id := "ddab0fa4d55d", kind := .wrongReference, site := ⟨UsLaw.Scotus.OT2024.«23-867», "held/c", some 4⟩, words := "23 U. S. C. §2370(e)(2)", evidence := .reading "23 U. S. C. §2370(e)(2)" "The Second Hickenlooper Amendment is codified at 22 U.S.C. §2370(e)(2); Title 23 (Highways) has no §2370.", note := "The Second Hickenlooper Amendment is codified at 22 U.S.C. §2370(e)(2); Title 23 (Highways) has no §2370." }
+/-- /us/scotus/2025/24-109/held/a: Bossier Parish is misspelled as 'Bossier Parrish' in the citation to Reno v. Bossier Parish School Bd. -/
+noncomputable def f_b836b7bfae32 : Fault := { id := "b836b7bfae32", kind := .wrongReference, site := ⟨UsLaw.Scotus.OT2025.«24-109», "held/a", some 2⟩, words := "Reno v. Bossier Parrish School Bd.", evidence := .reading "Reno v. Bossier Parrish School Bd." "Bossier Parish is misspelled as 'Bossier Parrish' in the citation to Reno v. Bossier Parish School Bd.", note := "Bossier Parish is misspelled as 'Bossier Parrish' in the citation to Reno v. Bossier Parish School Bd." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_c97e02a1ccc9, f_05bd80c3281d, f_d857b9f962e7, f_555ccd6a237e, f_82f0a80a7e38, f_ddab0fa4d55d].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_c97e02a1ccc9, f_05bd80c3281d, f_d857b9f962e7, f_555ccd6a237e, f_82f0a80a7e38, f_ddab0fa4d55d]
+theorem ok0 : [f_c97e02a1ccc9, f_05bd80c3281d, f_d857b9f962e7, f_555ccd6a237e, f_82f0a80a7e38, f_ddab0fa4d55d, f_b836b7bfae32].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_c97e02a1ccc9, f_05bd80c3281d, f_d857b9f962e7, f_555ccd6a237e, f_82f0a80a7e38, f_ddab0fa4d55d, f_b836b7bfae32]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Scotus.WrongReference.F0

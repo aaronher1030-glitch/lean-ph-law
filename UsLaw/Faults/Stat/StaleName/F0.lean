@@ -82,5 +82,7 @@ theorem ok0 : [f_d56774d4ed61, f_2dc12f548e70, f_5b9b11f96e75, f_23e264e72be0, f
 theorem ok1 : [f_d77bc9979d7c, f_357104e3a9dc, f_b123b5d0c8a6, f_81a5cbb4f3a1, f_a27c011c37a8, f_f1455ccc3959, f_380ae9498cde, f_d0869f87ad2f, f_595801563e7a, f_d0540085cf77].all Fault.ok = true := by decide +kernel
 theorem ok2 : [f_3435b73c70c9, f_3a9b8ffa3c75, f_3b980bb3d0e3, f_1a54739fccb6, f_dcd37f855163, f_960f5a71033d, f_37d99e826fe6].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_d56774d4ed61, f_2dc12f548e70, f_5b9b11f96e75, f_23e264e72be0, f_00da1733fe0a, f_821f2dc5c257, f_11d2eac351b0, f_6c6ad67484eb, f_3597c48da34b, f_06d183e0539d, f_d77bc9979d7c, f_357104e3a9dc, f_b123b5d0c8a6, f_81a5cbb4f3a1, f_a27c011c37a8, f_f1455ccc3959, f_380ae9498cde, f_d0869f87ad2f, f_595801563e7a, f_d0540085cf77, f_3435b73c70c9, f_3a9b8ffa3c75, f_3b980bb3d0e3, f_1a54739fccb6, f_dcd37f855163, f_960f5a71033d, f_37d99e826fe6]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Stat.StaleName.F0

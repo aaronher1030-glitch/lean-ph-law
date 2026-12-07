@@ -12,21 +12,23 @@ from pathlib import Path
 
 L = Path(".")
 R = L / "results"
-FAMILIES = ["reference", "structure", "text", "logic", "currency"]
-FAMDESC = {"reference": "a reference that cannot be followed", "structure": "the numbering or nesting of the text",
-           "text": "the words as written", "logic": "rules that cannot all hold", "currency": "words that describe a world that is gone"}
+FAMILIES = ["reference", "numbering", "wording", "logic", "outdated"]
+FAMDESC = {"reference": "does the citation lead where it should?", "numbering": "is the law's own numbering sound?",
+           "wording": "are the words as meant? (a slip: the meaning is still clear)", "logic": "read as meant, does the law work?",
+           "outdated": "has the law been overtaken?"}
 KDESC = {
-    "danglingRef": "cites a provision that does not exist", "refToInactive": "cites a provision that is repealed, omitted or transferred",
-    "wrongLevelWord": "names the wrong level (\"paragraph (b)\" for a subsection)", "refToReserved": "cites a reserved CFR part or section",
-    "authorityMissing": "a regulation's statutory authority cites no existing section",
-    "authorityInactive": "a regulation's statutory authority cites a repealed or transferred section",
-    "definitionRefMissing": "a definition points to a definition that is not there", "wrongReference": "a reference that exists but cannot be the one meant",
+    "danglingRef": "cites something that does not exist", "refToInactive": "cites law that is repealed, reserved or moved",
+    "wrongReference": "cites something that exists but cannot be the one meant",
     "duplicateDesignation": "two subdivisions under one parent with one designation", "designationGap": "a designation skipped in a sequence",
-    "unbalancedParens": "parentheses that do not balance", "typo": "wrong word or spelling",
-    "missingWord": "a word missing", "punctuation": "wrong or missing punctuation", "compilerFlagged": "other words the official compiler marks \"So in original\"",
-    "contradiction": "two rules that cannot both be followed", "circular": "a definition or condition that depends on itself",
-    "undefinedTerm": "a term used as defined but never defined", "impossibleCondition": "a condition that can never hold",
-    "numericInconsistency": "figures that disagree", "conflictingDefinition": "one term given two meanings in overlapping scopes",
+    "wrongWord": "a wrong word or word form", "missingWord": "a word missing", "extraWord": "a word extra or repeated",
+    "punctuation": "wrong or missing punctuation, capitals or parentheses",
+    "figureSlip": "a figure that disagrees with its own conversion, sum, count, range or words",
+    "contradiction": "two rules that cannot both be followed, nothing deciding which wins",
+    "gap": "a case the rule plainly means to cover that none of its branches reaches",
+    "impossibleRule": "a rule, condition or exception that can never apply or never be met",
+    "circular": "a definition that depends on itself, so its meaning cannot be settled",
+    "conflictingDefinition": "one term given two meanings where both apply",
+    "invertedRule": "words that say the opposite of what the provision plainly means",
     "expired": "a deadline or period long passed, still worded as live", "staleName": "an office, agency or Act named as current that no longer exists",
     "heldUnconstitutional": "held unconstitutional by the Supreme Court, still in the Code as it stood",
 }
@@ -41,7 +43,7 @@ GENERAL = re.compile(r"/us/usc/t[^/]+/s(101|1|2|3|102|103|10101|101a)(/|$)")
 EXPIRED_170 = re.compile(r"^/us/cfr/t40/s170\.(\d+)(/|$)")
 NOTE_170 = "40 CFR 170.2(b): sections 170.1 to 170.260 expired on 2 January 2017, so this is not a fault of law in force."
 COLUMNS = ["id", "family", "kind", "basis", "citation", "provision_id", "official_url", "words", "target_citation", "target_id",
-           "explanation", "severity", "source", "in_force", "lean_decl", "lean_file", "screen_note", "featured"]
+           "explanation", "severity", "source", "where", "cause", "shape", "in_force", "lean_decl", "lean_file", "screen_note", "featured"]
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII",
          "XVIII", "XIX", "XX", "XXI", "XXII", "XXIII", "XXIV", "XXV", "XXVI", "XXVII"]
 
@@ -195,7 +197,8 @@ for f in faults:
     rows.append({"id": f["id"], "family": f["family"], "kind": f["kind"], "basis": basis_of(f), "citation": cite(f["provision"]),
                  "provision_id": f["provision"], "official_url": link(f["provision"]), "words": f["words"],
                  "target_citation": cite(f.get("target") or ""), "target_id": f.get("target") or "", "explanation": f["note"],
-                 "severity": f.get("severity", ""), "source": f["source"], "in_force": live,
+                 "severity": f.get("severity", ""), "source": f["source"], "where": f.get("where", ""), "cause": f.get("cause", ""),
+                 "shape": f.get("shape", ""), "in_force": live,
                  "lean_decl": decl.get(f["id"], ("", ""))[0], "lean_file": decl.get(f["id"], ("", ""))[1],
                  "screen_note": note, "featured": f["id"] in FEATURED})
 rows.sort(key=lambda r: (FAMILIES.index(r["family"]), r["kind"], r["provision_id"], r["id"]))
@@ -268,7 +271,7 @@ wb.save(R / "faults.xlsx")
 db = R / "faults.sqlite"
 db.unlink(missing_ok=True)
 con = sqlite3.connect(db)
-con.execute("CREATE TABLE faults (" + ", ".join(f"{c} {'INTEGER' if c in ('in_force', 'featured') else 'TEXT'}" for c in COLUMNS) + ")")
+con.execute("CREATE TABLE faults (" + ", ".join(f"\"{c}\" {'INTEGER' if c in ('in_force', 'featured') else 'TEXT'}" for c in COLUMNS) + ")")
 con.executemany(f"INSERT INTO faults VALUES ({', '.join('?' for _ in COLUMNS)})",
                 [[(int(r[c]) if isinstance(r[c], bool) else r[c]) for c in COLUMNS] for r in rows])
 con.execute("CREATE TABLE summary (family TEXT, kind TEXT, basis TEXT, faults INTEGER)")
@@ -401,7 +404,7 @@ are 1 and 0.
 | Column | What it holds |
 |---|---|
 | `id` | the fault's id, stable across builds while the fault stands (the Lean declaration is `f_<id>`) |
-| `family` | reference, structure, text, logic or currency |
+| `family` | reference, numbering, wording, logic or outdated |
 | `kind` | the type of fault within its family (see `summary.csv` and the table on `index.html`) |
 | `basis` | how the fault is known: `proved` (a theorem checked by Lean's kernel from the official structure), `mechanical` (found by a check of the structure, the official compiler's own note or an official table, and not proved), `reading` (found in a reading of the words and confirmed by a second reading; never proved) |
 | `citation` | the provision, as a person cites it (e.g. 42 CFR 410.79(a)) |
@@ -412,6 +415,9 @@ are 1 and 0.
 | `explanation` | what is wrong, in a sentence |
 | `severity` | for faults found in reading: high, medium or low; empty otherwise |
 | `source` | where the fault comes from: a check of the structure (judged on a reading of the words, or on the record alone), the official compiler, an official table, or a reading confirmed by a second reading |
+| `where` | `authority note` when the words are in a regulation's Authority note (the statutes it is made under); empty for its rules |
+| `cause` | for a reference fault, why the citation fails where that is known: `level word` (the right designation at the wrong level), `reserved` (a reserved part or section), `undefined term`, `self-reference`, `no antecedent` |
+| `shape` | the form of a slip or a logic fault: for a figure slip `conversion`, `arithmetic`, `count`, `range` or `words`; `two figures` (two figures for one thing); `parentheses` (a parenthesis never closed or never opened); `grammar` (a wrong word form); `past when written` and `never applies` for an impossible rule; `shares` (shares that cannot add up) |
 | `in_force` | whether the provision is in force in the build's structure (empty when the provision is not in it) |
 | `lean_decl`, `lean_file` | the fault's Lean declaration and the file that holds it |
 | `screen_note` | for logic faults, what a screen of the official text found that makes the fault doubtful: quoted words not in the text, a definition that applies title-wide, a section the regulation itself says expired; empty when nothing was found |

@@ -13,5 +13,7 @@ noncomputable def f_2f1a3543ffc8 : Fault := { id := "2f1a3543ffc8", kind := .des
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_7721621a381d, f_2f1a3543ffc8].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_7721621a381d, f_2f1a3543ffc8]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 
 end UsLaw.Faults.Pres.DesignationGap.F0

@@ -38,6 +38,8 @@ noncomputable def f_a7c98f16e0eb : Fault := { id := "a7c98f16e0eb", kind := .dan
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_2231f01822cc, f_f9c62ca1cbcb, f_2fa9f9d5f9da, f_ba8baae1146a, f_3c1895307330, f_1ce3a3f139e0, f_d6b99a711100, f_e00622255729, f_a7c98f16e0eb].all Fault.ok = true := by decide +kernel
 noncomputable def all : List Fault := [f_2231f01822cc, f_f9c62ca1cbcb, f_2fa9f9d5f9da, f_ba8baae1146a, f_3c1895307330, f_1ce3a3f139e0, f_d6b99a711100, f_e00622255729, f_a7c98f16e0eb]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
 theorem proved : [f_f9c62ca1cbcb, f_2fa9f9d5f9da, f_ba8baae1146a, f_3c1895307330, f_1ce3a3f139e0, f_d6b99a711100, f_e00622255729, f_a7c98f16e0eb].all (fun f => f.evidence.proves) = true := by decide +kernel
 

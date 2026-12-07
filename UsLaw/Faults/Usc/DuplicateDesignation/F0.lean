@@ -26,21 +26,15 @@ import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T19.S2
 import UsLaw.Usc.T19.S3
-import UsLaw.Usc.T2.S5
-import UsLaw.Usc.T20.S5
-import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T22.S11
-import UsLaw.Usc.T22.S13
-import UsLaw.Usc.T22.S3
 import UsLaw.Usc.T22.S4
 import UsLaw.Usc.T22.S5
-import UsLaw.Usc.T22.S6
-import UsLaw.Usc.T25.S2
 import UsLaw.Usc.T25.S4
-import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T30.S1
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T33.S6
+import UsLaw.Usc.T34.S0
 import UsLaw.Usc.T38.S1
 import UsLaw.Usc.T41.S0
 import UsLaw.Usc.T42.S1
@@ -53,9 +47,13 @@ import UsLaw.Usc.T42.S3
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T42.S8
+import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T43.S0
+import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T7.S2
 import UsLaw.Usc.T7.S7
 import UsLaw.Usc.T7.S9
 import UsLaw.Usc.T8.S0
@@ -63,8 +61,16 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Faults.Usc.DuplicateDesignation.F0
 open UsLaw
 
+/-- /us/usc/t10/s1733/d/3: 1 So in original. There are two pars. (3). -/
+noncomputable def f_998ae20aa0ce : Fault := { id := "998ae20aa0ce", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T10.«s1733», "d/3", some 6⟩, words := "", evidence := .compilerNote "1 So in original. There are two pars. (3).", note := "1 So in original. There are two pars. (3)." }
 /-- /us/usc/t10/s222c/c/9: 1 So in original. Two pars. (9) have been enacted. -/
 noncomputable def f_1997f885904d : Fault := { id := "1997f885904d", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T10.«s222c», "c/9", some 13⟩, words := "", evidence := .compilerNote "1 So in original. Two pars. (9) have been enacted.", note := "1 So in original. Two pars. (9) have been enacted." }
+/-- /us/usc/t10/s3744/a/16: 1 So in original. There are two pars. (16). -/
+noncomputable def f_f05220bf7b15 : Fault := { id := "f05220bf7b15", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T10.«s3744», "a/16", some 18⟩, words := "", evidence := .compilerNote "1 So in original. There are two pars. (16).", note := "1 So in original. There are two pars. (16)." }
+/-- /us/usc/t15/s1693a/4: 2 So in original. There are two pars. designated “(4)” and no par. (3). -/
+noncomputable def f_0953adcbef5d : Fault := { id := "0953adcbef5d", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s1693a», "4", some 2⟩, words := "", evidence := .compilerNote "2 So in original. There are two pars. designated “(4)” and no par. (3).", note := "2 So in original. There are two pars. designated “(4)” and no par. (3)." }
+/-- /us/usc/t15/s1693b/a/1: 1 So in original. See 2010 Amendment note below. -/
+noncomputable def f_0984a66d8221 : Fault := { id := "0984a66d8221", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s1693b», "a/1", some 1⟩, words := "", evidence := .compilerNote "1 So in original. See 2010 Amendment note below.", note := "1 So in original. See 2010 Amendment note below." }
 /-- /us/usc/t15/s631b/e/3: 2 So in original. Two pars. (3) have been enacted. -/
 noncomputable def f_11da8d21df6c : Fault := { id := "11da8d21df6c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s631b», "e/3", some 12⟩, words := "", evidence := .compilerNote "2 So in original. Two pars. (3) have been enacted.", note := "2 So in original. Two pars. (3) have been enacted." }
 /-- /us/usc/t15/s648/c/3/U: 5 So in original. Two subpars. (U) have been enacted. -/
@@ -73,18 +79,34 @@ noncomputable def f_833c1d0d8ff8 : Fault := { id := "833c1d0d8ff8", kind := .dup
 noncomputable def f_6bd8f6c5637f : Fault := { id := "6bd8f6c5637f", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s77d–1», "a/1/B", some 3⟩, words := "", evidence := .compilerNote "2 So in original. Two pars. (a)(80) of section 78c have been enacted.", note := "2 So in original. Two pars. (a)(80) of section 78c have been enacted." }
 /-- /us/usc/t15/s78s/b/10: Subsection (b) contains two distinct paragraphs designated as (10), enacted separately by sections 916(c) and 717(c) of Pub. L. 111–203. -/
 noncomputable def f_4a17d3aa4a87 : Fault := { id := "4a17d3aa4a87", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s78s», "b/10", some 69⟩, words := "Notwithstanding paragraph (2), the time period within which the Commission is required by order to approve a proposed rule change", evidence := .reading "Notwithstanding paragraph (2), the time period within which the Commission is required by order to approve a proposed rule change" "Subsection (b) contains two distinct paragraphs designated as (10), enacted separately by sections 916(c) and 717(c) of Pub. L. 111–203.", note := "Subsection (b) contains two distinct paragraphs designated as (10), enacted separately by sections 916(c) and 717(c) of Pub. L. 111–203." }
+/-- /us/usc/t15/s80b-2/a/29: 3 So in original. Another par. (29) is set out preceding par. (30). -/
+noncomputable def f_c7b2fa0363ed : Fault := { id := "c7b2fa0363ed", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s80b–2», "a/29", some 34⟩, words := "", evidence := .compilerNote "3 So in original. Another par. (29) is set out preceding par. (30).", note := "3 So in original. Another par. (29) is set out preceding par. (30)." }
 /-- /us/usc/t15/s8801/8: Two consecutive paragraphs are both designated as paragraph (8). -/
 noncomputable def f_2afa26e01988 : Fault := { id := "2afa26e01988", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T15.«s8801», "8", some 10⟩, words := "8: 1 Subcommittee on Quantum Information Science.", evidence := .reading "8: 1 Subcommittee on Quantum Information Science." "Two consecutive paragraphs are both designated as paragraph (8).", note := "Two consecutive paragraphs are both designated as paragraph (8)." }
+/-- /us/usc/t16/s230f/a/8: 1 So in original. There are two pars. designated “(8)”. -/
+noncomputable def f_88eceb6ce6ba : Fault := { id := "88eceb6ce6ba", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T16.«s230f», "a/8", some 8⟩, words := "", evidence := .compilerNote "1 So in original. There are two pars. designated “(8)”.", note := "1 So in original. There are two pars. designated “(8)”." }
 /-- /us/usc/t19/s3804/d/3/C/iv: 1 So in original. Two cls. (iv) have been enacted. -/
 noncomputable def f_2f5fdc833d17 : Fault := { id := "2f5fdc833d17", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s3804», "d/3/C/iv", some 43⟩, words := "", evidence := .compilerNote "1 So in original. Two cls. (iv) have been enacted.", note := "1 So in original. Two cls. (iv) have been enacted." }
 /-- /us/usc/t22/s2460/a/10: 1 So in original. Two pars. (10) have been enacted. -/
 noncomputable def f_dcc539ec5088 : Fault := { id := "dcc539ec5088", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2460», "a/10", some 10⟩, words := "", evidence := .compilerNote "1 So in original. Two pars. (10) have been enacted.", note := "1 So in original. Two pars. (10) have been enacted." }
+/-- /us/usc/t22/s2656f/b/3: 5 So in original. Another par. (3) and par. (4) precede par. (5). -/
+noncomputable def f_529ad436b663 : Fault := { id := "529ad436b663", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2656f», "b/3", some 28⟩, words := "", evidence := .compilerNote "5 So in original. Another par. (3) and par. (4) precede par. (5).", note := "5 So in original. Another par. (3) and par. (4) precede par. (5)." }
+/-- /us/usc/t25/s4131: Subsection (b) contains two consecutive paragraphs both numbered (6). -/
+noncomputable def f_09749e3068df : Fault := { id := "09749e3068df", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s4131», "", none⟩, words := "1 Exemption.", evidence := .reading "1 Exemption." "Subsection (b) contains two consecutive paragraphs both numbered (6).", note := "Subsection (b) contains two consecutive paragraphs both numbered (6)." }
+/-- /us/usc/t29/s1055/b/4: 2 So in original. There are two pars. designated (4) and no par. (3). -/
+noncomputable def f_21e2e8bc8411 : Fault := { id := "21e2e8bc8411", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T29.«s1055», "b/4", some 16⟩, words := "", evidence := .compilerNote "2 So in original. There are two pars. designated (4) and no par. (3).", note := "2 So in original. There are two pars. designated (4) and no par. (3)." }
 /-- /us/usc/t29/s1322a/h/1: Inside paragraph (h)(1), the two sub-clauses are designated (1) and (2) instead of subparagraphs (A) and (B), creating a duplicate (1) designation and colliding with paragraph (h)(2). -/
 noncomputable def f_c343ad39b681 : Fault := { id := "c343ad39b681", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T29.«s1322a», "h/1", some 75⟩, words := "who is in pay status on July 29, 1980, or", evidence := .reading "who is in pay status on July 29, 1980, or" "Inside paragraph (h)(1), the two sub-clauses are designated (1) and (2) instead of subparagraphs (A) and (B), creating a duplicate (1) designation and colliding with paragraph (h)(2).", note := "Inside paragraph (h)(1), the two sub-clauses are designated (1) and (2) instead of subparagraphs (A) and (B), creating a duplicate (1) designation and colliding with paragraph (h)(2)." }
 /-- /us/usc/t29/s2620/a/1/A/ii: Subparagraph (A) contains two clauses designated as clause (ii). -/
 noncomputable def f_dc08661bef72 : Fault := { id := "dc08661bef72", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T29.«s2620», "a/1/A/ii", some 4⟩, words := "1 Special rule.", evidence := .reading "1 Special rule." "Subparagraph (A) contains two clauses designated as clause (ii).", note := "Subparagraph (A) contains two clauses designated as clause (ii)." }
 /-- /us/usc/t30/s207/b/6: 1 So in original. Two pars. (6) have been enacted. -/
 noncomputable def f_aacc8287b26f : Fault := { id := "aacc8287b26f", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T30.«s207», "b/6", some 11⟩, words := "", evidence := .compilerNote "1 So in original. Two pars. (6) have been enacted.", note := "1 So in original. Two pars. (6) have been enacted." }
+/-- /us/usc/t31/s3720A/h/1: 1 So in original. Subsec. (h) contains two pars. designated (1) and (2). -/
+noncomputable def f_d3ba93fa3d66 : Fault := { id := "d3ba93fa3d66", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T31.«s3720A», "h/1", some 17⟩, words := "", evidence := .compilerNote "1 So in original. Subsec. (h) contains two pars. designated (1) and (2).", note := "1 So in original. Subsec. (h) contains two pars. designated (1) and (2)." }
+/-- /us/usc/t33/s984/a/13: 2 So in original. There are two pars. designated (13). -/
+noncomputable def f_3012850a69c2 : Fault := { id := "3012850a69c2", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T33.«s984», "a/13", some 13⟩, words := "", evidence := .compilerNote "2 So in original. There are two pars. designated (13).", note := "2 So in original. There are two pars. designated (13)." }
+/-- /us/usc/t34/s10446/c/4: 3 So in original. There are two pars. designated “(4)”. -/
+noncomputable def f_f0fb4ed15e71 : Fault := { id := "f0fb4ed15e71", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T34.«s10446», "c/4", some 22⟩, words := "", evidence := .compilerNote "3 So in original. There are two pars. designated “(4)”.", note := "3 So in original. There are two pars. designated “(4)”." }
 /-- /us/usc/t38/s3031/i/1: 1 So in original. Two subsecs. (i) have been enacted. -/
 noncomputable def f_81c22c9d9bfa : Fault := { id := "81c22c9d9bfa", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T38.«s3031», "i/1", some 24⟩, words := "", evidence := .compilerNote "1 So in original. Two subsecs. (i) have been enacted.", note := "1 So in original. Two subsecs. (i) have been enacted." }
 /-- /us/usc/t38/s3103/h/1: 2 So in original. Two subsecs. (h) have been enacted. -/
@@ -103,18 +125,30 @@ noncomputable def f_0c575dfa95d3 : Fault := { id := "0c575dfa95d3", kind := .dup
 noncomputable def f_210abc27a7b9 : Fault := { id := "210abc27a7b9", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1320a–7a», "a/9", some 19⟩, words := "", evidence := .compilerNote "4 So in original. Two pars. (9) have been enacted.", note := "4 So in original. Two pars. (9) have been enacted." }
 /-- /us/usc/t42/s1395m/j/5/G: 5 So in original. Two subpars. (G) have been enacted. -/
 noncomputable def f_adf9ac3a2b3d : Fault := { id := "adf9ac3a2b3d", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1395m», "j/5/G", some 485⟩, words := "", evidence := .compilerNote "5 So in original. Two subpars. (G) have been enacted.", note := "5 So in original. Two subpars. (G) have been enacted." }
+/-- /us/usc/t42/s1395w-102/b/4/C/iii/I/dd: 2 So in original. There are two items (dd). -/
+noncomputable def f_584040827e80 : Fault := { id := "584040827e80", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s1395w–102», "b/4/C/iii/I/dd", some 110⟩, words := "", evidence := .compilerNote "2 So in original. There are two items (dd).", note := "2 So in original. There are two items (dd)." }
+/-- /us/usc/t42/s16274/b/2/A: 2 So in original. There are two subpars. (A). Probably should be designated par. (3). -/
+noncomputable def f_ebad667de21b : Fault := { id := "ebad667de21b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s16274», "b/2/A", some 63⟩, words := "", evidence := .compilerNote "2 So in original. There are two subpars. (A). Probably should be designated par. (3).", note := "2 So in original. There are two subpars. (A). Probably should be designated par. (3)." }
 /-- /us/usc/t42/s16274a/d/3: Subsection (d) contains two paragraphs designated as (3), the second appearing after paragraph (5). -/
 noncomputable def f_ebcc925103a5 : Fault := { id := "ebcc925103a5", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s16274a», "d/3", some 25⟩, words := "Nontechnical nuclear research. The term “nontechnical nuclear research” means", evidence := .reading "Nontechnical nuclear research. The term “nontechnical nuclear research” means" "Subsection (d) contains two paragraphs designated as (3), the second appearing after paragraph (5).", note := "Subsection (d) contains two paragraphs designated as (3), the second appearing after paragraph (5)." }
+/-- /us/usc/t42/s17114/c/2/F: 1 So in original. There are two subpars. (F). -/
+noncomputable def f_6d547c387757 : Fault := { id := "6d547c387757", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s17114», "c/2/F", some 14⟩, words := "", evidence := .compilerNote "1 So in original. There are two subpars. (F).", note := "1 So in original. There are two subpars. (F)." }
 /-- /us/usc/t42/s290aa/d/26: 1 So in original. Two pars. (26) have been enacted. -/
 noncomputable def f_98cfda9f8cc0 : Fault := { id := "98cfda9f8cc0", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s290aa», "d/26", some 45⟩, words := "", evidence := .compilerNote "1 So in original. Two pars. (26) have been enacted.", note := "1 So in original. Two pars. (26) have been enacted." }
 /-- /us/usc/t42/s401/g/1/A/i: 2 So in original. Two cls. (i) and (ii) have been enacted. -/
 noncomputable def f_81b8ec9ca73b : Fault := { id := "81b8ec9ca73b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s401», "g/1/A/i", some 22⟩, words := "", evidence := .compilerNote "2 So in original. Two cls. (i) and (ii) have been enacted.", note := "2 So in original. Two cls. (i) and (ii) have been enacted." }
+/-- /us/usc/t42/s6309/b/3: 1 So in original. Probably should be designated “(4)”. -/
+noncomputable def f_5be72fd8b920 : Fault := { id := "5be72fd8b920", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s6309», "b/3", some 8⟩, words := "", evidence := .compilerNote "1 So in original. Probably should be designated “(4)”.", note := "1 So in original. Probably should be designated “(4)”." }
 /-- /us/usc/t42/s6311/22: 2 So in original. Two pars. (22) have been enacted. -/
 noncomputable def f_65cb77557c83 : Fault := { id := "65cb77557c83", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s6311», "22", some 107⟩, words := "", evidence := .compilerNote "2 So in original. Two pars. (22) have been enacted.", note := "2 So in original. Two pars. (22) have been enacted." }
 /-- /us/usc/t42/s6991e/d/2/D: 2 So in original. Two subpars. (D) have been enacted. -/
 noncomputable def f_035915e2fdf1 : Fault := { id := "035915e2fdf1", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s6991e», "d/2/D", some 12⟩, words := "", evidence := .compilerNote "2 So in original. Two subpars. (D) have been enacted.", note := "2 So in original. Two subpars. (D) have been enacted." }
 /-- /us/usc/t42/s7545/c/4/C/v: 3 So in original. Two cls. (v) have been enacted. -/
 noncomputable def f_50373e6ccf3f : Fault := { id := "50373e6ccf3f", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T42.«s7545», "c/4/C/v", some 52⟩, words := "", evidence := .compilerNote "3 So in original. Two cls. (v) have been enacted.", note := "3 So in original. Two cls. (v) have been enacted." }
+/-- /us/usc/t43/s1331/r: 5 So in original. Another subsec. (r) is set out following subsec. (q). -/
+noncomputable def f_44dcc83ba7a7 : Fault := { id := "44dcc83ba7a7", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T43.«s1331», "r", some 29⟩, words := "", evidence := .compilerNote "5 So in original. Another subsec. (r) is set out following subsec. (q).", note := "5 So in original. Another subsec. (r) is set out following subsec. (q)." }
+/-- /us/usc/t44/s3554/b/5/A: 1 So in original. Section 3505 contains two subsecs. (c). -/
+noncomputable def f_a51d6eeb003a : Fault := { id := "a51d6eeb003a", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T44.«s3554», "b/5/A", some 48⟩, words := "", evidence := .compilerNote "1 So in original. Section 3505 contains two subsecs. (c).", note := "1 So in original. Section 3505 contains two subsecs. (c)." }
 /-- /us/usc/t5/s5373/a/4: 2 So in original. Two pars. (4) have been enacted. -/
 noncomputable def f_97b839c47241 : Fault := { id := "97b839c47241", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s5373», "a/4", some 4⟩, words := "", evidence := .compilerNote "2 So in original. Two pars. (4) have been enacted.", note := "2 So in original. Two pars. (4) have been enacted." }
 /-- /us/usc/t5/s604/a/6: 1 So in original. Two pars. (6) have been enacted. -/
@@ -125,6 +159,8 @@ noncomputable def f_53f581a6194b : Fault := { id := "53f581a6194b", kind := .dup
 noncomputable def f_f6cb6fc26a16 : Fault := { id := "f6cb6fc26a16", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s8339», "s", some 127⟩, words := "", evidence := .compilerNote "1 So in original. Two subsecs. (s) have been enacted.", note := "1 So in original. Two subsecs. (s) have been enacted." }
 /-- /us/usc/t5/s8411/i: 2 So in original. Two subsecs. (i) have been enacted. -/
 noncomputable def f_38480d03cde7 : Fault := { id := "38480d03cde7", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T5.«s8411», "i", some 46⟩, words := "", evidence := .compilerNote "2 So in original. Two subsecs. (i) have been enacted.", note := "2 So in original. Two subsecs. (i) have been enacted." }
+/-- /us/usc/t7/s1631/c/5: 3 So in original. Another par. (5) follows par. (4). -/
+noncomputable def f_0fda311272a7 : Fault := { id := "0fda311272a7", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s1631», "c/5", some 45⟩, words := "", evidence := .compilerNote "3 So in original. Another par. (5) follows par. (4).", note := "3 So in original. Another par. (5) follows par. (4)." }
 /-- /us/usc/t7/s4808/a/2: 1 So in original. Two pars. (2) have been enacted. -/
 noncomputable def f_5a3799d7a4a0 : Fault := { id := "5a3799d7a4a0", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T7.«s4808», "a/2", some 2⟩, words := "", evidence := .compilerNote "1 So in original. Two pars. (2) have been enacted.", note := "1 So in original. Two pars. (2) have been enacted." }
 /-- /us/usc/t7/s7517/f/2/C: 1 So in original. Two subpars. (C) have been enacted. -/
@@ -225,58 +261,22 @@ noncomputable def f_29a878c03130 : Fault := { id := "29a878c03130", kind := .dup
 noncomputable def f_d30faabd40e5 : Fault := { id := "d30faabd40e5", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s1862», "d", some 31⟩, words := "d", evidence := .duplicate UsLaw.Usc.T19.«s1862» "d", note := "19 U.S.C. 1862 has two in-force subsections designated (d)." }
 /-- /us/usc/t19/s2463/b/5: 19 U.S.C. 2463(b) has two in-force paragraphs designated (5). -/
 noncomputable def f_801423628c60 : Fault := { id := "801423628c60", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s2463», "b/5", some 29⟩, words := "5", evidence := .duplicate UsLaw.Usc.T19.«s2463» "b/5", note := "19 U.S.C. 2463(b) has two in-force paragraphs designated (5)." }
-/-- /us/usc/t19/s3804/d/3/C/iv: 19 U.S.C. 3804(d)(3)(C) has two in-force clauses designated (iv). -/
-noncomputable def f_fc5735d6b9ac : Fault := { id := "fc5735d6b9ac", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s3804», "d/3/C/iv", some 43⟩, words := "iv", evidence := .duplicate UsLaw.Usc.T19.«s3804» "d/3/C/iv", note := "19 U.S.C. 3804(d)(3)(C) has two in-force clauses designated (iv)." }
-/-- /us/usc/t19/s4206/c: 19 U.S.C. 4206 has two in-force subsections designated (c). -/
-noncomputable def f_5c6ea1eb150b : Fault := { id := "5c6ea1eb150b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T19.«s4206», "c", some 9⟩, words := "c", evidence := .duplicate UsLaw.Usc.T19.«s4206» "c", note := "19 U.S.C. 4206 has two in-force subsections designated (c)." }
-/-- /us/usc/t2/s6634/c/3: Two in-force paragraphs are designated (3) under 2 U.S.C. 6634(c). -/
-noncomputable def f_7837a4dd7e65 : Fault := { id := "7837a4dd7e65", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T2.«s6634», "c/3", some 7⟩, words := "3", evidence := .duplicate UsLaw.Usc.T2.«s6634» "c/3", note := "Two in-force paragraphs are designated (3) under 2 U.S.C. 6634(c)." }
-/-- /us/usc/t20/s4707/d: Two in-force subsections are designated (d) under 20 U.S.C. 4707. -/
-noncomputable def f_c54a14ea51d3 : Fault := { id := "c54a14ea51d3", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T20.«s4707», "d", some 5⟩, words := "d", evidence := .duplicate UsLaw.Usc.T20.«s4707» "d", note := "Two in-force subsections are designated (d) under 20 U.S.C. 4707." }
-/-- /us/usc/t21/s353b/d: Two in-force subsections are designated (d) under 21 U.S.C. 353b. -/
-noncomputable def f_81a381c2c8e2 : Fault := { id := "81a381c2c8e2", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T21.«s353b», "d", some 82⟩, words := "d", evidence := .duplicate UsLaw.Usc.T21.«s353b» "d", note := "Two in-force subsections are designated (d) under 21 U.S.C. 353b." }
-/-- /us/usc/t21/s355/z: Two in-force subsections are designated (z) under 21 U.S.C. 355. -/
-noncomputable def f_83e6bdc70b5c : Fault := { id := "83e6bdc70b5c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T21.«s355», "z", some 655⟩, words := "z", evidence := .duplicate UsLaw.Usc.T21.«s355» "z", note := "Two in-force subsections are designated (z) under 21 U.S.C. 355." }
-/-- /us/usc/t22/s2151n/b: Two in-force subsections are designated (b) under 22 U.S.C. 2151n. -/
-noncomputable def f_d292632196ac : Fault := { id := "d292632196ac", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2151n», "b", some 1⟩, words := "b", evidence := .duplicate UsLaw.Usc.T22.«s2151n» "b", note := "Two in-force subsections are designated (b) under 22 U.S.C. 2151n." }
-/-- /us/usc/t22/s2304/i: Two in-force subsections are designated (i) under 22 U.S.C. 2304. -/
-noncomputable def f_3a47e64dd2d0 : Fault := { id := "3a47e64dd2d0", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2304», "i", some 54⟩, words := "i", evidence := .duplicate UsLaw.Usc.T22.«s2304» "i", note := "Two in-force subsections are designated (i) under 22 U.S.C. 2304." }
-/-- /us/usc/t22/s2460/a/10: Two in-force paragraphs are designated (10) under 22 U.S.C. 2460(a). -/
-noncomputable def f_bda6eb3b24e4 : Fault := { id := "bda6eb3b24e4", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2460», "a/10", some 10⟩, words := "10", evidence := .duplicate UsLaw.Usc.T22.«s2460» "a/10", note := "Two in-force paragraphs are designated (10) under 22 U.S.C. 2460(a)." }
-/-- /us/usc/t22/s262s/b: Two in-force subsections are designated (b) under 22 U.S.C. 262s. -/
-noncomputable def f_14fcd8271d6c : Fault := { id := "14fcd8271d6c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s262s», "b", some 1⟩, words := "b", evidence := .duplicate UsLaw.Usc.T22.«s262s» "b", note := "Two in-force subsections are designated (b) under 22 U.S.C. 262s." }
-/-- /us/usc/t22/s2656f/b/3: Two in-force paragraphs are designated (3) under 22 U.S.C. 2656f(b). -/
-noncomputable def f_acc87aa873cb : Fault := { id := "acc87aa873cb", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2656f», "b/3", some 28⟩, words := "3", evidence := .duplicate UsLaw.Usc.T22.«s2656f» "b/3", note := "Two in-force paragraphs are designated (3) under 22 U.S.C. 2656f(b)." }
-/-- /us/usc/t22/s2656f/b/4: Two in-force paragraphs are designated (4) under 22 U.S.C. 2656f(b). -/
-noncomputable def f_03e8bdd38008 : Fault := { id := "03e8bdd38008", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2656f», "b/4", some 35⟩, words := "4", evidence := .duplicate UsLaw.Usc.T22.«s2656f» "b/4", note := "Two in-force paragraphs are designated (4) under 22 U.S.C. 2656f(b)." }
-/-- /us/usc/t22/s2765/d: Two in-force subsections are designated (d) under 22 U.S.C. 2765. -/
-noncomputable def f_4b1669af9b8c : Fault := { id := "4b1669af9b8c", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s2765», "d", some 24⟩, words := "d", evidence := .duplicate UsLaw.Usc.T22.«s2765» "d", note := "Two in-force subsections are designated (d) under 22 U.S.C. 2765." }
-/-- /us/usc/t22/s7105/f: Two in-force subsections designated (f) under 22 U.S.C. 7105. -/
-noncomputable def f_d1cd4bb5a197 : Fault := { id := "d1cd4bb5a197", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s7105», "f", some 99⟩, words := "f", evidence := .duplicate UsLaw.Usc.T22.«s7105» "f", note := "Two in-force subsections designated (f) under 22 U.S.C. 7105." }
-/-- /us/usc/t22/s8908/e: Two in-force subsections designated (e) under 22 U.S.C. 8908. -/
-noncomputable def f_723ce9c1c0eb : Fault := { id := "723ce9c1c0eb", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T22.«s8908», "e", some 18⟩, words := "e", evidence := .duplicate UsLaw.Usc.T22.«s8908» "e", note := "Two in-force subsections designated (e) under 22 U.S.C. 8908." }
-/-- /us/usc/t25/s1809/c: Two in-force subsections designated (c) under 25 U.S.C. 1809. -/
-noncomputable def f_70bbf49d3559 : Fault := { id := "70bbf49d3559", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s1809», "c", some 5⟩, words := "c", evidence := .duplicate UsLaw.Usc.T25.«s1809» "c", note := "Two in-force subsections designated (c) under 25 U.S.C. 1809." }
-/-- /us/usc/t25/s2206/a/2: Two in-force paragraphs designated (2) under 25 U.S.C. 2206(a). -/
-noncomputable def f_208a82d3a51b : Fault := { id := "208a82d3a51b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s2206», "a/2", some 6⟩, words := "2", evidence := .duplicate UsLaw.Usc.T25.«s2206» "a/2", note := "Two in-force paragraphs designated (2) under 25 U.S.C. 2206(a)." }
-/-- /us/usc/t25/s4131/b/6: Two in-force paragraphs designated (6) under 25 U.S.C. 4131(b). -/
-noncomputable def f_854f8c69632b : Fault := { id := "854f8c69632b", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T25.«s4131», "b/6", some 18⟩, words := "6", evidence := .duplicate UsLaw.Usc.T25.«s4131» "b/6", note := "Two in-force paragraphs designated (6) under 25 U.S.C. 4131(b)." }
-/-- /us/usc/t26/s1202/b/4: Two in-force paragraphs designated (4) under 26 U.S.C. 1202(b). -/
-noncomputable def f_28c4136aed54 : Fault := { id := "28c4136aed54", kind := .duplicateDesignation, site := ⟨UsLaw.Usc.T26.«s1202», "b/4", some 30⟩, words := "4", evidence := .duplicate UsLaw.Usc.T26.«s1202» "b/4", note := "Two in-force paragraphs designated (4) under 26 U.S.C. 1202(b)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_1997f885904d, f_11da8d21df6c, f_833c1d0d8ff8, f_6bd8f6c5637f, f_4a17d3aa4a87, f_2afa26e01988, f_2f5fdc833d17, f_dcc539ec5088, f_c343ad39b681, f_dc08661bef72].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_aacc8287b26f, f_81c22c9d9bfa, f_6fec61945e34, f_d8f3ac7a5670, f_f219c3d5b4f5, f_ab50b9fbc311, f_7cafa1355efc, f_0c575dfa95d3, f_210abc27a7b9, f_adf9ac3a2b3d].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_ebcc925103a5, f_98cfda9f8cc0, f_81b8ec9ca73b, f_65cb77557c83, f_035915e2fdf1, f_50373e6ccf3f, f_97b839c47241, f_20bf5a243649, f_53f581a6194b, f_f6cb6fc26a16].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_38480d03cde7, f_5a3799d7a4a0, f_2927fff05ac6, f_d945af92a26e, f_96bc7cb61e15, f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_d0040371c5c3, f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_9ab72a0dec36, f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_770fcfa3ac03, f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_0904ffb33cda, f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_801423628c60, f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_14fcd8271d6c, f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_1997f885904d, f_11da8d21df6c, f_833c1d0d8ff8, f_6bd8f6c5637f, f_4a17d3aa4a87, f_2afa26e01988, f_2f5fdc833d17, f_dcc539ec5088, f_c343ad39b681, f_dc08661bef72, f_aacc8287b26f, f_81c22c9d9bfa, f_6fec61945e34, f_d8f3ac7a5670, f_f219c3d5b4f5, f_ab50b9fbc311, f_7cafa1355efc, f_0c575dfa95d3, f_210abc27a7b9, f_adf9ac3a2b3d, f_ebcc925103a5, f_98cfda9f8cc0, f_81b8ec9ca73b, f_65cb77557c83, f_035915e2fdf1, f_50373e6ccf3f, f_97b839c47241, f_20bf5a243649, f_53f581a6194b, f_f6cb6fc26a16, f_38480d03cde7, f_5a3799d7a4a0, f_2927fff05ac6, f_d945af92a26e, f_96bc7cb61e15, f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5, f_d0040371c5c3, f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4, f_9ab72a0dec36, f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c, f_770fcfa3ac03, f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466, f_0904ffb33cda, f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5, f_801423628c60, f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4, f_14fcd8271d6c, f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54]
+theorem ok0 : [f_998ae20aa0ce, f_1997f885904d, f_f05220bf7b15, f_0953adcbef5d, f_0984a66d8221, f_11da8d21df6c, f_833c1d0d8ff8, f_6bd8f6c5637f, f_4a17d3aa4a87, f_c7b2fa0363ed].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_2afa26e01988, f_88eceb6ce6ba, f_2f5fdc833d17, f_dcc539ec5088, f_529ad436b663, f_09749e3068df, f_21e2e8bc8411, f_c343ad39b681, f_dc08661bef72, f_aacc8287b26f].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_d3ba93fa3d66, f_3012850a69c2, f_f0fb4ed15e71, f_81c22c9d9bfa, f_6fec61945e34, f_d8f3ac7a5670, f_f219c3d5b4f5, f_ab50b9fbc311, f_7cafa1355efc, f_0c575dfa95d3].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_210abc27a7b9, f_adf9ac3a2b3d, f_584040827e80, f_ebad667de21b, f_ebcc925103a5, f_6d547c387757, f_98cfda9f8cc0, f_81b8ec9ca73b, f_5be72fd8b920, f_65cb77557c83].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_035915e2fdf1, f_50373e6ccf3f, f_44dcc83ba7a7, f_a51d6eeb003a, f_97b839c47241, f_20bf5a243649, f_53f581a6194b, f_f6cb6fc26a16, f_38480d03cde7, f_0fda311272a7].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_5a3799d7a4a0, f_2927fff05ac6, f_d945af92a26e, f_96bc7cb61e15, f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5, f_d0040371c5c3].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4, f_9ab72a0dec36].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c, f_770fcfa3ac03].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466, f_0904ffb33cda].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5, f_801423628c60].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_998ae20aa0ce, f_1997f885904d, f_f05220bf7b15, f_0953adcbef5d, f_0984a66d8221, f_11da8d21df6c, f_833c1d0d8ff8, f_6bd8f6c5637f, f_4a17d3aa4a87, f_c7b2fa0363ed, f_2afa26e01988, f_88eceb6ce6ba, f_2f5fdc833d17, f_dcc539ec5088, f_529ad436b663, f_09749e3068df, f_21e2e8bc8411, f_c343ad39b681, f_dc08661bef72, f_aacc8287b26f, f_d3ba93fa3d66, f_3012850a69c2, f_f0fb4ed15e71, f_81c22c9d9bfa, f_6fec61945e34, f_d8f3ac7a5670, f_f219c3d5b4f5, f_ab50b9fbc311, f_7cafa1355efc, f_0c575dfa95d3, f_210abc27a7b9, f_adf9ac3a2b3d, f_584040827e80, f_ebad667de21b, f_ebcc925103a5, f_6d547c387757, f_98cfda9f8cc0, f_81b8ec9ca73b, f_5be72fd8b920, f_65cb77557c83, f_035915e2fdf1, f_50373e6ccf3f, f_44dcc83ba7a7, f_a51d6eeb003a, f_97b839c47241, f_20bf5a243649, f_53f581a6194b, f_f6cb6fc26a16, f_38480d03cde7, f_0fda311272a7, f_5a3799d7a4a0, f_2927fff05ac6, f_d945af92a26e, f_96bc7cb61e15, f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5, f_d0040371c5c3, f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4, f_9ab72a0dec36, f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c, f_770fcfa3ac03, f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466, f_0904ffb33cda, f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5, f_801423628c60]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5, f_d0040371c5c3, f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4, f_9ab72a0dec36, f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c, f_770fcfa3ac03, f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466, f_0904ffb33cda, f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5, f_801423628c60, f_fc5735d6b9ac, f_5c6ea1eb150b, f_7837a4dd7e65, f_c54a14ea51d3, f_81a381c2c8e2, f_83e6bdc70b5c, f_d292632196ac, f_3a47e64dd2d0, f_bda6eb3b24e4, f_14fcd8271d6c, f_acc87aa873cb, f_03e8bdd38008, f_4b1669af9b8c, f_d1cd4bb5a197, f_723ce9c1c0eb, f_70bbf49d3559, f_208a82d3a51b, f_854f8c69632b, f_28c4136aed54].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_64d86d3f4744, f_7895aaa87810, f_d0ad72a1ab89, f_b030b821696e, f_18b1fddd5af5, f_d0040371c5c3, f_f094be064db0, f_1b2972758e7e, f_b8353bd855a9, f_d991ee0d4cf7, f_ba9e353cd9f5, f_7fc1abbb3295, f_aed989f16407, f_23b8d4da2187, f_21ca27ac9ac4, f_9ab72a0dec36, f_1c40629ee9fb, f_d1fe615c59d6, f_9dd2933a8fe0, f_b2184449dd55, f_5dd6d609011b, f_4243debee751, f_1fce0058c0f4, f_4d8fc642efaf, f_bab2b3665f9c, f_770fcfa3ac03, f_2a5d0cf3b70f, f_dd21a79fe775, f_11202b8841c1, f_1f1bf0ff6084, f_8fd803b89a1f, f_75746eba2435, f_88e552abd3f1, f_f56a5cdf9f33, f_aa3e04193466, f_0904ffb33cda, f_0f899dae3a5b, f_7758946d073e, f_0619f3ee9940, f_e7a12d3b1bcf, f_0cc3b046f064, f_ee862c2da87e, f_b3cb01b545d7, f_29a878c03130, f_d30faabd40e5, f_801423628c60].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.DuplicateDesignation.F0

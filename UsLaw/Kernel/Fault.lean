@@ -4,47 +4,67 @@ import UsLaw.Kernel.Index
 /-!
 # Faults, by logical type
 
-Every fault found in the Code or the CFR has a kind, which places it in one of five families:
+Every fault found in federal law has a kind, which places it in one of five families. Each family answers one question a
+reader asks of a fault, and each kind is a different answer that calls for a different fix:
 
-* **reference**: a cross-reference that cannot be followed (it names nothing, names something repealed, uses the wrong
-  level word, or a regulation cites statutory authority that is gone);
-* **structure**: the numbering itself is broken (two subdivisions with one designation, a skipped designation,
-  a parenthesis never closed);
-* **text**: the words are wrong as written (a typo, a missing or doubled word), including every place the official
-  compiler marks "So in original";
-* **logic**: the rules, read together, cannot all hold (a contradiction, a circular definition, a term used as defined
-  but never defined, a condition that can never be met, numbers that disagree);
-* **currency**: the words still read as live but describe a world that is gone (a deadline long passed, an office or
-  agency that no longer exists under that name, a provision the Supreme Court held unconstitutional that the Code
-  still prints in force).
+* **reference**: does the citation lead where it should? It cites something that does not exist (`danglingRef`),
+  law that is repealed, reserved or moved (`refToInactive`), or something that exists but cannot be the one meant,
+  including the wrong level word ("paragraph (b)" for a subsection) and the provision itself (`wrongReference`);
+* **numbering**: is the law's own numbering sound? Two subdivisions with one designation (`duplicateDesignation`), or a
+  designation skipped (`designationGap`);
+* **wording**: are the words as meant? A slip whose meaning is still clear: a wrong word or word form (`wrongWord`), a
+  word missing (`missingWord`) or extra (`extraWord`), punctuation, capitals or parentheses (`punctuation`), or a figure
+  that disagrees with its own conversion, sum, count, range or words (`figureSlip`);
+* **logic**: read as meant, does the law work? Two rules that cannot both be followed (`contradiction`), a case the rule
+  plainly means to cover that none of its branches reaches (`gap`), a rule, condition or exception that can never apply
+  or never be met (`impossibleRule`), a definition whose meaning cannot be settled because it depends on itself
+  (`circular`), one term with two meanings where both apply (`conflictingDefinition`), words that say the opposite of
+  what the text shows is meant (`invertedRule`);
+* **outdated**: has the law been overtaken? A deadline long passed, still worded as live (`expired`), an office, agency
+  or Act named as current that no longer exists under that name (`staleName`), a provision the Supreme Court held
+  unconstitutional that the Code still prints in force (`heldUnconstitutional`).
 
-Each fault carries `Evidence`. For the reference and structure families the evidence is the official structure itself
-and `Evidence.check` proves the fault (`decide`); for the others it is the official compiler's own note or a quoted
-reading that a reviewer confirmed, which `check` only records.
+How a fault is known is its `Evidence`, not its kind: where the evidence is the official structure, `Evidence.check`
+proves the fault (`decide`); the official compiler's own note ("So in original") and a quoted reading confirmed by a
+second reading are recorded, not proved. Where the faulty words sit is recorded too: `authorityNote` marks a citation in
+a regulation's "Authority" note.
+
+The kinds after `heldUnconstitutional` in `FaultKind` are the earlier layout, still used by the state lists (`States/`)
+until they move to this one. No federal fault uses them: each federal fault file proves it (`FaultKind.current`).
 -/
 
 namespace UsLaw
 
 inductive Family where
-  | reference | structure | text | logic | currency
+  | reference | numbering | wording | logic | outdated
   deriving DecidableEq, Repr, Inhabited
 
 inductive FaultKind where
-  | danglingRef | refToInactive | wrongLevelWord | refToReserved | authorityMissing | authorityInactive
-  | definitionRefMissing | wrongReference
-  | duplicateDesignation | designationGap | unbalancedParens
-  | typo | missingWord | punctuation | compilerFlagged
-  | contradiction | circular | undefinedTerm | impossibleCondition | numericInconsistency | conflictingDefinition
+  | danglingRef | refToInactive | wrongReference
+  | duplicateDesignation | designationGap
+  | wrongWord | missingWord | extraWord | punctuation | figureSlip
+  | contradiction | gap | impossibleRule | circular | conflictingDefinition | invertedRule
   | expired | staleName | heldUnconstitutional
+  -- the earlier layout, used by the state lists only
+  | wrongLevelWord | refToReserved | authorityMissing | authorityInactive | definitionRefMissing
+  | unbalancedParens | typo | compilerFlagged
+  | undefinedTerm | impossibleCondition | numericInconsistency
   deriving DecidableEq, Repr, Inhabited
 
 def FaultKind.family : FaultKind → Family
-  | .danglingRef | .refToInactive | .wrongLevelWord | .refToReserved | .authorityMissing | .authorityInactive
-  | .definitionRefMissing | .wrongReference => .reference
-  | .duplicateDesignation | .designationGap | .unbalancedParens => .structure
-  | .typo | .missingWord | .punctuation | .compilerFlagged => .text
-  | .contradiction | .circular | .undefinedTerm | .impossibleCondition | .numericInconsistency | .conflictingDefinition => .logic
-  | .expired | .staleName | .heldUnconstitutional => .currency
+  | .danglingRef | .refToInactive | .wrongReference
+  | .wrongLevelWord | .refToReserved | .authorityMissing | .authorityInactive | .definitionRefMissing | .undefinedTerm => .reference
+  | .duplicateDesignation | .designationGap => .numbering
+  | .wrongWord | .missingWord | .extraWord | .punctuation | .figureSlip | .unbalancedParens | .typo | .compilerFlagged => .wording
+  | .contradiction | .gap | .impossibleRule | .circular | .conflictingDefinition | .invertedRule
+  | .impossibleCondition | .numericInconsistency => .logic
+  | .expired | .staleName | .heldUnconstitutional => .outdated
+
+/-- Whether a kind belongs to the current layout (and not to the earlier one the state lists still use). -/
+def FaultKind.current : FaultKind → Bool
+  | .wrongLevelWord | .refToReserved | .authorityMissing | .authorityInactive | .definitionRefMissing
+  | .unbalancedParens | .typo | .compilerFlagged | .undefinedTerm | .impossibleCondition | .numericInconsistency => false
+  | _ => true
 
 /-- Whether the parentheses of some words, as characters, fail to balance: outside quotation marks (“...” or "...";
 a quotation keeps its own parentheses, and one never closed runs to the end) a parenthesis closes that was never
@@ -82,7 +102,7 @@ inductive Evidence where
   | parens (chars : List Char)
   /-- the official compiler's note on the enacted words ("So in original. Probably should be ...") -/
   | compilerNote (note : String)
-  /-- a reading of the quoted words, confirmed by a second reviewer against the text -/
+  /-- a reading of the quoted words, confirmed by a second reading against the text -/
   | reading (quote why : String)
   /-- the same term defined, with "means", at `other` too, in an overlapping scope; `why` is the reviewed reading -/
   | overlap (other : Loc) (term why : String)
@@ -124,6 +144,8 @@ structure Fault where
   evidence : Evidence
   /-- one line for a reader -/
   note : String := ""
+  /-- the words are in a regulation's "Authority" note (the statutes it is made under), not in its rules -/
+  authorityNote : Bool := false
   deriving Repr, Inhabited
 
 def Fault.ok (f : Fault) : Bool := f.site.valid && f.evidence.check f.words

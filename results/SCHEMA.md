@@ -7,7 +7,7 @@ are 1 and 0.
 | Column | What it holds |
 |---|---|
 | `id` | the fault's id, stable across builds while the fault stands (the Lean declaration is `f_<id>`) |
-| `family` | reference, structure, text, logic or currency |
+| `family` | reference, numbering, wording, logic or outdated |
 | `kind` | the type of fault within its family (see `summary.csv` and the table on `index.html`) |
 | `basis` | how the fault is known: `proved` (a theorem checked by Lean's kernel from the official structure), `mechanical` (found by a check of the structure, the official compiler's own note or an official table, and not proved), `reading` (found in a reading of the words and confirmed by a second reading; never proved) |
 | `citation` | the provision, as a person cites it (e.g. 42 CFR 410.79(a)) |
@@ -18,6 +18,9 @@ are 1 and 0.
 | `explanation` | what is wrong, in a sentence |
 | `severity` | for faults found in reading: high, medium or low; empty otherwise |
 | `source` | where the fault comes from: a check of the structure (judged on a reading of the words, or on the record alone), the official compiler, an official table, or a reading confirmed by a second reading |
+| `where` | `authority note` when the words are in a regulation's Authority note (the statutes it is made under); empty for its rules |
+| `cause` | for a reference fault, why the citation fails where that is known: `level word` (the right designation at the wrong level), `reserved` (a reserved part or section), `undefined term`, `self-reference`, `no antecedent` |
+| `shape` | the form of a slip or a logic fault: for a figure slip `conversion`, `arithmetic`, `count`, `range` or `words`; `two figures` (two figures for one thing); `parentheses` (a parenthesis never closed or never opened); `grammar` (a wrong word form); `past when written` and `never applies` for an impossible rule; `shares` (shares that cannot add up) |
 | `in_force` | whether the provision is in force in the build's structure (empty when the provision is not in it) |
 | `lean_decl`, `lean_file` | the fault's Lean declaration and the file that holds it |
 | `screen_note` | for logic faults, what a screen of the official text found that makes the fault doubtful: quoted words not in the text, a definition that applies title-wide, a section the regulation itself says expired; empty when nothing was found |

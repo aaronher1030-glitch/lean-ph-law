@@ -1,0 +1,27 @@
+import UsLaw.Kernel.Fault
+import UsLaw.Usc.T12.S7
+import UsLaw.Usc.T16.S12
+import UsLaw.Usc.T20.S7
+import UsLaw.Usc.T42.S2
+
+namespace UsLaw.Faults.Usc.Gap.F0
+open UsLaw
+
+/-- /us/usc/t12/s635i-3/g/2/B: Paragraph (g)(1) requires an annual report, whereas paragraph (g)(2)(B) requires each report to cover offers only during the previous 6-month period, leaving half of each year unreported. -/
+noncomputable def f_1f2c4b226233 : Fault := { id := "1f2c4b226233", kind := .gap, site := ⟨UsLaw.Usc.T12.«s635i–3», "g/2/B", some 67⟩, words := "all principal offers of tied aid credit financing by foreign countries during the previous 6-month period", evidence := .reading "all principal offers of tied aid credit financing by foreign countries during the previous 6-month period" "Paragraph (g)(1) requires an annual report, whereas paragraph (g)(2)(B) requires each report to cover offers only during the previous 6-month period, leaving half of each year unreported.", note := "Paragraph (g)(1) requires an annual report, whereas paragraph (g)(2)(B) requires each report to cover offers only during the previous 6-month period, leaving half of each year unreported." }
+/-- /us/usc/t16/s5502/6/A: Subparagraphs (A) and (B) cover vessels built 'after July 18, 1982' and 'before July 18, 1982', leaving 'length' undefined for a vessel built on July 18, 1982. -/
+noncomputable def f_a5717f325960 : Fault := { id := "a5717f325960", kind := .gap, site := ⟨UsLaw.Usc.T16.«s5502», "6/A", some 9⟩, words := "for any high seas fishing vessel built after July 18, 1982,", evidence := .reading "for any high seas fishing vessel built after July 18, 1982," "Subparagraphs (A) and (B) cover vessels built 'after July 18, 1982' and 'before July 18, 1982', leaving 'length' undefined for a vessel built on July 18, 1982.", note := "Subparagraphs (A) and (B) cover vessels built 'after July 18, 1982' and 'before July 18, 1982', leaving 'length' undefined for a vessel built on July 18, 1982." }
+/-- /us/usc/t20/s6335/c/1/C/v: Clause (iv) ends at 93,810, inclusive, while clause (v) applies only to children in excess of 93,811, leaving the 93,811th child uncounted. -/
+noncomputable def f_ef9e132b3f31 : Fault := { id := "ef9e132b3f31", kind := .gap, site := ⟨UsLaw.Usc.T20.«s6335», "c/1/C/v", some 24⟩, words := "the number of such children in excess of 93,811 in such population, multiplied by 3.0.", evidence := .reading "the number of such children in excess of 93,811 in such population, multiplied by 3.0." "Clause (iv) ends at 93,810, inclusive, while clause (v) applies only to children in excess of 93,811, leaving the 93,811th child uncounted.", note := "Clause (iv) ends at 93,810, inclusive, while clause (v) applies only to children in excess of 93,811, leaving the 93,811th child uncounted." }
+/-- /us/usc/t20/s6337/d/1/A/iii/V: Subclause (IV) ends at 93,810 inclusive while subclause (V) begins in excess of 93,811, leaving the 93,811th child uncounted. -/
+noncomputable def f_ffa34716ca03 : Fault := { id := "ffa34716ca03", kind := .gap, site := ⟨UsLaw.Usc.T20.«s6337», "d/1/A/iii/V", some 42⟩, words := "the number of such children in excess of 93,811 in such population, multiplied by 3.0.", evidence := .reading "the number of such children in excess of 93,811 in such population, multiplied by 3.0." "Subclause (IV) ends at 93,810 inclusive while subclause (V) begins in excess of 93,811, leaving the 93,811th child uncounted.", note := "Subclause (IV) ends at 93,810 inclusive while subclause (V) begins in excess of 93,811, leaving the 93,811th child uncounted." }
+/-- /us/usc/t42/s12747/b/3: Before July 11, 2026, participating jurisdictions receive allocations if allocated $750,000 or more, or less than $500,000, creating an unexplained gap where those allocated between $500,000 and $749, -/
+noncomputable def f_6cd7ab600a6c : Fault := { id := "6cd7ab600a6c", kind := .gap, site := ⟨UsLaw.Usc.T42.«s12747», "b/3", some 14⟩, words := "participating jurisdictions (other than consortia that fail to renew the membership of all of their member jurisdictions) that are allocated an amount less than $500,000 before July 11, 2026", evidence := .reading "participating jurisdictions (other than consortia that fail to renew the membership of all of their member jurisdictions) that are allocated an amount less than $500,000 before July 11, 2026" "Before July 11, 2026, participating jurisdictions receive allocations if allocated $750,000 or more, or less than $500,000, creating an unexplained gap where those allocated between $500,000 and $749,999 receive nothing while those with less than $500,000 do.", note := "Before July 11, 2026, participating jurisdictions receive allocations if allocated $750,000 or more, or less than $500,000, creating an unexplained gap where those allocated between $500,000 and $749,999 receive nothing while those with less than $500,000 do." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_1f2c4b226233, f_a5717f325960, f_ef9e132b3f31, f_ffa34716ca03, f_6cd7ab600a6c].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_1f2c4b226233, f_a5717f325960, f_ef9e132b3f31, f_ffa34716ca03, f_6cd7ab600a6c]
+/-- Every fault in this file is of a kind in the current layout. -/
+theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
+
+end UsLaw.Faults.Usc.Gap.F0
