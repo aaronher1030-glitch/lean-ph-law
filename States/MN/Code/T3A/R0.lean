@@ -1,0 +1,76 @@
+import States.MN.Code.T3.S0
+import States.MN.Code.T352.S0
+import States.MN.Code.T356.S0
+import States.MN.Code.T3A.S0
+import States.MN.Code.T518.S0
+
+namespace States.MN.Code.T3A.Refs0
+open UsLaw States.MN.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s3A.01», "1a/a", some 2⟩, ⟨T356.«s356.214», "", none⟩⟩,
+  ⟨⟨«s3A.01», "1a/a", some 2⟩, ⟨T356.«s356.215», "18", some 91⟩⟩,
+  ⟨⟨«s3A.01», "1a/a", some 2⟩, ⟨T356.«s356.215», "8", some 39⟩⟩,
+  ⟨⟨«s3A.01», "1a/b", some 3⟩, ⟨T356.«s356.461», "", none⟩⟩,
+  ⟨⟨«s3A.01», "1a/b", some 3⟩, ⟨T356.«s356.215», "8", some 39⟩⟩,
+  ⟨⟨«s3A.01», "1b", some 4⟩, ⟨«s3A.03», "1", some 0⟩⟩,
+  ⟨⟨«s3A.01», "6", some 12⟩, ⟨T352.«s352.03», "5", some 31⟩⟩,
+  ⟨⟨«s3A.01», "10/c", some 22⟩, ⟨T3.«s3.099», "3", some 2⟩⟩,
+  ⟨⟨«s3A.01», "10/c", some 22⟩, ⟨T3.«s3.101», "", none⟩⟩,
+  ⟨⟨«s3A.01», "10/c", some 22⟩, ⟨T3.«s3.103», "", none⟩⟩,
+  ⟨⟨«s3A.02», "1/a/4", some 5⟩, ⟨«s3A.03», "", none⟩⟩,
+  ⟨⟨«s3A.02», "1/b", some 6⟩, ⟨T356.«s356.215», "8", some 39⟩⟩,
+  ⟨⟨«s3A.02», "1/b", some 6⟩, ⟨T356.«s356.214», "", none⟩⟩,
+  ⟨⟨«s3A.02», "1/c", some 7⟩, ⟨«s3A.01», "1c", some 5⟩⟩,
+  ⟨⟨«s3A.02», "1b/b", some 13⟩, ⟨T352.«s352.116», "1a", some 4⟩⟩,
+  ⟨⟨«s3A.02», "5/a", some 25⟩, ⟨«s3A.04», "1", some 0⟩⟩,
+  ⟨⟨«s3A.02», "5/c", some 27⟩, ⟨«s3A.04», "1", some 0⟩⟩,
+  ⟨⟨«s3A.02», "5/d", some 28⟩, ⟨«s3A.04», "1", some 0⟩⟩,
+  ⟨⟨«s3A.02», "6", some 29⟩, ⟨T356.«s356.415», "", none⟩⟩,
+  ⟨⟨«s3A.02», "7", some 30⟩, ⟨T352.«s352.115», "7a", some 18⟩⟩,
+  ⟨⟨«s3A.02», "1/a/4", some 5⟩, ⟨«s3A.02», "1/a/2", some 3⟩⟩,
+  ⟨⟨«s3A.02», "1/c", some 7⟩, ⟨«s3A.02», "1b", some 11⟩⟩,
+  ⟨⟨«s3A.02», "1b/a", some 12⟩, ⟨«s3A.02», "1", some 0⟩⟩,
+  ⟨⟨«s3A.02», "1b/a", some 12⟩, ⟨«s3A.02», "1/b", some 6⟩⟩,
+  ⟨⟨«s3A.02», "1b/b", some 13⟩, ⟨«s3A.02», "1b/a", some 12⟩⟩,
+  ⟨⟨«s3A.02», "1b/c", some 14⟩, ⟨«s3A.02», "1b/a", some 12⟩⟩,
+  ⟨⟨«s3A.02», "4/3", some 21⟩, ⟨«s3A.02», "4/2", some 20⟩⟩,
+  ⟨⟨«s3A.02», "5/a", some 25⟩, ⟨«s3A.02», "5/b", some 26⟩⟩,
+  ⟨⟨«s3A.02», "5/c", some 27⟩, ⟨«s3A.02», "5/a", some 25⟩⟩,
+  ⟨⟨«s3A.02», "5/d", some 28⟩, ⟨«s3A.02», "5/a", some 25⟩⟩,
+  ⟨⟨«s3A.021», "1", some 0⟩, ⟨T518.«s518.58», "4/a/5", some 12⟩⟩,
+  ⟨⟨«s3A.021», "1", some 0⟩, ⟨T518.«s518.58», "4", some 6⟩⟩,
+  ⟨⟨«s3A.021», "2", some 1⟩, ⟨T356.«s356.214», "", none⟩⟩,
+  ⟨⟨«s3A.021», "2", some 1⟩, ⟨T356.«s356.30», "", none⟩⟩,
+  ⟨⟨«s3A.021», "3", some 2⟩, ⟨«s3A.02», "5", some 24⟩⟩,
+  ⟨⟨«s3A.021», "2", some 1⟩, ⟨«s3A.021», "1", some 0⟩⟩,
+  ⟨⟨«s3A.021», "3", some 2⟩, ⟨«s3A.021», "1", some 0⟩⟩,
+  ⟨⟨«s3A.03», "2/a", some 5⟩, ⟨T352.«s352.22», "2", some 1⟩⟩,
+  ⟨⟨«s3A.03», "2/d", some 8⟩, ⟨T356.«s356.59», "2", some 1⟩⟩,
+  ⟨⟨«s3A.03», "2/d", some 8⟩, ⟨T352.«s352.23», "d", some 7⟩⟩,
+  ⟨⟨«s3A.03», "2/e", some 9⟩, ⟨T356.«s356.311», "b", some 3⟩⟩,
+  ⟨⟨«s3A.03», "3/b", some 13⟩, ⟨«s3A.115», "b", some 1⟩⟩,
+  ⟨⟨«s3A.03», "2/b", some 6⟩, ⟨«s3A.03», "2/a", some 5⟩⟩,
+  ⟨⟨«s3A.03», "2/c", some 7⟩, ⟨«s3A.03», "2/a", some 5⟩⟩,
+  ⟨⟨«s3A.04», "1/b", some 2⟩, ⟨«s3A.02», "4", some 18⟩⟩,
+  ⟨⟨«s3A.04», "2/b", some 11⟩, ⟨«s3A.02», "4", some 18⟩⟩,
+  ⟨⟨«s3A.04», "2a", some 14⟩, ⟨T356.«s356.415», "", none⟩⟩,
+  ⟨⟨«s3A.04», "4/b", some 18⟩, ⟨«s3A.03», "2/a", some 5⟩⟩,
+  ⟨⟨«s3A.04», "1/a", some 1⟩, ⟨«s3A.02», "5/c", some 27⟩⟩,
+  ⟨⟨«s3A.04», "2/c", some 12⟩, ⟨«s3A.04», "2/a/1", some 8⟩⟩,
+  ⟨⟨«s3A.05», "a", some 0⟩, ⟨«s3A.04», "", none⟩⟩,
+  ⟨⟨«s3A.07», "a", some 0⟩, ⟨«s3A.17», "", none⟩⟩,
+  ⟨⟨«s3A.07», "a", some 0⟩, ⟨«s3A.07», "b", some 1⟩⟩,
+  ⟨⟨«s3A.07», "c", some 2⟩, ⟨«s3A.07», "b", some 1⟩⟩,
+  ⟨⟨«s3A.115», "a", some 0⟩, ⟨«s3A.17», "", none⟩⟩,
+  ⟨⟨«s3A.115», "b", some 1⟩, ⟨«s3A.03», "3", some 11⟩⟩,
+  ⟨⟨«s3A.115», "c", some 2⟩, ⟨«s3A.02», "6", some 29⟩⟩,
+  ⟨⟨«s3A.115», "c", some 2⟩, ⟨T356.«s356.415», "", none⟩⟩,
+  ⟨⟨«s3A.13», "a", some 0⟩, ⟨T356.«s356.401», "", none⟩⟩,
+  ⟨⟨«s3A.15», "", none⟩, ⟨«s3A.01», "", none⟩⟩,
+  ⟨⟨«s3A.15», "", none⟩, ⟨«s3A.13», "", none⟩⟩,
+  ⟨⟨«s3A.17», "2", some 3⟩, ⟨T356.«s356.415», "", none⟩⟩,
+  ⟨⟨«s3A.17», "1/b", some 2⟩, ⟨«s3A.17», "2", some 3⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Code.T3A.Refs0

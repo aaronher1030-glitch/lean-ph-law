@@ -121,6 +121,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 
 | State | Sections | References proved | Rules | Reference | Structure | Text | Logic | Currency | Results |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | Virginia | 33,702 | 58,745 | 187,317 | 301 | 20 | 631 | 48 | 150 | [va](results/states/va/) |
 
 <!-- states:end -->

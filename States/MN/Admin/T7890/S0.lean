@@ -1,0 +1,23 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.MN.Admin.T7890
+open UsLaw
+
+noncomputable def «s7890.0100» : Sec := ⟨"/us/mn/admin/t7890/s7890.0100", .inForce, [("1", .inForce), ("1a", .inForce), ("2", .inForce), ("2a", .inForce), ("2b", .inForce), ("3", .inForce), ("3a", .inForce), ("3b", .repealed), ("3c", .inForce), ("3d", .renumbered), ("3e", .inForce), ("3f", .inForce), ("4", .inForce), ("4/A", .inForce), ("4/B", .inForce), ("4/C", .inForce), ("5", .inForce), ("5a", .inForce), ("6", .inForce), ("7", .inForce), ("7a", .inForce), ("7b", .inForce), ("7c", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("10a", .inForce), ("10b", .inForce), ("10c", .inForce), ("10d", .inForce), ("10e", .inForce), ("10f", .inForce), ("10g", .inForce), ("10h", .inForce), ("11", .inForce), ("11a", .inForce), ("11b", .inForce), ("11c", .inForce), ("11d", .inForce), ("12", .repealed), ("12a", .inForce), ("12b", .inForce), ("13", .inForce), ("13a", .inForce), ("13a/A", .inForce), ("13a/A/1", .inForce), ("13a/A/1/a", .inForce), ("13a/A/1/b", .inForce), ("13a/A/1/c", .inForce), ("13a/A/2", .inForce), ("13a/A/3", .inForce), ("13a/A/4", .inForce), ("13a/B", .inForce), ("13a/C", .inForce), ("13a/D", .inForce), ("13a/E", .inForce), ("13b", .repealed), ("13c", .inForce), ("14", .inForce), ("14a", .inForce), ("14b", .repealed), ("14c", .inForce), ("14d", .inForce), ("14e", .inForce), ("14f", .inForce), ("14g", .inForce), ("15", .inForce), ("15a", .inForce), ("15b", .inForce), ("15c", .inForce), ("16", .inForce), ("16a", .inForce), ("16b", .inForce), ("17", .inForce), ("18", .inForce), ("18a", .inForce), ("19", .inForce), ("19a", .inForce), ("20", .inForce), ("21", .inForce)]⟩
+noncomputable def «s7890.0110» : Sec := ⟨"/us/mn/admin/t7890/s7890.0110", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/A", .inForce), ("3/B", .inForce), ("3/C", .inForce), ("3/D", .inForce), ("4", .inForce), ("4/A", .inForce), ("4/B", .inForce), ("4/C", .inForce), ("4/D", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/A", .inForce), ("7/B", .inForce), ("7/C", .inForce), ("7/D", .inForce), ("7/E", .inForce), ("7a", .inForce), ("7a/A", .inForce), ("7a/B", .inForce), ("7a/B/1", .inForce), ("7a/B/2", .inForce), ("7a/B/3", .inForce), ("7a/C", .inForce), ("7a/C/1", .inForce), ("7a/C/2", .inForce), ("7a/C/3", .inForce), ("7a/C/4", .inForce), ("7b", .inForce), ("7b/A", .inForce), ("7b/B", .inForce), ("7b/C", .inForce), ("7c", .inForce), ("7c/A", .inForce), ("7c/B", .inForce), ("7c/C", .inForce), ("7c/D", .inForce), ("8", .inForce), ("8a", .inForce), ("8a/A", .inForce), ("8a/B", .inForce), ("8a/C", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("11/A", .inForce), ("11/B", .inForce), ("11/B/1", .inForce), ("11/B/2", .inForce), ("11/B/3", .inForce), ("11/B/4", .inForce), ("11/B/5", .inForce), ("11/B/6", .inForce), ("11/B/7", .inForce), ("11/B/8", .inForce), ("11/B/9", .inForce), ("11/B/10", .inForce), ("12", .inForce), ("12/A", .inForce), ("12/B", .inForce), ("12/C", .inForce), ("13", .inForce)]⟩
+noncomputable def «s7890.0120» : Sec := ⟨"/us/mn/admin/t7890/s7890.0120", .inForce, [("1", .inForce), ("1/A", .inForce), ("1/B", .inForce), ("1a", .inForce), ("2", .repealed), ("3", .inForce)]⟩
+noncomputable def «s7890.0130» : Sec := ⟨"/us/mn/admin/t7890/s7890.0130", .inForce, [("1", .inForce), ("1/A", .inForce), ("1/B", .inForce), ("2", .inForce)]⟩
+noncomputable def «s7890.0140» : Sec := ⟨"/us/mn/admin/t7890/s7890.0140", .inForce, [("1", .inForce), ("2", .repealed), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/A", .inForce), ("5/B", .inForce), ("5/C", .inForce), ("5/D", .inForce), ("5/E", .inForce), ("5/F", .inForce), ("5/G", .inForce), ("6", .inForce), ("7", .repealed), ("7a", .inForce), ("8", .repealed), ("9", .repealed), ("10", .inForce)]⟩
+noncomputable def «s7890.0150» : Sec := ⟨"/us/mn/admin/t7890/s7890.0150", .inForce, []⟩
+noncomputable def «s7890.0160» : Sec := ⟨"/us/mn/admin/t7890/s7890.0160", .inForce, [("A", .inForce), ("B", .inForce), ("C", .inForce), ("D", .inForce), ("E", .inForce), ("F", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s7890.0100», «s7890.0110», «s7890.0120», «s7890.0130», «s7890.0140», «s7890.0150», «s7890.0160»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/mn/admin/t7890/s7890.", "", "", secs,
+  [⟨"0100", ["0100"]⟩, ⟨"0110", ["0110"]⟩, ⟨"0120", ["0120"]⟩, ⟨"0130", ["0130"]⟩, ⟨"0140", ["0140"]⟩, ⟨"0150", ["0150"]⟩, ⟨"0160", ["0160"]⟩], by decide +kernel⟩
+end S0
+
+end States.MN.Admin.T7890

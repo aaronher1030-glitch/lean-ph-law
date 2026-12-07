@@ -1,0 +1,33 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.MN.Code.T424B
+open UsLaw
+
+noncomputable def «s424B.001» : Sec := ⟨"/us/mn/code/t424B/s424B.001", .inForce, []⟩
+noncomputable def «s424B.01» : Sec := ⟨"/us/mn/code/t424B/s424B.01", .inForce, [("1", .inForce), ("2", .inForce), ("2a", .inForce), ("3", .inForce), ("3a", .inForce), ("3b", .inForce), ("3c", .inForce), ("3d", .inForce), ("3e", .inForce), ("3f", .inForce), ("3g", .inForce), ("3g/a", .inForce), ("3g/a/1", .inForce), ("3g/a/2", .inForce), ("3g/a/3", .inForce), ("3g/b", .inForce), ("3h", .inForce), ("3i", .inForce), ("3i/1", .inForce), ("3i/1/i", .inForce), ("3i/1/ii", .inForce), ("3i/1/iii", .inForce), ("3i/2", .inForce), ("3j", .inForce), ("3j/a", .inForce), ("3j/b", .inForce), ("3j/c", .inForce), ("4", .inForce), ("4a", .inForce), ("5", .inForce), ("5a", .inForce), ("5b", .inForce), ("5c", .inForce), ("5d", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s424B.02» : Sec := ⟨"/us/mn/code/t424B/s424B.02", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce)]⟩
+noncomputable def «s424B.03» : Sec := ⟨"/us/mn/code/t424B/s424B.03", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s424B.04» : Sec := ⟨"/us/mn/code/t424B/s424B.04", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s424B.05» : Sec := ⟨"/us/mn/code/t424B/s424B.05", .inForce, []⟩
+noncomputable def «s424B.06» : Sec := ⟨"/us/mn/code/t424B/s424B.06", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce)]⟩
+noncomputable def «s424B.07» : Sec := ⟨"/us/mn/code/t424B/s424B.07", .inForce, []⟩
+noncomputable def «s424B.08» : Sec := ⟨"/us/mn/code/t424B/s424B.08", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s424B.09» : Sec := ⟨"/us/mn/code/t424B/s424B.09", .inForce, []⟩
+noncomputable def «s424B.10» : Sec := ⟨"/us/mn/code/t424B/s424B.10", .inForce, [("1", .repealed), ("1a", .inForce), ("1b", .inForce), ("1b/a", .inForce), ("1b/b", .inForce), ("1b/b/1", .inForce), ("1b/b/2", .inForce), ("1b/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «s424B.11» : Sec := ⟨"/us/mn/code/t424B/s424B.11", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s424B.12» : Sec := ⟨"/us/mn/code/t424B/s424B.12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s424B.13» : Sec := ⟨"/us/mn/code/t424B/s424B.13", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/1", .inForce), ("1/b/2", .inForce), ("1/b/3", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/1/i", .inForce), ("2/1/ii", .inForce), ("2/1/iii", .inForce), ("2/1/iv", .inForce), ("2/1/v", .inForce), ("2/1/vi", .inForce), ("2/1/vii", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("2/5", .inForce), ("2/6", .inForce), ("2/7", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/a/1", .inForce), ("5/a/2", .inForce), ("5/b", .inForce), ("5/b/1", .inForce), ("5/b/2", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/a/1", .inForce), ("6/a/2", .inForce), ("6/a/3", .inForce), ("6/b", .inForce), ("6/b/1", .inForce), ("6/b/2", .inForce), ("6/b/2/i", .inForce), ("6/b/2/ii", .inForce), ("6/b/2/iii", .inForce), ("6/b/3", .inForce), ("6/b/3/i", .inForce), ("6/b/3/ii", .inForce), ("6/b/4", .inForce), ("6/b/4/i", .inForce), ("6/b/4/ii", .inForce), ("6/b/4/iii", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/2/i", .inForce), ("7/2/ii", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/2", .inForce), ("8/3", .inForce), ("8/4", .inForce), ("8/5", .inForce), ("8/6", .inForce), ("9", .inForce), ("10", .inForce), ("10/a", .inForce), ("10/b", .inForce)]⟩
+noncomputable def «s424B.20» : Sec := ⟨"/us/mn/code/t424B/s424B.20", .repealed, []⟩
+noncomputable def «s424B.21» : Sec := ⟨"/us/mn/code/t424B/s424B.21", .repealed, []⟩
+noncomputable def «s424B.22» : Sec := ⟨"/us/mn/code/t424B/s424B.22", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/a/1", .inForce), ("1/a/2", .inForce), ("1/b", .inForce), ("1a", .inForce), ("1a/a", .inForce), ("1a/b", .inForce), ("1a/b/1", .inForce), ("1a/b/2", .inForce), ("1a/b/3", .inForce), ("1a/b/4", .inForce), ("1a/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/b/1", .inForce), ("3/b/2", .inForce), ("3/c", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/a/1", .inForce), ("5/a/2", .inForce), ("5/a/3", .inForce), ("5/a/4", .inForce), ("5/b", .inForce), ("5/b/1", .inForce), ("5/b/2", .inForce), ("5/b/3", .inForce), ("5/c", .inForce), ("6", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/a/1", .inForce), ("7/a/2", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("7/d", .inForce), ("7/e", .inForce), ("7/f", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce), ("8/c", .inForce), ("8/d", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/a/1", .inForce), ("9/a/2", .inForce), ("9/a/3", .inForce), ("9/a/4", .inForce), ("9/b", .inForce), ("9/b/1", .inForce), ("9/b/2", .inForce), ("9/c", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("12/1", .inForce), ("12/2", .inForce), ("12/3", .inForce), ("12/4", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s424B.001», «s424B.01», «s424B.02», «s424B.03», «s424B.04», «s424B.05», «s424B.06», «s424B.07», «s424B.08», «s424B.09», «s424B.10», «s424B.11», «s424B.12», «s424B.13», «s424B.20», «s424B.21», «s424B.22»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/mn/code/t424B/s424B.", "", "", secs,
+  [⟨"001", ["001"]⟩, ⟨"01", ["01"]⟩, ⟨"02", ["02"]⟩, ⟨"03", ["03"]⟩, ⟨"04", ["04"]⟩, ⟨"05", ["05"]⟩, ⟨"06", ["06"]⟩, ⟨"07", ["07"]⟩, ⟨"08", ["08"]⟩, ⟨"09", ["09"]⟩, ⟨"10", ["10"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩, ⟨"22", ["22"]⟩], by decide +kernel⟩
+end S0
+
+end States.MN.Code.T424B

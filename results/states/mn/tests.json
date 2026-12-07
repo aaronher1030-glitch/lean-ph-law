@@ -1,0 +1,97 @@
+{
+ "structure_rederived": {
+  "sections": 43750,
+  "agree": 42376,
+  "share": 0.9686,
+  "examples": [
+   "/us/mn/admin/t7001/s7001.1060",
+   "/us/mn/admin/t4717/s4717.7860",
+   "/us/mn/code/t152/s152.02",
+   "/us/mn/admin/t7864/s7864.0235",
+   "/us/mn/code/t256B/s256B.06",
+   "/us/mn/admin/t7005/s7005.0100",
+   "/us/mn/admin/t4653/s4653.0100",
+   "/us/mn/code/t609A/s609A.015",
+   "/us/mn/code/t121A/s121A.642",
+   "/us/mn/admin/t7890/s7890.0100"
+  ]
+ },
+ "quote_fidelity": {
+  "quotes": 290049,
+  "found": 280159,
+  "share": 0.9659
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 2925,
+   "judged_fault": 720
+  },
+  "ref-to-inactive": {
+   "candidates": 2524,
+   "judged_fault": 1697
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 209,
+  "judged": {
+   "fault": 164,
+   "intended": 42,
+   "misread": 3
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 5045,
+  "examples": [
+   [
+    "/us/mn/admin/t1105/s1105.1400",
+    "/us/mn/admin/t1105/s1105.1500"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.1500",
+    "/us/mn/admin/t1105/s1105.2900"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.4000",
+    "/us/mn/admin/t1105/s1105.4200"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.4300",
+    "/us/mn/admin/t1105/s1105.5300"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.4700",
+    "/us/mn/admin/t1105/s1105.5300"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.4800",
+    "/us/mn/admin/t1105/s1105.5400"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.5400",
+    "/us/mn/admin/t1105/s1105.5500"
+   ],
+   [
+    "/us/mn/admin/t1105/s1105.6600",
+    "/us/mn/admin/t1105/s1105.6800"
+   ],
+   [
+    "/us/mn/admin/t1230/s1230.0100",
+    "/us/mn/code/t16C/s16C.03"
+   ],
+   [
+    "/us/mn/admin/t1230/s1230.0150",
+    "/us/mn/admin/t1230/s1230.1607"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 21809,
+  "share": 0.4985
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/mn/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "pending the build server"
+ }
+}

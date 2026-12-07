@@ -1,0 +1,87 @@
+import States.MN.Admin.T2100.S0
+import States.MN.Code.T13.S0
+import States.MN.Code.T14.S0
+import States.MN.Code.T145A.S0
+import States.MN.Code.T154.S0
+import States.MN.Code.T155A.S0
+import States.MN.Code.T214.S0
+
+namespace States.MN.Admin.T2100.Refs0
+open UsLaw States.MN.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s2100.0100», "1", some 0⟩, ⟨«s2100.0100», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "1", some 0⟩, ⟨«s2100.9300», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "1a", some 1⟩, ⟨States.MN.Code.T154.«s154.02», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "2", some 2⟩, ⟨States.MN.Code.T154.«s154.11», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "3", some 3⟩, ⟨States.MN.Code.T154.«s154.11», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "", none⟩, ⟨States.MN.Code.T155A.«s155A.26», "", none⟩⟩,
+  ⟨⟨«s2100.0100», "1a", some 1⟩, ⟨«s2100.0100», "4", some 4⟩⟩,
+  ⟨⟨«s2100.2700», "1", some 0⟩, ⟨States.MN.Code.T154.«s154.11», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "1/B/2", some 4⟩, ⟨States.MN.Code.T154.«s154.07», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "1/B/2", some 4⟩, ⟨«s2100.0100», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "1/B/2", some 4⟩, ⟨«s2100.9300», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.2700», "2/A", some 6⟩, ⟨«s2100.2700», "1", some 0⟩⟩,
+  ⟨⟨«s2100.3100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.3350», "", none⟩, ⟨States.MN.Code.T13.«s13.34», "", none⟩⟩,
+  ⟨⟨«s2100.3350», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.3350», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.4000», "", none⟩, ⟨States.MN.Code.T154.«s154.065», "", none⟩⟩,
+  ⟨⟨«s2100.4100», "", none⟩, ⟨States.MN.Code.T154.«s154.065», "", none⟩⟩,
+  ⟨⟨«s2100.5000», "", none⟩, ⟨«s2100.5100», "2", some 14⟩⟩,
+  ⟨⟨«s2100.5000», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.5100», "1/E/7", some 12⟩, ⟨«s2100.8100», "3", some 2⟩⟩,
+  ⟨⟨«s2100.5100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.5500», "2", some 1⟩, ⟨States.MN.Code.T154.«s154.07», "", none⟩⟩,
+  ⟨⟨«s2100.5500», "2", some 1⟩, ⟨«s2100.5100», "", none⟩⟩,
+  ⟨⟨«s2100.5500», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.5500», "1", some 0⟩, ⟨«s2100.5500», "2", some 1⟩⟩,
+  ⟨⟨«s2100.5600», "1", some 0⟩, ⟨«s2100.5100», "2", some 14⟩⟩,
+  ⟨⟨«s2100.5600», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.5700», "1", some 0⟩, ⟨States.MN.Code.T154.«s154.07», "", none⟩⟩,
+  ⟨⟨«s2100.5700», "", none⟩, ⟨States.MN.Code.T14.«s14.388», "", none⟩⟩,
+  ⟨⟨«s2100.5700», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.5700», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.5700», "3/B", some 23⟩, ⟨«s2100.5700», "3/A", some 18⟩⟩,
+  ⟨⟨«s2100.6100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.6200», "", none⟩, ⟨States.MN.Code.T154.«s154.07», "", none⟩⟩,
+  ⟨⟨«s2100.6200», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.6300», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.6400», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.6600», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7000», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7600», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7700», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.7700», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7700», "2", some 1⟩, ⟨«s2100.7700», "1", some 0⟩⟩,
+  ⟨⟨«s2100.7800», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.7900», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.7900», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8000», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8100», "3/A", some 3⟩, ⟨«s2100.8100», "1", some 0⟩⟩,
+  ⟨⟨«s2100.8100», "3/B", some 4⟩, ⟨«s2100.8100», "3/A", some 3⟩⟩,
+  ⟨⟨«s2100.8200», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8400», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8500», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8600», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8700», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8800», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.8800», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.8900», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.9000», "", none⟩, ⟨States.MN.Code.T145A.«s145A.02», "5", some 11⟩⟩,
+  ⟨⟨«s2100.9000», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.9100», "", none⟩, ⟨States.MN.Code.T154.«s154.002», "", none⟩⟩,
+  ⟨⟨«s2100.9100», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.9200», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.9300», "", none⟩, ⟨States.MN.Code.T14.«s14.389», "", none⟩⟩,
+  ⟨⟨«s2100.9300», "", none⟩, ⟨States.MN.Code.T154.«s154.24», "", none⟩⟩,
+  ⟨⟨«s2100.9300», "", none⟩, ⟨States.MN.Code.T214.«s214.06», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Admin.T2100.Refs0

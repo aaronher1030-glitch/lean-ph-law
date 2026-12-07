@@ -1,0 +1,63 @@
+import States.MN.Admin.T1360.S0
+import States.MN.Code.T326B.S0
+
+namespace States.MN.Admin.T1360.Refs0
+open UsLaw States.MN.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s1360.0100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0200», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0200», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0300», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0300», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0700», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0700», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.0900», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.0900», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1000», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1000», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1200», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1200», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1300», "2", some 4⟩, ⟨«s1360.1100», "", none⟩⟩,
+  ⟨⟨«s1360.1300», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1300», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1300», "1/C", some 3⟩, ⟨«s1360.2400», "", none⟩⟩,
+  ⟨⟨«s1360.1400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.1900», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.1900», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2000», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2000», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2400», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2500», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2700», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2700», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.2800», "", none⟩, ⟨«s1360.0300», "1", some 0⟩⟩,
+  ⟨⟨«s1360.2800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.2800», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.3100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.3100», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩,
+  ⟨⟨«s1360.3600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.101», "", none⟩⟩,
+  ⟨⟨«s1360.3600», "", none⟩, ⟨States.MN.Code.T326B.«s326B.151», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Admin.T1360.Refs0

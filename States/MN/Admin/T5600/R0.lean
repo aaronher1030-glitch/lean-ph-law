@@ -1,0 +1,95 @@
+import States.MN.Admin.T5600.S0
+import States.MN.Admin.T5615.S0
+import States.MN.Code.T146.S0
+import States.MN.Code.T147.S0
+import States.MN.Code.T147A.S0
+import States.MN.Code.T147B.S0
+import States.MN.Code.T148.S0
+import States.MN.Code.T16A.S0
+import States.MN.Code.T214.S0
+
+namespace States.MN.Admin.T5600.Refs0
+open UsLaw States.MN.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s5600.0100», "1", some 0⟩, ⟨States.MN.Code.T148.«s148.65», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "1", some 0⟩, ⟨States.MN.Code.T148.«s148.78», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "6", some 5⟩, ⟨States.MN.Code.T147.«s147.091», "1/l", some 29⟩⟩,
+  ⟨⟨«s5600.0100», "7", some 6⟩, ⟨States.MN.Code.T147.«s147.081», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "8", some 7⟩, ⟨States.MN.Code.T147.«s147.091», "1/l", some 29⟩⟩,
+  ⟨⟨«s5600.0100», "9", some 8⟩, ⟨States.MN.Code.T148.«s148.67», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "10", some 9⟩, ⟨States.MN.Code.T147.«s147.081», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "10/B", some 11⟩, ⟨States.MN.Code.T147.«s147.081», "", none⟩⟩,
+  ⟨⟨«s5600.0100», "12", some 13⟩, ⟨States.MN.Code.T147.«s147.091», "1/l", some 29⟩⟩,
+  ⟨⟨«s5600.0100», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "1", some 0⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "3", some 7⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "4", some 8⟩, ⟨T5615.«s5615.0300», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "", none⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0200», "3", some 7⟩, ⟨«s5600.0200», "2", some 1⟩⟩,
+  ⟨⟨«s5600.0300», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0400», "4", some 5⟩, ⟨«s5600.0200», "2/A", some 2⟩⟩,
+  ⟨⟨«s5600.0400», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0400», "", none⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0400», "", none⟩, ⟨States.MN.Code.T147.«s147.03», "", none⟩⟩,
+  ⟨⟨«s5600.0400», "4", some 5⟩, ⟨«s5600.0200», "2/E", some 6⟩⟩,
+  ⟨⟨«s5600.0400», "1", some 0⟩, ⟨«s5600.0400», "4", some 5⟩⟩,
+  ⟨⟨«s5600.0400», "2", some 1⟩, ⟨«s5600.0400», "4", some 5⟩⟩,
+  ⟨⟨«s5600.0400», "2", some 1⟩, ⟨«s5600.0400», "2/A", some 2⟩⟩,
+  ⟨⟨«s5600.0400», "2", some 1⟩, ⟨«s5600.0400», "2/B", some 3⟩⟩,
+  ⟨⟨«s5600.0400», "2/A", some 2⟩, ⟨«s5600.0400», "3", some 4⟩⟩,
+  ⟨⟨«s5600.0400», "4", some 5⟩, ⟨States.MN.Code.T147.«s147.01», "7", some 12⟩⟩,
+  ⟨⟨«s5600.0500», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "1", some 0⟩, ⟨States.MN.Code.T147.«s147.03», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "1", some 0⟩, ⟨«s5600.0400», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "2/E", some 8⟩, ⟨«s5600.0200», "2/C", some 4⟩⟩,
+  ⟨⟨«s5600.0600», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "", none⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "", none⟩, ⟨States.MN.Code.T147.«s147.03», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "", none⟩, ⟨States.MN.Code.T214.«s214.06», "", none⟩⟩,
+  ⟨⟨«s5600.0600», "2/E", some 8⟩, ⟨«s5600.0200», "2/E", some 6⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T16A.«s16A.1285», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T146.«s146.13», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T147A.«s147A.05», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T147B.«s147B.02», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "", none⟩, ⟨States.MN.Code.T214.«s214.06», "", none⟩⟩,
+  ⟨⟨«s5600.0605», "1", some 0⟩, ⟨«s5600.0605», "2", some 1⟩⟩,
+  ⟨⟨«s5600.0605», "1", some 0⟩, ⟨«s5600.0605», "3", some 2⟩⟩,
+  ⟨⟨«s5600.0605», "4", some 3⟩, ⟨«s5600.0605», "2", some 1⟩⟩,
+  ⟨⟨«s5600.0605», "4", some 3⟩, ⟨«s5600.0605», "3", some 2⟩⟩,
+  ⟨⟨«s5600.0605», "6", some 5⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/6", some 19⟩⟩,
+  ⟨⟨«s5600.0605», "9", some 8⟩, ⟨«s5600.0605», "2", some 1⟩⟩,
+  ⟨⟨«s5600.0605», "9", some 8⟩, ⟨«s5600.0605», "3", some 2⟩⟩,
+  ⟨⟨«s5600.0605», "9", some 8⟩, ⟨«s5600.0605», "9/A", some 9⟩⟩,
+  ⟨⟨«s5600.0605», "9/A", some 9⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0605», "9/C", some 11⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0605», "9/E", some 13⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T16A.«s16A.1285», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T146.«s146.13», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T147A.«s147A.05», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T147B.«s147B.02», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "", none⟩, ⟨States.MN.Code.T214.«s214.06», "", none⟩⟩,
+  ⟨⟨«s5600.0610», "1", some 0⟩, ⟨«s5600.0610», "2", some 1⟩⟩,
+  ⟨⟨«s5600.0610», "1", some 0⟩, ⟨«s5600.0610», "3", some 2⟩⟩,
+  ⟨⟨«s5600.0610», "2", some 1⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/1", some 14⟩⟩,
+  ⟨⟨«s5600.0610», "2", some 1⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0610», "3", some 2⟩, ⟨«s5600.0610», "3/A", some 3⟩⟩,
+  ⟨⟨«s5600.0610», "3/B", some 4⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/1", some 14⟩⟩,
+  ⟨⟨«s5600.0610», "3/B", some 4⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0610», "3/D", some 6⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0610», "3/F", some 8⟩, ⟨States.MN.Code.T147.«s147.01», "7/a/2", some 15⟩⟩,
+  ⟨⟨«s5600.0700», "1", some 0⟩, ⟨States.MN.Code.T147.«s147.03», "", none⟩⟩,
+  ⟨⟨«s5600.0700», "2/A", some 2⟩, ⟨«s5600.0200», "2/C", some 4⟩⟩,
+  ⟨⟨«s5600.0700», "3", some 8⟩, ⟨T5615.«s5615.0300», "", none⟩⟩,
+  ⟨⟨«s5600.0700», "", none⟩, ⟨States.MN.Code.T147.«s147.01», "", none⟩⟩,
+  ⟨⟨«s5600.0700», "", none⟩, ⟨States.MN.Code.T147.«s147.02», "", none⟩⟩,
+  ⟨⟨«s5600.0700», "", none⟩, ⟨States.MN.Code.T214.«s214.06», "", none⟩⟩,
+  ⟨⟨«s5600.0700», "2/A", some 2⟩, ⟨«s5600.0200», "2/E", some 6⟩⟩,
+  ⟨⟨«s5600.0700», "2/B", some 3⟩, ⟨«s5600.0700», "1", some 0⟩⟩,
+  ⟨⟨«s5600.0700», "2/C/2", some 6⟩, ⟨«s5600.0700», "1", some 0⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Admin.T5600.Refs0

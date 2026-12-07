@@ -1,0 +1,82 @@
+import States.MN.Admin.T2500.S0
+import States.MN.Admin.T7877.S0
+import States.MN.Admin.T7890.S0
+import States.MN.Admin.T7892.S0
+import States.MN.Code.T148.S0
+import States.MN.Code.T240.S0
+
+namespace States.MN.Admin.T7890.Refs0
+open UsLaw States.MN.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s7890.0100», "3", some 5⟩, ⟨States.MN.Code.T148.«s148.01», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "3", some 5⟩, ⟨States.MN.Code.T148.«s148.108», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "3", some 5⟩, ⟨T2500.«s2500.7010», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "3", some 5⟩, ⟨T2500.«s2500.7080», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "4/C", some 15⟩, ⟨«s7890.0140», "3", some 2⟩⟩,
+  ⟨⟨«s7890.0100», "13a/B", some 52⟩, ⟨«s7890.0140», "7a", some 14⟩⟩,
+  ⟨⟨«s7890.0100», "14a", some 59⟩, ⟨«s7890.0110», "10", some 46⟩⟩,
+  ⟨⟨«s7890.0100», "14e", some 63⟩, ⟨«s7890.0110», "7/C", some 17⟩⟩,
+  ⟨⟨«s7890.0100», "21", some 79⟩, ⟨T7877.«s7877.0175», "8b", some 71⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.13», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.15», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.16», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.19», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0100», "14a", some 59⟩, ⟨«s7890.0100», "13a/A", some 44⟩⟩,
+  ⟨⟨«s7890.0100», "14e", some 63⟩, ⟨«s7890.0100», "13a/A", some 44⟩⟩,
+  ⟨⟨«s7890.0100», "14e", some 63⟩, ⟨«s7890.0100», "13a/D", some 54⟩⟩,
+  ⟨⟨«s7890.0110», "1", some 0⟩, ⟨«s7890.0100», "13a/B", some 52⟩⟩,
+  ⟨⟨«s7890.0110», "1", some 0⟩, ⟨«s7890.0100», "13a/A", some 44⟩⟩,
+  ⟨⟨«s7890.0110», "7/D", some 18⟩, ⟨T7892.«s7892.0120», "5", some 9⟩⟩,
+  ⟨⟨«s7890.0110», "12/B", some 62⟩, ⟨«s7890.0110», "11", some 47⟩⟩,
+  ⟨⟨«s7890.0110», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0110», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0110», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0110», "1", some 0⟩, ⟨«s7890.0100», "13a/D", some 54⟩⟩,
+  ⟨⟨«s7890.0110», "1", some 0⟩, ⟨«s7890.0110», "7/C", some 17⟩⟩,
+  ⟨⟨«s7890.0110», "7c/D", some 39⟩, ⟨«s7890.0110», "7c/C", some 38⟩⟩,
+  ⟨⟨«s7890.0110», "8", some 40⟩, ⟨«s7890.0110», "7a", some 20⟩⟩,
+  ⟨⟨«s7890.0120», "1/B", some 2⟩, ⟨«s7890.0100», "13a/A", some 44⟩⟩,
+  ⟨⟨«s7890.0120», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0120», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0120», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0120», "1/B", some 2⟩, ⟨«s7890.0100», "13a/D", some 54⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.13», "", none⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.15», "", none⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.19», "", none⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0130», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.08», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.13», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.15», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.16», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.19», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0140», "4", some 3⟩, ⟨«s7890.0140», "5", some 4⟩⟩,
+  ⟨⟨«s7890.0140», "6", some 12⟩, ⟨«s7890.0140», "1", some 0⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.13», "", none⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.15», "", none⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.19», "", none⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0150», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "A", some 0⟩, ⟨«s7890.0100», "13a/B", some 52⟩⟩,
+  ⟨⟨«s7890.0160», "C", some 2⟩, ⟨«s7890.0140», "7a", some 14⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.03», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.13», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.15», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.16», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.19», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.23», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "", none⟩, ⟨States.MN.Code.T240.«s240.24», "", none⟩⟩,
+  ⟨⟨«s7890.0160», "A", some 0⟩, ⟨«s7890.0100», "13a/C", some 53⟩⟩,
+  ⟨⟨«s7890.0160», "A", some 0⟩, ⟨«s7890.0100», "13a/D", some 54⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Admin.T7890.Refs0

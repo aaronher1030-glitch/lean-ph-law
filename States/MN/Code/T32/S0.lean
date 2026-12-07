@@ -1,0 +1,154 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.MN.Code.T32
+open UsLaw
+
+noncomputable def «s32.01» : Sec := ⟨"/us/mn/code/t32/s32.01", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed), ("8", .repealed), ("9", .repealed), ("10", .repealed), ("11", .repealed), ("12", .repealed)]⟩
+noncomputable def «s32.02» : Sec := ⟨"/us/mn/code/t32/s32.02", .repealed, []⟩
+noncomputable def «s32.021» : Sec := ⟨"/us/mn/code/t32/s32.021", .repealed, []⟩
+noncomputable def «s32.03» : Sec := ⟨"/us/mn/code/t32/s32.03", .repealed, []⟩
+noncomputable def «s32.04» : Sec := ⟨"/us/mn/code/t32/s32.04", .repealed, []⟩
+noncomputable def «s32.05» : Sec := ⟨"/us/mn/code/t32/s32.05", .repealed, []⟩
+noncomputable def «s32.06» : Sec := ⟨"/us/mn/code/t32/s32.06", .repealed, []⟩
+noncomputable def «s32.07» : Sec := ⟨"/us/mn/code/t32/s32.07", .repealed, []⟩
+noncomputable def «s32.071» : Sec := ⟨"/us/mn/code/t32/s32.071", .repealed, []⟩
+noncomputable def «s32.072» : Sec := ⟨"/us/mn/code/t32/s32.072", .repealed, []⟩
+noncomputable def «s32.073» : Sec := ⟨"/us/mn/code/t32/s32.073", .repealed, []⟩
+noncomputable def «s32.074» : Sec := ⟨"/us/mn/code/t32/s32.074", .repealed, []⟩
+noncomputable def «s32.075» : Sec := ⟨"/us/mn/code/t32/s32.075", .repealed, []⟩
+noncomputable def «s32.076» : Sec := ⟨"/us/mn/code/t32/s32.076", .repealed, []⟩
+noncomputable def «s32.077» : Sec := ⟨"/us/mn/code/t32/s32.077", .repealed, []⟩
+noncomputable def «s32.078» : Sec := ⟨"/us/mn/code/t32/s32.078", .repealed, []⟩
+noncomputable def «s32.08» : Sec := ⟨"/us/mn/code/t32/s32.08", .repealed, []⟩
+noncomputable def «s32.09» : Sec := ⟨"/us/mn/code/t32/s32.09", .repealed, []⟩
+noncomputable def «s32.10» : Sec := ⟨"/us/mn/code/t32/s32.10", .repealed, []⟩
+noncomputable def «s32.101» : Sec := ⟨"/us/mn/code/t32/s32.101", .repealed, []⟩
+noncomputable def «s32.102» : Sec := ⟨"/us/mn/code/t32/s32.102", .repealed, []⟩
+noncomputable def «s32.103» : Sec := ⟨"/us/mn/code/t32/s32.103", .repealed, []⟩
+noncomputable def «s32.104» : Sec := ⟨"/us/mn/code/t32/s32.104", .repealed, []⟩
+noncomputable def «s32.105» : Sec := ⟨"/us/mn/code/t32/s32.105", .repealed, []⟩
+noncomputable def «s32.106» : Sec := ⟨"/us/mn/code/t32/s32.106", .repealed, []⟩
+noncomputable def «s32.11» : Sec := ⟨"/us/mn/code/t32/s32.11", .repealed, []⟩
+noncomputable def «s32.12» : Sec := ⟨"/us/mn/code/t32/s32.12", .repealed, []⟩
+noncomputable def «s32.13» : Sec := ⟨"/us/mn/code/t32/s32.13", .repealed, []⟩
+noncomputable def «s32.14» : Sec := ⟨"/us/mn/code/t32/s32.14", .repealed, []⟩
+noncomputable def «s32.15» : Sec := ⟨"/us/mn/code/t32/s32.15", .repealed, []⟩
+noncomputable def «s32.16» : Sec := ⟨"/us/mn/code/t32/s32.16", .repealed, []⟩
+noncomputable def «s32.17» : Sec := ⟨"/us/mn/code/t32/s32.17", .repealed, []⟩
+noncomputable def «s32.18» : Sec := ⟨"/us/mn/code/t32/s32.18", .repealed, []⟩
+noncomputable def «s32.19» : Sec := ⟨"/us/mn/code/t32/s32.19", .repealed, []⟩
+noncomputable def «s32.20» : Sec := ⟨"/us/mn/code/t32/s32.20", .repealed, []⟩
+noncomputable def «s32.201» : Sec := ⟨"/us/mn/code/t32/s32.201", .repealed, []⟩
+noncomputable def «s32.203» : Sec := ⟨"/us/mn/code/t32/s32.203", .repealed, []⟩
+noncomputable def «s32.204» : Sec := ⟨"/us/mn/code/t32/s32.204", .repealed, []⟩
+noncomputable def «s32.205» : Sec := ⟨"/us/mn/code/t32/s32.205", .repealed, []⟩
+noncomputable def «s32.206» : Sec := ⟨"/us/mn/code/t32/s32.206", .repealed, []⟩
+noncomputable def «s32.207» : Sec := ⟨"/us/mn/code/t32/s32.207", .repealed, []⟩
+noncomputable def «s32.208» : Sec := ⟨"/us/mn/code/t32/s32.208", .repealed, []⟩
+noncomputable def «s32.21» : Sec := ⟨"/us/mn/code/t32/s32.21", .repealed, []⟩
+noncomputable def «s32.211» : Sec := ⟨"/us/mn/code/t32/s32.211", .omitted, []⟩
+noncomputable def «s32.212» : Sec := ⟨"/us/mn/code/t32/s32.212", .repealed, []⟩
+noncomputable def «s32.213» : Sec := ⟨"/us/mn/code/t32/s32.213", .repealed, []⟩
+noncomputable def «s32.22» : Sec := ⟨"/us/mn/code/t32/s32.22", .repealed, []⟩
+noncomputable def «s32.23» : Sec := ⟨"/us/mn/code/t32/s32.23", .repealed, []⟩
+noncomputable def «s32.24» : Sec := ⟨"/us/mn/code/t32/s32.24", .repealed, []⟩
+noncomputable def «s32.25» : Sec := ⟨"/us/mn/code/t32/s32.25", .repealed, []⟩
+noncomputable def «s32.26» : Sec := ⟨"/us/mn/code/t32/s32.26", .renumbered, []⟩
+noncomputable def «s32.27» : Sec := ⟨"/us/mn/code/t32/s32.27", .renumbered, []⟩
+noncomputable def «s32.28» : Sec := ⟨"/us/mn/code/t32/s32.28", .repealed, []⟩
+noncomputable def «s32.29» : Sec := ⟨"/us/mn/code/t32/s32.29", .renumbered, []⟩
+noncomputable def «s32.30» : Sec := ⟨"/us/mn/code/t32/s32.30", .renumbered, []⟩
+noncomputable def «s32.31» : Sec := ⟨"/us/mn/code/t32/s32.31", .renumbered, []⟩
+noncomputable def «s32.32» : Sec := ⟨"/us/mn/code/t32/s32.32", .renumbered, []⟩
+noncomputable def «s32.33» : Sec := ⟨"/us/mn/code/t32/s32.33", .renumbered, []⟩
+noncomputable def «s32.34» : Sec := ⟨"/us/mn/code/t32/s32.34", .renumbered, []⟩
+noncomputable def «s32.35» : Sec := ⟨"/us/mn/code/t32/s32.35", .repealed, []⟩
+noncomputable def «s32.36» : Sec := ⟨"/us/mn/code/t32/s32.36", .renumbered, []⟩
+noncomputable def «s32.37» : Sec := ⟨"/us/mn/code/t32/s32.37", .renumbered, []⟩
+noncomputable def «s32.38» : Sec := ⟨"/us/mn/code/t32/s32.38", .repealed, []⟩
+noncomputable def «s32.381» : Sec := ⟨"/us/mn/code/t32/s32.381", .renumbered, []⟩
+noncomputable def «s32.382» : Sec := ⟨"/us/mn/code/t32/s32.382", .renumbered, []⟩
+noncomputable def «s32.383» : Sec := ⟨"/us/mn/code/t32/s32.383", .renumbered, []⟩
+noncomputable def «s32.384» : Sec := ⟨"/us/mn/code/t32/s32.384", .renumbered, []⟩
+noncomputable def «s32.385» : Sec := ⟨"/us/mn/code/t32/s32.385", .renumbered, []⟩
+noncomputable def «s32.39» : Sec := ⟨"/us/mn/code/t32/s32.39", .repealed, []⟩
+noncomputable def «s32.391» : Sec := ⟨"/us/mn/code/t32/s32.391", .repealed, [("1", .repealed), ("1a", .repealed), ("1b", .repealed), ("1c", .repealed), ("1d", .repealed), ("1e", .repealed), ("1f", .repealed), ("1g", .repealed), ("2", .repealed), ("3", .repealed)]⟩
+noncomputable def «s32.392» : Sec := ⟨"/us/mn/code/t32/s32.392", .repealed, []⟩
+noncomputable def «s32.393» : Sec := ⟨"/us/mn/code/t32/s32.393", .repealed, []⟩
+noncomputable def «s32.394» : Sec := ⟨"/us/mn/code/t32/s32.394", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed), ("8", .repealed), ("8a", .repealed), ("8b", .repealed), ("8c", .repealed), ("8d", .repealed), ("8e", .repealed), ("9", .repealed), ("10", .repealed), ("11", .repealed), ("12", .repealed)]⟩
+noncomputable def «s32.395» : Sec := ⟨"/us/mn/code/t32/s32.395", .repealed, []⟩
+noncomputable def «s32.396» : Sec := ⟨"/us/mn/code/t32/s32.396", .repealed, []⟩
+noncomputable def «s32.397» : Sec := ⟨"/us/mn/code/t32/s32.397", .repealed, []⟩
+noncomputable def «s32.398» : Sec := ⟨"/us/mn/code/t32/s32.398", .repealed, [("1", .repealed), ("2", .repealed)]⟩
+noncomputable def «s32.40» : Sec := ⟨"/us/mn/code/t32/s32.40", .repealed, []⟩
+noncomputable def «s32.401» : Sec := ⟨"/us/mn/code/t32/s32.401", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed)]⟩
+noncomputable def «s32.41» : Sec := ⟨"/us/mn/code/t32/s32.41", .repealed, []⟩
+noncomputable def «s32.411» : Sec := ⟨"/us/mn/code/t32/s32.411", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed)]⟩
+noncomputable def «s32.415» : Sec := ⟨"/us/mn/code/t32/s32.415", .repealed, []⟩
+noncomputable def «s32.416» : Sec := ⟨"/us/mn/code/t32/s32.416", .repealed, []⟩
+noncomputable def «s32.417» : Sec := ⟨"/us/mn/code/t32/s32.417", .repealed, []⟩
+noncomputable def «s32.42» : Sec := ⟨"/us/mn/code/t32/s32.42", .repealed, []⟩
+noncomputable def «s32.43» : Sec := ⟨"/us/mn/code/t32/s32.43", .repealed, []⟩
+noncomputable def «s32.44» : Sec := ⟨"/us/mn/code/t32/s32.44", .repealed, []⟩
+noncomputable def «s32.45» : Sec := ⟨"/us/mn/code/t32/s32.45", .repealed, []⟩
+noncomputable def «s32.46» : Sec := ⟨"/us/mn/code/t32/s32.46", .repealed, []⟩
+noncomputable def «s32.47» : Sec := ⟨"/us/mn/code/t32/s32.47", .repealed, []⟩
+noncomputable def «s32.471» : Sec := ⟨"/us/mn/code/t32/s32.471", .repealed, [("1", .repealed), ("2", .repealed)]⟩
+noncomputable def «s32.472» : Sec := ⟨"/us/mn/code/t32/s32.472", .repealed, []⟩
+noncomputable def «s32.473» : Sec := ⟨"/us/mn/code/t32/s32.473", .repealed, []⟩
+noncomputable def «s32.474» : Sec := ⟨"/us/mn/code/t32/s32.474", .repealed, []⟩
+noncomputable def «s32.475» : Sec := ⟨"/us/mn/code/t32/s32.475", .repealed, []⟩
+noncomputable def «s32.48» : Sec := ⟨"/us/mn/code/t32/s32.48", .repealed, []⟩
+noncomputable def «s32.481» : Sec := ⟨"/us/mn/code/t32/s32.481", .repealed, [("1", .repealed), ("2", .repealed)]⟩
+noncomputable def «s32.482» : Sec := ⟨"/us/mn/code/t32/s32.482", .repealed, []⟩
+noncomputable def «s32.483» : Sec := ⟨"/us/mn/code/t32/s32.483", .repealed, []⟩
+noncomputable def «s32.484» : Sec := ⟨"/us/mn/code/t32/s32.484", .repealed, []⟩
+noncomputable def «s32.485» : Sec := ⟨"/us/mn/code/t32/s32.485", .repealed, []⟩
+noncomputable def «s32.486» : Sec := ⟨"/us/mn/code/t32/s32.486", .repealed, []⟩
+noncomputable def «s32.49» : Sec := ⟨"/us/mn/code/t32/s32.49", .renumbered, []⟩
+noncomputable def «s32.491» : Sec := ⟨"/us/mn/code/t32/s32.491", .renumbered, []⟩
+noncomputable def «s32.492» : Sec := ⟨"/us/mn/code/t32/s32.492", .renumbered, []⟩
+noncomputable def «s32.494» : Sec := ⟨"/us/mn/code/t32/s32.494", .renumbered, []⟩
+noncomputable def «s32.50» : Sec := ⟨"/us/mn/code/t32/s32.50", .repealed, [("1", .repealed), ("2", .renumbered), ("3", .omitted), ("4", .repealed), ("5", .renumbered), ("6", .renumbered), ("7", .renumbered), ("8", .repealed), ("9", .repealed), ("10", .repealed), ("11", .renumbered)]⟩
+noncomputable def «s32.51» : Sec := ⟨"/us/mn/code/t32/s32.51", .repealed, [("1", .renumbered), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed)]⟩
+noncomputable def «s32.511» : Sec := ⟨"/us/mn/code/t32/s32.511", .renumbered, [("1", .renumbered), ("2", .renumbered)]⟩
+noncomputable def «s32.52» : Sec := ⟨"/us/mn/code/t32/s32.52", .repealed, [("1", .repealed), ("2", .omitted), ("3", .renumbered)]⟩
+noncomputable def «s32.529» : Sec := ⟨"/us/mn/code/t32/s32.529", .repealed, []⟩
+noncomputable def «s32.53» : Sec := ⟨"/us/mn/code/t32/s32.53", .repealed, []⟩
+noncomputable def «s32.531» : Sec := ⟨"/us/mn/code/t32/s32.531", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed)]⟩
+noncomputable def «s32.5311» : Sec := ⟨"/us/mn/code/t32/s32.5311", .repealed, []⟩
+noncomputable def «s32.5312» : Sec := ⟨"/us/mn/code/t32/s32.5312", .repealed, []⟩
+noncomputable def «s32.532» : Sec := ⟨"/us/mn/code/t32/s32.532", .repealed, []⟩
+noncomputable def «s32.533» : Sec := ⟨"/us/mn/code/t32/s32.533", .repealed, []⟩
+noncomputable def «s32.534» : Sec := ⟨"/us/mn/code/t32/s32.534", .repealed, []⟩
+noncomputable def «s32.55» : Sec := ⟨"/us/mn/code/t32/s32.55", .repealed, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .repealed), ("5", .repealed), ("6", .repealed), ("7", .repealed), ("8", .repealed), ("9", .repealed), ("10", .repealed), ("11", .repealed), ("12", .repealed), ("13", .repealed), ("14", .repealed), ("15", .repealed), ("16", .repealed), ("17", .repealed)]⟩
+noncomputable def «s32.555» : Sec := ⟨"/us/mn/code/t32/s32.555", .repealed, []⟩
+noncomputable def «s32.56» : Sec := ⟨"/us/mn/code/t32/s32.56", .repealed, []⟩
+noncomputable def «s32.57» : Sec := ⟨"/us/mn/code/t32/s32.57", .repealed, []⟩
+noncomputable def «s32.58» : Sec := ⟨"/us/mn/code/t32/s32.58", .repealed, []⟩
+noncomputable def «s32.59» : Sec := ⟨"/us/mn/code/t32/s32.59", .repealed, []⟩
+noncomputable def «s32.60» : Sec := ⟨"/us/mn/code/t32/s32.60", .repealed, []⟩
+noncomputable def «s32.61» : Sec := ⟨"/us/mn/code/t32/s32.61", .repealed, []⟩
+noncomputable def «s32.62» : Sec := ⟨"/us/mn/code/t32/s32.62", .repealed, []⟩
+noncomputable def «s32.63» : Sec := ⟨"/us/mn/code/t32/s32.63", .repealed, []⟩
+noncomputable def «s32.64» : Sec := ⟨"/us/mn/code/t32/s32.64", .repealed, []⟩
+noncomputable def «s32.645» : Sec := ⟨"/us/mn/code/t32/s32.645", .repealed, []⟩
+noncomputable def «s32.70» : Sec := ⟨"/us/mn/code/t32/s32.70", .repealed, []⟩
+noncomputable def «s32.71» : Sec := ⟨"/us/mn/code/t32/s32.71", .repealed, []⟩
+noncomputable def «s32.72» : Sec := ⟨"/us/mn/code/t32/s32.72", .repealed, []⟩
+noncomputable def «s32.73» : Sec := ⟨"/us/mn/code/t32/s32.73", .repealed, []⟩
+noncomputable def «s32.74» : Sec := ⟨"/us/mn/code/t32/s32.74", .repealed, []⟩
+noncomputable def «s32.745» : Sec := ⟨"/us/mn/code/t32/s32.745", .repealed, []⟩
+noncomputable def «s32.75» : Sec := ⟨"/us/mn/code/t32/s32.75", .repealed, []⟩
+noncomputable def «s32.90» : Sec := ⟨"/us/mn/code/t32/s32.90", .repealed, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s32.01», «s32.02», «s32.021», «s32.03», «s32.04», «s32.05», «s32.06», «s32.07», «s32.071», «s32.072», «s32.073», «s32.074», «s32.075», «s32.076», «s32.077», «s32.078», «s32.08», «s32.09», «s32.10», «s32.101», «s32.102», «s32.103», «s32.104», «s32.105», «s32.106», «s32.11», «s32.12», «s32.13», «s32.14», «s32.15», «s32.16», «s32.17», «s32.18», «s32.19», «s32.20», «s32.201», «s32.203», «s32.204», «s32.205», «s32.206», «s32.207», «s32.208», «s32.21», «s32.211», «s32.212», «s32.213», «s32.22», «s32.23», «s32.24», «s32.25», «s32.26», «s32.27», «s32.28», «s32.29», «s32.30», «s32.31», «s32.32», «s32.33», «s32.34», «s32.35», «s32.36», «s32.37», «s32.38», «s32.381», «s32.382», «s32.383», «s32.384», «s32.385», «s32.39», «s32.391», «s32.392», «s32.393», «s32.394», «s32.395», «s32.396», «s32.397», «s32.398», «s32.40», «s32.401», «s32.41», «s32.411», «s32.415», «s32.416», «s32.417», «s32.42», «s32.43», «s32.44», «s32.45», «s32.46», «s32.47», «s32.471», «s32.472», «s32.473», «s32.474», «s32.475», «s32.48», «s32.481», «s32.482», «s32.483», «s32.484», «s32.485», «s32.486», «s32.49», «s32.491», «s32.492», «s32.494», «s32.50», «s32.51», «s32.511», «s32.52», «s32.529», «s32.53», «s32.531», «s32.5311», «s32.5312», «s32.532», «s32.533», «s32.534», «s32.55», «s32.555», «s32.56», «s32.57», «s32.58», «s32.59», «s32.60», «s32.61», «s32.62», «s32.63», «s32.64», «s32.645», «s32.70», «s32.71», «s32.72», «s32.73», «s32.74», «s32.745», «s32.75», «s32.90»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/mn/code/t32/s32.", "", "", secs,
+  [⟨"01", ["01"]⟩, ⟨"02", ["02"]⟩, ⟨"021", ["021"]⟩, ⟨"03", ["03"]⟩, ⟨"04", ["04"]⟩, ⟨"05", ["05"]⟩, ⟨"06", ["06"]⟩, ⟨"07", ["07"]⟩, ⟨"071", ["071"]⟩, ⟨"072", ["072"]⟩, ⟨"073", ["073"]⟩, ⟨"074", ["074"]⟩, ⟨"075", ["075"]⟩, ⟨"076", ["076"]⟩, ⟨"077", ["077"]⟩, ⟨"078", ["078"]⟩, ⟨"08", ["08"]⟩, ⟨"09", ["09"]⟩, ⟨"10", ["10"]⟩, ⟨"101", ["101"]⟩, ⟨"102", ["102"]⟩, ⟨"103", ["103"]⟩, ⟨"104", ["104"]⟩, ⟨"105", ["105"]⟩, ⟨"106", ["106"]⟩, ⟨"11", ["11"]⟩, ⟨"12", ["12"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"17", ["17"]⟩, ⟨"18", ["18"]⟩, ⟨"19", ["19"]⟩, ⟨"20", ["20"]⟩, ⟨"201", ["201"]⟩, ⟨"203", ["203"]⟩, ⟨"204", ["204"]⟩, ⟨"205", ["205"]⟩, ⟨"206", ["206"]⟩, ⟨"207", ["207"]⟩, ⟨"208", ["208"]⟩, ⟨"21", ["21"]⟩, ⟨"211", ["211"]⟩, ⟨"212", ["212"]⟩, ⟨"213", ["213"]⟩, ⟨"22", ["22"]⟩, ⟨"23", ["23"]⟩, ⟨"24", ["24"]⟩, ⟨"25", ["25"]⟩, ⟨"26", ["26"]⟩, ⟨"27", ["27"]⟩, ⟨"28", ["28"]⟩, ⟨"29", ["29"]⟩, ⟨"30", ["30"]⟩, ⟨"31", ["31"]⟩, ⟨"32", ["32"]⟩, ⟨"33", ["33"]⟩, ⟨"34", ["34"]⟩, ⟨"35", ["35"]⟩, ⟨"36", ["36"]⟩, ⟨"37", ["37"]⟩, ⟨"38", ["38"]⟩, ⟨"381", ["381"]⟩, ⟨"382", ["382"]⟩, ⟨"383", ["383"]⟩, ⟨"384", ["384"]⟩, ⟨"385", ["385"]⟩, ⟨"39", ["39"]⟩, ⟨"391", ["391"]⟩, ⟨"392", ["392"]⟩, ⟨"393", ["393"]⟩, ⟨"394", ["394"]⟩, ⟨"395", ["395"]⟩, ⟨"396", ["396"]⟩, ⟨"397", ["397"]⟩, ⟨"398", ["398"]⟩, ⟨"40", ["40"]⟩, ⟨"401", ["401"]⟩, ⟨"41", ["41"]⟩, ⟨"411", ["411"]⟩, ⟨"415", ["415"]⟩, ⟨"416", ["416"]⟩, ⟨"417", ["417"]⟩, ⟨"42", ["42"]⟩, ⟨"43", ["43"]⟩, ⟨"44", ["44"]⟩, ⟨"45", ["45"]⟩, ⟨"46", ["46"]⟩, ⟨"47", ["47"]⟩, ⟨"471", ["471"]⟩, ⟨"472", ["472"]⟩, ⟨"473", ["473"]⟩, ⟨"474", ["474"]⟩, ⟨"475", ["475"]⟩, ⟨"48", ["48"]⟩, ⟨"481", ["481"]⟩, ⟨"482", ["482"]⟩, ⟨"483", ["483"]⟩, ⟨"484", ["484"]⟩, ⟨"485", ["485"]⟩, ⟨"486", ["486"]⟩, ⟨"49", ["49"]⟩, ⟨"491", ["491"]⟩, ⟨"492", ["492"]⟩, ⟨"494", ["494"]⟩, ⟨"50", ["50"]⟩, ⟨"51", ["51"]⟩, ⟨"511", ["511"]⟩, ⟨"52", ["52"]⟩, ⟨"529", ["529"]⟩, ⟨"53", ["53"]⟩, ⟨"531", ["531"]⟩, ⟨"5311", ["5311"]⟩, ⟨"5312", ["5312"]⟩, ⟨"532", ["532"]⟩, ⟨"533", ["533"]⟩, ⟨"534", ["534"]⟩, ⟨"55", ["55"]⟩, ⟨"555", ["555"]⟩, ⟨"56", ["56"]⟩, ⟨"57", ["57"]⟩, ⟨"58", ["58"]⟩, ⟨"59", ["59"]⟩, ⟨"60", ["60"]⟩, ⟨"61", ["61"]⟩, ⟨"62", ["62"]⟩, ⟨"63", ["63"]⟩, ⟨"64", ["64"]⟩, ⟨"645", ["645"]⟩, ⟨"70", ["70"]⟩, ⟨"71", ["71"]⟩, ⟨"72", ["72"]⟩, ⟨"73", ["73"]⟩, ⟨"74", ["74"]⟩, ⟨"745", ["745"]⟩, ⟨"75", ["75"]⟩, ⟨"90", ["90"]⟩], by decide +kernel⟩
+end S0
+
+end States.MN.Code.T32

@@ -1,0 +1,68 @@
+import States.MN.Admin.T4525.S0
+import States.MN.Code.T10A.S0
+import States.MN.Code.T14.S0
+
+namespace States.MN.Admin.T4525.Refs0
+open UsLaw States.MN.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s4525.0010», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "2a/B", some 5⟩, ⟨«s4525.0200», "2", some 1⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨States.MN.Code.T10A.«s10A.20», "8", some 78⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨«s4525.0900», "2", some 1⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨«s4525.0100», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨«s4525.1000», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨States.MN.Code.T10A.«s10A.022», "1", some 0⟩⟩,
+  ⟨⟨«s4525.0100», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨States.MN.Code.T10A.«s10A.20», "10", some 80⟩⟩,
+  ⟨⟨«s4525.0100», "3", some 7⟩, ⟨States.MN.Code.T10A.«s10A.022», "2", some 1⟩⟩,
+  ⟨⟨«s4525.0150», "5", some 8⟩, ⟨States.MN.Code.T10A.«s10A.022», "2", some 1⟩⟩,
+  ⟨⟨«s4525.0150», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0150», "3", some 2⟩, ⟨«s4525.0150», "2", some 1⟩⟩,
+  ⟨⟨«s4525.0200», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.022», "3", some 9⟩⟩,
+  ⟨⟨«s4525.0200», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0200», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0200», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0200», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "6", some 10⟩, ⟨«s4525.0320», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0210», "6", some 10⟩, ⟨«s4525.0210», "5", some 5⟩⟩,
+  ⟨⟨«s4525.0220», "1", some 0⟩, ⟨«s4525.0320», "", none⟩⟩,
+  ⟨⟨«s4525.0220», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0220», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0220», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0220», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0320», "2", some 1⟩, ⟨States.MN.Code.T10A.«s10A.022», "3", some 9⟩⟩,
+  ⟨⟨«s4525.0320», "3", some 2⟩, ⟨States.MN.Code.T10A.«s10A.022», "3a", some 18⟩⟩,
+  ⟨⟨«s4525.0320», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0340», "2", some 1⟩, ⟨States.MN.Code.T10A.«s10A.022», "3d", some 36⟩⟩,
+  ⟨⟨«s4525.0340», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "2a", some 2⟩, ⟨States.MN.Code.T14.«s14.045», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "5", some 5⟩, ⟨«s4525.0200», "4", some 4⟩⟩,
+  ⟨⟨«s4525.0500», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0500», "5", some 5⟩, ⟨«s4525.0200», "5", some 5⟩⟩,
+  ⟨⟨«s4525.0550», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0550», "", none⟩, ⟨States.MN.Code.T10A.«s10A.01», "", none⟩⟩,
+  ⟨⟨«s4525.0550», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0550», "", none⟩, ⟨States.MN.Code.T10A.«s10A.022», "", none⟩⟩,
+  ⟨⟨«s4525.0550», "", none⟩, ⟨States.MN.Code.T10A.«s10A.025», "", none⟩⟩,
+  ⟨⟨«s4525.0900», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.20», "8", some 78⟩⟩,
+  ⟨⟨«s4525.0900», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.0900», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.20», "10", some 80⟩⟩,
+  ⟨⟨«s4525.1000», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.20», "8", some 78⟩⟩,
+  ⟨⟨«s4525.1000», "2", some 1⟩, ⟨«s4525.0900», "1", some 0⟩⟩,
+  ⟨⟨«s4525.1000», "2/E", some 6⟩, ⟨States.MN.Code.T10A.«s10A.20», "", none⟩⟩,
+  ⟨⟨«s4525.1000», "", none⟩, ⟨States.MN.Code.T10A.«s10A.02», "", none⟩⟩,
+  ⟨⟨«s4525.1000», "1", some 0⟩, ⟨States.MN.Code.T10A.«s10A.20», "10", some 80⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Admin.T4525.Refs0

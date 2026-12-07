@@ -1,0 +1,127 @@
+import States.MN.Admin.T4626.S0
+import States.MN.Admin.T4626.S1
+import States.MN.Code.T157.S0
+import States.MN.Code.T17.S0
+import States.MN.Code.T27.S0
+import States.MN.Code.T28.S0
+import States.MN.Code.T28A.S0
+import States.MN.Code.T29.S0
+import States.MN.Code.T30.S0
+import States.MN.Code.T31.S0
+import States.MN.Code.T31A.S0
+import States.MN.Code.T327.S0
+import States.MN.Code.T32D.S0
+import States.MN.Code.T340A.S0
+import States.MN.Code.T34A.S0
+
+namespace States.MN.Code.T28A.Refs0
+open UsLaw States.MN.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s28A.01», "", none⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.01», "", none⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.03», "1", some 0⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.03», "1", some 0⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.03», "3", some 2⟩, ⟨T34A.«s34A.01», "10", some 12⟩⟩,
+  ⟨⟨«s28A.03», "5", some 4⟩, ⟨T34A.«s34A.01», "", none⟩⟩,
+  ⟨⟨«s28A.03», "6", some 5⟩, ⟨T34A.«s34A.01», "12", some 14⟩⟩,
+  ⟨⟨«s28A.03», "7", some 6⟩, ⟨«s28A.05», "", none⟩⟩,
+  ⟨⟨«s28A.03», "8", some 9⟩, ⟨T31A.«s31A.02», "5", some 4⟩⟩,
+  ⟨⟨«s28A.03», "9", some 10⟩, ⟨T31.«s31.121», "", none⟩⟩,
+  ⟨⟨«s28A.03», "9", some 10⟩, ⟨T31.«s31.123», "", none⟩⟩,
+  ⟨⟨«s28A.03», "7", some 6⟩, ⟨«s28A.03», "7/a", some 7⟩⟩,
+  ⟨⟨«s28A.03», "7", some 6⟩, ⟨«s28A.03», "7/b", some 8⟩⟩,
+  ⟨⟨«s28A.04», "1/a", some 1⟩, ⟨«s28A.152», "", none⟩⟩,
+  ⟨⟨«s28A.04», "1/c/1", some 4⟩, ⟨«s28A.08», "3", some 4⟩⟩,
+  ⟨⟨«s28A.04», "1/d", some 7⟩, ⟨«s28A.08», "", none⟩⟩,
+  ⟨⟨«s28A.04», "2", some 10⟩, ⟨T31A.«s31A.31», "", none⟩⟩,
+  ⟨⟨«s28A.04», "1/d", some 7⟩, ⟨«s28A.04», "1/b", some 2⟩⟩,
+  ⟨⟨«s28A.04», "1/f", some 9⟩, ⟨«s28A.04», "1/c", some 3⟩⟩,
+  ⟨⟨«s28A.04», "2", some 10⟩, ⟨«s28A.04», "1", some 0⟩⟩,
+  ⟨⟨«s28A.05», "", none⟩, ⟨«s28A.04», "", none⟩⟩,
+  ⟨⟨«s28A.05», "a/3", some 3⟩, ⟨T28.«s28.01», "3", some 2⟩⟩,
+  ⟨⟨«s28A.05», "a/3", some 3⟩, ⟨T31.«s31.495», "1", some 0⟩⟩,
+  ⟨⟨«s28A.05», "a/3", some 3⟩, ⟨T32D.«s32D.01», "6", some 5⟩⟩,
+  ⟨⟨«s28A.05», "b", some 4⟩, ⟨T31A.«s31A.02», "5", some 4⟩⟩,
+  ⟨⟨«s28A.06», "", none⟩, ⟨T27.«s27.03», "", none⟩⟩,
+  ⟨⟨«s28A.06», "2", some 1⟩, ⟨«s28A.07», "", none⟩⟩,
+  ⟨⟨«s28A.06», "2", some 1⟩, ⟨T157.«s157.15», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T17.«s17.04», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.21», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.23», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.235», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.236», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.237», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.24», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.25», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.26», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T29.«s29.27», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/a", some 1⟩, ⟨T30.«s30.49», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/c", some 3⟩, ⟨«s28A.075», "", none⟩⟩,
+  ⟨⟨«s28A.0752», "1/b", some 2⟩, ⟨«s28A.0752», "3", some 5⟩⟩,
+  ⟨⟨«s28A.0752», "2", some 4⟩, ⟨«s28A.0752», "3", some 5⟩⟩,
+  ⟨⟨«s28A.0753», "3", some 2⟩, ⟨«s28A.05», "a/2", some 2⟩⟩,
+  ⟨⟨«s28A.0753», "3", some 2⟩, ⟨«s28A.05», "a/3", some 3⟩⟩,
+  ⟨⟨«s28A.08», "1/a", some 1⟩, ⟨«s28A.09», "", none⟩⟩,
+  ⟨⟨«s28A.08», "3", some 4⟩, ⟨T157.«s157.15», "", none⟩⟩,
+  ⟨⟨«s28A.08», "4", some 19⟩, ⟨«s28A.04», "", none⟩⟩,
+  ⟨⟨«s28A.08», "1/b", some 2⟩, ⟨«s28A.08», "3", some 4⟩⟩,
+  ⟨⟨«s28A.08», "4", some 19⟩, ⟨«s28A.08», "3", some 4⟩⟩,
+  ⟨⟨«s28A.081», "1", some 0⟩, ⟨«s28A.081», "2", some 1⟩⟩,
+  ⟨⟨«s28A.082», "2", some 4⟩, ⟨«s28A.082», "1", some 0⟩⟩,
+  ⟨⟨«s28A.085», "3", some 4⟩, ⟨«s28A.085», "5", some 6⟩⟩,
+  ⟨⟨«s28A.085», "4", some 5⟩, ⟨«s28A.085», "1", some 0⟩⟩,
+  ⟨⟨«s28A.09», "3", some 5⟩, ⟨«s28A.09», "1", some 0⟩⟩,
+  ⟨⟨«s28A.10», "", none⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.10», "", none⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.11», "", none⟩, ⟨«s28A.05», "", none⟩⟩,
+  ⟨⟨«s28A.14», "b", some 1⟩, ⟨«s28A.06», "", none⟩⟩,
+  ⟨⟨«s28A.14», "a", some 0⟩, ⟨«s28A.14», "b", some 1⟩⟩,
+  ⟨⟨«s28A.15», "1", some 0⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.15», "1", some 0⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.15», "5", some 6⟩, ⟨T157.«s157.16», "", none⟩⟩,
+  ⟨⟨«s28A.15», "5", some 6⟩, ⟨T327.«s327.15», "", none⟩⟩,
+  ⟨⟨«s28A.151», "2/e", some 10⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.151», "2/e", some 10⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.151», "5/a", some 22⟩, ⟨States.MN.Admin.T4626.«s4626.1855», "B", some 9⟩⟩,
+  ⟨⟨«s28A.151», "5/a", some 22⟩, ⟨States.MN.Admin.T4626.«s4626.0330», "", none⟩⟩,
+  ⟨⟨«s28A.151», "5/a", some 22⟩, ⟨States.MN.Admin.T4626.«s4626.1855», "O", some 22⟩⟩,
+  ⟨⟨«s28A.151», "5/a", some 22⟩, ⟨States.MN.Admin.T4626.«s4626.1855», "Q", some 27⟩⟩,
+  ⟨⟨«s28A.151», "5/a", some 22⟩, ⟨States.MN.Admin.T4626.«s4626.1855», "R", some 28⟩⟩,
+  ⟨⟨«s28A.151», "5/b", some 23⟩, ⟨«s28A.151», "5/a", some 22⟩⟩,
+  ⟨⟨«s28A.151», "6", some 24⟩, ⟨«s28A.151», "1/b", some 2⟩⟩,
+  ⟨⟨«s28A.152», "1/a", some 1⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.152», "1/a", some 1⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.152», "1/a/1", some 2⟩, ⟨States.MN.Admin.T4626.«s4626.0020», "62", some 171⟩⟩,
+  ⟨⟨«s28A.152», "1/b", some 10⟩, ⟨T31.«s31.31», "", none⟩⟩,
+  ⟨⟨«s28A.152», "1/b", some 10⟩, ⟨T31.«s31.392», "", none⟩⟩,
+  ⟨⟨«s28A.152», "1/d", some 12⟩, ⟨«s28A.04», "", none⟩⟩,
+  ⟨⟨«s28A.152», "1/a", some 1⟩, ⟨«s28A.152», "1/d", some 12⟩⟩,
+  ⟨⟨«s28A.152», "1/b", some 10⟩, ⟨«s28A.152», "1/a/2", some 5⟩⟩,
+  ⟨⟨«s28A.152», "1/c", some 11⟩, ⟨«s28A.152», "1/a", some 1⟩⟩,
+  ⟨⟨«s28A.152», "1/d", some 12⟩, ⟨«s28A.152», "1/a", some 1⟩⟩,
+  ⟨⟨«s28A.152», "2/a", some 14⟩, ⟨«s28A.152», "1", some 0⟩⟩,
+  ⟨⟨«s28A.152», "2/c", some 19⟩, ⟨«s28A.152», "1/a/2", some 5⟩⟩,
+  ⟨⟨«s28A.152», "2/d", some 20⟩, ⟨«s28A.152», "1", some 0⟩⟩,
+  ⟨⟨«s28A.152», "4", some 22⟩, ⟨«s28A.152», "1", some 0⟩⟩,
+  ⟨⟨«s28A.152», "5", some 23⟩, ⟨«s28A.152», "4", some 22⟩⟩,
+  ⟨⟨«s28A.152», "8", some 26⟩, ⟨«s28A.152», "3", some 21⟩⟩,
+  ⟨⟨«s28A.153», "1", some 0⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.153», "1", some 0⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.153», "1", some 0⟩, ⟨T31A.«s31A.15», "1/2", some 2⟩⟩,
+  ⟨⟨«s28A.153», "1/1", some 1⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.153», "1/1", some 1⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.153», "4", some 8⟩, ⟨«s28A.04», "2", some 10⟩⟩,
+  ⟨⟨«s28A.16», "a", some 0⟩, ⟨«s28A.01», "", none⟩⟩,
+  ⟨⟨«s28A.16», "a", some 0⟩, ⟨«s28A.16», "", none⟩⟩,
+  ⟨⟨«s28A.16», "a", some 0⟩, ⟨T340A.«s340A.403», "", none⟩⟩,
+  ⟨⟨«s28A.16», "a", some 0⟩, ⟨T340A.«s340A.404», "", none⟩⟩,
+  ⟨⟨«s28A.16», "a", some 0⟩, ⟨T340A.«s340A.407», "", none⟩⟩,
+  ⟨⟨«s28A.16», "b", some 1⟩, ⟨«s28A.08», "3", some 4⟩⟩,
+  ⟨⟨«s28A.16», "b", some 1⟩, ⟨T340A.«s340A.101», "", none⟩⟩,
+  ⟨⟨«s28A.16», "b", some 1⟩, ⟨«s28A.16», "a", some 0⟩⟩,
+  ⟨⟨«s28A.17», "", none⟩, ⟨«s28A.07», "", none⟩⟩,
+  ⟨⟨«s28A.17», "", none⟩, ⟨«s28A.08», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MN.Code.T28A.Refs0

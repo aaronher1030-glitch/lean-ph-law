@@ -1,0 +1,149 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.MN.Admin.T8750
+open UsLaw
+
+noncomputable def «s8750.0010» : Sec := ⟨"/us/mn/admin/t8750/s8750.0010", .repealed, []⟩
+noncomputable def «s8750.0020» : Sec := ⟨"/us/mn/admin/t8750/s8750.0020", .repealed, []⟩
+noncomputable def «s8750.0030» : Sec := ⟨"/us/mn/admin/t8750/s8750.0030", .repealed, []⟩
+noncomputable def «s8750.0040» : Sec := ⟨"/us/mn/admin/t8750/s8750.0040", .repealed, []⟩
+noncomputable def «s8750.0050» : Sec := ⟨"/us/mn/admin/t8750/s8750.0050", .repealed, []⟩
+noncomputable def «s8750.0060» : Sec := ⟨"/us/mn/admin/t8750/s8750.0060", .repealed, []⟩
+noncomputable def «s8750.0070» : Sec := ⟨"/us/mn/admin/t8750/s8750.0070", .repealed, []⟩
+noncomputable def «s8750.0071» : Sec := ⟨"/us/mn/admin/t8750/s8750.0071", .repealed, []⟩
+noncomputable def «s8750.0072» : Sec := ⟨"/us/mn/admin/t8750/s8750.0072", .repealed, []⟩
+noncomputable def «s8750.0073» : Sec := ⟨"/us/mn/admin/t8750/s8750.0073", .repealed, []⟩
+noncomputable def «s8750.0082» : Sec := ⟨"/us/mn/admin/t8750/s8750.0082", .repealed, []⟩
+noncomputable def «s8750.0085» : Sec := ⟨"/us/mn/admin/t8750/s8750.0085", .repealed, []⟩
+noncomputable def «s8750.0090» : Sec := ⟨"/us/mn/admin/t8750/s8750.0090", .repealed, []⟩
+noncomputable def «s8750.0200» : Sec := ⟨"/us/mn/admin/t8750/s8750.0200", .repealed, []⟩
+noncomputable def «s8750.0220» : Sec := ⟨"/us/mn/admin/t8750/s8750.0220", .repealed, []⟩
+noncomputable def «s8750.0240» : Sec := ⟨"/us/mn/admin/t8750/s8750.0240", .repealed, []⟩
+noncomputable def «s8750.0260» : Sec := ⟨"/us/mn/admin/t8750/s8750.0260", .repealed, []⟩
+noncomputable def «s8750.0300» : Sec := ⟨"/us/mn/admin/t8750/s8750.0300", .repealed, []⟩
+noncomputable def «s8750.0320» : Sec := ⟨"/us/mn/admin/t8750/s8750.0320", .repealed, []⟩
+noncomputable def «s8750.0330» : Sec := ⟨"/us/mn/admin/t8750/s8750.0330", .repealed, []⟩
+noncomputable def «s8750.0350» : Sec := ⟨"/us/mn/admin/t8750/s8750.0350", .repealed, []⟩
+noncomputable def «s8750.0370» : Sec := ⟨"/us/mn/admin/t8750/s8750.0370", .repealed, []⟩
+noncomputable def «s8750.0390» : Sec := ⟨"/us/mn/admin/t8750/s8750.0390", .repealed, []⟩
+noncomputable def «s8750.0410» : Sec := ⟨"/us/mn/admin/t8750/s8750.0410", .repealed, []⟩
+noncomputable def «s8750.0430» : Sec := ⟨"/us/mn/admin/t8750/s8750.0430", .repealed, []⟩
+noncomputable def «s8750.0460» : Sec := ⟨"/us/mn/admin/t8750/s8750.0460", .repealed, []⟩
+noncomputable def «s8750.0500» : Sec := ⟨"/us/mn/admin/t8750/s8750.0500", .repealed, []⟩
+noncomputable def «s8750.0520» : Sec := ⟨"/us/mn/admin/t8750/s8750.0520", .repealed, []⟩
+noncomputable def «s8750.0600» : Sec := ⟨"/us/mn/admin/t8750/s8750.0600", .repealed, []⟩
+noncomputable def «s8750.0620» : Sec := ⟨"/us/mn/admin/t8750/s8750.0620", .repealed, []⟩
+noncomputable def «s8750.0700» : Sec := ⟨"/us/mn/admin/t8750/s8750.0700", .repealed, []⟩
+noncomputable def «s8750.0720» : Sec := ⟨"/us/mn/admin/t8750/s8750.0720", .repealed, []⟩
+noncomputable def «s8750.0740» : Sec := ⟨"/us/mn/admin/t8750/s8750.0740", .repealed, []⟩
+noncomputable def «s8750.0760» : Sec := ⟨"/us/mn/admin/t8750/s8750.0760", .repealed, []⟩
+noncomputable def «s8750.0780» : Sec := ⟨"/us/mn/admin/t8750/s8750.0780", .repealed, []⟩
+noncomputable def «s8750.0800» : Sec := ⟨"/us/mn/admin/t8750/s8750.0800", .repealed, []⟩
+noncomputable def «s8750.0820» : Sec := ⟨"/us/mn/admin/t8750/s8750.0820", .repealed, []⟩
+noncomputable def «s8750.0840» : Sec := ⟨"/us/mn/admin/t8750/s8750.0840", .repealed, []⟩
+noncomputable def «s8750.0860» : Sec := ⟨"/us/mn/admin/t8750/s8750.0860", .repealed, []⟩
+noncomputable def «s8750.0880» : Sec := ⟨"/us/mn/admin/t8750/s8750.0880", .repealed, []⟩
+noncomputable def «s8750.0890» : Sec := ⟨"/us/mn/admin/t8750/s8750.0890", .repealed, []⟩
+noncomputable def «s8750.0900» : Sec := ⟨"/us/mn/admin/t8750/s8750.0900", .repealed, []⟩
+noncomputable def «s8750.0920» : Sec := ⟨"/us/mn/admin/t8750/s8750.0920", .repealed, []⟩
+noncomputable def «s8750.1000» : Sec := ⟨"/us/mn/admin/t8750/s8750.1000", .repealed, []⟩
+noncomputable def «s8750.1100» : Sec := ⟨"/us/mn/admin/t8750/s8750.1100", .repealed, []⟩
+noncomputable def «s8750.1120» : Sec := ⟨"/us/mn/admin/t8750/s8750.1120", .repealed, []⟩
+noncomputable def «s8750.1200» : Sec := ⟨"/us/mn/admin/t8750/s8750.1200", .repealed, []⟩
+noncomputable def «s8750.1220» : Sec := ⟨"/us/mn/admin/t8750/s8750.1220", .repealed, []⟩
+noncomputable def «s8750.1240» : Sec := ⟨"/us/mn/admin/t8750/s8750.1240", .repealed, []⟩
+noncomputable def «s8750.1260» : Sec := ⟨"/us/mn/admin/t8750/s8750.1260", .repealed, []⟩
+noncomputable def «s8750.1280» : Sec := ⟨"/us/mn/admin/t8750/s8750.1280", .repealed, []⟩
+noncomputable def «s8750.1300» : Sec := ⟨"/us/mn/admin/t8750/s8750.1300", .repealed, []⟩
+noncomputable def «s8750.1320» : Sec := ⟨"/us/mn/admin/t8750/s8750.1320", .repealed, []⟩
+noncomputable def «s8750.1340» : Sec := ⟨"/us/mn/admin/t8750/s8750.1340", .repealed, []⟩
+noncomputable def «s8750.1360» : Sec := ⟨"/us/mn/admin/t8750/s8750.1360", .repealed, []⟩
+noncomputable def «s8750.1380» : Sec := ⟨"/us/mn/admin/t8750/s8750.1380", .repealed, []⟩
+noncomputable def «s8750.1400» : Sec := ⟨"/us/mn/admin/t8750/s8750.1400", .repealed, []⟩
+noncomputable def «s8750.1420» : Sec := ⟨"/us/mn/admin/t8750/s8750.1420", .repealed, []⟩
+noncomputable def «s8750.1440» : Sec := ⟨"/us/mn/admin/t8750/s8750.1440", .repealed, []⟩
+noncomputable def «s8750.1500» : Sec := ⟨"/us/mn/admin/t8750/s8750.1500", .repealed, []⟩
+noncomputable def «s8750.1520» : Sec := ⟨"/us/mn/admin/t8750/s8750.1520", .repealed, []⟩
+noncomputable def «s8750.1540» : Sec := ⟨"/us/mn/admin/t8750/s8750.1540", .repealed, []⟩
+noncomputable def «s8750.1560» : Sec := ⟨"/us/mn/admin/t8750/s8750.1560", .repealed, []⟩
+noncomputable def «s8750.1580» : Sec := ⟨"/us/mn/admin/t8750/s8750.1580", .repealed, []⟩
+noncomputable def «s8750.1600» : Sec := ⟨"/us/mn/admin/t8750/s8750.1600", .repealed, []⟩
+noncomputable def «s8750.1700» : Sec := ⟨"/us/mn/admin/t8750/s8750.1700", .repealed, []⟩
+noncomputable def «s8750.1800» : Sec := ⟨"/us/mn/admin/t8750/s8750.1800", .repealed, []⟩
+noncomputable def «s8750.1820» : Sec := ⟨"/us/mn/admin/t8750/s8750.1820", .repealed, []⟩
+noncomputable def «s8750.1840» : Sec := ⟨"/us/mn/admin/t8750/s8750.1840", .repealed, []⟩
+noncomputable def «s8750.1860» : Sec := ⟨"/us/mn/admin/t8750/s8750.1860", .repealed, []⟩
+noncomputable def «s8750.1880» : Sec := ⟨"/us/mn/admin/t8750/s8750.1880", .repealed, []⟩
+noncomputable def «s8750.1900» : Sec := ⟨"/us/mn/admin/t8750/s8750.1900", .repealed, []⟩
+noncomputable def «s8750.1920» : Sec := ⟨"/us/mn/admin/t8750/s8750.1920", .repealed, []⟩
+noncomputable def «s8750.1930» : Sec := ⟨"/us/mn/admin/t8750/s8750.1930", .repealed, []⟩
+noncomputable def «s8750.1940» : Sec := ⟨"/us/mn/admin/t8750/s8750.1940", .repealed, []⟩
+noncomputable def «s8750.1960» : Sec := ⟨"/us/mn/admin/t8750/s8750.1960", .repealed, []⟩
+noncomputable def «s8750.1980» : Sec := ⟨"/us/mn/admin/t8750/s8750.1980", .repealed, []⟩
+noncomputable def «s8750.2000» : Sec := ⟨"/us/mn/admin/t8750/s8750.2000", .repealed, []⟩
+noncomputable def «s8750.2020» : Sec := ⟨"/us/mn/admin/t8750/s8750.2020", .repealed, []⟩
+noncomputable def «s8750.2040» : Sec := ⟨"/us/mn/admin/t8750/s8750.2040", .repealed, []⟩
+noncomputable def «s8750.2060» : Sec := ⟨"/us/mn/admin/t8750/s8750.2060", .repealed, []⟩
+noncomputable def «s8750.2080» : Sec := ⟨"/us/mn/admin/t8750/s8750.2080", .repealed, []⟩
+noncomputable def «s8750.2100» : Sec := ⟨"/us/mn/admin/t8750/s8750.2100", .repealed, []⟩
+noncomputable def «s8750.2120» : Sec := ⟨"/us/mn/admin/t8750/s8750.2120", .repealed, []⟩
+noncomputable def «s8750.2140» : Sec := ⟨"/us/mn/admin/t8750/s8750.2140", .repealed, []⟩
+noncomputable def «s8750.3000» : Sec := ⟨"/us/mn/admin/t8750/s8750.3000", .repealed, []⟩
+noncomputable def «s8750.3010» : Sec := ⟨"/us/mn/admin/t8750/s8750.3010", .repealed, []⟩
+noncomputable def «s8750.3050» : Sec := ⟨"/us/mn/admin/t8750/s8750.3050", .repealed, []⟩
+noncomputable def «s8750.3100» : Sec := ⟨"/us/mn/admin/t8750/s8750.3100", .repealed, []⟩
+noncomputable def «s8750.3150» : Sec := ⟨"/us/mn/admin/t8750/s8750.3150", .repealed, []⟩
+noncomputable def «s8750.3170» : Sec := ⟨"/us/mn/admin/t8750/s8750.3170", .repealed, []⟩
+noncomputable def «s8750.3200» : Sec := ⟨"/us/mn/admin/t8750/s8750.3200", .repealed, []⟩
+noncomputable def «s8750.3250» : Sec := ⟨"/us/mn/admin/t8750/s8750.3250", .repealed, []⟩
+noncomputable def «s8750.3300» : Sec := ⟨"/us/mn/admin/t8750/s8750.3300", .repealed, []⟩
+noncomputable def «s8750.3350» : Sec := ⟨"/us/mn/admin/t8750/s8750.3350", .repealed, []⟩
+noncomputable def «s8750.3400» : Sec := ⟨"/us/mn/admin/t8750/s8750.3400", .repealed, []⟩
+noncomputable def «s8750.3420» : Sec := ⟨"/us/mn/admin/t8750/s8750.3420", .repealed, []⟩
+noncomputable def «s8750.3450» : Sec := ⟨"/us/mn/admin/t8750/s8750.3450", .repealed, []⟩
+noncomputable def «s8750.3500» : Sec := ⟨"/us/mn/admin/t8750/s8750.3500", .repealed, []⟩
+noncomputable def «s8750.3550» : Sec := ⟨"/us/mn/admin/t8750/s8750.3550", .repealed, []⟩
+noncomputable def «s8750.3600» : Sec := ⟨"/us/mn/admin/t8750/s8750.3600", .repealed, []⟩
+noncomputable def «s8750.3620» : Sec := ⟨"/us/mn/admin/t8750/s8750.3620", .repealed, []⟩
+noncomputable def «s8750.3650» : Sec := ⟨"/us/mn/admin/t8750/s8750.3650", .repealed, []⟩
+noncomputable def «s8750.3800» : Sec := ⟨"/us/mn/admin/t8750/s8750.3800", .repealed, []⟩
+noncomputable def «s8750.3810» : Sec := ⟨"/us/mn/admin/t8750/s8750.3810", .repealed, []⟩
+noncomputable def «s8750.3820» : Sec := ⟨"/us/mn/admin/t8750/s8750.3820", .repealed, []⟩
+noncomputable def «s8750.3830» : Sec := ⟨"/us/mn/admin/t8750/s8750.3830", .repealed, []⟩
+noncomputable def «s8750.3840» : Sec := ⟨"/us/mn/admin/t8750/s8750.3840", .repealed, []⟩
+noncomputable def «s8750.4000» : Sec := ⟨"/us/mn/admin/t8750/s8750.4000", .repealed, []⟩
+noncomputable def «s8750.4100» : Sec := ⟨"/us/mn/admin/t8750/s8750.4100", .repealed, []⟩
+noncomputable def «s8750.4200» : Sec := ⟨"/us/mn/admin/t8750/s8750.4200", .repealed, []⟩
+noncomputable def «s8750.6000» : Sec := ⟨"/us/mn/admin/t8750/s8750.6000", .repealed, []⟩
+noncomputable def «s8750.6100» : Sec := ⟨"/us/mn/admin/t8750/s8750.6100", .repealed, []⟩
+noncomputable def «s8750.6200» : Sec := ⟨"/us/mn/admin/t8750/s8750.6200", .repealed, []⟩
+noncomputable def «s8750.6300» : Sec := ⟨"/us/mn/admin/t8750/s8750.6300", .repealed, []⟩
+noncomputable def «s8750.6500» : Sec := ⟨"/us/mn/admin/t8750/s8750.6500", .repealed, []⟩
+noncomputable def «s8750.7000» : Sec := ⟨"/us/mn/admin/t8750/s8750.7000", .repealed, []⟩
+noncomputable def «s8750.7100» : Sec := ⟨"/us/mn/admin/t8750/s8750.7100", .repealed, []⟩
+noncomputable def «s8750.7200» : Sec := ⟨"/us/mn/admin/t8750/s8750.7200", .repealed, []⟩
+noncomputable def «s8750.7300» : Sec := ⟨"/us/mn/admin/t8750/s8750.7300", .repealed, []⟩
+noncomputable def «s8750.8000» : Sec := ⟨"/us/mn/admin/t8750/s8750.8000", .repealed, []⟩
+noncomputable def «s8750.8100» : Sec := ⟨"/us/mn/admin/t8750/s8750.8100", .repealed, []⟩
+noncomputable def «s8750.8200» : Sec := ⟨"/us/mn/admin/t8750/s8750.8200", .repealed, []⟩
+noncomputable def «s8750.8300» : Sec := ⟨"/us/mn/admin/t8750/s8750.8300", .repealed, []⟩
+noncomputable def «s8750.8400» : Sec := ⟨"/us/mn/admin/t8750/s8750.8400", .repealed, []⟩
+noncomputable def «s8750.9000» : Sec := ⟨"/us/mn/admin/t8750/s8750.9000", .repealed, []⟩
+noncomputable def «s8750.9100» : Sec := ⟨"/us/mn/admin/t8750/s8750.9100", .repealed, []⟩
+noncomputable def «s8750.9200» : Sec := ⟨"/us/mn/admin/t8750/s8750.9200", .repealed, []⟩
+noncomputable def «s8750.9300» : Sec := ⟨"/us/mn/admin/t8750/s8750.9300", .repealed, []⟩
+noncomputable def «s8750.9400» : Sec := ⟨"/us/mn/admin/t8750/s8750.9400", .repealed, []⟩
+noncomputable def «s8750.9500» : Sec := ⟨"/us/mn/admin/t8750/s8750.9500", .repealed, []⟩
+noncomputable def «s8750.9600» : Sec := ⟨"/us/mn/admin/t8750/s8750.9600", .repealed, []⟩
+noncomputable def «s8750.9700» : Sec := ⟨"/us/mn/admin/t8750/s8750.9700", .repealed, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s8750.0010», «s8750.0020», «s8750.0030», «s8750.0040», «s8750.0050», «s8750.0060», «s8750.0070», «s8750.0071», «s8750.0072», «s8750.0073», «s8750.0082», «s8750.0085», «s8750.0090», «s8750.0200», «s8750.0220», «s8750.0240», «s8750.0260», «s8750.0300», «s8750.0320», «s8750.0330», «s8750.0350», «s8750.0370», «s8750.0390», «s8750.0410», «s8750.0430», «s8750.0460», «s8750.0500», «s8750.0520», «s8750.0600», «s8750.0620», «s8750.0700», «s8750.0720», «s8750.0740», «s8750.0760», «s8750.0780», «s8750.0800», «s8750.0820», «s8750.0840», «s8750.0860», «s8750.0880», «s8750.0890», «s8750.0900», «s8750.0920», «s8750.1000», «s8750.1100», «s8750.1120», «s8750.1200», «s8750.1220», «s8750.1240», «s8750.1260», «s8750.1280», «s8750.1300», «s8750.1320», «s8750.1340», «s8750.1360», «s8750.1380», «s8750.1400», «s8750.1420», «s8750.1440», «s8750.1500», «s8750.1520», «s8750.1540», «s8750.1560», «s8750.1580», «s8750.1600», «s8750.1700», «s8750.1800», «s8750.1820», «s8750.1840», «s8750.1860», «s8750.1880», «s8750.1900», «s8750.1920», «s8750.1930», «s8750.1940», «s8750.1960», «s8750.1980», «s8750.2000», «s8750.2020», «s8750.2040», «s8750.2060», «s8750.2080», «s8750.2100», «s8750.2120», «s8750.2140», «s8750.3000», «s8750.3010», «s8750.3050», «s8750.3100», «s8750.3150», «s8750.3170», «s8750.3200», «s8750.3250», «s8750.3300», «s8750.3350», «s8750.3400», «s8750.3420», «s8750.3450», «s8750.3500», «s8750.3550», «s8750.3600», «s8750.3620», «s8750.3650», «s8750.3800», «s8750.3810», «s8750.3820», «s8750.3830», «s8750.3840», «s8750.4000», «s8750.4100», «s8750.4200», «s8750.6000», «s8750.6100», «s8750.6200», «s8750.6300», «s8750.6500», «s8750.7000», «s8750.7100», «s8750.7200», «s8750.7300», «s8750.8000», «s8750.8100», «s8750.8200», «s8750.8300», «s8750.8400», «s8750.9000», «s8750.9100», «s8750.9200», «s8750.9300», «s8750.9400», «s8750.9500», «s8750.9600», «s8750.9700»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/mn/admin/t8750/s8750.", "", "", secs,
+  [⟨"0010", ["0010"]⟩, ⟨"0020", ["0020"]⟩, ⟨"0030", ["0030"]⟩, ⟨"0040", ["0040"]⟩, ⟨"0050", ["0050"]⟩, ⟨"0060", ["0060"]⟩, ⟨"0070", ["0070"]⟩, ⟨"0071", ["0071"]⟩, ⟨"0072", ["0072"]⟩, ⟨"0073", ["0073"]⟩, ⟨"0082", ["0082"]⟩, ⟨"0085", ["0085"]⟩, ⟨"0090", ["0090"]⟩, ⟨"0200", ["0200"]⟩, ⟨"0220", ["0220"]⟩, ⟨"0240", ["0240"]⟩, ⟨"0260", ["0260"]⟩, ⟨"0300", ["0300"]⟩, ⟨"0320", ["0320"]⟩, ⟨"0330", ["0330"]⟩, ⟨"0350", ["0350"]⟩, ⟨"0370", ["0370"]⟩, ⟨"0390", ["0390"]⟩, ⟨"0410", ["0410"]⟩, ⟨"0430", ["0430"]⟩, ⟨"0460", ["0460"]⟩, ⟨"0500", ["0500"]⟩, ⟨"0520", ["0520"]⟩, ⟨"0600", ["0600"]⟩, ⟨"0620", ["0620"]⟩, ⟨"0700", ["0700"]⟩, ⟨"0720", ["0720"]⟩, ⟨"0740", ["0740"]⟩, ⟨"0760", ["0760"]⟩, ⟨"0780", ["0780"]⟩, ⟨"0800", ["0800"]⟩, ⟨"0820", ["0820"]⟩, ⟨"0840", ["0840"]⟩, ⟨"0860", ["0860"]⟩, ⟨"0880", ["0880"]⟩, ⟨"0890", ["0890"]⟩, ⟨"0900", ["0900"]⟩, ⟨"0920", ["0920"]⟩, ⟨"1000", ["1000"]⟩, ⟨"1100", ["1100"]⟩, ⟨"1120", ["1120"]⟩, ⟨"1200", ["1200"]⟩, ⟨"1220", ["1220"]⟩, ⟨"1240", ["1240"]⟩, ⟨"1260", ["1260"]⟩, ⟨"1280", ["1280"]⟩, ⟨"1300", ["1300"]⟩, ⟨"1320", ["1320"]⟩, ⟨"1340", ["1340"]⟩, ⟨"1360", ["1360"]⟩, ⟨"1380", ["1380"]⟩, ⟨"1400", ["1400"]⟩, ⟨"1420", ["1420"]⟩, ⟨"1440", ["1440"]⟩, ⟨"1500", ["1500"]⟩, ⟨"1520", ["1520"]⟩, ⟨"1540", ["1540"]⟩, ⟨"1560", ["1560"]⟩, ⟨"1580", ["1580"]⟩, ⟨"1600", ["1600"]⟩, ⟨"1700", ["1700"]⟩, ⟨"1800", ["1800"]⟩, ⟨"1820", ["1820"]⟩, ⟨"1840", ["1840"]⟩, ⟨"1860", ["1860"]⟩, ⟨"1880", ["1880"]⟩, ⟨"1900", ["1900"]⟩, ⟨"1920", ["1920"]⟩, ⟨"1930", ["1930"]⟩, ⟨"1940", ["1940"]⟩, ⟨"1960", ["1960"]⟩, ⟨"1980", ["1980"]⟩, ⟨"2000", ["2000"]⟩, ⟨"2020", ["2020"]⟩, ⟨"2040", ["2040"]⟩, ⟨"2060", ["2060"]⟩, ⟨"2080", ["2080"]⟩, ⟨"2100", ["2100"]⟩, ⟨"2120", ["2120"]⟩, ⟨"2140", ["2140"]⟩, ⟨"3000", ["3000"]⟩, ⟨"3010", ["3010"]⟩, ⟨"3050", ["3050"]⟩, ⟨"3100", ["3100"]⟩, ⟨"3150", ["3150"]⟩, ⟨"3170", ["3170"]⟩, ⟨"3200", ["3200"]⟩, ⟨"3250", ["3250"]⟩, ⟨"3300", ["3300"]⟩, ⟨"3350", ["3350"]⟩, ⟨"3400", ["3400"]⟩, ⟨"3420", ["3420"]⟩, ⟨"3450", ["3450"]⟩, ⟨"3500", ["3500"]⟩, ⟨"3550", ["3550"]⟩, ⟨"3600", ["3600"]⟩, ⟨"3620", ["3620"]⟩, ⟨"3650", ["3650"]⟩, ⟨"3800", ["3800"]⟩, ⟨"3810", ["3810"]⟩, ⟨"3820", ["3820"]⟩, ⟨"3830", ["3830"]⟩, ⟨"3840", ["3840"]⟩, ⟨"4000", ["4000"]⟩, ⟨"4100", ["4100"]⟩, ⟨"4200", ["4200"]⟩, ⟨"6000", ["6000"]⟩, ⟨"6100", ["6100"]⟩, ⟨"6200", ["6200"]⟩, ⟨"6300", ["6300"]⟩, ⟨"6500", ["6500"]⟩, ⟨"7000", ["7000"]⟩, ⟨"7100", ["7100"]⟩, ⟨"7200", ["7200"]⟩, ⟨"7300", ["7300"]⟩, ⟨"8000", ["8000"]⟩, ⟨"8100", ["8100"]⟩, ⟨"8200", ["8200"]⟩, ⟨"8300", ["8300"]⟩, ⟨"8400", ["8400"]⟩, ⟨"9000", ["9000"]⟩, ⟨"9100", ["9100"]⟩, ⟨"9200", ["9200"]⟩, ⟨"9300", ["9300"]⟩, ⟨"9400", ["9400"]⟩, ⟨"9500", ["9500"]⟩, ⟨"9600", ["9600"]⟩, ⟨"9700", ["9700"]⟩], by decide +kernel⟩
+end S0
+
+end States.MN.Admin.T8750
