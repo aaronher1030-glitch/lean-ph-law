@@ -1,0 +1,14 @@
+import States.IA.Code.TIX.C0
+import States.IA.Code.TIX.Index
+import States.IA.Code.TIX.R0
+import States.IA.Code.TIX.R1
+import States.IA.Code.TIX.R2
+import States.IA.Code.TIX.S0
+import States.IA.Code.TIX.S1
+import States.IA.Code.TIX.S2
+import States.IA.Code.TIX.S3
+import States.IA.Code.TIX.S4
+import States.IA.Code.TIX.S5
+import States.IA.Code.TIX.S6
+import States.IA.Code.TIX.S7
+import States.IA.Code.TIX.S8

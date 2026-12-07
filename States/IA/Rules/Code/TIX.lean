@@ -1,0 +1,12 @@
+import States.IA.Rules.Code.TIX.N0
+import States.IA.Rules.Code.TIX.N1
+import States.IA.Rules.Code.TIX.N10
+import States.IA.Rules.Code.TIX.N11
+import States.IA.Rules.Code.TIX.N2
+import States.IA.Rules.Code.TIX.N3
+import States.IA.Rules.Code.TIX.N4
+import States.IA.Rules.Code.TIX.N5
+import States.IA.Rules.Code.TIX.N6
+import States.IA.Rules.Code.TIX.N7
+import States.IA.Rules.Code.TIX.N8
+import States.IA.Rules.Code.TIX.N9

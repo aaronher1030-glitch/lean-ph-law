@@ -1,0 +1,172 @@
+{
+ "state": "ia",
+ "name": "Iowa",
+ "sections": 67081,
+ "sections_in_force": 43288,
+ "subdivisions": 289879,
+ "references_proved": 74829,
+ "references_section_level": 187,
+ "rules": 178238,
+ "faults": 1516,
+ "by_family": {
+  "reference": 1087,
+  "structure": 109,
+  "text": 113,
+  "logic": 36,
+  "currency": 171
+ },
+ "by_basis": {
+  "proved": 1165,
+  "mechanical": 95,
+  "reading": 256
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 84
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 87
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 17
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 11
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 7
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 738
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 328
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 17
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 8
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 78
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 21
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 23
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 84
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.legis.iowa.gov/law/iowaCode",
+   "format": "xml",
+   "fetched": "2026-12-07",
+   "current_through": "Iowa Code 2026",
+   "notes": "one slim XML per chapter (/docs/publications/ICC/2026/attachments/<ch>_slim.xml)"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://github.com/lexifina/united-states-iowa-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "current_through": "2026-12-01 (Iowa Administrative Code)",
+   "notes": "lexifina/united-states-iowa-law da434d36: one file per chapter, text of the Iowa Legislative Services Agency's chapter files; the official per-chapter RTF/PDF (legis.iowa.gov) gives the same text"
+  },
+  {
+   "corpus": "const",
+   "url": "https://github.com/lexifina/united-states-iowa-law/tree/main/constitution",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "current_through": "2024-12-09 (codified)",
+   "notes": "lexifina/united-states-iowa-law da434d36: one file per section; the official text is PDF only"
+  }
+ ],
+ "gaps": []
+}

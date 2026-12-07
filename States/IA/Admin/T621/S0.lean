@@ -1,0 +1,154 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.IA.Admin.T621
+open UsLaw
+
+noncomputable def «s621-1.1» : Sec := ⟨"/us/ia/admin/t621/s621-1.1", .inForce, []⟩
+noncomputable def «s621-1.10» : Sec := ⟨"/us/ia/admin/t621/s621-1.10", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-1.2» : Sec := ⟨"/us/ia/admin/t621/s621-1.2", .inForce, []⟩
+noncomputable def «s621-1.3» : Sec := ⟨"/us/ia/admin/t621/s621-1.3", .inForce, []⟩
+noncomputable def «s621-1.4» : Sec := ⟨"/us/ia/admin/t621/s621-1.4", .inForce, []⟩
+noncomputable def «s621-1.5» : Sec := ⟨"/us/ia/admin/t621/s621-1.5", .inForce, []⟩
+noncomputable def «s621-1.6» : Sec := ⟨"/us/ia/admin/t621/s621-1.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("5", .inForce), ("5/_1", .inForce), ("6", .inForce), ("6/_1", .inForce), ("7", .inForce), ("7/_1", .inForce), ("8", .inForce), ("8/_1", .inForce), ("9", .inForce), ("10", .inForce), ("10/_1", .inForce), ("11", .inForce), ("11/_1", .inForce), ("11/_1/a", .inForce), ("11/_1/b", .inForce), ("11/_1/c", .inForce), ("11/_1/d", .inForce), ("11/_1/e", .inForce), ("11/_1/f", .inForce), ("11/_1/g", .inForce), ("11/_1/h", .inForce), ("12", .inForce), ("12/_1", .inForce), ("12/_1/a", .inForce), ("12/_1/b", .inForce), ("12/_1/c", .inForce), ("12/_1/d", .inForce), ("12/_1/e", .inForce), ("12/_1/f", .inForce), ("13", .inForce), ("13/_1", .inForce), ("14", .inForce), ("14/_1", .inForce)]⟩
+noncomputable def «s621-1.7» : Sec := ⟨"/us/ia/admin/t621/s621-1.7", .inForce, []⟩
+noncomputable def «s621-1.8» : Sec := ⟨"/us/ia/admin/t621/s621-1.8", .inForce, []⟩
+noncomputable def «s621-1.9» : Sec := ⟨"/us/ia/admin/t621/s621-1.9", .inForce, []⟩
+noncomputable def «s621-11.1» : Sec := ⟨"/us/ia/admin/t621/s621-11.1", .inForce, []⟩
+noncomputable def «s621-11.10» : Sec := ⟨"/us/ia/admin/t621/s621-11.10", .inForce, []⟩
+noncomputable def «s621-11.2» : Sec := ⟨"/us/ia/admin/t621/s621-11.2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-11.3» : Sec := ⟨"/us/ia/admin/t621/s621-11.3", .inForce, []⟩
+noncomputable def «s621-11.4» : Sec := ⟨"/us/ia/admin/t621/s621-11.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-11.5» : Sec := ⟨"/us/ia/admin/t621/s621-11.5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-11.6» : Sec := ⟨"/us/ia/admin/t621/s621-11.6", .inForce, []⟩
+noncomputable def «s621-11.7» : Sec := ⟨"/us/ia/admin/t621/s621-11.7", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «s621-11.8» : Sec := ⟨"/us/ia/admin/t621/s621-11.8", .inForce, []⟩
+noncomputable def «s621-11.9» : Sec := ⟨"/us/ia/admin/t621/s621-11.9", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-12.1» : Sec := ⟨"/us/ia/admin/t621/s621-12.1", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce), ("_5", .inForce), ("_6", .inForce), ("_7", .inForce), ("_8", .inForce)]⟩
+noncomputable def «s621-12.10» : Sec := ⟨"/us/ia/admin/t621/s621-12.10", .inForce, []⟩
+noncomputable def «s621-12.11» : Sec := ⟨"/us/ia/admin/t621/s621-12.11", .inForce, []⟩
+noncomputable def «s621-12.12» : Sec := ⟨"/us/ia/admin/t621/s621-12.12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce)]⟩
+noncomputable def «s621-12.13» : Sec := ⟨"/us/ia/admin/t621/s621-12.13", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-12.14» : Sec := ⟨"/us/ia/admin/t621/s621-12.14", .inForce, []⟩
+noncomputable def «s621-12.15» : Sec := ⟨"/us/ia/admin/t621/s621-12.15", .inForce, []⟩
+noncomputable def «s621-12.2» : Sec := ⟨"/us/ia/admin/t621/s621-12.2", .inForce, []⟩
+noncomputable def «s621-12.3» : Sec := ⟨"/us/ia/admin/t621/s621-12.3", .inForce, []⟩
+noncomputable def «s621-12.4» : Sec := ⟨"/us/ia/admin/t621/s621-12.4", .inForce, []⟩
+noncomputable def «s621-12.5» : Sec := ⟨"/us/ia/admin/t621/s621-12.5", .inForce, []⟩
+noncomputable def «s621-12.6» : Sec := ⟨"/us/ia/admin/t621/s621-12.6", .inForce, []⟩
+noncomputable def «s621-12.7» : Sec := ⟨"/us/ia/admin/t621/s621-12.7", .inForce, []⟩
+noncomputable def «s621-12.8» : Sec := ⟨"/us/ia/admin/t621/s621-12.8", .inForce, []⟩
+noncomputable def «s621-12.9» : Sec := ⟨"/us/ia/admin/t621/s621-12.9", .inForce, []⟩
+noncomputable def «s621-13.1» : Sec := ⟨"/us/ia/admin/t621/s621-13.1", .inForce, []⟩
+noncomputable def «s621-13.2» : Sec := ⟨"/us/ia/admin/t621/s621-13.2", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce)]⟩
+noncomputable def «s621-13.3» : Sec := ⟨"/us/ia/admin/t621/s621-13.3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s621-13.4» : Sec := ⟨"/us/ia/admin/t621/s621-13.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce)]⟩
+noncomputable def «s621-13.5» : Sec := ⟨"/us/ia/admin/t621/s621-13.5", .inForce, []⟩
+noncomputable def «s621-13.6» : Sec := ⟨"/us/ia/admin/t621/s621-13.6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-13.7» : Sec := ⟨"/us/ia/admin/t621/s621-13.7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)]⟩
+noncomputable def «s621-13.8» : Sec := ⟨"/us/ia/admin/t621/s621-13.8", .inForce, []⟩
+noncomputable def «s621-13.9» : Sec := ⟨"/us/ia/admin/t621/s621-13.9", .inForce, []⟩
+noncomputable def «s621-14.1» : Sec := ⟨"/us/ia/admin/t621/s621-14.1", .inForce, []⟩
+noncomputable def «s621-14.10» : Sec := ⟨"/us/ia/admin/t621/s621-14.10", .inForce, []⟩
+noncomputable def «s621-14.2» : Sec := ⟨"/us/ia/admin/t621/s621-14.2", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce), ("_5", .inForce), ("_6", .inForce), ("_7", .inForce)]⟩
+noncomputable def «s621-14.3» : Sec := ⟨"/us/ia/admin/t621/s621-14.3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-14.4» : Sec := ⟨"/us/ia/admin/t621/s621-14.4", .inForce, []⟩
+noncomputable def «s621-14.5» : Sec := ⟨"/us/ia/admin/t621/s621-14.5", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/1", .inForce), ("3/a/2", .inForce), ("3/a/3", .inForce), ("3/a/4", .inForce), ("3/b", .inForce), ("3/b/1", .inForce), ("3/b/2", .inForce), ("3/b/3", .inForce), ("3/b/4", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/1", .inForce), ("4/a/2", .inForce), ("4/a/3", .inForce), ("4/b", .inForce), ("4/b/1", .inForce), ("4/b/2", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("9/a", .inForce), ("9/b", .inForce), ("9/c", .inForce), ("9/c/1", .inForce), ("9/c/2", .inForce), ("9/c/3", .inForce), ("9/c/4", .inForce), ("9/c/5", .inForce), ("9/d", .inForce), ("9/d/1", .inForce), ("9/d/2", .inForce), ("10", .inForce)]⟩
+noncomputable def «s621-14.6» : Sec := ⟨"/us/ia/admin/t621/s621-14.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/a/1", .inForce), ("4/a/2", .inForce), ("4/a/3", .inForce), ("4/b", .inForce)]⟩
+noncomputable def «s621-14.7» : Sec := ⟨"/us/ia/admin/t621/s621-14.7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-14.8» : Sec := ⟨"/us/ia/admin/t621/s621-14.8", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-14.9» : Sec := ⟨"/us/ia/admin/t621/s621-14.9", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/a/1", .inForce), ("3/a/2", .inForce), ("3/a/3", .inForce), ("3/a/4", .inForce), ("3/a/5", .inForce), ("3/a/6", .inForce), ("3/b", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-15.1» : Sec := ⟨"/us/ia/admin/t621/s621-15.1", .inForce, []⟩
+noncomputable def «s621-15.10» : Sec := ⟨"/us/ia/admin/t621/s621-15.10", .inForce, []⟩
+noncomputable def «s621-15.2» : Sec := ⟨"/us/ia/admin/t621/s621-15.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-15.3» : Sec := ⟨"/us/ia/admin/t621/s621-15.3", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-15.4» : Sec := ⟨"/us/ia/admin/t621/s621-15.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s621-15.5» : Sec := ⟨"/us/ia/admin/t621/s621-15.5", .inForce, []⟩
+noncomputable def «s621-15.6» : Sec := ⟨"/us/ia/admin/t621/s621-15.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s621-15.7» : Sec := ⟨"/us/ia/admin/t621/s621-15.7", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("2/b/3", .inForce), ("2/c", .inForce), ("2/d", .inForce)]⟩
+noncomputable def «s621-15.8» : Sec := ⟨"/us/ia/admin/t621/s621-15.8", .inForce, []⟩
+noncomputable def «s621-15.9» : Sec := ⟨"/us/ia/admin/t621/s621-15.9", .inForce, []⟩
+noncomputable def «s621-16.1» : Sec := ⟨"/us/ia/admin/t621/s621-16.1", .inForce, []⟩
+noncomputable def «s621-16.10» : Sec := ⟨"/us/ia/admin/t621/s621-16.10", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce)]⟩
+noncomputable def «s621-16.11» : Sec := ⟨"/us/ia/admin/t621/s621-16.11", .inForce, []⟩
+noncomputable def «s621-16.12» : Sec := ⟨"/us/ia/admin/t621/s621-16.12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-16.13» : Sec := ⟨"/us/ia/admin/t621/s621-16.13", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-16.14» : Sec := ⟨"/us/ia/admin/t621/s621-16.14", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s621-16.2» : Sec := ⟨"/us/ia/admin/t621/s621-16.2", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce), ("_5", .inForce), ("_6", .inForce), ("_7", .inForce), ("_8", .inForce), ("_9", .inForce), ("_10", .inForce), ("_10/1", .inForce), ("_10/2", .inForce), ("_10/3", .inForce), ("_10/4", .inForce), ("_10/5", .inForce), ("_10/6", .inForce), ("_10/7", .inForce), ("_10/8", .inForce), ("_11", .inForce), ("_12", .inForce), ("_13", .inForce), ("_14", .inForce), ("_15", .inForce), ("_15/1", .inForce), ("_16", .inForce), ("_17", .inForce), ("_18", .inForce), ("_18/2", .inForce), ("_19", .inForce)]⟩
+noncomputable def «s621-16.3» : Sec := ⟨"/us/ia/admin/t621/s621-16.3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-16.4» : Sec := ⟨"/us/ia/admin/t621/s621-16.4", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-16.5» : Sec := ⟨"/us/ia/admin/t621/s621-16.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-16.6» : Sec := ⟨"/us/ia/admin/t621/s621-16.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-16.7» : Sec := ⟨"/us/ia/admin/t621/s621-16.7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-16.8» : Sec := ⟨"/us/ia/admin/t621/s621-16.8", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-16.9» : Sec := ⟨"/us/ia/admin/t621/s621-16.9", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-17.1» : Sec := ⟨"/us/ia/admin/t621/s621-17.1", .inForce, []⟩
+noncomputable def «s621-17.2» : Sec := ⟨"/us/ia/admin/t621/s621-17.2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-17.3» : Sec := ⟨"/us/ia/admin/t621/s621-17.3", .inForce, []⟩
+noncomputable def «s621-17.4» : Sec := ⟨"/us/ia/admin/t621/s621-17.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("1/h", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-17.5» : Sec := ⟨"/us/ia/admin/t621/s621-17.5", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-17.6» : Sec := ⟨"/us/ia/admin/t621/s621-17.6", .inForce, []⟩
+noncomputable def «s621-17.7» : Sec := ⟨"/us/ia/admin/t621/s621-17.7", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «s621-17.8» : Sec := ⟨"/us/ia/admin/t621/s621-17.8", .inForce, []⟩
+noncomputable def «s621-17.9» : Sec := ⟨"/us/ia/admin/t621/s621-17.9", .inForce, []⟩
+noncomputable def «s621-3.1» : Sec := ⟨"/us/ia/admin/t621/s621-3.1", .inForce, []⟩
+noncomputable def «s621-3.10» : Sec := ⟨"/us/ia/admin/t621/s621-3.10", .inForce, []⟩
+noncomputable def «s621-3.11» : Sec := ⟨"/us/ia/admin/t621/s621-3.11", .inForce, []⟩
+noncomputable def «s621-3.12» : Sec := ⟨"/us/ia/admin/t621/s621-3.12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-3.2» : Sec := ⟨"/us/ia/admin/t621/s621-3.2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-3.3» : Sec := ⟨"/us/ia/admin/t621/s621-3.3", .inForce, []⟩
+noncomputable def «s621-3.4» : Sec := ⟨"/us/ia/admin/t621/s621-3.4", .inForce, []⟩
+noncomputable def «s621-3.5» : Sec := ⟨"/us/ia/admin/t621/s621-3.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-3.6» : Sec := ⟨"/us/ia/admin/t621/s621-3.6", .inForce, []⟩
+noncomputable def «s621-3.7» : Sec := ⟨"/us/ia/admin/t621/s621-3.7", .inForce, []⟩
+noncomputable def «s621-3.8» : Sec := ⟨"/us/ia/admin/t621/s621-3.8", .inForce, []⟩
+noncomputable def «s621-3.9» : Sec := ⟨"/us/ia/admin/t621/s621-3.9", .repealed, []⟩
+noncomputable def «s621-4.1» : Sec := ⟨"/us/ia/admin/t621/s621-4.1", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-4.10» : Sec := ⟨"/us/ia/admin/t621/s621-4.10", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("2/b/3", .inForce), ("2/c", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s621-4.2» : Sec := ⟨"/us/ia/admin/t621/s621-4.2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/a/1", .inForce), ("6/a/2", .inForce), ("6/a/3", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("6/d", .inForce), ("6/e", .inForce)]⟩
+noncomputable def «s621-4.3» : Sec := ⟨"/us/ia/admin/t621/s621-4.3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-4.4» : Sec := ⟨"/us/ia/admin/t621/s621-4.4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s621-4.5» : Sec := ⟨"/us/ia/admin/t621/s621-4.5", .inForce, []⟩
+noncomputable def «s621-4.6» : Sec := ⟨"/us/ia/admin/t621/s621-4.6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-4.7» : Sec := ⟨"/us/ia/admin/t621/s621-4.7", .inForce, []⟩
+noncomputable def «s621-4.8» : Sec := ⟨"/us/ia/admin/t621/s621-4.8", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("2/b/3", .inForce), ("2/c", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce)]⟩
+noncomputable def «s621-4.9» : Sec := ⟨"/us/ia/admin/t621/s621-4.9", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-5.1» : Sec := ⟨"/us/ia/admin/t621/s621-5.1", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/d/1", .inForce), ("2/d/2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-5.2» : Sec := ⟨"/us/ia/admin/t621/s621-5.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/b/1", .inForce), ("2/b/2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/b/1", .inForce), ("3/b/2", .inForce), ("3/b/3", .inForce)]⟩
+noncomputable def «s621-5.3» : Sec := ⟨"/us/ia/admin/t621/s621-5.3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-5.4» : Sec := ⟨"/us/ia/admin/t621/s621-5.4", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/g", .inForce)]⟩
+noncomputable def «s621-5.5» : Sec := ⟨"/us/ia/admin/t621/s621-5.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/a/1", .inForce), ("7/a/2", .inForce), ("7/a/3", .inForce), ("7/b", .inForce)]⟩
+noncomputable def «s621-5.6» : Sec := ⟨"/us/ia/admin/t621/s621-5.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce)]⟩
+noncomputable def «s621-5.7» : Sec := ⟨"/us/ia/admin/t621/s621-5.7", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce)]⟩
+noncomputable def «s621-5.8» : Sec := ⟨"/us/ia/admin/t621/s621-5.8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce)]⟩
+noncomputable def «s621-5.9» : Sec := ⟨"/us/ia/admin/t621/s621-5.9", .inForce, []⟩
+noncomputable def «s621-6.1» : Sec := ⟨"/us/ia/admin/t621/s621-6.1", .inForce, []⟩
+noncomputable def «s621-6.2» : Sec := ⟨"/us/ia/admin/t621/s621-6.2", .inForce, []⟩
+noncomputable def «s621-6.3» : Sec := ⟨"/us/ia/admin/t621/s621-6.3", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/a/4", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s621-6.4» : Sec := ⟨"/us/ia/admin/t621/s621-6.4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("7/d", .inForce)]⟩
+noncomputable def «s621-6.5» : Sec := ⟨"/us/ia/admin/t621/s621-6.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce)]⟩
+noncomputable def «s621-6.6» : Sec := ⟨"/us/ia/admin/t621/s621-6.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-7.1» : Sec := ⟨"/us/ia/admin/t621/s621-7.1", .inForce, []⟩
+noncomputable def «s621-7.2» : Sec := ⟨"/us/ia/admin/t621/s621-7.2", .inForce, []⟩
+noncomputable def «s621-7.3» : Sec := ⟨"/us/ia/admin/t621/s621-7.3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("1/f", .inForce), ("1/g", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s621-7.4» : Sec := ⟨"/us/ia/admin/t621/s621-7.4", .inForce, []⟩
+noncomputable def «s621-7.5» : Sec := ⟨"/us/ia/admin/t621/s621-7.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("6/a", .inForce), ("6/b", .inForce), ("6/c", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/a/1", .inForce), ("8/a/2", .inForce), ("8/a/3", .inForce), ("8/b", .inForce), ("8/b/1", .inForce), ("8/b/2", .inForce), ("8/c", .inForce), ("8/c/1", .inForce), ("8/c/2", .inForce), ("8/d", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce)]⟩
+noncomputable def «s621-7.6» : Sec := ⟨"/us/ia/admin/t621/s621-7.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s621-7.7» : Sec := ⟨"/us/ia/admin/t621/s621-7.7", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s621-8.1» : Sec := ⟨"/us/ia/admin/t621/s621-8.1", .inForce, []⟩
+noncomputable def «s621-8.2» : Sec := ⟨"/us/ia/admin/t621/s621-8.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-8.3» : Sec := ⟨"/us/ia/admin/t621/s621-8.3", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/a/4", .inForce), ("2/b", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-8.4» : Sec := ⟨"/us/ia/admin/t621/s621-8.4", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce), ("2/f", .inForce), ("2/f/1", .inForce), ("2/f/2", .inForce), ("2/g", .inForce), ("3", .inForce)]⟩
+noncomputable def «s621-8.5» : Sec := ⟨"/us/ia/admin/t621/s621-8.5", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s621-8.6» : Sec := ⟨"/us/ia/admin/t621/s621-8.6", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/a/4", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s621-8.7» : Sec := ⟨"/us/ia/admin/t621/s621-8.7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s621-1.1», «s621-1.10», «s621-1.2», «s621-1.3», «s621-1.4», «s621-1.5», «s621-1.6», «s621-1.7», «s621-1.8», «s621-1.9», «s621-11.1», «s621-11.10», «s621-11.2», «s621-11.3», «s621-11.4», «s621-11.5», «s621-11.6», «s621-11.7», «s621-11.8», «s621-11.9», «s621-12.1», «s621-12.10», «s621-12.11», «s621-12.12», «s621-12.13», «s621-12.14», «s621-12.15», «s621-12.2», «s621-12.3», «s621-12.4», «s621-12.5», «s621-12.6», «s621-12.7», «s621-12.8», «s621-12.9», «s621-13.1», «s621-13.2», «s621-13.3», «s621-13.4», «s621-13.5», «s621-13.6», «s621-13.7», «s621-13.8», «s621-13.9», «s621-14.1», «s621-14.10», «s621-14.2», «s621-14.3», «s621-14.4», «s621-14.5», «s621-14.6», «s621-14.7», «s621-14.8», «s621-14.9», «s621-15.1», «s621-15.10», «s621-15.2», «s621-15.3», «s621-15.4», «s621-15.5», «s621-15.6», «s621-15.7», «s621-15.8», «s621-15.9», «s621-16.1», «s621-16.10», «s621-16.11», «s621-16.12», «s621-16.13», «s621-16.14», «s621-16.2», «s621-16.3», «s621-16.4», «s621-16.5», «s621-16.6», «s621-16.7», «s621-16.8», «s621-16.9», «s621-17.1», «s621-17.2», «s621-17.3», «s621-17.4», «s621-17.5», «s621-17.6», «s621-17.7», «s621-17.8», «s621-17.9», «s621-3.1», «s621-3.10», «s621-3.11», «s621-3.12», «s621-3.2», «s621-3.3», «s621-3.4», «s621-3.5», «s621-3.6», «s621-3.7», «s621-3.8», «s621-3.9», «s621-4.1», «s621-4.10», «s621-4.2», «s621-4.3», «s621-4.4», «s621-4.5», «s621-4.6», «s621-4.7», «s621-4.8», «s621-4.9», «s621-5.1», «s621-5.2», «s621-5.3», «s621-5.4», «s621-5.5», «s621-5.6», «s621-5.7», «s621-5.8», «s621-5.9», «s621-6.1», «s621-6.2», «s621-6.3», «s621-6.4», «s621-6.5», «s621-6.6», «s621-7.1», «s621-7.2», «s621-7.3», «s621-7.4», «s621-7.5», «s621-7.6», «s621-7.7», «s621-8.1», «s621-8.2», «s621-8.3», «s621-8.4», «s621-8.5», «s621-8.6», «s621-8.7»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ia/admin/t621/s621-", "", "", secs,
+  [⟨"1", ["1.1", "1.10", "1.2", "1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9"]⟩, ⟨"11", ["11.1", "11.10", "11.2", "11.3", "11.4", "11.5", "11.6", "11.7", "11.8", "11.9"]⟩, ⟨"12", ["12.1", "12.10", "12.11", "12.12", "12.13", "12.14", "12.15", "12.2", "12.3", "12.4", "12.5", "12.6", "12.7", "12.8", "12.9"]⟩, ⟨"13", ["13.1", "13.2", "13.3", "13.4", "13.5", "13.6", "13.7", "13.8", "13.9"]⟩, ⟨"14", ["14.1", "14.10", "14.2", "14.3", "14.4", "14.5", "14.6", "14.7", "14.8", "14.9"]⟩, ⟨"15", ["15.1", "15.10", "15.2", "15.3", "15.4", "15.5", "15.6", "15.7", "15.8", "15.9"]⟩, ⟨"16", ["16.1", "16.10", "16.11", "16.12", "16.13", "16.14", "16.2", "16.3", "16.4", "16.5", "16.6", "16.7", "16.8", "16.9"]⟩, ⟨"17", ["17.1", "17.2", "17.3", "17.4", "17.5", "17.6", "17.7", "17.8", "17.9"]⟩, ⟨"3", ["3.1", "3.10", "3.11", "3.12", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8", "3.9"]⟩, ⟨"4", ["4.1", "4.10", "4.2", "4.3", "4.4", "4.5", "4.6", "4.7", "4.8", "4.9"]⟩, ⟨"5", ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9"]⟩, ⟨"6", ["6.1", "6.2", "6.3", "6.4", "6.5", "6.6"]⟩, ⟨"7", ["7.1", "7.2", "7.3", "7.4", "7.5", "7.6", "7.7"]⟩, ⟨"8", ["8.1", "8.2", "8.3", "8.4", "8.5", "8.6", "8.7"]⟩], by decide +kernel⟩
+end S0
+
+end States.IA.Admin.T621

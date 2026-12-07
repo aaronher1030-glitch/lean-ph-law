@@ -1,0 +1,151 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.IA.Admin.T486
+open UsLaw
+
+noncomputable def «s486-1.1» : Sec := ⟨"/us/ia/admin/t486/s486-1.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-1.2» : Sec := ⟨"/us/ia/admin/t486/s486-1.2", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-2.1» : Sec := ⟨"/us/ia/admin/t486/s486-2.1", .inForce, []⟩
+noncomputable def «s486-2.2» : Sec := ⟨"/us/ia/admin/t486/s486-2.2", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce), ("_5", .inForce), ("_6", .inForce), ("_7", .inForce)]⟩
+noncomputable def «s486-2.3» : Sec := ⟨"/us/ia/admin/t486/s486-2.3", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce)]⟩
+noncomputable def «s486-3.1» : Sec := ⟨"/us/ia/admin/t486/s486-3.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("7/a", .inForce), ("7/b", .inForce), ("7/c", .inForce), ("7/d", .inForce), ("7/e", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce)]⟩
+noncomputable def «s486-3.2» : Sec := ⟨"/us/ia/admin/t486/s486-3.2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-3.3» : Sec := ⟨"/us/ia/admin/t486/s486-3.3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce)]⟩
+noncomputable def «s486-3.4» : Sec := ⟨"/us/ia/admin/t486/s486-3.4", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s486-3.5» : Sec := ⟨"/us/ia/admin/t486/s486-3.5", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-3.6» : Sec := ⟨"/us/ia/admin/t486/s486-3.6", .inForce, []⟩
+noncomputable def «s486-3.7» : Sec := ⟨"/us/ia/admin/t486/s486-3.7", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("5", .inForce), ("5/a", .inForce), ("5/b", .inForce), ("5/c", .inForce)]⟩
+noncomputable def «s486-3.8» : Sec := ⟨"/us/ia/admin/t486/s486-3.8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.1» : Sec := ⟨"/us/ia/admin/t486/s486-4.1", .inForce, [("_1", .inForce), ("_2", .inForce), ("_3", .inForce), ("_4", .inForce), ("_5", .inForce), ("_6", .inForce), ("_7", .inForce), ("_8", .inForce), ("_9", .inForce), ("_10", .inForce), ("_11", .inForce), ("_12", .inForce)]⟩
+noncomputable def «s486-4.10» : Sec := ⟨"/us/ia/admin/t486/s486-4.10", .inForce, []⟩
+noncomputable def «s486-4.100» : Sec := ⟨"/us/ia/admin/t486/s486-4.100", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.101» : Sec := ⟨"/us/ia/admin/t486/s486-4.101", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-4.102» : Sec := ⟨"/us/ia/admin/t486/s486-4.102", .inForce, []⟩
+noncomputable def «s486-4.103» : Sec := ⟨"/us/ia/admin/t486/s486-4.103", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.104» : Sec := ⟨"/us/ia/admin/t486/s486-4.104", .inForce, []⟩
+noncomputable def «s486-4.105» : Sec := ⟨"/us/ia/admin/t486/s486-4.105", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.106» : Sec := ⟨"/us/ia/admin/t486/s486-4.106", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.107» : Sec := ⟨"/us/ia/admin/t486/s486-4.107", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.108» : Sec := ⟨"/us/ia/admin/t486/s486-4.108", .inForce, []⟩
+noncomputable def «s486-4.109» : Sec := ⟨"/us/ia/admin/t486/s486-4.109", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.11» : Sec := ⟨"/us/ia/admin/t486/s486-4.11", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.110» : Sec := ⟨"/us/ia/admin/t486/s486-4.110", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.12» : Sec := ⟨"/us/ia/admin/t486/s486-4.12", .reserved, []⟩
+noncomputable def «s486-4.13» : Sec := ⟨"/us/ia/admin/t486/s486-4.13", .reserved, []⟩
+noncomputable def «s486-4.14» : Sec := ⟨"/us/ia/admin/t486/s486-4.14", .reserved, []⟩
+noncomputable def «s486-4.15» : Sec := ⟨"/us/ia/admin/t486/s486-4.15", .reserved, []⟩
+noncomputable def «s486-4.16» : Sec := ⟨"/us/ia/admin/t486/s486-4.16", .reserved, []⟩
+noncomputable def «s486-4.17» : Sec := ⟨"/us/ia/admin/t486/s486-4.17", .reserved, []⟩
+noncomputable def «s486-4.18» : Sec := ⟨"/us/ia/admin/t486/s486-4.18", .reserved, []⟩
+noncomputable def «s486-4.19» : Sec := ⟨"/us/ia/admin/t486/s486-4.19", .reserved, []⟩
+noncomputable def «s486-4.2» : Sec := ⟨"/us/ia/admin/t486/s486-4.2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.20» : Sec := ⟨"/us/ia/admin/t486/s486-4.20", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.21» : Sec := ⟨"/us/ia/admin/t486/s486-4.21", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-4.22» : Sec := ⟨"/us/ia/admin/t486/s486-4.22", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s486-4.23» : Sec := ⟨"/us/ia/admin/t486/s486-4.23", .reserved, []⟩
+noncomputable def «s486-4.24» : Sec := ⟨"/us/ia/admin/t486/s486-4.24", .reserved, []⟩
+noncomputable def «s486-4.25» : Sec := ⟨"/us/ia/admin/t486/s486-4.25", .reserved, []⟩
+noncomputable def «s486-4.26» : Sec := ⟨"/us/ia/admin/t486/s486-4.26", .reserved, []⟩
+noncomputable def «s486-4.27» : Sec := ⟨"/us/ia/admin/t486/s486-4.27", .reserved, []⟩
+noncomputable def «s486-4.28» : Sec := ⟨"/us/ia/admin/t486/s486-4.28", .reserved, []⟩
+noncomputable def «s486-4.29» : Sec := ⟨"/us/ia/admin/t486/s486-4.29", .reserved, []⟩
+noncomputable def «s486-4.3» : Sec := ⟨"/us/ia/admin/t486/s486-4.3", .inForce, []⟩
+noncomputable def «s486-4.30» : Sec := ⟨"/us/ia/admin/t486/s486-4.30", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s486-4.31» : Sec := ⟨"/us/ia/admin/t486/s486-4.31", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.32» : Sec := ⟨"/us/ia/admin/t486/s486-4.32", .inForce, []⟩
+noncomputable def «s486-4.33» : Sec := ⟨"/us/ia/admin/t486/s486-4.33", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/b/1", .inForce), ("1/b/2", .inForce), ("1/b/3", .inForce), ("1/c", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «s486-4.34» : Sec := ⟨"/us/ia/admin/t486/s486-4.34", .inForce, []⟩
+noncomputable def «s486-4.35» : Sec := ⟨"/us/ia/admin/t486/s486-4.35", .inForce, []⟩
+noncomputable def «s486-4.36» : Sec := ⟨"/us/ia/admin/t486/s486-4.36", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/a", .inForce), ("3/b", .inForce), ("3/c", .inForce), ("3/d", .inForce), ("3/e", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("8/a", .inForce), ("8/b", .inForce), ("8/c", .inForce), ("8/d", .inForce)]⟩
+noncomputable def «s486-4.37» : Sec := ⟨"/us/ia/admin/t486/s486-4.37", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.38» : Sec := ⟨"/us/ia/admin/t486/s486-4.38", .reserved, []⟩
+noncomputable def «s486-4.39» : Sec := ⟨"/us/ia/admin/t486/s486-4.39", .reserved, []⟩
+noncomputable def «s486-4.4» : Sec := ⟨"/us/ia/admin/t486/s486-4.4", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.40» : Sec := ⟨"/us/ia/admin/t486/s486-4.40", .reserved, []⟩
+noncomputable def «s486-4.41» : Sec := ⟨"/us/ia/admin/t486/s486-4.41", .reserved, []⟩
+noncomputable def «s486-4.42» : Sec := ⟨"/us/ia/admin/t486/s486-4.42", .reserved, []⟩
+noncomputable def «s486-4.43» : Sec := ⟨"/us/ia/admin/t486/s486-4.43", .reserved, []⟩
+noncomputable def «s486-4.44» : Sec := ⟨"/us/ia/admin/t486/s486-4.44", .reserved, []⟩
+noncomputable def «s486-4.45» : Sec := ⟨"/us/ia/admin/t486/s486-4.45", .reserved, []⟩
+noncomputable def «s486-4.46» : Sec := ⟨"/us/ia/admin/t486/s486-4.46", .reserved, []⟩
+noncomputable def «s486-4.47» : Sec := ⟨"/us/ia/admin/t486/s486-4.47", .reserved, []⟩
+noncomputable def «s486-4.48» : Sec := ⟨"/us/ia/admin/t486/s486-4.48", .reserved, []⟩
+noncomputable def «s486-4.49» : Sec := ⟨"/us/ia/admin/t486/s486-4.49", .reserved, []⟩
+noncomputable def «s486-4.5» : Sec := ⟨"/us/ia/admin/t486/s486-4.5", .inForce, []⟩
+noncomputable def «s486-4.50» : Sec := ⟨"/us/ia/admin/t486/s486-4.50", .inForce, []⟩
+noncomputable def «s486-4.51» : Sec := ⟨"/us/ia/admin/t486/s486-4.51", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.52» : Sec := ⟨"/us/ia/admin/t486/s486-4.52", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.53» : Sec := ⟨"/us/ia/admin/t486/s486-4.53", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.54» : Sec := ⟨"/us/ia/admin/t486/s486-4.54", .inForce, []⟩
+noncomputable def «s486-4.55» : Sec := ⟨"/us/ia/admin/t486/s486-4.55", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.56» : Sec := ⟨"/us/ia/admin/t486/s486-4.56", .reserved, []⟩
+noncomputable def «s486-4.57» : Sec := ⟨"/us/ia/admin/t486/s486-4.57", .reserved, []⟩
+noncomputable def «s486-4.58» : Sec := ⟨"/us/ia/admin/t486/s486-4.58", .reserved, []⟩
+noncomputable def «s486-4.59» : Sec := ⟨"/us/ia/admin/t486/s486-4.59", .reserved, []⟩
+noncomputable def «s486-4.6» : Sec := ⟨"/us/ia/admin/t486/s486-4.6", .inForce, []⟩
+noncomputable def «s486-4.60» : Sec := ⟨"/us/ia/admin/t486/s486-4.60", .inForce, []⟩
+noncomputable def «s486-4.61» : Sec := ⟨"/us/ia/admin/t486/s486-4.61", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.62» : Sec := ⟨"/us/ia/admin/t486/s486-4.62", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.63» : Sec := ⟨"/us/ia/admin/t486/s486-4.63", .inForce, []⟩
+noncomputable def «s486-4.64» : Sec := ⟨"/us/ia/admin/t486/s486-4.64", .inForce, []⟩
+noncomputable def «s486-4.65» : Sec := ⟨"/us/ia/admin/t486/s486-4.65", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce)]⟩
+noncomputable def «s486-4.66» : Sec := ⟨"/us/ia/admin/t486/s486-4.66", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .reserved), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce)]⟩
+noncomputable def «s486-4.67» : Sec := ⟨"/us/ia/admin/t486/s486-4.67", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.68» : Sec := ⟨"/us/ia/admin/t486/s486-4.68", .inForce, []⟩
+noncomputable def «s486-4.69» : Sec := ⟨"/us/ia/admin/t486/s486-4.69", .inForce, []⟩
+noncomputable def «s486-4.7» : Sec := ⟨"/us/ia/admin/t486/s486-4.7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce)]⟩
+noncomputable def «s486-4.70» : Sec := ⟨"/us/ia/admin/t486/s486-4.70", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s486-4.71» : Sec := ⟨"/us/ia/admin/t486/s486-4.71", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s486-4.72» : Sec := ⟨"/us/ia/admin/t486/s486-4.72", .inForce, []⟩
+noncomputable def «s486-4.73» : Sec := ⟨"/us/ia/admin/t486/s486-4.73", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.74» : Sec := ⟨"/us/ia/admin/t486/s486-4.74", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.75» : Sec := ⟨"/us/ia/admin/t486/s486-4.75", .reserved, []⟩
+noncomputable def «s486-4.76» : Sec := ⟨"/us/ia/admin/t486/s486-4.76", .inForce, []⟩
+noncomputable def «s486-4.77» : Sec := ⟨"/us/ia/admin/t486/s486-4.77", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-4.78» : Sec := ⟨"/us/ia/admin/t486/s486-4.78", .reserved, []⟩
+noncomputable def «s486-4.79» : Sec := ⟨"/us/ia/admin/t486/s486-4.79", .reserved, []⟩
+noncomputable def «s486-4.8» : Sec := ⟨"/us/ia/admin/t486/s486-4.8", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-4.80» : Sec := ⟨"/us/ia/admin/t486/s486-4.80", .reserved, []⟩
+noncomputable def «s486-4.81» : Sec := ⟨"/us/ia/admin/t486/s486-4.81", .reserved, []⟩
+noncomputable def «s486-4.82» : Sec := ⟨"/us/ia/admin/t486/s486-4.82", .reserved, []⟩
+noncomputable def «s486-4.83» : Sec := ⟨"/us/ia/admin/t486/s486-4.83", .reserved, []⟩
+noncomputable def «s486-4.84» : Sec := ⟨"/us/ia/admin/t486/s486-4.84", .reserved, []⟩
+noncomputable def «s486-4.85» : Sec := ⟨"/us/ia/admin/t486/s486-4.85", .reserved, []⟩
+noncomputable def «s486-4.86» : Sec := ⟨"/us/ia/admin/t486/s486-4.86", .reserved, []⟩
+noncomputable def «s486-4.87» : Sec := ⟨"/us/ia/admin/t486/s486-4.87", .reserved, []⟩
+noncomputable def «s486-4.88» : Sec := ⟨"/us/ia/admin/t486/s486-4.88", .reserved, []⟩
+noncomputable def «s486-4.89» : Sec := ⟨"/us/ia/admin/t486/s486-4.89", .reserved, []⟩
+noncomputable def «s486-4.9» : Sec := ⟨"/us/ia/admin/t486/s486-4.9", .inForce, []⟩
+noncomputable def «s486-4.90» : Sec := ⟨"/us/ia/admin/t486/s486-4.90", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s486-4.91» : Sec := ⟨"/us/ia/admin/t486/s486-4.91", .reserved, []⟩
+noncomputable def «s486-4.92» : Sec := ⟨"/us/ia/admin/t486/s486-4.92", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s486-4.93» : Sec := ⟨"/us/ia/admin/t486/s486-4.93", .reserved, []⟩
+noncomputable def «s486-4.94» : Sec := ⟨"/us/ia/admin/t486/s486-4.94", .reserved, []⟩
+noncomputable def «s486-4.95» : Sec := ⟨"/us/ia/admin/t486/s486-4.95", .reserved, []⟩
+noncomputable def «s486-4.96» : Sec := ⟨"/us/ia/admin/t486/s486-4.96", .reserved, []⟩
+noncomputable def «s486-4.97» : Sec := ⟨"/us/ia/admin/t486/s486-4.97", .reserved, []⟩
+noncomputable def «s486-4.98» : Sec := ⟨"/us/ia/admin/t486/s486-4.98", .reserved, []⟩
+noncomputable def «s486-4.99» : Sec := ⟨"/us/ia/admin/t486/s486-4.99", .reserved, []⟩
+noncomputable def «s486-5.1» : Sec := ⟨"/us/ia/admin/t486/s486-5.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «s486-6.1» : Sec := ⟨"/us/ia/admin/t486/s486-6.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s486-7.1» : Sec := ⟨"/us/ia/admin/t486/s486-7.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce)]⟩
+noncomputable def «s486-8.1» : Sec := ⟨"/us/ia/admin/t486/s486-8.1", .inForce, [("_1", .inForce)]⟩
+noncomputable def «s486-8.10» : Sec := ⟨"/us/ia/admin/t486/s486-8.10", .inForce, []⟩
+noncomputable def «s486-8.11» : Sec := ⟨"/us/ia/admin/t486/s486-8.11", .inForce, []⟩
+noncomputable def «s486-8.12» : Sec := ⟨"/us/ia/admin/t486/s486-8.12", .inForce, []⟩
+noncomputable def «s486-8.13» : Sec := ⟨"/us/ia/admin/t486/s486-8.13", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s486-8.3» : Sec := ⟨"/us/ia/admin/t486/s486-8.3", .inForce, []⟩
+noncomputable def «s486-8.6» : Sec := ⟨"/us/ia/admin/t486/s486-8.6", .inForce, []⟩
+noncomputable def «s486-8.9» : Sec := ⟨"/us/ia/admin/t486/s486-8.9", .inForce, []⟩
+noncomputable def «s486-9.1» : Sec := ⟨"/us/ia/admin/t486/s486-9.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s486-1.1», «s486-1.2», «s486-2.1», «s486-2.2», «s486-2.3», «s486-3.1», «s486-3.2», «s486-3.3», «s486-3.4», «s486-3.5», «s486-3.6», «s486-3.7», «s486-3.8», «s486-4.1», «s486-4.10», «s486-4.100», «s486-4.101», «s486-4.102», «s486-4.103», «s486-4.104», «s486-4.105», «s486-4.106», «s486-4.107», «s486-4.108», «s486-4.109», «s486-4.11», «s486-4.110», «s486-4.12», «s486-4.13», «s486-4.14», «s486-4.15», «s486-4.16», «s486-4.17», «s486-4.18», «s486-4.19», «s486-4.2», «s486-4.20», «s486-4.21», «s486-4.22», «s486-4.23», «s486-4.24», «s486-4.25», «s486-4.26», «s486-4.27», «s486-4.28», «s486-4.29», «s486-4.3», «s486-4.30», «s486-4.31», «s486-4.32», «s486-4.33», «s486-4.34», «s486-4.35», «s486-4.36», «s486-4.37», «s486-4.38», «s486-4.39», «s486-4.4», «s486-4.40», «s486-4.41», «s486-4.42», «s486-4.43», «s486-4.44», «s486-4.45», «s486-4.46», «s486-4.47», «s486-4.48», «s486-4.49», «s486-4.5», «s486-4.50», «s486-4.51», «s486-4.52», «s486-4.53», «s486-4.54», «s486-4.55», «s486-4.56», «s486-4.57», «s486-4.58», «s486-4.59», «s486-4.6», «s486-4.60», «s486-4.61», «s486-4.62», «s486-4.63», «s486-4.64», «s486-4.65», «s486-4.66», «s486-4.67», «s486-4.68», «s486-4.69», «s486-4.7», «s486-4.70», «s486-4.71», «s486-4.72», «s486-4.73», «s486-4.74», «s486-4.75», «s486-4.76», «s486-4.77», «s486-4.78», «s486-4.79», «s486-4.8», «s486-4.80», «s486-4.81», «s486-4.82», «s486-4.83», «s486-4.84», «s486-4.85», «s486-4.86», «s486-4.87», «s486-4.88», «s486-4.89», «s486-4.9», «s486-4.90», «s486-4.91», «s486-4.92», «s486-4.93», «s486-4.94», «s486-4.95», «s486-4.96», «s486-4.97», «s486-4.98», «s486-4.99», «s486-5.1», «s486-6.1», «s486-7.1», «s486-8.1», «s486-8.10», «s486-8.11», «s486-8.12», «s486-8.13», «s486-8.3», «s486-8.6», «s486-8.9», «s486-9.1»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ia/admin/t486/s486-", "", "", secs,
+  [⟨"1", ["1.1", "1.2"]⟩, ⟨"2", ["2.1", "2.2", "2.3"]⟩, ⟨"3", ["3.1", "3.2", "3.3", "3.4", "3.5", "3.6", "3.7", "3.8"]⟩, ⟨"4", ["4.1", "4.10", "4.100", "4.101", "4.102", "4.103", "4.104", "4.105", "4.106", "4.107", "4.108", "4.109", "4.11", "4.110", "4.12", "4.13", "4.14", "4.15", "4.16", "4.17", "4.18", "4.19", "4.2", "4.20", "4.21", "4.22", "4.23", "4.24", "4.25", "4.26", "4.27", "4.28", "4.29", "4.3", "4.30", "4.31", "4.32", "4.33", "4.34", "4.35", "4.36", "4.37", "4.38", "4.39", "4.4", "4.40", "4.41", "4.42", "4.43", "4.44", "4.45", "4.46", "4.47", "4.48", "4.49", "4.5", "4.50", "4.51", "4.52", "4.53", "4.54", "4.55", "4.56", "4.57", "4.58", "4.59", "4.6", "4.60", "4.61", "4.62", "4.63", "4.64", "4.65", "4.66", "4.67", "4.68", "4.69", "4.7", "4.70", "4.71", "4.72", "4.73", "4.74", "4.75", "4.76", "4.77", "4.78", "4.79", "4.8", "4.80", "4.81", "4.82", "4.83", "4.84", "4.85", "4.86", "4.87", "4.88", "4.89", "4.9", "4.90", "4.91", "4.92", "4.93", "4.94", "4.95", "4.96", "4.97", "4.98", "4.99"]⟩, ⟨"5", ["5.1"]⟩, ⟨"6", ["6.1"]⟩, ⟨"7", ["7.1"]⟩, ⟨"8", ["8.1", "8.10", "8.11", "8.12", "8.13", "8.3", "8.6", "8.9"]⟩, ⟨"9", ["9.1"]⟩], by decide +kernel⟩
+end S0
+
+end States.IA.Admin.T486
