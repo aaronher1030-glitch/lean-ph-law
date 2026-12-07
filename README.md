@@ -3,7 +3,7 @@
 The federal law of the United States in force today, written in Lean 4, so that a proof checker can check what the text
 says about itself and find where it fails.
 
-Every fault found: [results/](results/index.html). The findings, with examples: [blog post](https://lexifina.com/blog/logical-errors-in-us-law).
+Every fault found: [results/](https://github.com/lexifina/lean-us-law/tree/main/results). The findings, with examples: [blog post](https://lexifina.com/blog/logical-errors-in-us-law).
 
 ![Faults by body of law](visualisations/01-corpus.png)
 
