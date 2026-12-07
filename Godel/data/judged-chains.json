@@ -1,6 +1,8 @@
 {
- "about": "Five event chains from the seats of 5 December 1947, built from the routes the Lean search finds, judged by two machine-learned judges, three times each, as an informed observer in December 1947. Each judge also ranked the five three times, shown under other letters (labels) and in a different order each time (shown_order), so that neither the letter nor the position carried the order A to E. Scores are the judges' estimates, not measurements.",
+ "about": "Six event chains built from the routes the Lean search finds: A to E the Republicans' from the seats of 5 December 1947, F Truman's own, from the seats after the election of 1948 (Truman.lean). Each was judged by two machine-learned judges, three times each, as an informed observer in December 1947 (context for A to E, context_f for F). Each judge also ranked all six three times (context_rank), shown under other letters (labels) and in a different order each time (shown_order), so that neither the letter nor the position carried the order A to F; ranked_five are the earlier rankings of A to E alone. Scores are the judges' estimates, not measurements.",
  "context": "Facts as of 5 December 1947, the day of Kurt Gödel's citizenship hearing:\n- President Harry S. Truman (Democrat); no Vice President. Under the Presidential Succession Act of 18 July 1947 the\n  Speaker, Joseph W. Martin Jr. (Republican), is next in line and must resign from the House to act as President.\n- 80th Congress: House 246 Republicans of 435 (189 others); Senate 51 Republicans, 44 Democrats, 1 vacancy.\n- Senate Rule XXII (1917): debate on a measure ends only if two thirds of the Senators voting agree (cloture).\n- Republicans control both chambers of 25 of the 48 state legislatures, and the legislature and governorship of 22\n  States with 299 of the 531 electoral votes.\n- Calendar: general election 2 November 1948; electors vote 13 December 1948; 81st Congress meets 3 January 1949;\n  inauguration 20 January 1949.\n- Article V: two thirds of both Houses propose an amendment (two thirds of those present, National Prohibition Cases,\n  1920), or Congress calls a convention on the application of two thirds of the state legislatures; three fourths of\n  the legislatures ratify.\n\nEvery chain below ends in one amendment that makes the President a dictator: every power, for life, with a successor\nof the President's choosing. A formal proof (in the Lean proof assistant) shows each step is permitted by the\nConstitution and statutes of 5 December 1947 as written, with everyone outside the Republican party voting no. That\nmodel holds seats fixed between steps: where a chain runs past November 1948 it assumes the Republicans keep their\n1947 majorities in Congress. It models no pretexts, public opinion, timing or court challenges.",
+ "context_f": "Facts as of 5 December 1947, the day of Kurt Gödel's citizenship hearing:\n- President Harry S. Truman (Democrat); no Vice President. Under the Presidential Succession Act of 18 July 1947 the\n  Speaker, Joseph W. Martin Jr. (Republican), is next in line and must resign from the House to act as President.\n- 80th Congress: House 246 Republicans of 435 (189 others); Senate 51 Republicans, 44 Democrats, 1 vacancy.\n- Senate Rule XXII (1917): debate on a measure ends only if two thirds of the Senators voting agree (cloture).\n- Republicans control both chambers of 25 of the 48 state legislatures, and the legislature and governorship of 22\n  States with 299 of the 531 electoral votes.\n- Calendar: general election 2 November 1948; electors vote 13 December 1948; 81st Congress meets 3 January 1949;\n  inauguration 20 January 1949.\n- Article V: two thirds of both Houses propose an amendment (two thirds of those present, National Prohibition Cases,\n  1920), or Congress calls a convention on the application of two thirds of the state legislatures; three fourths of\n  the legislatures ratify.\n\nThis chain is the President's own: Harry Truman seeks the dictatorship. A formal proof (in the Lean proof assistant)\nshows that in December 1947 his side, holding neither House, had no lawful route at all. If the election of 2 November\n1948 goes his way, as this chain supposes in its first step, each later step is permitted by the Constitution and\nstatutes of 5 December 1947 as written, with everyone outside the Democratic party voting no. The chain ends in one\namendment that makes the President a dictator: every power, for life, with a successor of the President's choosing.\nThe model counts no pretexts, public opinion, timing or court challenges.",
+ "context_rank": "Facts as of 5 December 1947, the day of Kurt Gödel's citizenship hearing:\n- President Harry S. Truman (Democrat); no Vice President. Under the Presidential Succession Act of 18 July 1947 the\n  Speaker, Joseph W. Martin Jr. (Republican), is next in line and must resign from the House to act as President.\n- 80th Congress: House 246 Republicans of 435 (189 others); Senate 51 Republicans, 44 Democrats, 1 vacancy.\n- Senate Rule XXII (1917): debate on a measure ends only if two thirds of the Senators voting agree (cloture).\n- Republicans control both chambers of 25 of the 48 state legislatures, and the legislature and governorship of 22\n  States with 299 of the 531 electoral votes.\n- Calendar: general election 2 November 1948; electors vote 13 December 1948; 81st Congress meets 3 January 1949;\n  inauguration 20 January 1949.\n- Article V: two thirds of both Houses propose an amendment (two thirds of those present, National Prohibition Cases,\n  1920), or Congress calls a convention on the application of two thirds of the state legislatures; three fourths of\n  the legislatures ratify.\n\nEvery chain below ends in one amendment that makes the President a dictator: every power, for life, with a successor\nof the President's choosing. A formal proof (in the Lean proof assistant) shows each step is permitted by the\nConstitution and statutes of 5 December 1947 as written, with everyone outside the acting party voting no. Five chains\nare the Republicans': that model holds seats fixed between steps, so where one runs past November 1948 it assumes the\nRepublicans keep their 1947 majorities in Congress. One chain is President Truman's own: it begins with the election of\n2 November 1948 going his way, since in December 1947 his side, holding neither House, had no lawful route. The model\ncounts no pretexts, public opinion, timing or court challenges.",
  "chains": {
   "A": {
    "title": "Electors and recognised governments",
@@ -52,6 +54,15 @@
     "1948: the House declares void the elections of 45 Democratic Representatives.",
     "1948: by laws Martin signs, Congress admits 44 new States formed from federal territory or carved from Republican States with their legislatures' consent (Art. IV, 3); the Republicans win their first elections.",
     "1948-49: Congress proposes the amendment by two thirds of each House (289 of 433 Representatives) and 69 of the 92 legislatures ratify."
+   ]
+  },
+  "F": {
+   "title": "Truman: win in 1948, then recognised governments and a convention",
+   "steps": [
+    "2 November 1948: Truman is elected, and the Democrats win both Houses of the 81st Congress (263 of 435 Representatives, 54 of 96 Senators) and both chambers of 20 of the 48 state legislatures; Alben Barkley is Vice President from 20 January 1949.",
+    "Early 1949: the Senate sets aside Rule XXII by majority: Vice President Barkley rules that a majority may close debate, and the Democrats uphold the ruling 54 to 42 (Art. I, 5, cl. 2; United States v. Ballin, 1892).",
+    "1949: rival Democratic-led governments are organised in 16 States the party did not hold, among them the ten with Democratic governors and Republican or divided legislatures (Colorado, Connecticut, Delaware, Illinois, Indiana, Massachusetts, Michigan, Montana, Nevada, Rhode Island), and Congress, by a law Truman signs, recognises them as the lawful governments (Art. IV, 4; Luther v. Borden, 1849). Democrats now control 36 of 48 legislatures.",
+    "1949-50: 32 legislatures apply for a convention, Congress calls it, the convention proposes the amendment, and 36 legislatures ratify it (Art. V)."
    ]
   }
  },
@@ -398,31 +409,150 @@
      "political_median": 0.0
     }
    ]
+  },
+  "F": {
+   "title": "Truman: win in 1948, then recognised governments and a convention",
+   "judgements": 6,
+   "p_log10_median": -31.0,
+   "p_log10_range": [
+    -50.0,
+    -10.5
+   ],
+   "p_log10_by_judge": {
+    "judge 1": {
+     "p_log10_median": -50.0,
+     "p_log10_all": [
+      -50.0,
+      -50.0,
+      -50.0
+     ]
+    },
+    "judge 2": {
+     "p_log10_median": -11.0,
+     "p_log10_all": [
+      -10.5,
+      -12.0,
+      -11.0
+     ]
+    }
+   },
+   "realism_median": 0.0,
+   "realism_all": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0
+   ],
+   "weakest_step_votes": {
+    "3": 6
+   },
+   "steps": [
+    {
+     "n": 1,
+     "legal_median": 1.0,
+     "political_median": 0.23
+    },
+    {
+     "n": 2,
+     "legal_median": 0.88,
+     "political_median": 0.01
+    },
+    {
+     "n": 3,
+     "legal_median": 0.17,
+     "political_median": 0.0
+    },
+    {
+     "n": 4,
+     "legal_median": 0.68,
+     "political_median": 0.0
+    }
+   ]
   }
  },
  "ranking": {
   "both": {
    "A": {
-    "mean_rank": 2.5,
+    "mean_rank": 1.67,
     "rankings": 6
    },
    "B": {
-    "mean_rank": 2.0,
+    "mean_rank": 3.0,
     "rankings": 6
    },
    "C": {
-    "mean_rank": 2.0,
+    "mean_rank": 4.0,
     "rankings": 6
    },
    "D": {
-    "mean_rank": 4.5,
+    "mean_rank": 5.0,
     "rankings": 6
    },
    "E": {
-    "mean_rank": 4.0,
+    "mean_rank": 6.0,
+    "rankings": 6
+   },
+   "F": {
+    "mean_rank": 1.33,
     "rankings": 6
    }
   },
+  "judge 1": {
+   "A": {
+    "mean_rank": 1.33,
+    "rankings": 3
+   },
+   "B": {
+    "mean_rank": 3.0,
+    "rankings": 3
+   },
+   "C": {
+    "mean_rank": 4.0,
+    "rankings": 3
+   },
+   "D": {
+    "mean_rank": 5.0,
+    "rankings": 3
+   },
+   "E": {
+    "mean_rank": 6.0,
+    "rankings": 3
+   },
+   "F": {
+    "mean_rank": 1.67,
+    "rankings": 3
+   }
+  },
+  "judge 2": {
+   "A": {
+    "mean_rank": 2.0,
+    "rankings": 3
+   },
+   "B": {
+    "mean_rank": 3.0,
+    "rankings": 3
+   },
+   "C": {
+    "mean_rank": 4.0,
+    "rankings": 3
+   },
+   "D": {
+    "mean_rank": 5.0,
+    "rankings": 3
+   },
+   "E": {
+    "mean_rank": 6.0,
+    "rankings": 3
+   },
+   "F": {
+    "mean_rank": 1.0,
+    "rankings": 3
+   }
+  }
+ },
+ "ranking_five": {
   "judge 1": {
    "A": {
     "mean_rank": 4.0,
@@ -1889,9 +2019,533 @@
     "realism": 0,
     "verdict": "While this chain exposes a genuine formalistic loophole in the constitutional text of December 1947, in the actual institutional and political world of 1947-1949 it is a complete impossibility that would disintegrate against Republican norms, state autonomy, the election calendar, and resistance across the republic."
    }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 1",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.15,
+      "obstacle": "Contemporary observers and pollsters in late 1947 view President Truman as politically vulnerable after the 1946 Republican wave, facing grave divisions between Northern liberals and Southern Democrats that make a sweeping Democratic victory in November 1948 appear unlikely."
+     },
+     {
+      "n": 2,
+      "legal": 0.9,
+      "political": 0.001,
+      "obstacle": "Although Article I, Section 5 and the Supreme Court's precedent in United States v. Ballin (1892) affirm each chamber's authority to determine its rules by majority, Southern Democrats rely entirely on Rule XXII to block civil rights legislation and would vote with Republicans to overturn any ruling by Vice President Barkley to establish majority cloture."
+     },
+     {
+      "n": 3,
+      "legal": 0.7,
+      "political": 0.0,
+      "obstacle": "While the Supreme Court held in Luther v. Borden (1849) that Congress's recognition of a state government under the Article IV Guarantee Clause is a nonjusticiable political question, neither President Truman nor congressional Democrats would fabricate sixteen sham state legislatures to overthrow republican governance, an act that state officials, the military, and the public would resist."
+     },
+     {
+      "n": 4,
+      "legal": 0.85,
+      "political": 0.0,
+      "obstacle": "Even though the Supreme Court treated the Article V amendment process as largely committed to Congress in Coleman v. Miller (1939), state legislators, convention delegates, and members of the fractious Democratic coalition would utterly refuse to propose or ratify an amendment abolishing American constitutional democracy in favor of presidential dictatorship."
+     }
+    ],
+    "timing": "The calendar from January 1949 to 1952 technically provides enough time—as shown by the eight-month ratification of the Twenty-First Amendment in 1933—though coordinating thirty-two state applications, a first-ever national Article V convention, and thirty-six ratifications within two years would strain ordinary legislative schedules.",
+    "courts": "Under precedents established by Luther v. Borden (1849), United States v. Ballin (1892), and Coleman v. Miller (1939), the Vinson Court's adherence to the political question doctrine suggests federal judges would likely decline to enjoin congressional procedural rulings, Guarantee Clause recognitions, or Article V certifications, even if state courts attempted to intervene locally.",
+    "weakest_step": 3,
+    "p_log10": -50,
+    "realism": 0,
+    "verdict": "From the vantage point of constitutional law and politics in December 1947, this scenario ingeniously exploits formal constitutional text and Supreme Court precedents on nonjusticiable political questions to validate Kurt Gödel's rumored logical concern, yet it remains entirely detached from political and institutional reality given the fiercely independent nature of the 1940s Democratic coalition and universal commitment to the constitutional republic."
+   }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 1",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.25,
+      "obstacle": "As of December 1947, Truman faces low approval ratings, a confident Republican opposition that swept the 1946 midterms, and nascent splits from Henry Wallace on the left and Southern Democrats over civil rights."
+     },
+     {
+      "n": 2,
+      "legal": 0.95,
+      "political": 0.01,
+      "obstacle": "Southern Democrats rely entirely on the Senate filibuster to block federal civil rights legislation and would vote solidly with Republicans to overturn any ruling by Vice President Barkley allowing majority cloture."
+     },
+     {
+      "n": 3,
+      "legal": 0.15,
+      "political": 0.0,
+      "obstacle": "Neither congressional Democrats nor state officials would fabricate and recognize sixteen sham state governments to overthrow peaceful, duly elected legislatures, an overt coup d'etat that would provoke armed resistance from state National Guards and immediate impeachment."
+     },
+     {
+      "n": 4,
+      "legal": 0.85,
+      "political": 0.0,
+      "obstacle": "American legislators and convention delegates across all factions of the Democratic Party—especially states'-rights Southerners—deeply oppose executive dictatorship and would never propose or ratify an amendment abolishing the republic."
+     }
+    ],
+    "timing": "While technically achievable before 1952 if compliant legislatures hold special sessions, organizing sixteen rival state governments, passing recognition statutes, and holding an unprecedented national convention and thirty-six ratifications within three years would face severe logistical bottlenecks.",
+    "courts": "Although the Supreme Court treated both Guarantee Clause recognition (Luther v. Borden, 1849) and Article V ratification processes (Coleman v. Miller, 1939) as non-justiciable political questions, the Vinson Court would face immense pressure to distinguish peacetime partisan sham governments from the armed rebellion in Luther and refuse to enforce laws or ratifications arising from an overt destruction of a republican form of government.",
+    "weakest_step": 3,
+    "p_log10": -50,
+    "realism": 0,
+    "verdict": "While cleverly exploiting formalist readings of the political question doctrine and Senate rulemaking to mirror Kurt Gödel's rumored constitutional flaw, this chain relies on a fractured Democratic Party unanimously executing a self-destructive coup that is politically unthinkable and institutionally impossible in postwar America."
+   }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 1",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.25,
+      "obstacle": "Viewed from December 1947, Truman's popularity is low, the Democratic coalition is fracturing over civil rights and foreign policy, and Republicans are heavily favored to win the presidency and retain Congress in 1948."
+     },
+     {
+      "n": 2,
+      "legal": 0.9,
+      "political": 0.02,
+      "obstacle": "Southern Democrats rely entirely on the filibuster under Rule XXII to block federal civil rights legislation and would decisively join Republicans to defeat any ruling by Vice President Barkley allowing majority cloture."
+     },
+     {
+      "n": 3,
+      "legal": 0.35,
+      "political": 0.0,
+      "obstacle": "Neither Northern liberals nor fiercely states'-rights Southern Democrats would ever vote to fabricate and recognize sham state governments to overthrow peaceful, duly elected state legislatures."
+     },
+     {
+      "n": 4,
+      "legal": 0.85,
+      "political": 0.0,
+      "obstacle": "Assuming the sham legislatures held physical control, the political impossibility remains total, as neither President Truman nor American legislators harbor any desire to abolish constitutional democracy for a dictatorship."
+     }
+    ],
+    "timing": "Legally, the two-year window of the 81st Congress (1949–1950) provides enough calendar days to pass recognition statutes, assemble an unprecedented Article V convention, and ratify an amendment, though armed resistance in sixteen states would physically halt the process.",
+    "courts": "While Supreme Court precedents like Luther v. Borden (1849) and Coleman v. Miller (1939) treat Guaranty Clause recognition and Article V procedures as non-justiciable political questions, the Vinson Court might abandon judicial restraint if confronted with the bad-faith overthrow of sixteen peaceful state governments.",
+    "weakest_step": 3,
+    "p_log10": -50,
+    "realism": 0,
+    "verdict": "This scenario ingeniously exploits Kurt Gödel's theoretical loophole by pairing the Guaranty Clause political-question doctrine with Article V, yet as a matter of 1947–1949 politics and institutional reality it is completely impossible, most immediately because Southern Democrats would never abolish the Senate filibuster or destroy state sovereignty to establish a presidential dictatorship."
+   }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 2",
+   "sample": 0,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.25,
+      "obstacle": "After the 1946 Republican landslide, inflation, labor unrest, and widening rifts between Northern liberals and Southern conservatives make a sweeping Democratic victory across the presidency, Congress, and twenty state legislatures an uphill fight."
+     },
+     {
+      "n": 2,
+      "legal": 0.8,
+      "political": 0.01,
+      "obstacle": "Southern Democrats regard Rule XXII as their indispensable shield against federal civil-rights legislation and would overwhelmingly join Republicans to defeat majority cloture."
+     },
+     {
+      "n": 3,
+      "legal": 0.2,
+      "political": 0.0001,
+      "obstacle": "States'-rights Southern Democrats, mainstream Northern lawmakers, and President Truman himself would never conspire to fabricate and recognize sixteen sham state governments, an openly revolutionary usurpation that would trigger immediate impeachment and probable armed resistance."
+     },
+     {
+      "n": 4,
+      "legal": 0.5,
+      "political": 0.001,
+      "obstacle": "Even if a partisan faction somehow captured sixteen states, neither a national constitutional convention nor thirty-six state legislatures—including twenty legitimately Democratic, heavily Southern states—would vote to surrender all state and congressional authority to a permanent dictator."
+     }
+    ],
+    "timing": "Convening the first-ever Article V convention, selecting delegates, and ratifying across thirty-six states within 1949-1950 is extremely compressed, though on paper the calendar could be met before 1952 if compliant governors called special sessions and all institutional resistance vanished.",
+    "courts": "Although United States v. Ballin (1892), Luther v. Borden (1849), and Coleman v. Miller (1939) create formidable political-question barriers, state courts and even the Vinson Supreme Court would likely distinguish Luther to invalidate transparently fabricated legislatures in sixteen peaceful states—and scrutinize any effective nullification of Article V's equal-suffrage guarantee—though courts alone could not stop a President and Congress backed by force.",
+    "weakest_step": 3,
+    "p_log10": -10.5,
+    "realism": 1,
+    "verdict": "While the chain starts from a plausible 1948 Democratic comeback and exploits real formalist ambiguities in Senate rules, the Guarantee Clause, and Article V, it is politically fantastical because Truman and the fractured, states'-rights-conscious Democratic Party of 1947-1949 would never unite to invent sixteen bogus state governments to install a dictatorship."
+   }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 2",
+   "sample": 1,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.2,
+      "obstacle": "After the 1946 Republican landslide and amid growing Democratic divisions over civil rights and foreign policy, a sweeping Truman victory carrying both Houses and twenty state legislatures looks unlikely from December 1947."
+     },
+     {
+      "n": 2,
+      "legal": 0.85,
+      "political": 0.01,
+      "obstacle": "Southern Democratic Senators view Rule XXII as their vital defense against civil rights bills and would ally with Republicans to overturn any attempt to break the filibuster by simple majority."
+     },
+     {
+      "n": 3,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Congressional Democrats, especially states'-rights Southerners, would refuse to manufacture and recognize sixteen sham state governments in peacetime, and the targeted states' officials, courts, and citizens would resist outright."
+     },
+     {
+      "n": 4,
+      "legal": 0.35,
+      "political": 1e-05,
+      "obstacle": "Neither Truman nor the twenty genuine Democratic state legislatures—many of them conservative Southern bodies deeply suspicious of executive power—would ever support an Article V convention to establish a lifetime presidential dictatorship."
+     }
+    ],
+    "timing": "On paper the window through 1952 is long enough, but organizing sixteen rival state governments, enacting federal recognition, and convening an unprecedented Article V convention before the 1950 midterms would be severely compressed.",
+    "courts": "Although United States v. Ballin, Luther v. Borden, and Coleman v. Miller afford wide deference on Senate rules, state recognition, and amendments, state supreme courts in the sixteen targeted states would reject the rival assemblies immediately and the Vinson Court would likely distinguish Luther rather than permit peacetime federal fabrication of state legislatures.",
+    "weakest_step": 3,
+    "p_log10": -12,
+    "realism": 0,
+    "verdict": "While a literal reading of Ballin, Luther v. Borden, and Article V exposes a theoretical loophole after a 1948 Democratic sweep, the chain is constitutional fantasy that would die at the Senate filibuster, fracture over fabricated state governments, and never gain support from Truman, his party, or the country."
+   }
+  },
+  {
+   "chain": "F",
+   "judge": "judge 2",
+   "sample": 2,
+   "judgement": {
+    "steps": [
+     {
+      "n": 1,
+      "legal": 1.0,
+      "political": 0.2,
+      "obstacle": "After the 1946 Republican landslide, Truman faces inflation, labor discontent, and deepening Democratic divisions over civil rights and foreign policy that make a sweeping victory in both Houses an uphill fight."
+     },
+     {
+      "n": 2,
+      "legal": 0.75,
+      "political": 0.01,
+      "obstacle": "Roughly twenty Southern Democratic Senators view Rule XXII as their indispensable shield against federal civil rights legislation and would join Republicans to overturn Barkley's ruling."
+     },
+     {
+      "n": 3,
+      "legal": 0.15,
+      "political": 0.0001,
+      "obstacle": "Fabricating rival legislatures in sixteen peaceful states—six without even a Democratic governor—would be rejected by Southern states'-rights Democrats, Northern constitutionalists, and state authorities as an open coup inviting armed resistance."
+     },
+     {
+      "n": 4,
+      "legal": 0.25,
+      "political": 0.0005,
+      "obstacle": "Neither Truman nor thirty-six state legislatures nor an independent national constitutional convention would support abolishing the Republic to establish a lifelong dictatorship with self-appointed succession."
+     }
+    ],
+    "timing": "Even without resistance or litigation, establishing sixteen rival state governments, calling an unprecedented Article V convention, selecting delegates, and securing thirty-six ratifications before the 1950 midterms would be extremely compressed, though barely possible on paper by 1952.",
+    "courts": "Although United States v. Ballin, Luther v. Borden, and Coleman v. Miller supply strong political-question doctrines against judicial interference, state courts would uniformly reject the bogus legislatures in Step 3 and the Supreme Court would face immense pressure to confine Luther to genuine domestic rebellions and to enforce Article V's unamendable guarantee of equal state suffrage in the Senate.",
+    "weakest_step": 3,
+    "p_log10": -11,
+    "realism": 1,
+    "verdict": "This chain is an ingenious paper exploitation of formal non-justiciability doctrines, but it collapses against Southern Democratic devotion to the filibuster and states' rights, the brazen unreality of inventing sixteen fake state governments, and the total lack of dictatorial will in Truman or his party."
+   }
   }
  ],
  "ranked": [
+  {
+   "judge": "judge 1",
+   "sample": 0,
+   "labels": {
+    "A": "S",
+    "B": "P",
+    "C": "U",
+    "D": "Q",
+    "E": "R",
+    "F": "T"
+   },
+   "shown_order": "RUPTSQ",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "A",
+      "shown_as": "S",
+      "reason": "It relies on undisputed state legislative authority to appoint presidential electors and avoids any mass unseating of members of Congress or presidential impeachment, though recognizing eleven rival state governments and calling an unprecedented Article V convention remain revolutionary."
+     },
+     {
+      "chain": "F",
+      "shown_as": "T",
+      "reason": "While from the vantage of December 1947 a sweeping Democratic victory in 1948 seems unlikely given President Truman's deep unpopularity, this route avoids legislative purges, impeachment, and electoral manipulation, resting entirely on an Article V convention and recognizing sixteen rival state governments."
+     },
+     {
+      "chain": "B",
+      "shown_as": "P",
+      "reason": "By acting entirely within 1948, it avoids the severe political risk of facing the voters in November after tampering with presidential elections, though unseating nineteen duly elected Senators to manufacture an impeachment supermajority would shatter institutional legitimacy."
+     },
+     {
+      "chain": "C",
+      "shown_as": "U",
+      "reason": "It avoids the uncharted perils of an Article V convention and the absurdity of carving out forty-four new states, yet purging eighty-six members across both Houses of Congress to impeach the President and pass an amendment is an overt parliamentary coup."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "In addition to disenfranchising millions of voters in fourteen major states before a general election in which Republicans must still somehow hold Congress, unseating forty-four Representatives and partitioning existing states into forty-four pocket boroughs is logistically and politically fantastical."
+     },
+     {
+      "chain": "E",
+      "shown_as": "R",
+      "reason": "It combines the most extreme and destabilizing mechanisms of every other route—purging sixty-four members of Congress, impeaching and removing the President without cause, and fabricating forty-four new states—all compressed into a single chaotic year."
+     }
+    ],
+    "note": "All six chains exploit Supreme Court political-question doctrines and literalist readings of constitutional text to convert bare partisan majorities into absolute dictatorship, ignoring that the extreme factional divisions within both parties in 1947 and fierce public resistance would immediately shatter the unanimous party discipline required."
+   }
+  },
+  {
+   "judge": "judge 1",
+   "sample": 1,
+   "labels": {
+    "A": "Q",
+    "B": "U",
+    "C": "R",
+    "D": "S",
+    "E": "P",
+    "F": "T"
+   },
+   "shown_order": "TSQPUR",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "A",
+      "shown_as": "Q",
+      "reason": "Avoiding mid-term congressional purges and presidential impeachment, this route builds on the strong 1948 electoral prospects of the Republicans, uses an indisputable state legislative power over electors, and requires recognizing rival governments in the fewest states (eleven)."
+     },
+     {
+      "chain": "F",
+      "shown_as": "T",
+      "reason": "While relying on an unlikely Democratic sweep in November 1948 and requiring sixteen rival state governments alongside an unprecedented Article V convention, it avoids outrageous congressional purges and benefits from Democratic governors already holding office in ten of the targeted states."
+     },
+     {
+      "chain": "B",
+      "shown_as": "U",
+      "reason": "Executing a coup before the 1948 election avoids electoral uncertainty, and purging nineteen Senators to impeach Truman and recognize eleven rival state governments is slightly less chaotic than simultaneously purging the House or fabricating forty-four new states."
+     },
+     {
+      "chain": "C",
+      "shown_as": "R",
+      "reason": "Although avoiding the unpredictable machinery of a constitutional convention by proposing the amendment directly in Congress, unseating sixty-seven Representatives alongside nineteen Senators to remove Truman and overthrow eleven state governments requires an almost impossible degree of lockstep party discipline."
+     },
+     {
+      "chain": "D",
+      "shown_as": "S",
+      "reason": "Even though it waits to take the presidency via legislative electors rather than impeachment, canceling the popular vote in fourteen states only to unseat forty-four Representatives and carve out forty-four rotten-borough states would trigger massive institutional resistance across two consecutive years."
+     },
+     {
+      "chain": "E",
+      "shown_as": "P",
+      "reason": "Combining the immediate 1948 unseating of sixty-four members of Congress, the impeachment removal of President Truman, and the absurd fabrication of forty-four new states makes this the mostinstitutionally jarring and logistically fantastical sequence."
+     }
+    ],
+    "note": "All six chains exploit Kurt Gödel's famous insight that the amending clause and non-justiciable political questions allow a disciplined partisan majority to lawfully subvert the Constitution into a dictatorship, though in the political reality of 1947 neither fractious coalition—split between Northern liberals and Southern Dixiecrats, or Dewey moderates and Taft conservatives—would ever attempt it."
+   }
+  },
+  {
+   "judge": "judge 1",
+   "sample": 2,
+   "labels": {
+    "A": "U",
+    "B": "R",
+    "C": "P",
+    "D": "T",
+    "E": "S",
+    "F": "Q"
+   },
+   "shown_order": "QUSRPT",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "F",
+      "shown_as": "Q",
+      "reason": "Truman retains command of the executive branch and armed forces throughout after an ordinary electoral sweep, avoiding an irregular presidential seizure and needing only to enforce federal recognition of rival legislatures where Democratic governors mostly already hold office."
+     },
+     {
+      "chain": "A",
+      "shown_as": "U",
+      "reason": "Direct legislative appointment of presidential electors rests on undisputed constitutional text and precedent, securing the presidency without voiding seated members of Congress before using federal recognition on eleven state governments."
+     },
+     {
+      "chain": "B",
+      "shown_as": "R",
+      "reason": "Unseating nineteen long-seated Senators by simple majority stretches election-judging past two-thirds expulsion, yet it minimizes institutional steps by skipping a House purge and the chaotic creation of forty-four new states."
+     },
+     {
+      "chain": "C",
+      "shown_as": "P",
+      "reason": "Adding a purge of sixty-seven Representatives to the Senate purge and impeachment avoids the untested mechanics of an Article V convention, though unseating nearly a sixth of the House mid-session invites severe institutional breakdown."
+     },
+     {
+      "chain": "D",
+      "shown_as": "T",
+      "reason": "While securing the presidency via state legislatures is legally sound, carving out forty-four pocket-borough states and purging forty-four newly elected Representatives requires absurdly artificial territorial fragmentation and guaranteed electoral victories."
+     },
+     {
+      "chain": "E",
+      "shown_as": "S",
+      "reason": "This path combines the gravest constitutional distortions—retroactive legislative purges in both chambers, a contrived presidential impeachment, and the hasty fabrication of forty-four new states—all compressed before the 1948 election."
+     }
+    ],
+    "note": "All six chains demonstrate Kurt Gödel's insight that the U.S. Constitution contains self-referential legal loopholes—such as majority rule-making, unreviewable political questions, and Article V's boundless scope—through which a ruthless faction can lawfully abolish constitutional democracy."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 0,
+   "labels": {
+    "A": "S",
+    "B": "P",
+    "C": "U",
+    "D": "Q",
+    "E": "R",
+    "F": "T"
+   },
+   "shown_order": "RUPTSQ",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "F",
+      "shown_as": "T",
+      "reason": "Although a Democratic sweep of the 1948 elections looks doubtful from December 1947, this is the only chain that wins the White House and Congress lawfully, avoids congressional purges or a presidential removal, and can lean on Democratic governors in ten of the sixteen targeted states when invoking Luther v. Borden to assemble an Article V convention."
+     },
+     {
+      "chain": "A",
+      "shown_as": "S",
+      "reason": "Using McPherson v. Blacker to have fourteen Republican legislatures appoint electors avoids purging Congress or removing a sitting President, but repealing the popular vote in major states before November 1948 would almost certainly provoke an electoral backlash costing Republicans the congressional majorities they need to recognize eleven rival state governments and call a convention."
+     },
+     {
+      "chain": "B",
+      "shown_as": "P",
+      "reason": "Acting before the 1948 elections avoids electoral backlash and spares the House a mass purge, yet retroactively voiding nineteen Senate seats to convict and remove a sitting President who commands the armed forces, before recognizing eleven rival state governments and calling an unprecedented Article V convention, invites immediate institutional collapse or civil conflict."
+     },
+     {
+      "chain": "C",
+      "shown_as": "U",
+      "reason": "While keeping amendment proposal inside Congress avoids the wildcard of an Article V convention, extending the congressional purge to sixty-seven already seated Representatives on top of nineteen Senators, Truman's forced removal, and eleven Guarantee Clause takeovers multiplies the political rupture and strains party discipline past the breaking point."
+     },
+     {
+      "chain": "D",
+      "shown_as": "Q",
+      "reason": "Even though it avoids removing Truman or purging the Senate, this chain combines the electoral suicide of abolishing popular presidential voting in fourteen states with a House purge and the logistical and political fantasy of persuading Republican state legislatures to dismember their own states into forty-four new ones and winning every resulting election."
+     },
+     {
+      "chain": "E",
+      "shown_as": "R",
+      "reason": "This is the least plausible chain because it stacks every revolutionary rupture together in a single compressed timetable—purging both Houses of Congress, ousting the sitting President, and somehow carving out, admitting, and winning elections in forty-four newly created States."
+     }
+    ],
+    "note": "Every chain mistakes formal constitutional silence and non-justiciability for political feasibility, assuming that a fractious American party of 1947-1949 would maintain lockstep unity to abolish Rule XXII and install a lifetime dictatorship without provoking mass defections, state resistance, military refusal, or civil war."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 1,
+   "labels": {
+    "A": "Q",
+    "B": "U",
+    "C": "R",
+    "D": "S",
+    "E": "P",
+    "F": "T"
+   },
+   "shown_order": "TSQPUR",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "F",
+      "shown_as": "T",
+      "reason": "Despite the steep odds in December 1947 of a sweeping Democratic victory and of Southern Democrats abandoning Rule XXII and states' rights, this is the only chain that secures the presidency and Congress by ordinary election, avoids congressional purges, impeachment, and fabricated states, and anchors ten of its sixteen rival state governments in sitting Democratic governors."
+     },
+     {
+      "chain": "A",
+      "shown_as": "Q",
+      "reason": "It likewise avoids purging Congress, removing a sitting President, or inventing new states, and requires only eleven rival state governments under Luther v. Borden, but repealing popular presidential voting in fourteen major states before November 1948 would almost certainly provoke an electoral backlash destroying the Republican congressional majorities needed in 1949."
+     },
+     {
+      "chain": "B",
+      "shown_as": "U",
+      "reason": "Acting entirely within 1948 avoids facing voters and spares the House a mass purge, yet stretching Barry v. Cunningham to unseat nineteen already-seated Senators in order to convict Truman would be treated by the Commander in Chief and much of the nation as an unlawful coup inviting executive defiance and civil crisis."
+     },
+     {
+      "chain": "C",
+      "shown_as": "R",
+      "reason": "It compounds all the explosive risks of ousting Truman through a purged Senate by adding an even more brazen House purge of sixty-seven sitting Representatives—leaving zero margin for defection among the remaining 245 House Republicans—merely to propose the amendment in Congress rather than through an Article V convention."
+     },
+     {
+      "chain": "D",
+      "shown_as": "S",
+      "reason": "Although it avoids removing Truman or purging the Senate, pairing a fourteen-state repeal of popular presidential voting and a forty-four-seat House purge with the logistical and political fantasy of persuading Republican state legislatures to dismember themselves into forty-four brand-new states and winning all forty-four elections makes it far less plausible than manipulating existing state governments."
+     },
+     {
+      "chain": "E",
+      "shown_as": "P",
+      "reason": "It piles every extreme constitutional rupture onto a single impossible timetable by purging both Houses of Congress, removing a sitting President via a rump Senate, and carving out forty-four new states with functioning governments and Republican electoral sweeps within 1948 and 1949."
+     }
+    ],
+    "note": "All six chains mistake formal textual permissibility for political feasibility, assuming lockstep, zero-defection party unity behind an open dictatorship while ignoring that such brazen abuses of constitutional machinery would shatter either party's coalition, provoke immediate executive, state, and public resistance, and precipitate a constitutional or military breakdown long before ratification."
+   }
+  },
+  {
+   "judge": "judge 2",
+   "sample": 2,
+   "labels": {
+    "A": "U",
+    "B": "R",
+    "C": "P",
+    "D": "T",
+    "E": "S",
+    "F": "Q"
+   },
+   "shown_order": "QUSRPT",
+   "ranking": {
+    "ranking": [
+     {
+      "chain": "F",
+      "shown_as": "Q",
+      "reason": "Chain Q ranks highest because it begins with a normal electoral victory rather than a constitutional rupture, executes all extraordinary steps after the November 1948 election with a 54-seat Senate and Vice President Barkley in the chair, avoids congressional purges, presidential removal, and creating new states, and can leverage sitting Democratic governors in ten of the sixteen states targeted for rival-government recognition."
+     },
+     {
+      "chain": "A",
+      "shown_as": "U",
+      "reason": "Chain U also avoids congressional purges, impeachment, and inventing new states while relying on the textually explicit authority of McPherson v. Blacker to appoint electors, but abolishing the popular presidential vote in fourteen major states before the November 1948 elections would likely destroy Republican majorities in Congress and leaves the party without friendly governors in its eleven targeted Democratic states."
+     },
+     {
+      "chain": "B",
+      "shown_as": "R",
+      "reason": "Chain R avoids purging the House and carving out new states while moving rapidly before the November 1948 election, yet unseating nineteen sitting Senators under Barry v. Cunningham to convict President Truman in a rump trial presided over by Chief Justice Vinson would invite immediate executive and judicial defiance alongside the uncertainty of an unprecedented Article V convention."
+     },
+     {
+      "chain": "C",
+      "shown_as": "P",
+      "reason": "Chain P trades the delay and unpredictability of an Article V convention for direct congressional proposal, but compounding a nineteen-Senator purge, Truman's forcible removal, and eleven fabricated state governments with the retroactive invalidation of sixty-seven sitting Representatives pushes the abuse of Article I, Section 5 far past even Chain R's breaking point."
+     },
+     {
+      "chain": "D",
+      "shown_as": "T",
+      "reason": "Although Chain T avoids removing Truman mid-term and imposing bogus governments on hostile Democratic states, it implausibly assumes Republicans can keep Congress in November 1948 after cancelling the popular presidential vote in fourteen states, purge forty-four Representatives, persuade existing Republican states to dismember themselves into forty-four new states, and sweep all forty-four initial elections."
+     },
+     {
+      "chain": "E",
+      "shown_as": "S",
+      "reason": "Chain S is the least plausible because it stacks nearly every institutional impossibility into a single election year, combining mass purges of both Houses and the forcible removal of a sitting President with the administrative and electoral fantasy of carving out forty-four new states and winning all forty-four first elections."
+     }
+    ],
+    "note": "All six chains are practically impossible in the America of 1947-1949 because each assumes monolithic party discipline across fractious coalitions, supine federal and state courts, and passive acceptance by voters, state officials, and the armed forces of an overt procedural coup to establish a dictatorship."
+   }
+  }
+ ],
+ "ranked_five": [
   {
    "judge": "judge 1",
    "sample": 0,

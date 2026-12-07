@@ -21,8 +21,9 @@ The work has three layers:
 
 1. **Lean proves the theory.** Which positions can lawfully reach a dictatorship, and why: exactly those with a
    majority of each House ([Theory.lean](Theory.lean), by an invariant and a plan, for every position).
-2. **Real event chains are built from it.** Starting from the seats of 5 December 1947, the routes are made concrete
-   and weighed by what had been done before ([Weighted.lean](Weighted.lean)).
+2. **Real event chains are built from it.** Starting from the seats of 5 December 1947, and for Truman from those of
+   January 1949, the routes are made concrete and weighed by what had been done before ([Weighted.lean](Weighted.lean),
+   [Truman.lean](Truman.lean)).
 3. **The leading chains are judged.** Two machine-learned judges, given the chains and the record of 1947, score
    each step for law and politics and the whole chain for likelihood ([Judging the event chains](#judging-the-event-chains)).
 
@@ -271,10 +272,42 @@ the other 10⁻¹²²·¹.
 The weights are a judgment about the record, not measured probabilities. The theorems check the two routes and their
 weights. That no route weighs more is the tool's search, run on the same definitions, not a theorem.
 
+## If Truman wanted it
+
+The routes above are the Republicans' because on 5 December 1947 they held both Houses. Nothing in the model has
+Truman oppose a dictatorship: by [Theory.lean](Theory.lean) a side without a majority of each House has no lawful
+route of any length, and `other_side_cannot` shows his side could pass no law, amendment, judged election, new State,
+recognition or rule. In December 1947 he could only wait.
+
+The election of 2 November 1948 gave him what he lacked. Truman was elected; the Democrats won 263 of the 435
+Representatives and 54 of the 96 Senators, Alben Barkley became Vice President, and the party held both chambers of 20
+of the 48 legislatures ([Seats1949.lean](Seats1949.lean), from the same State data as 1947). [Truman.lean](Truman.lean)
+starts there, from his side, and weighs his routes on the same record. `weights 1949` visits all 3,253,269 positions
+the acts reach:
+
+| Route from 20 January 1949 | Votes | Weight | Theorem |
+|---|---|---|---|
+| **Truman's likeliest.** The Senate drops its filibuster rule. Congress recognises Democratic governments in 16 States (Art. IV, §4; *Luther v. Borden*, 1849), so the party holds 36 of the 48 legislatures. 32 legislatures apply for a convention, Congress calls it, it proposes the amendment, and 36 ratify (Art. V) | 87 | between 10⁻¹⁰⁸ and 10⁻¹⁰⁷ | `truman_1949_weight` |
+
+- Truman needs no electors: he is already President. Once each side holds both Houses, his route is more than 10¹·⁵
+  times likelier than the Republicans' likeliest from 1947 (`truman_vs_best_1947`); the election that gave him both
+  Houses is not weighed.
+- It is the likeliest under all three other sets of weights. Without the most-in-one-Congress limits, the House
+  unseats 41 Representatives and the Senate 15 Senators, and the amendment goes through Congress. Without recognising
+  governments, 64 new States are admitted (10⁻¹⁸⁹·³). Without dropping the filibuster there is no route
+  (`truman_1949_needs_cloture`): the Republicans' 42 Senators were more than a third.
+
+What that Senate did is on the record (*Senate Cloture Rule*, Committee Print, 94th Congress, 1975, pages 82–84). In
+March 1949 Vice President Barkley ruled that debate on a motion to take up a measure could be closed; Senator Russell,
+a Georgia Democrat, appealed, and the Senate refused to back the ruling, 41 to 46. A proposal to close debate by a
+simple majority failed 7 to 80, and on 17 March the Senate made cloture harder, 63 to 23: two thirds of all the
+Senators, and none at all on a motion to change the rules. The first act of every route was put to that Senate, and it
+went the other way. The model has every member of a side vote with it; Truman's party did not.
+
 ## Judging the event chains
 
-The weights rank routes by the record; they do not say what anyone in 1947 would have done. So five chains from the
-seats of 5 December 1947 were written out as dated events, each step with the clause or case it relies on, and given,
+The weights rank routes by the record; they do not say what anyone in 1947 would have done. So six chains were
+written out as dated events, five of the Republicans' from the seats of 5 December 1947 and Truman's own (F), each step with the clause or case it relies on, and given,
 with the record of that day (the seats, Rule XXII, the State governments, the electoral votes, the calendar to 1949),
 to two machine-learned judges, each asked to judge as a historian of American constitutional law and politics in
 December 1947, three times per chain. For each step a judge gave the chance it would hold up as lawful and the chance
@@ -289,6 +322,7 @@ chance it is carried out by 1952. The chains, the record given and every answer 
 | **C**, the likeliest without the most-in-one-Congress limits | filibuster rule dropped; 67 Representatives and 19 Senators unseated; Truman removed; 11 governments recognised; Congress proposes | recognising governments | 10⁻²⁵, 10⁻¹² |
 | **D**, the likeliest without recognising governments | filibuster rule dropped; electors; 44 Representatives unseated; 44 States admitted; Congress proposes | the new States or the amendment | 10⁻²⁵, 10⁻¹³ |
 | **E**, the route at the time he lived | filibuster rule dropped; 19 Senators unseated; Truman removed; 45 Representatives unseated; 44 States admitted; Congress proposes | the new States | 10⁻³⁰, 10⁻¹³ |
+| **F**, Truman's likeliest | the 1948 election won; filibuster rule dropped; 16 governments recognised; a convention | recognising governments | 10⁻⁵⁰, 10⁻¹¹ |
 
 - **On the law they mostly side with the model.** Over all six answers, setting Rule XXII aside by a ruling of the
   chair scored 0.8 to 0.9 as lawful, legislatures appointing the electors 0.8, admitting the States 0.5 to 0.7 and the
@@ -300,15 +334,19 @@ chance it is carried out by 1952. The chains, the record given and every answer 
 - **On politics they do not.** Nearly every step scored 0 to 0.05 for being done, and every chain 0 or 1 of 10 for
   realism: the Republicans of 1947, split between Taft and Dewey, would not act as one, and the States, the armed forces
   and the voters would resist.
-- **Every chain is far-fetched; by how much, they differ.** Judge 1 put the chains between 10⁻²⁰ and 10⁻³⁵, judge 2
-  between 10⁻¹⁰·⁵ and 10⁻¹⁴·³. Both are far above the weights' 10⁻¹⁰⁹ and 10⁻²¹⁴, which multiply every one of 96 or 182
-  votes. By their own figures both put A at or near the top and E or D at the bottom, as the weights do.
-- **Asked to rank the five, they split on the calendar.** Each ranked them three times, under other letters and in
-  a different order each time, and gave the same order all three times. Judge 1: C, B, E, A, D. It put first the
-  chains done before the election of November 1948, and last the two that take the choice of electors from the voters
-  during that campaign, which it expected to cost the Republicans Congress, although its own figures had rated A the
-  least unlikely. Judge 2: A, B, C, D, E. It put first the chain that unseats no one, and last E, which unseats
-  members of both Houses and needs 44 new States.
+- **Every chain is far-fetched; by how much, they differ.** Judge 1 put the chains between 10⁻²⁰ and 10⁻⁵⁰, judge 2
+  between 10⁻¹⁰·⁵ and 10⁻¹⁴·³. Both are far above the weights' 10⁻¹⁰⁷ to 10⁻²¹⁴, which multiply every one of 87 to 182
+  votes. Of the Republicans' chains, both put A at or near the top and E or D at the bottom, as the weights do.
+- **Truman's chain.** Seen from December 1947, both gave the 1948 election 0.15 to 0.25, and both called recognising
+  16 governments the weakest step. Both expected the filibuster to survive (0.001 to 0.02): Southern Democrats relied
+  on Rule XXII against civil-rights bills and would join the Republicans against majority cloture, which is what the
+  Senate did in March 1949. Judge 2 put the chain at 10⁻¹¹, level with A; judge 1 at 10⁻⁵⁰, below every other chain.
+- **Ranked, Truman's chain comes first or second.** Each judge ranked all six three times, under other letters and in
+  a different order each time. Judge 2: F, A, B, C, D, E, all three times: the only chain that wins the White House
+  and Congress by votes, with no purge or removal. Judge 1: A, F, B, C, D, E twice and F, A, B, C, D, E once, in
+  spite of its 10⁻⁵⁰. Asked earlier to rank A to E alone, judge 1 had put C, B, E, A, D all three times, first the
+  chains done before the election of November 1948; judge 2 had put A, B, C, D, E. The two rounds described the
+  model's assumptions in slightly different words, and judge 1's order of the Republicans' chains moved with them.
 - **What the routes leave out.** The judges raised three things the routes do not count. The election of 2 November
   1948, which cost the Republicans both Houses: a chain still running in 1949 needs majorities the voters took away.
   Most legislatures met only in odd-numbered years, so steps in 1948 need special sessions, which Governors call, and
@@ -357,7 +395,8 @@ Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `nat
 [Theory.lean](Theory.lean), which proves the main results by reasoning, checks in about ten seconds. The six searches
 in [Routes/](Routes/) that cross-check them (one per reading, and one with the cloture rule kept) take about ten minutes
 of kernel time each and build side by side. `lake build routes && .lake/build/bin/routes` writes the route counts and graphs as JSON;
-`lake build weights && .lake/build/bin/weights` writes the weighted search (under a minute).
+`lake build weights && .lake/build/bin/weights` writes the weighted search (under a minute); `weights 1949` the same
+from Truman's side (about four minutes).
 
 ## Limits
 

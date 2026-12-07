@@ -16,3 +16,5 @@ import Godel.Routes
 import Godel.Kernel.Weight
 import Godel.Weighted
 import Godel.Theory
+import Godel.Seats1949
+import Godel.Truman
