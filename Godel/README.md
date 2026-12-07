@@ -229,8 +229,9 @@ body into a new band, and the size that reaches the most on record. It finds the
 | **The likeliest.** The Senate drops its filibuster rule. In 1948 the legislatures of the 14 largest States the Republicans held outright appoint the electors themselves (Art. II, §1, cl. 2; *McPherson v. Blacker*, 1892), who choose a Republican President. Congress recognises Republican governments in 11 more States (Art. IV, §4; *Luther v. Borden*, 1849), so the party holds 36 of the 48 legislatures. 32 legislatures apply for a convention, Congress calls it, it proposes the amendment, and 36 ratify (Art. V) | 96 | between 10⁻¹⁰⁹ and 10⁻¹⁰⁸ | `best_1947_weight` |
 | **The route at the time he lived** (`route_1947`). 19 Senators unseated where the record had one, Truman removed, 45 Representatives unseated where it had ten, 44 States admitted where it had six | 182 | between 10⁻²¹⁵ and 10⁻²¹⁴ | `paths_1947_weight` |
 
-The likeliest route is more than 10¹⁰⁵ times likelier. Most of either weight is the amendment itself: 70 or 71 votes no one
-had ever cast. Without them, the likeliest route weighs 10⁻¹⁷·⁸ and the other 10⁻¹²²·¹.
+The likeliest route is more than 10¹⁰⁵ times likelier. The amendment, 70 or 71 votes no one had ever cast, weighs about
+10⁻⁹¹ or 10⁻⁹² on either route: most of the likeliest route's weight. Without it, the likeliest route weighs 10⁻¹⁷·⁸ and
+the other 10⁻¹²²·¹.
 
 - The same route is the likeliest when the four weights are 3/4, 1/4, 1/10 and 1/100; when they are 99/100, 2/3, 1/3
   and 1/10; and when every vote weighs 1/2.
