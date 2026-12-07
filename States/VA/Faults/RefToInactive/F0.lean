@@ -1,45 +1,44 @@
 import UsLaw.Kernel.Fault
+import States.VA.Admin.T11.S0
+import States.VA.Admin.T11.S1
+import States.VA.Admin.T12.S0
+import States.VA.Admin.T12.S1
+import States.VA.Admin.T12.S13
+import States.VA.Admin.T12.S14
+import States.VA.Admin.T12.S2
+import States.VA.Admin.T12.S3
+import States.VA.Admin.T12.S4
+import States.VA.Admin.T12.S5
+import States.VA.Admin.T12.S7
+import States.VA.Admin.T12.S8
+import States.VA.Admin.T22.S0
+import States.VA.Admin.T23.S0
+import States.VA.Admin.T4.S2
 import States.VA.Code.T10_1.S1
 import States.VA.Code.T10_1.S2
-import States.VA.Code.T13_1.S1
-import States.VA.Code.T15_2.S1
 import States.VA.Code.T15_2.S2
-import States.VA.Code.T16_1.S0
-import States.VA.Code.T18_2.S0
-import States.VA.Code.T18_2.S1
 import States.VA.Code.T19_2.S0
-import States.VA.Code.T19_2.S2
 import States.VA.Code.T20.S0
 import States.VA.Code.T21.S0
-import States.VA.Code.T22_1.S2
 import States.VA.Code.T23_1.S1
 import States.VA.Code.T24_2.S0
 import States.VA.Code.T2_2.S0
 import States.VA.Code.T2_2.S3
 import States.VA.Code.T2_2.S4
-import States.VA.Code.T30.S0
 import States.VA.Code.T30.S1
 import States.VA.Code.T32_1.S0
-import States.VA.Code.T32_1.S1
 import States.VA.Code.T32_1.S2
 import States.VA.Code.T33_2.S1
 import States.VA.Code.T38_2.S2
 import States.VA.Code.T38_2.S3
-import States.VA.Code.T38_2.S4
 import States.VA.Code.T38_2.S5
 import States.VA.Code.T3_2.S1
 import States.VA.Code.T40_1.S0
-import States.VA.Code.T43.S0
-import States.VA.Code.T45_2.S1
-import States.VA.Code.T46_2.S0
-import States.VA.Code.T46_2.S2
-import States.VA.Code.T46_2.S6
 import States.VA.Code.T4_1.S0
 import States.VA.Code.T53_1.S0
 import States.VA.Code.T54_1.S0
 import States.VA.Code.T54_1.S1
 import States.VA.Code.T54_1.S4
-import States.VA.Code.T55_1.S0
 import States.VA.Code.T56.S0
 import States.VA.Code.T56.S2
 import States.VA.Code.T57.S0
@@ -58,6 +57,10 @@ import States.VA.Code.T8_01.S1
 namespace States.VA.Faults.RefToInactive.F0
 open UsLaw
 
+/-- /us/va/admin/t23/s10-120-230/_2/c: Cites "§ 58-151.048 of the Code of Virginia", a repealed Title 58 section recodified into Title 58.1. -/
+noncomputable def f_Rd098ba1a845f : Fault := { id := "Rd098ba1a845f", kind := .refToInactive, site := ⟨States.VA.Admin.T23.«s10-120-230», "_2/c", some 25⟩, words := "recipient under § 58-151.048 of the Code", evidence := .reading "recipient under § 58-151.048 of the Code" "Cites \"§ 58-151.048 of the Code of Virginia\", a repealed Title 58 section recodified into Title 58.1.", note := "Cites \"§ 58-151.048 of the Code of Virginia\", a repealed Title 58 section recodified into Title 58.1." }
+/-- /us/va/admin/t4/s20-1065-10: "Department of Game and Inland Fisheries" is an outdated agency name; the agency was renamed the Department of Wildlife Resources in 2020. -/
+noncomputable def f_Re364b5a5d96b : Fault := { id := "Re364b5a5d96b", kind := .refToInactive, site := ⟨States.VA.Admin.T4.«s20-1065-10», "", none⟩, words := "Department of Game and Inland Fisheries", evidence := .reading "Department of Game and Inland Fisheries" "\"Department of Game and Inland Fisheries\" is an outdated agency name; the agency was renamed the Department of Wildlife Resources in 2020.", note := "\"Department of Game and Inland Fisheries\" is an outdated agency name; the agency was renamed the Department of Wildlife Resources in 2020." }
 /-- /us/va/code/t10.1/s10.1-1422.3/A: The section authorizes the "Department of Waste Management" to release moneys, but that agency was abolished and merged into the Department of Environmental Quality in 1993. -/
 noncomputable def f_Rb310a06fa601 : Fault := { id := "Rb310a06fa601", kind := .refToInactive, site := ⟨States.VA.Code.T10_1.«s10.1-1422.3», "A", some 0⟩, words := "Department of Waste Management is authorized", evidence := .reading "Department of Waste Management is authorized" "The section authorizes the \"Department of Waste Management\" to release moneys, but that agency was abolished and merged into the Department of Environmental Quality in 1993.", note := "The section authorizes the \"Department of Waste Management\" to release moneys, but that agency was abolished and merged into the Department of Environmental Quality in 1993." }
 /-- /us/va/code/t10.1/s10.1-1425.6/A: The section designates the "Department of Waste Management" as lead agency, but that agency was abolished and merged into the Department of Environmental Quality in 1993. -/
@@ -112,10 +115,10 @@ noncomputable def f_R4dc4896b36f1 : Fault := { id := "R4dc4896b36f1", kind := .r
 noncomputable def f_R6442c4b02c76 : Fault := { id := "R6442c4b02c76", kind := .refToInactive, site := ⟨States.VA.Code.T32_1.«s32.1-326.3», "H", some 30⟩, words := "Health Care Financing Administration", evidence := .reading "Health Care Financing Administration" "Paragraph _1/3 requires \"the approval of the Health Care Financing Administration\", an agency renamed the Centers for Medicare & Medicaid Services in 2001.", note := "Paragraph _1/3 requires \"the approval of the Health Care Financing Administration\", an agency renamed the Centers for Medicare & Medicaid Services in 2001." }
 /-- /us/va/code/t32.1/s32.1-326.3/_1/3: Subdivision _1/3 requires "the approval of the Health Care Financing Administration", an agency renamed the Centers for Medicare & Medicaid Services in 2001. -/
 noncomputable def f_Re48d17bd016b : Fault := { id := "Re48d17bd016b", kind := .refToInactive, site := ⟨States.VA.Code.T32_1.«s32.1-326.3», "_1/3", some 4⟩, words := "Health Care Financing Administration", evidence := .reading "Health Care Financing Administration" "Subdivision _1/3 requires \"the approval of the Health Care Financing Administration\", an agency renamed the Centers for Medicare & Medicaid Services in 2001.", note := "Subdivision _1/3 requires \"the approval of the Health Care Financing Administration\", an agency renamed the Centers for Medicare & Medicaid Services in 2001." }
-/-- /us/va/code/t33.2/s33.2-3000: The provision refers to a certificate "issued by the Interstate Commerce Commission", an agency abolished in 1995. -/
-noncomputable def f_R4b6e669a3d9a : Fault := { id := "R4b6e669a3d9a", kind := .refToInactive, site := ⟨States.VA.Code.T33_2.«s33.2-3000», "", none⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995.", note := "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995." }
-/-- /us/va/code/t33.2/s33.2-3000: The provision refers to a certificate "issued by the Interstate Commerce Commission", an agency abolished in 1995. -/
-noncomputable def f_R121e22cbaf89 : Fault := { id := "R121e22cbaf89", kind := .refToInactive, site := ⟨States.VA.Code.T33_2.«s33.2-3000», "", none⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995.", note := "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995." }
+/-- /us/va/code/t33.2/s33.2-3000/_9/1/A/II: The provision refers to a certificate "issued by the Interstate Commerce Commission", an agency abolished in 1995. -/
+noncomputable def f_R4b6e669a3d9a : Fault := { id := "R4b6e669a3d9a", kind := .refToInactive, site := ⟨States.VA.Code.T33_2.«s33.2-3000», "_9/1/A/II", some 64⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995.", note := "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995." }
+/-- /us/va/code/t33.2/s33.2-3000/_9/3/E/II: The provision refers to a certificate "issued by the Interstate Commerce Commission", an agency abolished in 1995. -/
+noncomputable def f_R121e22cbaf89 : Fault := { id := "R121e22cbaf89", kind := .refToInactive, site := ⟨States.VA.Code.T33_2.«s33.2-3000», "_9/3/E/II", some 78⟩, words := "Interstate Commerce Commission", evidence := .reading "Interstate Commerce Commission" "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995.", note := "The provision refers to a certificate \"issued by the Interstate Commerce Commission\", an agency abolished in 1995." }
 /-- /us/va/code/t33.2/s33.2-3100/48: Section 48 authorizes assignment "to the Housing and Home Finance Administrator", an office abolished and transferred to HUD in 1965, without a successor clause. -/
 noncomputable def f_R19e928104409 : Fault := { id := "R19e928104409", kind := .refToInactive, site := ⟨States.VA.Code.T33_2.«s33.2-3100», "48", some 137⟩, words := "Housing and Home Finance Administrator", evidence := .reading "Housing and Home Finance Administrator" "Section 48 authorizes assignment \"to the Housing and Home Finance Administrator\", an office abolished and transferred to HUD in 1965, without a successor clause.", note := "Section 48 authorizes assignment \"to the Housing and Home Finance Administrator\", an office abolished and transferred to HUD in 1965, without a successor clause." }
 /-- /us/va/code/t33.2/s33.2-3100/70/b: The compact refers to the "United States General Accounting Office", which was renamed the Government Accountability Office in 2004. -/
@@ -198,80 +201,76 @@ noncomputable def f_R2a97b1491de5 : Fault := { id := "R2a97b1491de5", kind := .r
 noncomputable def f_Raa191ae3adf2 : Fault := { id := "Raa191ae3adf2", kind := .refToInactive, site := ⟨States.VA.Code.T8_01.«s8.01-229», "D", some 16⟩, words := "United States Bankruptcy Act", evidence := .reading "United States Bankruptcy Act" "The provision cites \"the United States Bankruptcy Act\", which was repealed and superseded by the Bankruptcy Reform Act of 1978 (Title 11, U.S.C.).", note := "The provision cites \"the United States Bankruptcy Act\", which was repealed and superseded by the Bankruptcy Reform Act of 1978 (Title 11, U.S.C.)." }
 /-- /us/va/code/t8.01/s8.01-278/B: The "United States Office of Education" was abolished in 1979 and replaced by the U.S. Department of Education. -/
 noncomputable def f_Rdf8547ede3d6 : Fault := { id := "Rdf8547ede3d6", kind := .refToInactive, site := ⟨States.VA.Code.T8_01.«s8.01-278», "B", some 3⟩, words := "United States Office of Education", evidence := .reading "United States Office of Education" "The \"United States Office of Education\" was abolished in 1979 and replaced by the U.S. Department of Education.", note := "The \"United States Office of Education\" was abolished in 1979 and replaced by the U.S. Department of Education." }
-/-- /us/va/code/t13.1/s13.1-525.1: Cites Chapter 6 (§ 13.1-528 et seq.) as live law, though § 13.1-528 was repealed in 1989. -/
-noncomputable def f_31815f714d14 : Fault := { id := "31815f714d14", kind := .refToInactive, site := ⟨States.VA.Code.T13_1.«s13.1-525.1», "", none⟩, words := "§ 13.1-528", evidence := .inactive States.VA.Code.T13_1.«s13.1-528» "", note := "Cites Chapter 6 (§ 13.1-528 et seq.) as live law, though § 13.1-528 was repealed in 1989." }
-/-- /us/va/code/t13.1/s13.1-561.1: Cites Chapter 6 (§ 13.1-528 et seq.) as live law, though § 13.1-528 was repealed in 1989. -/
-noncomputable def f_6d2e77d54b96 : Fault := { id := "6d2e77d54b96", kind := .refToInactive, site := ⟨States.VA.Code.T13_1.«s13.1-561.1», "", none⟩, words := "§ 13.1-528", evidence := .inactive States.VA.Code.T13_1.«s13.1-528» "", note := "Cites Chapter 6 (§ 13.1-528 et seq.) as live law, though § 13.1-528 was repealed in 1989." }
-/-- /us/va/code/t13.1/s13.1-604.1/A: Live corporate reorganization statute lists § 13.1-722.4, which was repealed effective July 1, 2021. -/
-noncomputable def f_2fcf430a988c : Fault := { id := "2fcf430a988c", kind := .refToInactive, site := ⟨States.VA.Code.T13_1.«s13.1-604.1», "A", some 0⟩, words := "13.1-722.4", evidence := .inactive States.VA.Code.T13_1.«s13.1-722.4» "", note := "Live corporate reorganization statute lists § 13.1-722.4, which was repealed effective July 1, 2021." }
-/-- /us/va/code/t16.1/s16.1-241/Z: Live fee-exemption provision cites subsection R, which has been repealed. -/
-noncomputable def f_42b4a9b535de : Fault := { id := "42b4a9b535de", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-241», "Z", some 63⟩, words := "subsection B, D, M, or R", evidence := .inactive States.VA.Code.T16_1.«s16.1-241» "R", note := "Live fee-exemption provision cites subsection R, which has been repealed." }
-/-- /us/va/code/t18.2/s18.2-124: Live jurisdiction provision references § 18.2-122, which was repealed in 1998. -/
-noncomputable def f_3f42e1bf9a80 : Fault := { id := "3f42e1bf9a80", kind := .refToInactive, site := ⟨States.VA.Code.T18_2.«s18.2-124», "", none⟩, words := "§ 18.2-122", evidence := .inactive States.VA.Code.T18_2.«s18.2-122» "", note := "Live jurisdiction provision references § 18.2-122, which was repealed in 1998." }
-/-- /us/va/code/t18.2/s18.2-251.1/A: § 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live. -/
-noncomputable def f_600c05254b61 : Fault := { id := "600c05254b61", kind := .refToInactive, site := ⟨States.VA.Code.T18_2.«s18.2-251.1», "A", some 0⟩, words := "§ 18.2-250.1", evidence := .inactive States.VA.Code.T18_2.«s18.2-250.1» "", note := "§ 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live." }
-/-- /us/va/code/t19.2/s19.2-389.3/A: § 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live. -/
-noncomputable def f_488ed73a2cb6 : Fault := { id := "488ed73a2cb6", kind := .refToInactive, site := ⟨States.VA.Code.T19_2.«s19.2-389.3», "A", some 0⟩, words := "§ 18.2-250.1", evidence := .inactive States.VA.Code.T18_2.«s18.2-250.1» "", note := "§ 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live." }
-/-- /us/va/code/t19.2/s19.2-389.3/A: § 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live. -/
-noncomputable def f_d34bd00c077e : Fault := { id := "d34bd00c077e", kind := .refToInactive, site := ⟨States.VA.Code.T19_2.«s19.2-389.3», "A", some 0⟩, words := "18.2-250.1", evidence := .inactive States.VA.Code.T18_2.«s18.2-250.1» "", note := "§ 18.2-251.1 bars prosecution under repealed § 18.2-250.1 as if it were still live." }
-/-- /us/va/code/t16.1/s16.1-269.1/A/4/k: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_32a684183bf6 : Fault := { id := "32a684183bf6", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-269.1», "A/4/k", some 26⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t16.1/s16.1-269.1/B: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_22dda8863b9c : Fault := { id := "22dda8863b9c", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-269.1», "B", some 27⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t16.1/s16.1-269.1/C: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_ccea817fde9d : Fault := { id := "ccea817fde9d", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-269.1», "C", some 28⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t16.1/s16.1-269.2/B: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_1332a660c30f : Fault := { id := "1332a660c30f", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-269.2», "B", some 1⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t16.1/s16.1-272/A/5: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_f7766ae4c8b6 : Fault := { id := "f7766ae4c8b6", kind := .refToInactive, site := ⟨States.VA.Code.T16_1.«s16.1-272», "A/5", some 8⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t55.1/s55.1-1236/A: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_9200ecb4d6b1 : Fault := { id := "9200ecb4d6b1", kind := .refToInactive, site := ⟨States.VA.Code.T55_1.«s55.1-1236», "A", some 0⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t55.1/s55.1-1236/A/3: § 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section. -/
-noncomputable def f_7d103ca42428 : Fault := { id := "7d103ca42428", kind := .refToInactive, site := ⟨States.VA.Code.T55_1.«s55.1-1236», "A/3", some 7⟩, words := "§ 18.2-344", evidence := .inactive States.VA.Code.T18_2.«s18.2-344» "", note := "§ 18.2-344 was repealed in 2020, leaving Article 3 et seq. citations pointing to a repealed lead section." }
-/-- /us/va/code/t46.2/s46.2-1023: Live vehicle lighting provision references § 19.2-17, which was repealed in 1996. -/
-noncomputable def f_a46a8cf5f7e5 : Fault := { id := "a46a8cf5f7e5", kind := .refToInactive, site := ⟨States.VA.Code.T46_2.«s46.2-1023», "", none⟩, words := "19.2-17", evidence := .inactive States.VA.Code.T19_2.«s19.2-17» "", note := "Live vehicle lighting provision references § 19.2-17, which was repealed in 1996." }
-/-- /us/va/code/t22.1/s22.1-350/B: Live reimbursement provision references § 30-19.16, which was repealed in 1999. -/
-noncomputable def f_d11747607f3a : Fault := { id := "d11747607f3a", kind := .refToInactive, site := ⟨States.VA.Code.T22_1.«s22.1-350», "B", some 1⟩, words := "§ 30-19.16", evidence := .inactive States.VA.Code.T30.«s30-19.16» "", note := "Live reimbursement provision references § 30-19.16, which was repealed in 1999." }
-/-- /us/va/code/t45.2/s45.2-2107/B: Cites § 30-64 et seq. for the Act, but § 30-64 is reserved and inactive. -/
-noncomputable def f_4e46bcda06b9 : Fault := { id := "4e46bcda06b9", kind := .refToInactive, site := ⟨States.VA.Code.T45_2.«s45.2-2107», "B", some 1⟩, words := "§ 30-64", evidence := .inactive States.VA.Code.T30.«s30-64» "", note := "Cites § 30-64 et seq. for the Act, but § 30-64 is reserved and inactive." }
-/-- /us/va/code/t32.1/s32.1-137.6/F: Live provision references information submitted under § 32.1-122.10:01, which has expired. -/
-noncomputable def f_dfff99e71e7d : Fault := { id := "dfff99e71e7d", kind := .refToInactive, site := ⟨States.VA.Code.T32_1.«s32.1-137.6», "F", some 13⟩, words := "§ 32.1-122.10:01", evidence := .inactive States.VA.Code.T32_1.«s32.1-122.10:01» "", note := "Live provision references information submitted under § 32.1-122.10:01, which has expired." }
-/-- /us/va/code/t2.2/s2.2-3705.6/21: Cites repealed § 32.1-276.5:1 as live law with no savings or past-tense qualification. -/
-noncomputable def f_c0af1a968439 : Fault := { id := "c0af1a968439", kind := .refToInactive, site := ⟨States.VA.Code.T2_2.«s2.2-3705.6», "21", some 45⟩, words := "§§ 32.1-276.5:1", evidence := .inactive States.VA.Code.T32_1.«s32.1-276.5:1» "", note := "Cites repealed § 32.1-276.5:1 as live law with no savings or past-tense qualification." }
-/-- /us/va/code/t38.2/s38.2-3452: Cites § 38.2-4216.1 as live law and for a definition, though it was repealed effective 2014. -/
-noncomputable def f_fd21033d127e : Fault := { id := "fd21033d127e", kind := .refToInactive, site := ⟨States.VA.Code.T38_2.«s38.2-3452», "", none⟩, words := "38.2-4216.1", evidence := .inactive States.VA.Code.T38_2.«s38.2-4216.1» "", note := "Cites § 38.2-4216.1 as live law and for a definition, though it was repealed effective 2014." }
-/-- /us/va/code/t58.1/s58.1-2501/A/4: Cites § 38.2-4216.1 as live law and for a definition, though it was repealed effective 2014. -/
-noncomputable def f_8c23e057fe73 : Fault := { id := "8c23e057fe73", kind := .refToInactive, site := ⟨States.VA.Code.T58_1.«s58.1-2501», "A/4", some 4⟩, words := "§ 38.2-4216.1", evidence := .inactive States.VA.Code.T38_2.«s38.2-4216.1» "", note := "Cites § 38.2-4216.1 as live law and for a definition, though it was repealed effective 2014." }
-/-- /us/va/code/t4.1/s4.1-604/5: Cites § 4.1-1113 for a definition, but that section is reserved and has no text. -/
-noncomputable def f_2eaab0cd3dfd : Fault := { id := "2eaab0cd3dfd", kind := .refToInactive, site := ⟨States.VA.Code.T4_1.«s4.1-604», "5", some 4⟩, words := "§ 4.1-1113", evidence := .inactive States.VA.Code.T4_1.«s4.1-1113» "", note := "Cites § 4.1-1113 for a definition, but that section is reserved and has no text." }
-/-- /us/va/code/t4.1/s4.1-610: Cites Chapter 8 (§ 4.1-800 et seq.) as live licensing law, but § 4.1-800 is reserved and not enacted. -/
-noncomputable def f_ca6593467271 : Fault := { id := "ca6593467271", kind := .refToInactive, site := ⟨States.VA.Code.T4_1.«s4.1-610», "", none⟩, words := "§ 4.1-800", evidence := .inactive States.VA.Code.T4_1.«s4.1-800» "", note := "Cites Chapter 8 (§ 4.1-800 et seq.) as live licensing law, but § 4.1-800 is reserved and not enacted." }
-/-- /us/va/code/t4.1/s4.1-619/B: Cites Chapter 8 (§ 4.1-800 et seq.) as live licensing law, but § 4.1-800 is reserved and not enacted. -/
-noncomputable def f_7e4b7facf6de : Fault := { id := "7e4b7facf6de", kind := .refToInactive, site := ⟨States.VA.Code.T4_1.«s4.1-619», "B", some 1⟩, words := "§ 4.1-800", evidence := .inactive States.VA.Code.T4_1.«s4.1-800» "", note := "Cites Chapter 8 (§ 4.1-800 et seq.) as live licensing law, but § 4.1-800 is reserved and not enacted." }
-/-- /us/va/code/t43/s43-27.1: Refers to repealed § 43-27 as requiring docketing without indicating it was repealed. -/
-noncomputable def f_ba96da271d22 : Fault := { id := "ba96da271d22", kind := .refToInactive, site := ⟨States.VA.Code.T43.«s43-27.1», "", none⟩, words := "§ 43-27", evidence := .inactive States.VA.Code.T43.«s43-27» "", note := "Refers to repealed § 43-27 as requiring docketing without indicating it was repealed." }
-/-- /us/va/code/t43/s43-30: Refers to repealed § 43-27 as requiring docketing without indicating it was repealed. -/
-noncomputable def f_fce429af02e6 : Fault := { id := "fce429af02e6", kind := .refToInactive, site := ⟨States.VA.Code.T43.«s43-30», "", none⟩, words := "§ 43-27", evidence := .inactive States.VA.Code.T43.«s43-27» "", note := "Refers to repealed § 43-27 as requiring docketing without indicating it was repealed." }
-/-- /us/va/code/t15.2/s15.2-2109/A: Live non-exemption clause cites Chapter 22 (§ 46.2-2200 et seq.), repealed in 2001. -/
-noncomputable def f_b9d6c27100ed : Fault := { id := "b9d6c27100ed", kind := .refToInactive, site := ⟨States.VA.Code.T15_2.«s15.2-2109», "A", some 0⟩, words := "§ 46.2-2200", evidence := .inactive States.VA.Code.T46_2.«s46.2-2200» "", note := "Live non-exemption clause cites Chapter 22 (§ 46.2-2200 et seq.), repealed in 2001." }
-/-- /us/va/code/t15.2/s15.2-2109/A: Cites Chapter 23 (§ 46.2-2300 et seq.) as live law, though it was repealed effective 2002. -/
-noncomputable def f_75402cdde9cd : Fault := { id := "75402cdde9cd", kind := .refToInactive, site := ⟨States.VA.Code.T15_2.«s15.2-2109», "A", some 0⟩, words := "§ 46.2-2300", evidence := .inactive States.VA.Code.T46_2.«s46.2-2300» "", note := "Cites Chapter 23 (§ 46.2-2300 et seq.) as live law, though it was repealed effective 2002." }
-/-- /us/va/code/t46.2/s46.2-917.2: Cites Chapter 23 (§ 46.2-2300 et seq.) as live law, though it was repealed effective 2002. -/
-noncomputable def f_d98b80d7757d : Fault := { id := "d98b80d7757d", kind := .refToInactive, site := ⟨States.VA.Code.T46_2.«s46.2-917.2», "", none⟩, words := "§ 46.2-2300", evidence := .inactive States.VA.Code.T46_2.«s46.2-2300» "", note := "Cites Chapter 23 (§ 46.2-2300 et seq.) as live law, though it was repealed effective 2002." }
+/-- /us/va/admin/t11/s10-50-20/1: Cites 11VAC10-10-10 et seq., repealed in 2008. -/
+noncomputable def f_5927dd6fc76a : Fault := { id := "5927dd6fc76a", kind := .refToInactive, site := ⟨States.VA.Admin.T11.«s10-50-20», "1", some 0⟩, words := "11VAC10-10-10", evidence := .inactive States.VA.Admin.T11.«s10-10-10» "", note := "Cites 11VAC10-10-10 et seq., repealed in 2008." }
+/-- /us/va/admin/t12/s30-50-226/B/6/i/8: Live Medicaid regulations cite waiver provisions in 12VAC30-120-1000, which was repealed in 2021. -/
+noncomputable def f_d697ae0bad93 : Fault := { id := "d697ae0bad93", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-50-226», "B/6/i/8", some 152⟩, words := "12VAC30-120-1000", evidence := .inactive States.VA.Admin.T12.«s30-120-1000» "", note := "Live Medicaid regulations cite waiver provisions in 12VAC30-120-1000, which was repealed in 2021." }
+/-- /us/va/admin/t12/s30-60-61/F/10: Live Medicaid regulations cite waiver provisions in 12VAC30-120-1000, which was repealed in 2021. -/
+noncomputable def f_ce2a7b632b0d : Fault := { id := "ce2a7b632b0d", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-60-61», "F/10", some 135⟩, words := "12VAC30-120-1000", evidence := .inactive States.VA.Admin.T12.«s30-120-1000» "", note := "Live Medicaid regulations cite waiver provisions in 12VAC30-120-1000, which was repealed in 2021." }
+/-- /us/va/admin/t12/s30-122-30/B: Cites Technology Assisted waiver in 12VAC30-120-1700 et seq., repealed in 2024. -/
+noncomputable def f_1d20d3ce7393 : Fault := { id := "1d20d3ce7393", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-122-30», "B", some 1⟩, words := "12VAC30-120-1700", evidence := .inactive States.VA.Admin.T12.«s30-120-1700» "", note := "Cites Technology Assisted waiver in 12VAC30-120-1700 et seq., repealed in 2024." }
+/-- /us/va/admin/t12/s30-50-226/B/6/i/8: Cites repealed waiver regulations at 12VAC30-120-700 et seq. -/
+noncomputable def f_44ad4362080a : Fault := { id := "44ad4362080a", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-50-226», "B/6/i/8", some 152⟩, words := "12VAC30-120-700", evidence := .inactive States.VA.Admin.T12.«s30-120-700» "", note := "Cites repealed waiver regulations at 12VAC30-120-700 et seq." }
+/-- /us/va/admin/t12/s30-120-2000/D: Requires meeting provider conditions in 12VAC30-120-730, repealed in 2021. -/
+noncomputable def f_a202552564b6 : Fault := { id := "a202552564b6", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-120-2000», "D", some 14⟩, words := "12VAC30-120-730", evidence := .inactive States.VA.Admin.T12.«s30-120-730» "", note := "Requires meeting provider conditions in 12VAC30-120-730, repealed in 2021." }
+/-- /us/va/admin/t12/s30-120-2000/D: Requires meeting provider conditions in 12VAC30-120-740, repealed in 2021. -/
+noncomputable def f_eb476a9a067a : Fault := { id := "eb476a9a067a", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-120-2000», "D", some 14⟩, words := "12VAC30-120-740", evidence := .inactive States.VA.Admin.T12.«s30-120-740» "", note := "Requires meeting provider conditions in 12VAC30-120-740, repealed in 2021." }
+/-- /us/va/admin/t12/s30-60-61/F/10: Cites therapeutic consultation in 12VAC30-120-756, which was repealed. -/
+noncomputable def f_0001b31e5385 : Fault := { id := "0001b31e5385", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-60-61», "F/10", some 135⟩, words := "12VAC30-120-756", evidence := .inactive States.VA.Admin.T12.«s30-120-756» "", note := "Cites therapeutic consultation in 12VAC30-120-756, which was repealed." }
+/-- /us/va/admin/t12/s30-120-370/B/5: 12VAC30-130-860 was repealed in 2019 but is still cited as a live definition in 12VAC30-120-610. -/
+noncomputable def f_4cc787c351e4 : Fault := { id := "4cc787c351e4", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-120-370», "B/5", some 8⟩, words := "12VAC30-130-860", evidence := .inactive States.VA.Admin.T12.«s30-130-860» "", note := "12VAC30-130-860 was repealed in 2019 but is still cited as a live definition in 12VAC30-120-610." }
+/-- /us/va/admin/t12/s30-120-610/B/7: 12VAC30-130-860 was repealed in 2019 but is still cited as a live definition in 12VAC30-120-610. -/
+noncomputable def f_374f7f6a450a : Fault := { id := "374f7f6a450a", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-120-610», "B/7", some 18⟩, words := "12VAC30-130-860", evidence := .inactive States.VA.Admin.T12.«s30-130-860» "", note := "12VAC30-130-860 was repealed in 2019 but is still cited as a live definition in 12VAC30-120-610." }
+/-- /us/va/admin/t12/s30-70-417/D/1: Requires treatment plan as described in 12VAC30-130-890, repealed in 2019. -/
+noncomputable def f_f39fec2e17bb : Fault := { id := "f39fec2e17bb", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-70-417», "D/1", some 4⟩, words := "12VAC30-130-890", evidence := .inactive States.VA.Admin.T12.«s30-130-890» "", note := "Requires treatment plan as described in 12VAC30-130-890, repealed in 2019." }
+/-- /us/va/admin/t12/s30-100-170: Cites Family Planning Waiver in 12VAC30-135-10 through -40, repealed in 2017. -/
+noncomputable def f_11bb1f28cac8 : Fault := { id := "11bb1f28cac8", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-100-170», "", none⟩, words := "12VAC30-135-10 through 12VAC30-135-40", evidence := .inactive States.VA.Admin.T12.«s30-135-10» "", note := "Cites Family Planning Waiver in 12VAC30-135-10 through -40, repealed in 2017." }
+/-- /us/va/admin/t12/s30-60-61/F/10: Cites therapeutic consultation in 12VAC30-135-320, repealed in 2019. -/
+noncomputable def f_c703703b0a38 : Fault := { id := "c703703b0a38", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-60-61», "F/10", some 135⟩, words := "12VAC30-135-320", evidence := .inactive States.VA.Admin.T12.«s30-135-320» "", note := "Cites therapeutic consultation in 12VAC30-135-320, repealed in 2019." }
+/-- /us/va/admin/t12/s30-50-415/J/2/d: Live Medicaid regulations cite definitions and waivers in 12VAC30-50-450, which was repealed in 2021. -/
+noncomputable def f_355879d6851d : Fault := { id := "355879d6851d", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-50-415», "J/2/d", some 41⟩, words := "12VAC30-50-450", evidence := .inactive States.VA.Admin.T12.«s30-50-450» "", note := "Live Medicaid regulations cite definitions and waivers in 12VAC30-50-450, which was repealed in 2021." }
+/-- /us/va/admin/t12/s30-80-110/D/1: Live Medicaid regulations cite definitions and waivers in 12VAC30-50-450, which was repealed in 2021. -/
+noncomputable def f_25af2ca08149 : Fault := { id := "25af2ca08149", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-80-110», "D/1", some 24⟩, words := "12VAC30-50-450", evidence := .inactive States.VA.Admin.T12.«s30-50-450» "", note := "Live Medicaid regulations cite definitions and waivers in 12VAC30-50-450, which was repealed in 2021." }
+/-- /us/va/admin/t22/s30-110-10/_32: Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025. -/
+noncomputable def f_e2aec9dcde06 : Fault := { id := "e2aec9dcde06", kind := .refToInactive, site := ⟨States.VA.Admin.T22.«s30-110-10», "_32", some 35⟩, words := "12VAC30-50-470", evidence := .inactive States.VA.Admin.T12.«s30-50-470» "", note := "Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025." }
+/-- /us/va/admin/t22/s30-110-100/A: Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025. -/
+noncomputable def f_19099d59311a : Fault := { id := "19099d59311a", kind := .refToInactive, site := ⟨States.VA.Admin.T22.«s30-110-100», "A", some 0⟩, words := "12VAC30-50-470", evidence := .inactive States.VA.Admin.T12.«s30-50-470» "", note := "Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025." }
+/-- /us/va/admin/t22/s30-110-100/D: Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025. -/
+noncomputable def f_93c46ff620f0 : Fault := { id := "93c46ff620f0", kind := .refToInactive, site := ⟨States.VA.Admin.T22.«s30-110-100», "D", some 3⟩, words := "12VAC30-50-470", evidence := .inactive States.VA.Admin.T12.«s30-50-470» "", note := "Live regulations cite criteria and definitions in 12VAC30-50-470, which was repealed in 2025." }
+/-- /us/va/admin/t12/s30-60-40/E: 12VAC30-60-300 was repealed in 2018 but is still cited for live nursing facility criteria. -/
+noncomputable def f_a01cf2f1ae58 : Fault := { id := "a01cf2f1ae58", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-60-40», "E", some 4⟩, words := "12VAC30-60-300", evidence := .inactive States.VA.Admin.T12.«s30-60-300» "", note := "12VAC30-60-300 was repealed in 2018 but is still cited for live nursing facility criteria." }
+/-- /us/va/admin/t12/s30-90-330/B/1: 12VAC30-60-300 was repealed in 2018 but is still cited for live nursing facility criteria. -/
+noncomputable def f_802aede3591d : Fault := { id := "802aede3591d", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-90-330», "B/1", some 2⟩, words := "12VAC30-60-300", evidence := .inactive States.VA.Admin.T12.«s30-60-300» "", note := "12VAC30-60-300 was repealed in 2018 but is still cited for live nursing facility criteria." }
+/-- /us/va/admin/t12/s30-60-50/D: Requires meeting placement criteria in 12VAC30-60-360, repealed in 2019. -/
+noncomputable def f_38e211584499 : Fault := { id := "38e211584499", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s30-60-50», "D", some 3⟩, words := "12VAC30-60-360", evidence := .inactive States.VA.Admin.T12.«s30-60-360» "", note := "Requires meeting placement criteria in 12VAC30-60-360, repealed in 2019." }
+/-- /us/va/admin/t12/s35-46-1260/B: Cites staffing requirements starting at 12VAC35-46-1120, repealed in 2025. -/
+noncomputable def f_77ad5f9c6ffc : Fault := { id := "77ad5f9c6ffc", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s35-46-1260», "B", some 1⟩, words := "12VAC35-46-1120", evidence := .inactive States.VA.Admin.T12.«s35-46-1120» "", note := "Cites staffing requirements starting at 12VAC35-46-1120, repealed in 2025." }
+/-- /us/va/admin/t12/s35-46-1260/B: Cites staffing requirements starting at 12VAC35-46-170, repealed in 2025. -/
+noncomputable def f_13bbff6bc32c : Fault := { id := "13bbff6bc32c", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s35-46-1260», "B", some 1⟩, words := "12VAC35-46-170", evidence := .inactive States.VA.Admin.T12.«s35-46-170» "", note := "Cites staffing requirements starting at 12VAC35-46-170, repealed in 2025." }
+/-- /us/va/admin/t12/s5-200-270/A: Cites 12VAC5-200-220 et seq., repealed in 2026. -/
+noncomputable def f_c740443caf3c : Fault := { id := "c740443caf3c", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s5-200-270», "A", some 0⟩, words := "12VAC5-200-220", evidence := .inactive States.VA.Admin.T12.«s5-200-220» "", note := "Cites 12VAC5-200-220 et seq., repealed in 2026." }
+/-- /us/va/admin/t12/s5-31-1544/3: Cites 12VAC5-31-1545 for recertification requirements, but that section is reserved. -/
+noncomputable def f_c57b7c5595bd : Fault := { id := "c57b7c5595bd", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s5-31-1544», "3", some 4⟩, words := "12VAC5-31-1545", evidence := .inactive States.VA.Admin.T12.«s5-31-1545» "", note := "Cites 12VAC5-31-1545 for recertification requirements, but that section is reserved." }
+/-- /us/va/admin/t12/s5-481-2140/B: Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015. -/
+noncomputable def f_3f69916aae00 : Fault := { id := "3f69916aae00", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s5-481-2140», "B", some 1⟩, words := "12VAC5-481-1580", evidence := .inactive States.VA.Admin.T12.«s5-481-1580» "", note := "Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015." }
+/-- /us/va/admin/t12/s5-481-260/B: Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015. -/
+noncomputable def f_8a40c3ce5392 : Fault := { id := "8a40c3ce5392", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s5-481-260», "B", some 1⟩, words := "12VAC5-481-1580", evidence := .inactive States.VA.Admin.T12.«s5-481-1580» "", note := "Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015." }
+/-- /us/va/admin/t12/s5-481-370/A/1: Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015. -/
+noncomputable def f_dc15d1260f43 : Fault := { id := "dc15d1260f43", kind := .refToInactive, site := ⟨States.VA.Admin.T12.«s5-481-370», "A/1", some 1⟩, words := "12VAC5-481-1580", evidence := .inactive States.VA.Admin.T12.«s5-481-1580» "", note := "Live regulations cite Part VI (12VAC5-481-1580 et seq.), whose starting section 12VAC5-481-1580 was repealed in 2015." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_Rb310a06fa601, f_R3c84e9e10239, f_R090cd8503c91, f_R9acb817c7caf, f_R8bc57883656e, f_Ra8ea2df8d735, f_R0e4bcf649bfd, f_R9d14cfc92a5c, f_R76e4a3b7dbd2, f_Rf4d20f30b1d8].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_R9aec6301d05d, f_R97fcd72819e0, f_Rb52e47f6bfaa, f_R8a57948a073a, f_R7b3f638a32cb, f_R64e5d5530d48, f_R2ccc11fd09fb, f_Rb0d639f6095a, f_R9662c852a27a, f_R9b2b677d0918].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_R081ab5f03cc5, f_R296713b3665e, f_R8cb2db6cf51f, f_R96cfd75e9934, f_R4dc4896b36f1, f_R6442c4b02c76, f_Re48d17bd016b, f_R4b6e669a3d9a, f_R121e22cbaf89, f_R19e928104409].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_Rc862a588b642, f_R12c6764bc737, f_Rbcd5640d9e23, f_Rbd611b360734, f_Re3edcc29a9b2, f_R2379d1e902a7, f_Rc3ab1b492514, f_Rf12b0824206c, f_R5b2c0f8482f7, f_R13c707437f93].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_R29bd971006c7, f_R4b0a0e03384e, f_Rb6b14e166acd, f_R553e06e316d9, f_R9dd966475b5a, f_R22b7b2adfaf1, f_R30f5ac0e1f68, f_Rce94f2098d02, f_R608b08448da3, f_Rc24794ac8e8d].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_Rbdd70a74761d, f_Rf484d6447a04, f_Re18fae680eff, f_R957c95f9d458, f_R46bafccb97df, f_Rd68214b11a13, f_R6d8378360042, f_R8816c735e251, f_R9fc82e948e4e, f_R582b19d3cd3f].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_R9a58b2b124ea, f_R6d9ed7e375f1, f_Re868db5ffb6b, f_R1a1fc1c5bf14, f_R95f2461ff654, f_R6e698b52caed, f_Rc9d48ed38087, f_R2a97b1491de5, f_Raa191ae3adf2, f_Rdf8547ede3d6].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_31815f714d14, f_6d2e77d54b96, f_2fcf430a988c, f_42b4a9b535de, f_3f42e1bf9a80, f_600c05254b61, f_488ed73a2cb6, f_d34bd00c077e, f_32a684183bf6, f_22dda8863b9c].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_ccea817fde9d, f_1332a660c30f, f_f7766ae4c8b6, f_9200ecb4d6b1, f_7d103ca42428, f_a46a8cf5f7e5, f_d11747607f3a, f_4e46bcda06b9, f_dfff99e71e7d, f_c0af1a968439].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_fd21033d127e, f_8c23e057fe73, f_2eaab0cd3dfd, f_ca6593467271, f_7e4b7facf6de, f_ba96da271d22, f_fce429af02e6, f_b9d6c27100ed, f_75402cdde9cd, f_d98b80d7757d].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_Rb310a06fa601, f_R3c84e9e10239, f_R090cd8503c91, f_R9acb817c7caf, f_R8bc57883656e, f_Ra8ea2df8d735, f_R0e4bcf649bfd, f_R9d14cfc92a5c, f_R76e4a3b7dbd2, f_Rf4d20f30b1d8, f_R9aec6301d05d, f_R97fcd72819e0, f_Rb52e47f6bfaa, f_R8a57948a073a, f_R7b3f638a32cb, f_R64e5d5530d48, f_R2ccc11fd09fb, f_Rb0d639f6095a, f_R9662c852a27a, f_R9b2b677d0918, f_R081ab5f03cc5, f_R296713b3665e, f_R8cb2db6cf51f, f_R96cfd75e9934, f_R4dc4896b36f1, f_R6442c4b02c76, f_Re48d17bd016b, f_R4b6e669a3d9a, f_R121e22cbaf89, f_R19e928104409, f_Rc862a588b642, f_R12c6764bc737, f_Rbcd5640d9e23, f_Rbd611b360734, f_Re3edcc29a9b2, f_R2379d1e902a7, f_Rc3ab1b492514, f_Rf12b0824206c, f_R5b2c0f8482f7, f_R13c707437f93, f_R29bd971006c7, f_R4b0a0e03384e, f_Rb6b14e166acd, f_R553e06e316d9, f_R9dd966475b5a, f_R22b7b2adfaf1, f_R30f5ac0e1f68, f_Rce94f2098d02, f_R608b08448da3, f_Rc24794ac8e8d, f_Rbdd70a74761d, f_Rf484d6447a04, f_Re18fae680eff, f_R957c95f9d458, f_R46bafccb97df, f_Rd68214b11a13, f_R6d8378360042, f_R8816c735e251, f_R9fc82e948e4e, f_R582b19d3cd3f, f_R9a58b2b124ea, f_R6d9ed7e375f1, f_Re868db5ffb6b, f_R1a1fc1c5bf14, f_R95f2461ff654, f_R6e698b52caed, f_Rc9d48ed38087, f_R2a97b1491de5, f_Raa191ae3adf2, f_Rdf8547ede3d6, f_31815f714d14, f_6d2e77d54b96, f_2fcf430a988c, f_42b4a9b535de, f_3f42e1bf9a80, f_600c05254b61, f_488ed73a2cb6, f_d34bd00c077e, f_32a684183bf6, f_22dda8863b9c, f_ccea817fde9d, f_1332a660c30f, f_f7766ae4c8b6, f_9200ecb4d6b1, f_7d103ca42428, f_a46a8cf5f7e5, f_d11747607f3a, f_4e46bcda06b9, f_dfff99e71e7d, f_c0af1a968439, f_fd21033d127e, f_8c23e057fe73, f_2eaab0cd3dfd, f_ca6593467271, f_7e4b7facf6de, f_ba96da271d22, f_fce429af02e6, f_b9d6c27100ed, f_75402cdde9cd, f_d98b80d7757d]
+theorem ok0 : [f_Rd098ba1a845f, f_Re364b5a5d96b, f_Rb310a06fa601, f_R3c84e9e10239, f_R090cd8503c91, f_R9acb817c7caf, f_R8bc57883656e, f_Ra8ea2df8d735, f_R0e4bcf649bfd, f_R9d14cfc92a5c].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_R76e4a3b7dbd2, f_Rf4d20f30b1d8, f_R9aec6301d05d, f_R97fcd72819e0, f_Rb52e47f6bfaa, f_R8a57948a073a, f_R7b3f638a32cb, f_R64e5d5530d48, f_R2ccc11fd09fb, f_Rb0d639f6095a].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_R9662c852a27a, f_R9b2b677d0918, f_R081ab5f03cc5, f_R296713b3665e, f_R8cb2db6cf51f, f_R96cfd75e9934, f_R4dc4896b36f1, f_R6442c4b02c76, f_Re48d17bd016b, f_R4b6e669a3d9a].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_R121e22cbaf89, f_R19e928104409, f_Rc862a588b642, f_R12c6764bc737, f_Rbcd5640d9e23, f_Rbd611b360734, f_Re3edcc29a9b2, f_R2379d1e902a7, f_Rc3ab1b492514, f_Rf12b0824206c].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_R5b2c0f8482f7, f_R13c707437f93, f_R29bd971006c7, f_R4b0a0e03384e, f_Rb6b14e166acd, f_R553e06e316d9, f_R9dd966475b5a, f_R22b7b2adfaf1, f_R30f5ac0e1f68, f_Rce94f2098d02].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_R608b08448da3, f_Rc24794ac8e8d, f_Rbdd70a74761d, f_Rf484d6447a04, f_Re18fae680eff, f_R957c95f9d458, f_R46bafccb97df, f_Rd68214b11a13, f_R6d8378360042, f_R8816c735e251].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_R9fc82e948e4e, f_R582b19d3cd3f, f_R9a58b2b124ea, f_R6d9ed7e375f1, f_Re868db5ffb6b, f_R1a1fc1c5bf14, f_R95f2461ff654, f_R6e698b52caed, f_Rc9d48ed38087, f_R2a97b1491de5].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_Raa191ae3adf2, f_Rdf8547ede3d6, f_5927dd6fc76a, f_d697ae0bad93, f_ce2a7b632b0d, f_1d20d3ce7393, f_44ad4362080a, f_a202552564b6, f_eb476a9a067a, f_0001b31e5385].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_4cc787c351e4, f_374f7f6a450a, f_f39fec2e17bb, f_11bb1f28cac8, f_c703703b0a38, f_355879d6851d, f_25af2ca08149, f_e2aec9dcde06, f_19099d59311a, f_93c46ff620f0].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_a01cf2f1ae58, f_802aede3591d, f_38e211584499, f_77ad5f9c6ffc, f_13bbff6bc32c, f_c740443caf3c, f_c57b7c5595bd, f_3f69916aae00, f_8a40c3ce5392, f_dc15d1260f43].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_Rd098ba1a845f, f_Re364b5a5d96b, f_Rb310a06fa601, f_R3c84e9e10239, f_R090cd8503c91, f_R9acb817c7caf, f_R8bc57883656e, f_Ra8ea2df8d735, f_R0e4bcf649bfd, f_R9d14cfc92a5c, f_R76e4a3b7dbd2, f_Rf4d20f30b1d8, f_R9aec6301d05d, f_R97fcd72819e0, f_Rb52e47f6bfaa, f_R8a57948a073a, f_R7b3f638a32cb, f_R64e5d5530d48, f_R2ccc11fd09fb, f_Rb0d639f6095a, f_R9662c852a27a, f_R9b2b677d0918, f_R081ab5f03cc5, f_R296713b3665e, f_R8cb2db6cf51f, f_R96cfd75e9934, f_R4dc4896b36f1, f_R6442c4b02c76, f_Re48d17bd016b, f_R4b6e669a3d9a, f_R121e22cbaf89, f_R19e928104409, f_Rc862a588b642, f_R12c6764bc737, f_Rbcd5640d9e23, f_Rbd611b360734, f_Re3edcc29a9b2, f_R2379d1e902a7, f_Rc3ab1b492514, f_Rf12b0824206c, f_R5b2c0f8482f7, f_R13c707437f93, f_R29bd971006c7, f_R4b0a0e03384e, f_Rb6b14e166acd, f_R553e06e316d9, f_R9dd966475b5a, f_R22b7b2adfaf1, f_R30f5ac0e1f68, f_Rce94f2098d02, f_R608b08448da3, f_Rc24794ac8e8d, f_Rbdd70a74761d, f_Rf484d6447a04, f_Re18fae680eff, f_R957c95f9d458, f_R46bafccb97df, f_Rd68214b11a13, f_R6d8378360042, f_R8816c735e251, f_R9fc82e948e4e, f_R582b19d3cd3f, f_R9a58b2b124ea, f_R6d9ed7e375f1, f_Re868db5ffb6b, f_R1a1fc1c5bf14, f_R95f2461ff654, f_R6e698b52caed, f_Rc9d48ed38087, f_R2a97b1491de5, f_Raa191ae3adf2, f_Rdf8547ede3d6, f_5927dd6fc76a, f_d697ae0bad93, f_ce2a7b632b0d, f_1d20d3ce7393, f_44ad4362080a, f_a202552564b6, f_eb476a9a067a, f_0001b31e5385, f_4cc787c351e4, f_374f7f6a450a, f_f39fec2e17bb, f_11bb1f28cac8, f_c703703b0a38, f_355879d6851d, f_25af2ca08149, f_e2aec9dcde06, f_19099d59311a, f_93c46ff620f0, f_a01cf2f1ae58, f_802aede3591d, f_38e211584499, f_77ad5f9c6ffc, f_13bbff6bc32c, f_c740443caf3c, f_c57b7c5595bd, f_3f69916aae00, f_8a40c3ce5392, f_dc15d1260f43]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_31815f714d14, f_6d2e77d54b96, f_2fcf430a988c, f_42b4a9b535de, f_3f42e1bf9a80, f_600c05254b61, f_488ed73a2cb6, f_d34bd00c077e, f_32a684183bf6, f_22dda8863b9c, f_ccea817fde9d, f_1332a660c30f, f_f7766ae4c8b6, f_9200ecb4d6b1, f_7d103ca42428, f_a46a8cf5f7e5, f_d11747607f3a, f_4e46bcda06b9, f_dfff99e71e7d, f_c0af1a968439, f_fd21033d127e, f_8c23e057fe73, f_2eaab0cd3dfd, f_ca6593467271, f_7e4b7facf6de, f_ba96da271d22, f_fce429af02e6, f_b9d6c27100ed, f_75402cdde9cd, f_d98b80d7757d].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_5927dd6fc76a, f_d697ae0bad93, f_ce2a7b632b0d, f_1d20d3ce7393, f_44ad4362080a, f_a202552564b6, f_eb476a9a067a, f_0001b31e5385, f_4cc787c351e4, f_374f7f6a450a, f_f39fec2e17bb, f_11bb1f28cac8, f_c703703b0a38, f_355879d6851d, f_25af2ca08149, f_e2aec9dcde06, f_19099d59311a, f_93c46ff620f0, f_a01cf2f1ae58, f_802aede3591d, f_38e211584499, f_77ad5f9c6ffc, f_13bbff6bc32c, f_c740443caf3c, f_c57b7c5595bd, f_3f69916aae00, f_8a40c3ce5392, f_dc15d1260f43].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.VA.Faults.RefToInactive.F0

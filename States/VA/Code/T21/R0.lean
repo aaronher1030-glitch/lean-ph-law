@@ -11,6 +11,8 @@ import States.VA.Code.T2_2.S4
 import States.VA.Code.T58_1.S2
 import States.VA.Code.T58_1.S4
 import States.VA.Code.T8_01.S3
+import States.VA.Const.TII.S0
+import States.VA.Const.TVIII.S0
 
 namespace States.VA.Code.T21.Refs0
 open UsLaw States.VA.Code
@@ -36,6 +38,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s21-118.4», "k", some 13⟩, ⟨«s21-130», "", none⟩⟩,
   ⟨⟨«s21-118.4», "k", some 13⟩, ⟨«s21-136», "", none⟩⟩,
   ⟨⟨«s21-118.4», "e", some 4⟩, ⟨«s21-118.4», "d", some 3⟩⟩,
+  ⟨⟨«s21-118.4», "j", some 12⟩, ⟨States.VA.Const.TVIII.«s5», "", none⟩⟩,
+  ⟨⟨«s21-118.4», "j", some 12⟩, ⟨States.VA.Const.TVIII.«s7», "", none⟩⟩,
   ⟨⟨«s21-118.5», "", none⟩, ⟨«s21-118.4», "", none⟩⟩,
   ⟨⟨«s21-118.5», "", none⟩, ⟨T15_2.«s15.2-2600», "", none⟩⟩,
   ⟨⟨«s21-118.8», "", none⟩, ⟨«s21-118.5», "", none⟩⟩,
@@ -85,6 +89,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s21-150», "", none⟩, ⟨«s21-151», "", none⟩⟩,
   ⟨⟨«s21-151», "", none⟩, ⟨«s21-150», "", none⟩⟩,
   ⟨⟨«s21-163», "", none⟩, ⟨T2_2.«s2.2-1840», "", none⟩⟩,
+  ⟨⟨«s21-163», "", none⟩, ⟨States.VA.Const.TII.«s7», "", none⟩⟩,
   ⟨⟨«s21-177», "", none⟩, ⟨«s21-158», "", none⟩⟩,
   ⟨⟨«s21-182», "", none⟩, ⟨«s21-192», "", none⟩⟩,
   ⟨⟨«s21-182», "", none⟩, ⟨«s21-194», "", none⟩⟩,
@@ -109,6 +114,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s21-232», "", none⟩, ⟨«s21-226», "", none⟩⟩,
   ⟨⟨«s21-233», "", none⟩, ⟨«s21-234», "", none⟩⟩,
   ⟨⟨«s21-234», "", none⟩, ⟨«s21-233», "", none⟩⟩,
+  ⟨⟨«s21-243», "", none⟩, ⟨States.VA.Const.TII.«s7», "", none⟩⟩,
   ⟨⟨«s21-248», "5", some 4⟩, ⟨T25_1.«s25.1-102», "", none⟩⟩,
   ⟨⟨«s21-257», "", none⟩, ⟨«s21-238», "", none⟩⟩,
   ⟨⟨«s21-262», "", none⟩, ⟨«s21-269», "", none⟩⟩,
@@ -131,14 +137,14 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s21-351», "", none⟩, ⟨«s21-337», "", none⟩⟩,
   ⟨⟨«s21-351», "", none⟩, ⟨«s21-338», "", none⟩⟩,
   ⟨⟨«s21-351», "", none⟩, ⟨«s21-344», "", none⟩⟩,
-  ⟨⟨«s21-360», "", none⟩, ⟨«s21-359», "", none⟩⟩,
-  ⟨⟨«s21-361», "", none⟩, ⟨«s21-359», "", none⟩⟩,
-  ⟨⟨«s21-361», "", none⟩, ⟨«s21-334», "", none⟩⟩,
-  ⟨⟨«s21-362», "", none⟩, ⟨«s21-361», "", none⟩⟩,
-  ⟨⟨«s21-362», "", none⟩, ⟨«s21-292», "", none⟩⟩]
+  ⟨⟨«s21-360», "", none⟩, ⟨«s21-359», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s21-361», "", none⟩, ⟨«s21-359», "", none⟩⟩,
+  ⟨⟨«s21-361», "", none⟩, ⟨«s21-334», "", none⟩⟩,
+  ⟨⟨«s21-362», "", none⟩, ⟨«s21-361», "", none⟩⟩,
+  ⟨⟨«s21-362», "", none⟩, ⟨«s21-292», "", none⟩⟩,
   ⟨⟨«s21-363», "", none⟩, ⟨«s21-359», "", none⟩⟩,
   ⟨⟨«s21-406», "", none⟩, ⟨«s21-403», "", none⟩⟩,
   ⟨⟨«s21-406», "", none⟩, ⟨«s21-404», "", none⟩⟩,

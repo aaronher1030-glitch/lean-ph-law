@@ -1,99 +1,101 @@
 {
  "structure_rederived": {
-  "sections": 31354,
-  "agree": 31324,
-  "share": 0.999,
+  "sections": 53914,
+  "agree": 53738,
+  "share": 0.9967,
   "examples": [
-   "/us/va/code/t63.2/s63.2-608",
-   "/us/va/code/t59.1/s59.1-335.2",
-   "/us/va/code/t38.2/s38.2-6200",
-   "/us/va/code/t8.9A/s8.9A-611",
-   "/us/va/code/t8.9A/s8.9A-516",
-   "/us/va/code/t8.9A/s8.9A-328",
-   "/us/va/code/t8.9A/s8.9A-310",
-   "/us/va/code/t8.9A/s8.9A-204",
+   "/us/va/admin/t13/s5-52-70",
+   "/us/va/admin/t13/s5-63-80",
+   "/us/va/admin/t13/s5-52-530",
+   "/us/va/admin/t9/s5-10-20",
+   "/us/va/admin/t13/s5-63-210",
+   "/us/va/admin/t13/s5-63-20",
+   "/us/va/admin/t13/s5-52-170",
    "/us/va/code/t8.9A/s8.9A-102",
-   "/us/va/code/t8.8A/s8.8A-108"
+   "/us/va/admin/t23/s10-120-327",
+   "/us/va/admin/t13/s5-52-580"
   ]
  },
  "quote_fidelity": {
-  "quotes": 193408,
+  "quotes": 193404,
   "found": 184380,
   "share": 0.9533
  },
  "broken_references": {
   "dangling-ref": {
-   "candidates": 608,
-   "judged_fault": 75
+   "candidates": 1570,
+   "judged_fault": 418
   },
   "ref-to-inactive": {
-   "candidates": 152,
-   "judged_fault": 96
+   "candidates": 534,
+   "judged_fault": 434
   }
  },
  "deadlines_passed": {
-  "candidates": 171,
+  "candidates": 276,
   "judged": {
-   "intended": 75,
-   "fault": 95,
-   "misread": 1
+   "intended": 131,
+   "fault": 140,
+   "misread": 5
   }
  },
  "reference_cycles": {
-  "mutual_pairs": 1892,
+  "mutual_pairs": 2877,
   "examples": [
    [
-    "/us/va/code/t1/s1-505",
-    "/us/va/code/t2.2/s2.2-122"
+    "/us/va/admin/t1/s20-40-40",
+    "/us/va/admin/t1/s20-40-50"
    ],
    [
-    "/us/va/code/t10.1/s10.1-1020",
-    "/us/va/code/t10.1/s10.1-1021"
+    "/us/va/admin/t1/s30-41-110",
+    "/us/va/admin/t1/s30-41-270"
    ],
    [
-    "/us/va/code/t10.1/s10.1-104.02",
-    "/us/va/code/t2.2/s2.2-401.01"
+    "/us/va/admin/t1/s30-45-100",
+    "/us/va/admin/t1/s30-45-110"
    ],
    [
-    "/us/va/code/t10.1/s10.1-104.7",
-    "/us/va/code/t2.2/s2.2-3711"
+    "/us/va/admin/t1/s30-45-100",
+    "/us/va/admin/t1/s30-45-70"
    ],
    [
-    "/us/va/code/t10.1/s10.1-1119.6",
-    "/us/va/code/t10.1/s10.1-1119.7"
+    "/us/va/admin/t1/s30-45-110",
+    "/us/va/admin/t1/s30-45-70"
    ],
    [
-    "/us/va/code/t10.1/s10.1-113",
-    "/us/va/code/t10.1/s10.1-202"
+    "/us/va/admin/t1/s30-45-130",
+    "/us/va/admin/t1/s30-45-90"
    ],
    [
-    "/us/va/code/t10.1/s10.1-1135",
-    "/us/va/code/t62.1/s62.1-194.2"
+    "/us/va/admin/t1/s30-45-130",
+    "/us/va/admin/t1/s30-45-95"
    ],
    [
-    "/us/va/code/t10.1/s10.1-115",
-    "/us/va/code/t10.1/s10.1-120"
+    "/us/va/admin/t1/s30-45-760",
+    "/us/va/admin/t1/s30-45-771"
    ],
    [
-    "/us/va/code/t10.1/s10.1-1186.3:1",
-    "/us/va/code/t10.1/s10.1-1188"
+    "/us/va/admin/t1/s30-46-100",
+    "/us/va/admin/t1/s30-46-110"
    ],
    [
-    "/us/va/code/t10.1/s10.1-1186.3:1",
-    "/us/va/code/t62.1/s62.1-266"
+    "/us/va/admin/t1/s30-46-100",
+    "/us/va/admin/t1/s30-46-220"
    ]
   ]
  },
  "uncited": {
-  "sections": 19188,
-  "share": 0.612
+  "sections": 34680,
+  "share": 0.6432
  },
  "proof_mutations": {
   "written": 40,
   "file": "build/va/mutations/Mutations.lean",
   "expect": "every example fails to check",
-  "run": "lean 4.35.0, 2026-12-07",
+  "run": "done",
   "rejected": 40,
-  "of": 40
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.VA with Faults and Rules in RAM (1449 jobs)"
  }
 }

@@ -1,4 +1,6 @@
 import UsLaw.Kernel.Fault
+import States.VA.Admin.T2.S1
+import States.VA.Admin.T22.S6
 import States.VA.Code.T2_2.S2
 import States.VA.Code.T2_2.S3
 import States.VA.Code.T3_2.S3
@@ -11,6 +13,10 @@ import States.VA.Code.T65_2.S0
 namespace States.VA.Faults.UndefinedTerm.F0
 open UsLaw
 
+/-- /us/va/admin/t2/s5-40-50: The section opens by referring to "Permits required in the above paragraph", leaving no antecedent paragraph within the section. -/
+noncomputable def f_Rbecd08a67281 : Fault := { id := "Rbecd08a67281", kind := .undefinedTerm, site := ⟨States.VA.Admin.T2.«s5-40-50», "", none⟩, words := "Permits required in the above paragraph", evidence := .reading "Permits required in the above paragraph" "The section opens by referring to \"Permits required in the above paragraph\", leaving no antecedent paragraph within the section.", note := "The section opens by referring to \"Permits required in the above paragraph\", leaving no antecedent paragraph within the section." }
+/-- /us/va/admin/t22/s40-730-10/_5: In "a residence licensed by a child-placing agency in which any child, other than a child by birth or adoption of such person, resides", "such person" has no antecedent. -/
+noncomputable def f_D332b7b9fe217 : Fault := { id := "D332b7b9fe217", kind := .undefinedTerm, site := ⟨States.VA.Admin.T22.«s40-730-10», "_5", some 4⟩, words := "a residence licensed by a child-placing agency in which any child, other than a child by birth or adoption of such person, resides", evidence := .reading "a residence licensed by a child-placing agency in which any child, other than a child by birth or adoption of such person, resides" "In \"a residence licensed by a child-placing agency in which any child, other than a child by birth or adoption of such person, resides\", \"such person\" has no antecedent.", note := "In \"a residence licensed by a child-placing agency in which any child, other than a child by birth or adoption of such person, resides\", \"such person\" has no antecedent." }
 /-- /us/va/code/t2.2/s2.2-3109.1/B/2: "medical facilities of such other hospital authority" refers to an "other hospital authority" when only "the hospital authority" / "his hospital authority" has been mentioned. -/
 noncomputable def f_R0457bd606b87 : Fault := { id := "R0457bd606b87", kind := .undefinedTerm, site := ⟨States.VA.Code.T2_2.«s2.2-3109.1», "B/2", some 6⟩, words := "medical facilities of such other hospital authority", evidence := .reading "medical facilities of such other hospital authority" "\"medical facilities of such other hospital authority\" refers to an \"other hospital authority\" when only \"the hospital authority\" / \"his hospital authority\" has been mentioned.", note := "\"medical facilities of such other hospital authority\" refers to an \"other hospital authority\" when only \"the hospital authority\" / \"his hospital authority\" has been mentioned." }
 /-- /us/va/code/t2.2/s2.2-4006/A/13: The phrase "regulations of the Board" lacks any antecedent identifying which board is meant, though the cross-reference to "§ 54.1-3443" makes the intended board recoverable from context. -/
@@ -29,7 +35,7 @@ noncomputable def f_Ddad2f32b36eb : Fault := { id := "Ddad2f32b36eb", kind := .u
 noncomputable def f_Rb2d974aa3d23 : Fault := { id := "Rb2d974aa3d23", kind := .undefinedTerm, site := ⟨States.VA.Code.T65_2.«s65.2-605», "E/1", some 66⟩, words := "prior to such date", evidence := .reading "prior to such date" "Subdivision E 1 refers to \"prior to such date\" without any preceding date specified in subsection E or subdivision E 1, leaving the required FDA clearance deadline uncertain.", note := "Subdivision E 1 refers to \"prior to such date\" without any preceding date specified in subsection E or subdivision E 1, leaving the required FDA clearance deadline uncertain." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_R0457bd606b87, f_R16c6917369dc, f_Rc9f898fdc4c4, f_R1c7f111c1f78, f_R353f0a2b8ffe, f_D30941a6a8d54, f_Ddad2f32b36eb, f_Rb2d974aa3d23].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_R0457bd606b87, f_R16c6917369dc, f_Rc9f898fdc4c4, f_R1c7f111c1f78, f_R353f0a2b8ffe, f_D30941a6a8d54, f_Ddad2f32b36eb, f_Rb2d974aa3d23]
+theorem ok0 : [f_Rbecd08a67281, f_D332b7b9fe217, f_R0457bd606b87, f_R16c6917369dc, f_Rc9f898fdc4c4, f_R1c7f111c1f78, f_R353f0a2b8ffe, f_D30941a6a8d54, f_Ddad2f32b36eb, f_Rb2d974aa3d23].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_Rbecd08a67281, f_D332b7b9fe217, f_R0457bd606b87, f_R16c6917369dc, f_Rc9f898fdc4c4, f_R1c7f111c1f78, f_R353f0a2b8ffe, f_D30941a6a8d54, f_Ddad2f32b36eb, f_Rb2d974aa3d23]
 
 end States.VA.Faults.UndefinedTerm.F0

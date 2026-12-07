@@ -42,6 +42,7 @@ import States.VA.Code.T65_2.S0
 import States.VA.Code.T66.S0
 import States.VA.Code.T8_01.S3
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TV.S0
 
 namespace States.VA.Code.T53_1.Refs0
 open UsLaw States.VA.Code
@@ -732,6 +733,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s53.1-223», "", none⟩, ⟨T8_01.«s8.01-9», "", none⟩⟩,
   ⟨⟨«s53.1-223», "", none⟩, ⟨T20.«s20-107.3», "", none⟩⟩,
   ⟨⟨«s53.1-227», "", none⟩, ⟨T8_01.«s8.01-67», "", none⟩⟩,
+  ⟨⟨«s53.1-229», "", none⟩, ⟨States.VA.Const.TV.«s12», "", none⟩⟩,
   ⟨⟨«s53.1-231», "F", some 11⟩, ⟨T2_2.«s2.2-3700», "", none⟩⟩,
   ⟨⟨«s53.1-231», "F", some 11⟩, ⟨T2_2.«s2.2-3705.7», "2", some 1⟩⟩,
   ⟨⟨«s53.1-231.2», "", none⟩, ⟨T19_2.«s19.2-297.1», "", none⟩⟩,

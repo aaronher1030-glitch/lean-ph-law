@@ -300,10 +300,12 @@ noncomputable def c_s65_2_101 : Coverage :=
     ⟨⟨x10, "_11/2", some 84⟩, [⟨.exemption, "\"Injury\"", "excludes injury from voluntary use of dealer-provided vehicle for nonwork activity", [], [], "", "", "", [⟨States.VA.Code.T46_2.«s46.2-1500», "", none⟩, ⟨States.VA.Code.T46_2.«s46.2-1550», "", none⟩], ""⟩,
         ⟨.effect, "\"Injury\"", "includes injury from federally initiated smallpox countermeasures or vaccinia transmission", [], [], "", "", "", [], "Resulting from (a) the administration of"⟩], true⟩,
     ⟨⟨x10, "_11/_1", some 87⟩, [], true⟩,
+    ⟨⟨x10, "_11/_1/1", some 88⟩, [], false⟩,
+    ⟨⟨x10, "_11/_1/2", some 94⟩, [], false⟩,
     ⟨⟨x10, "_12", some 97⟩, [⟨.definition, "\"Professional employer organization\"", "person entering written agreement with client company to provide professional employer services", [], [], "", "", "", [], "\"Professional employer organization\" means any person"⟩], true⟩,
     ⟨⟨x10, "_13", some 98⟩, [⟨.definition, "\"Professional employer services\"", "services under written agreement where organization employs client's workforce and assumes employer duties", [], [], "", "", "", [], "\"Professional employer services\" means services provided to a"⟩], true⟩,
     ⟨⟨x10, "_14", some 99⟩, [⟨.definition, "\"Staffing service\"", "non-PEO person hiring own employees to support or supplement client workforce", [], [], "", "", "", [], "\"Staffing service\" means any person, other"⟩], true⟩],
-    [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 17, some 18, some 19, some 20, some 21, some 25, some 26, some 29, some 30, some 31, some 32, some 36, some 37, some 38, some 39, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 65, some 66, some 67, some 70, some 71, some 72, some 73, some 74, some 75, some 78, some 81, some 82, some 83, some 84, some 87, some 97, some 98, some 99]⟩
+    [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 17, some 18, some 19, some 20, some 21, some 25, some 26, some 29, some 30, some 31, some 32, some 36, some 37, some 38, some 39, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 65, some 66, some 67, some 70, some 71, some 72, some 73, some 74, some 75, some 78, some 81, some 82, some 83, some 84, some 87, some 88, some 94, some 97, some 98, some 99]⟩
 
 noncomputable def c_s65_2_101_1 : Coverage :=
   ⟨x11, [

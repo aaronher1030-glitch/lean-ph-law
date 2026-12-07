@@ -1,4 +1,5 @@
 import UsLaw.Kernel.Fault
+import States.VA.Admin.T9.S1
 import States.VA.Code.T23_1.S0
 import States.VA.Code.T27.S0
 import States.VA.Code.T33_2.S0
@@ -10,6 +11,8 @@ import States.VA.Code.T59_1.S2
 namespace States.VA.Faults.Contradiction.F0
 open UsLaw
 
+/-- /us/va/admin/t9/s20-60-1260/E: Subsection E's first sentence states a holder for "a minor modification" "shall be assessed a fee", while the second states the holder "shall not be assessed a permit modification fee for minor modifi -/
+noncomputable def f_R40dee42b7fc2 : Fault := { id := "R40dee42b7fc2", kind := .contradiction, site := ⟨States.VA.Admin.T9.«s20-60-1260», "E", some 4⟩, words := "assessed a fee in accordance with 9VAC20-60-1270 D. The holder of a permit shall not be assessed a permit modification fee for minor modifications.", evidence := .reading "assessed a fee in accordance with 9VAC20-60-1270 D. The holder of a permit shall not be assessed a permit modification fee for minor modifications." "Subsection E's first sentence states a holder for \"a minor modification\" \"shall be assessed a fee\", while the second states the holder \"shall not be assessed a permit modification fee for minor modifications\".", note := "Subsection E's first sentence states a holder for \"a minor modification\" \"shall be assessed a fee\", while the second states the holder \"shall not be assessed a permit modification fee for minor modifications\"." }
 /-- /us/va/code/t23.1/s23.1-1119: The first sentence commands that the Comptroller "shall draw upon the state treasury" for "all accrued interest" on such obligations, while the next sentence flatly states "No interest shall be paid u -/
 noncomputable def f_Rcb465f4bfda5 : Fault := { id := "Rcb465f4bfda5", kind := .contradiction, site := ⟨States.VA.Code.T23_1.«s23.1-1119», "", none⟩, words := "No interest shall be paid upon any such bonds.", evidence := .reading "No interest shall be paid upon any such bonds." "The first sentence commands that the Comptroller \"shall draw upon the state treasury\" for \"all accrued interest\" on such obligations, while the next sentence flatly states \"No interest shall be paid upon any such bonds.\"", note := "The first sentence commands that the Comptroller \"shall draw upon the state treasury\" for \"all accrued interest\" on such obligations, while the next sentence flatly states \"No interest shall be paid upon any such bonds.\"" }
 /-- /us/va/code/t27/s27-40.1:1: The second sentence covers any fire fighter "entering upon such service on or after January 1, 1976" without an end date, conflicting with the third sentence's different examination-timing rule for th -/
@@ -26,7 +29,7 @@ noncomputable def f_S28d3b015a40f : Fault := { id := "S28d3b015a40f", kind := .c
 noncomputable def f_Ra5b66a36ef93 : Fault := { id := "Ra5b66a36ef93", kind := .contradiction, site := ⟨States.VA.Code.T59_1.«s59.1-549», "B", some 1⟩, words := "then the amount of the grant that each qualified business firm and qualified zone investor is eligible for shall be prorated in a proportional manner. The Department shall prioritize allocations to fully fund the grants under § 59.1-547", evidence := .reading "then the amount of the grant that each qualified business firm and qualified zone investor is eligible for shall be prorated in a proportional manner. The Department shall prioritize allocations to fully fund the grants under § 59.1-547" "The first sentence requires that \"each qualified business firm and qualified zone investor\" have grants \"prorated in a proportional manner,\" while the next sentences contradict this by requiring the Department \"to fully fund the grants under § 59.1-547\" first.", note := "The first sentence requires that \"each qualified business firm and qualified zone investor\" have grants \"prorated in a proportional manner,\" while the next sentences contradict this by requiring the Department \"to fully fund the grants under § 59.1-547\" first." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_Rcb465f4bfda5, f_D4e69351f2573, f_Rb7eb332c6d06, f_R21f71e35e3e5, f_Rd5755711c817, f_S28d3b015a40f, f_Ra5b66a36ef93].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_Rcb465f4bfda5, f_D4e69351f2573, f_Rb7eb332c6d06, f_R21f71e35e3e5, f_Rd5755711c817, f_S28d3b015a40f, f_Ra5b66a36ef93]
+theorem ok0 : [f_R40dee42b7fc2, f_Rcb465f4bfda5, f_D4e69351f2573, f_Rb7eb332c6d06, f_R21f71e35e3e5, f_Rd5755711c817, f_S28d3b015a40f, f_Ra5b66a36ef93].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_R40dee42b7fc2, f_Rcb465f4bfda5, f_D4e69351f2573, f_Rb7eb332c6d06, f_R21f71e35e3e5, f_Rd5755711c817, f_S28d3b015a40f, f_Ra5b66a36ef93]
 
 end States.VA.Faults.Contradiction.F0

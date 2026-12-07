@@ -1,3 +1,4 @@
+import States.VA.Admin.T23.S1
 import States.VA.Code.T10_1.S0
 import States.VA.Code.T10_1.S1
 import States.VA.Code.T13_1.S0
@@ -1197,6 +1198,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s58.1-602», "_38", some 57⟩, ⟨T15_2.«s15.2-983», "", none⟩⟩,
   ⟨⟨«s58.1-602», "_41", some 62⟩, ⟨«s58.1-604.6», "", none⟩⟩,
   ⟨⟨«s58.1-602», "_31", some 37⟩, ⟨«s58.1-612», "C/11", some 23⟩⟩,
+  ⟨⟨«s58.1-602», "_33", some 43⟩, ⟨States.VA.Admin.T23.«s10-210-730», "", none⟩⟩,
   ⟨⟨«s58.1-603», "4", some 3⟩, ⟨«s58.1-602», "", none⟩⟩,
   ⟨⟨«s58.1-603~v2», "4", some 3⟩, ⟨«s58.1-602», "", none⟩⟩,
   ⟨⟨«s58.1-603.1», "A", some 0⟩, ⟨«s58.1-603», "", none⟩⟩,
@@ -1282,8 +1284,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s58.1-605», "H", some 9⟩, ⟨«s58.1-605», "G", some 8⟩⟩,
   ⟨⟨«s58.1-605», "I", some 10⟩, ⟨«s58.1-605», "H", some 9⟩⟩,
   ⟨⟨«s58.1-605», "J", some 11⟩, ⟨«s58.1-605», "G", some 8⟩⟩,
-  ⟨⟨«s58.1-605», "J", some 11⟩, ⟨«s58.1-605», "H", some 9⟩⟩,
-  ⟨⟨«s58.1-605.1», "A/1", some 1⟩, ⟨«s58.1-605», "", none⟩⟩]
+  ⟨⟨«s58.1-605», "J", some 11⟩, ⟨«s58.1-605», "H", some 9⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T58_1.Refs0

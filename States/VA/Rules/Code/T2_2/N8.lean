@@ -522,8 +522,10 @@ noncomputable def c_s2_2_419 : Coverage :=
     ⟨⟨x34, "_14/2", some 65⟩, [⟨.definition, "\"Lobbying\"", "solicitation of others to influence executive or legislative official", [], ["_14/1", "_14/2", "_14/3", "_14/4"], "", "", "", [], ""⟩,
         ⟨.exemption, "\"Lobbying\"", "does not include responses to published notices for public comment", [], [], "", "", "", [], "Responses to published notices soliciting public"⟩], true⟩,
     ⟨⟨x34, "_14/_1", some 66⟩, [], true⟩,
-    ⟨⟨x34, "_14/3", some 69⟩, [⟨.exemption, "\"Lobbying\"", "does not include solicitation of association by its members", [], [], "", "", "", [], "The solicitation of an association by"⟩], true⟩,
-    ⟨⟨x34, "_14/4", some 70⟩, [⟨.exemption, "\"Lobbying\"", "does not include specified internal association or principal-lobbyist communications", [], [], "", "", "", [], "Communications between an association and its"⟩], true⟩,
+    ⟨⟨x34, "_14/_1/1", some 67⟩, [], false⟩,
+    ⟨⟨x34, "_14/_1/2", some 68⟩, [], false⟩,
+    ⟨⟨x34, "_14/_1/3", some 69⟩, [], false⟩,
+    ⟨⟨x34, "_14/_1/4", some 70⟩, [], false⟩,
     ⟨⟨x34, "_15", some 71⟩, [], true⟩,
     ⟨⟨x34, "_15/1", some 72⟩, [⟨.definition, "\"Lobbyist\"", "individual employed or contracted for economic consideration to lobby", [], [], "", "", "", [], "An individual who is employed and"⟩], true⟩,
     ⟨⟨x34, "_15/2", some 73⟩, [⟨.definition, "\"Lobbyist\"", "individual who represents an entity for purpose of lobbying", [], [], "", "", "", [], "An individual who represents an organization"⟩], true⟩,
@@ -540,7 +542,7 @@ noncomputable def c_s2_2_419 : Coverage :=
     ⟨⟨x34, "_21", some 84⟩, [⟨.definition, "\"Secretary\"", "Secretary of the Commonwealth", [], [], "", "", "", [], "\"Secretary\" means the Secretary of the"⟩], true⟩,
     ⟨⟨x34, "_22", some 85⟩, [⟨.definition, "\"Value\"", "greater of actual cost or fair market value", [], [], "", "", "", [], "\"Value\" means the actual cost or"⟩], true⟩,
     ⟨⟨x34, "_23", some 86⟩, [⟨.definition, "\"Widely attended event\"", "event qualifying at least 25 attendees and open to specified groups", [], [], "", "", "", [], "\"Widely attended event\" means an event"⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86]⟩
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86]⟩
 
 noncomputable def c_s2_2_420 : Coverage :=
   ⟨x35, [

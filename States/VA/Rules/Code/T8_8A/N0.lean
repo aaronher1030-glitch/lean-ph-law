@@ -118,7 +118,7 @@ noncomputable def c_s8_8A_103 : Coverage :=
     ⟨⟨x2, "d", some 3⟩, [⟨.effect, "security certificate writing", "governed by this title and not Title 8.3A", [], [], "", "", "", [], "governed by this title and not by"⟩,
         ⟨.effect, "negotiable instrument under Title 8.3A", "is a financial asset", ["held in a securities account"], [], "", "", "", [], "is a financial asset if it is held"⟩], true⟩,
     ⟨⟨x2, "e", some 4⟩, [⟨.effect, "clearing corporation option or similar obligation", "is not a security but is a financial asset", [], [], "", "", "", [], "not a security, but is a financial asset"⟩], true⟩,
-    ⟨⟨x2, "f", some 5⟩, [⟨.effect, "commodity contract", "is not a security or financial asset", [], [], "", "", "", [⟨States.VA.Code.T8_9A.«s8.9A-102», "a/15", some 50⟩], "is not a security or a financial asset"⟩], true⟩,
+    ⟨⟨x2, "f", some 5⟩, [⟨.effect, "commodity contract", "is not a security or financial asset", [], [], "", "", "", [⟨States.VA.Code.T8_9A.«s8.9A-102», "a/15", some 54⟩], "is not a security or a financial asset"⟩], true⟩,
     ⟨⟨x2, "g", some 6⟩, [⟨.effect, "document of title", "is not a financial asset", [], ["§ 8.8A-102 (a) (9) (iii) applies"], "", "", "", [⟨x1, "a/9/iii", some 17⟩], "is not a financial asset unless subdivision"⟩], true⟩,
     ⟨⟨x2, "h", some 7⟩, [⟨.effect, "controllable account, electronic record, or payment intangible", "is not a financial asset", [], ["§ 8.8A-102 (a)(9)(iii) applies"], "", "", "", [⟨x1, "a/9/iii", some 17⟩], "is not a financial asset unless subdivision"⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩

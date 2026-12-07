@@ -23,11 +23,14 @@ import States.VA.Code.T4_1.S0
 import States.VA.Code.T52.S0
 import States.VA.Code.T5_1.S0
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TI.S0
 
 namespace States.VA.Code.T19_2.Refs2
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s19.2-392.5», "E", some 17⟩, ⟨«s19.2-392.6:1», "", none⟩⟩,
+  ⟨⟨«s19.2-392.5», "F", some 23⟩, ⟨«s19.2-392.6:1», "", none⟩⟩,
   ⟨⟨«s19.2-392.5», "G", some 24⟩, ⟨«s19.2-392.6:1», "", none⟩⟩,
   ⟨⟨«s19.2-392.5», "H", some 25⟩, ⟨«s19.2-392.6:1», "", none⟩⟩,
   ⟨⟨«s19.2-392.5», "I", some 29⟩, ⟨«s19.2-392.6:1», "", none⟩⟩,
@@ -145,12 +148,12 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s19.2-392.12», "L/4", some 38⟩, ⟨T18_2.«s18.2-308.2:2», "", none⟩⟩,
   ⟨⟨«s19.2-392.12», "L/4", some 38⟩, ⟨T18_2.«s18.2-308.2», "", none⟩⟩,
   ⟨⟨«s19.2-392.12», "L/5", some 39⟩, ⟨T16_1.«s16.1-246», "", none⟩⟩,
-  ⟨⟨«s19.2-392.12», "L/5", some 39⟩, ⟨«s19.2-152.7:1», "", none⟩⟩,
-  ⟨⟨«s19.2-392.12», "L/5", some 39⟩, ⟨T16_1.«s16.1-278», "", none⟩⟩,
-  ⟨⟨«s19.2-392.12», "L/6", some 40⟩, ⟨T52.«s52-8.5», "", none⟩⟩]
+  ⟨⟨«s19.2-392.12», "L/5", some 39⟩, ⟨«s19.2-152.7:1», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s19.2-392.12», "L/5", some 39⟩, ⟨T16_1.«s16.1-278», "", none⟩⟩,
+  ⟨⟨«s19.2-392.12», "L/6", some 40⟩, ⟨T52.«s52-8.5», "", none⟩⟩,
   ⟨⟨«s19.2-392.12», "L/7", some 41⟩, ⟨T3_2.«s3.2-6570», "", none⟩⟩,
   ⟨⟨«s19.2-392.12», "L/8", some 42⟩, ⟨T24_2.«s24.2-100», "", none⟩⟩,
   ⟨⟨«s19.2-392.12», "L/9", some 43⟩, ⟨T18_2.«s18.2-251.2», "", none⟩⟩,
@@ -268,12 +271,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s19.2-392.15», "A", some 0⟩, ⟨«s19.2-392.15», "B", some 1⟩⟩,
   ⟨⟨«s19.2-392.15», "B", some 1⟩, ⟨«s19.2-392.15», "A", some 0⟩⟩,
   ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "A", some 0⟩⟩,
-  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "C", some 7⟩⟩,
-  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "D", some 8⟩⟩,
-  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "E", some 9⟩⟩]
+  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "C", some 7⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "D", some 8⟩⟩,
+  ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "E", some 9⟩⟩,
   ⟨⟨«s19.2-392.15», "F", some 10⟩, ⟨«s19.2-392.15», "B", some 1⟩⟩,
   ⟨⟨«s19.2-392.16», "A/_3", some 3⟩, ⟨«s19.2-392.13», "", none⟩⟩,
   ⟨⟨«s19.2-392.16», "A/_3", some 3⟩, ⟨T9_1.«s9.1-128», "", none⟩⟩,
@@ -316,6 +319,8 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s19.2-398», "B", some 5⟩, ⟨«s19.2-119», "", none⟩⟩,
   ⟨⟨«s19.2-398», "D", some 7⟩, ⟨T17_1.«s17.1-411», "", none⟩⟩,
   ⟨⟨«s19.2-398», "D", some 7⟩, ⟨«s19.2-317», "C", some 2⟩⟩,
+  ⟨⟨«s19.2-398», "A/1", some 1⟩, ⟨States.VA.Const.TI.«s8», "", none⟩⟩,
+  ⟨⟨«s19.2-398», "A/2", some 4⟩, ⟨States.VA.Const.TI.«s8», "", none⟩⟩,
   ⟨⟨«s19.2-400», "", none⟩, ⟨«s19.2-398», "", none⟩⟩,
   ⟨⟨«s19.2-400», "", none⟩, ⟨«s19.2-398», "A", some 0⟩⟩,
   ⟨⟨«s19.2-400», "", none⟩, ⟨«s19.2-398», "C", some 6⟩⟩,

@@ -199,6 +199,8 @@ noncomputable def c_s34_29 : Coverage :=
         ⟨.effect, "maximum support garnishment", "50 percent of disposable earnings for week", ["supporting other spouse or dependent child"], [], "", "", "", [⟨x18, "b/_1", some 7⟩], "50 percent of such individual's disposable"⟩], true⟩,
     ⟨⟨x18, "b/3", some 6⟩, [⟨.exemption, "tax debt", "subsection (a) restrictions do not apply", [], [], "", "", "", [⟨x18, "a", some 0⟩], "Any debt due for any state"⟩], true⟩,
     ⟨⟨x18, "b/_1", some 7⟩, [], true⟩,
+    ⟨⟨x18, "b/_1/1", some 8⟩, [], false⟩,
+    ⟨⟨x18, "b/_1/2", some 9⟩, [], false⟩,
     ⟨⟨x18, "c", some 10⟩, [⟨.prohibition, "court, state agency, or officer", "make, execute, or enforce order violating section", [], [], "", "", "", [], "may make, execute, or enforce any"⟩], true⟩,
     ⟨⟨x18, "d", some 11⟩, [], true⟩,
     ⟨⟨x18, "d/1", some 12⟩, [⟨.definition, "\"earnings\"", "compensation paid or payable for personal services", [], [], "", "", "", [], "The term \"earnings\" means compensation"⟩], true⟩,
@@ -207,7 +209,7 @@ noncomputable def c_s34_29 : Coverage :=
     ⟨⟨x18, "e", some 15⟩, [⟨.effect, "assignment, sale, transfer, pledge, or mortgage", "be void and unenforceable by law", [], [], "", "", "wages exempted by this section", [], "shall be void and unenforceable by"⟩], true⟩,
     ⟨⟨x18, "f", some 16⟩, [⟨.prohibition, "employer", "discharge employee for earnings garnishment for one debt", [], [], "", "", "", [], "No employer may discharge any employee"⟩], true⟩,
     ⟨⟨x18, "g", some 17⟩, [⟨.exemption, "depository", "not be required to determine garnishable portion", [], [], "", "", "", [], "shall not be required to determine"⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17]⟩
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17]⟩
 
 noncomputable def c_s34_3 : Coverage :=
   ⟨x19, [

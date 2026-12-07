@@ -1,3 +1,5 @@
+import States.VA.Admin.T20.S0
+import States.VA.Admin.T5.S0
 import States.VA.Code.T10_1.S1
 import States.VA.Code.T13_1.S1
 import States.VA.Code.T15_2.S0
@@ -19,6 +21,7 @@ namespace States.VA.Code.T56.Refs1
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s56-585.5», "E/2", some 63⟩, ⟨«s56-580», "", none⟩⟩,
   ⟨⟨«s56-585.5», "E/2", some 63⟩, ⟨«s56-585.1», "", none⟩⟩,
   ⟨⟨«s56-585.5», "F", some 69⟩, ⟨«s56-585.1:11», "", none⟩⟩,
   ⟨⟨«s56-585.5», "F", some 69⟩, ⟨«s56-585.1:11», "C/3", some 19⟩⟩,
@@ -75,6 +78,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s56-587», "D/3", some 14⟩, ⟨«s56-577», "A/3", some 3⟩⟩,
   ⟨⟨«s56-587», "E", some 16⟩, ⟨T13_1.«s13.1-620», "", none⟩⟩,
   ⟨⟨«s56-587», "E", some 16⟩, ⟨«s56-588», "", none⟩⟩,
+  ⟨⟨«s56-587», "D/4", some 15⟩, ⟨States.VA.Admin.T20.«s5-312-10», "", none⟩⟩,
   ⟨⟨«s56-588», "A", some 0⟩, ⟨«s56-587», "", none⟩⟩,
   ⟨⟨«s56-589», "A", some 0⟩, ⟨«s56-577», "A/3", some 3⟩⟩,
   ⟨⟨«s56-589», "A/2", some 2⟩, ⟨«s56-588», "", none⟩⟩,
@@ -136,12 +140,12 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s56-594.01», "A", some 0⟩, ⟨«s56-594», "", none⟩⟩,
   ⟨⟨«s56-594.01», "B/_1", some 7⟩, ⟨«s56-576», "", none⟩⟩,
   ⟨⟨«s56-594.01», "F", some 22⟩, ⟨«s56-594», "", none⟩⟩,
-  ⟨⟨«s56-594.01», "F", some 22⟩, ⟨«s56-585.4», "", none⟩⟩,
-  ⟨⟨«s56-594.01», "I", some 25⟩, ⟨«s56-594», "", none⟩⟩,
-  ⟨⟨«s56-594.01», "I", some 25⟩, ⟨«s56-594», "A", some 0⟩⟩]
+  ⟨⟨«s56-594.01», "F", some 22⟩, ⟨«s56-585.4», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s56-594.01», "I", some 25⟩, ⟨«s56-594», "", none⟩⟩,
+  ⟨⟨«s56-594.01», "I", some 25⟩, ⟨«s56-594», "A", some 0⟩⟩,
   ⟨⟨«s56-594.01», "J", some 26⟩, ⟨«s56-577», "", none⟩⟩,
   ⟨⟨«s56-594.01», "K", some 27⟩, ⟨«s56-585.4», "", none⟩⟩,
   ⟨⟨«s56-594.01», "L/3", some 46⟩, ⟨T59_1.«s59.1-196», "", none⟩⟩,
@@ -159,6 +163,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s56-594.01:1», "A/_2", some 2⟩, ⟨«s56-594.01», "", none⟩⟩,
   ⟨⟨«s56-594.01:1», "A/_2", some 2⟩, ⟨«s56-594.2», "", none⟩⟩,
   ⟨⟨«s56-594.01:1», "C", some 4⟩, ⟨«s56-594.01:1», "B", some 3⟩⟩,
+  ⟨⟨«s56-594.01:1», "D", some 7⟩, ⟨States.VA.Admin.T5.«s5-20-100», "C", some 7⟩⟩,
   ⟨⟨«s56-594.01:1», "D", some 7⟩, ⟨«s56-594.01:1», "B", some 3⟩⟩,
   ⟨⟨«s56-594.01:1», "D", some 7⟩, ⟨«s56-594.01:1», "C", some 4⟩⟩,
   ⟨⟨«s56-594.02», "A", some 0⟩, ⟨«s56-594», "", none⟩⟩,
@@ -258,13 +263,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s56-603», "_10", some 20⟩, ⟨«s56-235.6», "", none⟩⟩,
   ⟨⟨«s56-604», "B", some 1⟩, ⟨«s56-235.2», "", none⟩⟩,
   ⟨⟨«s56-604», "B", some 1⟩, ⟨«s56-235.6», "", none⟩⟩,
-  ⟨⟨«s56-604», "F", some 5⟩, ⟨«s56-235.2», "", none⟩⟩,
-  ⟨⟨«s56-604», "F", some 5⟩, ⟨«s56-235.6», "", none⟩⟩,
-  ⟨⟨«s56-605», "_2/5", some 6⟩, ⟨«s56-235.2», "", none⟩⟩,
-  ⟨⟨«s56-605», "_2/5", some 6⟩, ⟨«s56-235.6», "", none⟩⟩]
+  ⟨⟨«s56-604», "F", some 5⟩, ⟨«s56-235.2», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s56-604», "F", some 5⟩, ⟨«s56-235.6», "", none⟩⟩,
+  ⟨⟨«s56-605», "_2/5", some 6⟩, ⟨«s56-235.2», "", none⟩⟩,
+  ⟨⟨«s56-605», "_2/5", some 6⟩, ⟨«s56-235.6», "", none⟩⟩,
   ⟨⟨«s56-605», "_6/5", some 19⟩, ⟨«s56-235.6», "", none⟩⟩,
   ⟨⟨«s56-605», "_6/3", some 15⟩, ⟨«s56-605», "_6/3/i", some 16⟩⟩,
   ⟨⟨«s56-606», "2", some 1⟩, ⟨«s56-607», "", none⟩⟩,

@@ -4,7 +4,7 @@ import UsLaw.Kernel.Index
 namespace States.VA.Code.T13_1
 open UsLaw
 
-noncomputable def «s13.1-725» : Sec := ⟨"/us/va/code/t13.1/s13.1-725", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/i", .inForce), ("3/ii", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("_1", .inForce), ("1", .inForce), ("2", .inForce), ("3", .inForce), ("_2", .inForce), ("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/iii", .inForce), ("3/_1", .inForce), ("3/_1/i", .inForce), ("3/_1/ii", .inForce), ("3/_2", .inForce), ("1", .inForce), ("2", .inForce), ("_3", .inForce), ("1", .inForce), ("2", .inForce), ("2/_1", .inForce), ("2/_2", .inForce)]⟩
+noncomputable def «s13.1-725» : Sec := ⟨"/us/va/code/t13.1/s13.1-725", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/i", .inForce), ("3/ii", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("_1", .inForce), ("_1/1", .inForce), ("_1/2", .inForce), ("_1/3", .inForce), ("_2", .inForce), ("_2/1", .inForce), ("_2/2", .inForce), ("_2/3", .inForce), ("_2/3/i", .inForce), ("_2/3/ii", .inForce), ("_2/3/iii", .inForce), ("_2/3/_1", .inForce), ("_2/3/_1/i", .inForce), ("_2/3/_1/ii", .inForce), ("_2/3/_2", .inForce), ("_2/1", .inForce), ("_2/2", .inForce), ("_3", .inForce), ("_3/1", .inForce), ("_3/2", .inForce), ("_3/2/_1", .inForce), ("_3/2/_2", .inForce)]⟩
 noncomputable def «s13.1-725.1» : Sec := ⟨"/us/va/code/t13.1/s13.1-725.1", .inForce, []⟩
 noncomputable def «s13.1-726» : Sec := ⟨"/us/va/code/t13.1/s13.1-726", .inForce, []⟩
 noncomputable def «s13.1-726.1» : Sec := ⟨"/us/va/code/t13.1/s13.1-726.1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩

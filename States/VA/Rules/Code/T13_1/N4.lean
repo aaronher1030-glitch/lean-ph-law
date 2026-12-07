@@ -1193,16 +1193,21 @@ noncomputable def c_s13_1_725 : Coverage :=
     ⟨⟨x78, "5", some 6⟩, [⟨.definition, "affiliated transaction", "dissolution, domestication, or conversion proposed by or for interested shareholder", [], [], "", "", "", [], "The dissolution, domestication, or conversion"⟩], true⟩,
     ⟨⟨x78, "6", some 7⟩, [⟨.definition, "affiliated transaction", "transaction increasing interested shareholder's voting share percentage by over 5 percent", [], [], "", "", "", [], "Any reclassification of securities, including any"⟩], true⟩,
     ⟨⟨x78, "_1", some 8⟩, [⟨.definition, "announcement date", "earlier of first general public announcement or first general shareholder communication", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x78, "_1/1", some 9⟩, [⟨.definition, "associate", "entity where person is officer, director, partner, or 10 percent owner", [], ["corporation and any of its subsidiaries"], "", "", "", [], "Any entity, other than the corporation"⟩], true⟩,
+    ⟨⟨x78, "_1/2", some 10⟩, [⟨.definition, "associate", "trust or estate where person has substantial beneficial interest or fiduciary role", [], [], "", "", "", [], "Any trust or other estate in"⟩], true⟩,
+    ⟨⟨x78, "_1/3", some 11⟩, [⟨.definition, "associate", "relative or spouse sharing home or who is officer or director", [], [], "", "", "", [], "Any relative or spouse of such"⟩], true⟩,
     ⟨⟨x78, "_2", some 12⟩, [], true⟩,
-    ⟨⟨x78, "3/_1", some 17⟩, [⟨.definition, "\"Control\"", "power to direct management and policies directly or indirectly", [], [], "", "", "", [], "power to direct or cause the direction"⟩,
-        ⟨.effect, "10 percent beneficial ownership", "deemed to constitute control of corporation", [], [], "", ">= 10%", "", [], "deemed to constitute control"⟩,
-        ⟨.definition, "\"determination date\"", "date interested shareholder became interested shareholder", [], [], "", "", "", [], ""⟩,
-        ⟨.definition, "\"disinterested director\"", "board member before determination date or recommended by disinterested directors", [], ["specified otherwise in articles of incorporation"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x78, "3/_2", some 20⟩, [], true⟩,
-    ⟨⟨x78, "_3", some 23⟩, [], true⟩,
-    ⟨⟨x78, "2/_1", some 26⟩, [⟨.definition, "\"Valuation date\"", "day before shareholder vote or date transaction consummated", [], [], "", "", "", [], "day before the date of the vote"⟩], true⟩,
-    ⟨⟨x78, "2/_2", some 27⟩, [⟨.definition, "\"Voting shares\"", "outstanding shares entitled to vote generally for directors", [], [], "", "", "", [], "outstanding shares of all classes or series"⟩], true⟩],
-    [none, some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 12, some 17, some 20, some 23, some 26, some 27]⟩
+    ⟨⟨x78, "_2/1", some 13⟩, [⟨.definition, "beneficial owner", "person having direct or indirect voting power over voting shares", [], ["solely revocable proxy from compliant solicitation"], "", "", "", [], "Voting power, which includes the power"⟩], true⟩,
+    ⟨⟨x78, "_2/2", some 14⟩, [⟨.definition, "beneficial owner", "person having direct or indirect investment power over voting shares", [], [], "", "", "", [], "Investment power, which includes the"⟩], true⟩,
+    ⟨⟨x78, "_2/3", some 15⟩, [], false⟩,
+    ⟨⟨x78, "_2/3/_1", some 19⟩, [], false⟩,
+    ⟨⟨x78, "_2/3/_2", some 22⟩, [], false⟩,
+    ⟨⟨x78, "_3", some 25⟩, [], true⟩,
+    ⟨⟨x78, "_3/1", some 26⟩, [], false⟩,
+    ⟨⟨x78, "_3/2", some 27⟩, [], false⟩,
+    ⟨⟨x78, "_3/2/_1", some 28⟩, [], false⟩,
+    ⟨⟨x78, "_3/2/_2", some 29⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 19, some 22, some 25, some 26, some 27, some 28, some 29]⟩
 
 noncomputable def c_s13_1_725_1 : Coverage :=
   ⟨x79, [
@@ -1749,7 +1754,7 @@ noncomputable def all : List Coverage := [c_s13_1_671_1, c_s13_1_672_1, c_s13_1_
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
 theorem ok0 : [c_s13_1_671_1, c_s13_1_672_1, c_s13_1_672_2, c_s13_1_672_3, c_s13_1_672_4, c_s13_1_672_5, c_s13_1_672_6, c_s13_1_672_7, c_s13_1_673, c_s13_1_674, c_s13_1_675, c_s13_1_676, c_s13_1_677, c_s13_1_678, c_s13_1_679, c_s13_1_680, c_s13_1_681_1, c_s13_1_682, c_s13_1_683, c_s13_1_684, c_s13_1_685, c_s13_1_686, c_s13_1_687, c_s13_1_688, c_s13_1_689, c_s13_1_690, c_s13_1_690_1, c_s13_1_691, c_s13_1_691_1, c_s13_1_692, c_s13_1_692_1, c_s13_1_693, c_s13_1_694, c_s13_1_695, c_s13_1_696, c_s13_1_697, c_s13_1_698, c_s13_1_699, c_s13_1_700_1, c_s13_1_701, c_s13_1_702, c_s13_1_703, c_s13_1_704, c_s13_1_705, c_s13_1_706, c_s13_1_707, c_s13_1_708, c_s13_1_709, c_s13_1_710, c_s13_1_711, c_s13_1_712_1, c_s13_1_713].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s13_1_714, c_s13_1_715, c_s13_1_715_1, c_s13_1_716, c_s13_1_717, c_s13_1_718, c_s13_1_719, c_s13_1_719_1, c_s13_1_720, c_s13_1_721, c_s13_1_721_1, c_s13_1_722_10, c_s13_1_722_11, c_s13_1_722_12, c_s13_1_722_12_1, c_s13_1_722_13, c_s13_1_722_1_1, c_s13_1_722_2, c_s13_1_722_3, c_s13_1_722_5, c_s13_1_722_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s13_1_722_7_1, c_s13_1_722_8, c_s13_1_722_9, c_s13_1_723, c_s13_1_724, c_s13_1_725, c_s13_1_725_1, c_s13_1_726, c_s13_1_726_1, c_s13_1_727, c_s13_1_727_1, c_s13_1_728_1, c_s13_1_728_2, c_s13_1_728_3, c_s13_1_728_4, c_s13_1_728_5, c_s13_1_728_6, c_s13_1_728_7, c_s13_1_728_8, c_s13_1_728_9, c_s13_1_729, c_s13_1_730, c_s13_1_731, c_s13_1_732, c_s13_1_733, c_s13_1_734, c_s13_1_735_1, c_s13_1_737, c_s13_1_738, c_s13_1_739, c_s13_1_740, c_s13_1_741, c_s13_1_741_1, c_s13_1_742, c_s13_1_743, c_s13_1_744, c_s13_1_745, c_s13_1_746].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s13_1_746_1, c_s13_1_746_2, c_s13_1_746_3, c_s13_1_747, c_s13_1_748, c_s13_1_749, c_s13_1_749_1, c_s13_1_750, c_s13_1_751].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s13_1_722_7_1, c_s13_1_722_8, c_s13_1_722_9, c_s13_1_723, c_s13_1_724, c_s13_1_725, c_s13_1_725_1, c_s13_1_726, c_s13_1_726_1, c_s13_1_727, c_s13_1_727_1, c_s13_1_728_1, c_s13_1_728_2, c_s13_1_728_3, c_s13_1_728_4, c_s13_1_728_5, c_s13_1_728_6, c_s13_1_728_7, c_s13_1_728_8, c_s13_1_728_9, c_s13_1_729, c_s13_1_730, c_s13_1_731, c_s13_1_732, c_s13_1_733, c_s13_1_734, c_s13_1_735_1, c_s13_1_737, c_s13_1_738, c_s13_1_739, c_s13_1_740, c_s13_1_741, c_s13_1_741_1, c_s13_1_742, c_s13_1_743, c_s13_1_744, c_s13_1_745].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s13_1_746, c_s13_1_746_1, c_s13_1_746_2, c_s13_1_746_3, c_s13_1_747, c_s13_1_748, c_s13_1_749, c_s13_1_749_1, c_s13_1_750, c_s13_1_751].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end States.VA.Rules.Code.T13_1.N4

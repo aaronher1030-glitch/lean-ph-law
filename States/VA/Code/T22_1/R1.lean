@@ -2,6 +2,7 @@ import States.VA.Code.T16_1.S0
 import States.VA.Code.T18_2.S0
 import States.VA.Code.T18_2.S1
 import States.VA.Code.T18_2.S2
+import States.VA.Code.T19_2.S2
 import States.VA.Code.T22_1.S0
 import States.VA.Code.T22_1.S1
 import States.VA.Code.T22_1.S2
@@ -19,6 +20,18 @@ namespace States.VA.Code.T22_1.Refs1
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s22.1-296.2», "B", some 3⟩, ⟨«s22.1-307», "", none⟩⟩,
+  ⟨⟨«s22.1-296.2», "B", some 3⟩, ⟨«s22.1-315», "", none⟩⟩,
+  ⟨⟨«s22.1-296.2», "B", some 3⟩, ⟨«s22.1-296.2», "A", some 0⟩⟩,
+  ⟨⟨«s22.1-296.3», "A", some 0⟩, ⟨«s22.1-19», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "A", some 0⟩, ⟨T19_2.«s19.2-392.02», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "C", some 2⟩, ⟨«s22.1-19», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "D", some 3⟩, ⟨«s22.1-19», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "D", some 3⟩, ⟨«s22.1-289.02», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "D", some 3⟩, ⟨«s22.1-289.035», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "E", some 4⟩, ⟨«s22.1-19», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "F", some 5⟩, ⟨«s22.1-19», "", none⟩⟩,
+  ⟨⟨«s22.1-296.3», "F", some 5⟩, ⟨T19_2.«s19.2-389», "", none⟩⟩,
   ⟨⟨«s22.1-296.3», "B", some 1⟩, ⟨«s22.1-296.3», "A", some 0⟩⟩,
   ⟨⟨«s22.1-296.3», "C", some 2⟩, ⟨«s22.1-296.3», "A", some 0⟩⟩,
   ⟨⟨«s22.1-296.3», "D", some 3⟩, ⟨«s22.1-296.3», "A", some 0⟩⟩,
@@ -126,7 +139,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s22.1-360», "_8/H", some 96⟩, ⟨«s22.1-360», "G", some 6⟩⟩,
   ⟨⟨«s22.1-360», "_9/H", some 107⟩, ⟨«s22.1-360», "E", some 4⟩⟩,
   ⟨⟨«s22.1-361», "", none⟩, ⟨T2_2.«s2.2-2813», "", none⟩⟩,
-  ⟨⟨«s22.1-361», "", none⟩, ⟨T2_2.«s2.2-2825», "", none⟩⟩,
+  ⟨⟨«s22.1-361», "", none⟩, ⟨T2_2.«s2.2-2825», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s22.1-364», "", none⟩, ⟨T2_2.«s2.2-2100», "", none⟩⟩,
   ⟨⟨«s22.1-366», "", none⟩, ⟨T2_2.«s2.2-2813», "", none⟩⟩,
   ⟨⟨«s22.1-366», "", none⟩, ⟨T2_2.«s2.2-2825», "", none⟩⟩,
@@ -137,6 +153,6 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s22.1-378», "", none⟩, ⟨T16_1.«s16.1-260», "G", some 19⟩⟩,
   ⟨⟨«s22.1-383», "B/3", some 4⟩, ⟨«s22.1-383», "B/2", some 3⟩⟩,
   ⟨⟨«s22.1-386», "", none⟩, ⟨T2_2.«s2.2-4000», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T22_1.Refs1

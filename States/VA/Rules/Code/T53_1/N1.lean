@@ -563,12 +563,16 @@ noncomputable def c_s53_1_176_2 : Coverage :=
         ⟨.duty, "Interstate Commission", "address transfer procedures and forms", [], [], "within 12 months after first meeting", "", "", [], "Transfer procedures and forms"⟩], true⟩,
     ⟨⟨x24, "_7/_1", some 63⟩, [⟨.procedure, "rulemaking", "conform substantially to federal APA and FACA principles", [], [], "", "", "", [], ""⟩,
         ⟨.effect, "Rules and amendments", "become binding as of specified date", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "_7/5", some 68⟩, [⟨.duty, "Interstate Commission", "address eligibility for transfer", [], [], "within 12 months after first meeting", "", "", [], "Eligibility for transfer"⟩], true⟩,
-    ⟨⟨x24, "_7/6", some 69⟩, [⟨.duty, "Interstate Commission", "address collection of restitution and fees from offenders", [], [], "within 12 months after first meeting", "", "", [], "Collection of restitution and fees from"⟩], true⟩,
-    ⟨⟨x24, "_7/7", some 70⟩, [⟨.duty, "Interstate Commission", "address data collection and reporting", [], [], "within 12 months after first meeting", "", "", [], "Data collection and reporting"⟩], true⟩,
-    ⟨⟨x24, "_7/8", some 71⟩, [⟨.duty, "Interstate Commission", "address level of supervision provided by receiving state", [], [], "within 12 months after first meeting", "", "", [], "level of supervision to be provided"⟩], true⟩,
-    ⟨⟨x24, "_7/9", some 72⟩, [⟨.duty, "Interstate Commission", "address transition rules governing operation of Compact", [], [], "within 12 months after first meeting", "", "", [], "Transition rules governing the operation of"⟩], true⟩,
-    ⟨⟨x24, "_7/10", some 73⟩, [⟨.duty, "Interstate Commission", "address mediation, arbitration and dispute resolution", [], [], "within 12 months after first meeting", "", "", [], "Mediation, arbitration and dispute resolution"⟩], true⟩,
+    ⟨⟨x24, "_7/_1/1", some 64⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/2", some 65⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/3", some 66⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/4", some 67⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/5", some 68⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/6", some 69⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/7", some 70⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/8", some 71⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/9", some 72⟩, [], false⟩,
+    ⟨⟨x24, "_7/_1/10", some 73⟩, [], false⟩,
     ⟨⟨x24, "_8", some 74⟩, [⟨.effect, "existing rules of previous compact", "become null and void", [], [], "12 months after first meeting", "", "", [], ""⟩,
         ⟨.power, "Interstate Commission", "promulgate emergency rule effective immediately upon adoption", ["Commission determines an emergency exists"], [], "", "", "", [], ""⟩,
         ⟨.duty, "Interstate Commission", "retroactively apply usual rulemaking procedures to emergency rule", [], [], "within 90 days after effective date", "", "", [], ""⟩,
@@ -620,7 +624,7 @@ noncomputable def c_s53_1_176_2 : Coverage :=
     ⟨⟨x24, "_14", some 83⟩, [⟨.effect, "Compact provisions", "remain enforceable if any provision is deemed unenforceable", [], [], "", "", "", [], ""⟩,
         ⟨.purpose, "Compact provisions", "be liberally construed to effectuate purposes", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x24, "_15", some 84⟩, [⟨.effect, "Compacting State law", "remain enforceable if not inconsistent with Compact", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84]⟩
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84]⟩
 
 noncomputable def c_s53_1_176_3 : Coverage :=
   ⟨x25, [

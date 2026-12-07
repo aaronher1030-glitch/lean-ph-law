@@ -20,6 +20,7 @@ namespace States.VA.Code.T64_2.Refs1
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s64.2-2011», "B", some 4⟩, ⟨«s64.2-2014», "", none⟩⟩,
   ⟨⟨«s64.2-2011», "C", some 5⟩, ⟨«s64.2-2021», "", none⟩⟩,
   ⟨⟨«s64.2-2012», "A", some 0⟩, ⟨«s64.2-1410», "", none⟩⟩,
   ⟨⟨«s64.2-2012», "A", some 0⟩, ⟨T17_1.«s17.1-275», "A/42", some 47⟩⟩,
@@ -138,11 +139,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s64.2-2300», "D", some 9⟩, ⟨«s64.2-2306», "", none⟩⟩,
   ⟨⟨«s64.2-2300», "D", some 9⟩, ⟨«s64.2-2300», "A", some 0⟩⟩,
   ⟨⟨«s64.2-2300», "D", some 9⟩, ⟨«s64.2-2300», "B", some 7⟩⟩,
-  ⟨⟨«s64.2-2300», "D", some 9⟩, ⟨«s64.2-2300», "C", some 8⟩⟩,
-  ⟨⟨«s64.2-2300», "E", some 10⟩, ⟨«s64.2-2300», "A", some 0⟩⟩]
+  ⟨⟨«s64.2-2300», "D", some 9⟩, ⟨«s64.2-2300», "C", some 8⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s64.2-2300», "E", some 10⟩, ⟨«s64.2-2300», "A", some 0⟩⟩,
   ⟨⟨«s64.2-2300», "E", some 10⟩, ⟨«s64.2-2300», "B", some 7⟩⟩,
   ⟨⟨«s64.2-2300», "E", some 10⟩, ⟨«s64.2-2300», "C", some 8⟩⟩,
   ⟨⟨«s64.2-2300», "E", some 10⟩, ⟨«s64.2-2300», "D", some 9⟩⟩,

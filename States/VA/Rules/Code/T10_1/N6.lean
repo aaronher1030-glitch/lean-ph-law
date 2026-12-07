@@ -535,7 +535,10 @@ noncomputable def c_s10_1_605_3 : Coverage :=
 
 noncomputable def c_s10_1_606 : Coverage :=
   ⟨x34, [
-    ⟨⟨x34, "", none⟩, [], false⟩],
+    ⟨⟨x34, "", none⟩, [⟨.duty, "Board", "create local advisory committee for impoundments", ["requested by governing body"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "advisory committee", "include representation of owner and locality", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "advise committee and request permit comments", [], [], "prior to permit issuance", "", "", [], ""⟩,
+        ⟨.prohibition, "Board", "issue permit within sixty days of advising committee", [], [], "60 days after advisory", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s10_1_606_2 : Coverage :=

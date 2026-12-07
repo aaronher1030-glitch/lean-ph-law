@@ -6,6 +6,7 @@ import States.VA.Code.T58_1.S2
 import States.VA.Code.T58_1.S3
 import States.VA.Code.T58_1.S4
 import States.VA.Code.T58_1.S5
+import States.VA.Const.TX.S0
 
 /-! References whose subdivision is not placed in the structure: each is checked at its section
 (the section exists and is in force), so these theorems claim less than those in the R modules. -/
@@ -37,6 +38,7 @@ noncomputable def c0 : List Ref := [
   ⟨⟨«s58.1-3235», "C", some 2⟩, ⟨T44.«s44-146.17», "", none⟩⟩,
   ⟨⟨«s58.1-3295», "A", some 0⟩, ⟨«s58.1-3295», "", none⟩⟩,
   ⟨⟨«s58.1-3507», "E", some 4⟩, ⟨«s58.1-3507», "", none⟩⟩,
+  ⟨⟨«s58.1-3668», "B", some 1⟩, ⟨States.VA.Const.TX.«s6», "", none⟩⟩,
   ⟨⟨«s58.1-3713.3», "C/1", some 3⟩, ⟨«s58.1-3713.3», "", none⟩⟩,
   ⟨⟨«s58.1-3713.3», "C/2", some 4⟩, ⟨«s58.1-3713.3», "", none⟩⟩,
   ⟨⟨«s58.1-3744», "", none⟩, ⟨«s58.1-3744», "", none⟩⟩,

@@ -792,8 +792,12 @@ noncomputable def c_s15_2_5120 : Coverage :=
         ⟨.power, "authority", "pledge fees, rates, and charges made under contract", [], [], "", "", "", [], ""⟩,
         ⟨.effect, "pledge", "valid, binding, and lien attaches without physical delivery or notice", [], [], "", "", "", [], ""⟩,
         ⟨.exemption, "contract or assignment", "need not be filed or recorded except in authority records", [], [], "", "", "", [], ""⟩,
-        ⟨.exemption, "authority contract", "requirements of § 15.2-5121 inapplicable to system contract", ["entity will not collect from generators", "no facilities in service area"], [], "", "", "", [⟨x62, "", none⟩], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5]⟩
+        ⟨.exemption, "authority contract", "requirements of § 15.2-5121 inapplicable to system contract", ["entity will not collect from generators", "no facilities in service area"], [], "", "", "", [⟨x62, "", none⟩], ""⟩], true⟩,
+    ⟨⟨x61, "_1/1", some 6⟩, [], true⟩,
+    ⟨⟨x61, "_1/2", some 7⟩, [], true⟩,
+    ⟨⟨x61, "_1/3", some 8⟩, [], true⟩,
+    ⟨⟨x61, "_1/4", some 9⟩, [], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9]⟩
 
 noncomputable def c_s15_2_5121 : Coverage :=
   ⟨x62, [
@@ -1196,8 +1200,10 @@ noncomputable def c_s15_2_518 : Coverage :=
     ⟨⟨x106, "6", some 5⟩, [⟨.establishment, "county", "establish department of health", [], [], "", "", "", [], "Department of health"⟩], true⟩,
     ⟨⟨x106, "_1", some 6⟩, [⟨.power, "board", "establish additional or necessary departments", [], [], "", "", "", [], "The board may establish any of"⟩,
         ⟨.duty, "board", "assign unassigned county activities to appropriate department", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "board", "reassign, transfer, rename or combine county functions, activities or departments", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
+        ⟨.power, "board", "reassign, transfer, rename or combine county functions, activities or departments", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x106, "_1/1", some 7⟩, [⟨.establishment, "board", "establish department of assessments", [], [], "", "", "", [], "Department of assessments"⟩], true⟩,
+    ⟨⟨x106, "_1/2", some 8⟩, [⟨.establishment, "board", "establish department of public works", [], [], "", "", "", [], "Department of public works"⟩], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8]⟩
 
 noncomputable def c_s15_2_519 : Coverage :=
   ⟨x107, [

@@ -264,7 +264,7 @@ noncomputable def c_s35_1_3 : Coverage :=
 
 noncomputable def c_s35_1_4 : Coverage :=
   ⟨x26, [
-    ⟨⟨x26, "", none⟩, [], false⟩],
+    ⟨⟨x26, "", none⟩, [⟨.effect, "Administrative Process Act", "governs case decisions, orders, and regulations", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s35_1_5 : Coverage :=

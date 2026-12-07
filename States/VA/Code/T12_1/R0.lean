@@ -12,11 +12,15 @@ import States.VA.Code.T56.S0
 import States.VA.Code.T58_1.S0
 import States.VA.Code.T8_01.S3
 import States.VA.Code.T8_9A.S0
+import States.VA.Const.TII.S0
+import States.VA.Const.TVI.S0
 
 namespace States.VA.Code.T12_1.Refs0
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s12.1-10», "D", some 5⟩, ⟨States.VA.Const.TVI.«s10», "", none⟩⟩,
+  ⟨⟨«s12.1-11», "", none⟩, ⟨States.VA.Const.TII.«s7», "", none⟩⟩,
   ⟨⟨«s12.1-11.1», "A", some 0⟩, ⟨T51_1.«s51.1-300», "", none⟩⟩,
   ⟨⟨«s12.1-12», "A", some 0⟩, ⟨T56.«s56-1», "", none⟩⟩,
   ⟨⟨«s12.1-12», "B/1", some 2⟩, ⟨T44.«s44-146.28:2», "A", some 0⟩⟩,

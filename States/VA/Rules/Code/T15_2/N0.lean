@@ -647,7 +647,8 @@ noncomputable def c_s15_2_1219 : Coverage :=
 
 noncomputable def c_s15_2_1220 : Coverage :=
   ⟨x74, [
-    ⟨⟨x74, "", none⟩, [], false⟩],
+    ⟨⟨x74, "", none⟩, [⟨.power, "Counties of Franklin, Pulaski, York", "regulate outdoor assemblies by ordinance", [], [], "", "", "", [], ""⟩,
+        ⟨.other, "Counties of Franklin, Pulaski, York", "regulations may cover hours, sanitation, security, noise", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s15_2_1222 : Coverage :=

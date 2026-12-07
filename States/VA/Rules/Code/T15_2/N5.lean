@@ -935,6 +935,9 @@ noncomputable def c_s15_2_2259 : Coverage :=
         ⟨.effect, "review scope", "limited solely to previously identified deficiencies", [], [], "upon second resubmission of disapproved plat", "", "", [], ""⟩,
         ⟨.duty, "director of planning or equivalent official", "disapprove resubmission and identify deficiencies and modifications", [], [], "within 14 days of receipt", "", "", [], "Disapprove the resubmission, and identify all"⟩], true⟩,
     ⟨⟨x68, "A/_1", some 8⟩, [⟨.duty, "designated agent", "provide deficiencies concurrently to applicant and director", [], [], "during third or subsequent resubmission", "", "", [], "All deficiencies identified during a third or"⟩], true⟩,
+    ⟨⟨x68, "A/_1/1", some 9⟩, [], false⟩,
+    ⟨⟨x68, "A/_1/2", some 10⟩, [], false⟩,
+    ⟨⟨x68, "A/_1/3", some 11⟩, [], false⟩,
     ⟨⟨x68, "B", some 12⟩, [⟨.duty, "state agency or public authority", "complete review within 30 days of receipt", [], ["time periods in § 15.2-2222.1 apply"], "", "", "", [⟨x19, "", none⟩], "shall complete its review within 30 days"⟩,
         ⟨.duty, "VDOT and Chapter 51 authorities", "allow utility placement in dedicated rights-of-way by permit", ["practical"], [], "", "", "", [⟨States.VA.Code.T15_2.«s15.2-5100», "", none⟩], "shall allow use of public rights-of-way"⟩,
         ⟨.prohibition, "VDOT and Chapter 51 authorities", "unreasonably deny plat approval", [], [], "", "", "", [⟨States.VA.Code.T15_2.«s15.2-5100», "", none⟩], "shall not unreasonably deny plat approval"⟩,
@@ -944,7 +947,7 @@ noncomputable def c_s15_2_2259 : Coverage :=
         ⟨.duty, "court", "give petition priority, hear expeditiously, and enter proper order", [], [], "", "", "", [⟨States.VA.Code.T8_01.«s8.01-644», "", none⟩], "court shall give the petition priority on"⟩], true⟩,
     ⟨⟨x68, "D", some 14⟩, [⟨.right, "applicant", "appeal disapproval to circuit court", ["filed within 60 days of written disapproval"], [], "", "", "", [], "may appeal to the circuit court having"⟩,
         ⟨.duty, "court", "hear and determine case as soon as may be", [], [], "", "", "", [], "court shall hear and determine the case"⟩], true⟩],
-    [some 1, some 4, some 5, some 8, some 12, some 13, some 14]⟩
+    [some 1, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14]⟩
 
 noncomputable def c_s15_2_2260 : Coverage :=
   ⟨x69, [

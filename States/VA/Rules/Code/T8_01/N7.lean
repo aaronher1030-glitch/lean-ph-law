@@ -1076,10 +1076,11 @@ noncomputable def c_s8_01_655 : Coverage :=
     ⟨⟨x115, "D", some 14⟩, [], true⟩,
     ⟨⟨x115, "D/14", some 15⟩, [⟨.procedure, "petitioner", "state grounds making detention unlawful and prior presentation details", [], [], "", "", "", [], "State the grounds which make your"⟩], true⟩,
     ⟨⟨x115, "D/_1", some 16⟩, [⟨.procedure, "petitioner", "execute sworn statement attesting petition signature and truthfulness", [], ["proceeding in forma pauperis"], "", "", "", [], "The petitioner being first duly sworn"⟩], true⟩,
-    ⟨⟨x115, "D/1", some 17⟩, [⟨.procedure, "petitioner", "swear that petitioner signed the petition", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x115, "D/2", some 18⟩, [⟨.procedure, "petitioner", "swear facts in petition are true to best of belief", [], [], "", "", "", [], "The facts stated in the petition"⟩], true⟩,
-    ⟨⟨x115, "D/_2", some 19⟩, [⟨.right, "petitioner proceeding in forma pauperis", "receive certified copies of arrest warrants, indictment, and conviction order without cost", ["proceeding in forma pauperis"], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19]⟩
+    ⟨⟨x115, "D/_1/1", some 17⟩, [], false⟩,
+    ⟨⟨x115, "D/_1/2", some 18⟩, [], false⟩,
+    ⟨⟨x115, "D/_2", some 19⟩, [⟨.right, "petitioner proceeding in forma pauperis", "receive certified copies of arrest warrants, indictment, and conviction order without cost", ["proceeding in forma pauperis"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x115, "D/_2/1", some 20⟩, [], false⟩],
+    [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20]⟩
 
 noncomputable def c_s8_01_658 : Coverage :=
   ⟨x116, [

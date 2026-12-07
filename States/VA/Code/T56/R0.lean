@@ -51,6 +51,7 @@ import States.VA.Code.T8_01.S2
 import States.VA.Code.T8_01.S3
 import States.VA.Code.T8_1A.S0
 import States.VA.Code.T8_9A.S0
+import States.VA.Const.TVII.S0
 
 namespace States.VA.Code.T56.Refs0
 open UsLaw States.VA.Code
@@ -811,6 +812,7 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s56-484.25», "", none⟩, ⟨«s56-484.22», "", none⟩⟩,
   ⟨⟨«s56-484.25», "", none⟩, ⟨«s56-484.23», "", none⟩⟩,
   ⟨⟨«s56-484.29», "B", some 3⟩, ⟨«s56-484.29», "A", some 0⟩⟩,
+  ⟨⟨«s56-484.30», "", none⟩, ⟨States.VA.Const.TVII.«s9», "", none⟩⟩,
   ⟨⟨«s56-484.32», "C", some 6⟩, ⟨T33_2.«s33.2-1530», "", none⟩⟩,
   ⟨⟨«s56-490», "", none⟩, ⟨T13_1.«s13.1-618», "", none⟩⟩,
   ⟨⟨«s56-490», "", none⟩, ⟨T13_1.«s13.1-601», "", none⟩⟩,
@@ -912,11 +914,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s56-575.17», "A", some 0⟩, ⟨«s56-575.4», "B", some 11⟩⟩,
   ⟨⟨«s56-575.17», "C", some 4⟩, ⟨«s56-575.17», "A", some 0⟩⟩,
   ⟨⟨«s56-575.18», "", none⟩, ⟨T30.«s30-133», "", none⟩⟩,
-  ⟨⟨«s56-576», "_2", some 1⟩, ⟨«s56-585», "", none⟩⟩,
-  ⟨⟨«s56-576», "_2", some 1⟩, ⟨«s56-587», "", none⟩⟩]
+  ⟨⟨«s56-576», "_2", some 1⟩, ⟨«s56-585», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s56-576», "_2", some 1⟩, ⟨«s56-587», "", none⟩⟩,
   ⟨⟨«s56-576», "_3", some 8⟩, ⟨T15_2.«s15.2-4903», "", none⟩⟩,
   ⟨⟨«s56-576», "_7", some 12⟩, ⟨«s56-231.15», "", none⟩⟩,
   ⟨⟨«s56-576», "_17", some 25⟩, ⟨«s56-596.2», "B", some 1⟩⟩,
@@ -1035,11 +1037,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s56-585.1», "A/3", some 22⟩, ⟨«s56-585.1», "A/10", some 65⟩⟩,
   ⟨⟨«s56-585.1», "A/3", some 22⟩, ⟨«s56-585.1», "A/6", some 39⟩⟩,
   ⟨⟨«s56-585.1», "A/3", some 22⟩, ⟨«s56-585.1», "A/5", some 27⟩⟩,
-  ⟨⟨«s56-585.1», "A/5/c", some 30⟩, ⟨«s56-585.1», "A/2", some 4⟩⟩,
-  ⟨⟨«s56-585.1», "A/5/d", some 33⟩, ⟨«s56-585.1», "A/6", some 39⟩⟩]
+  ⟨⟨«s56-585.1», "A/5/c", some 30⟩, ⟨«s56-585.1», "A/2", some 4⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s56-585.1», "A/5/d", some 33⟩, ⟨«s56-585.1», "A/6", some 39⟩⟩,
   ⟨⟨«s56-585.1», "A/5/g", some 36⟩, ⟨«s56-585.1», "A/5/c", some 30⟩⟩,
   ⟨⟨«s56-585.1», "A/6", some 39⟩, ⟨«s56-585.1», "A/6/iv", some 43⟩⟩,
   ⟨⟨«s56-585.1», "A/6", some 39⟩, ⟨«s56-585.1», "A/3", some 22⟩⟩,
@@ -1158,11 +1160,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s56-585.1:4», "H", some 13⟩, ⟨«s56-585.1», "", none⟩⟩,
   ⟨⟨«s56-585.1:4», "A", some 0⟩, ⟨«s56-585.1:4», "A/i", some 1⟩⟩,
   ⟨⟨«s56-585.1:4», "B", some 3⟩, ⟨«s56-585.1:4», "B/i", some 4⟩⟩,
-  ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "A/i", some 1⟩⟩,
-  ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "B/i", some 4⟩⟩]
+  ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "A/i", some 1⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "B/i", some 4⟩⟩,
   ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "I", some 14⟩⟩,
   ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "B", some 3⟩⟩,
   ⟨⟨«s56-585.1:4», "C", some 6⟩, ⟨«s56-585.1:4», "A", some 0⟩⟩,
@@ -1281,8 +1283,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s56-585.5», "D/4", some 52⟩, ⟨«s56-585.1», "A/6", some 39⟩⟩,
   ⟨⟨«s56-585.5», "D/5", some 56⟩, ⟨«s56-585.1», "A/5/d", some 33⟩⟩,
   ⟨⟨«s56-585.5», "E/1", some 62⟩, ⟨«s56-580», "", none⟩⟩,
-  ⟨⟨«s56-585.5», "E/1", some 62⟩, ⟨«s56-585.1», "", none⟩⟩,
-  ⟨⟨«s56-585.5», "E/2", some 63⟩, ⟨«s56-580», "", none⟩⟩]
+  ⟨⟨«s56-585.5», "E/1", some 62⟩, ⟨«s56-585.1», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T56.Refs0

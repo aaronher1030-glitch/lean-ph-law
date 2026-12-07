@@ -1129,7 +1129,7 @@ noncomputable def c_s59_1_569 : Coverage :=
 
 noncomputable def c_s59_1_570 : Coverage :=
   ⟨x99, [
-    ⟨⟨x99, "", none⟩, [], false⟩],
+    ⟨⟨x99, "", none⟩, [⟨.effect, "chapter", "does not legalize unlawful acts or decrease liability", [], ["provided in § 59.1-569"], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s59_1_571 : Coverage :=

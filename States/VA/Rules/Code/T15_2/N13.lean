@@ -247,8 +247,13 @@ noncomputable def c_s15_2_5406 : Coverage :=
     ⟨⟨x6, "_1", some 26⟩, [⟨.duty, "authority", "apply for necessary permits, licenses, certificates, or approvals", [], [], "undertaking a project", "", "", [⟨States.VA.Code.T56.«s56-46.1», "", none⟩, ⟨States.VA.Code.T56.«s56-234.3», "", none⟩, ⟨States.VA.Code.T56.«s56-265.2», "", none⟩, ⟨States.VA.Code.T62_1.«s62.1-80», "", none⟩], ""⟩,
         ⟨.duty, "authority", "construct, maintain, and operate projects per permits", [], [], "", "", "", [⟨x2, "", none⟩], ""⟩,
         ⟨.duty, "authority", "consider statutory factors and future power requirements of members", [], [], "determining which projects to undertake", "", "", [⟨x6, "1", some 0⟩, ⟨x6, "2", some 1⟩, ⟨x6, "3", some 2⟩, ⟨x6, "4", some 3⟩, ⟨x6, "5", some 4⟩], "an authority shall take into account"⟩,
-        ⟨.permission, "authority", "undertake studies regarding project need or feasibility", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26]⟩
+        ⟨.permission, "authority", "undertake studies regarding project need or feasibility", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "_1/1", some 27⟩, [], false⟩,
+    ⟨⟨x6, "_1/2", some 28⟩, [], false⟩,
+    ⟨⟨x6, "_1/3", some 29⟩, [], false⟩,
+    ⟨⟨x6, "_1/4", some 30⟩, [], false⟩,
+    ⟨⟨x6, "_1/5", some 31⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31]⟩
 
 noncomputable def c_s15_2_5406_1 : Coverage :=
   ⟨x7, [

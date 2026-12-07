@@ -8,6 +8,7 @@ namespace States.VA.Code.T3_2.Refs1
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s3.2-6587», "A/4", some 4⟩, ⟨«s3.2-6587», "B", some 10⟩⟩,
   ⟨⟨«s3.2-6588», "B/_1", some 2⟩, ⟨T51_5.«s51.5-60», "", none⟩⟩,
   ⟨⟨«s3.2-6588», "B/_1", some 2⟩, ⟨T51_5.«s51.5-111», "", none⟩⟩,
   ⟨⟨«s3.2-6589.1», "A", some 0⟩, ⟨«s3.2-6589.1», "A/ii", some 2⟩⟩,

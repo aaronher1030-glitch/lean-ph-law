@@ -368,7 +368,7 @@ noncomputable def c_s6_2_436 : Coverage :=
 
 noncomputable def c_s6_2_437 : Coverage :=
   ⟨x28, [
-    ⟨⟨x28, "A", some 0⟩, [⟨.right, "buyer", "refinance installment payment exceeding regular payment by over 10 percent", [], ["open-end account", "down payment contemporaneously made"], "", "", "", [⟨States.VA.Code.T8_9A.«s8.9A-102», "a/23", some 72⟩], "subject to the buyer's right to refinance"⟩], true⟩,
+    ⟨⟨x28, "A", some 0⟩, [⟨.right, "buyer", "refinance installment payment exceeding regular payment by over 10 percent", [], ["open-end account", "down payment contemporaneously made"], "", "", "", [⟨States.VA.Code.T8_9A.«s8.9A-102», "a/23", some 76⟩], "subject to the buyer's right to refinance"⟩], true⟩,
     ⟨⟨x28, "B", some 1⟩, [⟨.permission, "parties", "agree in separate writing to adjust payment amounts or intervals", ["fluctuations coincide with buyer's anticipated capability"], [], "", "", "", [], "The parties may agree in a separate writing"⟩], true⟩,
     ⟨⟨x28, "C", some 2⟩, [⟨.prohibition, "seller who refused to refinance", "seek return, repossession, or judgment for unpaid balance", [], [], "", "", "", [], "No seller who has refused to refinance"⟩], true⟩],
     [some 0, some 1, some 2]⟩

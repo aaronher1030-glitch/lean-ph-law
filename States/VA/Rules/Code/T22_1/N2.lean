@@ -787,7 +787,7 @@ noncomputable def c_s22_1_218_1 : Coverage :=
 
 noncomputable def c_s22_1_219 : Coverage :=
   ⟨x52, [
-    ⟨⟨x52, "", none⟩, [], false⟩],
+    ⟨⟨x52, "", none⟩, [⟨.exemption, "article provisions", "do not restrict use of government funds", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s22_1_22 : Coverage :=

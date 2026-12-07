@@ -75,6 +75,7 @@ import States.VA.Code.T8_7.S0
 import States.VA.Code.T8_8A.S0
 import States.VA.Code.T8_9A.S0
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TX.S0
 
 namespace States.VA.Code.T59_1.Refs0
 open UsLaw States.VA.Code
@@ -962,6 +963,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s59.1-466.3», "", none⟩, ⟨«s59.1-466.2», "", none⟩⟩,
   ⟨⟨«s59.1-466.4», "", none⟩, ⟨«s59.1-466.2», "", none⟩⟩,
   ⟨⟨«s59.1-466.4», "", none⟩, ⟨«s59.1-466.3», "", none⟩⟩,
+  ⟨⟨«s59.1-466.6», "C", some 2⟩, ⟨States.VA.Const.TX.«s9», "d", some 8⟩⟩,
   ⟨⟨«s59.1-466.7», "A", some 0⟩, ⟨«s59.1-466.6», "", none⟩⟩,
   ⟨⟨«s59.1-466.7», "B", some 1⟩, ⟨«s59.1-466.6», "", none⟩⟩,
   ⟨⟨«s59.1-466.7», "D", some 3⟩, ⟨«s59.1-466.6», "", none⟩⟩,
@@ -1059,11 +1061,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-501.5», "", none⟩⟩,
   ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-501.11», "", none⟩⟩,
   ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-502.9», "", none⟩⟩,
-  ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-501.8», "", none⟩⟩,
-  ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-502.12», "", none⟩⟩]
+  ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-501.8», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-502.12», "", none⟩⟩,
   ⟨⟨«s59.1-501.17», "a", some 0⟩, ⟨«s59.1-502.13», "", none⟩⟩,
   ⟨⟨«s59.1-502.1», "b", some 3⟩, ⟨«s59.1-502.1», "a", some 0⟩⟩,
   ⟨⟨«s59.1-502.1», "c", some 4⟩, ⟨«s59.1-502.1», "a", some 0⟩⟩,
@@ -1182,11 +1184,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s59.1-506.4», "2", some 1⟩, ⟨«s59.1-506.1», "", none⟩⟩,
   ⟨⟨«s59.1-506.5», "f", some 9⟩, ⟨«s59.1-508.16», "", none⟩⟩,
   ⟨⟨«s59.1-506.5», "d", some 7⟩, ⟨«s59.1-506.5», "b", some 1⟩⟩,
-  ⟨⟨«s59.1-506.5», "d", some 7⟩, ⟨«s59.1-506.5», "c", some 6⟩⟩,
-  ⟨⟨«s59.1-506.5», "f", some 9⟩, ⟨«s59.1-506.5», "b/4", some 5⟩⟩]
+  ⟨⟨«s59.1-506.5», "d", some 7⟩, ⟨«s59.1-506.5», "c", some 6⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s59.1-506.5», "f", some 9⟩, ⟨«s59.1-506.5», "b/4", some 5⟩⟩,
   ⟨⟨«s59.1-506.8», "a", some 0⟩, ⟨«s59.1-506.3», "", none⟩⟩,
   ⟨⟨«s59.1-506.8», "a", some 0⟩, ⟨«s59.1-506.4», "", none⟩⟩,
   ⟨⟨«s59.1-506.8», "c/1", some 7⟩, ⟨«s59.1-507.4», "", none⟩⟩,
@@ -1305,8 +1307,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s59.1-531», "D", some 5⟩, ⟨«s59.1-531», "A", some 0⟩⟩,
   ⟨⟨«s59.1-531», "D", some 5⟩, ⟨«s59.1-531», "B", some 3⟩⟩,
   ⟨⟨«s59.1-532», "", none⟩, ⟨«s59.1-200», "", none⟩⟩,
-  ⟨⟨«s59.1-532», "", none⟩, ⟨«s59.1-196», "", none⟩⟩,
-  ⟨⟨«s59.1-536», "", none⟩, ⟨«s59.1-535», "", none⟩⟩]
+  ⟨⟨«s59.1-532», "", none⟩, ⟨«s59.1-196», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T59_1.Refs0

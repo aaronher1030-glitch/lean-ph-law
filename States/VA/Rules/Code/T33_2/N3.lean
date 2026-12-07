@@ -823,33 +823,34 @@ noncomputable def c_s33_2_280_2 : Coverage :=
 
 noncomputable def c_s33_2_2800 : Coverage :=
   ⟨x76, [
-    ⟨⟨x76, "", none⟩, [], false⟩],
+    ⟨⟨x76, "", none⟩, [⟨.establishment, "Commonwealth", "Charlottesville-Albemarle Regional Transit Authority", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s33_2_2801 : Coverage :=
   ⟨x77, [
-    ⟨⟨x77, "", none⟩, [], false⟩,
-    ⟨⟨x77, "1", some 0⟩, [], false⟩,
-    ⟨⟨x77, "2", some 1⟩, [], false⟩,
-    ⟨⟨x77, "3", some 2⟩, [], false⟩,
-    ⟨⟨x77, "4", some 3⟩, [], false⟩,
-    ⟨⟨x77, "5", some 4⟩, [], false⟩,
-    ⟨⟨x77, "5/a", some 5⟩, [], false⟩,
-    ⟨⟨x77, "5/b", some 6⟩, [], false⟩,
-    ⟨⟨x77, "6", some 7⟩, [], false⟩,
-    ⟨⟨x77, "7", some 8⟩, [], false⟩,
-    ⟨⟨x77, "8", some 9⟩, [], false⟩,
-    ⟨⟨x77, "9", some 10⟩, [], false⟩,
-    ⟨⟨x77, "10", some 11⟩, [], false⟩,
-    ⟨⟨x77, "11", some 12⟩, [], false⟩,
-    ⟨⟨x77, "12", some 13⟩, [], false⟩,
-    ⟨⟨x77, "13", some 14⟩, [], false⟩,
-    ⟨⟨x77, "14", some 15⟩, [], false⟩],
+    ⟨⟨x77, "", none⟩, [], true⟩,
+    ⟨⟨x77, "1", some 0⟩, [⟨.power, "Authority", "prepare and amend regional transit plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "2", some 1⟩, [⟨.power, "Authority", "construct or acquire specified transit facilities", ["transit plan adopted under subdivision 1"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "3", some 2⟩, [⟨.power, "Authority", "enter contracts and leases or operate facilities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "4", some 3⟩, [⟨.power, "Authority", "contract with governments to provide transit facilities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "5", some 4⟩, [], true⟩,
+    ⟨⟨x77, "5/a", some 5⟩, [⟨.power, "Authority", "acquire land and provide transit facilities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "5/b", some 6⟩, [⟨.power, "Authority", "prepare mass transit plan and contract entities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "6", some 7⟩, [⟨.power, "Authority", "adopt, amend, or repeal bylaws and regulations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "7", some 8⟩, [⟨.power, "Authority", "adopt and alter official seal", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "8", some 9⟩, [⟨.power, "Authority", "maintain designated offices", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "9", some 10⟩, [⟨.power, "Authority", "sue and be sued", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "10", some 11⟩, [⟨.power, "Authority", "determine and set transit fees and charges", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "11", some 12⟩, [⟨.power, "Authority", "establish retirement and group insurance plans", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "12", some 13⟩, [⟨.power, "Authority", "issue revenue bonds by resolution", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "13", some 14⟩, [⟨.power, "Authority", "employ staff, agents, and advisors", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x77, "14", some 15⟩, [⟨.power, "Authority", "contract with political subdivision for services", [], [], "", "", "", [], ""⟩], true⟩],
     [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15]⟩
 
 noncomputable def c_s33_2_2802 : Coverage :=
   ⟨x78, [
-    ⟨⟨x78, "", none⟩, [], false⟩],
+    ⟨⟨x78, "", none⟩, [⟨.effect, "Authority", "initially embrace Charlottesville and designated Albemarle portions", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "Charlottesville and Albemarle County", "initial members of Authority upon adopting ordinance", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s33_2_2803 : Coverage :=

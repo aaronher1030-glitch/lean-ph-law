@@ -1,3 +1,4 @@
+import States.VA.Admin.T8.S4
 import States.VA.Code.T1.S0
 import States.VA.Code.T15_2.S0
 import States.VA.Code.T15_2.S1
@@ -985,6 +986,7 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s16.1-274», "B", some 1⟩, ⟨«s16.1-273», "", none⟩⟩,
   ⟨⟨«s16.1-274», "C", some 4⟩, ⟨«s16.1-273», "", none⟩⟩,
   ⟨⟨«s16.1-274.2», "A", some 0⟩, ⟨T46_2.«s46.2-100», "", none⟩⟩,
+  ⟨⟨«s16.1-274.2», "A", some 0⟩, ⟨States.VA.Admin.T8.«s20-81-10», "", none⟩⟩,
   ⟨⟨«s16.1-274.2», "B", some 3⟩, ⟨«s16.1-274.2», "A", some 0⟩⟩,
   ⟨⟨«s16.1-274.2», "C", some 4⟩, ⟨«s16.1-274.2», "A", some 0⟩⟩,
   ⟨⟨«s16.1-275», "", none⟩, ⟨«s16.1-269.6», "", none⟩⟩,
@@ -1034,11 +1036,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s16.1-277.01», "B/4", some 8⟩, ⟨T8_01.«s8.01-296», "", none⟩⟩,
   ⟨⟨«s16.1-277.01», "B/4", some 8⟩, ⟨T8_01.«s8.01-320», "", none⟩⟩,
   ⟨⟨«s16.1-277.01», "B/4", some 8⟩, ⟨T8_01.«s8.01-316», "", none⟩⟩,
-  ⟨⟨«s16.1-277.01», "B/4", some 8⟩, ⟨T8_01.«s8.01-317», "", none⟩⟩,
-  ⟨⟨«s16.1-277.01», "C", some 13⟩, ⟨«s16.1-281», "", none⟩⟩]
+  ⟨⟨«s16.1-277.01», "B/4", some 8⟩, ⟨T8_01.«s8.01-317», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s16.1-277.01», "C", some 13⟩, ⟨«s16.1-281», "", none⟩⟩,
   ⟨⟨«s16.1-277.01», "D", some 14⟩, ⟨«s16.1-278.2», "", none⟩⟩,
   ⟨⟨«s16.1-277.01», "D", some 14⟩, ⟨«s16.1-283.1», "", none⟩⟩,
   ⟨⟨«s16.1-277.01», "D", some 14⟩, ⟨T63_2.«s63.2-1220.2», "", none⟩⟩,
@@ -1157,11 +1159,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-127», "", none⟩⟩,
   ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-128», "", none⟩⟩,
   ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-137», "", none⟩⟩,
-  ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-138», "", none⟩⟩,
-  ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-146», "", none⟩⟩]
+  ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-138», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-146», "", none⟩⟩,
   ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T18_2.«s18.2-147», "", none⟩⟩,
   ⟨⟨«s16.1-278.8», "A/19", some 28⟩, ⟨T15_2.«s15.2-1812.2», "", none⟩⟩,
   ⟨⟨«s16.1-278.8», "B", some 29⟩, ⟨T18_2.«s18.2-51», "", none⟩⟩,
@@ -1280,8 +1282,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s16.1-279.1», "F", some 17⟩, ⟨«s16.1-279.1», "A", some 0⟩⟩,
   ⟨⟨«s16.1-280», "", none⟩, ⟨«s16.1-335», "", none⟩⟩,
   ⟨⟨«s16.1-280», "", none⟩, ⟨T37_2.«s37.2-806», "", none⟩⟩,
-  ⟨⟨«s16.1-280», "", none⟩, ⟨«s16.1-269.6», "", none⟩⟩,
-  ⟨⟨«s16.1-280», "", none⟩, ⟨«s16.1-270», "", none⟩⟩]
+  ⟨⟨«s16.1-280», "", none⟩, ⟨«s16.1-269.6», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T16_1.Refs0

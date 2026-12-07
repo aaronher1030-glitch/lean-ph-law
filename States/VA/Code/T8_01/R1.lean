@@ -27,6 +27,8 @@ namespace States.VA.Code.T8_01.Refs1
 open UsLaw States.VA.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s8.01-581.12:2», "b", some 1⟩, ⟨«s8.01-581.12:2», "b", some 1⟩⟩,
+  ⟨⟨«s8.01-581.13», "A", some 0⟩, ⟨T54_1.«s54.1-2515», "", none⟩⟩,
   ⟨⟨«s8.01-581.15», "", none⟩, ⟨«s8.01-581.1», "", none⟩⟩,
   ⟨⟨«s8.01-581.16», "A", some 0⟩, ⟨«s8.01-581.17», "B", some 6⟩⟩,
   ⟨⟨«s8.01-581.16», "B", some 8⟩, ⟨T54_1.«s54.1-2503», "", none⟩⟩,

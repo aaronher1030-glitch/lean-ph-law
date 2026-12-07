@@ -790,16 +790,18 @@ noncomputable def c_s54_1_2139 : Coverage :=
         ⟨.effect, "withdrawal", "does not prejudice representation of other client", [], [], "", "", "", [], "withdrawal shall not prejudice the ability"⟩], true⟩,
     ⟨⟨x41, "H", some 9⟩, [⟨.duty, "dual agency or dual representation disclosure", "contain statutory provisions or substantially comply", [], [], "", "", "residential real estate transaction", [], "disclosure in a residential transaction shall contain"⟩], true⟩,
     ⟨⟨x41, "_1", some 10⟩, [], false⟩,
+    ⟨⟨x41, "_1/A", some 11⟩, [], false⟩,
     ⟨⟨x41, "_2", some 12⟩, [], false⟩,
     ⟨⟨x41, "_3", some 13⟩, [], false⟩,
     ⟨⟨x41, "_4", some 14⟩, [], false⟩,
+    ⟨⟨x41, "_4/B", some 15⟩, [], false⟩,
     ⟨⟨x41, "_5", some 16⟩, [], false⟩,
     ⟨⟨x41, "_5/1", some 17⟩, [], false⟩,
     ⟨⟨x41, "_5/2", some 18⟩, [], false⟩,
     ⟨⟨x41, "_5/3", some 19⟩, [], false⟩,
     ⟨⟨x41, "_5/4", some 20⟩, [], false⟩,
     ⟨⟨x41, "_5/5", some 21⟩, [], false⟩],
-    [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21]⟩
+    [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21]⟩
 
 noncomputable def c_s54_1_2139_01 : Coverage :=
   ⟨x42, [

@@ -34,6 +34,7 @@ import States.VA.Code.T8_01.S2
 import States.VA.Code.T8_01.S3
 import States.VA.Code.T8_3A.S0
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TII.S0
 
 namespace States.VA.Code.T64_2.Refs0
 open UsLaw States.VA.Code
@@ -1215,6 +1216,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s64.2-2000», "_6", some 9⟩, ⟨«s64.2-2003», "", none⟩⟩,
   ⟨⟨«s64.2-2000», "_14", some 19⟩, ⟨«s64.2-1600», "", none⟩⟩,
   ⟨⟨«s64.2-2000», "_17", some 22⟩, ⟨T37_2.«s37.2-314.3», "", none⟩⟩,
+  ⟨⟨«s64.2-2000», "_7", some 10⟩, ⟨States.VA.Const.TII.«s1», "", none⟩⟩,
   ⟨⟨«s64.2-2000.1», "", none⟩, ⟨«s64.2-2003», "", none⟩⟩,
   ⟨⟨«s64.2-2001», "A", some 0⟩, ⟨T32_1.«s32.1-123», "", none⟩⟩,
   ⟨⟨«s64.2-2001», "A", some 0⟩, ⟨T63_2.«s63.2-100», "", none⟩⟩,
@@ -1264,8 +1266,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s64.2-2009.1», "", none⟩, ⟨«s64.2-2009», "", none⟩⟩,
   ⟨⟨«s64.2-2010», "", none⟩, ⟨T51_5.«s51.5-149», "", none⟩⟩,
   ⟨⟨«s64.2-2010», "", none⟩, ⟨«s64.2-2015», "", none⟩⟩,
-  ⟨⟨«s64.2-2010», "", none⟩, ⟨T19_2.«s19.2-159», "", none⟩⟩,
-  ⟨⟨«s64.2-2011», "B", some 4⟩, ⟨«s64.2-2014», "", none⟩⟩]
+  ⟨⟨«s64.2-2010», "", none⟩, ⟨T19_2.«s19.2-159», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T64_2.Refs0

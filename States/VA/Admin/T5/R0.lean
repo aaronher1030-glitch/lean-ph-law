@@ -1,0 +1,72 @@
+import States.VA.Admin.T5.S0
+import States.VA.Code.T12_1.S0
+import States.VA.Code.T13_1.S0
+import States.VA.Code.T13_1.S1
+
+namespace States.VA.Admin.T5.Refs0
+open UsLaw States.VA.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s5-20-10», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-10», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-25», "", none⟩⟩,
+  ⟨⟨«s5-20-10», "", none⟩, ⟨«s5-20-220», "", none⟩⟩,
+  ⟨⟨«s5-20-20», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-30», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-30», "", none⟩, ⟨«s5-20-20», "", none⟩⟩,
+  ⟨⟨«s5-20-40», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-50», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-60», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-70», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-80», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-80», "C", some 9⟩, ⟨«s5-20-80», "A", some 0⟩⟩,
+  ⟨⟨«s5-20-80», "C", some 9⟩, ⟨«s5-20-80», "B", some 5⟩⟩,
+  ⟨⟨«s5-20-90», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-90», "A", some 0⟩, ⟨States.VA.Code.T12_1.«s12.1-19.1», "", none⟩⟩,
+  ⟨⟨«s5-20-90», "A", some 0⟩, ⟨States.VA.Code.T12_1.«s12.1-29», "", none⟩⟩,
+  ⟨⟨«s5-20-100», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-100», "B", some 1⟩, ⟨«s5-20-80», "", none⟩⟩,
+  ⟨⟨«s5-20-100», "C", some 7⟩, ⟨«s5-20-100», "B", some 1⟩⟩,
+  ⟨⟨«s5-20-110», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-120», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-130», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-140», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-140», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-27», "", none⟩⟩,
+  ⟨⟨«s5-20-140», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-19.1», "", none⟩⟩,
+  ⟨⟨«s5-20-150», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-160», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-170», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-170», "", none⟩, ⟨«s5-20-240», "", none⟩⟩,
+  ⟨⟨«s5-20-170», "", none⟩, ⟨«s5-20-110», "", none⟩⟩,
+  ⟨⟨«s5-20-180», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-190», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-190», "", none⟩, ⟨«s5-20-90», "", none⟩⟩,
+  ⟨⟨«s5-20-200», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-200», "", none⟩, ⟨«s5-20-100», "", none⟩⟩,
+  ⟨⟨«s5-20-210», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-220», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-220», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-36», "", none⟩⟩,
+  ⟨⟨«s5-20-220», "", none⟩, ⟨States.VA.Code.T13_1.«s13.1-614», "", none⟩⟩,
+  ⟨⟨«s5-20-230», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-230», "", none⟩, ⟨«s5-20-220», "", none⟩⟩,
+  ⟨⟨«s5-20-240», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-250», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-260», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-260», "", none⟩, ⟨«s5-20-100», "", none⟩⟩,
+  ⟨⟨«s5-20-260», "", none⟩, ⟨«s5-20-270», "", none⟩⟩,
+  ⟨⟨«s5-20-260», "", none⟩, ⟨«s5-20-80», "", none⟩⟩,
+  ⟨⟨«s5-20-270», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-270», "", none⟩, ⟨«s5-20-240», "", none⟩⟩,
+  ⟨⟨«s5-20-270», "", none⟩, ⟨«s5-20-80», "", none⟩⟩,
+  ⟨⟨«s5-20-280», "", none⟩, ⟨States.VA.Code.T12_1.«s12.1-13», "", none⟩⟩,
+  ⟨⟨«s5-20-280», "1", some 0⟩, ⟨«s5-20-260», "", none⟩⟩,
+  ⟨⟨«s5-20-280», "1", some 0⟩, ⟨«s5-20-280», "1/i", some 1⟩⟩,
+  ⟨⟨«s5-30-20», "_9", some 10⟩, ⟨States.VA.Code.T12_1.«s12.1-19», "", none⟩⟩,
+  ⟨⟨«s5-30-50», "C", some 6⟩, ⟨«s5-30-40», "", none⟩⟩,
+  ⟨⟨«s5-30-50», "E", some 8⟩, ⟨States.VA.Code.T12_1.«s12.1-19», "", none⟩⟩,
+  ⟨⟨«s5-40-10», "A", some 0⟩, ⟨States.VA.Code.T12_1.«s12.1-20», "", none⟩⟩,
+  ⟨⟨«s5-40-20», "", none⟩, ⟨States.VA.Code.T13_1.«s13.1-1062», "", none⟩⟩,
+  ⟨⟨«s5-40-20», "", none⟩, ⟨States.VA.Code.T13_1.«s13.1-1062», "A", some 0⟩⟩,
+  ⟨⟨«s5-40-20», "", none⟩, ⟨States.VA.Code.T13_1.«s13.1-1062», "C", some 6⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.VA.Admin.T5.Refs0

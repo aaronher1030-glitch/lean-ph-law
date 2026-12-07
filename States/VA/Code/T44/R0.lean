@@ -17,6 +17,7 @@ import States.VA.Code.T62_1.S1
 import States.VA.Code.T65_2.S0
 import States.VA.Code.T8_01.S0
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TI.S0
 
 namespace States.VA.Code.T44.Refs0
 open UsLaw States.VA.Code
@@ -93,6 +94,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s44-138», "", none⟩, ⟨«s44-138», "", none⟩⟩,
   ⟨⟨«s44-139», "", none⟩, ⟨«s44-139», "", none⟩⟩,
   ⟨⟨«s44-140», "", none⟩, ⟨«s44-140», "", none⟩⟩,
+  ⟨⟨«s44-146.15», "3", some 2⟩, ⟨States.VA.Const.TI.«s13», "", none⟩⟩,
   ⟨⟨«s44-146.16», "_1", some 0⟩, ⟨T32_1.«s32.1-48.05», "", none⟩⟩,
   ⟨⟨«s44-146.17», "_1/1", some 2⟩, ⟨T32_1.«s32.1-48.05», "", none⟩⟩,
   ⟨⟨«s44-146.17», "_1/11", some 12⟩, ⟨T2_2.«s2.2-4300», "", none⟩⟩,

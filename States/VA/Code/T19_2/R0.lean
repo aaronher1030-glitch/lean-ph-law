@@ -67,6 +67,7 @@ import States.VA.Code.T6_2.S2
 import States.VA.Code.T8_01.S1
 import States.VA.Code.T8_01.S2
 import States.VA.Code.T9_1.S0
+import States.VA.Const.TI.S0
 
 namespace States.VA.Code.T19_2.Refs0
 open UsLaw States.VA.Code
@@ -1094,6 +1095,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s19.2-265.6», "A", some 0⟩, ⟨«s19.2-11.01», "", none⟩⟩,
   ⟨⟨«s19.2-266.2», "A", some 0⟩, ⟨«s19.2-243», "", none⟩⟩,
   ⟨⟨«s19.2-266.2», "C", some 5⟩, ⟨«s19.2-230», "", none⟩⟩,
+  ⟨⟨«s19.2-266.2», "A", some 0⟩, ⟨States.VA.Const.TI.«s8», "", none⟩⟩,
   ⟨⟨«s19.2-266.2», "B", some 4⟩, ⟨«s19.2-266.2», "A/ii", some 2⟩⟩,
   ⟨⟨«s19.2-266.2», "D", some 6⟩, ⟨«s19.2-266.2», "A", some 0⟩⟩,
   ⟨⟨«s19.2-266.4», "A", some 0⟩, ⟨«s19.2-159», "", none⟩⟩,
@@ -1174,11 +1176,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s19.2-271.2», "", none⟩, ⟨T18_2.«s18.2-370», "", none⟩⟩,
   ⟨⟨«s19.2-271.2», "", none⟩, ⟨T18_2.«s18.2-371», "", none⟩⟩,
   ⟨⟨«s19.2-271.2», "", none⟩, ⟨«s19.2-271.2», "i", some 0⟩⟩,
-  ⟨⟨«s19.2-271.2», "", none⟩, ⟨«s19.2-271.2», "ii", some 1⟩⟩,
-  ⟨⟨«s19.2-271.2», "", none⟩, ⟨«s19.2-271.2», "iii", some 2⟩⟩]
+  ⟨⟨«s19.2-271.2», "", none⟩, ⟨«s19.2-271.2», "ii", some 1⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s19.2-271.2», "", none⟩, ⟨«s19.2-271.2», "iii", some 2⟩⟩,
   ⟨⟨«s19.2-271.4», "A", some 0⟩, ⟨T32_1.«s32.1-111.3», "A/13", some 13⟩⟩,
   ⟨⟨«s19.2-271.4», "A", some 0⟩, ⟨T2_2.«s2.2-3700», "", none⟩⟩,
   ⟨⟨«s19.2-271.4», "B", some 1⟩, ⟨«s19.2-271.4», "A", some 0⟩⟩,
@@ -1297,8 +1299,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s19.2-299», "B", some 4⟩, ⟨«s19.2-299», "A", some 0⟩⟩,
   ⟨⟨«s19.2-299», "C", some 7⟩, ⟨«s19.2-299», "A", some 0⟩⟩,
   ⟨⟨«s19.2-299», "D", some 8⟩, ⟨«s19.2-299», "A", some 0⟩⟩,
-  ⟨⟨«s19.2-299.1», "", none⟩, ⟨«s19.2-299», "", none⟩⟩,
-  ⟨⟨«s19.2-299.1», "", none⟩, ⟨«s19.2-11.01», "", none⟩⟩]
+  ⟨⟨«s19.2-299.1», "", none⟩, ⟨«s19.2-299», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.VA.Code.T19_2.Refs0

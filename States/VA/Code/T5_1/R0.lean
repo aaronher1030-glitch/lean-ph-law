@@ -13,6 +13,7 @@ import States.VA.Code.T58_1.S0
 import States.VA.Code.T5_1.S0
 import States.VA.Code.T62_1.S0
 import States.VA.Code.T64_2.S0
+import States.VA.Const.TI.S0
 
 namespace States.VA.Code.T5_1.Refs0
 open UsLaw States.VA.Code
@@ -85,6 +86,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s5.1-30.4», "", none⟩, ⟨T15_2.«s15.2-2659», "", none⟩⟩,
   ⟨⟨«s5.1-30.5», "5", some 11⟩, ⟨«s5.1-30.9», "", none⟩⟩,
   ⟨⟨«s5.1-30.6», "", none⟩, ⟨T62_1.«s62.1-199», "", none⟩⟩,
+  ⟨⟨«s5.1-33», "", none⟩, ⟨States.VA.Const.TI.«s11», "", none⟩⟩,
   ⟨⟨«s5.1-34», "", none⟩, ⟨T25_1.«s25.1-102», "", none⟩⟩,
   ⟨⟨«s5.1-36», "", none⟩, ⟨«s5.1-35», "", none⟩⟩,
   ⟨⟨«s5.1-39», "", none⟩, ⟨«s5.1-2.2», "", none⟩⟩,

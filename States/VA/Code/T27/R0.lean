@@ -1,3 +1,5 @@
+import States.VA.Admin.T12.S8
+import States.VA.Admin.T13.S1
 import States.VA.Code.T10_1.S0
 import States.VA.Code.T10_1.S1
 import States.VA.Code.T18_2.S0
@@ -96,6 +98,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s27-97», "", none⟩, ⟨T36.«s36-99.3», "", none⟩⟩,
   ⟨⟨«s27-98», "", none⟩, ⟨«s27-6.1», "", none⟩⟩,
   ⟨⟨«s27-98», "", none⟩, ⟨T36.«s36-108», "", none⟩⟩,
+  ⟨⟨«s27-98», "", none⟩, ⟨States.VA.Admin.T13.«s5-52-70», "", none⟩⟩,
+  ⟨⟨«s27-98», "", none⟩, ⟨States.VA.Admin.T12.«s5-31-10», "", none⟩⟩,
   ⟨⟨«s27-98.2», "", none⟩, ⟨T19_2.«s19.2-54», "", none⟩⟩,
   ⟨⟨«s27-99», "", none⟩, ⟨«s27-98», "", none⟩⟩,
   ⟨⟨«s27-99», "", none⟩, ⟨T9_1.«s9.1-207», "", none⟩⟩,

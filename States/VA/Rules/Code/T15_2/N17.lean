@@ -641,10 +641,15 @@ noncomputable def c_s15_2_823 : Coverage :=
     ⟨⟨x53, "5", some 4⟩, [], true⟩,
     ⟨⟨x53, "6", some 5⟩, [], true⟩,
     ⟨⟨x53, "7", some 6⟩, [], true⟩,
-    ⟨⟨x53, "_1", some 7⟩, [⟨.power, "board", "establish specified additional departments and commissions or other necessary ones", [], [], "", "", "", [], "may establish any of the following"⟩,
+    ⟨⟨x53, "_1", some 7⟩, [⟨.power, "board", "establish specified additional departments and commissions or other necessary ones", [], [], "", "", "", [⟨x53, "_1/1", some 8⟩, ⟨x53, "_1/2", some 9⟩, ⟨x53, "_1/3", some 10⟩, ⟨x53, "_1/4", some 11⟩, ⟨x53, "_1/5", some 12⟩], "may establish any of the following"⟩,
         ⟨.duty, "board", "assign unassigned activity to appropriate department", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "board", "reassign, transfer or combine any county functions, activities or departments", [], [], "", "", "", [], ""⟩], true⟩],
-    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+        ⟨.power, "board", "reassign, transfer or combine any county functions, activities or departments", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x53, "_1/1", some 8⟩, [], true⟩,
+    ⟨⟨x53, "_1/2", some 9⟩, [], true⟩,
+    ⟨⟨x53, "_1/3", some 10⟩, [], true⟩,
+    ⟨⟨x53, "_1/4", some 11⟩, [], true⟩,
+    ⟨⟨x53, "_1/5", some 12⟩, [], true⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
 
 noncomputable def c_s15_2_824 : Coverage :=
   ⟨x54, [

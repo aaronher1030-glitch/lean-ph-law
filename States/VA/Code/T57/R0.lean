@@ -19,6 +19,7 @@ import States.VA.Code.T64_2.S0
 import States.VA.Code.T64_2.S2
 import States.VA.Code.T6_2.S1
 import States.VA.Code.T8_01.S1
+import States.VA.Const.TI.S0
 
 namespace States.VA.Code.T57.Refs0
 open UsLaw States.VA.Code
@@ -27,6 +28,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s57-2», "", none⟩, ⟨«s57-1», "", none⟩⟩,
   ⟨⟨«s57-2.02», "A/_2", some 2⟩, ⟨«s57-1», "", none⟩⟩,
   ⟨⟨«s57-2.02», "C", some 9⟩, ⟨«s57-1», "", none⟩⟩,
+  ⟨⟨«s57-2.02», "A/_2", some 2⟩, ⟨States.VA.Const.TI.«s16», "", none⟩⟩,
   ⟨⟨«s57-2.02», "C", some 9⟩, ⟨«s57-2.02», "C/ii", some 11⟩⟩,
   ⟨⟨«s57-5», "", none⟩, ⟨T2_2.«s2.2-1155», "", none⟩⟩,
   ⟨⟨«s57-7.1», "", none⟩, ⟨«s57-8», "", none⟩⟩,
@@ -142,11 +144,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s57-61.1», "B", some 1⟩, ⟨«s57-55.2», "", none⟩⟩,
   ⟨⟨«s57-61.1», "B", some 1⟩, ⟨«s57-57», "", none⟩⟩,
   ⟨⟨«s57-61.1», "B", some 1⟩, ⟨«s57-66», "", none⟩⟩,
-  ⟨⟨«s57-61.1», "B", some 1⟩, ⟨T2_2.«s2.2-4019», "", none⟩⟩,
-  ⟨⟨«s57-61.1», "B", some 1⟩, ⟨T2_2.«s2.2-4000», "", none⟩⟩]
+  ⟨⟨«s57-61.1», "B", some 1⟩, ⟨T2_2.«s2.2-4019», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s57-61.1», "B", some 1⟩, ⟨T2_2.«s2.2-4000», "", none⟩⟩,
   ⟨⟨«s57-61.1», "C", some 4⟩, ⟨«s57-49», "", none⟩⟩,
   ⟨⟨«s57-61.1», "C", some 4⟩, ⟨«s57-61», "", none⟩⟩,
   ⟨⟨«s57-61.1», "C", some 4⟩, ⟨«s57-54», "", none⟩⟩,

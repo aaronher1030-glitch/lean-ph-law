@@ -738,7 +738,8 @@ noncomputable def c_s33_2_605 : Coverage :=
 
 noncomputable def c_s33_2_606 : Coverage :=
   ⟨x57, [
-    ⟨⟨x57, "", none⟩, [], false⟩],
+    ⟨⟨x57, "", none⟩, [⟨.prohibition, "any person", "construct or operate toll bridge over waters", ["erected after March 19, 1928"], ["permit obtained from Board"], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "grant or withhold permit or prescribe terms", [], ["terms provided in chapter"], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
 noncomputable def c_s33_2_607 : Coverage :=
