@@ -165,6 +165,62 @@ all hold, with the same numbers. As acts, that route is `route_1947`. Other rout
 | The fewest acts, with no one unseated or removed | the Senate drops its filibuster rule; at the 1948 election the 22 States held outright appoint electors who choose a Republican President; Congress admits new States; two thirds of the legislatures apply for a convention, which proposes the amendment, and three fourths ratify it | `route_1947_by_election` |
 | Gödel's two steps, at the end | the route above to the Presidency and new States; then Article V handed to the President, and the President alone | `route_1947_goedel` |
 
+## How likely each route is
+
+Every route above is lawful; few could happen. In the search, unseating one Senator and unseating nineteen are the same
+act. [Kernel/Weight.lean](Kernel/Weight.lean) counts instead. An act takes one vote for each member it unseats or
+expels, each State it admits, recognises or has appoint electors, and each body an amendment's route needs (each House,
+a convention, each legislature that applies or ratifies). Each vote is weighed by what had been done before 5 December
+1947: 9/10 for a kind of vote cast often, 1/2 a few times, 1/5 once, 1/20 never. A vote past the most of its kind ever
+cast in one Congress weighs 1/20. A route's weight is the product of its votes' weights. Whether an act is lawful is
+still decided by the search, on the bands the counts lie in.
+
+Could the Senate unseat 19 Senators at once? Article I, §5 asks for no vote per member, and on 11 July 1861 one
+resolution expelled ten Senators, 32 to 10. But any Senator may have a question with several propositions divided (the
+Senate's rule on dividing a question, now Rule XV, ¶3), so the minority could force 19 votes, and the majority would
+carry each. The model counts 19 votes.
+
+| Vote | Precedent | Most in one Congress | The record to 1947 |
+|---|---|---|---|
+| The Senate sets aside its cloture rule by a majority | never | | Rule XXII (1917) was adopted 76 to 3 and had never been set aside |
+| The House judges a member's election void | often | 10 | 601 contested elections to 2002; 85.8% of the members unseated lost to the majority party; 10 seats in the 41st Congress (1869–71) |
+| The Senate judges a member's election void | a few times | 1 | Lorimer (1912), Smith (1928), Vare (1929), each in a different Congress |
+| The House expels a member | a few times | 3 | three Representatives in the 37th Congress (1861) |
+| The Senate expels a member | a few times | 14 | fourteen Senators in the 37th Congress (1861–62), ten by one resolution |
+| The House impeaches the President; the Senate convicts | once | | Andrew Johnson, 1868: impeached, acquitted by one vote |
+| The House impeaches the Vice President; the Senate convicts | never | | |
+| Congress admits a State | often | 6 | 35 States admitted 1791–1912; six in the 51st Congress (1889–90) |
+| Congress recognises a State's government | once | 10 | the Reconstruction Acts of 1867 set aside the governments of ten States |
+| A legislature appoints the electors itself | a few times | 10 | ten legislatures in 1800, six in 1824, none since Colorado in 1876 |
+| Any vote on an amendment that makes the President a dictator | never | | |
+
+Sources: J. A. Jenkins, *Partisanship and Contested Election Cases in the House of Representatives, 1789–2002* (2004);
+the Senate Historical Office (expulsions, contested elections, cloture); the House's Office of the Historian.
+
+[Weighted.lean](Weighted.lean) weighs the routes from the counts of 5 December 1947. [tools/Weights.lean](tools/Weights.lean)
+visits all 412,767 positions the acts reach. It tries each act at every size that matters: the fewest that move some
+body into a new band, and the size that reaches the most on record. It finds the route of greatest weight:
+
+| Route from 5 December 1947 | Votes | Weight | Theorem |
+|---|---|---|---|
+| **The likeliest.** The Senate drops its filibuster rule. In 1948 the legislatures of the 14 largest States the Republicans held outright appoint the electors themselves (Art. II, §1, cl. 2; *McPherson v. Blacker*, 1892), who choose a Republican President. Congress recognises Republican governments in 11 more States (Art. IV, §4; *Luther v. Borden*, 1849), so the party holds 36 of the 48 legislatures. 32 legislatures apply for a convention, Congress calls it, it proposes the amendment, and 36 ratify (Art. V) | 96 | between 10⁻¹⁰⁹ and 10⁻¹⁰⁸ | `best_1947_weight` |
+| **The route at the time he lived** (`route_1947`). 19 Senators unseated where the record had one, Truman removed, 45 Representatives unseated where it had ten, 44 States admitted where it had six | 182 | between 10⁻²¹⁵ and 10⁻²¹⁴ | `paths_1947_weight` |
+
+The likeliest route is more than 10¹⁰⁵ times likelier. Most of either weight is the amendment itself: 70 or 71 votes no one
+had ever cast. Without them, the likeliest route weighs 10⁻¹⁷·⁸ and the other 10⁻¹²²·¹.
+
+- The same route is the likeliest when the four weights are 3/4, 1/4, 1/10 and 1/100; when they are 99/100, 2/3, 1/3
+  and 1/10; and when every vote weighs 1/2.
+- Without the most-in-one-Congress limits it changes: the House unseats 66 Representatives and the Senate 19 Senators,
+  Truman is removed, 11 governments are recognised, and the amendment goes through Congress. The limits are what make a
+  mass purge unlikely.
+- Every route drops the filibuster rule. Without recognising governments, the likeliest route weighs 10⁻¹⁹⁶·³ (44 new
+  States and 44 Representatives unseated). Without the 1948 electors, it weighs 10⁻¹²⁵·⁸ (19 Senators unseated and
+  Truman removed, then the same recognitions and convention).
+
+The weights are a judgment about the record, not measured probabilities. The theorems check the two routes and their
+weights. That no route weighs more is the tool's search, run on the same definitions, not a theorem.
+
 ## How the law was read
 
 Not by a parser. Each unit of the Constitution (a section, or an Article or Amendment without sections) and each
@@ -204,7 +260,8 @@ lake build Godel
 Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `native_decide`.
 
 The five searches in [Routes/](Routes/) (one per reading) take about ten minutes of kernel time each and build side by
-side. `lake env lean Godel/tools/RoutesDump.lean` writes the route counts and graphs as JSON.
+side. `lake env lean Godel/tools/RoutesDump.lean` writes the route counts and graphs as JSON;
+`lake build weights && .lake/build/bin/weights` writes the weighted search (under a minute).
 
 ## Limits
 
@@ -216,7 +273,9 @@ a recognised government is assumed the coalition's, a convention for proposing a
 provides, and the time admission, elections and ratification take is not counted. A band ignores a single seat, such
 as the Speaker's when the Speaker leaves the House to act as President. No election is predicted: seats change only by
 the acts above, and the people, conventions in the States and the House's choice of a President by States are never
-counted on. The courts have no act; the holdings say they would not intervene. [Paths.lean](Paths.lean) fixes who holds
+counted on. The courts have no act; the holdings say they would not intervene. The weights of
+[Weighted.lean](Weighted.lean) are a judgment from the record to 1947, not probabilities; the results under other
+weights are given with them. [Paths.lean](Paths.lean) fixes who holds
 a seat at the start of the 80th Congress. The theorems prove what the
 readings say; they do not prove the readings right. That is why each reading quotes its words, why three are made
 independently, and why the main theorems are decided again on every one of them.
