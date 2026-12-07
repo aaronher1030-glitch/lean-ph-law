@@ -1,5 +1,6 @@
 import States.DE.Faults.Circular.F0
 import States.DE.Faults.CompilerFlagged.F0
+import States.DE.Faults.ConflictingDefinition.F0
 import States.DE.Faults.Contradiction.F0
 import States.DE.Faults.DanglingRef.F0
 import States.DE.Faults.DanglingRef.F1

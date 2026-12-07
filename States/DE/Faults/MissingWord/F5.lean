@@ -14,8 +14,6 @@ import States.DE.Code.T9.S3
 namespace States.DE.Faults.MissingWord.F5
 open UsLaw
 
-/-- /us/de/code/t6/s4610/c: The clause "agreement, the shall refer the matter" omits the subject noun ("Division") after "the". -/
-noncomputable def f_Rae02b85274eb : Fault := { id := "Rae02b85274eb", kind := .missingWord, site := ⟨States.DE.Code.T6.«s4610», "c", some 26⟩, words := "agreement, the shall refer the matter", evidence := .reading "agreement, the shall refer the matter" "The clause \"agreement, the shall refer the matter\" omits the subject noun (\"Division\") after \"the\".", note := "The clause \"agreement, the shall refer the matter\" omits the subject noun (\"Division\") after \"the\"." }
 /-- /us/de/code/t6/s4903/d/2: The phrase "shall not be effect" omits the preposition "in" between "be" and "effect". -/
 noncomputable def f_R17c8c0997e65 : Fault := { id := "R17c8c0997e65", kind := .missingWord, site := ⟨States.DE.Code.T6.«s4903», "d/2", some 26⟩, words := "audit a claim shall not be effect", evidence := .reading "audit a claim shall not be effect" "The phrase \"shall not be effect\" omits the preposition \"in\" between \"be\" and \"effect\".", note := "The phrase \"shall not be effect\" omits the preposition \"in\" between \"be\" and \"effect\"." }
 /-- /us/de/code/t6/s73-302/c: The preposition "with" is missing in "terminates the investment adviser representative’s connection an investment adviser". -/
@@ -64,9 +62,9 @@ noncomputable def f_R01e85da7de85 : Fault := { id := "R01e85da7de85", kind := .m
 noncomputable def f_Rbf7572f1f9f4 : Fault := { id := "Rbf7572f1f9f4", kind := .missingWord, site := ⟨States.DE.Code.T9.«s8345», "h", some 11⟩, words := "cause action to force, mandate, or otherwise require the Office of Finance conduct", evidence := .reading "cause action to force, mandate, or otherwise require the Office of Finance conduct" "The phrase \"private cause action\" omits \"of\" and \"require the Office of Finance conduct\" omits \"to\".", note := "The phrase \"private cause action\" omits \"of\" and \"require the Office of Finance conduct\" omits \"to\"." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_Rae02b85274eb, f_R17c8c0997e65, f_Rf9f764850847, f_R17ddfbf7df28, f_R764943a2af65, f_R0df71385f950, f_R555f48f9e2f4, f_R5ef2eb684bee, f_R653af580b203, f_R649d937610d8].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_R5c9d45442407, f_R047ed23d42f5, f_Rc194c81ff8d2, f_R2ff84420dd82, f_Rd4d438259ded, f_R0d3aed56f3e6, f_R8ea90a9e7870, f_R9a87f8b91f94, f_Rfa8641072e60, f_R8db883c0ec18].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_Rfd23b09ef003, f_R47f7f386f303, f_R01e85da7de85, f_Rbf7572f1f9f4].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_Rae02b85274eb, f_R17c8c0997e65, f_Rf9f764850847, f_R17ddfbf7df28, f_R764943a2af65, f_R0df71385f950, f_R555f48f9e2f4, f_R5ef2eb684bee, f_R653af580b203, f_R649d937610d8, f_R5c9d45442407, f_R047ed23d42f5, f_Rc194c81ff8d2, f_R2ff84420dd82, f_Rd4d438259ded, f_R0d3aed56f3e6, f_R8ea90a9e7870, f_R9a87f8b91f94, f_Rfa8641072e60, f_R8db883c0ec18, f_Rfd23b09ef003, f_R47f7f386f303, f_R01e85da7de85, f_Rbf7572f1f9f4]
+theorem ok0 : [f_R17c8c0997e65, f_Rf9f764850847, f_R17ddfbf7df28, f_R764943a2af65, f_R0df71385f950, f_R555f48f9e2f4, f_R5ef2eb684bee, f_R653af580b203, f_R649d937610d8, f_R5c9d45442407].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_R047ed23d42f5, f_Rc194c81ff8d2, f_R2ff84420dd82, f_Rd4d438259ded, f_R0d3aed56f3e6, f_R8ea90a9e7870, f_R9a87f8b91f94, f_Rfa8641072e60, f_R8db883c0ec18, f_Rfd23b09ef003].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_R47f7f386f303, f_R01e85da7de85, f_Rbf7572f1f9f4].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_R17c8c0997e65, f_Rf9f764850847, f_R17ddfbf7df28, f_R764943a2af65, f_R0df71385f950, f_R555f48f9e2f4, f_R5ef2eb684bee, f_R653af580b203, f_R649d937610d8, f_R5c9d45442407, f_R047ed23d42f5, f_Rc194c81ff8d2, f_R2ff84420dd82, f_Rd4d438259ded, f_R0d3aed56f3e6, f_R8ea90a9e7870, f_R9a87f8b91f94, f_Rfa8641072e60, f_R8db883c0ec18, f_Rfd23b09ef003, f_R47f7f386f303, f_R01e85da7de85, f_Rbf7572f1f9f4]
 
 end States.DE.Faults.MissingWord.F5
