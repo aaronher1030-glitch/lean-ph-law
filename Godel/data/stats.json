@@ -1,0 +1,82 @@
+{
+ "units": 58,
+ "provisions": 278,
+ "agreement": {
+  "0/3": 0,
+  "1/3": 6,
+  "2/3": 6,
+  "3/3": 46
+ },
+ "final_from": {
+  "agreement": 52,
+  "reconciled": 6
+ },
+ "repairs": 0,
+ "failed_samples": 0,
+ "stand_in": {
+  "1": [],
+  "2": [],
+  "3": []
+ },
+ "holdings": {
+  "hollingsworth": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".noPresentment"
+   ]
+  },
+  "hawke": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".congressChoosesMode",
+    ".legislatureIsAssembly",
+    ".legislatureIsAssembly"
+   ]
+  },
+  "prohibition": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".other",
+    ".ofMembersPresent",
+    ".legislatureIsAssembly",
+    ".noImpliedLimits"
+   ]
+  },
+  "dillon": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".reasonableTime",
+    ".reasonableTime",
+    ".effectiveOnRatification"
+   ]
+  },
+  "leser": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".noImpliedLimits",
+    ".legislatureIsAssembly",
+    ".certificateConclusive"
+   ]
+  },
+  "sprague": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".congressChoosesMode"
+   ]
+  },
+  "coleman": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".politicalQuestion",
+    ".politicalQuestion"
+   ]
+  }
+ }
+}

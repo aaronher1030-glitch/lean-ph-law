@@ -120,7 +120,7 @@ for k in range(k_max):
         s = r["samples"][k] if k < len(r["samples"]) else {}
         hs = s["reading"]["holdings"] if s.get("ok") else r["final"]["holdings"]
         parts.append("[" + ", ".join(one_line(h["lean"]) for h in hs) + "]")
-    body.append(f"\n/-- Every holding, as the {k + 1}th independent reading of each opinion gave it. -/")
+    body.append(f"\n/-- Every holding, as independent reading {k + 1} of each opinion gave it. -/")
     body.append(f"def sample{k + 1} : List Doctrine := " + " ++ ".join(parts))
 body.append("\nend Godel.Holdings1947\n")
 (L / "Holdings.lean").write_text("\n".join(body), encoding="utf-8", newline="\n")

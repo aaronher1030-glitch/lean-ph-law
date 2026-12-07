@@ -101,6 +101,17 @@ A fault found in reading saw one section at a time: an undefined term may be def
 conflicting definition may apply to a narrower scope than it seems. The screening notes on the logic faults mark the
 cases the official text itself makes doubtful; they are not a second proof.
 
+## Gödel's loophole
+
+[Godel/](Godel/): the "inner contradiction" Kurt Gödel said in 1947 he had found in the Constitution, by which the
+republic could lawfully become a dictatorship, proved in Lean against the law in force on 5 December 1947, the day of
+his citizenship hearing. Under every reading that law leaves open, one amendment made by Article V's own route hands the
+power to amend to the President alone, and the President alone then lawfully amends the Constitution into a
+dictatorship that no one else can lawfully undo. The first amendment needs 146 Representatives, 33 Senators and the
+legislatures of 36 States, and no vote of the people. The Constitution and the Supreme Court's holdings on amendment
+are read into Lean by a machine-learned formaliser, not a parser, three independent readings per unit, and the main
+theorems are decided again on each.
+
 ## More
 
 - [Blog post](https://lexifina.com/blog/logical-errors-in-us-law): the logic faults found while writing US federal law in Lean, and what it would take to fix them
