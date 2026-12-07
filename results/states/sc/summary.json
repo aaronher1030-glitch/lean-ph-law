@@ -1,49 +1,193 @@
 {
  "state": "sc",
  "name": "South Carolina",
- "sections": 31386,
- "sections_in_force": 30794,
- "subdivisions": 117398,
- "references_proved": 27467,
- "references_section_level": 173,
- "rules": 0,
- "faults": 10,
+ "sections": 38076,
+ "sections_in_force": 36584,
+ "subdivisions": 173264,
+ "references_proved": 43331,
+ "references_section_level": 327,
+ "rules": 241846,
+ "faults": 2716,
  "by_family": {
-  "reference": 0,
-  "structure": 8,
-  "text": 2,
-  "logic": 0,
-  "currency": 0
+  "reference": 1284,
+  "structure": 87,
+  "text": 1078,
+  "logic": 81,
+  "currency": 186
  },
  "by_basis": {
-  "proved": 6,
-  "mechanical": 4,
-  "reading": 0
+  "proved": 1234,
+  "mechanical": 93,
+  "reading": 1389
  },
  "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 53
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 133
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 26
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 14
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 23
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 9
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 544
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 572
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 55
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 40
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 53
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 3
+  },
   {
    "family": "structure",
    "kind": "designationGap",
    "basis": "proved",
-   "count": 1
+   "count": 32
   },
   {
    "family": "structure",
-   "kind": "unbalancedParens",
-   "basis": "mechanical",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 4
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
    "count": 2
   },
   {
    "family": "structure",
    "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 11
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
    "basis": "proved",
-   "count": 5
+   "count": 33
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 16
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 163
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 194
   },
   {
    "family": "text",
    "kind": "typo",
    "basis": "mechanical",
-   "count": 2
+   "count": 9
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 696
   }
  ],
  "sources": [
@@ -61,12 +205,20 @@
    "format": "docx",
    "fetched": "2026-12-07",
    "notes": "Constitution of South Carolina, one Word file per article"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://github.com/lexifina/united-states-south-carolina-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "commit": "a15a17ca3bb29c0d30eeae3567548122bf713336",
+   "notes": "South Carolina Code of Regulations (Legislative Council) as kept in the global-law repository united-states-south-carolina-law: the text of the chapter PDFs, lines joined"
   }
  ],
  "gaps": [
   {
    "corpus": "admin",
-   "why": "the South Carolina Code of Regulations is published only as one PDF per chapter (scstatehouse.gov/coderegs; the chapter HTML pages return 404)"
+   "why": "64 pages of the official chapter PDFs are images: maps (chapter 30, 30 pages), drawings (chapter 79, 16; chapter 63, 1) and the select mortality factor tables of the chapter 69 appendix (17 pages of figures, printed sideways); they are left out"
   }
  ]
 }

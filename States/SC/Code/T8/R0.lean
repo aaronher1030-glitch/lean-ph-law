@@ -1,3 +1,4 @@
+import States.SC.Admin.T19.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T1.S1
 import States.SC.Code.T11.S0
@@ -49,6 +50,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s8-9-20», "", none⟩, ⟨T15.«s15-63-140», "", none⟩⟩,
   ⟨⟨«s8-11-17», "", none⟩, ⟨«s8-11-15», "", none⟩⟩,
   ⟨⟨«s8-11-20», "", none⟩, ⟨«s8-3-30», "", none⟩⟩,
+  ⟨⟨«s8-11-35», "E", some 4⟩, ⟨States.SC.Admin.T19.«s19-707.02», "", none⟩⟩,
   ⟨⟨«s8-11-35», "E", some 4⟩, ⟨«s8-13-750», "", none⟩⟩,
   ⟨⟨«s8-11-41», "", none⟩, ⟨«s8-11-40», "", none⟩⟩,
   ⟨⟨«s8-11-60», "", none⟩, ⟨States.SC.Const.TXV.«s3», "", none⟩⟩,
@@ -147,11 +149,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s8-13-740», "A/6", some 11⟩, ⟨«s8-13-740», "A/5", some 10⟩⟩,
   ⟨⟨«s8-13-740», "A/6/c", some 14⟩, ⟨T1.«s1-23-310», "", none⟩⟩,
   ⟨⟨«s8-13-740», "A/7", some 15⟩, ⟨«s8-13-740», "A/1", some 1⟩⟩,
-  ⟨⟨«s8-13-740», "A/8", some 19⟩, ⟨«s8-13-700», "B", some 1⟩⟩,
-  ⟨⟨«s8-13-740», "B", some 21⟩, ⟨«s8-13-740», "A/2/c", some 5⟩⟩]
+  ⟨⟨«s8-13-740», "A/8", some 19⟩, ⟨«s8-13-700», "B", some 1⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s8-13-740», "B", some 21⟩, ⟨«s8-13-740», "A/2/c", some 5⟩⟩,
   ⟨⟨«s8-13-740», "C", some 22⟩, ⟨«s8-13-740», "A/2/c", some 5⟩⟩,
   ⟨⟨«s8-13-745», "A", some 0⟩, ⟨T1.«s1-23-310», "", none⟩⟩,
   ⟨⟨«s8-13-745», "B", some 1⟩, ⟨T1.«s1-23-310», "", none⟩⟩,
@@ -270,11 +272,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s8-17-380», "", none⟩, ⟨«s8-17-370», "10", some 9⟩⟩,
   ⟨⟨«s8-21-310», "B/8", some 22⟩, ⟨T58.«s58-37-50», "", none⟩⟩,
   ⟨⟨«s8-21-310», "B/16", some 30⟩, ⟨T15.«s15-11-40», "", none⟩⟩,
-  ⟨⟨«s8-21-310», "C/1", some 34⟩, ⟨T14.«s14-1-204», "B/1", some 8⟩⟩,
-  ⟨⟨«s8-21-310», "C/9", some 42⟩, ⟨T29.«s29-5-23», "", none⟩⟩]
+  ⟨⟨«s8-21-310», "C/1", some 34⟩, ⟨T14.«s14-1-204», "B/1", some 8⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s8-21-310», "C/9", some 42⟩, ⟨T29.«s29-5-23», "", none⟩⟩,
   ⟨⟨«s8-21-760», "", none⟩, ⟨«s8-21-765», "", none⟩⟩,
   ⟨⟨«s8-21-770», "B/6", some 3⟩, ⟨T62.«s62-5-420», "", none⟩⟩,
   ⟨⟨«s8-21-770», "C/1", some 5⟩, ⟨T62.«s62-2-901», "", none⟩⟩,

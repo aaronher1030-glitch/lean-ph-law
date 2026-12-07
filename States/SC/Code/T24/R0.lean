@@ -1,3 +1,4 @@
+import States.SC.Admin.T33.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T14.S0
 import States.SC.Code.T16.S0
@@ -81,6 +82,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s24-5-175», "C/1", some 3⟩, ⟨T17.«s17-28-300», "", none⟩⟩,
   ⟨⟨«s24-5-175», "C/2", some 4⟩, ⟨T17.«s17-28-300», "", none⟩⟩,
   ⟨⟨«s24-7-110», "", none⟩, ⟨«s24-13-80», "", none⟩⟩,
+  ⟨⟨«s24-7-155», "", none⟩, ⟨States.SC.Admin.T33.«s33-1», "", none⟩⟩,
   ⟨⟨«s24-13-100», "", none⟩, ⟨T16.«s16-1-10», "D", some 12⟩⟩,
   ⟨⟨«s24-13-125», "A", some 0⟩, ⟨«s24-13-100», "", none⟩⟩,
   ⟨⟨«s24-13-125», "A", some 0⟩, ⟨«s24-3-20», "", none⟩⟩,
@@ -137,11 +139,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s24-13-650», "B", some 1⟩, ⟨T16.«s16-11-330», "B", some 1⟩⟩,
   ⟨⟨«s24-13-650», "B", some 1⟩, ⟨T16.«s16-1-60», "", none⟩⟩,
   ⟨⟨«s24-13-650», "B", some 1⟩, ⟨«s24-13-650», "A", some 0⟩⟩,
-  ⟨⟨«s24-13-660», "C", some 2⟩, ⟨«s24-13-660», "A", some 0⟩⟩,
-  ⟨⟨«s24-13-710», "", none⟩, ⟨T16.«s16-1-60», "", none⟩⟩]
+  ⟨⟨«s24-13-660», "C", some 2⟩, ⟨«s24-13-660», "A", some 0⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s24-13-710», "", none⟩, ⟨T16.«s16-1-60», "", none⟩⟩,
   ⟨⟨«s24-13-710», "", none⟩, ⟨«s24-13-100», "", none⟩⟩,
   ⟨⟨«s24-13-710», "", none⟩, ⟨T16.«s16-3-654», "", none⟩⟩,
   ⟨⟨«s24-13-710», "", none⟩, ⟨T16.«s16-3-655», "C", some 6⟩⟩,
@@ -260,11 +262,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s24-21-920», "", none⟩, ⟨«s24-21-910», "", none⟩⟩,
   ⟨⟨«s24-21-990», "4", some 3⟩, ⟨T16.«s16-13-210», "", none⟩⟩,
   ⟨⟨«s24-21-1110», "E", some 4⟩, ⟨«s24-21-1120», "", none⟩⟩,
-  ⟨⟨«s24-21-1110», "K", some 10⟩, ⟨«s24-21-1160», "", none⟩⟩,
-  ⟨⟨«s24-21-1110», "M", some 12⟩, ⟨«s24-21-1120», "", none⟩⟩]
+  ⟨⟨«s24-21-1110», "K", some 10⟩, ⟨«s24-21-1160», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s24-21-1110», "M", some 12⟩, ⟨«s24-21-1120», "", none⟩⟩,
   ⟨⟨«s24-21-1130», "8", some 7⟩, ⟨«s24-21-1120», "F", some 8⟩⟩,
   ⟨⟨«s24-21-1130», "13", some 12⟩, ⟨«s24-21-1180», "", none⟩⟩,
   ⟨⟨«s24-21-1170», "C", some 5⟩, ⟨«s24-21-1200», "B", some 7⟩⟩,

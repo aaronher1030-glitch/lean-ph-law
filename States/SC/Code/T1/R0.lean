@@ -1,3 +1,4 @@
+import States.SC.Admin.T19.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T1.S1
 import States.SC.Code.T10.S0
@@ -152,6 +153,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s1-11-560», "B", some 1⟩, ⟨«s1-11-550», "", none⟩⟩,
   ⟨⟨«s1-11-560», "D", some 3⟩, ⟨«s1-11-560», "C", some 2⟩⟩,
   ⟨⟨«s1-11-560», "E", some 4⟩, ⟨«s1-11-550», "", none⟩⟩,
+  ⟨⟨«s1-11-590», "", none⟩, ⟨States.SC.Admin.T19.«s19-103», "", none⟩⟩,
   ⟨⟨«s1-11-703», "8", some 7⟩, ⟨«s1-11-707», "", none⟩⟩,
   ⟨⟨«s1-11-703», "15", some 14⟩, ⟨«s1-11-705», "", none⟩⟩,
   ⟨⟨«s1-11-705», "G/2", some 8⟩, ⟨States.SC.Const.TX.«s16», "", none⟩⟩,
@@ -162,11 +164,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s1-11-707», "I", some 10⟩, ⟨«s1-11-707», "H", some 9⟩⟩,
   ⟨⟨«s1-11-710», "A/2", some 2⟩, ⟨«s1-11-705», "", none⟩⟩,
   ⟨⟨«s1-11-710», "B", some 5⟩, ⟨T9.«s9-1-60», "", none⟩⟩,
-  ⟨⟨«s1-11-710», "C", some 6⟩, ⟨«s1-23-310», "", none⟩⟩,
-  ⟨⟨«s1-11-710», "C", some 6⟩, ⟨«s1-23-320», "", none⟩⟩]
+  ⟨⟨«s1-11-710», "C", some 6⟩, ⟨«s1-23-310», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s1-11-710», "C", some 6⟩, ⟨«s1-23-320», "", none⟩⟩,
   ⟨⟨«s1-11-710», "C", some 6⟩, ⟨«s1-23-380», "", none⟩⟩,
   ⟨⟨«s1-11-710», "D", some 7⟩, ⟨«s1-11-705», "H", some 9⟩⟩,
   ⟨⟨«s1-11-710», "E", some 8⟩, ⟨T38.«s38-71-730», "3", some 15⟩⟩,
@@ -285,11 +287,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s1-23-280», "A/2/b", some 4⟩, ⟨«s1-23-270», "C/1", some 5⟩⟩,
   ⟨⟨«s1-23-280», "A/2/b/ii", some 6⟩, ⟨«s1-23-120», "A", some 0⟩⟩,
   ⟨⟨«s1-23-290», "C/1", some 3⟩, ⟨«s1-23-280», "A/2", some 2⟩⟩,
-  ⟨⟨«s1-23-290», "C/2", some 4⟩, ⟨«s1-23-270», "C", some 4⟩⟩,
-  ⟨⟨«s1-23-290», "C/2", some 4⟩, ⟨«s1-23-280», "A/2", some 2⟩⟩]
+  ⟨⟨«s1-23-290», "C/2", some 4⟩, ⟨«s1-23-270», "C", some 4⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s1-23-290», "C/2", some 4⟩, ⟨«s1-23-280», "A/2", some 2⟩⟩,
   ⟨⟨«s1-23-290», "D", some 6⟩, ⟨«s1-23-290», "B", some 1⟩⟩,
   ⟨⟨«s1-23-290», "D", some 6⟩, ⟨«s1-23-290», "C", some 2⟩⟩,
   ⟨⟨«s1-23-290», "E/2", some 11⟩, ⟨«s1-23-290», "E/1", some 8⟩⟩,

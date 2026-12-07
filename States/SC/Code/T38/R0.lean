@@ -1,3 +1,4 @@
+import States.SC.Admin.T69.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T1.S1
 import States.SC.Code.T15.S2
@@ -689,6 +690,7 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s38-13-1000», "B", some 4⟩, ⟨«s38-13-10», "", none⟩⟩,
   ⟨⟨«s38-13-1010», "3", some 2⟩, ⟨«s38-21-10», "", none⟩⟩,
   ⟨⟨«s38-13-1010», "4", some 3⟩, ⟨«s38-1-20», "", none⟩⟩,
+  ⟨⟨«s38-13-1040», "B", some 1⟩, ⟨States.SC.Admin.T69.«s69-80», "", none⟩⟩,
   ⟨⟨«s38-13-1050», "A", some 0⟩, ⟨T30.«s30-4-10», "", none⟩⟩,
   ⟨⟨«s38-13-1050», "C/1", some 3⟩, ⟨«s38-21-285», "", none⟩⟩,
   ⟨⟨«s38-13-1050», "C/1", some 3⟩, ⟨«s38-13-1060», "", none⟩⟩,
@@ -751,11 +753,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s38-21-70», "A/1/b", some 3⟩, ⟨«s38-21-70», "A/1/a", some 2⟩⟩,
   ⟨⟨«s38-21-70», "A/6", some 8⟩, ⟨«s38-21-60», "", none⟩⟩,
   ⟨⟨«s38-21-70», "A/7", some 9⟩, ⟨«s38-21-60», "", none⟩⟩,
-  ⟨⟨«s38-21-70», "A/8", some 10⟩, ⟨«s38-21-60», "", none⟩⟩,
-  ⟨⟨«s38-21-70», "A/9", some 11⟩, ⟨«s38-21-60», "", none⟩⟩]
+  ⟨⟨«s38-21-70», "A/8", some 10⟩, ⟨«s38-21-60», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s38-21-70», "A/9", some 11⟩, ⟨«s38-21-60», "", none⟩⟩,
   ⟨⟨«s38-21-70», "A/10", some 12⟩, ⟨«s38-21-60», "", none⟩⟩,
   ⟨⟨«s38-21-70», "A/11", some 13⟩, ⟨«s38-21-60», "", none⟩⟩,
   ⟨⟨«s38-21-70», "A/12", some 14⟩, ⟨«s38-21-60», "", none⟩⟩,
@@ -874,11 +876,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s38-25-310», "", none⟩, ⟨«s38-25-110», "", none⟩⟩,
   ⟨⟨«s38-25-315», "A", some 0⟩, ⟨«s38-25-310», "", none⟩⟩,
   ⟨⟨«s38-25-315», "C", some 2⟩, ⟨«s38-25-315», "B", some 1⟩⟩,
-  ⟨⟨«s38-25-315», "D", some 3⟩, ⟨«s38-25-320», "", none⟩⟩,
-  ⟨⟨«s38-25-315», "D", some 3⟩, ⟨«s38-25-330», "", none⟩⟩]
+  ⟨⟨«s38-25-315», "D", some 3⟩, ⟨«s38-25-320», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s38-25-315», "D", some 3⟩, ⟨«s38-25-330», "", none⟩⟩,
   ⟨⟨«s38-25-315», "D", some 3⟩, ⟨«s38-25-360», "", none⟩⟩,
   ⟨⟨«s38-25-315», "E", some 4⟩, ⟨«s38-25-315», "C", some 2⟩⟩,
   ⟨⟨«s38-25-315», "E", some 4⟩, ⟨«s38-25-315», "D", some 3⟩⟩,
@@ -997,11 +999,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s38-27-640», "b", some 1⟩, ⟨«s38-27-610», "", none⟩⟩,
   ⟨⟨«s38-27-640», "b", some 1⟩, ⟨«s38-27-660», "", none⟩⟩,
   ⟨⟨«s38-27-640», "b", some 1⟩, ⟨«s38-27-640», "a", some 0⟩⟩,
-  ⟨⟨«s38-27-650», "b", some 1⟩, ⟨«s38-27-650», "a", some 0⟩⟩,
-  ⟨⟨«s38-27-910», "a/1", some 1⟩, ⟨«s38-27-310», "", none⟩⟩]
+  ⟨⟨«s38-27-650», "b", some 1⟩, ⟨«s38-27-650», "a", some 0⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s38-27-910», "a/1", some 1⟩, ⟨«s38-27-310», "", none⟩⟩,
   ⟨⟨«s38-27-910», "b", some 7⟩, ⟨«s38-27-910», "a", some 0⟩⟩,
   ⟨⟨«s38-27-910», "d", some 9⟩, ⟨«s38-27-920», "", none⟩⟩,
   ⟨⟨«s38-27-910», "d", some 9⟩, ⟨«s38-27-940», "", none⟩⟩,
@@ -1077,6 +1079,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s38-31-70», "4", some 12⟩, ⟨«s38-31-70», "4", some 12⟩⟩,
   ⟨⟨«s38-31-80», "B/2", some 5⟩, ⟨«s38-2-10», "", none⟩⟩,
   ⟨⟨«s38-31-80», "B/4", some 7⟩, ⟨«s38-31-60», "c/iii", some 12⟩⟩,
+  ⟨⟨«s38-31-80», "B/5", some 8⟩, ⟨States.SC.Admin.T69.«s69-1», "2", some 3⟩⟩,
   ⟨⟨«s38-31-80», "B/5", some 8⟩, ⟨«s38-31-60», "a", some 0⟩⟩,
   ⟨⟨«s38-31-90», "1", some 0⟩, ⟨«s38-31-90», "2", some 1⟩⟩,
   ⟨⟨«s38-33-30», "B/4", some 8⟩, ⟨«s38-33-30», "B/3", some 7⟩⟩,
@@ -1119,12 +1122,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s38-33-190», "", none⟩, ⟨«s38-27-370», "", none⟩⟩,
   ⟨⟨«s38-33-210», "B", some 1⟩, ⟨«s38-33-210», "A", some 0⟩⟩,
   ⟨⟨«s38-33-230», "A", some 0⟩, ⟨«s38-33-180», "", none⟩⟩,
-  ⟨⟨«s38-33-230», "A", some 0⟩, ⟨«s38-33-210», "", none⟩⟩,
-  ⟨⟨«s38-33-250», "", none⟩, ⟨«s38-33-30», "", none⟩⟩,
-  ⟨⟨«s38-33-250», "", none⟩, ⟨«s38-33-90», "", none⟩⟩]
+  ⟨⟨«s38-33-230», "A", some 0⟩, ⟨«s38-33-210», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s38-33-250», "", none⟩, ⟨«s38-33-30», "", none⟩⟩,
+  ⟨⟨«s38-33-250», "", none⟩, ⟨«s38-33-90», "", none⟩⟩,
   ⟨⟨«s38-33-270», "A", some 0⟩, ⟨«s38-33-40», "", none⟩⟩,
   ⟨⟨«s38-33-270», "A", some 0⟩, ⟨«s38-33-170», "B", some 1⟩⟩,
   ⟨⟨«s38-33-270», "A", some 0⟩, ⟨«s38-33-180», "A", some 0⟩⟩,
@@ -1139,6 +1142,8 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s38-38-230», "", none⟩, ⟨«s38-38-50», "A/2", some 2⟩⟩,
   ⟨⟨«s38-38-240», "A", some 0⟩, ⟨«s38-9-200», "", none⟩⟩,
   ⟨⟨«s38-38-240», "B", some 1⟩, ⟨«s38-38-240», "A", some 0⟩⟩,
+  ⟨⟨«s38-38-250», "A", some 0⟩, ⟨States.SC.Admin.T69.«s69-14», "", none⟩⟩,
+  ⟨⟨«s38-38-250», "A/1", some 1⟩, ⟨States.SC.Admin.T69.«s69-14», "", none⟩⟩,
   ⟨⟨«s38-38-260», "", none⟩, ⟨«s38-19-1130», "", none⟩⟩,
   ⟨⟨«s38-38-260», "", none⟩, ⟨«s38-19-1140», "", none⟩⟩,
   ⟨⟨«s38-38-310», "B", some 10⟩, ⟨«s38-38-310», "A", some 0⟩⟩,
@@ -1149,6 +1154,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s38-38-550», "3", some 2⟩, ⟨«s38-38-710», "", none⟩⟩,
   ⟨⟨«s38-38-550», "9", some 8⟩, ⟨«s38-9-20», "", none⟩⟩,
   ⟨⟨«s38-38-550», "10", some 9⟩, ⟨«s38-9-80», "", none⟩⟩,
+  ⟨⟨«s38-38-550», "10", some 9⟩, ⟨States.SC.Admin.T69.«s69-15», "", none⟩⟩,
   ⟨⟨«s38-38-550», "10", some 9⟩, ⟨«s38-9-100», "", none⟩⟩,
   ⟨⟨«s38-38-550», "10", some 9⟩, ⟨«s38-9-110», "", none⟩⟩,
   ⟨⟨«s38-38-550», "21", some 20⟩, ⟨«s38-7-90», "", none⟩⟩,
@@ -1239,12 +1245,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s38-43-720», "5/h", some 12⟩, ⟨«s38-43-720», "5/g", some 11⟩⟩,
   ⟨⟨«s38-43-740», "", none⟩, ⟨«s38-43-730», "A/2", some 6⟩⟩,
   ⟨⟨«s38-43-770», "", none⟩, ⟨«s38-2-10», "", none⟩⟩,
-  ⟨⟨«s38-43-780», "A", some 0⟩, ⟨«s38-7-20», "", none⟩⟩,
-  ⟨⟨«s38-43-780», "B/1", some 5⟩, ⟨«s38-43-780», "A", some 0⟩⟩,
-  ⟨⟨«s38-43-800», "C/3", some 5⟩, ⟨«s38-43-730», "A/1", some 1⟩⟩,
-  ⟨⟨«s38-44-20», "2", some 1⟩, ⟨«s38-1-20», "21", some 24⟩⟩,
-  ⟨⟨«s38-44-20», "3/b", some 8⟩, ⟨«s38-44-20», "3/a", some 3⟩⟩,
-  ⟨⟨«s38-44-40», "4", some 3⟩, ⟨«s38-43-250», "", none⟩⟩]
+  ⟨⟨«s38-43-780», "A", some 0⟩, ⟨«s38-7-20», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.SC.Code.T38.Refs0

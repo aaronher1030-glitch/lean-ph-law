@@ -1,3 +1,4 @@
+import States.SC.Admin.T38.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T11.S0
 import States.SC.Code.T11.S1
@@ -1153,9 +1154,11 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s56-5-4160», "C/3", some 5⟩, ⟨«s56-5-4160», "C/3/2", some 7⟩⟩,
   ⟨⟨«s56-5-4160», "F", some 15⟩, ⟨«s56-5-4160», "", none⟩⟩,
   ⟨⟨«s56-5-4160», "F", some 15⟩, ⟨T58.«s58-23-1120», "", none⟩⟩,
+  ⟨⟨«s56-5-4160», "F", some 15⟩, ⟨States.SC.Admin.T38.«s38-423», "", none⟩⟩,
   ⟨⟨«s56-5-4160», "F", some 15⟩, ⟨«s56-5-4130», "", none⟩⟩,
   ⟨⟨«s56-5-4160», "F", some 15⟩, ⟨«s56-5-4140», "", none⟩⟩,
   ⟨⟨«s56-5-4160», "H", some 17⟩, ⟨T58.«s58-23-1120», "", none⟩⟩,
+  ⟨⟨«s56-5-4160», "H", some 17⟩, ⟨States.SC.Admin.T38.«s38-423», "", none⟩⟩,
   ⟨⟨«s56-5-4160», "K", some 20⟩, ⟨«s56-5-4160», "F", some 15⟩⟩,
   ⟨⟨«s56-5-4170», "G", some 37⟩, ⟨«s56-5-4170», "E", some 35⟩⟩,
   ⟨⟨«s56-5-4220», "", none⟩, ⟨«s56-5-4210», "", none⟩⟩,
@@ -1185,6 +1188,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s56-5-4600», "", none⟩, ⟨«s56-5-4580», "", none⟩⟩,
   ⟨⟨«s56-5-4610», "", none⟩, ⟨«s56-5-4580», "", none⟩⟩,
   ⟨⟨«s56-5-4630», "A", some 0⟩, ⟨«s56-5-4450», "", none⟩⟩,
+  ⟨⟨«s56-5-4630», "A/1", some 1⟩, ⟨States.SC.Admin.T38.«s38-390», "", none⟩⟩,
   ⟨⟨«s56-5-4650», "", none⟩, ⟨«s56-5-4450», "", none⟩⟩,
   ⟨⟨«s56-5-4700», "D", some 3⟩, ⟨«s56-5-4700», "B", some 1⟩⟩,
   ⟨⟨«s56-5-4700», "E", some 4⟩, ⟨«s56-5-2360», "", none⟩⟩,
@@ -1265,10 +1269,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s56-5-5710», "J", some 19⟩, ⟨«s56-5-5710», "D", some 7⟩⟩,
   ⟨⟨«s56-5-5710», "J", some 19⟩, ⟨«s56-5-5710», "E", some 10⟩⟩,
   ⟨⟨«s56-5-5710», "K", some 20⟩, ⟨«s56-5-5710», "E", some 10⟩⟩,
-  ⟨⟨«s56-5-5710», "K", some 20⟩, ⟨«s56-5-5710», "J", some 19⟩⟩,
-  ⟨⟨«s56-5-5810», "c/2", some 4⟩, ⟨«s56-5-4410», "", none⟩⟩,
-  ⟨⟨«s56-5-5850», "D", some 5⟩, ⟨T29.«s29-15-10», "", none⟩⟩,
-  ⟨⟨«s56-5-5850», "D", some 5⟩, ⟨«s56-5-5635», "", none⟩⟩]
+  ⟨⟨«s56-5-5710», "K", some 20⟩, ⟨«s56-5-5710», "J", some 19⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.SC.Code.T56.Refs0

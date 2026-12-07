@@ -1,3 +1,4 @@
+import States.SC.Admin.T120.S0
 import States.SC.Code.T1.S0
 import States.SC.Code.T1.S1
 import States.SC.Code.T19.S0
@@ -17,6 +18,12 @@ namespace States.SC.Code.T40.Refs1
 open UsLaw States.SC.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s40-68-45», "A/3", some 7⟩, ⟨«s40-68-90», "", none⟩⟩,
+  ⟨⟨«s40-68-50», "C", some 20⟩, ⟨«s40-68-50», "B", some 16⟩⟩,
+  ⟨⟨«s40-68-50», "D/2", some 23⟩, ⟨«s40-68-90», "", none⟩⟩,
+  ⟨⟨«s40-68-55», "", none⟩, ⟨«s40-68-30», "", none⟩⟩,
+  ⟨⟨«s40-68-55», "", none⟩, ⟨«s40-68-40», "", none⟩⟩,
+  ⟨⟨«s40-68-55», "", none⟩, ⟨«s40-68-50», "", none⟩⟩,
   ⟨⟨«s40-68-55», "", none⟩, ⟨«s40-68-50», "B", some 16⟩⟩,
   ⟨⟨«s40-68-70», "C", some 13⟩, ⟨«s40-68-120», "", none⟩⟩,
   ⟨⟨«s40-68-70», "E", some 15⟩, ⟨T42.«s42-1-540», "", none⟩⟩,
@@ -59,6 +66,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s40-69-245», "F", some 7⟩, ⟨«s40-1-50», "", none⟩⟩,
   ⟨⟨«s40-69-245», "G", some 8⟩, ⟨«s40-69-250», "", none⟩⟩,
   ⟨⟨«s40-69-245», "G", some 8⟩, ⟨«s40-69-255», "", none⟩⟩,
+  ⟨⟨«s40-69-255», "", none⟩, ⟨States.SC.Admin.T120.«s120-6», "", none⟩⟩,
   ⟨⟨«s40-69-255», "", none⟩, ⟨T44.«s44-53-210», "", none⟩⟩,
   ⟨⟨«s40-69-255», "", none⟩, ⟨T44.«s44-53-230», "", none⟩⟩,
   ⟨⟨«s40-69-255», "", none⟩, ⟨T44.«s44-53-250», "", none⟩⟩,
@@ -129,17 +137,17 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s40-77-230», "B/2", some 5⟩, ⟨«s40-77-230», "B/1", some 4⟩⟩,
   ⟨⟨«s40-77-240», "B", some 1⟩, ⟨«s40-1-50», "", none⟩⟩,
   ⟨⟨«s40-77-310», "4", some 3⟩, ⟨«s40-77-310», "2", some 1⟩⟩,
-  ⟨⟨«s40-77-310», "4", some 3⟩, ⟨«s40-77-310», "3", some 2⟩⟩,
+  ⟨⟨«s40-77-310», "4", some 3⟩, ⟨«s40-77-310», "3", some 2⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s40-77-310», "6", some 5⟩, ⟨«s40-77-20», "5", some 4⟩⟩,
   ⟨⟨«s40-79-40», "", none⟩, ⟨«s40-1-45», "", none⟩⟩,
   ⟨⟨«s40-79-50», "", none⟩, ⟨«s40-1-50», "", none⟩⟩,
   ⟨⟨«s40-79-70», "", none⟩, ⟨«s40-1-70», "", none⟩⟩,
   ⟨⟨«s40-79-80», "", none⟩, ⟨«s40-1-80», "", none⟩⟩,
   ⟨⟨«s40-79-90», "", none⟩, ⟨«s40-1-90», "", none⟩⟩,
-  ⟨⟨«s40-79-100», "D/2", some 5⟩, ⟨«s40-79-120», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨«s40-79-100», "D/2", some 5⟩, ⟨«s40-79-120», "", none⟩⟩,
   ⟨⟨«s40-79-110», "A", some 0⟩, ⟨«s40-1-110», "", none⟩⟩,
   ⟨⟨«s40-79-110», "D", some 29⟩, ⟨«s40-79-100», "", none⟩⟩,
   ⟨⟨«s40-79-110», "D", some 29⟩, ⟨«s40-79-110», "C", some 28⟩⟩,

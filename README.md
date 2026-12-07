@@ -141,7 +141,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Iowa | 67,081 | 74,829 | 367,595 | 1,166 | 113 | 619 | 60 | 219 | [ia](results/states/ia/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | Missouri | 41,153 | 52,968 | pending reading | 0 | 7 | 798 | pending reading | 0 | [mo](results/states/mo/) |
-| South Carolina | 31,386 | 27,467 | pending reading | 0 | 8 | 2 | pending reading | 0 | [sc](results/states/sc/) |
+| South Carolina | 38,076 | 43,331 | 241,846 | 1,284 | 87 | 1,078 | 81 | 186 | [sc](results/states/sc/) |
 | South Dakota | 84,350 | 78,875 | 211,669 | 1,679 | 46 | 959 | 39 | 117 | [sd](results/states/sd/) |
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
 | Utah | 47,785 | 150,182 | pending reading | 0 | 594 | 50 | pending reading | 0 | [ut](results/states/ut/) |

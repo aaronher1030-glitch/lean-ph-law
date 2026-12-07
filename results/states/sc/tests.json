@@ -1,19 +1,19 @@
 {
  "structure_rederived": {
-  "sections": 30794,
-  "agree": 30383,
-  "share": 0.9867,
+  "sections": 36584,
+  "agree": 36069,
+  "share": 0.9859,
   "examples": [
+   "/us/sc/admin/t114/s114-600",
+   "/us/sc/admin/t8/s8-607",
+   "/us/sc/admin/t28/s28-78",
    "/us/sc/code/t38/s38-77-30",
    "/us/sc/code/t8/s8-13-100",
    "/us/sc/code/t2/s2-17-10",
    "/us/sc/code/t38/s38-29-40",
-   "/us/sc/code/t47/s47-3-920",
-   "/us/sc/code/t37/s37-5-108",
-   "/us/sc/const/tIII/s34",
-   "/us/sc/code/t63/s63-7-20",
-   "/us/sc/code/t63/s63-7-1705",
-   "/us/sc/code/t6/s6-4-10"
+   "/us/sc/admin/t63/s63-338",
+   "/us/sc/admin/t30/s30-21",
+   "/us/sc/code/t47/s47-3-920"
   ]
  },
  "quote_fidelity": {
@@ -21,68 +21,70 @@
  },
  "broken_references": {
   "ref-to-inactive": {
-   "candidates": 46,
-   "judged_fault": 0
+   "candidates": 59,
+   "judged_fault": 36
   },
   "dangling-ref": {
-   "candidates": 671,
-   "judged_fault": 0
+   "candidates": 1090,
+   "judged_fault": 589
   }
  },
  "deadlines_passed": {
-  "candidates": 65,
+  "candidates": 72,
   "judged": {
-   "not judged": 65
+   "intended": 18,
+   "fault": 53,
+   "misread": 1
   }
  },
  "reference_cycles": {
-  "mutual_pairs": 725,
+  "mutual_pairs": 748,
   "examples": [
    [
-    "/us/sc/code/t1/s1-1-1210",
-    "/us/sc/code/t8/s8-11-160"
+    "/us/sc/admin/t103/s103-342",
+    "/us/sc/admin/t103/s103-352"
    ],
    [
-    "/us/sc/code/t1/s1-1-1210",
-    "/us/sc/code/t8/s8-11-165"
+    "/us/sc/admin/t103/s103-535",
+    "/us/sc/admin/t103/s103-535.1"
    ],
    [
-    "/us/sc/code/t1/s1-11-140",
-    "/us/sc/code/t15/s15-78-140"
+    "/us/sc/admin/t103/s103-805",
+    "/us/sc/admin/t103/s103-817.1"
    ],
    [
-    "/us/sc/code/t1/s1-11-520",
-    "/us/sc/code/t1/s1-11-530"
+    "/us/sc/admin/t120/s120-6",
+    "/us/sc/code/t40/s40-69-255"
    ],
    [
-    "/us/sc/code/t1/s1-11-705",
-    "/us/sc/code/t1/s1-11-710"
+    "/us/sc/admin/t121/s121-11.10",
+    "/us/sc/admin/t121/s121-11.12"
    ],
    [
-    "/us/sc/code/t1/s1-23-110",
-    "/us/sc/code/t1/s1-23-115"
+    "/us/sc/admin/t121/s121-11.10",
+    "/us/sc/admin/t121/s121-11.6"
    ],
    [
-    "/us/sc/code/t1/s1-23-110",
-    "/us/sc/code/t1/s1-23-120"
+    "/us/sc/admin/t19/s19-103.02",
+    "/us/sc/admin/t19/s19-103.04"
    ],
    [
-    "/us/sc/code/t1/s1-23-115",
-    "/us/sc/code/t1/s1-23-120"
+    "/us/sc/admin/t24/s24-23",
+    "/us/sc/admin/t24/s24-7"
    ],
    [
-    "/us/sc/code/t1/s1-23-115",
-    "/us/sc/code/t1/s1-23-130"
+    "/us/sc/admin/t30/s30-1",
+    "/us/sc/admin/t30/s30-12"
    ],
    [
-    "/us/sc/code/t1/s1-23-120",
-    "/us/sc/code/t1/s1-23-280"
+    "/us/sc/admin/t30/s30-1",
+    "/us/sc/admin/t30/s30-14"
    ]
   ]
  },
  "uncited": {
-  "sections": 23422,
-  "share": 0.7606
+  "sections": 28181,
+  "share": 0.7703
  },
  "proof_mutations": {
   "written": 40,
@@ -92,6 +94,6 @@
   "rejected": 40,
   "of": 40,
   "when": "2026-12-07",
-  "where": "lake env lean Mutations.lean after lake build States.SC States.SC.Faults in RAM (447 jobs, 113 s)"
+  "where": "lake env lean Mutations.lean after lake build States.SC with Faults and Rules in RAM (1571 jobs)"
  }
 }
