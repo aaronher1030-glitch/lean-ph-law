@@ -1,0 +1,47 @@
+{
+ "state": "fl",
+ "name": "Florida",
+ "sections": 25207,
+ "sections_in_force": 25206,
+ "subdivisions": 235425,
+ "references_proved": 79309,
+ "references_section_level": 72,
+ "rules": 0,
+ "faults": 0,
+ "by_family": {
+  "reference": 0,
+  "structure": 0,
+  "text": 0,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 0,
+  "mechanical": 0,
+  "reading": 0
+ },
+ "rows": [],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.leg.state.fl.us/statutes/",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "2026 Florida Statutes",
+   "notes": "Online Sunshine (Florida Legislature, Office of Legislative Services), one page per chapter"
+  },
+  {
+   "corpus": "const",
+   "url": "https://www.leg.state.fl.us/statutes/index.cfm?Mode=Constitution&Submenu=3&Tab=statutes",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "notes": "Constitution of the State of Florida, one page"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "the Florida Administrative Code (flrules.org, Department of State) publishes rule text one rule at a time as Word or PDF files; no bulk file or HTML text"
+  }
+ ]
+}
