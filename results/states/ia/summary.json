@@ -6,19 +6,19 @@
  "subdivisions": 289879,
  "references_proved": 74829,
  "references_section_level": 187,
- "rules": 178238,
- "faults": 1516,
+ "rules": 367595,
+ "faults": 2177,
  "by_family": {
-  "reference": 1087,
-  "structure": 109,
-  "text": 113,
-  "logic": 36,
-  "currency": 171
+  "reference": 1166,
+  "structure": 113,
+  "text": 619,
+  "logic": 60,
+  "currency": 219
  },
  "by_basis": {
   "proved": 1165,
   "mechanical": 95,
-  "reading": 256
+  "reading": 917
  },
  "rows": [
   {
@@ -31,13 +31,13 @@
    "family": "currency",
    "kind": "expired",
    "basis": "reading",
-   "count": 87
+   "count": 135
   },
   {
    "family": "logic",
    "kind": "circular",
    "basis": "reading",
-   "count": 17
+   "count": 27
   },
   {
    "family": "logic",
@@ -49,13 +49,19 @@
    "family": "logic",
    "kind": "contradiction",
    "basis": "reading",
-   "count": 11
+   "count": 15
   },
   {
    "family": "logic",
    "kind": "numericInconsistency",
    "basis": "reading",
-   "count": 7
+   "count": 16
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 1
   },
   {
    "family": "reference",
@@ -67,7 +73,7 @@
    "family": "reference",
    "kind": "danglingRef",
    "basis": "reading",
-   "count": 2
+   "count": 23
   },
   {
    "family": "reference",
@@ -79,13 +85,13 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "reading",
-   "count": 2
+   "count": 9
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "reading",
-   "count": 17
+   "count": 68
   },
   {
    "family": "structure",
@@ -103,7 +109,7 @@
    "family": "structure",
    "kind": "designationGap",
    "basis": "reading",
-   "count": 1
+   "count": 5
   },
   {
    "family": "structure",
@@ -121,13 +127,13 @@
    "family": "text",
    "kind": "missingWord",
    "basis": "reading",
-   "count": 23
+   "count": 147
   },
   {
    "family": "text",
    "kind": "punctuation",
    "basis": "reading",
-   "count": 4
+   "count": 136
   },
   {
    "family": "text",
@@ -139,7 +145,7 @@
    "family": "text",
    "kind": "typo",
    "basis": "reading",
-   "count": 84
+   "count": 334
   }
  ],
  "sources": [

@@ -8,10 +8,10 @@ noncomputable abbrev x0 : Sec := States.IA.Admin.T787.«s787-1.1»
 
 noncomputable def c_s787_1_1 : Coverage :=
   ⟨x0, [
-    ⟨⟨x0, "1", some 0⟩, [], false⟩,
-    ⟨⟨x0, "2", some 1⟩, [], false⟩,
-    ⟨⟨x0, "2/a", some 2⟩, [], false⟩,
-    ⟨⟨x0, "2/b", some 3⟩, [], false⟩],
+    ⟨⟨x0, "1", some 0⟩, [⟨.prohibition, "state", "refund turkey assessment on Iowa turkeys", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2", some 1⟩, [], true⟩,
+    ⟨⟨x0, "2/a", some 2⟩, [⟨.permission, "state", "refund turkey assessment", ["requested by out-of-state turkey organization"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2/b", some 3⟩, [⟨.permission, "state", "refund turkey assessment", ["signed agreement with Council on file"], [], "", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3]⟩
 
 noncomputable def all : List Coverage := [c_s787_1_1]

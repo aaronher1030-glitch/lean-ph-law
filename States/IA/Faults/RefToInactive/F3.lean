@@ -11,6 +11,10 @@ import States.IA.Admin.T567.S1
 import States.IA.Admin.T61.S0
 import States.IA.Admin.T701.S0
 import States.IA.Admin.T701.S3
+import States.IA.Admin.T701.S4
+import States.IA.Admin.T781.S0
+import States.IA.Code.TX.S0
+import States.IA.Code.TX.S1
 import States.IA.Code.TX.S2
 import States.IA.Code.TXI.S0
 import States.IA.Code.TXI.S10
@@ -29,6 +33,20 @@ import States.IA.Code.TXVI.S3
 namespace States.IA.Faults.RefToInactive.F3
 open UsLaw
 
+/-- /us/ia/admin/t701/s701-501.1/6/d: Live rule cites Iowa Code section 422.33(4) for AMT, which is now reserved. -/
+noncomputable def f_4f875aab5cf6 : Fault := { id := "4f875aab5cf6", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-501.1», "6/d", some 71⟩, words := "section 422.33(4)", evidence := .inactive States.IA.Code.TX.«s422.33» "4", note := "Live rule cites Iowa Code section 422.33(4) for AMT, which is now reserved." }
+/-- /us/ia/admin/t701/s701-405.7/5: Live rule cites Iowa Code section 422.5A for tax rates, which was repealed in 2024. -/
+noncomputable def f_7b2ddf13e85f : Fault := { id := "7b2ddf13e85f", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-405.7», "5", some 4⟩, words := "section 422.5A", evidence := .inactive States.IA.Code.TX.«s422.5A» "", note := "Live rule cites Iowa Code section 422.5A for tax rates, which was repealed in 2024." }
+/-- /us/ia/admin/t781/s781-2.14/14: Cites Iowa Code section 422.64, which is reserved, as authority for franchise tax records. -/
+noncomputable def f_552ad317d771 : Fault := { id := "552ad317d771", kind := .refToInactive, site := ⟨States.IA.Admin.T781.«s781-2.14», "14", some 13⟩, words := "section 422.64", evidence := .inactive States.IA.Code.TX.«s422.64» "", note := "Cites Iowa Code section 422.64, which is reserved, as authority for franchise tax records." }
+/-- /us/ia/admin/t701/s701-302.82/5/d: Cites Iowa Code section 422.7(41), which is reserved. -/
+noncomputable def f_6c39a8c7196f : Fault := { id := "6c39a8c7196f", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-302.82», "5/d", some 50⟩, words := "section 422.7(41)", evidence := .inactive States.IA.Code.TX.«s422.7» "41", note := "Cites Iowa Code section 422.7(41), which is reserved." }
+/-- /us/ia/admin/t701/s701-110.10/3: Implementation clause cites Iowa Code section 427B.20, which was repealed in 2024. -/
+noncomputable def f_4c84585dafa9 : Fault := { id := "4c84585dafa9", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-110.10», "3", some 2⟩, words := "sections 427B.20 to 427B.22", evidence := .inactive States.IA.Code.TX.«s427B.20» "", note := "Implementation clause cites Iowa Code section 427B.20, which was repealed in 2024." }
+/-- /us/ia/admin/t701/s701-107.2/3: Iowa Code section 437.14 was repealed in 1998. -/
+noncomputable def f_2d46ef0934c0 : Fault := { id := "2d46ef0934c0", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-107.2», "3", some 2⟩, words := "437.14", evidence := .inactive States.IA.Code.TX.«s437.14» "", note := "Iowa Code section 437.14 was repealed in 1998." }
+/-- /us/ia/admin/t701/s701-107.3: Iowa Code section 437.14 was repealed in 1998. -/
+noncomputable def f_a74f0052147b : Fault := { id := "a74f0052147b", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-107.3», "", none⟩, words := "437.14", evidence := .inactive States.IA.Code.TX.«s437.14» "", note := "Iowa Code section 437.14 was repealed in 1998." }
 /-- /us/ia/admin/t701/s701-101.12/2: Implementation clause cites Iowa Code section 437A.17C, which was repealed by its own terms. -/
 noncomputable def f_c3398f74ff19 : Fault := { id := "c3398f74ff19", kind := .refToInactive, site := ⟨States.IA.Admin.T701.«s701-101.12», "2", some 1⟩, words := "437A.17C", evidence := .inactive States.IA.Code.TX.«s437A.17C» "", note := "Implementation clause cites Iowa Code section 437A.17C, which was repealed by its own terms." }
 /-- /us/ia/code/tXI/s456A.14: Live reference to section 455A.14A, which was repealed by its own terms. -/
@@ -91,11 +109,12 @@ noncomputable def f_94b2f057fe0e : Fault := { id := "94b2f057fe0e", kind := .ref
 noncomputable def f_308d988dc1e9 : Fault := { id := "308d988dc1e9", kind := .refToInactive, site := ⟨States.IA.Code.TXVI.«s901.10», "4", some 3⟩, words := "section 902.9, subsection 1, paragraph “a”", evidence := .inactive States.IA.Code.TXVI.«s902.9» "1/a", note := "Live reference to section 902.9, subsection 1, paragraph 'a', which is reserved." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f, f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6, f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011, f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f, f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd, f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6, f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389, f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011, f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9]
+theorem ok0 : [f_4f875aab5cf6, f_7b2ddf13e85f, f_552ad317d771, f_6c39a8c7196f, f_4c84585dafa9, f_2d46ef0934c0, f_a74f0052147b, f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd, f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389, f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_4f875aab5cf6, f_7b2ddf13e85f, f_552ad317d771, f_6c39a8c7196f, f_4c84585dafa9, f_2d46ef0934c0, f_a74f0052147b, f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f, f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd, f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6, f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389, f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011, f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f, f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd, f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6, f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389, f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011, f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_4f875aab5cf6, f_7b2ddf13e85f, f_552ad317d771, f_6c39a8c7196f, f_4c84585dafa9, f_2d46ef0934c0, f_a74f0052147b, f_c3398f74ff19, f_ec51a04a45c3, f_4f3c45cef36f, f_c3c2e4735982, f_8847044150c2, f_efb8046e9689, f_a1857266520f, f_f4765a956d11, f_be87cd076360, f_377ea2207ddd, f_a91cc28a32d1, f_481d1539efc4, f_3e3beca402e6, f_44d6aa6252fb, f_1fe63132093d, f_45578d54a3ea, f_564ee6564ca1, f_552bcfe5b3d4, f_8d4da797b588, f_c103aea7f389, f_d796a2c5f0bb, f_3889cdce9cf8, f_11a9219eb011, f_e6c4d36141d9, f_aeac7f5fd83a, f_739050992dfa, f_cbf017221e82, f_d81abb6736ac, f_94b2f057fe0e, f_308d988dc1e9].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.IA.Faults.RefToInactive.F3

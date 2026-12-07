@@ -4,6 +4,7 @@ import States.IA.Admin.T191.S2
 import States.IA.Admin.T191.S4
 import States.IA.Admin.T281.S3
 import States.IA.Admin.T481.S1
+import States.IA.Admin.T481.S9
 import States.IA.Admin.T567.S2
 import States.IA.Admin.T571.S2
 import States.IA.Admin.T61.S0
@@ -12,6 +13,7 @@ import States.IA.Admin.T701.S2
 import States.IA.Admin.T701.S3
 import States.IA.Admin.T701.S4
 import States.IA.Admin.T781.S0
+import States.IA.Code.TVIII.Index
 import States.IA.Code.TX.Index
 import States.IA.Code.TX.S0
 import States.IA.Code.TX.S1
@@ -30,6 +32,48 @@ import States.IA.Code.TXVI.Index
 namespace States.IA.Faults.DanglingRef.F7
 open UsLaw
 
+/-- /us/ia/admin/t481/s481-861.6/_4: Typo for Iowa Code section 232.69 (child abuse mandatory reporter training); section 323.69 does not exist. -/
+noncomputable def f_1aa38a9159a6 : Fault := { id := "1aa38a9159a6", kind := .danglingRef, site := ⟨States.IA.Admin.T481.«s481-861.6», "_4", some 3⟩, words := "sections 323.69", evidence := .notAmong "323.69" "/us/ia/code/tVIII/s" States.IA.Code.TVIII.Idx.index 5 1, note := "Typo for Iowa Code section 232.69 (child abuse mandatory reporter training); section 323.69 does not exist." }
+/-- /us/ia/admin/t701/s701-502.25/1: Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 3 no longer exists. -/
+noncomputable def f_a5a8abbd467c : Fault := { id := "a5a8abbd467c", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-502.25», "1", some 0⟩, words := "section 422.32(3)", evidence := .missing States.IA.Code.TX.«s422.32» "3", note := "Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 3 no longer exists." }
+/-- /us/ia/admin/t701/s701-501.3/2: Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 5 no longer exists. -/
+noncomputable def f_2d95f7f9ed3b : Fault := { id := "2d95f7f9ed3b", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-501.3», "2", some 1⟩, words := "section 422.32(5)", evidence := .missing States.IA.Code.TX.«s422.32» "5", note := "Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 5 no longer exists." }
+/-- /us/ia/admin/t701/s701-501.3/3: Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 6 no longer exists. -/
+noncomputable def f_55c593399a16 : Fault := { id := "55c593399a16", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-501.3», "3", some 2⟩, words := "section 422.32(6)", evidence := .missing States.IA.Code.TX.«s422.32» "6", note := "Iowa Code 422.32 was reorganized into subsections 1 and 2; subsection 6 no longer exists." }
+/-- /us/ia/admin/t701/s701-502.29/6: Iowa Code section 422.35 has only subsections 1 to 14, not 27. -/
+noncomputable def f_f3a08c712fcb : Fault := { id := "f3a08c712fcb", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-502.29», "6", some 31⟩, words := "section 422.35(27)", evidence := .missing States.IA.Code.TX.«s422.35» "27", note := "Iowa Code section 422.35 has only subsections 1 to 14, not 27." }
+/-- /us/ia/admin/t701/s701-602.31/6: Iowa Code section 422.35 has only subsections 1 to 14, not 27. -/
+noncomputable def f_58c23eac6220 : Fault := { id := "58c23eac6220", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-602.31», "6", some 28⟩, words := "sections 422.35(27)", evidence := .missing States.IA.Code.TX.«s422.35» "27", note := "Iowa Code section 422.35 has only subsections 1 to 14, not 27." }
+/-- /us/ia/admin/t701/s701-302.85/6: Iowa Code section 422.7 was renumbered and no longer has subsection 60. -/
+noncomputable def f_0fa8095104cb : Fault := { id := "0fa8095104cb", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-302.85», "6", some 30⟩, words := "section 422.7(60)", evidence := .missing States.IA.Code.TX.«s422.7» "60", note := "Iowa Code section 422.7 was renumbered and no longer has subsection 60." }
+/-- /us/ia/admin/t701/s701-302.86/2/a: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_1207aaaf0280 : Fault := { id := "1207aaaf0280", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-302.86», "2/a", some 5⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-302.86/2/b: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_26c79fae3a38 : Fault := { id := "26c79fae3a38", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-302.86», "2/b", some 8⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-302.86/3/d: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_3c0a9f3a4dd5 : Fault := { id := "3c0a9f3a4dd5", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-302.86», "3/d", some 45⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-502.30/2/a: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_666cbedd4b02 : Fault := { id := "666cbedd4b02", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-502.30», "2/a", some 5⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-502.30/2/b: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_649ca007e749 : Fault := { id := "649ca007e749", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-502.30», "2/b", some 6⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-502.30/3/d: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_ee2732cce0dd : Fault := { id := "ee2732cce0dd", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-502.30», "3/d", some 39⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-602.32/2/a: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_63f83ef0dcb4 : Fault := { id := "63f83ef0dcb4", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-602.32», "2/a", some 5⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-602.32/2/b: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_ac5d6f07b4d7 : Fault := { id := "ac5d6f07b4d7", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-602.32», "2/b", some 6⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/admin/t701/s701-602.32/3/d: Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone. -/
+noncomputable def f_9bd2bc85b947 : Fault := { id := "9bd2bc85b947", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-602.32», "3/d", some 15⟩, words := "section 422.7(62)", evidence := .missing States.IA.Code.TX.«s422.7» "62", note := "Iowa Code section 422.7 only has subsections 1 through 40; subsection 62 is gone." }
+/-- /us/ia/code/tX/s422.25A/8/b: Section 422.73, subsection 1 no longer has a paragraph 'a'. -/
+noncomputable def f_42ce059e6d1b : Fault := { id := "42ce059e6d1b", kind := .danglingRef, site := ⟨States.IA.Code.TX.«s422.25A», "8/b", some 77⟩, words := "section 422.73, subsection 1, paragraph “a”", evidence := .missing States.IA.Code.TX.«s422.73» "1/a", note := "Section 422.73, subsection 1 no longer has a paragraph 'a'." }
+/-- /us/ia/code/tX/s422.25A/8/b: Section 422.73, subsection 1 no longer has a paragraph 'b'. -/
+noncomputable def f_42cbceb1331f : Fault := { id := "42cbceb1331f", kind := .danglingRef, site := ⟨States.IA.Code.TX.«s422.25A», "8/b", some 77⟩, words := "section 422.73, subsection 1, paragraph “b”", evidence := .missing States.IA.Code.TX.«s422.73» "1/b", note := "Section 422.73, subsection 1 no longer has a paragraph 'b'." }
+/-- /us/ia/admin/t701/s701-301.15/1: Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling. -/
+noncomputable def f_6a72d32a0778 : Fault := { id := "6a72d32a0778", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-301.15», "1", some 0⟩, words := "section 422.9, subsection 3", evidence := .missing States.IA.Code.TX.«s422.9» "3", note := "Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling." }
+/-- /us/ia/admin/t701/s701-301.15/2: Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling. -/
+noncomputable def f_acc1185eabd8 : Fault := { id := "acc1185eabd8", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-301.15», "2", some 1⟩, words := "section 422.9, subsection 3", evidence := .missing States.IA.Code.TX.«s422.9» "3", note := "Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling." }
+/-- /us/ia/admin/t701/s701-301.9: Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling. -/
+noncomputable def f_629449e8514f : Fault := { id := "629449e8514f", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-301.9», "", none⟩, words := "section 422.9, subsection 3", evidence := .missing States.IA.Code.TX.«s422.9» "3", note := "Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling." }
 /-- /us/ia/admin/t701/s701-302.18/9: Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling. -/
 noncomputable def f_df897619df01 : Fault := { id := "df897619df01", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-302.18», "9", some 26⟩, words := "section 422.9(3)", evidence := .missing States.IA.Code.TX.«s422.9» "3", note := "Iowa Code section 422.9 was repealed, leaving the reference to subsection 3 dangling." }
 /-- /us/ia/admin/t781/s781-2.14/14: Iowa Code section 422A.2 was transferred to chapter 423A. -/
@@ -112,12 +156,15 @@ noncomputable def f_3f6dc697e1a9 : Fault := { id := "3f6dc697e1a9", kind := .dan
 noncomputable def f_18aa03247d3e : Fault := { id := "18aa03247d3e", kind := .danglingRef, site := ⟨States.IA.Admin.T701.«s701-602.13», "7/b", some 47⟩, words := "section 907A.1", evidence := .notAmong "907A.1" "/us/ia/code/tXVI/s" States.IA.Code.TXVI.Idx.index 6 1, note := "Iowa Code section 907A.1 (chapter 907A) was repealed and replaced by chapter 907B." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9, f_f2c5fc1f8d2f].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d, f_034694ee7bcd].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a, f_4d2a67c37816].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9, f_18aa03247d3e].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9, f_f2c5fc1f8d2f, f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d, f_034694ee7bcd, f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a, f_4d2a67c37816, f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9, f_18aa03247d3e]
+theorem ok0 : [f_1aa38a9159a6, f_a5a8abbd467c, f_2d95f7f9ed3b, f_55c593399a16, f_f3a08c712fcb, f_58c23eac6220, f_0fa8095104cb, f_1207aaaf0280, f_26c79fae3a38, f_3c0a9f3a4dd5].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_666cbedd4b02, f_649ca007e749, f_ee2732cce0dd, f_63f83ef0dcb4, f_ac5d6f07b4d7, f_9bd2bc85b947, f_42ce059e6d1b, f_42cbceb1331f, f_6a72d32a0778, f_acc1185eabd8].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_629449e8514f, f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_f2c5fc1f8d2f, f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_034694ee7bcd, f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_4d2a67c37816, f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_18aa03247d3e].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_1aa38a9159a6, f_a5a8abbd467c, f_2d95f7f9ed3b, f_55c593399a16, f_f3a08c712fcb, f_58c23eac6220, f_0fa8095104cb, f_1207aaaf0280, f_26c79fae3a38, f_3c0a9f3a4dd5, f_666cbedd4b02, f_649ca007e749, f_ee2732cce0dd, f_63f83ef0dcb4, f_ac5d6f07b4d7, f_9bd2bc85b947, f_42ce059e6d1b, f_42cbceb1331f, f_6a72d32a0778, f_acc1185eabd8, f_629449e8514f, f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9, f_f2c5fc1f8d2f, f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d, f_034694ee7bcd, f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a, f_4d2a67c37816, f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9, f_18aa03247d3e]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9, f_f2c5fc1f8d2f, f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d, f_034694ee7bcd, f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a, f_4d2a67c37816, f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9, f_18aa03247d3e].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_1aa38a9159a6, f_a5a8abbd467c, f_2d95f7f9ed3b, f_55c593399a16, f_f3a08c712fcb, f_58c23eac6220, f_0fa8095104cb, f_1207aaaf0280, f_26c79fae3a38, f_3c0a9f3a4dd5, f_666cbedd4b02, f_649ca007e749, f_ee2732cce0dd, f_63f83ef0dcb4, f_ac5d6f07b4d7, f_9bd2bc85b947, f_42ce059e6d1b, f_42cbceb1331f, f_6a72d32a0778, f_acc1185eabd8, f_629449e8514f, f_df897619df01, f_aeaf0c09639d, f_1bcc10546231, f_21ec225b10d2, f_75decf9c3db3, f_45be3577fdff, f_ef6a27625a49, f_de2eecf134af, f_a39bfdb07cc9, f_f2c5fc1f8d2f, f_bb4885aba4ed, f_2cf744acf95f, f_6c99d6c91799, f_41b54d57afe7, f_aa325aeea7bf, f_4c3a4f965de5, f_ff115f3e3096, f_afd24eacb08b, f_4238063bfa9d, f_034694ee7bcd, f_aee4ad2a0bb6, f_453b0f52a0c0, f_a05b436fbd4b, f_bc5607eedc8b, f_a48993c5cf65, f_edaec9790db3, f_77c71d9eea24, f_99ac38281fea, f_1194661d617a, f_4d2a67c37816, f_a031d9355eff, f_0198d857df77, f_7ad1169273fa, f_ed2d77f9a84f, f_eecf539f953a, f_6449e2c3bbc2, f_95ba00fe7979, f_1dcfa830c92c, f_3f6dc697e1a9, f_18aa03247d3e].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.IA.Faults.DanglingRef.F7
