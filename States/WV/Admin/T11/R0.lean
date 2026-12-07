@@ -1,0 +1,121 @@
+import States.WV.Admin.T11.S0
+import States.WV.Code.T11.S0
+import States.WV.Code.T11.S4
+import States.WV.Code.T11.S6
+import States.WV.Code.T16.S1
+import States.WV.Code.T16.S4
+import States.WV.Code.T29A.S0
+import States.WV.Code.T29B.S0
+import States.WV.Code.T30.S0
+import States.WV.Code.T30.S2
+import States.WV.Code.T30.S3
+import States.WV.Code.T31B.S0
+import States.WV.Code.T6.S0
+import States.WV.Code.T60A.S0
+
+namespace States.WV.Admin.T11.Refs0
+open UsLaw States.WV.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s11-1A-1», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-7», "a/1", some 1⟩⟩,
+  ⟨⟨«s11-1A-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-1D-1», "d", some 14⟩⟩,
+  ⟨⟨«s11-1A-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-14», "u", some 72⟩⟩,
+  ⟨⟨«s11-1A-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-1-26», "b", some 10⟩⟩,
+  ⟨⟨«s11-1A-2», "7", some 6⟩, ⟨States.WV.Code.T30.«s30-3-5», "", none⟩⟩,
+  ⟨⟨«s11-1A-2», "17", some 19⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-2», "25", some 27⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-3», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-10», "b", some 8⟩⟩,
+  ⟨⟨«s11-1A-5», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-10», "", none⟩⟩,
+  ⟨⟨«s11-1A-5», "5", some 9⟩, ⟨States.WV.Code.T11.«s11-6-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-6», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-10», "d", some 30⟩⟩,
+  ⟨⟨«s11-1A-6», "14", some 29⟩, ⟨States.WV.Code.T29A.«s29A-5-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-10», "9/h", some 17⟩, ⟨States.WV.Code.T30.«s30-3-10», "h", some 50⟩⟩,
+  ⟨⟨«s11-1A-11», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-14», "", none⟩⟩,
+  ⟨⟨«s11-1A-11», "3", some 2⟩, ⟨States.WV.Code.T30.«s30-3-14», "i", some 50⟩⟩,
+  ⟨⟨«s11-1A-11», "5", some 4⟩, ⟨States.WV.Code.T30.«s30-3-14», "i", some 50⟩⟩,
+  ⟨⟨«s11-1A-12», "1/r", some 17⟩, ⟨States.WV.Code.T11.«s11-16-1», "", none⟩⟩,
+  ⟨⟨«s11-1A-12», "1/jj", some 41⟩, ⟨States.WV.Code.T16.«s16-29-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-1-7a», "", none⟩⟩,
+  ⟨⟨«s11-1B-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3E-3», "a/1", some 1⟩⟩,
+  ⟨⟨«s11-1B-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-1D-1», "d", some 14⟩⟩,
+  ⟨⟨«s11-1B-2», "8", some 7⟩, ⟨States.WV.Code.T30.«s30-3E-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-2», "11", some 10⟩, ⟨States.WV.Code.T30.«s30-3E-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-2», "12", some 11⟩, ⟨States.WV.Code.T30.«s30-3E-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-2», "18", some 17⟩, ⟨States.WV.Code.T30.«s30-3E-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-2», "24", some 23⟩, ⟨States.WV.Code.T30.«s30-1-26», "", none⟩⟩,
+  ⟨⟨«s11-1B-2», "25", some 24⟩, ⟨States.WV.Code.T30.«s30-1-26», "", none⟩⟩,
+  ⟨⟨«s11-1B-3», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-4», "", none⟩⟩,
+  ⟨⟨«s11-1B-3», "15", some 28⟩, ⟨States.WV.Code.T29B.«s29B-1-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-4», "3", some 3⟩, ⟨States.WV.Code.T30.«s30-3E-15», "", none⟩⟩,
+  ⟨⟨«s11-1B-4», "4", some 4⟩, ⟨States.WV.Code.T30.«s30-3E-16», "", none⟩⟩,
+  ⟨⟨«s11-1B-4», "5", some 5⟩, ⟨States.WV.Code.T30.«s30-3E-16», "", none⟩⟩,
+  ⟨⟨«s11-1B-4», "6", some 6⟩, ⟨States.WV.Code.T30.«s30-1-21», "", none⟩⟩,
+  ⟨⟨«s11-1B-9», "6", some 42⟩, ⟨States.WV.Code.T30.«s30-3E-3», "c", some 11⟩⟩,
+  ⟨⟨«s11-1B-10», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-10a», "", none⟩⟩,
+  ⟨⟨«s11-1B-11», "4/5/c", some 9⟩, ⟨States.WV.Code.T30.«s30-1-26», "", none⟩⟩,
+  ⟨⟨«s11-1B-12», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-3», "c", some 11⟩⟩,
+  ⟨⟨«s11-1B-12», "4", some 3⟩, ⟨States.WV.Code.T16.«s16-54-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-17», "1", some 0⟩, ⟨States.WV.Code.T29A.«s29A-5-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-17», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-14», "h", some 49⟩⟩,
+  ⟨⟨«s11-1B-17», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-14», "j", some 51⟩⟩,
+  ⟨⟨«s11-1B-18», "1/1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-14», "c", some 22⟩⟩,
+  ⟨⟨«s11-1B-18», "1/2", some 1⟩, ⟨States.WV.Code.T30.«s30-3E-1», "", none⟩⟩,
+  ⟨⟨«s11-1B-18», "3", some 15⟩, ⟨States.WV.Code.T30.«s30-3-14», "j", some 51⟩⟩,
+  ⟨⟨«s11-2-1», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-10», "e", some 39⟩⟩,
+  ⟨⟨«s11-2-1», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-10», "f", some 48⟩⟩,
+  ⟨⟨«s11-2-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-10», "f", some 48⟩⟩,
+  ⟨⟨«s11-2-3», "2/d", some 4⟩, ⟨States.WV.Code.T30.«s30-3-10», "", none⟩⟩,
+  ⟨⟨«s11-2-4», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-3-1», "2", some 1⟩, ⟨States.WV.Code.T6.«s6-9A-3», "", none⟩⟩,
+  ⟨⟨«s11-3-5», "", none⟩, ⟨States.WV.Code.T6.«s6-9A-4», "", none⟩⟩,
+  ⟨⟨«s11-3-5», "", none⟩, ⟨States.WV.Code.T30.«s30-3-6», "", none⟩⟩,
+  ⟨⟨«s11-3-5», "", none⟩, ⟨States.WV.Code.T6.«s6-9A-9», "", none⟩⟩,
+  ⟨⟨«s11-3-6», "1/e", some 4⟩, ⟨States.WV.Code.T6.«s6-9A-4», "", none⟩⟩,
+  ⟨⟨«s11-3-9», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-5», "", none⟩⟩,
+  ⟨⟨«s11-3-10», "2/c", some 6⟩, ⟨States.WV.Code.T30.«s30-3-10», "", none⟩⟩,
+  ⟨⟨«s11-3-10», "8", some 14⟩, ⟨States.WV.Code.T30.«s30-3-14», "c", some 22⟩⟩,
+  ⟨⟨«s11-3-10», "8", some 14⟩, ⟨«s11-3-10», "10", some 16⟩⟩,
+  ⟨⟨«s11-3-10», "11", some 17⟩, ⟨States.WV.Code.T30.«s30-3-14», "c", some 22⟩⟩,
+  ⟨⟨«s11-3-10», "17", some 23⟩, ⟨States.WV.Code.T30.«s30-3-9», "a", some 0⟩⟩,
+  ⟨⟨«s11-3-10», "17", some 23⟩, ⟨States.WV.Code.T30.«s30-3-9», "", none⟩⟩,
+  ⟨⟨«s11-3-10», "17", some 23⟩, ⟨States.WV.Code.T30.«s30-3-9», "f", some 5⟩⟩,
+  ⟨⟨«s11-3-11», "2", some 1⟩, ⟨States.WV.Code.T29A.«s29A-5-4», "", none⟩⟩,
+  ⟨⟨«s11-3-14», "3", some 2⟩, ⟨States.WV.Code.T29A.«s29A-5-3», "", none⟩⟩,
+  ⟨⟨«s11-3-17», "1", some 0⟩, ⟨States.WV.Code.T29A.«s29A-5-1», "b", some 1⟩⟩,
+  ⟨⟨«s11-3-18», "1", some 0⟩, ⟨States.WV.Code.T29A.«s29A-5-3», "", none⟩⟩,
+  ⟨⟨«s11-3-19», "", none⟩, ⟨States.WV.Code.T29A.«s29A-5-4», "", none⟩⟩,
+  ⟨⟨«s11-4-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-7», "a/1", some 1⟩⟩,
+  ⟨⟨«s11-5-1», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-7», "a/1", some 1⟩⟩,
+  ⟨⟨«s11-5-1», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-2», "3", some 2⟩⟩,
+  ⟨⟨«s11-5-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-7», "a/1", some 1⟩⟩,
+  ⟨⟨«s11-5-10», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-14», "", none⟩⟩,
+  ⟨⟨«s11-5-10», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-17», "", none⟩⟩,
+  ⟨⟨«s11-6-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-1-7a», "", none⟩⟩,
+  ⟨⟨«s11-6-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-3-7», "", none⟩⟩,
+  ⟨⟨«s11-6-2», "4", some 3⟩, ⟨States.WV.Code.T60A.«s60A-2-204», "", none⟩⟩,
+  ⟨⟨«s11-6-6», "4", some 3⟩, ⟨States.WV.Code.T30.«s30-3-14», "", none⟩⟩,
+  ⟨⟨«s11-7-1», "1", some 0⟩, ⟨States.WV.Code.T31B.«s31B-13-1301», "", none⟩⟩,
+  ⟨⟨«s11-7-1», "2", some 1⟩, ⟨States.WV.Code.T31B.«s31B-13-1304», "", none⟩⟩,
+  ⟨⟨«s11-7-2», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-7-3», "1", some 0⟩, ⟨States.WV.Code.T31B.«s31B-13-1301», "", none⟩⟩,
+  ⟨⟨«s11-7-3», "2", some 1⟩, ⟨States.WV.Code.T31B.«s31B-13-1301», "", none⟩⟩,
+  ⟨⟨«s11-7-3», "5", some 5⟩, ⟨States.WV.Code.T31B.«s31B-2-211», "", none⟩⟩,
+  ⟨⟨«s11-8-1», "2", some 1⟩, ⟨States.WV.Code.T30.«s30-5-7», "c", some 35⟩⟩,
+  ⟨⟨«s11-8-2», "9", some 9⟩, ⟨States.WV.Code.T30.«s30-5-10», "", none⟩⟩,
+  ⟨⟨«s11-9-3», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-9-13», "1", some 0⟩, ⟨States.WV.Code.T29A.«s29A-5-1», "", none⟩⟩,
+  ⟨⟨«s11-9-14», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩,
+  ⟨⟨«s11-10-1», "2", some 1⟩, ⟨States.WV.Code.T60A.«s60A-9-5a», "c", some 2⟩⟩,
+  ⟨⟨«s11-10-2», "1/c", some 2⟩, ⟨States.WV.Code.T30.«s30-3-5», "", none⟩⟩,
+  ⟨⟨«s11-10-2», "1/k", some 10⟩, ⟨States.WV.Code.T30.«s30-1-26», "", none⟩⟩,
+  ⟨⟨«s11-10-5», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-14», "", none⟩⟩,
+  ⟨⟨«s11-10-5», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3E-17», "", none⟩⟩,
+  ⟨⟨«s11-10-5», "2", some 1⟩, ⟨States.WV.Code.T60A.«s60A-9-7», "f", some 5⟩⟩,
+  ⟨⟨«s11-10-5», "2", some 1⟩, ⟨States.WV.Code.T60A.«s60A-9-8», "", none⟩⟩,
+  ⟨⟨«s11-11-3», "1/l", some 14⟩, ⟨States.WV.Code.T11.«s11-1A-1», "", none⟩⟩,
+  ⟨⟨«s11-11-3», "1/m", some 15⟩, ⟨States.WV.Code.T11.«s11-1A-1», "", none⟩⟩,
+  ⟨⟨«s11-11-5», "1", some 0⟩, ⟨States.WV.Code.T30.«s30-3-1», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WV.Admin.T11.Refs0

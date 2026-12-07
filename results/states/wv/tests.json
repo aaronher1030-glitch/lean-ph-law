@@ -1,0 +1,99 @@
+{
+ "structure_rederived": {
+  "sections": 27069,
+  "agree": 26721,
+  "share": 0.9871,
+  "examples": [
+   "/us/wv/code/t11/s11-15B-2",
+   "/us/wv/code/t5B/s5B-1-10",
+   "/us/wv/code/t33/s33-7-9",
+   "/us/wv/code/t55/s55-7C-2",
+   "/us/wv/code/t33/s33-13C-2",
+   "/us/wv/code/t19/s19-2B-2",
+   "/us/wv/code/t11/s11-1C-10",
+   "/us/wv/code/t11/s11-15-9b",
+   "/us/wv/code/t11/s11-15-2",
+   "/us/wv/code/t11/s11-13R-3"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 911,
+   "judged_fault": 440
+  },
+  "ref-to-inactive": {
+   "candidates": 576,
+   "judged_fault": 452
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 340,
+  "judged": {
+   "fault": 232,
+   "intended": 81,
+   "misread": 27
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 802,
+  "examples": [
+   [
+    "/us/wv/code/t11/s11-10-10",
+    "/us/wv/code/t11/s11-10-9"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-14",
+    "/us/wv/code/t11/s11-14-10"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-14",
+    "/us/wv/code/t11/s11-14-11"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-14",
+    "/us/wv/code/t11/s11-14-12"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-14",
+    "/us/wv/code/t11/s11-14A-11"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-15",
+    "/us/wv/code/t11/s11-21-59"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-15",
+    "/us/wv/code/t11/s11-24-20"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-19a",
+    "/us/wv/code/t11/s11-24-13b"
+   ],
+   [
+    "/us/wv/code/t11/s11-10-8",
+    "/us/wv/code/t11/s11-10-9"
+   ],
+   [
+    "/us/wv/code/t11/s11-10D-6",
+    "/us/wv/code/t11/s11-10D-7"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 19397,
+  "share": 0.7166
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/wv/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.WV States.WV.Faults States.WV.Rules in RAM (1336 jobs, 314 s)"
+ }
+}
