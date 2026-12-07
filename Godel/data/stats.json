@@ -78,5 +78,119 @@
     ".politicalQuestion"
    ]
   }
+ },
+ "statutes": {
+  "/us/stat/1947/succession": {
+   "agreeing": 2,
+   "final_from": "agreement",
+   "provisions": 11
+  },
+  "/us/senate/rule22": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "provisions": 6
+  },
+  "/us/stat/1911/judicial-code/s215": {
+   "agreeing": 2,
+   "final_from": "agreement",
+   "provisions": 3
+  }
+ },
+ "politics": {
+  "ballin": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".rulesAtWill",
+    ".other",
+    ".other",
+    ".other"
+   ]
+  },
+  "mcpherson": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".legislatureAppointsElectors"
+   ]
+  },
+  "mopacific": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".overrideOfPresent"
+   ]
+  },
+  "barry": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".housesJudgeFinally",
+    ".other",
+    ".other",
+    ".other",
+    ".other",
+    ".other"
+   ]
+  },
+  "mccardle": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".jurisdictionWithdrawable"
+   ]
+  },
+  "luther": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".guaranteeForCongress",
+    ".guaranteeForCongress",
+    ".other",
+    ".other"
+   ]
+  },
+  "coyle": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".equalFooting"
+   ]
+  },
+  "colegrove": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".districtingNonjusticiable"
+   ]
+  },
+  "breedlove": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".statesSetFranchise"
+   ]
+  },
+  "duncan": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".noMilitaryRuleWhereCourtsOpen"
+   ]
+  },
+  "mississippi": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".presidentNotEnjoined"
+   ]
+  },
+  "pacificstates": {
+   "agreeing": 3,
+   "final_from": "agreement",
+   "doctrines": [
+    ".guaranteeForCongress"
+   ]
+  }
  }
 }

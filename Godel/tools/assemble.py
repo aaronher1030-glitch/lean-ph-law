@@ -4,7 +4,9 @@
 
 Writes Godel/Readings/Constitution.lean (the final reading of each unit), Godel/Readings/Samples.lean (each of the
 independent readings: for a unit where that reading failed its checks, the final reading stands in, and is marked)
-and Godel/Readings/Holdings.lean. Every provision is preceded by the words it rests on.
+and Godel/Readings/Holdings.lean; and, from the statutes, Senate rule and opinions the political paths turn on,
+Godel/Readings/Laws.lean and Godel/Readings/Politics.lean, each with its final and independent readings. Every
+provision is preceded by the words it rests on.
 """
 import argparse, json, re
 from pathlib import Path
@@ -29,7 +31,7 @@ if missing:
 
 
 def name(uid):
-    return "«" + uid.replace("/us/const/", "").replace("/", ".") + "»"
+    return "«" + uid.replace("/us/const/", "").replace("/us/", "").replace("/", ".") + "»"
 
 
 def one_line(s):
@@ -37,7 +39,8 @@ def one_line(s):
 
 
 def unit_def(u, reading, note=""):
-    part = {"preamble": ".preamble", "article": ".article", "amendment": ".amendment"}[u["part"]]
+    part = {"preamble": ".preamble", "article": ".article", "amendment": ".amendment", "statute": ".statute",
+            "rule": ".rule"}[u["part"]]
     out = [f"/-- {u['heading']}{note} -/", f"def {name(u['id'])} : Rules := ["]
     provs = reading["provisions"]
     for i, p in enumerate(provs):
@@ -134,5 +137,71 @@ stats = {"units": len(units), "provisions": sum(len(rc[u["id"]]["final"]["provis
          "holdings": {c["id"]: {"agreeing": rh[c["id"]]["agreeing"], "final_from": rh[c["id"]]["final_from"],
                                 "doctrines": [one_line(h["lean"]) for h in rh[c["id"]]["final"]["holdings"]]}
                       for c in cases}}
+# the statutes and Senate rule, and the opinions on the powers the political paths use
+stat_units = [json.loads(x) for x in (S / "statutes-1947.jsonl").read_text(encoding="utf-8").splitlines()]
+rs = {r["id"]: r for r in map(json.loads, (R / "statutes.jsonl").read_text(encoding="utf-8").splitlines())}
+pol_cases = [json.loads(x) for x in (S / "holdings-politics-1947.jsonl").read_text(encoding="utf-8").splitlines()]
+rp = {r["id"]: r for r in map(json.loads, (R / "politics.jsonl").read_text(encoding="utf-8").splitlines())}
+for u in stat_units:
+    if rs.get(u["id"], {}).get("final_from", "none") == "none":
+        raise SystemExit("no final reading for " + u["id"])
+for c in pol_cases:
+    if rp.get(c["id"], {}).get("final_from", "none") == "none":
+        raise SystemExit("no final reading for " + c["id"])
+
+body = [HEADER.format(doc="# The statutes and the Senate rule the political paths turn on, as in force on 5 December "
+                          "1947, as read\n\n`rules` is the final reading of each unit; `SampleK.rules` the K-th "
+                          "independent reading (where it failed its checks, the final reading stands in, marked "
+                          "`(final)`)."), "namespace Godel.Laws1947", "open Godel", ""]
+for u in stat_units:
+    r = rs[u["id"]]
+    body.append(unit_def(u, r["final"], f" ({r['agreeing']} of {r['of']} readings agree; {r['final_from']})"))
+    body.append("")
+body.append("/-- Every provision of these statutes and rules. -/")
+body.append("def rules : Rules :=\n  " + " ++\n  ".join(name(u["id"]) for u in stat_units))
+for k in range(k_max):
+    body += ["", f"namespace Sample{k + 1}", ""]
+    for u in stat_units:
+        r = rs[u["id"]]
+        smp = r["samples"][k] if k < len(r["samples"]) else {}
+        body.append(unit_def(u, smp["reading"]) if smp.get("ok") else unit_def(u, r["final"], " (final)"))
+        body.append("")
+    body.append("def rules : Rules :=\n  " + " ++\n  ".join(name(u["id"]) for u in stat_units))
+    body += ["", f"end Sample{k + 1}"]
+body.append("\nend Godel.Laws1947\n")
+(L / "Laws.lean").write_text("\n".join(body), encoding="utf-8", newline="\n")
+
+body = [HEADER.format(doc="# What the Supreme Court had held by 5 December 1947 about the powers the political paths "
+                          "use, as read"), "namespace Godel.Politics1947", "open Godel", ""]
+for c in pol_cases:
+    r = rp[c["id"]]
+    hs = r["final"]["holdings"]
+    body.append(f"/-- {c['name']}, {c['citation']} ({c['year']}); {r['agreeing']} of {r['of']} readings agree; "
+                f"{r['final_from']} -/")
+    body.append(f"def {c['id']} : List Doctrine := [")
+    for i, h in enumerate(hs):
+        body.append(f"  -- {one_line(h['words'])[:400]}")
+        body.append(f"  {one_line(h['lean'])}" + ("," if i < len(hs) - 1 else ""))
+    body.append("]")
+    body.append("")
+body.append("/-- Every holding. -/")
+body.append("def all : List Doctrine := " + " ++ ".join(c["id"] for c in pol_cases))
+for k in range(k_max):
+    parts = []
+    for c in pol_cases:
+        r = rp[c["id"]]
+        smp = r["samples"][k] if k < len(r["samples"]) else {}
+        hs = smp["reading"]["holdings"] if smp.get("ok") else r["final"]["holdings"]
+        parts.append("[" + ", ".join(one_line(h["lean"]) for h in hs) + "]")
+    body.append(f"\n/-- Every holding, as independent reading {k + 1} of each opinion gave it. -/")
+    body.append(f"def sample{k + 1} : List Doctrine := " + " ++ ".join(parts))
+body.append("\nend Godel.Politics1947\n")
+(L / "Politics.lean").write_text("\n".join(body), encoding="utf-8", newline="\n")
+
+stats["statutes"] = {u["id"]: {"agreeing": rs[u["id"]]["agreeing"], "final_from": rs[u["id"]]["final_from"],
+                               "provisions": len(rs[u["id"]]["final"]["provisions"])} for u in stat_units}
+stats["politics"] = {c["id"]: {"agreeing": rp[c["id"]]["agreeing"], "final_from": rp[c["id"]]["final_from"],
+                               "doctrines": [one_line(h["lean"]) for h in rp[c["id"]]["final"]["holdings"]]}
+                     for c in pol_cases}
 (Path(a.readings) / "stats.json").write_text(json.dumps(stats, indent=1), encoding="utf-8", newline="\n")
-print(json.dumps({k: v for k, v in stats.items() if k != "holdings"}, indent=1))
+print(json.dumps({k: v for k, v in stats.items() if k not in ("holdings", "politics", "statutes")}, indent=1))

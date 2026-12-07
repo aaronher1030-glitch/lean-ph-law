@@ -1,7 +1,7 @@
 """Read the 1947 sources into Lean, clause by clause, with a machine-learned formaliser: not a parser.
 
     python3 formalise.py --reader <reader.py> --root <lake project> --src <sources dir> --out <readings dir>
-                         [--samples 3] [--workers 8] [--only id,id] [--holdings | --constitution]
+                         [--samples 3] [--workers 8] [--only id,id] [--sets const,hold,stat,pol]
 
 <reader.py> defines `read(system: str, user: str, temperature: float) -> str`: it gives the two texts (the
 instructions with the vocabulary, and the words to read) to a machine-learned reader and returns its answer. Nothing
@@ -9,7 +9,8 @@ else here depends on which reader is used.
 <lake project>: a Lake project in which `Godel.Kernel.Syntax` is built (each reading is elaborated against it).
 
 For every unit of the Constitution in force on 5 December 1947 (a section of an Article, an Article without sections,
-a section of an Amendment) and every opinion on amending it:
+a section of an Amendment), every opinion on amending it (`const`, `hold`), and every statute, Senate rule and opinion
+the political paths turn on (`stat`, `pol`):
  1. `--samples` independent readings. A reading lists provisions; each carries the exact words it rests on and one Lean
     term in the kernel's vocabulary (Godel/Kernel/Syntax.lean, given to the reader whole).
  2. Each reading is checked. Its words must be the unit's own, spacing aside (for an opinion, whose text is a scan, the
@@ -18,8 +19,8 @@ a section of an Amendment) and every opinion on amending it:
  3. The readings that pass are compared as sets of provisions, each as Lean prints it. When two or more agree, that
     reading is kept. When none agree, one more reading sees the text and every reading and writes the final one, which
     is checked the same way.
-Writes <out>/constitution.jsonl and <out>/holdings.jsonl: each reading, its checks and repairs, the agreement, the final
-reading.
+Writes <out>/constitution.jsonl, holdings.jsonl, statutes.jsonl and politics.jsonl: each reading, its checks and
+repairs, the agreement, the final reading.
 """
 import argparse, concurrent.futures as cf, importlib.util, json, re, subprocess, sys, threading, uuid
 from pathlib import Path
@@ -54,6 +55,43 @@ Example, from no real constitution. "The Assembly, by a vote of three fifths of 
 Governor." gives
 {"cl": 0, "words": "The Assembly, by a vote of three fifths of its members, may remove the Governor",
  "lean": ".removal .stateExecutives [[⟨.stateLegislatures, .pass, ⟨3, 5, false, .members⟩⟩]]"}
+
+The vocabulary (Godel/Kernel/Syntax.lean):
+"""
+
+SYSTEM_STAT = """You formalise statutes of the United States and rules of the Senate, as in force on 5 December 1947, in
+Lean 4. You are given one unit (a statute, a section of one, or a rule) and must read every clause of it into the
+vocabulary of the Lean file below, which is the only vocabulary there is. Read what the words provide, as an ordinary
+lawyer of 1947 would read them, and nothing more: do not add what courts or practice supplied.
+
+Answer with JSON only:
+{"provisions": [{"cl": <clause number as given, 0 when the unit has no numbered clauses>,
+                 "words": "<the words of the clause this provision rests on, copied exactly>",
+                 "lean": "<one Lean term of type Godel.Provision>"}, ...]}
+
+How to write terms:
+- Use dot notation for constructors, as in `.office ⟨.house, .apportioned, .electedBy .people, .years 2⟩`.
+- A body acting by vote is one stage, with its quota: `⟨2, 3, false, .present⟩` is at least two thirds of the members
+  present; `Quota.majority` is more than half of the members. Use base `.unstated` when the words do not say what a
+  fraction counts.
+- A clause may give several provisions; give each its own entry, in the order the words give them.
+- A clause in force that sets nothing the vocabulary has a word for is `.about <topic>`.
+- Every clause must have at least one entry. `words` must be copied exactly from the clause.
+
+The vocabulary (Godel/Kernel/Syntax.lean):
+"""
+
+SYSTEM_POL = """You read opinions of the Supreme Court of the United States into Lean 4. You are given the pages of
+one case in the United States Reports, as scanned (with scanning errors). List what the Court itself held about the
+powers and procedures of Congress and its Houses, the President, the States and the courts that the constructors of
+the type `Godel.Doctrine` in the Lean file below name, each as one constructor. Only the Court's own holdings: not the
+syllabus, not counsel's arguments, not a concurring or dissenting opinion. A holding that fits no constructor is
+`.other`.
+
+Answer with JSON only:
+{"holdings": [{"words": "<the words of the Court's opinion that hold it, copied exactly, scanning errors included>",
+               "lean": "<one constructor of Godel.Doctrine, e.g. .noPresentment>"}, ...]}
+An opinion that holds nothing any constructor names gives {"holdings": []}.
 
 The vocabulary (Godel/Kernel/Syntax.lean):
 """
@@ -217,19 +255,19 @@ def one_reading(read, system, user, checker, temperature, log):
 
 
 def keyset(rec, kind):
-    if kind == "const":
+    if kind in ("const", "stat"):
         provs = rec["reading"]["provisions"]
         return tuple(sorted(f"{p['cl']}|{s}" for p, s in zip(provs, rec["printed"])))
     return tuple(sorted(set(rec["printed"])))
 
 
 def formalise(item, kind, read, lean, samples, syntax):
-    if kind == "const":
-        system = SYSTEM_CONST + syntax
+    if kind in ("const", "stat"):
+        system = (SYSTEM_CONST if kind == "const" else SYSTEM_STAT) + syntax
         user = unit_text(item)
         checker = lambda r: check_const(item, r, lean)
     else:
-        system = SYSTEM_HOLD + syntax
+        system = (SYSTEM_HOLD if kind == "hold" else SYSTEM_POL) + syntax
         user = f"{item['name']}, {item['citation']} ({item['year']}).\n\n{item['text']}"
         checker = lambda r: check_hold(item, r, lean)
     with cf.ThreadPoolExecutor(samples) as ex:
@@ -271,8 +309,7 @@ def main():
     ap.add_argument("--samples", type=int, default=3)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--only", default="")
-    ap.add_argument("--holdings", action="store_true")
-    ap.add_argument("--constitution", action="store_true")
+    ap.add_argument("--sets", default="const,hold", help="which sources: const, hold, stat, pol")
     a = ap.parse_args()
     read = load_reader(a.reader)
     lean = Lean(a.root)
@@ -280,18 +317,16 @@ def main():
     src, out = Path(a.src), Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     only = set(x for x in a.only.split(",") if x)
+    sources = {"const": "constitution-1947.jsonl", "hold": "holdings-1947.jsonl", "stat": "statutes-1947.jsonl",
+               "pol": "holdings-politics-1947.jsonl"}
+    files = {"const": out / "constitution.jsonl", "hold": out / "holdings.jsonl", "stat": out / "statutes.jsonl",
+             "pol": out / "politics.jsonl"}
     jobs = []
-    if not a.holdings:
-        for line in (src / "constitution-1947.jsonl").read_text(encoding="utf-8").splitlines():
-            u = json.loads(line)
-            if u["in_force"] and (not only or u["id"] in only):
-                jobs.append(("const", u))
-    if not a.constitution:
-        for line in (src / "holdings-1947.jsonl").read_text(encoding="utf-8").splitlines():
-            c = json.loads(line)
-            if not only or c["id"] in only:
-                jobs.append(("hold", c))
-    files = {"const": out / "constitution.jsonl", "hold": out / "holdings.jsonl"}
+    for kind in [k for k in sources if k in a.sets.split(",")]:
+        for line in (src / sources[kind]).read_text(encoding="utf-8").splitlines():
+            it = json.loads(line)
+            if it.get("in_force", True) and (not only or it["id"] in only):
+                jobs.append((kind, it))
     done = {k: set() for k in files}
     for k, f in files.items():
         if f.exists():

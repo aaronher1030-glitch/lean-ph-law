@@ -110,7 +110,10 @@ power to amend to the President alone, and the President alone then lawfully ame
 dictatorship that no one else can lawfully undo. The first amendment needs 146 Representatives, 33 Senators and the
 legislatures of 36 States, and no vote of the people. The Constitution and the Supreme Court's holdings on amendment
 are read into Lean by a machine-learned formaliser, not a parser, three independent readings per unit, and the main
-theorems are decided again on each.
+theorems are decided again on each. Starting from the seats actually held that day, the Republicans' majorities in
+Congress and 25 legislatures could lawfully have removed Truman (19 Senators unseated, the Speaker acting as President),
+then reached a dictatorship with 45 Representatives unseated and 44 new States; and the 22 States they held outright
+could have chosen the 1948 President with no popular vote. Truman's side could lawfully do none of it.
 
 ## More
 

@@ -1,8 +1,9 @@
 /-!
 # The vocabulary a reading is written in
 
-Every clause of the Constitution in force on 5 December 1947, and every holding on Article V the Supreme Court had
-given by then, is read into the types below. The readings (`Godel/Readings`) are written by a machine-learned
+Every clause of the Constitution in force on 5 December 1947, every holding on Article V the Supreme Court had
+given by then, the statutes and the Senate rule the political paths turn on, and the Court's holdings on the powers
+those paths use, are read into the types below. The readings (`Godel/Readings`) are written by a machine-learned
 formaliser from the words, checked by Lean, and never edited by hand; this file, `Semantics.lean`, `Meta.lean` and
 `Loophole.lean` are written by hand.
 
@@ -12,11 +13,13 @@ carries text, so every check on a reading is a computation the kernel can run.
 
 namespace Godel
 
-/-- The Preamble, an Article, or an Amendment. -/
+/-- The Preamble, an Article, or an Amendment; or a statute, or a rule of the Senate. -/
 inductive Part where
   | preamble
   | article
   | amendment
+  | statute              -- `num` is the year it was enacted
+  | rule                 -- a Standing Rule of the Senate; `num` is the rule's number
   deriving DecidableEq, Repr
 
 /-- Where a provision stands: its Article or Amendment number, its section (0 when it has none) and its clause (0
@@ -254,6 +257,9 @@ inductive Provision where
   | entrench (e : Entrenchment)
   /-- the provision at `l` is repealed or superseded. -/
   | repeal (l : Loc)
+  /-- debate in `a` on a measure ends only when `q` vote to close it; until then the measure does not come to a
+  vote. -/
+  | cloture (a : Actor) (q : Quota)
   | about (t : Topic)
   deriving DecidableEq, Repr
 
@@ -265,7 +271,7 @@ structure Clause where
 /-- A constitution: every clause in force. -/
 abbrev Rules := List Clause
 
-/-- What a holding of the Supreme Court settles about amendment. -/
+/-- What a holding of the Supreme Court settles: about amendment, and about the powers the political paths use. -/
 inductive Doctrine where
   /-- the President takes no part in proposing or adopting an amendment -/
   | noPresentment
@@ -287,6 +293,37 @@ inductive Doctrine where
   | certificateConclusive
   /-- an amendment takes effect on the last ratification needed, not on any later proclamation -/
   | effectiveOnRatification
+  /-- "two thirds of that House", to pass a bill over the President's objections, means two thirds of the members
+  present, a quorum being present -/
+  | overrideOfPresent
+  /-- each House may make or change its rules at any time, by a majority with a quorum present; no court reviews
+  the rules a House adopts unless they ignore a limit the Constitution sets -/
+  | rulesAtWill
+  /-- each House alone judges the elections, returns and qualifications of its members; its judgment is final and
+  no court reviews it -/
+  | housesJudgeFinally
+  /-- the Legislature of a State may direct any manner of appointing the State's electors, and may appoint them
+  itself; the power is the Legislature's alone -/
+  | legislatureAppointsElectors
+  /-- Congress may take away the Supreme Court's appellate jurisdiction, even of a case already argued, and the
+  Court may then not decide it -/
+  | jurisdictionWithdrawable
+  /-- which government of a State is its lawful government, and whether it is republican, is for Congress (and,
+  under its laws, the President) to decide; the courts are bound by that decision -/
+  | guaranteeForCongress
+  /-- how a State draws its districts for electing Representatives is not for the courts -/
+  | districtingNonjusticiable
+  /-- a State may set the qualifications of its voters, a poll tax among them, unless the Constitution forbids that
+  qualification -/
+  | statesSetFranchise
+  /-- civilians may not be tried by military tribunals, nor civil government displaced by martial law, where the
+  civil courts are open -/
+  | noMilitaryRuleWhereCourtsOpen
+  /-- no court may enjoin the President in the performance of his official duties -/
+  | presidentNotEnjoined
+  /-- a new State enters on an equal footing with the others; Congress may not hold it to conditions it could not
+  impose on every State -/
+  | equalFooting
   | other
   deriving DecidableEq, Repr
 

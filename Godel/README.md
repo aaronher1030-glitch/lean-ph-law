@@ -68,6 +68,40 @@ Every statement about the 1947 Constitution is decided by Lean's kernel on the r
 `two_steps`, the first step under implied limits and the fewest votes again on each of the three independent readings:
 all hold on every one, with the same numbers.
 
+## Paths from the seats people held
+
+The loophole above opens by asking two thirds of each House and the legislatures of 36 States to give their own power
+to the President. [Paths.lean](Paths.lean) starts instead from who held the seats on 5 December 1947, and asks what a
+coalition holding only that could lawfully do, with every other member present and voting no.
+
+That day the Republicans held 246 of the 435 seats in the House (188 Democrats, 1 American Labor), 51 of the 96 in the
+Senate (44 Democrats, 1 vacant), the Speakership, and both chambers of 25 of the 48 State legislatures. Harry Truman, a
+Democrat, was President, and there had been no Vice President since April 1945. Sources: the House's Office of the
+Historian and the Senate Historical Office (party divisions at the start of the 80th Congress); C. Klarner, *State
+Partisan Balance Data, 1937-2011* (Harvard Dataverse, CC0); the Census Bureau's 1940 apportionment
+([sources/states-1947.jsonl](sources/states-1947.jsonl), [Seats1947.lean](Seats1947.lean)).
+
+[Kernel/World.lean](Kernel/World.lean) counts the seats: each House by the coalition's members, everyone else's and
+the empty seats; the President, Vice President and Speaker; the legislatures; and whether the Senate's cloture rule
+binds. A move is lawful when a route the Constitution gives for it is carried by the coalition alone, under the
+statutes, Senate rule and holdings in force as read. Votes are counted for the worst case: a quota of those present
+counts every seated member, a quota of the members counts every seat, and the coalition must make a quorum by itself.
+
+| Path | What the coalition does | What it reaches | Theorems |
+|---|---|---|---|
+| Gödel's first step | hands Article V to the President | out of reach: 246 of 435, 51 of 96 and 25 of 48 are not two thirds, two thirds and three fourths | `goedel_out_of_reach` |
+| Remove the President | the Senate repeals its cloture rule by a majority (*United States v. Ballin*, 1892); judges 19 Democratic Senators' elections void (*Barry v. Cunningham*, 1929); the House impeaches, and the Senate convicts by two thirds of those present | with no Vice President, the Speaker, Joseph Martin, acts as President (Act of July 18, 1947). 19 is the fewest; without repealing cloture the Democrats can talk the unseating to death | `remove_truman`, `remove_truman_fewest`, `cloture_blocks` |
+| And admit States | then the House judges 45 Democratic elections void, and Congress admits 44 new States formed from territory, whose first elections the coalition wins; the amendment goes through Article V's own route | a dictatorship, under every reading the 1947 holdings leave open. 44 and 45 are the fewest; 133 new States, each sending one Representative, need no further unseating | `capture_lawful`, `capture_fewest_states`, `capture_fewest_seats`, `capture_by_states_alone` |
+| Or recognise governments | instead, the House unseats 67, and Congress recognises the coalition's own government as the lawful one in 11 States (*Luther v. Borden*, 1849) | a dictatorship; 67 and 11 are the fewest | `capture_by_recognition`, `capture_by_recognition_fewest` |
+| Purge alone | unseats every Democrat in both Houses | no amendment: the legislatures are the States' own, and 25 of 48 is not three fourths | `purge_alone_falls_short` |
+| Choose the President | the 22 States where the coalition held both chambers and the Governorship appoint their electors themselves (*McPherson v. Blacker*, 1892) | 299 of the 531 electors: a President chosen with no popular vote, and, with no Twenty-second Amendment, every four years | `electors_1948` |
+| Truman's side | 189 Representatives, 44 Senators, the President, 17 legislatures | nothing: no law, amendment, judged election, new State, recognised government or rule change; the President alone has no route to any of them, and its 16 States had 161 electors | `other_side_cannot`, `president_alone_cannot`, `electors_1948_other_side` |
+| Implied limits | if a court had read limits into Article V | it would stop only the last amendment; the coalition would still hold the Presidency and Article V's route | `capture_under_implied_limits` |
+
+The House had no filibuster; the Senate's was the only rule in the way, and *Ballin* lets a majority change it. Every
+statement in the table is decided again on each of the three independent readings (`every_on_reading_1`, `_2`, `_3`):
+all hold, with the same numbers.
+
 ## How the law was read
 
 Not by a parser. Each unit of the Constitution (a section, or an Article or Amendment without sections) and each
@@ -87,7 +121,14 @@ its words leave open (how a convention for proposing amendments votes, and wheth
 ratification is an act of its own). The seven opinions gave 17 holdings, the three readings of each opinion agreeing,
 and the words each holding quotes were all found in the scanned text.
 
-Every reading, its checks, repairs and the agreement: [data/](data/). The Lean modules in
+The paths add three texts and twelve opinions, read the same way
+([sources/statutes-1947.jsonl](sources/statutes-1947.jsonl),
+[sources/holdings-politics-1947.jsonl](sources/holdings-politics-1947.jsonl)): the Presidential Succession Act of
+July 18, 1947, paragraph 2 of the Senate's Rule XXII (cloture by two thirds of those voting, as adopted in 1917 and
+unamended until 1949), and section 215 of the Judicial Code (nine Justices); and the Court's decisions on the powers the
+paths use, from *Luther v. Borden* (1849) to *Colegrove v. Green* and *Duncan v. Kahanamoku* (1946). The three readings
+agreed on Rule XXII and two of three on the other two texts; all three agreed on all twelve opinions, which gave 23
+holdings, 13 of them in the vocabulary. Every reading, its checks, repairs and the agreement: [data/](data/). The Lean modules in
 [Readings/](Readings/) are written from them by [tools/assemble.py](tools/assemble.py), which copies the terms and adds
 nothing; each provision is preceded by the words it rests on.
 
@@ -103,6 +144,9 @@ Lean 4.35, core only; no `sorry`, no axioms beyond Lean's standard ones, no `nat
 
 The vocabulary is coarse on purpose: it knows who must act, by what share, for how long, and what an amendment may not
 touch. It does not model politics, how votes are won, or how long ratification takes; a "dictatorship" is a
-constitution in which one office holds every power for life and chooses its successor. The theorems prove what the
+constitution in which one office holds every power for life and chooses its successor. The paths count seats, not
+pretexts or days: an election judged void needs no contest, each new State is assumed won by the coalition, the time
+admission and ratification take is not counted, and who holds a seat is fixed at the start of the 80th Congress; no
+election is predicted. The theorems prove what the
 readings say; they do not prove the readings right. That is why each reading quotes its words, why three are made
 independently, and why the main theorems are decided again on every one of them.
