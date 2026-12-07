@@ -1,0 +1,9 @@
+import States.WY.Code.T26.C0
+import States.WY.Code.T26.Index
+import States.WY.Code.T26.R0
+import States.WY.Code.T26.R1
+import States.WY.Code.T26.S0
+import States.WY.Code.T26.S1
+import States.WY.Code.T26.S2
+import States.WY.Code.T26.S3
+import States.WY.Code.T26.S4

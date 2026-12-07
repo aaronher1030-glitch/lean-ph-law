@@ -15,3 +15,4 @@ import States.WV
 import States.AL
 import States.IL
 import States.WI
+import States.WY

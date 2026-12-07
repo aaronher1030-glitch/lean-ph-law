@@ -1,0 +1,20 @@
+import UsLaw.Kernel.Fault
+import States.WY.Code.T33.S2
+import States.WY.Code.T37.S0
+import States.WY.Code.T9.S1
+
+namespace States.WY.Faults.ConflictingDefinition.F0
+open UsLaw
+
+/-- /us/wy/code/t33/s33-40-204/a/xxi: Paragraph (a)(x) defines "Home state" as "the member state that is the licensee's primary state of residence", while (a)(xxi) defines "home state" as "the state" for a therapist "who is not active dut -/
+noncomputable def f_D16155086f1a6 : Fault := { id := "D16155086f1a6", kind := .conflictingDefinition, site := ⟨States.WY.Code.T33.«s33-40-204», "a/xxi", some 21⟩, words := "\"Primary state of residence\" or \"home state\" means the state in which an occupational therapist or occupational therapy assistant who is not active duty military", evidence := .reading "\"Primary state of residence\" or \"home state\" means the state in which an occupational therapist or occupational therapy assistant who is not active duty military" "Paragraph (a)(x) defines \"Home state\" as \"the member state that is the licensee's primary state of residence\", while (a)(xxi) defines \"home state\" as \"the state\" for a therapist \"who is not active duty military\".", note := "Paragraph (a)(x) defines \"Home state\" as \"the member state that is the licensee's primary state of residence\", while (a)(xxi) defines \"home state\" as \"the state\" for a therapist \"who is not active duty military\"." }
+/-- /us/wy/code/t37/s37-13-103/a/vi: Paragraph (a)(iv) excludes "facilities used" for microwave or radio and "apparatus cabinets" from "Communication facilities", while (a)(vi) excludes "facilities used or intended to be used" and omits  -/
+noncomputable def f_Da4196f8755b4 : Fault := { id := "Da4196f8755b4", kind := .conflictingDefinition, site := ⟨States.WY.Code.T37.«s37-13-103», "a/vi", some 6⟩, words := "\"Communication facilities\" shall not include facilities used or intended to be used for the transmission of intelligence by microwave or radio or outdoor public telephones.", evidence := .reading "\"Communication facilities\" shall not include facilities used or intended to be used for the transmission of intelligence by microwave or radio or outdoor public telephones." "Paragraph (a)(iv) excludes \"facilities used\" for microwave or radio and \"apparatus cabinets\" from \"Communication facilities\", while (a)(vi) excludes \"facilities used or intended to be used\" and omits \"apparatus cabinets\".", note := "Paragraph (a)(iv) excludes \"facilities used\" for microwave or radio and \"apparatus cabinets\" from \"Communication facilities\", while (a)(vi) excludes \"facilities used or intended to be used\" and omits \"apparatus cabinets\"." }
+/-- /us/wy/code/t9/s9-17-103/a/xiv: For the same chapter, (a)(xi) defines "Retailer" as a contracted seller of "lottery tickets or shares", while (a)(xiv) defines "retailer" as any person authorized to "supply lottery goods or services" -/
+noncomputable def f_D680a7b325350 : Fault := { id := "D680a7b325350", kind := .conflictingDefinition, site := ⟨States.WY.Code.T9.«s9-17-103», "a/xiv", some 14⟩, words := "\"Vendor\" or \"retailer\" means any person authorized to supply lottery goods or services under this act;", evidence := .reading "\"Vendor\" or \"retailer\" means any person authorized to supply lottery goods or services under this act;" "For the same chapter, (a)(xi) defines \"Retailer\" as a contracted seller of \"lottery tickets or shares\", while (a)(xiv) defines \"retailer\" as any person authorized to \"supply lottery goods or services\".", note := "For the same chapter, (a)(xi) defines \"Retailer\" as a contracted seller of \"lottery tickets or shares\", while (a)(xiv) defines \"retailer\" as any person authorized to \"supply lottery goods or services\"." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_D16155086f1a6, f_Da4196f8755b4, f_D680a7b325350].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_D16155086f1a6, f_Da4196f8755b4, f_D680a7b325350]
+
+end States.WY.Faults.ConflictingDefinition.F0
