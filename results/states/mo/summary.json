@@ -1,43 +1,187 @@
 {
  "state": "mo",
  "name": "Missouri",
- "sections": 41153,
- "sections_in_force": 30684,
- "subdivisions": 136506,
- "references_proved": 52968,
- "references_section_level": 326,
- "rules": 0,
- "faults": 805,
+ "sections": 52534,
+ "sections_in_force": 36605,
+ "subdivisions": 276502,
+ "references_proved": 82103,
+ "references_section_level": 1352,
+ "rules": 363821,
+ "faults": 4233,
  "by_family": {
-  "reference": 0,
-  "structure": 7,
-  "text": 798,
-  "logic": 0,
-  "currency": 0
+  "reference": 1424,
+  "structure": 33,
+  "text": 2261,
+  "logic": 69,
+  "currency": 446
  },
  "by_basis": {
-  "proved": 7,
-  "mechanical": 798,
-  "reading": 0
+  "proved": 1361,
+  "mechanical": 978,
+  "reading": 1894
  },
  "rows": [
   {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 156
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 290
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 11
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 20
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 32
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 334
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 4
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 132
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 22
+  },
+  {
+   "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 869
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 9
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 40
+  },
+  {
    "family": "structure",
-   "kind": "duplicateDesignation",
+   "kind": "designationGap",
    "basis": "proved",
    "count": 1
   },
   {
    "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 6
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 5
+  },
+  {
+   "family": "structure",
    "kind": "unbalancedParens",
    "basis": "proved",
-   "count": 6
+   "count": 21
   },
   {
    "family": "text",
    "kind": "compilerFlagged",
    "basis": "mechanical",
-   "count": 798
+   "count": 805
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 240
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 373
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 3
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 840
   }
  ],
  "sources": [
@@ -56,12 +200,36 @@
    "fetched": "2026-12-07",
    "current_through": "Missouri Constitution as published by the Missouri Revisor of Statutes, December 2026",
    "notes": "one page per article (ViewChapter.aspx?chapter=<article>&constit=y)"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://github.com/lexifina/united-states-missouri-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "commit": "1c507fa48d81590e4ef8cd03733759397fef20a8",
+   "notes": "Code of State Regulations (Secretary of State) as kept in the global-law repository united-states-missouri-law: the text of 992 chapter PDFs, page headers removed and lines joined"
+  },
+  {
+   "corpus": "admin",
+   "extra": "admin_extra.jsonl",
+   "fetched": "2026-12-07",
+   "format": "official files",
+   "notes": "Code of State Regulations: the 628 chapters the global-law repository lacks, from the Secretary of State's official chapter PDFs (s1.sos.mo.gov), parsed as the repository's chapters (seat A2)",
+   "sections": 4338
+  },
+  {
+   "corpus": "admin",
+   "extra": "admin_ocr.jsonl",
+   "fetched": "2026-12-07",
+   "format": "official files",
+   "notes": "5 CSR 50-820 (20 rules, all rescinded): from the contents of the official chapter PDF, whose rule pages are images (OCR shows the same rescissions)",
+   "sections": 20
   }
  ],
  "gaps": [
   {
    "corpus": "admin",
-   "why": "Code of State Regulations (sos.mo.gov/adrules/csr): rule text only as one PDF per chapter; no HTML, XML or bulk source"
+   "why": "the trauma registry form of 19 CSR 30-41.010 is printed as page images (chapter PDF pages 3-4) and left out; the 20 rules of 5 CSR 50-820, whose pages are images, are all rescinded and come from the chapter contents"
   }
  ]
 }

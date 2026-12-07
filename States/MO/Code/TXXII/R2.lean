@@ -17,6 +17,15 @@ namespace States.MO.Code.TXXII.Refs2
 open UsLaw States.MO.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s340.302», "1", some 0⟩, ⟨«s340.210», "", none⟩⟩,
+  ⟨⟨«s340.302», "2", some 1⟩, ⟨«s340.312», "2", some 1⟩⟩,
+  ⟨⟨«s340.304», "2", some 1⟩, ⟨TXL.«s621.120», "", none⟩⟩,
+  ⟨⟨«s340.308», "3", some 2⟩, ⟨«s340.310», "", none⟩⟩,
+  ⟨⟨«s340.312», "2", some 1⟩, ⟨«s340.200», "", none⟩⟩,
+  ⟨⟨«s340.314», "1", some 0⟩, ⟨«s340.300», "", none⟩⟩,
+  ⟨⟨«s340.314», "2", some 1⟩, ⟨«s340.200», "", none⟩⟩,
+  ⟨⟨«s340.316», "2", some 10⟩, ⟨«s340.200», "", none⟩⟩,
+  ⟨⟨«s340.320», "1", some 0⟩, ⟨«s340.318», "", none⟩⟩,
   ⟨⟨«s340.320», "1", some 0⟩, ⟨«s340.200», "", none⟩⟩,
   ⟨⟨«s340.326», "", none⟩, ⟨«s340.200», "", none⟩⟩,
   ⟨⟨«s340.328», "", none⟩, ⟨«s340.200», "", none⟩⟩,
@@ -127,7 +136,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s345.020», "3", some 2⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.020», "4", some 3⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.020», "5", some 4⟩, ⟨«s345.010», "", none⟩⟩,
-  ⟨⟨«s345.020», "6", some 5⟩, ⟨«s345.010», "", none⟩⟩,
+  ⟨⟨«s345.020», "6", some 5⟩, ⟨«s345.010», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s345.025», "1", some 0⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.025», "1/3", some 3⟩, ⟨«s345.050», "", none⟩⟩,
   ⟨⟨«s345.025», "1/7", some 7⟩, ⟨«s345.015», "", none⟩⟩,
@@ -136,10 +148,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s345.030», "1", some 0⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.030», "3", some 2⟩, ⟨«s346.007», "", none⟩⟩,
   ⟨⟨«s345.030», "5", some 4⟩, ⟨«s345.010», "", none⟩⟩,
-  ⟨⟨«s345.033», "1", some 0⟩, ⟨«s345.010», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨«s345.033», "1", some 0⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.033», "2", some 1⟩, ⟨«s345.010», "", none⟩⟩,
   ⟨⟨«s345.035», "1", some 0⟩, ⟨«s324.001», "11", some 13⟩⟩,
   ⟨⟨«s345.045», "1", some 0⟩, ⟨«s345.010», "", none⟩⟩,

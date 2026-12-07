@@ -1,4 +1,5 @@
 import UsLaw.Kernel.Fault
+import States.MO.Code.TXL.S3
 import States.MO.Code.TXL.S4
 import States.MO.Code.TXLI.S0
 import States.MO.Code.TXV.S0
@@ -15,12 +16,24 @@ import States.MO.Code.TXVIII.S0
 import States.MO.Code.TXVIII.S1
 import States.MO.Code.TXX.S0
 import States.MO.Code.TXXI.S0
-import States.MO.Code.TXXI.S1
-import States.MO.Code.TXXII.S0
 
 namespace States.MO.Faults.CompilerFlagged.F4
 open UsLaw
 
+/-- /us/mo/code/tXL/s650.040: **Subsection "3" appears in original rolls. -/
+noncomputable def f_f4594ecd0579 : Fault := { id := "f4594ecd0579", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s650.040», "", none⟩, words := "", evidence := .compilerNote "**Subsection \"3\" appears in original rolls.", note := "**Subsection \"3\" appears in original rolls." }
+/-- /us/mo/code/tXL/s650.310: *Word "of" appears in original rolls. -/
+noncomputable def f_5ac40c26bf3e : Fault := { id := "5ac40c26bf3e", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s650.310», "", none⟩, words := "", evidence := .compilerNote "*Word \"of\" appears in original rolls.", note := "*Word \"of\" appears in original rolls." }
+/-- /us/mo/code/tXL/s660.023: *Word "advance" appears in original rolls. -/
+noncomputable def f_efdde48a94c6 : Fault := { id := "efdde48a94c6", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.023», "", none⟩, words := "", evidence := .compilerNote "*Word \"advance\" appears in original rolls.", note := "*Word \"advance\" appears in original rolls." }
+/-- /us/mo/code/tXL/s660.026: *Section 1396d(1)(2)(B) appears in original rolls. -/
+noncomputable def f_0d9ed4b1f609 : Fault := { id := "0d9ed4b1f609", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.026», "", none⟩, words := "", evidence := .compilerNote "*Section 1396d(1)(2)(B) appears in original rolls.", note := "*Section 1396d(1)(2)(B) appears in original rolls." }
+/-- /us/mo/code/tXL/s660.125: *Word "a" appears in original rolls. -/
+noncomputable def f_39863c4a1e32 : Fault := { id := "39863c4a1e32", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.125», "", none⟩, words := "", evidence := .compilerNote "*Word \"a\" appears in original rolls.", note := "*Word \"a\" appears in original rolls." }
+/-- /us/mo/code/tXL/s660.145: *"Subsection 11" appears in original rolls. Due to renumbering, subsection changed. -/
+noncomputable def f_14f8cf3babcc : Fault := { id := "14f8cf3babcc", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.145», "", none⟩, words := "", evidence := .compilerNote "*\"Subsection 11\" appears in original rolls. Due to renumbering, subsection changed.", note := "*\"Subsection 11\" appears in original rolls. Due to renumbering, subsection changed." }
+/-- /us/mo/code/tXL/s660.155: *Revisor's Note: Words "section 8" appear in original rolls, which was codified as section 660.135. Section 9 (H.B. 545, et al., 1979) contained language regarding plan formulation, which was codified -/
+noncomputable def f_1c1ef7b47e1f : Fault := { id := "1c1ef7b47e1f", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.155», "", none⟩, words := "", evidence := .compilerNote "*Revisor's Note: Words \"section 8\" appear in original rolls, which was codified as section 660.135. Section 9 (H.B. 545, et al., 1979) contained language regarding plan formulation, which was codified as section 660.150.", note := "*Revisor's Note: Words \"section 8\" appear in original rolls, which was codified as section 660.135. Section 9 (H.B. 545, et al., 1979) contained language regarding plan formulation, which was codified as section 660.150." }
 /-- /us/mo/code/tXL/s660.370: *Word "have" appears in original rolls. -/
 noncomputable def f_6227d10864d5 : Fault := { id := "6227d10864d5", kind := .compilerFlagged, site := ⟨States.MO.Code.TXL.«s660.370», "", none⟩, words := "", evidence := .compilerNote "*Word \"have\" appears in original rolls.", note := "*Word \"have\" appears in original rolls." }
 /-- /us/mo/code/tXL/s680.200: *Word "governor" appears in original rolls. -/
@@ -207,32 +220,18 @@ noncomputable def f_519fbc9d33d7 : Fault := { id := "519fbc9d33d7", kind := .com
 noncomputable def f_2f09a1a62aa9 : Fault := { id := "2f09a1a62aa9", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s317.015», "", none⟩, words := "", evidence := .compilerNote "*Word \"compliant\" appears in original rolls.", note := "*Word \"compliant\" appears in original rolls." }
 /-- /us/mo/code/tXXI/s319.026: *Word "sections" appears in original rolls. -/
 noncomputable def f_62254996358d : Fault := { id := "62254996358d", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s319.026», "", none⟩, words := "", evidence := .compilerNote "*Word \"sections\" appears in original rolls.", note := "*Word \"sections\" appears in original rolls." }
-/-- /us/mo/code/tXXI/s319.105: *Word "a" does not appear in original rolls. -/
-noncomputable def f_f7578bf86ad6 : Fault := { id := "f7578bf86ad6", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s319.105», "", none⟩, words := "", evidence := .compilerNote "*Word \"a\" does not appear in original rolls.", note := "*Word \"a\" does not appear in original rolls." }
-/-- /us/mo/code/tXXI/s319.203: *Word "officials" does not appear in original rolls. -/
-noncomputable def f_63451754dea3 : Fault := { id := "63451754dea3", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s319.203», "", none⟩, words := "", evidence := .compilerNote "*Word \"officials\" does not appear in original rolls.", note := "*Word \"officials\" does not appear in original rolls." }
-/-- /us/mo/code/tXXI/s320.156: *Word "providing" appears in original rolls. -/
-noncomputable def f_76fd89eb4e51 : Fault := { id := "76fd89eb4e51", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s320.156», "", none⟩, words := "", evidence := .compilerNote "*Word \"providing\" appears in original rolls.", note := "*Word \"providing\" appears in original rolls." }
-/-- /us/mo/code/tXXI/s321.223: **Word "by" does not appear in original rolls. -/
-noncomputable def f_149f7cfc4c2d : Fault := { id := "149f7cfc4c2d", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s321.223», "", none⟩, words := "", evidence := .compilerNote "**Word \"by\" does not appear in original rolls.", note := "**Word \"by\" does not appear in original rolls." }
-/-- /us/mo/code/tXXI/s321.228: *Word "mode" appears in original rolls of S.B. 769, 2012. -/
-noncomputable def f_720b8b4bad97 : Fault := { id := "720b8b4bad97", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s321.228», "", none⟩, words := "", evidence := .compilerNote "*Word \"mode\" appears in original rolls of S.B. 769, 2012.", note := "*Word \"mode\" appears in original rolls of S.B. 769, 2012." }
-/-- /us/mo/code/tXXI/s321.245: *Word "is" appears in original rolls. -/
-noncomputable def f_c236f5b2bd91 : Fault := { id := "c236f5b2bd91", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXI.«s321.245», "", none⟩, words := "", evidence := .compilerNote "*Word \"is\" appears in original rolls.", note := "*Word \"is\" appears in original rolls." }
-/-- /us/mo/code/tXXII/s324.025: *Word "Part" does not appear in original rolls. -/
-noncomputable def f_d0f9666788ec : Fault := { id := "d0f9666788ec", kind := .compilerFlagged, site := ⟨States.MO.Code.TXXII.«s324.025», "", none⟩, words := "", evidence := .compilerNote "*Word \"Part\" does not appear in original rolls.", note := "*Word \"Part\" does not appear in original rolls." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_6227d10864d5, f_6a54f9d81604, f_4c6d007946d3, f_81b43e651075, f_35b9468d4cd8, f_4148e216f195, f_09aa5abc6fa6, f_4e6f271e8a59, f_9ed2e73a10c8, f_01ab1de2ae1b].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_abbfc207aa9e, f_c18bbd463d51, f_e4c097ffad14, f_1e591814a325, f_dd0a29312657, f_183a57dc393a, f_8a73cefdf3d7, f_cd016e659650, f_e221aabb24c6, f_ae78875a4460].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_060496a78634, f_e755e1ae0a40, f_0ee36fd6814f, f_3ee3ed32cc7d, f_ef5d2a0e589b, f_97e5f17a8df5, f_423e088ebb9c, f_1d4371ad83ac, f_32415fc87a26, f_744cabb99d03].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_1f5f9444f339, f_044a7c25cb97, f_73a8f65e9399, f_d898d1d43cc7, f_3f93eb209c1b, f_68bcdfdef3dc, f_2c054958d4bf, f_12761bad57ad, f_8d894ec10715, f_62c8b61c955f].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_654294c27ca5, f_f0a25280dd05, f_0a72d435f446, f_89677cb33f47, f_cc8fb39c3150, f_16849a9b42c9, f_14338b75c862, f_87c73109e968, f_a8f76b457f5f, f_89300c462935].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_84a641b44a87, f_91538f849f24, f_e6f428f4697a, f_31a3d970482c, f_4198c8e31ec8, f_56568ec4dbc6, f_37e76ee7fc6a, f_0775b8937142, f_f0d3585f0960, f_83fd320e0920].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_da08c0e30981, f_93364ca98f72, f_80ceac023e62, f_32c45730c288, f_e5bf1b0c176b, f_247b8e5c7754, f_7fc25fd1541d, f_5c5f6bcc06ed, f_8d0d54d33f3e, f_a9e33f6408a7].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_b8eb1e333c17, f_c6948862e9fa, f_fced17125342, f_f4168d4cb748, f_fce8101aa5d9, f_0da1b4ccf202, f_0f920c8c7884, f_cb92fcccf71c, f_eca54c0b81a8, f_1ca1cef0b298].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_a36c7cc70e88, f_95c8cf706e15, f_02289e5dfc5c, f_99b573e1580e, f_9f95aa5adc3b, f_ed548152cbb1, f_5269e056956a, f_0a260eb0b8e4, f_b9c54aad0961, f_b8fe77c78bad].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_519fbc9d33d7, f_2f09a1a62aa9, f_62254996358d, f_f7578bf86ad6, f_63451754dea3, f_76fd89eb4e51, f_149f7cfc4c2d, f_720b8b4bad97, f_c236f5b2bd91, f_d0f9666788ec].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_6227d10864d5, f_6a54f9d81604, f_4c6d007946d3, f_81b43e651075, f_35b9468d4cd8, f_4148e216f195, f_09aa5abc6fa6, f_4e6f271e8a59, f_9ed2e73a10c8, f_01ab1de2ae1b, f_abbfc207aa9e, f_c18bbd463d51, f_e4c097ffad14, f_1e591814a325, f_dd0a29312657, f_183a57dc393a, f_8a73cefdf3d7, f_cd016e659650, f_e221aabb24c6, f_ae78875a4460, f_060496a78634, f_e755e1ae0a40, f_0ee36fd6814f, f_3ee3ed32cc7d, f_ef5d2a0e589b, f_97e5f17a8df5, f_423e088ebb9c, f_1d4371ad83ac, f_32415fc87a26, f_744cabb99d03, f_1f5f9444f339, f_044a7c25cb97, f_73a8f65e9399, f_d898d1d43cc7, f_3f93eb209c1b, f_68bcdfdef3dc, f_2c054958d4bf, f_12761bad57ad, f_8d894ec10715, f_62c8b61c955f, f_654294c27ca5, f_f0a25280dd05, f_0a72d435f446, f_89677cb33f47, f_cc8fb39c3150, f_16849a9b42c9, f_14338b75c862, f_87c73109e968, f_a8f76b457f5f, f_89300c462935, f_84a641b44a87, f_91538f849f24, f_e6f428f4697a, f_31a3d970482c, f_4198c8e31ec8, f_56568ec4dbc6, f_37e76ee7fc6a, f_0775b8937142, f_f0d3585f0960, f_83fd320e0920, f_da08c0e30981, f_93364ca98f72, f_80ceac023e62, f_32c45730c288, f_e5bf1b0c176b, f_247b8e5c7754, f_7fc25fd1541d, f_5c5f6bcc06ed, f_8d0d54d33f3e, f_a9e33f6408a7, f_b8eb1e333c17, f_c6948862e9fa, f_fced17125342, f_f4168d4cb748, f_fce8101aa5d9, f_0da1b4ccf202, f_0f920c8c7884, f_cb92fcccf71c, f_eca54c0b81a8, f_1ca1cef0b298, f_a36c7cc70e88, f_95c8cf706e15, f_02289e5dfc5c, f_99b573e1580e, f_9f95aa5adc3b, f_ed548152cbb1, f_5269e056956a, f_0a260eb0b8e4, f_b9c54aad0961, f_b8fe77c78bad, f_519fbc9d33d7, f_2f09a1a62aa9, f_62254996358d, f_f7578bf86ad6, f_63451754dea3, f_76fd89eb4e51, f_149f7cfc4c2d, f_720b8b4bad97, f_c236f5b2bd91, f_d0f9666788ec]
+theorem ok0 : [f_f4594ecd0579, f_5ac40c26bf3e, f_efdde48a94c6, f_0d9ed4b1f609, f_39863c4a1e32, f_14f8cf3babcc, f_1c1ef7b47e1f, f_6227d10864d5, f_6a54f9d81604, f_4c6d007946d3].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_81b43e651075, f_35b9468d4cd8, f_4148e216f195, f_09aa5abc6fa6, f_4e6f271e8a59, f_9ed2e73a10c8, f_01ab1de2ae1b, f_abbfc207aa9e, f_c18bbd463d51, f_e4c097ffad14].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_1e591814a325, f_dd0a29312657, f_183a57dc393a, f_8a73cefdf3d7, f_cd016e659650, f_e221aabb24c6, f_ae78875a4460, f_060496a78634, f_e755e1ae0a40, f_0ee36fd6814f].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_3ee3ed32cc7d, f_ef5d2a0e589b, f_97e5f17a8df5, f_423e088ebb9c, f_1d4371ad83ac, f_32415fc87a26, f_744cabb99d03, f_1f5f9444f339, f_044a7c25cb97, f_73a8f65e9399].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_d898d1d43cc7, f_3f93eb209c1b, f_68bcdfdef3dc, f_2c054958d4bf, f_12761bad57ad, f_8d894ec10715, f_62c8b61c955f, f_654294c27ca5, f_f0a25280dd05, f_0a72d435f446].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_89677cb33f47, f_cc8fb39c3150, f_16849a9b42c9, f_14338b75c862, f_87c73109e968, f_a8f76b457f5f, f_89300c462935, f_84a641b44a87, f_91538f849f24, f_e6f428f4697a].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_31a3d970482c, f_4198c8e31ec8, f_56568ec4dbc6, f_37e76ee7fc6a, f_0775b8937142, f_f0d3585f0960, f_83fd320e0920, f_da08c0e30981, f_93364ca98f72, f_80ceac023e62].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_32c45730c288, f_e5bf1b0c176b, f_247b8e5c7754, f_7fc25fd1541d, f_5c5f6bcc06ed, f_8d0d54d33f3e, f_a9e33f6408a7, f_b8eb1e333c17, f_c6948862e9fa, f_fced17125342].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_f4168d4cb748, f_fce8101aa5d9, f_0da1b4ccf202, f_0f920c8c7884, f_cb92fcccf71c, f_eca54c0b81a8, f_1ca1cef0b298, f_a36c7cc70e88, f_95c8cf706e15, f_02289e5dfc5c].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_99b573e1580e, f_9f95aa5adc3b, f_ed548152cbb1, f_5269e056956a, f_0a260eb0b8e4, f_b9c54aad0961, f_b8fe77c78bad, f_519fbc9d33d7, f_2f09a1a62aa9, f_62254996358d].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_f4594ecd0579, f_5ac40c26bf3e, f_efdde48a94c6, f_0d9ed4b1f609, f_39863c4a1e32, f_14f8cf3babcc, f_1c1ef7b47e1f, f_6227d10864d5, f_6a54f9d81604, f_4c6d007946d3, f_81b43e651075, f_35b9468d4cd8, f_4148e216f195, f_09aa5abc6fa6, f_4e6f271e8a59, f_9ed2e73a10c8, f_01ab1de2ae1b, f_abbfc207aa9e, f_c18bbd463d51, f_e4c097ffad14, f_1e591814a325, f_dd0a29312657, f_183a57dc393a, f_8a73cefdf3d7, f_cd016e659650, f_e221aabb24c6, f_ae78875a4460, f_060496a78634, f_e755e1ae0a40, f_0ee36fd6814f, f_3ee3ed32cc7d, f_ef5d2a0e589b, f_97e5f17a8df5, f_423e088ebb9c, f_1d4371ad83ac, f_32415fc87a26, f_744cabb99d03, f_1f5f9444f339, f_044a7c25cb97, f_73a8f65e9399, f_d898d1d43cc7, f_3f93eb209c1b, f_68bcdfdef3dc, f_2c054958d4bf, f_12761bad57ad, f_8d894ec10715, f_62c8b61c955f, f_654294c27ca5, f_f0a25280dd05, f_0a72d435f446, f_89677cb33f47, f_cc8fb39c3150, f_16849a9b42c9, f_14338b75c862, f_87c73109e968, f_a8f76b457f5f, f_89300c462935, f_84a641b44a87, f_91538f849f24, f_e6f428f4697a, f_31a3d970482c, f_4198c8e31ec8, f_56568ec4dbc6, f_37e76ee7fc6a, f_0775b8937142, f_f0d3585f0960, f_83fd320e0920, f_da08c0e30981, f_93364ca98f72, f_80ceac023e62, f_32c45730c288, f_e5bf1b0c176b, f_247b8e5c7754, f_7fc25fd1541d, f_5c5f6bcc06ed, f_8d0d54d33f3e, f_a9e33f6408a7, f_b8eb1e333c17, f_c6948862e9fa, f_fced17125342, f_f4168d4cb748, f_fce8101aa5d9, f_0da1b4ccf202, f_0f920c8c7884, f_cb92fcccf71c, f_eca54c0b81a8, f_1ca1cef0b298, f_a36c7cc70e88, f_95c8cf706e15, f_02289e5dfc5c, f_99b573e1580e, f_9f95aa5adc3b, f_ed548152cbb1, f_5269e056956a, f_0a260eb0b8e4, f_b9c54aad0961, f_b8fe77c78bad, f_519fbc9d33d7, f_2f09a1a62aa9, f_62254996358d]
 
 end States.MO.Faults.CompilerFlagged.F4

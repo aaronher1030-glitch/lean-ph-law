@@ -1,3 +1,5 @@
+import States.MO.Admin.T1.S0
+import States.MO.Admin.T5.S0
 import States.MO.Code.TII.S0
 import States.MO.Code.TIII.S0
 import States.MO.Code.TIV.S0
@@ -422,11 +424,12 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s34.040», "9", some 11⟩, ⟨TXXXVI.«s536.028», "", none⟩⟩,
   ⟨⟨«s34.047», "", none⟩, ⟨«s34.040», "", none⟩⟩,
   ⟨⟨«s34.047», "", none⟩, ⟨«s34.100», "", none⟩⟩,
-  ⟨⟨«s34.048», "", none⟩, ⟨«s34.010», "", none⟩⟩,
-  ⟨⟨«s34.048», "", none⟩, ⟨«s34.040», "", none⟩⟩]
+  ⟨⟨«s34.047», "", none⟩, ⟨States.MO.Admin.T1.«s40-1.050», "1", some 0⟩⟩,
+  ⟨⟨«s34.048», "", none⟩, ⟨«s34.010», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s34.048», "", none⟩, ⟨«s34.040», "", none⟩⟩,
   ⟨⟨«s34.050», "", none⟩, ⟨TXXXVI.«s536.024», "", none⟩⟩,
   ⟨⟨«s34.055», "1", some 0⟩, ⟨TII.«s8.960», "", none⟩⟩,
   ⟨⟨«s34.059», "3", some 2⟩, ⟨TVIII.«s107.170», "", none⟩⟩,
@@ -545,11 +548,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s36.320», "1", some 0⟩, ⟨«s36.030», "1", some 0⟩⟩,
   ⟨⟨«s36.370», "1", some 0⟩, ⟨«s36.390», "", none⟩⟩,
   ⟨⟨«s36.380», "", none⟩, ⟨«s36.390», "", none⟩⟩,
-  ⟨⟨«s36.390», "1", some 0⟩, ⟨«s36.030», "1", some 0⟩⟩,
-  ⟨⟨«s36.390», "3", some 2⟩, ⟨«s36.390», "2", some 1⟩⟩]
+  ⟨⟨«s36.390», "1", some 0⟩, ⟨«s36.030», "1", some 0⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s36.390», "3", some 2⟩, ⟨«s36.390», "2", some 1⟩⟩,
   ⟨⟨«s36.440», "1", some 0⟩, ⟨«s36.030», "1", some 0⟩⟩,
   ⟨⟨«s36.440», "1", some 0⟩, ⟨«s36.031», "", none⟩⟩,
   ⟨⟨«s37.005», "3", some 2⟩, ⟨«s37.075», "", none⟩⟩,
@@ -602,6 +605,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s37.940», "10", some 25⟩, ⟨TIII.«s23.253», "", none⟩⟩,
   ⟨⟨«s37.960», "4", some 5⟩, ⟨«s37.960», "3", some 2⟩⟩,
   ⟨⟨«s37.960», "5", some 6⟩, ⟨«s37.960», "3", some 2⟩⟩,
+  ⟨⟨«s37.980», "3", some 8⟩, ⟨States.MO.Admin.T5.«s20-500.160», "", none⟩⟩,
   ⟨⟨«s37.1090», "", none⟩, ⟨«s37.1090», "", none⟩⟩,
   ⟨⟨«s37.1091», "", none⟩, ⟨«s37.850», "", none⟩⟩,
   ⟨⟨«s37.1094», "1", some 0⟩, ⟨TIX.«s115.121», "", none⟩⟩,

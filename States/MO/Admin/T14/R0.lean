@@ -1,0 +1,100 @@
+import States.MO.Admin.T14.S0
+import States.MO.Code.TI.S0
+import States.MO.Code.TII.S0
+import States.MO.Code.TXIII.S0
+import States.MO.Code.TXXX.S2
+import States.MO.Code.TXXXVII.S2
+import States.MO.Code.TXXXVIII.S0
+import States.MO.Code.TXXXVIII.S3
+import States.MO.Code.TXXXVIII.S4
+import States.MO.Code.TXXXVIII.S5
+
+namespace States.MO.Admin.T14.Refs0
+open UsLaw States.MO.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s10-5.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "", none⟩, ⟨States.MO.Code.TXXXVIII.«s558.041», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "", none⟩, ⟨States.MO.Code.TII.«s8.020», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/B", some 2⟩, ⟨States.MO.Code.TXXXVIII.«s558.016», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/B", some 2⟩, ⟨States.MO.Code.TXXXVIII.«s558.019», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/B", some 2⟩, ⟨States.MO.Code.TXXXVIII.«s558.021», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/C", some 3⟩, ⟨States.MO.Code.TXXXVIII.«s558.016», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/C", some 3⟩, ⟨States.MO.Code.TXXXVIII.«s558.019», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/C", some 3⟩, ⟨States.MO.Code.TXXXVIII.«s558.021», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/D", some 4⟩, ⟨States.MO.Code.TXXXVIII.«s558.019», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/D", some 4⟩, ⟨States.MO.Code.TXXXVIII.«s558.021», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "1/F", some 6⟩, ⟨States.MO.Code.TXXXVIII.«s558.011», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "2/A", some 8⟩, ⟨States.MO.Code.TXXXVIII.«s556.031», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "2/A", some 8⟩, ⟨«s10-5.010», "2/B", some 10⟩⟩,
+  ⟨⟨«s10-5.010», "2/B/4", some 14⟩, ⟨States.MO.Code.TXXXVIII.«s575.270», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "2/B/7/A", some 18⟩, ⟨States.MO.Code.TXXXVIII.«s558.019», "", none⟩⟩,
+  ⟨⟨«s10-5.010», "2/B/7/B", some 19⟩, ⟨States.MO.Code.TXXXVIII.«s571.015», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.090», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.550», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "", none⟩, ⟨States.MO.Code.TXXXVIII.«s595.045», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "1/A", some 1⟩, ⟨States.MO.Code.TXIII.«s217.090», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "1/B/1", some 3⟩, ⟨States.MO.Code.TXIII.«s217.090», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "1/E/1", some 13⟩, ⟨States.MO.Code.TXIII.«s217.255», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "1/E/1", some 13⟩, ⟨States.MO.Code.TXXXVIII.«s595.045», "", none⟩⟩,
+  ⟨⟨«s10-5.020», "1/E/2", some 14⟩, ⟨States.MO.Code.TXIII.«s217.260», "3", some 2⟩⟩,
+  ⟨⟨«s10-5.020», "1/F", some 15⟩, ⟨States.MO.Code.TXIII.«s217.550», "", none⟩⟩,
+  ⟨⟨«s20-1.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s20-28.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.175», "", none⟩⟩,
+  ⟨⟨«s20-28.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.425», "", none⟩⟩,
+  ⟨⟨«s20-28.010», "1", some 0⟩, ⟨States.MO.Code.TXIII.«s217.425», "", none⟩⟩,
+  ⟨⟨«s80-1.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-1.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.720», "", none⟩⟩,
+  ⟨⟨«s80-1.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.755», "", none⟩⟩,
+  ⟨⟨«s80-1.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.810», "", none⟩⟩,
+  ⟨⟨«s80-1.010», "", none⟩, ⟨States.MO.Code.TI.«s1.010», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.250», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "", none⟩, ⟨States.MO.Code.TXXXVIII.«s595.209», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "", none⟩, ⟨States.MO.Code.TI.«s2.010», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "5/B", some 39⟩, ⟨States.MO.Code.TXXXVIII.«s595.209», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "5/F", some 48⟩, ⟨States.MO.Code.TXIII.«s217.670», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "5/F", some 48⟩, ⟨States.MO.Code.TXXXVII.«s549.500», "", none⟩⟩,
+  ⟨⟨«s80-2.010», "6/E", some 66⟩, ⟨«s80-2.010», "6/A", some 52⟩⟩,
+  ⟨⟨«s80-2.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-2.020», "", none⟩, ⟨States.MO.Code.TI.«s2.020», "", none⟩⟩,
+  ⟨⟨«s80-2.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.720», "", none⟩⟩,
+  ⟨⟨«s80-2.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-2.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.730», "", none⟩⟩,
+  ⟨⟨«s80-2.030», "", none⟩, ⟨States.MO.Code.TI.«s2.030», "", none⟩⟩,
+  ⟨⟨«s80-3.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.755», "", none⟩⟩,
+  ⟨⟨«s80-3.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-3.010», "", none⟩, ⟨States.MO.Code.TI.«s3.010», "", none⟩⟩,
+  ⟨⟨«s80-3.010», "1", some 0⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-3.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.735», "", none⟩⟩,
+  ⟨⟨«s80-3.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.755», "", none⟩⟩,
+  ⟨⟨«s80-3.020», "", none⟩, ⟨States.MO.Code.TXXXVIII.«s559.106», "", none⟩⟩,
+  ⟨⟨«s80-4.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-4.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.720», "", none⟩⟩,
+  ⟨⟨«s80-4.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.722», "", none⟩⟩,
+  ⟨⟨«s80-4.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-4.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.720», "", none⟩⟩,
+  ⟨⟨«s80-4.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.722», "", none⟩⟩,
+  ⟨⟨«s80-4.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-4.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.720», "", none⟩⟩,
+  ⟨⟨«s80-4.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.722», "", none⟩⟩,
+  ⟨⟨«s80-4.030», "", none⟩, ⟨States.MO.Code.TXXXVIII.«s558.031», "", none⟩⟩,
+  ⟨⟨«s80-4.030», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-5.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-5.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.755», "", none⟩⟩,
+  ⟨⟨«s80-5.010», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.040», "", none⟩⟩,
+  ⟨⟨«s80-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.755», "", none⟩⟩,
+  ⟨⟨«s80-5.020», "", none⟩, ⟨States.MO.Code.TXIII.«s217.690», "", none⟩⟩,
+  ⟨⟨«s80-5.020», "1/A", some 1⟩, ⟨«s80-5.020», "1/E", some 15⟩⟩,
+  ⟨⟨«s80-5.020», "1/A", some 1⟩, ⟨«s80-5.020», "1/F", some 18⟩⟩,
+  ⟨⟨«s80-5.020», "1/A", some 1⟩, ⟨«s80-5.020», "1/G", some 19⟩⟩,
+  ⟨⟨«s80-5.020», "1/A", some 1⟩, ⟨«s80-5.020», "1/H", some 20⟩⟩,
+  ⟨⟨«s80-5.020», "1/I/7", some 36⟩, ⟨States.MO.Code.TXIII.«s217.430», "", none⟩⟩,
+  ⟨⟨«s80-6.010», "", none⟩, ⟨States.MO.Code.TXXX.«s455.549», "", none⟩⟩,
+  ⟨⟨«s80-6.020», "", none⟩, ⟨States.MO.Code.TXXX.«s455.549», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.MO.Admin.T14.Refs0

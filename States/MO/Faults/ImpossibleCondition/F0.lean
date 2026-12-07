@@ -1,0 +1,20 @@
+import UsLaw.Kernel.Fault
+import States.MO.Code.TVI.S0
+import States.MO.Code.TXII.S6
+import States.MO.Code.TXXIII.S1
+
+namespace States.MO.Faults.ImpossibleCondition.F0
+open UsLaw
+
+/-- /us/mo/code/tVI/s50.1090/5: Subsection 5 authorizes a refund for prior service purchased "in accordance with the provisions of this section in effect before January 1, 2000," then bars refunds for contributions made "with this s -/
+noncomputable def f_D424f159321e0 : Fault := { id := "D424f159321e0", kind := .impossibleCondition, site := ⟨States.MO.Code.TVI.«s50.1090», "5", some 4⟩, words := "The refund shall not apply to contributions made in accordance with section 50.1040, whether made before, on or after January 1, 2000, or with this section in effect before January 1, 2000.", evidence := .reading "The refund shall not apply to contributions made in accordance with section 50.1040, whether made before, on or after January 1, 2000, or with this section in effect before January 1, 2000." "Subsection 5 authorizes a refund for prior service purchased \"in accordance with the provisions of this section in effect before January 1, 2000,\" then bars refunds for contributions made \"with this section in effect before January 1, 2000.\"", note := "Subsection 5 authorizes a refund for prior service purchased \"in accordance with the provisions of this section in effect before January 1, 2000,\" then bars refunds for contributions made \"with this section in effect before January 1, 2000.\"" }
+/-- /us/mo/code/tXII/s205.968/2: The bar that mentally ill persons "shall not be eligible for services under the provisions of sections 205.968 to 205.972" is completely negated by "except that those persons may participate in servic -/
+noncomputable def f_Rbfab940eef31 : Fault := { id := "Rbfab940eef31", kind := .impossibleCondition, site := ⟨States.MO.Code.TXII.«s205.968», "2", some 1⟩, words := "shall not be eligible for services under the provisions of sections 205.968 to 205.972 except that those persons may participate in services under the provisions of sections 205.968 to 205.972", evidence := .reading "shall not be eligible for services under the provisions of sections 205.968 to 205.972 except that those persons may participate in services under the provisions of sections 205.968 to 205.972" "The bar that mentally ill persons \"shall not be eligible for services under the provisions of sections 205.968 to 205.972\" is completely negated by \"except that those persons may participate in services under the provisions of sections 205.968 to 205.972\".", note := "The bar that mentally ill persons \"shall not be eligible for services under the provisions of sections 205.968 to 205.972\" is completely negated by \"except that those persons may participate in services under the provisions of sections 205.968 to 205.972\"." }
+/-- /us/mo/code/tXXIII/s351.1183/1/3/b: Subdivision 1/3/b ("In an action by the attorney general...") is nested under 1/3 ("In an action by a creditor when:"), creating an impossible nested condition instead of a separate paragraph. -/
+noncomputable def f_Rf8f301700d2b : Fault := { id := "Rf8f301700d2b", kind := .impossibleCondition, site := ⟨States.MO.Code.TXXIII.«s351.1183», "1/3/b", some 10⟩, words := "In an action by the attorney", evidence := .reading "In an action by the attorney" "Subdivision 1/3/b (\"In an action by the attorney general...\") is nested under 1/3 (\"In an action by a creditor when:\"), creating an impossible nested condition instead of a separate paragraph.", note := "Subdivision 1/3/b (\"In an action by the attorney general...\") is nested under 1/3 (\"In an action by a creditor when:\"), creating an impossible nested condition instead of a separate paragraph." }
+
+/-- Every fault in this file sits on an existing provision, and its evidence checks. -/
+theorem ok0 : [f_D424f159321e0, f_Rbfab940eef31, f_Rf8f301700d2b].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_D424f159321e0, f_Rbfab940eef31, f_Rf8f301700d2b]
+
+end States.MO.Faults.ImpossibleCondition.F0

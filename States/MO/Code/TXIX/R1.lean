@@ -1,3 +1,4 @@
+import States.MO.Admin.T12.S1
 import States.MO.Code.TIV.S0
 import States.MO.Code.TIV.S1
 import States.MO.Code.TIX.S0
@@ -459,6 +460,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s304.050», "3", some 4⟩, ⟨«s304.050», "2", some 3⟩⟩,
   ⟨⟨«s304.050», "9", some 10⟩, ⟨«s301.130», "", none⟩⟩,
   ⟨⟨«s304.060», "1", some 0⟩, ⟨TXXV.«s387.400», "", none⟩⟩,
+  ⟨⟨«s304.060», "1", some 0⟩, ⟨States.MO.Admin.T12.«s10-24.200», "6", some 5⟩⟩,
   ⟨⟨«s304.060», "2", some 1⟩, ⟨TXI.«s167.231», "", none⟩⟩,
   ⟨⟨«s304.060», "2", some 1⟩, ⟨«s304.060», "1", some 0⟩⟩,
   ⟨⟨«s304.070», "1", some 0⟩, ⟨«s304.050», "1", some 0⟩⟩,
@@ -532,11 +534,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s304.156», "12/4", some 44⟩, ⟨«s301.573», "", none⟩⟩,
   ⟨⟨«s304.156», "12/4", some 44⟩, ⟨«s301.190», "", none⟩⟩,
   ⟨⟨«s304.157», "1", some 0⟩, ⟨«s304.001», "", none⟩⟩,
-  ⟨⟨«s304.157», "2", some 3⟩, ⟨«s304.155», "", none⟩⟩,
-  ⟨⟨«s304.157», "5", some 9⟩, ⟨TXXXVIII.«s575.060», "", none⟩⟩]
+  ⟨⟨«s304.157», "2", some 3⟩, ⟨«s304.155», "", none⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s304.157», "5", some 9⟩, ⟨TXXXVIII.«s575.060», "", none⟩⟩,
   ⟨⟨«s304.157», "6", some 21⟩, ⟨«s304.157», "4", some 5⟩⟩,
   ⟨⟨«s304.157», "6", some 21⟩, ⟨«s304.157», "4/1", some 6⟩⟩,
   ⟨⟨«s304.158», "1", some 0⟩, ⟨«s304.155», "", none⟩⟩,
@@ -655,11 +657,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s304.373», "4", some 3⟩, ⟨TXXV.«s390.201», "", none⟩⟩,
   ⟨⟨«s304.570», "", none⟩, ⟨«s307.020», "", none⟩⟩,
   ⟨⟨«s304.580», "", none⟩, ⟨«s304.582», "", none⟩⟩,
-  ⟨⟨«s304.580», "", none⟩, ⟨«s304.585», "", none⟩⟩,
-  ⟨⟨«s304.580», "", none⟩, ⟨«s302.010», "", none⟩⟩]
+  ⟨⟨«s304.580», "", none⟩, ⟨«s304.585», "", none⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s304.580», "", none⟩, ⟨«s302.010», "", none⟩⟩,
   ⟨⟨«s304.582», "1", some 0⟩, ⟨«s302.010», "", none⟩⟩,
   ⟨⟨«s304.582», "1", some 0⟩, ⟨«s302.302», "", none⟩⟩,
   ⟨⟨«s304.582», "2", some 1⟩, ⟨«s304.009», "", none⟩⟩,
@@ -778,11 +780,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s305.140», "", none⟩, ⟨«s305.120», "", none⟩⟩,
   ⟨⟨«s305.150», "", none⟩, ⟨«s305.120», "", none⟩⟩,
   ⟨⟨«s305.160», "", none⟩, ⟨«s305.120», "", none⟩⟩,
-  ⟨⟨«s305.190», "", none⟩, ⟨«s305.170», "", none⟩⟩,
-  ⟨⟨«s305.190», "", none⟩, ⟨«s305.180», "", none⟩⟩]
+  ⟨⟨«s305.190», "", none⟩, ⟨«s305.170», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s305.190», "", none⟩, ⟨«s305.180», "", none⟩⟩,
   ⟨⟨«s305.205», "", none⟩, ⟨«s305.200», "", none⟩⟩,
   ⟨⟨«s305.220», "", none⟩, ⟨«s305.170», "", none⟩⟩,
   ⟨⟨«s305.230», "3", some 2⟩, ⟨TIV.«s33.080», "", none⟩⟩,
@@ -901,11 +903,11 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s306.120», "3", some 2⟩, ⟨«s306.130», "", none⟩⟩,
   ⟨⟨«s306.120», "3", some 2⟩, ⟨«s306.120», "1", some 0⟩⟩,
   ⟨⟨«s306.120», "3", some 2⟩, ⟨«s306.120», "2", some 1⟩⟩,
-  ⟨⟨«s306.124», "6", some 7⟩, ⟨«s306.010», "", none⟩⟩,
-  ⟨⟨«s306.125», "4", some 3⟩, ⟨TXXXVI.«s536.010», "", none⟩⟩]
+  ⟨⟨«s306.124», "6", some 7⟩, ⟨«s306.010», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s306.125», "4", some 3⟩, ⟨TXXXVI.«s536.010», "", none⟩⟩,
   ⟨⟨«s306.125», "4", some 3⟩, ⟨TXXXVI.«s536.028», "", none⟩⟩,
   ⟨⟨«s306.125», "5", some 4⟩, ⟨«s306.130», "", none⟩⟩,
   ⟨⟨«s306.125», "5", some 4⟩, ⟨«s306.125», "1", some 0⟩⟩,
@@ -1024,11 +1026,11 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s307.127», "1", some 0⟩, ⟨«s307.115», "", none⟩⟩,
   ⟨⟨«s307.127», "1", some 0⟩, ⟨«s307.127», "2", some 1⟩⟩,
   ⟨⟨«s307.127», "2", some 1⟩, ⟨«s307.127», "1", some 0⟩⟩,
-  ⟨⟨«s307.127», "5", some 4⟩, ⟨TXXXVI.«s536.010», "", none⟩⟩,
-  ⟨⟨«s307.127», "5", some 4⟩, ⟨TXXXVI.«s536.028», "", none⟩⟩]
+  ⟨⟨«s307.127», "5", some 4⟩, ⟨TXXXVI.«s536.010», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s307.127», "5", some 4⟩, ⟨TXXXVI.«s536.028», "", none⟩⟩,
   ⟨⟨«s307.127», "5", some 4⟩, ⟨«s307.127», "1", some 0⟩⟩,
   ⟨⟨«s307.127», "5", some 4⟩, ⟨«s307.127», "2", some 1⟩⟩,
   ⟨⟨«s307.128», "2", some 8⟩, ⟨«s307.128», "1/1", some 1⟩⟩,
