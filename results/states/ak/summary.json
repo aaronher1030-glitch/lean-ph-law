@@ -1,0 +1,81 @@
+{
+ "state": "ak",
+ "name": "Alaska",
+ "sections": 43744,
+ "sections_in_force": 33232,
+ "subdivisions": 234742,
+ "references_proved": 78534,
+ "references_section_level": 550,
+ "rules": 0,
+ "faults": 43,
+ "by_family": {
+  "reference": 0,
+  "structure": 39,
+  "text": 4,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 39,
+  "mechanical": 4,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 7
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 8
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 24
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 4
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.akleg.gov/basis/statutes.asp",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Alaska Statutes as published by the Alaska Legislature (Legislative Affairs Agency), December 2026",
+   "notes": "one print page per title (statutes.asp?media=print&secStart=TT.00.000&secEnd=TT.99.999)"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://www.akleg.gov/basis/aac.asp",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Alaska Administrative Code as published by the Alaska Legislature, December 2026",
+   "notes": "one print page per title (aac.asp?media=print&secStart=T.00.000&secEnd=T.99.999)"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "code",
+   "why": "the print pages carry no history notes: acts only from repeal and renumbering brackets"
+  },
+  {
+   "corpus": "admin",
+   "why": "the print pages carry no history or authority notes"
+  },
+  {
+   "corpus": "const",
+   "why": "not parsed"
+  }
+ ]
+}

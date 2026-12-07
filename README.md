@@ -129,5 +129,6 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
 | Utah | 47,785 | 150,182 | pending reading | 0 | 594 | 50 | pending reading | 0 | [ut](results/states/ut/) |
 | Virginia | 33,702 | 58,745 | 187,317 | 301 | 20 | 631 | 48 | 150 | [va](results/states/va/) |
+| Alaska | 43,744 | 78,534 | pending reading | 0 | 39 | 4 | pending reading | 0 | [ak](results/states/ak/) |
 
 <!-- states:end -->
