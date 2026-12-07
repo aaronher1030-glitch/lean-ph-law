@@ -1,0 +1,10 @@
+import States.IL.Code.T5.C0
+import States.IL.Code.T5.Index
+import States.IL.Code.T5.R0
+import States.IL.Code.T5.R1
+import States.IL.Code.T5.S0
+import States.IL.Code.T5.S1
+import States.IL.Code.T5.S2
+import States.IL.Code.T5.S3
+import States.IL.Code.T5.S4
+import States.IL.Code.T5.S5

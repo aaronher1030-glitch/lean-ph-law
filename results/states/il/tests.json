@@ -1,0 +1,99 @@
+{
+ "structure_rederived": {
+  "sections": 114388,
+  "agree": 110206,
+  "share": 0.9634,
+  "examples": [
+   "/us/il/admin/t23/s1.APPENDIX_D",
+   "/us/il/code/t720/s570_102",
+   "/us/il/code/t105/s5_19-1",
+   "/us/il/code/t35/s5_203",
+   "/us/il/code/t720/s5_24-1.9",
+   "/us/il/admin/t32/s331.APPENDIX_E",
+   "/us/il/code/t625/s5_6-500",
+   "/us/il/admin/t32/s331.APPENDIX_F",
+   "/us/il/admin/t77/s840.210",
+   "/us/il/code/t720/s570_210"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 2509,
+   "judged_fault": 1046
+  },
+  "dangling-ref": {
+   "candidates": 5686,
+   "judged_fault": 1824
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 904,
+  "judged": {
+   "fault": 600,
+   "intended": 274,
+   "misread": 30
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 4304,
+  "examples": [
+   [
+    "/us/il/admin/t1/s100.110",
+    "/us/il/admin/t1/s100.130"
+   ],
+   [
+    "/us/il/admin/t1/s100.110",
+    "/us/il/admin/t1/s100.300"
+   ],
+   [
+    "/us/il/admin/t1/s100.110",
+    "/us/il/admin/t1/s100.410"
+   ],
+   [
+    "/us/il/admin/t1/s100.110",
+    "/us/il/admin/t1/s100.610"
+   ],
+   [
+    "/us/il/admin/t1/s100.110",
+    "/us/il/admin/t1/s100.710"
+   ],
+   [
+    "/us/il/admin/t1/s100.220",
+    "/us/il/admin/t1/s100.300"
+   ],
+   [
+    "/us/il/admin/t1/s100.220",
+    "/us/il/admin/t1/s100.410"
+   ],
+   [
+    "/us/il/admin/t1/s100.225",
+    "/us/il/admin/t1/s100.510"
+   ],
+   [
+    "/us/il/admin/t1/s100.260",
+    "/us/il/admin/t1/s100.270"
+   ],
+   [
+    "/us/il/admin/t1/s100.260",
+    "/us/il/admin/t1/s100.280"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 81709,
+  "share": 0.7143
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/il/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.IL States.IL.Faults States.IL.Rules in RAM (2,380 jobs, 1,680 s)"
+ }
+}

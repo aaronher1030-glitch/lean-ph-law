@@ -139,6 +139,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Delaware | 34,211 | 52,162 | 315,549 | 961 | 382 | 2,388 | 82 | 378 | [de](results/states/de/) |
 | Florida | 51,560 | 186,037 | 548,594 | 2,210 | 433 | 2,639 | 76 | 566 | [fl](results/states/fl/) |
 | Iowa | 67,081 | 74,829 | 367,595 | 1,166 | 113 | 619 | 60 | 219 | [ia](results/states/ia/) |
+| Illinois | 128,234 | 177,821 | 910,620 | 3,439 | 883 | 4,353 | 231 | 1,321 | [il](results/states/il/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | Missouri | 41,153 | 52,968 | pending reading | 0 | 7 | 798 | pending reading | 0 | [mo](results/states/mo/) |
 | South Carolina | 38,076 | 43,331 | 241,846 | 1,284 | 87 | 1,078 | 81 | 186 | [sc](results/states/sc/) |
