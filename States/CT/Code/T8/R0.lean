@@ -72,6 +72,7 @@ import States.CT.Code.T8.S1
 import States.CT.Code.T8.S2
 import States.CT.Code.T8.S3
 import States.CT.Code.T9.S0
+import States.CT.Const.T11.S0
 
 namespace States.CT.Code.T8.Refs0
 open UsLaw States.CT.Code
@@ -1189,6 +1190,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s8-169hh», "9", some 8⟩, ⟨«s8-1a», "", none⟩⟩,
   ⟨⟨«s8-169hh», "10", some 9⟩, ⟨«s8-169ll», "", none⟩⟩,
   ⟨⟨«s8-169hh», "11", some 10⟩, ⟨T13b.«s13b-79kk», "", none⟩⟩,
+  ⟨⟨«s8-169ii», "d", some 11⟩, ⟨States.CT.Const.T11.«s1», "", none⟩⟩,
   ⟨⟨«s8-169ii», "j", some 17⟩, ⟨T1.«s1-91», "", none⟩⟩,
   ⟨⟨«s8-169ii», "k", some 20⟩, ⟨«s8-169kk», "", none⟩⟩,
   ⟨⟨«s8-169jj», "a", some 0⟩, ⟨T13b.«s13b-79kk», "", none⟩⟩,
@@ -1302,8 +1304,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s8-206h», "c", some 2⟩, ⟨T3.«s3-20», "", none⟩⟩,
   ⟨⟨«s8-206i», "a", some 0⟩, ⟨«s8-39», "", none⟩⟩,
   ⟨⟨«s8-206i», "c", some 2⟩, ⟨«s8-206i», "a", some 0⟩⟩,
-  ⟨⟨«s8-206i», "d", some 3⟩, ⟨T11.«s11-4a», "", none⟩⟩,
-  ⟨⟨«s8-206i», "d", some 3⟩, ⟨«s8-206i», "a", some 0⟩⟩]
+  ⟨⟨«s8-206i», "d", some 3⟩, ⟨T11.«s11-4a», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.CT.Code.T8.Refs0

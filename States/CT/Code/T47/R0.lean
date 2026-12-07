@@ -25,6 +25,7 @@ import States.CT.Code.T52.S3
 import States.CT.Code.T7.S0
 import States.CT.Code.T7.S1
 import States.CT.Code.T8.S1
+import States.CT.Const.T1.S0
 
 namespace States.CT.Code.T47.Refs0
 open UsLaw States.CT.Code
@@ -443,6 +444,7 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s47-229», "b", some 3⟩, ⟨«s47-224», "a", some 0⟩⟩,
   ⟨⟨«s47-229», "d", some 7⟩, ⟨«s47-224», "a", some 0⟩⟩,
   ⟨⟨«s47-229», "e", some 10⟩, ⟨«s47-224», "a", some 0⟩⟩,
+  ⟨⟨«s47-230a», "b", some 1⟩, ⟨States.CT.Const.T1.«s3», "", none⟩⟩,
   ⟨⟨«s47-230a», "b", some 1⟩, ⟨«s47-230a», "a", some 0⟩⟩,
   ⟨⟨«s47-235», "b", some 1⟩, ⟨«s47-244», "a", some 0⟩⟩,
   ⟨⟨«s47-235», "b", some 1⟩, ⟨«s47-254», "", none⟩⟩,
@@ -517,11 +519,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s47-244», "a", some 0⟩, ⟨«s47-244», "b", some 26⟩⟩,
   ⟨⟨«s47-244», "a/4", some 4⟩, ⟨«s47-261f», "", none⟩⟩,
   ⟨⟨«s47-244», "a/8", some 8⟩, ⟨«s47-254», "", none⟩⟩,
-  ⟨⟨«s47-244», "a/10", some 12⟩, ⟨«s47-221», "2", some 1⟩⟩,
-  ⟨⟨«s47-244», "a/12", some 14⟩, ⟨«s47-270», "", none⟩⟩]
+  ⟨⟨«s47-244», "a/10", some 12⟩, ⟨«s47-221», "2", some 1⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s47-244», "a/12", some 14⟩, ⟨«s47-270», "", none⟩⟩,
   ⟨⟨«s47-244», "a/14", some 16⟩, ⟨«s47-261e», "d", some 10⟩⟩,
   ⟨⟨«s47-244», "b", some 26⟩, ⟨«s47-244», "a/18", some 20⟩⟩,
   ⟨⟨«s47-244», "b/2", some 28⟩, ⟨«s47-261f», "", none⟩⟩,
@@ -640,11 +642,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s47-263», "c", some 2⟩, ⟨«s47-269», "a", some 0⟩⟩,
   ⟨⟨«s47-263», "c", some 2⟩, ⟨«s47-269», "", none⟩⟩,
   ⟨⟨«s47-263», "c", some 2⟩, ⟨«s47-278», "", none⟩⟩,
-  ⟨⟨«s47-263», "d", some 3⟩, ⟨«s47-264», "", none⟩⟩,
-  ⟨⟨«s47-264», "a", some 0⟩, ⟨«s47-264», "b", some 38⟩⟩]
+  ⟨⟨«s47-263», "d", some 3⟩, ⟨«s47-264», "", none⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s47-264», "a", some 0⟩, ⟨«s47-264», "b", some 38⟩⟩,
   ⟨⟨«s47-264», "a/4", some 4⟩, ⟨«s47-247», "", none⟩⟩,
   ⟨⟨«s47-264», "a/8", some 12⟩, ⟨«s47-264», "a/4", some 4⟩⟩,
   ⟨⟨«s47-264», "a/13", some 19⟩, ⟨«s47-269», "", none⟩⟩,

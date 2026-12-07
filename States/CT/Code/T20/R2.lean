@@ -1,3 +1,5 @@
+import States.CT.Admin.T20.S3
+import States.CT.Admin.T21a.S0
 import States.CT.Code.T1.S0
 import States.CT.Code.T11.S0
 import States.CT.Code.T17a.S3
@@ -23,6 +25,12 @@ namespace States.CT.Code.T20.Refs2
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s20-623», "c", some 14⟩, ⟨T21a.«s21a-286», "", none⟩⟩,
+  ⟨⟨«s20-624», "b/1", some 2⟩, ⟨«s20-570», "", none⟩⟩,
+  ⟨⟨«s20-624», "b/1", some 2⟩, ⟨«s20-601», "", none⟩⟩,
+  ⟨⟨«s20-624», "b/2", some 3⟩, ⟨«s20-601», "", none⟩⟩,
+  ⟨⟨«s20-624», "b/2", some 3⟩, ⟨«s20-624», "b/1", some 2⟩⟩,
+  ⟨⟨«s20-624», "c", some 4⟩, ⟨«s20-601», "", none⟩⟩,
   ⟨⟨«s20-624», "c", some 4⟩, ⟨T21a.«s21a-4», "", none⟩⟩,
   ⟨⟨«s20-624», "d", some 5⟩, ⟨«s20-601», "", none⟩⟩,
   ⟨⟨«s20-625», "", none⟩, ⟨«s20-570», "", none⟩⟩,
@@ -54,6 +62,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s20-633», "a/4", some 11⟩, ⟨«s20-633», "d", some 27⟩⟩,
   ⟨⟨«s20-633», "b", some 14⟩, ⟨T19a.«s19a-909», "", none⟩⟩,
   ⟨⟨«s20-633», "b", some 14⟩, ⟨«s20-633», "d", some 27⟩⟩,
+  ⟨⟨«s20-633», "c/2", some 24⟩, ⟨States.CT.Admin.T20.«s20-576-33», "", none⟩⟩,
   ⟨⟨«s20-633», "d/2", some 33⟩, ⟨«s20-633», "d/1", some 28⟩⟩,
   ⟨⟨«s20-633a», "c", some 11⟩, ⟨«s20-633a», "b", some 5⟩⟩,
   ⟨⟨«s20-633a», "d", some 12⟩, ⟨T42.«s42-110b», "a", some 0⟩⟩,
@@ -79,6 +88,8 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s20-633d», "a", some 0⟩, ⟨«s20-14o», "", none⟩⟩,
   ⟨⟨«s20-633e», "a", some 0⟩, ⟨«s20-571», "", none⟩⟩,
   ⟨⟨«s20-633e», "b", some 1⟩, ⟨T21a.«s21a-243», "", none⟩⟩,
+  ⟨⟨«s20-633e», "c", some 2⟩, ⟨T21a.«s21a-262», "", none⟩⟩,
+  ⟨⟨«s20-633e», "c", some 2⟩, ⟨States.CT.Admin.T21a.«s21a-262-3», "", none⟩⟩,
   ⟨⟨«s20-633e», "c", some 2⟩, ⟨«s20-633e», "b", some 1⟩⟩,
   ⟨⟨«s20-633e», "d", some 3⟩, ⟨T21a.«s21a-265», "", none⟩⟩,
   ⟨⟨«s20-633f», "a/4", some 4⟩, ⟨T19a.«s19a-7o», "", none⟩⟩,
@@ -133,7 +144,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s20-634», "b/3", some 31⟩, ⟨«s20-634», "b/2", some 28⟩⟩,
   ⟨⟨«s20-634», "c", some 32⟩, ⟨«s20-594», "", none⟩⟩,
   ⟨⟨«s20-634», "d/2", some 35⟩, ⟨«s20-634», "d/1", some 34⟩⟩,
-  ⟨⟨«s20-634», "g", some 43⟩, ⟨«s20-634», "b", some 26⟩⟩,
+  ⟨⟨«s20-634», "g", some 43⟩, ⟨«s20-634», "b", some 26⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s20-634», "g", some 43⟩, ⟨«s20-634», "d", some 33⟩⟩,
   ⟨⟨«s20-634», "g", some 43⟩, ⟨«s20-634», "a", some 0⟩⟩,
   ⟨⟨«s20-635», "a/3", some 12⟩, ⟨«s20-594», "", none⟩⟩,
@@ -142,10 +156,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s20-635», "e", some 19⟩, ⟨«s20-635», "c", some 17⟩⟩,
   ⟨⟨«s20-635», "e", some 19⟩, ⟨«s20-635», "d", some 18⟩⟩,
   ⟨⟨«s20-636», "a", some 0⟩, ⟨«s20-635», "", none⟩⟩,
-  ⟨⟨«s20-636», "b", some 1⟩, ⟨«s20-14o», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨«s20-636», "b", some 1⟩, ⟨«s20-14o», "", none⟩⟩,
   ⟨⟨«s20-636», "c", some 2⟩, ⟨«s20-636», "b", some 1⟩⟩,
   ⟨⟨«s20-638», "", none⟩, ⟨«s20-638a», "", none⟩⟩,
   ⟨⟨«s20-638», "1", some 0⟩, ⟨T19a.«s19a-12a», "a", some 0⟩⟩,

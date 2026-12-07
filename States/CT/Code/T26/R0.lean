@@ -1,3 +1,4 @@
+import States.CT.Admin.T26.S0
 import States.CT.Code.T1.S0
 import States.CT.Code.T10.S5
 import States.CT.Code.T11.S0
@@ -240,6 +241,7 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s26-82», "a", some 0⟩, ⟨«s26-86a», "", none⟩⟩,
   ⟨⟨«s26-82», "a", some 0⟩, ⟨«s26-86b», "", none⟩⟩,
   ⟨⟨«s26-82», "a", some 0⟩, ⟨«s26-90», "", none⟩⟩,
+  ⟨⟨«s26-82», "a", some 0⟩, ⟨States.CT.Admin.T26.«s26-86a-2», "b", some 1⟩⟩,
   ⟨⟨«s26-82», "a", some 0⟩, ⟨T12.«s12-412», "63", some 139⟩⟩,
   ⟨⟨«s26-82a», "", none⟩, ⟨T29.«s29-27», "", none⟩⟩,
   ⟨⟨«s26-82a», "", none⟩, ⟨«s26-86a», "a", some 0⟩⟩,
@@ -278,11 +280,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s26-142a», "a", some 0⟩, ⟨«s26-142b», "", none⟩⟩,
   ⟨⟨«s26-142a», "a", some 0⟩, ⟨«s26-157b», "", none⟩⟩,
   ⟨⟨«s26-142a», "a/14", some 14⟩, ⟨«s26-159a», "", none⟩⟩,
-  ⟨⟨«s26-142a», "b", some 24⟩, ⟨«s26-1», "17", some 16⟩⟩,
-  ⟨⟨«s26-142a», "b", some 24⟩, ⟨«s26-142a», "c", some 25⟩⟩]
+  ⟨⟨«s26-142a», "b", some 24⟩, ⟨«s26-1», "17", some 16⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s26-142a», "b", some 24⟩, ⟨«s26-142a», "c", some 25⟩⟩,
   ⟨⟨«s26-142a», "c", some 25⟩, ⟨«s26-142a», "b", some 24⟩⟩,
   ⟨⟨«s26-142a», "c/1", some 26⟩, ⟨«s26-60», "", none⟩⟩,
   ⟨⟨«s26-142a», "e", some 33⟩, ⟨«s26-157b», "", none⟩⟩,
@@ -401,11 +403,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s26-278», "", none⟩, ⟨«s26-277», "", none⟩⟩,
   ⟨⟨«s26-279», "", none⟩, ⟨«s26-276», "", none⟩⟩,
   ⟨⟨«s26-279», "", none⟩, ⟨«s26-277», "", none⟩⟩,
-  ⟨⟨«s26-279», "", none⟩, ⟨«s26-278», "", none⟩⟩,
-  ⟨⟨«s26-292b», "b", some 1⟩, ⟨«s26-292b», "a", some 0⟩⟩]
+  ⟨⟨«s26-279», "", none⟩, ⟨«s26-278», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s26-292b», "b", some 1⟩, ⟨«s26-292b», "a", some 0⟩⟩,
   ⟨⟨«s26-292d», "b", some 1⟩, ⟨«s26-292d», "a", some 0⟩⟩,
   ⟨⟨«s26-304», "", none⟩, ⟨T22a.«s22a-2», "", none⟩⟩,
   ⟨⟨«s26-304», "", none⟩, ⟨T23.«s23-5c», "", none⟩⟩,

@@ -1,3 +1,4 @@
+import States.CT.Admin.T21a.S0
 import States.CT.Code.T1.S0
 import States.CT.Code.T10.S2
 import States.CT.Code.T10a.S1
@@ -34,7 +35,6 @@ namespace States.CT.Code.T21a.Refs1
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
-  ⟨⟨«s21a-420bb», "e", some 27⟩, ⟨«s21a-420d», "", none⟩⟩,
   ⟨⟨«s21a-420bb», "e", some 27⟩, ⟨«s21a-420f», "", none⟩⟩,
   ⟨⟨«s21a-420bb», "e", some 27⟩, ⟨«s21a-420o», "", none⟩⟩,
   ⟨⟨«s21a-420bb», "e", some 27⟩, ⟨«s21a-420aa», "", none⟩⟩,
@@ -119,6 +119,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s21a-421k», "a", some 0⟩, ⟨T4.«s4-168», "", none⟩⟩,
   ⟨⟨«s21a-421k», "b", some 1⟩, ⟨T4.«s4-168», "", none⟩⟩,
   ⟨⟨«s21a-421k», "b", some 1⟩, ⟨T4.«s4-172», "", none⟩⟩,
+  ⟨⟨«s21a-421l», "b", some 5⟩, ⟨States.CT.Admin.T21a.«s21a-262-4», "b", some 1⟩⟩,
   ⟨⟨«s21a-421l», "b", some 5⟩, ⟨«s21a-243», "", none⟩⟩,
   ⟨⟨«s21a-421l», "c/1", some 10⟩, ⟨«s21a-279a», "", none⟩⟩,
   ⟨⟨«s21a-421n», "d", some 5⟩, ⟨T1.«s1-200», "", none⟩⟩,

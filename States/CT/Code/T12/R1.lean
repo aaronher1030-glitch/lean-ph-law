@@ -1,3 +1,5 @@
+import States.CT.Admin.T17b.S1
+import States.CT.Admin.T17b.S2
 import States.CT.Code.T1.S0
 import States.CT.Code.T10a.S0
 import States.CT.Code.T10a.S1
@@ -1073,6 +1075,8 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s12-263p», "6", some 5⟩, ⟨«s12-263q», "", none⟩⟩,
   ⟨⟨«s12-263p», "10", some 9⟩, ⟨T19a.«s19a-630», "", none⟩⟩,
   ⟨⟨«s12-263p», "16", some 27⟩, ⟨T17a.«s17a-227», "", none⟩⟩,
+  ⟨⟨«s12-263p», "20", some 31⟩, ⟨States.CT.Admin.T17b.«s17b-262-705», "", none⟩⟩,
+  ⟨⟨«s12-263p», "21", some 32⟩, ⟨States.CT.Admin.T17b.«s17b-262-303», "", none⟩⟩,
   ⟨⟨«s12-263p», "22", some 33⟩, ⟨T17b.«s17b-260», "", none⟩⟩,
   ⟨⟨«s12-263q», "a/1/B/ii", some 7⟩, ⟨«s12-263q», "a/1/D", some 22⟩⟩,
   ⟨⟨«s12-263q», "a/1/B/ii", some 7⟩, ⟨«s12-263q», "b", some 61⟩⟩,
@@ -1166,12 +1170,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s12-263t», "b/1", some 6⟩, ⟨«s12-263r», "", none⟩⟩,
   ⟨⟨«s12-263t», "c/1", some 10⟩, ⟨«s12-263q», "", none⟩⟩,
   ⟨⟨«s12-263t», "c/1", some 10⟩, ⟨«s12-263r», "", none⟩⟩,
-  ⟨⟨«s12-263t», "d", some 12⟩, ⟨«s12-263q», "", none⟩⟩,
-  ⟨⟨«s12-263u», "a", some 0⟩, ⟨«s12-263q», "", none⟩⟩,
-  ⟨⟨«s12-263u», "a", some 0⟩, ⟨«s12-263r», "", none⟩⟩]
+  ⟨⟨«s12-263t», "d", some 12⟩, ⟨«s12-263q», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s12-263u», "a", some 0⟩, ⟨«s12-263q», "", none⟩⟩,
+  ⟨⟨«s12-263u», "a", some 0⟩, ⟨«s12-263r», "", none⟩⟩,
   ⟨⟨«s12-263u», "a", some 0⟩, ⟨«s12-263u», "b", some 1⟩⟩,
   ⟨⟨«s12-263v», "a", some 0⟩, ⟨«s12-263q», "", none⟩⟩,
   ⟨⟨«s12-263v», "a", some 0⟩, ⟨«s12-263r», "", none⟩⟩,
@@ -1289,9 +1293,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s12-285a», "", none⟩, ⟨«s12-314a», "", none⟩⟩,
   ⟨⟨«s12-285b», "a", some 0⟩, ⟨T4.«s4-28h», "", none⟩⟩,
   ⟨⟨«s12-285b», "a", some 0⟩, ⟨T4.«s4-28m», "", none⟩⟩,
-  ⟨⟨«s12-285b», "b", some 1⟩, ⟨T4.«s4-28h», "", none⟩⟩,
-  ⟨⟨«s12-285b», "b", some 1⟩, ⟨T4.«s4-28i», "", none⟩⟩,
-  ⟨⟨«s12-285b», "c", some 4⟩, ⟨«s12-295», "", none⟩⟩]
+  ⟨⟨«s12-285b», "b", some 1⟩, ⟨T4.«s4-28h», "", none⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.CT.Code.T12.Refs1

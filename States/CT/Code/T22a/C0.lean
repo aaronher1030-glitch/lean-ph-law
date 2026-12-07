@@ -1,3 +1,4 @@
+import States.CT.Admin.T22a.S0
 import States.CT.Code.T22a.S0
 import States.CT.Code.T22a.S1
 import States.CT.Code.T22a.S2
@@ -27,6 +28,7 @@ noncomputable def c0 : List Ref := [
   ⟨⟨«s22a-174», "a", some 0⟩, ⟨«s22a-6», "", none⟩⟩,
   ⟨⟨«s22a-174», "e", some 11⟩, ⟨«s22a-174», "", none⟩⟩,
   ⟨⟨«s22a-199», "c", some 28⟩, ⟨«s22a-199», "", none⟩⟩,
+  ⟨⟨«s22a-200c», "e", some 4⟩, ⟨States.CT.Admin.T22a.«s22a-174-31», "", none⟩⟩,
   ⟨⟨«s22a-200g», "d", some 7⟩, ⟨«s22a-200g», "", none⟩⟩,
   ⟨⟨«s22a-219c», "", none⟩, ⟨«s22a-219c», "", none⟩⟩,
   ⟨⟨«s22a-226g», "", none⟩, ⟨«s22a-226g», "", none⟩⟩,

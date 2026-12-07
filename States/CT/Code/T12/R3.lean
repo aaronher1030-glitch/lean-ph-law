@@ -54,6 +54,8 @@ namespace States.CT.Code.T12.Refs3
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s12-578d», "b", some 1⟩, ⟨«s12-578d», "c", some 2⟩⟩,
+  ⟨⟨«s12-578d», "c", some 2⟩, ⟨«s12-578c», "", none⟩⟩,
   ⟨⟨«s12-578e», "a", some 0⟩, ⟨T4.«s4-77», "", none⟩⟩,
   ⟨⟨«s12-578e», "a", some 0⟩, ⟨«s12-578e», "d", some 7⟩⟩,
   ⟨⟨«s12-578e», "c/2", some 6⟩, ⟨«s12-578e», "b", some 3⟩⟩,
@@ -171,12 +173,12 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s12-634», "", none⟩, ⟨«s12-217x», "", none⟩⟩,
   ⟨⟨«s12-635», "", none⟩, ⟨«s12-632», "", none⟩⟩,
   ⟨⟨«s12-635», "", none⟩, ⟨T10.«s10-262u», "", none⟩⟩,
-  ⟨⟨«s12-635a», "", none⟩, ⟨«s12-632», "", none⟩⟩,
-  ⟨⟨«s12-636», "", none⟩, ⟨«s12-632», "", none⟩⟩,
-  ⟨⟨«s12-638b», "b", some 4⟩, ⟨T32.«s32-70», "", none⟩⟩]
+  ⟨⟨«s12-635a», "", none⟩, ⟨«s12-632», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s12-636», "", none⟩, ⟨«s12-632», "", none⟩⟩,
+  ⟨⟨«s12-638b», "b", some 4⟩, ⟨T32.«s32-70», "", none⟩⟩,
   ⟨⟨«s12-638b», "b", some 4⟩, ⟨«s12-638b», "a", some 0⟩⟩,
   ⟨⟨«s12-638c», "a", some 0⟩, ⟨«s12-3a», "", none⟩⟩,
   ⟨⟨«s12-638d», "b", some 1⟩, ⟨«s12-638c», "", none⟩⟩,
@@ -294,12 +296,12 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s12-686», "a/1", some 1⟩, ⟨«s12-686», "b", some 6⟩⟩,
   ⟨⟨«s12-686», "a/1", some 1⟩, ⟨«s12-686», "c", some 9⟩⟩,
   ⟨⟨«s12-686», "a/1", some 1⟩, ⟨«s12-686», "d", some 10⟩⟩,
-  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "b", some 6⟩⟩,
-  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "c", some 9⟩⟩,
-  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "d", some 10⟩⟩]
+  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "b", some 6⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "c", some 9⟩⟩,
+  ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "d", some 10⟩⟩,
   ⟨⟨«s12-686», "a/2", some 2⟩, ⟨«s12-686», "a/3", some 3⟩⟩,
   ⟨⟨«s12-686», "a/3/A", some 4⟩, ⟨«s12-686», "b", some 6⟩⟩,
   ⟨⟨«s12-686», "a/3/A", some 4⟩, ⟨«s12-686», "c", some 9⟩⟩,
@@ -417,12 +419,12 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s12-700», "a/10/C/v", some 91⟩, ⟨«s12-700», "a/10/C/i", some 87⟩⟩,
   ⟨⟨«s12-700», "a/10/C/v", some 91⟩, ⟨«s12-700», "a/10/C/ii", some 88⟩⟩,
   ⟨⟨«s12-700», "a/10/C/v", some 91⟩, ⟨«s12-700», "a/10/C/iii", some 89⟩⟩,
-  ⟨⟨«s12-700», "a/10/C/v", some 91⟩, ⟨«s12-700», "a/10/C/iv", some 90⟩⟩,
-  ⟨⟨«s12-700», "a/10/D/ii", some 94⟩, ⟨«s12-700», "a/10/D/i", some 93⟩⟩,
-  ⟨⟨«s12-700», "a/10/D/iii", some 95⟩, ⟨«s12-700», "a/10/D/i", some 93⟩⟩]
+  ⟨⟨«s12-700», "a/10/C/v", some 91⟩, ⟨«s12-700», "a/10/C/iv", some 90⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s12-700», "a/10/D/ii", some 94⟩, ⟨«s12-700», "a/10/D/i", some 93⟩⟩,
+  ⟨⟨«s12-700», "a/10/D/iii", some 95⟩, ⟨«s12-700», "a/10/D/i", some 93⟩⟩,
   ⟨⟨«s12-700», "a/10/D/iii", some 95⟩, ⟨«s12-700», "a/10/D/ii", some 94⟩⟩,
   ⟨⟨«s12-700», "a/10/D/iv", some 96⟩, ⟨«s12-700», "a/10/D/i", some 93⟩⟩,
   ⟨⟨«s12-700», "a/10/D/iv", some 96⟩, ⟨«s12-700», "a/10/D/ii", some 94⟩⟩,
@@ -540,12 +542,12 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/ii", some 26⟩⟩,
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/iv", some 28⟩⟩,
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/v", some 29⟩⟩,
-  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/vi", some 30⟩⟩,
-  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/vii", some 31⟩⟩,
-  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/B/i", some 35⟩⟩]
+  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/vi", some 30⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/A/vii", some 31⟩⟩,
+  ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/B/i", some 35⟩⟩,
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/B/ii", some 36⟩⟩,
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/B/iii", some 37⟩⟩,
   ⟨⟨«s12-701», "a/28", some 130⟩, ⟨«s12-701», "a/10/B/iv", some 38⟩⟩,
@@ -663,12 +665,12 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/2", some 7⟩⟩,
   ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/3", some 10⟩⟩,
   ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/4", some 13⟩⟩,
-  ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/5", some 16⟩⟩,
-  ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/6", some 19⟩⟩,
-  ⟨⟨«s12-707», "b/1/B", some 6⟩, ⟨«s12-707», "b/2", some 7⟩⟩]
+  ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/5", some 16⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s12-707», "b/1/A", some 5⟩, ⟨«s12-707», "b/6", some 19⟩⟩,
+  ⟨⟨«s12-707», "b/1/B", some 6⟩, ⟨«s12-707», "b/2", some 7⟩⟩,
   ⟨⟨«s12-707», "b/1/B", some 6⟩, ⟨«s12-707», "b/3", some 10⟩⟩,
   ⟨⟨«s12-707», "b/1/B", some 6⟩, ⟨«s12-707», "b/4", some 13⟩⟩,
   ⟨⟨«s12-707», "b/1/B", some 6⟩, ⟨«s12-707», "b/5", some 16⟩⟩,
@@ -786,12 +788,12 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s12-729a», "b", some 1⟩, ⟨«s12-735», "", none⟩⟩,
   ⟨⟨«s12-729a», "b", some 1⟩, ⟨«s12-729a», "c", some 2⟩⟩,
   ⟨⟨«s12-729a», "e", some 4⟩, ⟨«s12-730», "", none⟩⟩,
-  ⟨⟨«s12-730», "", none⟩, ⟨«s12-729», "", none⟩⟩,
-  ⟨⟨«s12-730», "", none⟩, ⟨«s12-729a», "", none⟩⟩,
-  ⟨⟨«s12-730», "", none⟩, ⟨«s12-732», "", none⟩⟩]
+  ⟨⟨«s12-730», "", none⟩, ⟨«s12-729», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s12-730», "", none⟩, ⟨«s12-729a», "", none⟩⟩,
+  ⟨⟨«s12-730», "", none⟩, ⟨«s12-732», "", none⟩⟩,
   ⟨⟨«s12-732», "a/1", some 1⟩, ⟨«s12-732», "a/2", some 4⟩⟩,
   ⟨⟨«s12-732», "a/4", some 6⟩, ⟨«s12-730», "", none⟩⟩,
   ⟨⟨«s12-732», "b/1", some 8⟩, ⟨«s12-727», "b", some 1⟩⟩,
@@ -909,12 +911,12 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s12-802», "a", some 0⟩, ⟨«s12-574», "c", some 2⟩⟩,
   ⟨⟨«s12-802», "b/1", some 2⟩, ⟨T4.«s4-7», "", none⟩⟩,
   ⟨⟨«s12-802», "b/2", some 3⟩, ⟨T4.«s4-1a», "", none⟩⟩,
-  ⟨⟨«s12-802», "c", some 5⟩, ⟨«s12-563a», "", none⟩⟩,
-  ⟨⟨«s12-802», "c", some 5⟩, ⟨«s12-800», "", none⟩⟩,
-  ⟨⟨«s12-802», "d", some 6⟩, ⟨«s12-808», "", none⟩⟩]
+  ⟨⟨«s12-802», "c", some 5⟩, ⟨«s12-563a», "", none⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
+  ⟨⟨«s12-802», "c", some 5⟩, ⟨«s12-800», "", none⟩⟩,
+  ⟨⟨«s12-802», "d", some 6⟩, ⟨«s12-808», "", none⟩⟩,
   ⟨⟨«s12-802», "e", some 7⟩, ⟨T5.«s5-270», "", none⟩⟩,
   ⟨⟨«s12-802», "h", some 12⟩, ⟨T5.«s5-276a», "", none⟩⟩,
   ⟨⟨«s12-802», "h", some 12⟩, ⟨T1.«s1-120», "", none⟩⟩,
@@ -1032,12 +1034,12 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s12-813», "b", some 1⟩, ⟨T4.«s4-33», "", none⟩⟩,
   ⟨⟨«s12-813», "b", some 1⟩, ⟨«s12-813», "a", some 0⟩⟩,
   ⟨⟨«s12-814», "a", some 0⟩, ⟨«s12-563a», "", none⟩⟩,
-  ⟨⟨«s12-814», "a", some 0⟩, ⟨«s12-800», "", none⟩⟩,
-  ⟨⟨«s12-814», "b", some 1⟩, ⟨«s12-814», "a", some 0⟩⟩,
-  ⟨⟨«s12-814», "d", some 5⟩, ⟨T1.«s1-200», "", none⟩⟩]
+  ⟨⟨«s12-814», "a", some 0⟩, ⟨«s12-800», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
+  ⟨⟨«s12-814», "b", some 1⟩, ⟨«s12-814», "a", some 0⟩⟩,
+  ⟨⟨«s12-814», "d", some 5⟩, ⟨T1.«s1-200», "", none⟩⟩,
   ⟨⟨«s12-815», "b", some 3⟩, ⟨T1.«s1-200», "", none⟩⟩,
   ⟨⟨«s12-815a», "c/2", some 16⟩, ⟨«s12-815a», "c/1", some 5⟩⟩,
   ⟨⟨«s12-815a», "c/3", some 22⟩, ⟨«s12-815a», "c/2", some 16⟩⟩,
@@ -1155,12 +1157,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s12-855», "c", some 4⟩, ⟨«s12-869», "", none⟩⟩,
   ⟨⟨«s12-855», "c", some 4⟩, ⟨«s12-855», "a", some 0⟩⟩,
   ⟨⟨«s12-856», "a", some 0⟩, ⟨«s12-854», "", none⟩⟩,
-  ⟨⟨«s12-856», "b", some 1⟩, ⟨«s12-853», "", none⟩⟩,
-  ⟨⟨«s12-857», "b", some 1⟩, ⟨«s12-852», "", none⟩⟩,
-  ⟨⟨«s12-857», "b", some 1⟩, ⟨«s12-869», "", none⟩⟩]
+  ⟨⟨«s12-856», "b", some 1⟩, ⟨«s12-853», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s12-857», "b", some 1⟩, ⟨«s12-852», "", none⟩⟩,
+  ⟨⟨«s12-857», "b", some 1⟩, ⟨«s12-869», "", none⟩⟩,
   ⟨⟨«s12-857», "b", some 1⟩, ⟨«s12-857», "a", some 0⟩⟩,
   ⟨⟨«s12-858», "a", some 0⟩, ⟨«s12-815a», "g", some 33⟩⟩,
   ⟨⟨«s12-858», "c", some 4⟩, ⟨«s12-852», "", none⟩⟩,

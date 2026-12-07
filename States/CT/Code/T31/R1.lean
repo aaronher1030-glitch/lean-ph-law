@@ -47,6 +47,7 @@ namespace States.CT.Code.T31.Refs1
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s31-264a», "d", some 6⟩, ⟨«s31-259», "", none⟩⟩,
   ⟨⟨«s31-264a», "d", some 6⟩, ⟨«s31-263», "", none⟩⟩,
   ⟨⟨«s31-264a», "d", some 6⟩, ⟨«s31-264b», "", none⟩⟩,
   ⟨⟨«s31-264a», "d", some 6⟩, ⟨«s31-274j», "", none⟩⟩,
@@ -165,11 +166,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s31-264b», "d", some 3⟩, ⟨«s31-225», "", none⟩⟩,
   ⟨⟨«s31-264b», "e", some 4⟩, ⟨T3.«s3-21a», "", none⟩⟩,
   ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-222», "", none⟩⟩,
-  ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-225a», "", none⟩⟩,
-  ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-231a», "", none⟩⟩]
+  ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-225a», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-231a», "", none⟩⟩,
   ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-232b», "", none⟩⟩,
   ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-232d», "", none⟩⟩,
   ⟨⟨«s31-264b», "e", some 4⟩, ⟨«s31-232f», "", none⟩⟩,
@@ -288,11 +289,11 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s31-273», "f", some 19⟩, ⟨«s31-225», "", none⟩⟩,
   ⟨⟨«s31-273», "f", some 19⟩, ⟨T54.«s54-193», "", none⟩⟩,
   ⟨⟨«s31-273», "g", some 22⟩, ⟨T54.«s54-193», "", none⟩⟩,
-  ⟨⟨«s31-273», "j", some 25⟩, ⟨«s31-273», "b", some 7⟩⟩,
-  ⟨⟨«s31-275», "1/A/iii", some 4⟩, ⟨T28.«s28-30», "", none⟩⟩]
+  ⟨⟨«s31-273», "j", some 25⟩, ⟨«s31-273», "b", some 7⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s31-275», "1/A/iii", some 4⟩, ⟨T28.«s28-30», "", none⟩⟩,
   ⟨⟨«s31-275», "1/A/iv", some 5⟩, ⟨«s31-306», "", none⟩⟩,
   ⟨⟨«s31-275», "1/A/iv", some 5⟩, ⟨«s31-354», "", none⟩⟩,
   ⟨⟨«s31-275», "1/A/iv", some 5⟩, ⟨«s31-275», "1/A/i", some 2⟩⟩,
@@ -411,11 +412,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s31-288», "f", some 6⟩, ⟨«s31-284», "b", some 1⟩⟩,
   ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-284», "b", some 1⟩⟩,
   ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-345», "", none⟩⟩,
-  ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-354», "", none⟩⟩,
-  ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-76a», "", none⟩⟩]
+  ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-354», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s31-288», "g", some 7⟩, ⟨«s31-76a», "", none⟩⟩,
   ⟨⟨«s31-289», "", none⟩, ⟨«s31-284», "", none⟩⟩,
   ⟨⟨«s31-289», "", none⟩, ⟨«s31-288», "a", some 0⟩⟩,
   ⟨⟨«s31-289», "", none⟩, ⟨«s31-288», "", none⟩⟩,
@@ -534,11 +535,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s31-308», "c", some 8⟩, ⟨«s31-297», "", none⟩⟩,
   ⟨⟨«s31-308», "c", some 8⟩, ⟨«s31-308», "b", some 4⟩⟩,
   ⟨⟨«s31-308a», "a", some 0⟩, ⟨«s31-308», "", none⟩⟩,
-  ⟨⟨«s31-308a», "a", some 0⟩, ⟨«s31-310», "", none⟩⟩,
-  ⟨⟨«s31-308a», "a", some 0⟩, ⟨«s31-309», "", none⟩⟩]
+  ⟨⟨«s31-308a», "a", some 0⟩, ⟨«s31-310», "", none⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s31-308a», "a", some 0⟩, ⟨«s31-309», "", none⟩⟩,
   ⟨⟨«s31-308a», "b", some 3⟩, ⟨«s31-308a», "a", some 0⟩⟩,
   ⟨⟨«s31-308a», "c", some 4⟩, ⟨«s31-308a», "a", some 0⟩⟩,
   ⟨⟨«s31-309», "a", some 0⟩, ⟨«s31-307», "", none⟩⟩,
@@ -657,11 +658,11 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s31-354», "b", some 4⟩, ⟨«s31-354b», "", none⟩⟩,
   ⟨⟨«s31-354a», "a", some 0⟩, ⟨«s31-354», "", none⟩⟩,
   ⟨⟨«s31-354a», "a", some 0⟩, ⟨«s31-275», "", none⟩⟩,
-  ⟨⟨«s31-354a», "b", some 1⟩, ⟨«s31-354a», "a", some 0⟩⟩,
-  ⟨⟨«s31-354b», "e", some 10⟩, ⟨«s31-354», "", none⟩⟩]
+  ⟨⟨«s31-354a», "b", some 1⟩, ⟨«s31-354a», "a", some 0⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s31-354b», "e", some 10⟩, ⟨«s31-354», "", none⟩⟩,
   ⟨⟨«s31-354b», "g", some 14⟩, ⟨«s31-354», "", none⟩⟩,
   ⟨⟨«s31-355», "e", some 4⟩, ⟨T38a.«s38a-838», "", none⟩⟩,
   ⟨⟨«s31-355», "e", some 4⟩, ⟨T38a.«s38a-836», "", none⟩⟩,
@@ -780,11 +781,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s31-900», "i", some 30⟩, ⟨«s31-900», "f", some 27⟩⟩,
   ⟨⟨«s31-900», "k", some 32⟩, ⟨«s31-900», "i", some 30⟩⟩,
   ⟨⟨«s31-900», "o", some 36⟩, ⟨T11.«s11-4a», "", none⟩⟩,
-  ⟨⟨«s31-901», "a/1", some 1⟩, ⟨«s31-901», "b", some 12⟩⟩,
-  ⟨⟨«s31-901», "a/5", some 11⟩, ⟨«s31-901», "b", some 12⟩⟩]
+  ⟨⟨«s31-901», "a/1", some 1⟩, ⟨«s31-901», "b", some 12⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
+  ⟨⟨«s31-901», "a/5", some 11⟩, ⟨«s31-901», "b", some 12⟩⟩,
   ⟨⟨«s31-901», "e", some 32⟩, ⟨«s31-901», "b", some 12⟩⟩,
   ⟨⟨«s31-901», "f", some 33⟩, ⟨«s31-901», "e", some 32⟩⟩,
   ⟨⟨«s31-901», "h", some 35⟩, ⟨T4.«s4-183», "", none⟩⟩,

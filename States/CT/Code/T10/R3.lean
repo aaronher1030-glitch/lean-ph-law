@@ -33,6 +33,9 @@ namespace States.CT.Code.T10.Refs3
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s10-401», "", none⟩, ⟨«s10-400», "2", some 1⟩⟩,
+  ⟨⟨«s10-401a», "c", some 4⟩, ⟨«s10-401a», "b", some 3⟩⟩,
+  ⟨⟨«s10-405», "", none⟩, ⟨«s10-406», "", none⟩⟩,
   ⟨⟨«s10-405», "3", some 2⟩, ⟨«s10-408a», "", none⟩⟩,
   ⟨⟨«s10-406», "", none⟩, ⟨«s10-405», "", none⟩⟩,
   ⟨⟨«s10-406», "", none⟩, ⟨«s10-407», "", none⟩⟩,
@@ -149,13 +152,13 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-730», "", none⟩⟩,
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-733», "", none⟩⟩,
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-738», "", none⟩⟩,
-  ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-749», "", none⟩⟩,
-  ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-749d», "", none⟩⟩,
-  ⟨⟨«s10-500», "d", some 30⟩, ⟨T10a.«s10a-194c», "", none⟩⟩,
-  ⟨⟨«s10-500», "d", some 30⟩, ⟨T12.«s12-634», "", none⟩⟩]
+  ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-749», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s10-500», "d", some 30⟩, ⟨T17b.«s17b-749d», "", none⟩⟩,
+  ⟨⟨«s10-500», "d", some 30⟩, ⟨T10a.«s10a-194c», "", none⟩⟩,
+  ⟨⟨«s10-500», "d", some 30⟩, ⟨T12.«s12-634», "", none⟩⟩,
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T17a.«s17a-28», "", none⟩⟩,
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T17a.«s17a-101», "", none⟩⟩,
   ⟨⟨«s10-500», "d", some 30⟩, ⟨T19a.«s19a-80f», "", none⟩⟩,
@@ -272,13 +275,13 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s10-512k», "b", some 9⟩, ⟨«s10-512», "", none⟩⟩,
   ⟨⟨«s10-512l», "", none⟩, ⟨T3.«s3-13», "", none⟩⟩,
   ⟨⟨«s10-531a», "a/1", some 1⟩, ⟨T38a.«s38a-1080», "", none⟩⟩,
-  ⟨⟨«s10-531a», "a/3", some 3⟩, ⟨T19a.«s19a-77», "", none⟩⟩,
-  ⟨⟨«s10-531a», "b", some 4⟩, ⟨T38a.«s38a-1081», "", none⟩⟩,
-  ⟨⟨«s10-531a», "b", some 4⟩, ⟨«s10-531a», "c", some 8⟩⟩,
-  ⟨⟨«s10-531a», "c", some 8⟩, ⟨«s10-531a», "b", some 4⟩⟩]
+  ⟨⟨«s10-531a», "a/3", some 3⟩, ⟨T19a.«s19a-77», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s10-531a», "b", some 4⟩, ⟨T38a.«s38a-1081», "", none⟩⟩,
+  ⟨⟨«s10-531a», "b", some 4⟩, ⟨«s10-531a», "c", some 8⟩⟩,
+  ⟨⟨«s10-531a», "c", some 8⟩, ⟨«s10-531a», "b", some 4⟩⟩,
   ⟨⟨«s10-531a», "d", some 11⟩, ⟨«s10-512g», "", none⟩⟩,
   ⟨⟨«s10-531a», "d", some 11⟩, ⟨«s10-512», "", none⟩⟩,
   ⟨⟨«s10-509», "a", some 0⟩, ⟨T17b.«s17b-749», "", none⟩⟩,

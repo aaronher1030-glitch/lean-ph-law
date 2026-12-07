@@ -38,7 +38,6 @@ import States.CT.Code.T29.S1
 import States.CT.Code.T29.S2
 import States.CT.Code.T3.S0
 import States.CT.Code.T31.S1
-import States.CT.Code.T38a.S3
 import States.CT.Code.T4.S0
 import States.CT.Code.T4.S1
 import States.CT.Code.T4.S2
@@ -794,7 +793,6 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s29-152g», "", none⟩, ⟨«s29-152h», "", none⟩⟩,
   ⟨⟨«s29-152h», "", none⟩, ⟨«s29-152f», "", none⟩⟩,
   ⟨⟨«s29-152i», "", none⟩, ⟨«s29-152e», "", none⟩⟩,
-  ⟨⟨«s29-152i», "", none⟩, ⟨T38a.«s38a-660a», "", none⟩⟩,
   ⟨⟨«s29-152i», "", none⟩, ⟨«s29-152o», "", none⟩⟩,
   ⟨⟨«s29-152i», "", none⟩, ⟨«s29-152f», "", none⟩⟩,
   ⟨⟨«s29-152i», "", none⟩, ⟨«s29-152m», "", none⟩⟩,
@@ -803,11 +801,11 @@ noncomputable def r5 : List Ref := [
   ⟨⟨«s29-152k», "a", some 0⟩, ⟨«s29-152f», "", none⟩⟩,
   ⟨⟨«s29-152l», "a", some 0⟩, ⟨«s29-152f», "", none⟩⟩,
   ⟨⟨«s29-152l», "b", some 1⟩, ⟨«s29-152f», "", none⟩⟩,
-  ⟨⟨«s29-152l», "b", some 1⟩, ⟨«s29-152i», "", none⟩⟩]
+  ⟨⟨«s29-152l», "b", some 1⟩, ⟨«s29-152i», "", none⟩⟩,
+  ⟨⟨«s29-152m», "a", some 0⟩, ⟨«s29-152f», "", none⟩⟩]
 theorem r5_ok : r5.all Ref.ok = true := by decide +kernel
 
 noncomputable def r6 : List Ref := [
-  ⟨⟨«s29-152m», "a", some 0⟩, ⟨«s29-152f», "", none⟩⟩,
   ⟨⟨«s29-152m», "a", some 0⟩, ⟨«s29-28», "", none⟩⟩,
   ⟨⟨«s29-152m», "a", some 0⟩, ⟨«s29-152m», "b", some 1⟩⟩,
   ⟨⟨«s29-152m», "b", some 1⟩, ⟨«s29-152f», "", none⟩⟩,
@@ -915,7 +913,6 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s29-161q», "i", some 18⟩, ⟨«s29-161q», "g", some 11⟩⟩,
   ⟨⟨«s29-161q», "i", some 18⟩, ⟨«s29-161q», "h", some 14⟩⟩,
   ⟨⟨«s29-161v», "a", some 0⟩, ⟨«s29-161g», "", none⟩⟩,
-  ⟨⟨«s29-161v», "a", some 0⟩, ⟨«s29-161q», "", none⟩⟩,
   ⟨⟨«s29-161v», "a", some 0⟩, ⟨«s29-161x», "", none⟩⟩,
   ⟨⟨«s29-161v», "a", some 0⟩, ⟨T4.«s4-183», "", none⟩⟩,
   ⟨⟨«s29-161x», "a", some 0⟩, ⟨«s29-161q», "", none⟩⟩,
@@ -926,12 +923,12 @@ noncomputable def r6 : List Ref := [
   ⟨⟨«s29-161x», "b", some 1⟩, ⟨«s29-161g», "", none⟩⟩,
   ⟨⟨«s29-161y», "a", some 0⟩, ⟨«s29-161q», "", none⟩⟩,
   ⟨⟨«s29-161z», "a", some 0⟩, ⟨T53a.«s53a-3», "", none⟩⟩,
-  ⟨⟨«s29-161z», "a", some 0⟩, ⟨«s29-28», "", none⟩⟩]
+  ⟨⟨«s29-161z», "a", some 0⟩, ⟨«s29-28», "", none⟩⟩,
+  ⟨⟨«s29-161z», "a", some 0⟩, ⟨«s29-161z», "b", some 1⟩⟩,
+  ⟨⟨«s29-161z», "b/3", some 4⟩, ⟨«s29-161z», "b/1", some 2⟩⟩]
 theorem r6_ok : r6.all Ref.ok = true := by decide +kernel
 
 noncomputable def r7 : List Ref := [
-  ⟨⟨«s29-161z», "a", some 0⟩, ⟨«s29-161z», "b", some 1⟩⟩,
-  ⟨⟨«s29-161z», "b/3", some 4⟩, ⟨«s29-161z», "b/1", some 2⟩⟩,
   ⟨⟨«s29-161z», "b/3", some 4⟩, ⟨«s29-161z», "b/2", some 3⟩⟩,
   ⟨⟨«s29-161z», "c", some 7⟩, ⟨«s29-28», "c", some 5⟩⟩,
   ⟨⟨«s29-161z», "d/1", some 9⟩, ⟨«s29-161x», "", none⟩⟩,
@@ -1049,12 +1046,12 @@ noncomputable def r7 : List Ref := [
   ⟨⟨«s29-259», "c", some 2⟩, ⟨«s29-252b», "", none⟩⟩,
   ⟨⟨«s29-260», "b", some 1⟩, ⟨«s29-260», "c", some 2⟩⟩,
   ⟨⟨«s29-260», "c", some 2⟩, ⟨«s29-260», "b", some 1⟩⟩,
-  ⟨⟨«s29-261», "a", some 0⟩, ⟨«s29-262», "", none⟩⟩]
+  ⟨⟨«s29-261», "a", some 0⟩, ⟨«s29-262», "", none⟩⟩,
+  ⟨⟨«s29-261», "e", some 4⟩, ⟨T1.«s1-200», "", none⟩⟩,
+  ⟨⟨«s29-262», "a", some 0⟩, ⟨«s29-261», "", none⟩⟩]
 theorem r7_ok : r7.all Ref.ok = true := by decide +kernel
 
 noncomputable def r8 : List Ref := [
-  ⟨⟨«s29-261», "e", some 4⟩, ⟨T1.«s1-200», "", none⟩⟩,
-  ⟨⟨«s29-262», "a", some 0⟩, ⟨«s29-261», "", none⟩⟩,
   ⟨⟨«s29-262», "b", some 3⟩, ⟨«s29-262», "a", some 0⟩⟩,
   ⟨⟨«s29-262», "c", some 4⟩, ⟨«s29-263», "", none⟩⟩,
   ⟨⟨«s29-262», "c", some 4⟩, ⟨«s29-262», "a", some 0⟩⟩,
@@ -1172,12 +1169,12 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s29-347», "", none⟩, ⟨«s29-346», "", none⟩⟩,
   ⟨⟨«s29-349», "c", some 2⟩, ⟨«s29-17a», "", none⟩⟩,
   ⟨⟨«s29-349», "d", some 3⟩, ⟨«s29-349», "b", some 1⟩⟩,
-  ⟨⟨«s29-349», "e", some 4⟩, ⟨«s29-349», "b", some 1⟩⟩]
+  ⟨⟨«s29-349», "e", some 4⟩, ⟨«s29-349», "b", some 1⟩⟩,
+  ⟨⟨«s29-349», "h", some 7⟩, ⟨«s29-343», "", none⟩⟩,
+  ⟨⟨«s29-350», "", none⟩, ⟨«s29-343», "", none⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
-  ⟨⟨«s29-349», "h", some 7⟩, ⟨«s29-343», "", none⟩⟩,
-  ⟨⟨«s29-350», "", none⟩, ⟨«s29-343», "", none⟩⟩,
   ⟨⟨«s29-350», "", none⟩, ⟨«s29-345», "", none⟩⟩,
   ⟨⟨«s29-350», "", none⟩, ⟨«s29-348», "", none⟩⟩,
   ⟨⟨«s29-350», "", none⟩, ⟨«s29-349», "", none⟩⟩,

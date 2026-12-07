@@ -6,6 +6,7 @@ namespace States.CT.Code.T52.Refs1
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s52-636», "a", some 0⟩, ⟨«s52-619», "", none⟩⟩,
   ⟨⟨«s52-638», "a", some 0⟩, ⟨«s52-638», "f", some 14⟩⟩,
   ⟨⟨«s52-638», "b", some 3⟩, ⟨«s52-638», "f", some 14⟩⟩,
   ⟨⟨«s52-638», "b", some 3⟩, ⟨«s52-638», "a", some 0⟩⟩,

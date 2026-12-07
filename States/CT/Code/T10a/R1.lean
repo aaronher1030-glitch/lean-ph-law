@@ -6,11 +6,15 @@ import States.CT.Code.T31.S2
 import States.CT.Code.T4.S0
 import States.CT.Code.T4a.S0
 import States.CT.Code.T5.S0
+import States.CT.Const.T11.S0
 
 namespace States.CT.Code.T10a.Refs1
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s10a-247e», "a", some 0⟩, ⟨«s10a-223», "", none⟩⟩,
+  ⟨⟨«s10a-247e», "b", some 1⟩, ⟨«s10a-247e», "d", some 7⟩⟩,
+  ⟨⟨«s10a-247e», "b", some 1⟩, ⟨«s10a-247e», "c", some 2⟩⟩,
   ⟨⟨«s10a-248», "", none⟩, ⟨«s10a-223», "", none⟩⟩,
   ⟨⟨«s10a-249», "", none⟩, ⟨«s10a-223», "", none⟩⟩,
   ⟨⟨«s10a-249», "", none⟩, ⟨T4.«s4-124yy», "", none⟩⟩,
@@ -24,6 +28,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s10a-253», "a", some 0⟩, ⟨«s10a-250», "", none⟩⟩,
   ⟨⟨«s10a-253», "b", some 1⟩, ⟨«s10a-104», "c", some 10⟩⟩,
   ⟨⟨«s10a-253», "b", some 1⟩, ⟨«s10a-250», "", none⟩⟩,
+  ⟨⟨«s10a-253», "b", some 1⟩, ⟨States.CT.Const.T11.«s1», "", none⟩⟩,
   ⟨⟨«s10a-253», "c", some 2⟩, ⟨«s10a-250», "", none⟩⟩,
   ⟨⟨«s10a-253», "h", some 7⟩, ⟨T5.«s5-141d», "", none⟩⟩,
   ⟨⟨«s10a-254», "", none⟩, ⟨«s10a-250», "", none⟩⟩,

@@ -1,3 +1,4 @@
+import States.CT.Admin.T36b.S0
 import States.CT.Code.T1.S0
 import States.CT.Code.T1.S1
 import States.CT.Code.T33.S2
@@ -169,12 +170,16 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s36b-26», "a", some 0⟩, ⟨«s36b-2», "", none⟩⟩,
   ⟨⟨«s36b-26», "b", some 4⟩, ⟨«s36b-2», "", none⟩⟩,
   ⟨⟨«s36b-27», "a", some 0⟩, ⟨«s36b-2», "", none⟩⟩,
+  ⟨⟨«s36b-27», "a", some 0⟩, ⟨States.CT.Admin.T36b.«s36b-31-15a», "", none⟩⟩,
   ⟨⟨«s36b-27», "b", some 4⟩, ⟨«s36b-2», "", none⟩⟩,
+  ⟨⟨«s36b-27», "b", some 4⟩, ⟨States.CT.Admin.T36b.«s36b-31-15a», "", none⟩⟩,
   ⟨⟨«s36b-27», "b", some 4⟩, ⟨T37.«s37-1», "", none⟩⟩,
   ⟨⟨«s36b-27», "c", some 8⟩, ⟨«s36b-2», "", none⟩⟩,
   ⟨⟨«s36b-27», "c", some 8⟩, ⟨«s36b-27», "b", some 4⟩⟩,
   ⟨⟨«s36b-27», "d/1", some 10⟩, ⟨«s36b-2», "", none⟩⟩,
+  ⟨⟨«s36b-27», "d/1", some 10⟩, ⟨States.CT.Admin.T36b.«s36b-31-15a», "", none⟩⟩,
   ⟨⟨«s36b-27», "d/2", some 19⟩, ⟨«s36b-2», "", none⟩⟩,
+  ⟨⟨«s36b-27», "d/2", some 19⟩, ⟨States.CT.Admin.T36b.«s36b-31-15a», "", none⟩⟩,
   ⟨⟨«s36b-27», "e", some 20⟩, ⟨«s36b-2», "", none⟩⟩,
   ⟨⟨«s36b-27», "e", some 20⟩, ⟨T37.«s37-3a», "", none⟩⟩,
   ⟨⟨«s36b-27», "f", some 28⟩, ⟨«s36b-2», "", none⟩⟩,
@@ -250,14 +255,14 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s36b-43», "b", some 4⟩, ⟨«s36b-43», "a", some 0⟩⟩,
   ⟨⟨«s36b-44», "a", some 0⟩, ⟨«s36b-43», "a", some 0⟩⟩,
   ⟨⟨«s36b-45», "", none⟩, ⟨«s36b-46», "", none⟩⟩,
-  ⟨⟨«s36b-45», "", none⟩, ⟨«s36b-47», "", none⟩⟩,
-  ⟨⟨«s36b-47», "e", some 4⟩, ⟨«s36b-40», "", none⟩⟩,
-  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "b", some 1⟩⟩,
-  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "c", some 2⟩⟩,
-  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "d", some 3⟩⟩]
+  ⟨⟨«s36b-45», "", none⟩, ⟨«s36b-47», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel
 
 noncomputable def r2 : List Ref := [
+  ⟨⟨«s36b-47», "e", some 4⟩, ⟨«s36b-40», "", none⟩⟩,
+  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "b", some 1⟩⟩,
+  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "c", some 2⟩⟩,
+  ⟨⟨«s36b-47», "f", some 5⟩, ⟨«s36b-47», "d", some 3⟩⟩,
   ⟨⟨«s36b-48», "a", some 0⟩, ⟨«s36b-40», "", none⟩⟩,
   ⟨⟨«s36b-48», "a", some 0⟩, ⟨T36a.«s36a-11», "", none⟩⟩,
   ⟨⟨«s36b-48», "b", some 1⟩, ⟨«s36b-40», "", none⟩⟩,
@@ -373,8 +378,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s36b-79», "", none⟩, ⟨«s36b-60», "", none⟩⟩,
   ⟨⟨«s36b-79», "", none⟩, ⟨«s36b-62», "b", some 1⟩⟩,
   ⟨⟨«s36b-79», "", none⟩, ⟨«s36b-62», "", none⟩⟩,
-  ⟨⟨«s36b-79», "", none⟩, ⟨«s36b-63», "", none⟩⟩,
-  ⟨⟨«s36b-80», "", none⟩, ⟨«s36b-60», "", none⟩⟩]
+  ⟨⟨«s36b-79», "", none⟩, ⟨«s36b-63», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
+
+noncomputable def r3 : List Ref := [
+  ⟨⟨«s36b-80», "", none⟩, ⟨«s36b-60», "", none⟩⟩]
+theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 end States.CT.Code.T36b.Refs0

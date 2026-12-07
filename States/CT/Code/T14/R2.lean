@@ -22,6 +22,7 @@ namespace States.CT.Code.T14.Refs2
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s14-297», "7", some 6⟩, ⟨«s14-299», "", none⟩⟩,
   ⟨⟨«s14-298», "", none⟩, ⟨T4.«s4-38d», "", none⟩⟩,
   ⟨⟨«s14-298», "", none⟩, ⟨T4.«s4-38e», "", none⟩⟩,
   ⟨⟨«s14-298», "", none⟩, ⟨T4.«s4-39», "", none⟩⟩,
@@ -140,11 +141,11 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s14-307k», "a", some 0⟩, ⟨«s14-307j», "", none⟩⟩,
   ⟨⟨«s14-307k», "b", some 1⟩, ⟨«s14-307j», "", none⟩⟩,
   ⟨⟨«s14-307k», "c", some 2⟩, ⟨T1.«s1-200», "", none⟩⟩,
-  ⟨⟨«s14-307l», "", none⟩, ⟨T11.«s11-4a», "", none⟩⟩,
-  ⟨⟨«s14-307l», "", none⟩, ⟨T7.«s7-152c», "", none⟩⟩]
+  ⟨⟨«s14-307l», "", none⟩, ⟨T11.«s11-4a», "", none⟩⟩]
 theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
 
 noncomputable def r1 : List Ref := [
+  ⟨⟨«s14-307l», "", none⟩, ⟨T7.«s7-152c», "", none⟩⟩,
   ⟨⟨«s14-311», "e", some 8⟩, ⟨T4.«s4-183», "", none⟩⟩,
   ⟨⟨«s14-311», "f", some 9⟩, ⟨«s14-311», "a", some 0⟩⟩,
   ⟨⟨«s14-311c», "e", some 8⟩, ⟨T4.«s4-183», "", none⟩⟩,

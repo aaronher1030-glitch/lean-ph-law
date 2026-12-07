@@ -31,6 +31,7 @@ import States.CT.Code.T7.S1
 import States.CT.Code.T7.S4
 import States.CT.Code.T9.S0
 import States.CT.Code.T9.S1
+import States.CT.Const.T1.S0
 
 namespace States.CT.Code.T30.Refs0
 open UsLaw States.CT.Code
@@ -543,6 +544,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s30-86», "b/1", some 6⟩, ⟨«s30-113», "", none⟩⟩,
   ⟨⟨«s30-86», "b/3", some 8⟩, ⟨«s30-90a», "", none⟩⟩,
   ⟨⟨«s30-86», "b/3", some 8⟩, ⟨T1.«s1-1h», "", none⟩⟩,
+  ⟨⟨«s30-86», "b/4", some 12⟩, ⟨States.CT.Const.T1.«s3», "", none⟩⟩,
   ⟨⟨«s30-86», "b/4", some 12⟩, ⟨T52.«s52-571b», "a", some 0⟩⟩,
   ⟨⟨«s30-86», "c/2", some 15⟩, ⟨«s30-86», "c/1", some 14⟩⟩,
   ⟨⟨«s30-86», "c/3", some 16⟩, ⟨«s30-86», "c/1", some 14⟩⟩,
@@ -567,6 +569,7 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s30-87», "", none⟩, ⟨«s30-55», "", none⟩⟩,
   ⟨⟨«s30-87», "", none⟩, ⟨«s30-86», "", none⟩⟩,
   ⟨⟨«s30-89», "c", some 4⟩, ⟨«s30-90a», "", none⟩⟩,
+  ⟨⟨«s30-89», "c", some 4⟩, ⟨States.CT.Const.T1.«s3», "", none⟩⟩,
   ⟨⟨«s30-89», "c", some 4⟩, ⟨T52.«s52-571b», "a", some 0⟩⟩,
   ⟨⟨«s30-89», "c", some 4⟩, ⟨«s30-89», "b", some 1⟩⟩,
   ⟨⟨«s30-89», "d", some 8⟩, ⟨«s30-89», "b", some 1⟩⟩,
@@ -645,12 +648,12 @@ noncomputable def r4 : List Ref := [
   ⟨⟨«s30-114», "b", some 1⟩, ⟨«s30-20», "", none⟩⟩,
   ⟨⟨«s30-114», "b", some 1⟩, ⟨«s30-16», "b", some 5⟩⟩,
   ⟨⟨«s30-114», "c/1", some 6⟩, ⟨«s30-114», "b/1", some 2⟩⟩,
-  ⟨⟨«s30-114», "c/2", some 7⟩, ⟨«s30-6a», "", none⟩⟩,
-  ⟨⟨«s30-114», "c/2", some 7⟩, ⟨«s30-114», "b/2", some 3⟩⟩,
-  ⟨⟨«s30-114», "c/3", some 8⟩, ⟨«s30-6a», "", none⟩⟩]
+  ⟨⟨«s30-114», "c/2", some 7⟩, ⟨«s30-6a», "", none⟩⟩]
 theorem r4_ok : r4.all Ref.ok = true := by decide +kernel
 
 noncomputable def r5 : List Ref := [
+  ⟨⟨«s30-114», "c/2", some 7⟩, ⟨«s30-114», "b/2", some 3⟩⟩,
+  ⟨⟨«s30-114», "c/3", some 8⟩, ⟨«s30-6a», "", none⟩⟩,
   ⟨⟨«s30-114», "c/3", some 8⟩, ⟨«s30-114», "b/3", some 4⟩⟩,
   ⟨⟨«s30-114», "c/4", some 9⟩, ⟨«s30-114», "c/1", some 6⟩⟩,
   ⟨⟨«s30-114», "c/4", some 9⟩, ⟨«s30-114», "c/2", some 7⟩⟩,

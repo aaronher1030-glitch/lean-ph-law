@@ -1,0 +1,62 @@
+import States.CT.Admin.T51.S0
+import States.CT.Code.T51.S1
+
+namespace States.CT.Admin.T51.Refs0
+open UsLaw States.CT.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s51-44a-1», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-2», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-2», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-4», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "", none⟩, ⟨«s51-44a-1», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "4", some 3⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "5", some 4⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "6", some 5⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-6», "7", some 6⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-7», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-8», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-8», "d", some 3⟩, ⟨States.CT.Code.T51.«s51-51q», "", none⟩⟩,
+  ⟨⟨«s51-44a-9», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-11», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-11», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-11», "c", some 2⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-12», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-13», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-15», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-16», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-17», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "e", some 15⟩⟩,
+  ⟨⟨«s51-44a-17», "", none⟩, ⟨«s51-44a-17», "", none⟩⟩,
+  ⟨⟨«s51-44a-17», "", none⟩, ⟨States.CT.Code.T51.«s51-44a», "", none⟩⟩,
+  ⟨⟨«s51-44a-18», "", none⟩, ⟨«s51-44a-20», "", none⟩⟩,
+  ⟨⟨«s51-44a-20», "2", some 1⟩, ⟨«s51-44a-1», "", none⟩⟩,
+  ⟨⟨«s51-44a-21», "a", some 0⟩, ⟨«s51-44a-19», "", none⟩⟩,
+  ⟨⟨«s51-44a-21», "a", some 0⟩, ⟨«s51-44a-20», "", none⟩⟩,
+  ⟨⟨«s51-51k-1», "", none⟩, ⟨States.CT.Code.T51.«s51-51k», "", none⟩⟩,
+  ⟨⟨«s51-51k-2», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51», "", none⟩⟩,
+  ⟨⟨«s51-51k-2», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-51n», "", none⟩⟩,
+  ⟨⟨«s51-51k-2», "c", some 2⟩, ⟨States.CT.Code.T51.«s51-49», "", none⟩⟩,
+  ⟨⟨«s51-51k-2», "d", some 3⟩, ⟨States.CT.Code.T51.«s51-45c», "", none⟩⟩,
+  ⟨⟨«s51-51k-2», "d", some 3⟩, ⟨States.CT.Code.T51.«s51-45b», "", none⟩⟩,
+  ⟨⟨«s51-51k-3», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51k», "", none⟩⟩,
+  ⟨⟨«s51-51k-3», "b", some 1⟩, ⟨States.CT.Code.T51.«s51-51k», "", none⟩⟩,
+  ⟨⟨«s51-51k-4», "g", some 6⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-5», "", none⟩, ⟨States.CT.Code.T51.«s51-51», "", none⟩⟩,
+  ⟨⟨«s51-51k-6», "", none⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51h», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "c", some 5⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "d", some 6⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-7», "d", some 6⟩, ⟨States.CT.Code.T51.«s51-51h», "", none⟩⟩,
+  ⟨⟨«s51-51k-8», "k", some 10⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-9», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-51i», "", none⟩⟩,
+  ⟨⟨«s51-51k-9», "e", some 8⟩, ⟨States.CT.Code.T51.«s51-51r», "", none⟩⟩,
+  ⟨⟨«s51-51k-10», "a", some 0⟩, ⟨States.CT.Code.T51.«s51-49», "", none⟩⟩,
+  ⟨⟨«s51-275a-2», "", none⟩, ⟨States.CT.Code.T51.«s51-275a», "", none⟩⟩,
+  ⟨⟨«s51-275a-7.3», "a", some 0⟩, ⟨«s51-275a-7», "", none⟩⟩,
+  ⟨⟨«s51-275a-7.3», "b", some 1⟩, ⟨«s51-275a-7», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.CT.Admin.T51.Refs0

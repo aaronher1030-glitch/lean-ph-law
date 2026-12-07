@@ -135,7 +135,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Alaska | 43,960 | 78,612 | 240,855 | 686 | 48 | 868 | 70 | 67 | [ak](results/states/ak/) |
 | Alabama | 69,424 | 82,008 | 465,786 | 2,142 | 1,165 | 3,703 | 131 | 482 | [al](results/states/al/) |
 | California | 163,245 | 266,116 | 694,484 | 3,363 | 97 | 2,480 | 145 | 5,796 | [ca](results/states/ca/) |
-| Connecticut | 42,453 | 74,904 | pending reading | 0 | 2 | 3 | pending reading | 0 | [ct](results/states/ct/) |
+| Connecticut | 67,776 | 112,776 | 329,646 | 1,793 | 117 | 1,767 | 57 | 815 | [ct](results/states/ct/) |
 | Delaware | 34,211 | 52,162 | 315,549 | 961 | 382 | 2,388 | 82 | 378 | [de](results/states/de/) |
 | Florida | 51,560 | 186,037 | 548,594 | 2,210 | 433 | 2,639 | 76 | 566 | [fl](results/states/fl/) |
 | Iowa | 67,081 | 74,829 | 367,595 | 1,166 | 113 | 619 | 60 | 219 | [ia](results/states/ia/) |

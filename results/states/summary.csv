@@ -2,7 +2,7 @@ state,name,sections,sections_in_force,references_proved,rules,faults,reference,s
 ak,Alaska,43960,33446,78612,240855,1739,686,48,868,70,67,70,results/states/ak/,complete
 al,Alabama,69424,61340,82008,465786,7623,2142,1165,3703,131,482,131,results/states/al/,complete
 ca,California,163245,162088,266116,694484,11881,3363,97,2480,145,5796,145,results/states/ca/,complete
-ct,Connecticut,42453,25903,74904,pending reading,5,0,2,3,pending reading,0,pending reading,results/states/ct/,pending
+ct,Connecticut,67776,40303,112776,329646,4549,1793,117,1767,57,815,57,results/states/ct/,complete
 de,Delaware,34211,32505,52162,315549,4191,961,382,2388,82,378,82,results/states/de/,complete
 fl,Florida,51560,39239,186037,548594,5924,2210,433,2639,76,566,76,results/states/fl/,complete
 ia,Iowa,67081,43288,74829,367595,2177,1166,113,619,60,219,60,results/states/ia/,complete

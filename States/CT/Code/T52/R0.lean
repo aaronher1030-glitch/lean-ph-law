@@ -77,6 +77,7 @@ import States.CT.Code.T7.S3
 import States.CT.Code.T8.S0
 import States.CT.Code.T8.S3
 import States.CT.Code.T9.S1
+import States.CT.Const.T1.S0
 
 namespace States.CT.Code.T52.Refs0
 open UsLaw States.CT.Code
@@ -1070,6 +1071,7 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s52-570d», "c", some 13⟩, ⟨«s52-570d», "a", some 0⟩⟩,
   ⟨⟨«s52-570f», "", none⟩, ⟨T53a.«s53a-127c», "", none⟩⟩,
   ⟨⟨«s52-571a», "", none⟩, ⟨T53.«s53-37b», "", none⟩⟩,
+  ⟨⟨«s52-571b», "a", some 0⟩, ⟨States.CT.Const.T1.«s3», "", none⟩⟩,
   ⟨⟨«s52-571b», "a", some 0⟩, ⟨«s52-571b», "b", some 1⟩⟩,
   ⟨⟨«s52-571c», "a", some 0⟩, ⟨T53a.«s53a-181j», "", none⟩⟩,
   ⟨⟨«s52-571c», "a", some 0⟩, ⟨T53a.«s53a-181k», "", none⟩⟩,
@@ -1184,11 +1186,11 @@ noncomputable def r8 : List Ref := [
   ⟨⟨«s52-584a», "c", some 5⟩, ⟨«s52-584a», "a", some 0⟩⟩,
   ⟨⟨«s52-584a», "c", some 5⟩, ⟨«s52-584a», "b", some 4⟩⟩,
   ⟨⟨«s52-584c», "c", some 5⟩, ⟨«s52-584c», "b", some 4⟩⟩,
-  ⟨⟨«s52-584c», "e", some 7⟩, ⟨«s52-584c», "b", some 4⟩⟩,
-  ⟨⟨«s52-584c», "f", some 12⟩, ⟨«s52-584c», "b", some 4⟩⟩]
+  ⟨⟨«s52-584c», "e", some 7⟩, ⟨«s52-584c», "b", some 4⟩⟩]
 theorem r8_ok : r8.all Ref.ok = true := by decide +kernel
 
 noncomputable def r9 : List Ref := [
+  ⟨⟨«s52-584c», "f", some 12⟩, ⟨«s52-584c», "b", some 4⟩⟩,
   ⟨⟨«s52-592», "a", some 0⟩, ⟨«s52-592», "b", some 1⟩⟩,
   ⟨⟨«s52-592», "b", some 1⟩, ⟨«s52-592», "a", some 0⟩⟩,
   ⟨⟨«s52-592», "e", some 4⟩, ⟨T4.«s4-147», "", none⟩⟩,
@@ -1307,8 +1309,7 @@ noncomputable def r9 : List Ref := [
   ⟨⟨«s52-635», "d", some 3⟩, ⟨«s52-635», "b", some 1⟩⟩,
   ⟨⟨«s52-635», "e", some 4⟩, ⟨«s52-635», "b", some 1⟩⟩,
   ⟨⟨«s52-635», "f", some 7⟩, ⟨«s52-619», "", none⟩⟩,
-  ⟨⟨«s52-635», "g", some 8⟩, ⟨«s52-635», "b", some 1⟩⟩,
-  ⟨⟨«s52-636», "a", some 0⟩, ⟨«s52-619», "", none⟩⟩]
+  ⟨⟨«s52-635», "g", some 8⟩, ⟨«s52-635», "b", some 1⟩⟩]
 theorem r9_ok : r9.all Ref.ok = true := by decide +kernel
 
 end States.CT.Code.T52.Refs0

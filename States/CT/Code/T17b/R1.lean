@@ -26,6 +26,21 @@ namespace States.CT.Code.T17b.Refs1
 open UsLaw States.CT.Code
 
 noncomputable def r0 : List Ref := [
+  ⟨⟨«s17b-341», "d", some 7⟩, ⟨«s17b-341», "b", some 5⟩⟩,
+  ⟨⟨«s17b-341», "d", some 7⟩, ⟨«s17b-341», "c", some 6⟩⟩,
+  ⟨⟨«s17b-341», "e", some 8⟩, ⟨«s17b-341», "a", some 0⟩⟩,
+  ⟨⟨«s17b-341», "e", some 8⟩, ⟨«s17b-341», "b", some 5⟩⟩,
+  ⟨⟨«s17b-341», "e", some 8⟩, ⟨«s17b-341», "c", some 6⟩⟩,
+  ⟨⟨«s17b-342», "a", some 0⟩, ⟨«s17b-342», "j", some 42⟩⟩,
+  ⟨⟨«s17b-342», "b", some 5⟩, ⟨«s17b-342», "m", some 50⟩⟩,
+  ⟨⟨«s17b-342», "c", some 6⟩, ⟨«s17b-342», "i", some 33⟩⟩,
+  ⟨⟨«s17b-342», "c", some 6⟩, ⟨«s17b-342», "e", some 10⟩⟩,
+  ⟨⟨«s17b-342», "e/1", some 11⟩, ⟨«s17b-342», "e/2", some 19⟩⟩,
+  ⟨⟨«s17b-342», "e/1", some 11⟩, ⟨«s17b-342», "e/3", some 20⟩⟩,
+  ⟨⟨«s17b-342», "e/1", some 11⟩, ⟨«s17b-342», "b", some 5⟩⟩,
+  ⟨⟨«s17b-342», "e/2", some 19⟩, ⟨«s17b-342», "c", some 6⟩⟩,
+  ⟨⟨«s17b-342», "e/2", some 19⟩, ⟨«s17b-342», "g", some 22⟩⟩,
+  ⟨⟨«s17b-342», "e/2", some 19⟩, ⟨«s17b-342», "m", some 50⟩⟩,
   ⟨⟨«s17b-342», "g", some 22⟩, ⟨T11.«s11-4a», "", none⟩⟩,
   ⟨⟨«s17b-342», "i/1", some 34⟩, ⟨«s17b-347e», "", none⟩⟩,
   ⟨⟨«s17b-342», "i/2", some 39⟩, ⟨«s17b-347e», "", none⟩⟩,
@@ -130,7 +145,10 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s17b-363a», "e", some 17⟩, ⟨«s17b-363a», "b", some 6⟩⟩,
   ⟨⟨«s17b-363a», "g", some 21⟩, ⟨«s17b-363a», "a", some 0⟩⟩,
   ⟨⟨«s17b-363b», "a", some 0⟩, ⟨T19a.«s19a-490», "", none⟩⟩,
-  ⟨⟨«s17b-363b», "a", some 0⟩, ⟨T17a.«s17a-231», "", none⟩⟩,
+  ⟨⟨«s17b-363b», "a", some 0⟩, ⟨T17a.«s17a-231», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+noncomputable def r1 : List Ref := [
   ⟨⟨«s17b-365», "a", some 0⟩, ⟨T19a.«s19a-693», "", none⟩⟩,
   ⟨⟨«s17b-365», "a", some 0⟩, ⟨«s17b-342», "", none⟩⟩,
   ⟨⟨«s17b-365», "a", some 0⟩, ⟨«s17b-366», "", none⟩⟩,
@@ -145,10 +163,7 @@ noncomputable def r0 : List Ref := [
   ⟨⟨«s17b-369», "b/2", some 6⟩, ⟨«s17b-369», "b/1", some 2⟩⟩,
   ⟨⟨«s17b-369», "c", some 10⟩, ⟨«s17b-337», "", none⟩⟩,
   ⟨⟨«s17b-369», "c", some 10⟩, ⟨«s17b-354», "a", some 0⟩⟩,
-  ⟨⟨«s17b-369», "e", some 27⟩, ⟨«s17b-357», "", none⟩⟩]
-theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
-
-noncomputable def r1 : List Ref := [
+  ⟨⟨«s17b-369», "e", some 27⟩, ⟨«s17b-357», "", none⟩⟩,
   ⟨⟨«s17b-369», "e", some 27⟩, ⟨«s17b-340», "", none⟩⟩,
   ⟨⟨«s17b-369», "g", some 31⟩, ⟨«s17b-369», "c", some 10⟩⟩,
   ⟨⟨«s17b-370», "a", some 0⟩, ⟨«s17b-342», "", none⟩⟩,

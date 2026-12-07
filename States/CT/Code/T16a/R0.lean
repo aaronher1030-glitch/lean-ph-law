@@ -1,3 +1,4 @@
+import States.CT.Admin.T22a.S0
 import States.CT.Code.T1.S0
 import States.CT.Code.T1.S2
 import States.CT.Code.T10.S0
@@ -350,6 +351,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s16a-21», "l/2", some 48⟩, ⟨«s16a-21», "a", some 0⟩⟩,
   ⟨⟨«s16a-21a», "a/2", some 4⟩, ⟨«s16a-21a», "a/1", some 1⟩⟩,
   ⟨⟨«s16a-21a», "b", some 7⟩, ⟨«s16a-21a», "a", some 0⟩⟩,
+  ⟨⟨«s16a-21a», "c", some 8⟩, ⟨States.CT.Admin.T22a.«s22a-174-19b», "", none⟩⟩,
   ⟨⟨«s16a-21a», "c", some 8⟩, ⟨«s16a-21a», "a", some 0⟩⟩,
   ⟨⟨«s16a-21a», "c", some 8⟩, ⟨«s16a-21a», "b", some 7⟩⟩,
   ⟨⟨«s16a-21b», "b", some 4⟩, ⟨«s16a-21b», "d", some 11⟩⟩,
@@ -410,11 +412,11 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s16a-23t», "e/4", some 8⟩, ⟨«s16a-23t», "e/3", some 7⟩⟩,
   ⟨⟨«s16a-23t», "g", some 10⟩, ⟨«s16a-23t», "d", some 3⟩⟩,
   ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-17», "", none⟩⟩,
-  ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-21», "", none⟩⟩,
-  ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-22a», "", none⟩⟩]
+  ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-21», "", none⟩⟩]
 theorem r2_ok : r2.all Ref.ok = true := by decide +kernel
 
 noncomputable def r3 : List Ref := [
+  ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-22a», "", none⟩⟩,
   ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-22k», "", none⟩⟩,
   ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-23m», "", none⟩⟩,
   ⟨⟨«s16a-23u», "", none⟩, ⟨«s16a-23n», "", none⟩⟩,
@@ -533,11 +535,11 @@ noncomputable def r3 : List Ref := [
   ⟨⟨«s16a-40d», "a", some 0⟩, ⟨T3.«s3-20», "", none⟩⟩,
   ⟨⟨«s16a-40d», "a", some 0⟩, ⟨«s16a-40», "", none⟩⟩,
   ⟨⟨«s16a-40d», "a", some 0⟩, ⟨«s16a-40d», "b", some 3⟩⟩,
-  ⟨⟨«s16a-40d», "b", some 3⟩, ⟨«s16a-40e», "", none⟩⟩,
-  ⟨⟨«s16a-40d», "b", some 3⟩, ⟨«s16a-40f», "", none⟩⟩]
+  ⟨⟨«s16a-40d», "b", some 3⟩, ⟨«s16a-40e», "", none⟩⟩]
 theorem r3_ok : r3.all Ref.ok = true := by decide +kernel
 
 noncomputable def r4 : List Ref := [
+  ⟨⟨«s16a-40d», "b", some 3⟩, ⟨«s16a-40f», "", none⟩⟩,
   ⟨⟨«s16a-40d», "b", some 3⟩, ⟨«s16a-40d», "a", some 0⟩⟩,
   ⟨⟨«s16a-40e», "", none⟩, ⟨«s16a-40f», "", none⟩⟩,
   ⟨⟨«s16a-40f», "a/3", some 3⟩, ⟨«s16a-40f», "d", some 10⟩⟩,
