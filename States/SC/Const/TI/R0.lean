@@ -1,0 +1,11 @@
+import States.SC.Const.TI.S0
+import States.SC.Const.TXVI.S0
+
+namespace States.SC.Const.TI.Refs0
+open UsLaw States.SC.Const
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s25», "", none⟩, ⟨TXVI.«s1», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.SC.Const.TI.Refs0

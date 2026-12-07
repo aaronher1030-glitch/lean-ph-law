@@ -1,0 +1,5 @@
+family,kind,basis,count
+structure,designationGap,proved,1
+structure,unbalancedParens,mechanical,2
+structure,unbalancedParens,proved,5
+text,typo,mechanical,2

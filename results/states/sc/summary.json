@@ -1,0 +1,72 @@
+{
+ "state": "sc",
+ "name": "South Carolina",
+ "sections": 31386,
+ "sections_in_force": 30794,
+ "subdivisions": 117398,
+ "references_proved": 27467,
+ "references_section_level": 173,
+ "rules": 0,
+ "faults": 10,
+ "by_family": {
+  "reference": 0,
+  "structure": 8,
+  "text": 2,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 6,
+  "mechanical": 4,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 5
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 2
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.scstatehouse.gov/code/statmast.php",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "as published 7 Dec 2026",
+   "notes": "South Carolina Code of Laws (unannotated), Legislative Services Agency; one page per chapter"
+  },
+  {
+   "corpus": "const",
+   "url": "https://www.scstatehouse.gov/scconstitution/scconst.php",
+   "format": "docx",
+   "fetched": "2026-12-07",
+   "notes": "Constitution of South Carolina, one Word file per article"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "the South Carolina Code of Regulations is published only as one PDF per chapter (scstatehouse.gov/coderegs; the chapter HTML pages return 404)"
+  }
+ ]
+}
