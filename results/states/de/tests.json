@@ -22,17 +22,19 @@
  "broken_references": {
   "dangling-ref": {
    "candidates": 2648,
-   "judged_fault": 0
+   "judged_fault": 524
   },
   "ref-to-inactive": {
    "candidates": 243,
-   "judged_fault": 0
+   "judged_fault": 232
   }
  },
  "deadlines_passed": {
   "candidates": 235,
   "judged": {
-   "not judged": 235
+   "fault": 159,
+   "intended": 71,
+   "misread": 5
   }
  },
  "reference_cycles": {

@@ -138,7 +138,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Alaska | 43,744 | 78,534 | pending reading | 0 | 39 | 4 | pending reading | 0 | [ak](results/states/ak/) |
 | California | 162,611 | 264,922 | 690,261 | 3,484 | 127 | 2,528 | 152 | 5,692 | [ca](results/states/ca/) |
 | Connecticut | 42,453 | 74,904 | pending reading | 0 | 2 | 3 | pending reading | 0 | [ct](results/states/ct/) |
-| Delaware | 34,211 | 52,162 | pending reading | 0 | 345 | 20 | pending reading | 0 | [de](results/states/de/) |
+| Delaware | 34,211 | 52,162 | 315,549 | 960 | 382 | 2,388 | 80 | 377 | [de](results/states/de/) |
 | Florida | 25,207 | 79,309 | pending reading | 0 | 0 | 0 | pending reading | 0 | [fl](results/states/fl/) |
 | Iowa | 67,081 | 74,829 | 178,238 (partial) | 1,087 | 109 | 113 | 36 | 171 | [ia](results/states/ia/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
