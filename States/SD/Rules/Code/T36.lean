@@ -1,0 +1,15 @@
+import States.SD.Rules.Code.T36.N0
+import States.SD.Rules.Code.T36.N1
+import States.SD.Rules.Code.T36.N10
+import States.SD.Rules.Code.T36.N11
+import States.SD.Rules.Code.T36.N12
+import States.SD.Rules.Code.T36.N13
+import States.SD.Rules.Code.T36.N14
+import States.SD.Rules.Code.T36.N2
+import States.SD.Rules.Code.T36.N3
+import States.SD.Rules.Code.T36.N4
+import States.SD.Rules.Code.T36.N5
+import States.SD.Rules.Code.T36.N6
+import States.SD.Rules.Code.T36.N7
+import States.SD.Rules.Code.T36.N8
+import States.SD.Rules.Code.T36.N9

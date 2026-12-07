@@ -1,0 +1,104 @@
+import UsLaw.Kernel.Norm
+import States.SD.Admin.T50.S0
+
+namespace States.SD.Rules.Admin.T50.N1
+open UsLaw
+
+noncomputable abbrev x0 : Sec := States.SD.Admin.T50.«s50:04:03:06»
+noncomputable abbrev x1 : Sec := States.SD.Admin.T50.«s50:04:04:01»
+noncomputable abbrev x2 : Sec := States.SD.Admin.T50.«s50:04:04:02»
+noncomputable abbrev x3 : Sec := States.SD.Admin.T50.«s50:04:04:03»
+noncomputable abbrev x4 : Sec := States.SD.Admin.T50.«s50:04:04:05»
+noncomputable abbrev x5 : Sec := States.SD.Admin.T50.«s50:04:05:01»
+noncomputable abbrev x6 : Sec := States.SD.Admin.T50.«s50:06:01:01»
+noncomputable abbrev x7 : Sec := States.SD.Admin.T50.«s50:06:01:02»
+noncomputable abbrev x8 : Sec := States.SD.Admin.T50.«s50:06:01:03»
+noncomputable abbrev x9 : Sec := States.SD.Admin.T50.«s50:06:01:04»
+noncomputable abbrev x10 : Sec := States.SD.Admin.T50.«s50:06:01:05»
+noncomputable abbrev x11 : Sec := States.SD.Admin.T50.«s50:06:01:06»
+noncomputable abbrev x12 : Sec := States.SD.Admin.T50.«s50:06:01:08»
+noncomputable abbrev x13 : Sec := States.SD.Admin.T50.«s50:06:01:09»
+
+noncomputable def c_s50_04_03_06 : Coverage :=
+  ⟨x0, [
+    ⟨⟨x0, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_04_04_01 : Coverage :=
+  ⟨x1, [
+    ⟨⟨x1, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_04_04_02 : Coverage :=
+  ⟨x2, [
+    ⟨⟨x2, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_04_04_03 : Coverage :=
+  ⟨x3, [
+    ⟨⟨x3, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_04_04_05 : Coverage :=
+  ⟨x4, [
+    ⟨⟨x4, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_04_05_01 : Coverage :=
+  ⟨x5, [
+    ⟨⟨x5, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_01 : Coverage :=
+  ⟨x6, [
+    ⟨⟨x6, "", none⟩, [], false⟩,
+    ⟨⟨x6, "1", some 0⟩, [], false⟩,
+    ⟨⟨x6, "2", some 1⟩, [], false⟩,
+    ⟨⟨x6, "3", some 2⟩, [], false⟩,
+    ⟨⟨x6, "4", some 3⟩, [], false⟩,
+    ⟨⟨x6, "5", some 4⟩, [], false⟩,
+    ⟨⟨x6, "6", some 5⟩, [], false⟩,
+    ⟨⟨x6, "7", some 6⟩, [], false⟩,
+    ⟨⟨x6, "8", some 7⟩, [], false⟩],
+    [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7]⟩
+
+noncomputable def c_s50_06_01_02 : Coverage :=
+  ⟨x7, [
+    ⟨⟨x7, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_03 : Coverage :=
+  ⟨x8, [
+    ⟨⟨x8, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_04 : Coverage :=
+  ⟨x9, [
+    ⟨⟨x9, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_05 : Coverage :=
+  ⟨x10, [
+    ⟨⟨x10, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_06 : Coverage :=
+  ⟨x11, [
+    ⟨⟨x11, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_08 : Coverage :=
+  ⟨x12, [
+    ⟨⟨x12, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def c_s50_06_01_09 : Coverage :=
+  ⟨x13, [
+    ⟨⟨x13, "", none⟩, [], false⟩],
+    [none]⟩
+
+noncomputable def all : List Coverage := [c_s50_04_03_06, c_s50_04_04_01, c_s50_04_04_02, c_s50_04_04_03, c_s50_04_04_05, c_s50_04_05_01, c_s50_06_01_01, c_s50_06_01_02, c_s50_06_01_03, c_s50_06_01_04, c_s50_06_01_05, c_s50_06_01_06, c_s50_06_01_08, c_s50_06_01_09]
+/-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
+theorem ok0 : [c_s50_04_03_06, c_s50_04_04_01, c_s50_04_04_02, c_s50_04_04_03, c_s50_04_04_05, c_s50_04_05_01, c_s50_06_01_01, c_s50_06_01_02, c_s50_06_01_03, c_s50_06_01_04, c_s50_06_01_05, c_s50_06_01_06, c_s50_06_01_08, c_s50_06_01_09].all (fun c => c.ok && c.complete) = true := by decide +kernel
+
+end States.SD.Rules.Admin.T50.N1

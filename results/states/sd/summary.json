@@ -1,0 +1,100 @@
+{
+ "state": "sd",
+ "name": "South Dakota",
+ "sections": 84350,
+ "sections_in_force": 59645,
+ "subdivisions": 97150,
+ "references_proved": 78875,
+ "references_section_level": 234,
+ "rules": 160443,
+ "faults": 1499,
+ "by_family": {
+  "reference": 1236,
+  "structure": 241,
+  "text": 22,
+  "logic": 0,
+  "currency": 0
+ },
+ "by_basis": {
+  "proved": 1469,
+  "mechanical": 30,
+  "reading": 0
+ },
+ "rows": [
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 1236
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 22
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 184
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 27
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 20
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://sdlegislature.gov/Statutes",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "South Dakota Codified Laws as published by the Legislative Research Council",
+   "notes": "one full-chapter page per chapter (api/Statutes/<chapter>.html?all=true); chapter list from the site map; repealed sections listed only in the chapter contents"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://sdlegislature.gov/Rules/Administrative",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Administrative Rules of South Dakota as published by the Legislative Research Council",
+   "notes": "one full-chapter page per chapter (api/Rules/<chapter>.html?all=true); rule history cites the South Dakota Register (vol SDR page, year from the effective date)"
+  },
+  {
+   "corpus": "const",
+   "url": "https://sdlegislature.gov/Constitution",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "as published by the Legislative Research Council",
+   "notes": "one page per article"
+  }
+ ],
+ "gaps": []
+}

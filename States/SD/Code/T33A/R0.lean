@@ -1,0 +1,78 @@
+import States.SD.Code.T1.S6
+import States.SD.Code.T2.S0
+import States.SD.Code.T3.S4
+import States.SD.Code.T33A.S0
+import States.SD.Code.T44.S0
+
+namespace States.SD.Code.T33A.Refs0
+open UsLaw States.SD.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s33A-1-1», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-1-8», "1", some 0⟩, ⟨«s33A-1-13», "", none⟩⟩,
+  ⟨⟨«s33A-1-8», "2", some 1⟩, ⟨«s33A-1-15», "", none⟩⟩,
+  ⟨⟨«s33A-1-8», "3", some 2⟩, ⟨«s33A-1-16», "", none⟩⟩,
+  ⟨⟨«s33A-1-8», "4", some 3⟩, ⟨«s33A-1-20», "", none⟩⟩,
+  ⟨⟨«s33A-1-22», "", none⟩, ⟨«s33A-1-24», "", none⟩⟩,
+  ⟨⟨«s33A-1-29», "", none⟩, ⟨T2.«s2-14-2», "", none⟩⟩,
+  ⟨⟨«s33A-1-29», "", none⟩, ⟨«s33A-1-22», "", none⟩⟩,
+  ⟨⟨«s33A-1-29», "", none⟩, ⟨«s33A-1-24», "", none⟩⟩,
+  ⟨⟨«s33A-1-30», "", none⟩, ⟨«s33A-1-29», "", none⟩⟩,
+  ⟨⟨«s33A-1-31», "", none⟩, ⟨«s33A-1-32», "", none⟩⟩,
+  ⟨⟨«s33A-1-33», "", none⟩, ⟨«s33A-1-31», "", none⟩⟩,
+  ⟨⟨«s33A-1-33», "", none⟩, ⟨«s33A-1-16», "", none⟩⟩,
+  ⟨⟨«s33A-1-33», "", none⟩, ⟨«s33A-1-26», "", none⟩⟩,
+  ⟨⟨«s33A-2-1», "2", some 1⟩, ⟨«s33A-5-2», "", none⟩⟩,
+  ⟨⟨«s33A-2-7», "", none⟩, ⟨«s33A-2-6», "", none⟩⟩,
+  ⟨⟨«s33A-2-8», "5/a", some 5⟩, ⟨«s33A-1-22», "", none⟩⟩,
+  ⟨⟨«s33A-2-8», "5/b", some 6⟩, ⟨«s33A-1-29», "", none⟩⟩,
+  ⟨⟨«s33A-2-10», "", none⟩, ⟨«s33A-2-12», "", none⟩⟩,
+  ⟨⟨«s33A-2-10», "2", some 1⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-10», "4", some 3⟩, ⟨T1.«s1-46A-1», "", none⟩⟩,
+  ⟨⟨«s33A-2-10», "5", some 4⟩, ⟨«s33A-2-10», "1", some 0⟩⟩,
+  ⟨⟨«s33A-2-10», "6", some 5⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-2-14», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-14», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-15», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-16», "", none⟩, ⟨«s33A-2-15», "", none⟩⟩,
+  ⟨⟨«s33A-2-17», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-18», "", none⟩, ⟨«s33A-2-15», "", none⟩⟩,
+  ⟨⟨«s33A-2-18», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-19», "", none⟩, ⟨«s33A-2-18», "", none⟩⟩,
+  ⟨⟨«s33A-2-19», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-20», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-20», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-21», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-22», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-23», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-24», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-25», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-28», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-30», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-31», "", none⟩, ⟨«s33A-2-10», "", none⟩⟩,
+  ⟨⟨«s33A-2-33», "", none⟩, ⟨«s33A-2-13», "", none⟩⟩,
+  ⟨⟨«s33A-2-34», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-2-37», "", none⟩, ⟨«s33A-2-37», "", none⟩⟩,
+  ⟨⟨«s33A-2-41», "", none⟩, ⟨«s33A-2-38», "", none⟩⟩,
+  ⟨⟨«s33A-2-42», "", none⟩, ⟨«s33A-2-37», "", none⟩⟩,
+  ⟨⟨«s33A-4-6», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-4-8», "", none⟩, ⟨T3.«s3-3-1», "", none⟩⟩,
+  ⟨⟨«s33A-4-9», "", none⟩, ⟨«s33A-4-4», "", none⟩⟩,
+  ⟨⟨«s33A-4-15», "", none⟩, ⟨«s33A-4-18», "", none⟩⟩,
+  ⟨⟨«s33A-4-15», "", none⟩, ⟨«s33A-4-19», "", none⟩⟩,
+  ⟨⟨«s33A-4-16», "", none⟩, ⟨«s33A-4-17», "", none⟩⟩,
+  ⟨⟨«s33A-4-19», "", none⟩, ⟨«s33A-4-18», "", none⟩⟩,
+  ⟨⟨«s33A-4-21», "", none⟩, ⟨«s33A-4-16», "", none⟩⟩,
+  ⟨⟨«s33A-4-25», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-5-2», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-5-5», "", none⟩, ⟨«s33A-5-2», "", none⟩⟩,
+  ⟨⟨«s33A-5-5», "", none⟩, ⟨«s33A-5-4», "", none⟩⟩,
+  ⟨⟨«s33A-5-6», "", none⟩, ⟨«s33A-5-2», "", none⟩⟩,
+  ⟨⟨«s33A-5-7», "", none⟩, ⟨«s33A-2-1», "", none⟩⟩,
+  ⟨⟨«s33A-5-9», "", none⟩, ⟨«s33A-5-7», "", none⟩⟩,
+  ⟨⟨«s33A-5-10», "", none⟩, ⟨T44.«s44-11-9», "", none⟩⟩,
+  ⟨⟨«s33A-5-11», "", none⟩, ⟨«s33A-5-12», "", none⟩⟩,
+  ⟨⟨«s33A-5-12», "", none⟩, ⟨«s33A-5-11», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.SD.Code.T33A.Refs0

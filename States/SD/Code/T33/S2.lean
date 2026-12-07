@@ -1,0 +1,156 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.SD.Code.T33
+open UsLaw
+
+noncomputable def «s33-18-9» : Sec := ⟨"/us/sd/code/t33/s33-18-9", .transferred, []⟩
+noncomputable def «s33-19-1» : Sec := ⟨"/us/sd/code/t33/s33-19-1", .transferred, []⟩
+noncomputable def «s33-19-10» : Sec := ⟨"/us/sd/code/t33/s33-19-10", .transferred, []⟩
+noncomputable def «s33-19-2» : Sec := ⟨"/us/sd/code/t33/s33-19-2", .transferred, []⟩
+noncomputable def «s33-19-3» : Sec := ⟨"/us/sd/code/t33/s33-19-3", .transferred, []⟩
+noncomputable def «s33-19-4» : Sec := ⟨"/us/sd/code/t33/s33-19-4", .repealed, []⟩
+noncomputable def «s33-19-5» : Sec := ⟨"/us/sd/code/t33/s33-19-5", .transferred, []⟩
+noncomputable def «s33-19-6» : Sec := ⟨"/us/sd/code/t33/s33-19-6", .transferred, []⟩
+noncomputable def «s33-19-7» : Sec := ⟨"/us/sd/code/t33/s33-19-7", .transferred, []⟩
+noncomputable def «s33-19-8» : Sec := ⟨"/us/sd/code/t33/s33-19-8", .transferred, []⟩
+noncomputable def «s33-19-9» : Sec := ⟨"/us/sd/code/t33/s33-19-9", .transferred, []⟩
+noncomputable def «s33-2-1» : Sec := ⟨"/us/sd/code/t33/s33-2-1", .inForce, []⟩
+noncomputable def «s33-2-2» : Sec := ⟨"/us/sd/code/t33/s33-2-2", .inForce, []⟩
+noncomputable def «s33-2-3» : Sec := ⟨"/us/sd/code/t33/s33-2-3", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s33-2-4» : Sec := ⟨"/us/sd/code/t33/s33-2-4", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s33-2-5» : Sec := ⟨"/us/sd/code/t33/s33-2-5", .repealed, []⟩
+noncomputable def «s33-2-6» : Sec := ⟨"/us/sd/code/t33/s33-2-6", .inForce, []⟩
+noncomputable def «s33-2-7» : Sec := ⟨"/us/sd/code/t33/s33-2-7", .inForce, []⟩
+noncomputable def «s33-2-8» : Sec := ⟨"/us/sd/code/t33/s33-2-8", .inForce, []⟩
+noncomputable def «s33-2-9» : Sec := ⟨"/us/sd/code/t33/s33-2-9", .inForce, []⟩
+noncomputable def «s33-21-1» : Sec := ⟨"/us/sd/code/t33/s33-21-1", .inForce, []⟩
+noncomputable def «s33-21-2» : Sec := ⟨"/us/sd/code/t33/s33-21-2", .inForce, []⟩
+noncomputable def «s33-21-3» : Sec := ⟨"/us/sd/code/t33/s33-21-3", .inForce, []⟩
+noncomputable def «s33-3-1» : Sec := ⟨"/us/sd/code/t33/s33-3-1", .repealed, []⟩
+noncomputable def «s33-3-10» : Sec := ⟨"/us/sd/code/t33/s33-3-10", .inForce, []⟩
+noncomputable def «s33-3-11» : Sec := ⟨"/us/sd/code/t33/s33-3-11", .inForce, []⟩
+noncomputable def «s33-3-12» : Sec := ⟨"/us/sd/code/t33/s33-3-12", .inForce, []⟩
+noncomputable def «s33-3-13» : Sec := ⟨"/us/sd/code/t33/s33-3-13", .inForce, []⟩
+noncomputable def «s33-3-14» : Sec := ⟨"/us/sd/code/t33/s33-3-14", .inForce, []⟩
+noncomputable def «s33-3-15» : Sec := ⟨"/us/sd/code/t33/s33-3-15", .inForce, []⟩
+noncomputable def «s33-3-16» : Sec := ⟨"/us/sd/code/t33/s33-3-16", .repealed, []⟩
+noncomputable def «s33-3-17» : Sec := ⟨"/us/sd/code/t33/s33-3-17", .repealed, []⟩
+noncomputable def «s33-3-18» : Sec := ⟨"/us/sd/code/t33/s33-3-18", .repealed, []⟩
+noncomputable def «s33-3-19» : Sec := ⟨"/us/sd/code/t33/s33-3-19", .repealed, []⟩
+noncomputable def «s33-3-2» : Sec := ⟨"/us/sd/code/t33/s33-3-2", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s33-3-20» : Sec := ⟨"/us/sd/code/t33/s33-3-20", .repealed, []⟩
+noncomputable def «s33-3-21» : Sec := ⟨"/us/sd/code/t33/s33-3-21", .inForce, []⟩
+noncomputable def «s33-3-22» : Sec := ⟨"/us/sd/code/t33/s33-3-22", .inForce, []⟩
+noncomputable def «s33-3-23» : Sec := ⟨"/us/sd/code/t33/s33-3-23", .inForce, []⟩
+noncomputable def «s33-3-26» : Sec := ⟨"/us/sd/code/t33/s33-3-26", .repealed, []⟩
+noncomputable def «s33-3-27» : Sec := ⟨"/us/sd/code/t33/s33-3-27", .repealed, []⟩
+noncomputable def «s33-3-28» : Sec := ⟨"/us/sd/code/t33/s33-3-28", .inForce, []⟩
+noncomputable def «s33-3-29» : Sec := ⟨"/us/sd/code/t33/s33-3-29", .inForce, []⟩
+noncomputable def «s33-3-3» : Sec := ⟨"/us/sd/code/t33/s33-3-3", .inForce, []⟩
+noncomputable def «s33-3-4» : Sec := ⟨"/us/sd/code/t33/s33-3-4", .repealed, []⟩
+noncomputable def «s33-3-5» : Sec := ⟨"/us/sd/code/t33/s33-3-5", .inForce, []⟩
+noncomputable def «s33-3-6» : Sec := ⟨"/us/sd/code/t33/s33-3-6", .inForce, []⟩
+noncomputable def «s33-3-7» : Sec := ⟨"/us/sd/code/t33/s33-3-7", .inForce, []⟩
+noncomputable def «s33-3-8» : Sec := ⟨"/us/sd/code/t33/s33-3-8", .inForce, []⟩
+noncomputable def «s33-3-9» : Sec := ⟨"/us/sd/code/t33/s33-3-9", .inForce, []⟩
+noncomputable def «s33-4-1» : Sec := ⟨"/us/sd/code/t33/s33-4-1", .inForce, []⟩
+noncomputable def «s33-4-10» : Sec := ⟨"/us/sd/code/t33/s33-4-10", .inForce, []⟩
+noncomputable def «s33-4-11» : Sec := ⟨"/us/sd/code/t33/s33-4-11", .repealed, []⟩
+noncomputable def «s33-4-12» : Sec := ⟨"/us/sd/code/t33/s33-4-12", .inForce, []⟩
+noncomputable def «s33-4-13» : Sec := ⟨"/us/sd/code/t33/s33-4-13", .repealed, []⟩
+noncomputable def «s33-4-14» : Sec := ⟨"/us/sd/code/t33/s33-4-14", .repealed, []⟩
+noncomputable def «s33-4-15» : Sec := ⟨"/us/sd/code/t33/s33-4-15", .repealed, []⟩
+noncomputable def «s33-4-16» : Sec := ⟨"/us/sd/code/t33/s33-4-16", .repealed, []⟩
+noncomputable def «s33-4-17» : Sec := ⟨"/us/sd/code/t33/s33-4-17", .repealed, []⟩
+noncomputable def «s33-4-18» : Sec := ⟨"/us/sd/code/t33/s33-4-18", .repealed, []⟩
+noncomputable def «s33-4-19» : Sec := ⟨"/us/sd/code/t33/s33-4-19", .repealed, []⟩
+noncomputable def «s33-4-2» : Sec := ⟨"/us/sd/code/t33/s33-4-2", .inForce, []⟩
+noncomputable def «s33-4-3» : Sec := ⟨"/us/sd/code/t33/s33-4-3", .repealed, []⟩
+noncomputable def «s33-4-4» : Sec := ⟨"/us/sd/code/t33/s33-4-4", .repealed, []⟩
+noncomputable def «s33-4-5» : Sec := ⟨"/us/sd/code/t33/s33-4-5", .inForce, []⟩
+noncomputable def «s33-4-6» : Sec := ⟨"/us/sd/code/t33/s33-4-6", .repealed, []⟩
+noncomputable def «s33-4-7» : Sec := ⟨"/us/sd/code/t33/s33-4-7", .repealed, []⟩
+noncomputable def «s33-4-8» : Sec := ⟨"/us/sd/code/t33/s33-4-8", .inForce, []⟩
+noncomputable def «s33-4-9» : Sec := ⟨"/us/sd/code/t33/s33-4-9", .inForce, []⟩
+noncomputable def «s33-5-1» : Sec := ⟨"/us/sd/code/t33/s33-5-1", .inForce, []⟩
+noncomputable def «s33-5-10» : Sec := ⟨"/us/sd/code/t33/s33-5-10", .inForce, []⟩
+noncomputable def «s33-5-11» : Sec := ⟨"/us/sd/code/t33/s33-5-11", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s33-5-12» : Sec := ⟨"/us/sd/code/t33/s33-5-12", .repealed, []⟩
+noncomputable def «s33-5-13» : Sec := ⟨"/us/sd/code/t33/s33-5-13", .repealed, []⟩
+noncomputable def «s33-5-14» : Sec := ⟨"/us/sd/code/t33/s33-5-14", .repealed, []⟩
+noncomputable def «s33-5-15» : Sec := ⟨"/us/sd/code/t33/s33-5-15", .repealed, []⟩
+noncomputable def «s33-5-15.1» : Sec := ⟨"/us/sd/code/t33/s33-5-15.1", .inForce, []⟩
+noncomputable def «s33-5-16» : Sec := ⟨"/us/sd/code/t33/s33-5-16", .repealed, []⟩
+noncomputable def «s33-5-17» : Sec := ⟨"/us/sd/code/t33/s33-5-17", .inForce, []⟩
+noncomputable def «s33-5-18» : Sec := ⟨"/us/sd/code/t33/s33-5-18", .inForce, []⟩
+noncomputable def «s33-5-2» : Sec := ⟨"/us/sd/code/t33/s33-5-2", .repealed, []⟩
+noncomputable def «s33-5-3» : Sec := ⟨"/us/sd/code/t33/s33-5-3", .repealed, []⟩
+noncomputable def «s33-5-4» : Sec := ⟨"/us/sd/code/t33/s33-5-4", .repealed, []⟩
+noncomputable def «s33-5-5» : Sec := ⟨"/us/sd/code/t33/s33-5-5", .repealed, []⟩
+noncomputable def «s33-5-6» : Sec := ⟨"/us/sd/code/t33/s33-5-6", .repealed, []⟩
+noncomputable def «s33-5-7» : Sec := ⟨"/us/sd/code/t33/s33-5-7", .repealed, []⟩
+noncomputable def «s33-5-8» : Sec := ⟨"/us/sd/code/t33/s33-5-8", .repealed, []⟩
+noncomputable def «s33-5-9» : Sec := ⟨"/us/sd/code/t33/s33-5-9", .repealed, []⟩
+noncomputable def «s33-6-1» : Sec := ⟨"/us/sd/code/t33/s33-6-1", .repealed, []⟩
+noncomputable def «s33-6-10» : Sec := ⟨"/us/sd/code/t33/s33-6-10", .repealed, []⟩
+noncomputable def «s33-6-2» : Sec := ⟨"/us/sd/code/t33/s33-6-2", .inForce, []⟩
+noncomputable def «s33-6-3» : Sec := ⟨"/us/sd/code/t33/s33-6-3", .inForce, []⟩
+noncomputable def «s33-6-4» : Sec := ⟨"/us/sd/code/t33/s33-6-4", .inForce, []⟩
+noncomputable def «s33-6-5» : Sec := ⟨"/us/sd/code/t33/s33-6-5", .inForce, []⟩
+noncomputable def «s33-6-5.1» : Sec := ⟨"/us/sd/code/t33/s33-6-5.1", .inForce, []⟩
+noncomputable def «s33-6-5.2» : Sec := ⟨"/us/sd/code/t33/s33-6-5.2", .inForce, []⟩
+noncomputable def «s33-6-5.3» : Sec := ⟨"/us/sd/code/t33/s33-6-5.3", .inForce, []⟩
+noncomputable def «s33-6-5.4» : Sec := ⟨"/us/sd/code/t33/s33-6-5.4", .inForce, []⟩
+noncomputable def «s33-6-5.5» : Sec := ⟨"/us/sd/code/t33/s33-6-5.5", .inForce, []⟩
+noncomputable def «s33-6-5.6» : Sec := ⟨"/us/sd/code/t33/s33-6-5.6", .inForce, []⟩
+noncomputable def «s33-6-6» : Sec := ⟨"/us/sd/code/t33/s33-6-6", .inForce, []⟩
+noncomputable def «s33-6-7» : Sec := ⟨"/us/sd/code/t33/s33-6-7", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s33-6-8» : Sec := ⟨"/us/sd/code/t33/s33-6-8", .inForce, []⟩
+noncomputable def «s33-6-8.1» : Sec := ⟨"/us/sd/code/t33/s33-6-8.1", .inForce, []⟩
+noncomputable def «s33-6-9» : Sec := ⟨"/us/sd/code/t33/s33-6-9", .repealed, []⟩
+noncomputable def «s33-7-1» : Sec := ⟨"/us/sd/code/t33/s33-7-1", .inForce, []⟩
+noncomputable def «s33-7-10» : Sec := ⟨"/us/sd/code/t33/s33-7-10", .repealed, []⟩
+noncomputable def «s33-7-2» : Sec := ⟨"/us/sd/code/t33/s33-7-2", .repealed, []⟩
+noncomputable def «s33-7-3» : Sec := ⟨"/us/sd/code/t33/s33-7-3", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s33-7-4» : Sec := ⟨"/us/sd/code/t33/s33-7-4", .repealed, []⟩
+noncomputable def «s33-7-5» : Sec := ⟨"/us/sd/code/t33/s33-7-5", .repealed, []⟩
+noncomputable def «s33-7-6» : Sec := ⟨"/us/sd/code/t33/s33-7-6", .inForce, []⟩
+noncomputable def «s33-7-7» : Sec := ⟨"/us/sd/code/t33/s33-7-7", .inForce, []⟩
+noncomputable def «s33-7-8» : Sec := ⟨"/us/sd/code/t33/s33-7-8", .repealed, []⟩
+noncomputable def «s33-7-9» : Sec := ⟨"/us/sd/code/t33/s33-7-9", .repealed, []⟩
+noncomputable def «s33-8-1» : Sec := ⟨"/us/sd/code/t33/s33-8-1", .repealed, []⟩
+noncomputable def «s33-8-10» : Sec := ⟨"/us/sd/code/t33/s33-8-10", .repealed, []⟩
+noncomputable def «s33-8-2» : Sec := ⟨"/us/sd/code/t33/s33-8-2", .repealed, []⟩
+noncomputable def «s33-8-3» : Sec := ⟨"/us/sd/code/t33/s33-8-3", .repealed, []⟩
+noncomputable def «s33-8-4» : Sec := ⟨"/us/sd/code/t33/s33-8-4", .repealed, []⟩
+noncomputable def «s33-8-5» : Sec := ⟨"/us/sd/code/t33/s33-8-5", .repealed, []⟩
+noncomputable def «s33-8-6» : Sec := ⟨"/us/sd/code/t33/s33-8-6", .repealed, []⟩
+noncomputable def «s33-8-7» : Sec := ⟨"/us/sd/code/t33/s33-8-7", .repealed, []⟩
+noncomputable def «s33-8-8» : Sec := ⟨"/us/sd/code/t33/s33-8-8", .repealed, []⟩
+noncomputable def «s33-8-9» : Sec := ⟨"/us/sd/code/t33/s33-8-9", .repealed, []⟩
+noncomputable def «s33-9-1» : Sec := ⟨"/us/sd/code/t33/s33-9-1", .inForce, []⟩
+noncomputable def «s33-9-10» : Sec := ⟨"/us/sd/code/t33/s33-9-10", .inForce, []⟩
+noncomputable def «s33-9-11» : Sec := ⟨"/us/sd/code/t33/s33-9-11", .inForce, []⟩
+noncomputable def «s33-9-12» : Sec := ⟨"/us/sd/code/t33/s33-9-12", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("_1", .inForce), ("_1/a", .inForce), ("_1/b", .inForce), ("_2", .inForce), ("_2/a", .inForce), ("_2/a/1", .inForce), ("_2/a/2", .inForce), ("_2/a/3", .inForce), ("_2/b", .inForce), ("_2/c", .inForce), ("_2/d", .inForce), ("_2/e", .inForce), ("_2/f", .inForce), ("_2/g", .inForce), ("_2/h", .inForce), ("_3", .inForce), ("_4", .inForce), ("_4/1", .inForce), ("_4/2", .inForce), ("_5", .inForce)]⟩
+noncomputable def «s33-9-13» : Sec := ⟨"/us/sd/code/t33/s33-9-13", .inForce, []⟩
+noncomputable def «s33-9-14» : Sec := ⟨"/us/sd/code/t33/s33-9-14", .inForce, []⟩
+noncomputable def «s33-9-15» : Sec := ⟨"/us/sd/code/t33/s33-9-15", .inForce, [("A", .inForce), ("B", .inForce), ("C", .inForce), ("D", .inForce), ("E", .inForce), ("F", .inForce), ("G", .inForce), ("_1", .inForce), ("_1/A", .inForce), ("_1/B", .inForce), ("_2", .inForce), ("_2/A", .inForce), ("_2/A/1", .inForce), ("_2/A/1/a", .inForce), ("_2/A/1/b", .inForce), ("_2/A/1/c", .inForce), ("_2/A/1/d", .inForce), ("_2/A/1/e", .inForce), ("_2/A/1/f", .inForce), ("_2/A/1/g", .inForce), ("_2/A/1/h", .inForce), ("_2/A/2", .inForce), ("_2/A/3", .inForce), ("_2/A/4", .inForce), ("_2/A/5", .inForce), ("_2/A/6", .inForce), ("_2/A/7", .inForce), ("_2/A/8", .inForce), ("_2/A/9", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/D", .inForce), ("_2/E", .inForce), ("_2/F", .inForce), ("_2/F/1", .inForce), ("_2/F/2", .inForce), ("_2/F/3", .inForce), ("_2/F/4", .inForce), ("_2/F/5", .inForce), ("_2/F/6", .inForce), ("_2/F/7", .inForce), ("_2/F/8", .inForce), ("_2/F/9", .inForce), ("_2/F/10", .inForce), ("_2/F/11", .inForce), ("_2/F/12", .inForce), ("_2/G", .inForce), ("_2/G/1", .inForce), ("_2/G/2", .inForce), ("_2/H", .inForce), ("_3", .inForce), ("_3/A", .inForce), ("_3/A/1", .inForce), ("_3/A/2", .inForce), ("_3/A/3", .inForce), ("_3/A/4", .inForce), ("_3/A/5", .inForce), ("_3/B", .inForce), ("_4", .inForce), ("_5", .inForce), ("_5/1", .inForce), ("_5/2", .inForce), ("_6", .inForce)]⟩
+noncomputable def «s33-9-2» : Sec := ⟨"/us/sd/code/t33/s33-9-2", .inForce, []⟩
+noncomputable def «s33-9-3» : Sec := ⟨"/us/sd/code/t33/s33-9-3", .inForce, []⟩
+noncomputable def «s33-9-4» : Sec := ⟨"/us/sd/code/t33/s33-9-4", .repealed, []⟩
+noncomputable def «s33-9-5» : Sec := ⟨"/us/sd/code/t33/s33-9-5", .repealed, []⟩
+noncomputable def «s33-9-6» : Sec := ⟨"/us/sd/code/t33/s33-9-6", .repealed, []⟩
+noncomputable def «s33-9-7» : Sec := ⟨"/us/sd/code/t33/s33-9-7", .inForce, []⟩
+noncomputable def «s33-9-8» : Sec := ⟨"/us/sd/code/t33/s33-9-8", .inForce, []⟩
+noncomputable def «s33-9-9» : Sec := ⟨"/us/sd/code/t33/s33-9-9", .inForce, []⟩
+
+namespace S2
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s33-18-9», «s33-19-1», «s33-19-10», «s33-19-2», «s33-19-3», «s33-19-4», «s33-19-5», «s33-19-6», «s33-19-7», «s33-19-8», «s33-19-9», «s33-2-1», «s33-2-2», «s33-2-3», «s33-2-4», «s33-2-5», «s33-2-6», «s33-2-7», «s33-2-8», «s33-2-9», «s33-21-1», «s33-21-2», «s33-21-3», «s33-3-1», «s33-3-10», «s33-3-11», «s33-3-12», «s33-3-13», «s33-3-14», «s33-3-15», «s33-3-16», «s33-3-17», «s33-3-18», «s33-3-19», «s33-3-2», «s33-3-20», «s33-3-21», «s33-3-22», «s33-3-23», «s33-3-26», «s33-3-27», «s33-3-28», «s33-3-29», «s33-3-3», «s33-3-4», «s33-3-5», «s33-3-6», «s33-3-7», «s33-3-8», «s33-3-9», «s33-4-1», «s33-4-10», «s33-4-11», «s33-4-12», «s33-4-13», «s33-4-14», «s33-4-15», «s33-4-16», «s33-4-17», «s33-4-18», «s33-4-19», «s33-4-2», «s33-4-3», «s33-4-4», «s33-4-5», «s33-4-6», «s33-4-7», «s33-4-8», «s33-4-9», «s33-5-1», «s33-5-10», «s33-5-11», «s33-5-12», «s33-5-13», «s33-5-14», «s33-5-15», «s33-5-15.1», «s33-5-16», «s33-5-17», «s33-5-18», «s33-5-2», «s33-5-3», «s33-5-4», «s33-5-5», «s33-5-6», «s33-5-7», «s33-5-8», «s33-5-9», «s33-6-1», «s33-6-10», «s33-6-2», «s33-6-3», «s33-6-4», «s33-6-5», «s33-6-5.1», «s33-6-5.2», «s33-6-5.3», «s33-6-5.4», «s33-6-5.5», «s33-6-5.6», «s33-6-6», «s33-6-7», «s33-6-8», «s33-6-8.1», «s33-6-9», «s33-7-1», «s33-7-10», «s33-7-2», «s33-7-3», «s33-7-4», «s33-7-5», «s33-7-6», «s33-7-7», «s33-7-8», «s33-7-9», «s33-8-1», «s33-8-10», «s33-8-2», «s33-8-3», «s33-8-4», «s33-8-5», «s33-8-6», «s33-8-7», «s33-8-8», «s33-8-9», «s33-9-1», «s33-9-10», «s33-9-11», «s33-9-12», «s33-9-13», «s33-9-14», «s33-9-15», «s33-9-2», «s33-9-3», «s33-9-4», «s33-9-5», «s33-9-6», «s33-9-7», «s33-9-8», «s33-9-9»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/sd/code/t33/s33-", "/us/sd/code/t33/s33-18-8", "", secs,
+  [⟨"18", ["18-9"]⟩, ⟨"19", ["19-1", "19-10", "19-2", "19-3", "19-4", "19-5", "19-6", "19-7", "19-8", "19-9"]⟩, ⟨"2", ["2-1", "2-2", "2-3", "2-4", "2-5", "2-6", "2-7", "2-8", "2-9"]⟩, ⟨"21", ["21-1", "21-2", "21-3"]⟩, ⟨"3", ["3-1", "3-10", "3-11", "3-12", "3-13", "3-14", "3-15", "3-16", "3-17", "3-18", "3-19", "3-2", "3-20", "3-21", "3-22", "3-23", "3-26", "3-27", "3-28", "3-29", "3-3", "3-4", "3-5", "3-6", "3-7", "3-8", "3-9"]⟩, ⟨"4", ["4-1", "4-10", "4-11", "4-12", "4-13", "4-14", "4-15", "4-16", "4-17", "4-18", "4-19", "4-2", "4-3", "4-4", "4-5", "4-6", "4-7", "4-8", "4-9"]⟩, ⟨"5", ["5-1", "5-10", "5-11", "5-12", "5-13", "5-14", "5-15", "5-15.1", "5-16", "5-17", "5-18", "5-2", "5-3", "5-4", "5-5", "5-6", "5-7", "5-8", "5-9"]⟩, ⟨"6", ["6-1", "6-10", "6-2", "6-3", "6-4", "6-5", "6-5.1", "6-5.2", "6-5.3", "6-5.4", "6-5.5", "6-5.6", "6-6", "6-7", "6-8", "6-8.1", "6-9"]⟩, ⟨"7", ["7-1", "7-10", "7-2", "7-3", "7-4", "7-5", "7-6", "7-7", "7-8", "7-9"]⟩, ⟨"8", ["8-1", "8-10", "8-2", "8-3", "8-4", "8-5", "8-6", "8-7", "8-8", "8-9"]⟩, ⟨"9", ["9-1", "9-10", "9-11", "9-12", "9-13", "9-14", "9-15", "9-2", "9-3", "9-4", "9-5", "9-6", "9-7", "9-8", "9-9"]⟩], by decide +kernel⟩
+end S2
+
+end States.SD.Code.T33
