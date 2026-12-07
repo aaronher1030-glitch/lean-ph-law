@@ -1,0 +1,99 @@
+{
+ "structure_rederived": {
+  "sections": 61340,
+  "agree": 60356,
+  "share": 0.984,
+  "examples": [
+   "/us/al/admin/t420/s420-3-26-.03",
+   "/us/al/admin/t420/s420-5-10-.01",
+   "/us/al/admin/t265/s265-X-3-.03",
+   "/us/al/admin/t335/s335-6-15-.02",
+   "/us/al/admin/t265/s265-X-3-.01",
+   "/us/al/admin/t355/s355-18-1-.03",
+   "/us/al/admin/t170/s170-X-25-.03",
+   "/us/al/admin/t335/s335-6-8-.02",
+   "/us/al/admin/t335/s335-3-1-.02",
+   "/us/al/admin/t370/s370-1-1-.01"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 547,
+   "judged_fault": 369
+  },
+  "dangling-ref": {
+   "candidates": 1719,
+   "judged_fault": 908
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 265,
+  "judged": {
+   "intended": 79,
+   "fault": 177,
+   "misread": 9
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1276,
+  "examples": [
+   [
+    "/us/al/admin/t135/s135-X-5-.01",
+    "/us/al/admin/t135/s135-X-5-.05"
+   ],
+   [
+    "/us/al/admin/t135/s135-X-5-.01",
+    "/us/al/admin/t135/s135-X-7-.01"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.01",
+    "/us/al/admin/t220/s220-2-.119"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.01",
+    "/us/al/admin/t220/s220-2-.86"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.119",
+    "/us/al/admin/t220/s220-2-.77"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.42",
+    "/us/al/admin/t220/s220-3-.03"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.42",
+    "/us/al/code/t9/s9-11-53"
+   ],
+   [
+    "/us/al/admin/t220/s220-2-.42",
+    "/us/al/code/t9/s9-11-53.1"
+   ],
+   [
+    "/us/al/admin/t220/s220-4-.09",
+    "/us/al/admin/t220/s220-4-.17"
+   ],
+   [
+    "/us/al/admin/t255/s255-X-3-.01",
+    "/us/al/admin/t255/s255-X-3-.02"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 48170,
+  "share": 0.7853
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/al/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-07",
+  "where": "lake env lean Mutations.lean after lake build States.AL States.AL.Faults States.AL.Rules in RAM (2,059 jobs, 896 s)"
+ }
+}

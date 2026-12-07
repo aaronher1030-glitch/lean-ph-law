@@ -1,0 +1,235 @@
+{
+ "state": "al",
+ "name": "Alabama",
+ "sections": 69424,
+ "sections_in_force": 61340,
+ "subdivisions": 344358,
+ "references_proved": 82008,
+ "references_section_level": 1585,
+ "rules": 465786,
+ "faults": 7623,
+ "by_family": {
+  "reference": 2142,
+  "structure": 1165,
+  "text": 3703,
+  "logic": 131,
+  "currency": 482
+ },
+ "by_basis": {
+  "proved": 2901,
+  "mechanical": 307,
+  "reading": 4415
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 177
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 305
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 45
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 5
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 72
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 8
+  },
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 343
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 15
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 261
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 816
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 145
+  },
+  {
+   "family": "reference",
+   "kind": "definitionRefMissing",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 403
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 14
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 18
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 126
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "mechanical",
+   "count": 17
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 307
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 27
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 355
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 13
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 30
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 416
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 5
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 549
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 584
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 44
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 2521
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://github.com/lexifina/united-states-alabama-law/tree/main/code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "current_through": "2026-11-30 (record), checked 2026-12-01",
+   "notes": "lexifina/united-states-alabama-law de3e3878: Code of Alabama 1975 text of the Alabama Legislature, one file per section; history notes from data/source-histories (verbatim official history fields). Checked against the official Code (alaleg.gov data service, 7 Dec 2026: 59,039 nodes): chapter, article, division and part headings taken from it, and the sections it prints that the copy lacks (713, most of them reserved or repealed) read from it"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://github.com/lexifina/united-states-alabama-law/tree/main/administrative-code",
+   "format": "markdown",
+   "fetched": "2026-12-07",
+   "current_through": "2026-11-30 (record)",
+   "notes": "lexifina/united-states-alabama-law de3e3878: Alabama Administrative Code (Legislative Services Agency), one file per chapter. Checked against the official Administrative Code (admincode.alaleg.gov, 7 Dec 2026: 145 agencies, 2,394 chapters): rules it shows that the copy lacks read from it, and rules the copy prints empty read from the official rule PDFs; table rows the copy prints twice kept once; 30 sampled rules compared word for word (src/al/adm_sample.json)"
+  },
+  {
+   "corpus": "const",
+   "url": "https://alison.legislature.state.al.us/constitution",
+   "format": "json",
+   "fetched": "2026-12-07",
+   "current_through": "2026-12-07",
+   "notes": "Constitution of Alabama of 2022 (official recompilation, Local Provisions included) from the Alabama Legislature's data service (alaleg.gov), 1,150 sections; the global-law copy held 1,124"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "code",
+   "why": "versions not yet in force (Act 2026-488, 1 Jan 2027, among others) are not read"
+  },
+  {
+   "corpus": "admin",
+   "why": "138 rules printed only as images (forms, maps, tables) in the official rule PDFs are listed, not read"
+  }
+ ]
+}

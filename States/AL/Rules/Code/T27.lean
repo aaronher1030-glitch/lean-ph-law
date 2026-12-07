@@ -1,0 +1,13 @@
+import States.AL.Rules.Code.T27.N0
+import States.AL.Rules.Code.T27.N1
+import States.AL.Rules.Code.T27.N10
+import States.AL.Rules.Code.T27.N11
+import States.AL.Rules.Code.T27.N12
+import States.AL.Rules.Code.T27.N2
+import States.AL.Rules.Code.T27.N3
+import States.AL.Rules.Code.T27.N4
+import States.AL.Rules.Code.T27.N5
+import States.AL.Rules.Code.T27.N6
+import States.AL.Rules.Code.T27.N7
+import States.AL.Rules.Code.T27.N8
+import States.AL.Rules.Code.T27.N9

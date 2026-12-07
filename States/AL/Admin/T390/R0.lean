@@ -1,0 +1,80 @@
+import States.AL.Admin.T390.S0
+import States.AL.Code.T40.S5
+import States.AL.Code.T40.S6
+import States.AL.Code.T41.S2
+import States.AL.Code.T9.S1
+import States.AL.Code.T9.S3
+
+namespace States.AL.Admin.T390.Refs0
+open UsLaw States.AL.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s390-X-1-.01», "", none⟩, ⟨States.AL.Code.T41.«s41-22-4», "", none⟩⟩,
+  ⟨⟨«s390-X-1-.02», "", none⟩, ⟨States.AL.Code.T41.«s41-22-4», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.01», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.01», "", none⟩, ⟨States.AL.Code.T40.«s40-5-36», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.02», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.03», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.03», "", none⟩, ⟨States.AL.Code.T40.«s40-9-19», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.03», "", none⟩, ⟨States.AL.Code.T40.«s40-9-21», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.04», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.06», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-3-.07», "", none⟩, ⟨States.AL.Code.T9.«s9-13-188», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.01», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.02», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.03», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.04», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-3-9», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-6-.06», "", none⟩, ⟨States.AL.Code.T9.«s9-13-273», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.01», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.02», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.03», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.04», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.06», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.07», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.08», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.09», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.10», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.11», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.12», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.13», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.13», "5", some 4⟩, ⟨States.AL.Code.T9.«s9-13-10», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.13», "5", some 4⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-7-.14», "", none⟩, ⟨States.AL.Code.T9.«s9-13-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.01», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.01», "", none⟩, ⟨«s390-X-8-.04», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.02», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.02», "1", some 0⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.02», "1/c", some 3⟩, ⟨States.AL.Code.T9.«s9-3-17», "a/3", some 3⟩⟩,
+  ⟨⟨«s390-X-8-.03», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.03», "1", some 0⟩, ⟨«s390-X-8-.02», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.03», "1", some 0⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.03», "2", some 1⟩, ⟨«s390-X-8-.05», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.03», "2", some 1⟩, ⟨«s390-X-8-.02», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.04», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.04», "1/d", some 4⟩, ⟨States.AL.Code.T9.«s9-3-17», "a/3", some 3⟩⟩,
+  ⟨⟨«s390-X-8-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.05», "1", some 0⟩, ⟨«s390-X-8-.02», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.05», "2", some 1⟩, ⟨«s390-X-8-.04», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.06», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.06», "1", some 0⟩, ⟨«s390-X-8-.04», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.06», "1", some 0⟩, ⟨«s390-X-8-.02», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.07», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.07», "a", some 0⟩, ⟨«s390-X-8-.05», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.07», "c", some 2⟩, ⟨«s390-X-8-.06», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.08», "", none⟩, ⟨States.AL.Code.T9.«s9-3-17», "", none⟩⟩,
+  ⟨⟨«s390-X-8-.08», "d", some 3⟩, ⟨«s390-X-8-.03», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.01», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.02», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.03», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.04», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.05», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.06», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.07», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩,
+  ⟨⟨«s390-X-9-.08», "", none⟩, ⟨States.AL.Code.T9.«s9-3-10.2», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.AL.Admin.T390.Refs0

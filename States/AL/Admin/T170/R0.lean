@@ -1,0 +1,91 @@
+import States.AL.Admin.T170.S0
+import States.AL.Code.T21.S0
+import States.AL.Code.T34.S0
+import States.AL.Code.T34.S1
+import States.AL.Code.T34.S6
+import States.AL.Code.T39.S0
+import States.AL.Code.T41.S2
+import States.AL.Code.T41.S5
+
+namespace States.AL.Admin.T170.Refs0
+open UsLaw States.AL.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s170-X-1-.04», "", none⟩, ⟨States.AL.Code.T21.«s21-4-5», "", none⟩⟩,
+  ⟨⟨«s170-X-1-.04», "", none⟩, ⟨States.AL.Code.T21.«s21-4-6», "", none⟩⟩,
+  ⟨⟨«s170-X-1-.04», "", none⟩, ⟨States.AL.Code.T41.«s41-9-171», "", none⟩⟩,
+  ⟨⟨«s170-X-1-.04», "4", some 3⟩, ⟨States.AL.Code.T21.«s21-4-5», "", none⟩⟩,
+  ⟨⟨«s170-X-1-.05», "", none⟩, ⟨States.AL.Code.T41.«s41-22-4», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.01», "", none⟩, ⟨States.AL.Code.T21.«s21-4-3», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.01», "", none⟩, ⟨States.AL.Code.T41.«s41-9-161», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.01», "", none⟩, ⟨States.AL.Code.T41.«s41-9-171», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.02», "", none⟩, ⟨States.AL.Code.T21.«s21-4-3», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.02», "", none⟩, ⟨States.AL.Code.T41.«s41-9-161», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.03», "", none⟩, ⟨States.AL.Code.T41.«s41-9-161», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.03», "", none⟩, ⟨States.AL.Code.T41.«s41-9-171», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.04», "", none⟩, ⟨States.AL.Code.T21.«s21-4-4», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.04», "", none⟩, ⟨States.AL.Code.T41.«s41-9-163», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.04», "", none⟩, ⟨States.AL.Code.T41.«s41-9-171», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.04», "1", some 0⟩, ⟨«s170-X-2-.04», "2", some 5⟩⟩,
+  ⟨⟨«s170-X-2-.04», "1", some 0⟩, ⟨«s170-X-2-.04», "3", some 6⟩⟩,
+  ⟨⟨«s170-X-2-.04», "3", some 6⟩, ⟨States.AL.Code.T21.«s21-4-6», "", none⟩⟩,
+  ⟨⟨«s170-X-2-.07», "", none⟩, ⟨States.AL.Code.T41.«s41-9-161», "", none⟩⟩,
+  ⟨⟨«s170-X-3-.04», "", none⟩, ⟨States.AL.Code.T34.«s34-2-32», "", none⟩⟩,
+  ⟨⟨«s170-X-3-.04», "", none⟩, ⟨States.AL.Code.T34.«s34-2-35», "", none⟩⟩,
+  ⟨⟨«s170-X-3-.04», "", none⟩, ⟨States.AL.Code.T34.«s34-11-7», "", none⟩⟩,
+  ⟨⟨«s170-X-4-.05», "2", some 1⟩, ⟨«s170-X-4-.10», "", none⟩⟩,
+  ⟨⟨«s170-X-4-.05», "2", some 1⟩, ⟨«s170-X-4-.06», "", none⟩⟩,
+  ⟨⟨«s170-X-4-.07», "2", some 1⟩, ⟨«s170-X-4-.10», "", none⟩⟩,
+  ⟨⟨«s170-X-4-.09», "", none⟩, ⟨«s170-X-4-.07», "", none⟩⟩,
+  ⟨⟨«s170-X-5-.02», "", none⟩, ⟨States.AL.Code.T34.«s34-8-6», "", none⟩⟩,
+  ⟨⟨«s170-X-5-.04», "", none⟩, ⟨States.AL.Code.T39.«s39-2-7», "", none⟩⟩,
+  ⟨⟨«s170-X-5-.09», "", none⟩, ⟨States.AL.Code.T39.«s39-2-6», "", none⟩⟩,
+  ⟨⟨«s170-X-5-.10», "", none⟩, ⟨States.AL.Code.T39.«s39-2-10», "", none⟩⟩,
+  ⟨⟨«s170-X-8-.01», "", none⟩, ⟨States.AL.Code.T41.«s41-9-162», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.01», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.01», "1", some 0⟩, ⟨States.AL.Code.T34.«s34-14B-2», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.01», "4", some 3⟩, ⟨«s170-X-1-.03», "b", some 1⟩⟩,
+  ⟨⟨«s170-X-24-.02», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.03», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.04», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.05», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.05», "1/d", some 8⟩, ⟨«s170-X-25-.01», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.05», "1/d", some 8⟩, ⟨«s170-X-25-.02», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.05», "2", some 9⟩, ⟨«s170-X-25-.03», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.05», "2", some 9⟩, ⟨«s170-X-24-.05», "1/b", some 2⟩⟩,
+  ⟨⟨«s170-X-24-.05», "2", some 9⟩, ⟨«s170-X-24-.05», "1/c", some 3⟩⟩,
+  ⟨⟨«s170-X-24-.06», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.06», "2", some 1⟩, ⟨«s170-X-24-.05», "1/b", some 2⟩⟩,
+  ⟨⟨«s170-X-24-.06», "2", some 1⟩, ⟨«s170-X-24-.05», "1/d", some 8⟩⟩,
+  ⟨⟨«s170-X-24-.07», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.07», "3/b", some 4⟩, ⟨States.AL.Code.T41.«s41-22-12», "b", some 1⟩⟩,
+  ⟨⟨«s170-X-24-.07», "3/b", some 4⟩, ⟨«s170-X-24-.18», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.08», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.09», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.10», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.11», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.12», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.12», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-5», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.13», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.14», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.14», "3", some 5⟩, ⟨States.AL.Code.T41.«s41-22-12», "b", some 1⟩⟩,
+  ⟨⟨«s170-X-24-.14», "4", some 6⟩, ⟨«s170-X-24-.16», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.14», "4", some 6⟩, ⟨«s170-X-24-.14», "2", some 4⟩⟩,
+  ⟨⟨«s170-X-24-.15», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.16», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.17», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.17», "1/c", some 3⟩, ⟨«s170-X-24-.05», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.18», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.18», "", none⟩, ⟨States.AL.Code.T41.«s41-22-20», "b", some 1⟩⟩,
+  ⟨⟨«s170-X-24-.19», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-24-.20», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.01», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.01», "1", some 0⟩, ⟨«s170-X-25-.01», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.01», "1/l", some 12⟩, ⟨States.AL.Code.T34.«s34-14B-2», "3", some 2⟩⟩,
+  ⟨⟨«s170-X-25-.02», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.03», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.03», "1/b", some 2⟩, ⟨States.AL.Code.T34.«s34-14B-2», "", none⟩⟩,
+  ⟨⟨«s170-X-25-.04», "", none⟩, ⟨States.AL.Code.T34.«s34-14B-1», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.AL.Admin.T170.Refs0

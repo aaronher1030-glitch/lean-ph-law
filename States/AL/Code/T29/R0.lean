@@ -1,0 +1,140 @@
+import States.AL.Code.T16.S0
+import States.AL.Code.T16.S2
+import States.AL.Code.T23.S0
+import States.AL.Code.T29.S0
+import States.AL.Code.T36.S0
+import States.AL.Code.T36.S1
+import States.AL.Code.T36.S2
+import States.AL.Code.T40.S3
+import States.AL.Code.T40.S4
+import States.AL.Code.T41.S0
+import States.AL.Code.T41.S1
+import States.AL.Code.T41.S2
+import States.AL.Code.T41.S3
+import States.AL.Code.T41.S4
+import States.AL.Code.T41.S5
+import States.AL.Const.TIV.S0
+import States.AL.Const.TXI.S0
+import States.AL.Const.TXIV.S0
+
+namespace States.AL.Code.T29.Refs0
+open UsLaw States.AL.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s29-1-2.3», "a", some 0⟩, ⟨«s29-1-2.3», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-2.3», "c", some 2⟩, ⟨«s29-1-2.3», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-2.3», "d", some 3⟩, ⟨«s29-1-2.3», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-2.3», "e", some 4⟩, ⟨«s29-1-2.3», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-17», "", none⟩, ⟨«s29-1-16», "", none⟩⟩,
+  ⟨⟨«s29-1-19.1», "c", some 2⟩, ⟨«s29-1-19.1», "a", some 0⟩⟩,
+  ⟨⟨«s29-1-24», "d/3", some 21⟩, ⟨«s29-1-24», "c/2", some 17⟩⟩,
+  ⟨⟨«s29-1-24», "d/3", some 21⟩, ⟨«s29-1-24», "d/2", some 20⟩⟩,
+  ⟨⟨«s29-1-26», "b", some 1⟩, ⟨«s29-1-26», "c", some 5⟩⟩,
+  ⟨⟨«s29-1-26», "b/1", some 2⟩, ⟨T36.«s36-27-1», "", none⟩⟩,
+  ⟨⟨«s29-1-26», "b/1", some 2⟩, ⟨T16.«s16-25-1», "", none⟩⟩,
+  ⟨⟨«s29-1-26», "c", some 5⟩, ⟨«s29-1-26», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-26», "c/2", some 7⟩, ⟨«s29-1-26», "b/1", some 2⟩⟩,
+  ⟨⟨«s29-1-26», "c/3", some 8⟩, ⟨«s29-1-26», "c/2", some 7⟩⟩,
+  ⟨⟨«s29-1-26», "c/3", some 8⟩, ⟨«s29-1-26», "b/3", some 4⟩⟩,
+  ⟨⟨«s29-1-26», "c/6", some 11⟩, ⟨T36.«s36-25-1», "", none⟩⟩,
+  ⟨⟨«s29-1-26», "d", some 12⟩, ⟨«s29-1-26», "c", some 5⟩⟩,
+  ⟨⟨«s29-1-26», "d", some 12⟩, ⟨«s29-1-26», "b", some 1⟩⟩,
+  ⟨⟨«s29-1-26», "e", some 13⟩, ⟨«s29-1-26», "b", some 1⟩⟩,
+  ⟨⟨«s29-2-4», "b/4", some 5⟩, ⟨T23.«s23-1-35», "", none⟩⟩,
+  ⟨⟨«s29-2-4», "b/5", some 6⟩, ⟨T23.«s23-1-35», "", none⟩⟩,
+  ⟨⟨«s29-2-4», "b/5", some 6⟩, ⟨«s29-2-4», "b/11", some 12⟩⟩,
+  ⟨⟨«s29-2-20», "g", some 57⟩, ⟨T36.«s36-26-10», "", none⟩⟩,
+  ⟨⟨«s29-2-20.1», "", none⟩, ⟨«s29-2-20», "", none⟩⟩,
+  ⟨⟨«s29-2-40», "b", some 1⟩, ⟨«s29-2-40», "a", some 0⟩⟩,
+  ⟨⟨«s29-2-41.1», "", none⟩, ⟨T41.«s41-4-114», "", none⟩⟩,
+  ⟨⟨«s29-2-41.4», "", none⟩, ⟨T41.«s41-4-110», "", none⟩⟩,
+  ⟨⟨«s29-2-41.4», "", none⟩, ⟨T41.«s41-4-113», "", none⟩⟩,
+  ⟨⟨«s29-2-41.4», "", none⟩, ⟨T41.«s41-16-20», "", none⟩⟩,
+  ⟨⟨«s29-2-41.4», "", none⟩, ⟨T41.«s41-16-27», "", none⟩⟩,
+  ⟨⟨«s29-2-41.6», "a/1", some 1⟩, ⟨«s29-2-41», "", none⟩⟩,
+  ⟨⟨«s29-2-41.6», "a/2", some 2⟩, ⟨«s29-2-41.6», "a/1", some 1⟩⟩,
+  ⟨⟨«s29-2-41.6», "a/4", some 4⟩, ⟨«s29-2-41.6», "a/1", some 1⟩⟩,
+  ⟨⟨«s29-2-51», "c", some 2⟩, ⟨«s29-2-51», "b", some 1⟩⟩,
+  ⟨⟨«s29-2-82», "", none⟩, ⟨«s29-1-9», "", none⟩⟩,
+  ⟨⟨«s29-2-82», "", none⟩, ⟨«s29-1-10», "", none⟩⟩,
+  ⟨⟨«s29-2-102», "", none⟩, ⟨«s29-2-105», "", none⟩⟩,
+  ⟨⟨«s29-2-120», "", none⟩, ⟨T41.«s41-24-3», "", none⟩⟩,
+  ⟨⟨«s29-2-151», "", none⟩, ⟨«s29-2-159», "b", some 1⟩⟩,
+  ⟨⟨«s29-2-152», "c", some 11⟩, ⟨«s29-2-159», "", none⟩⟩,
+  ⟨⟨«s29-2-158», "b", some 1⟩, ⟨«s29-2-159», "a", some 0⟩⟩,
+  ⟨⟨«s29-2-159», "c", some 2⟩, ⟨«s29-2-159», "b", some 1⟩⟩,
+  ⟨⟨«s29-2-163», "", none⟩, ⟨«s29-2-156», "", none⟩⟩,
+  ⟨⟨«s29-2-163», "", none⟩, ⟨«s29-2-161», "", none⟩⟩,
+  ⟨⟨«s29-2-163», "", none⟩, ⟨«s29-2-162», "", none⟩⟩,
+  ⟨⟨«s29-2-165», "", none⟩, ⟨«s29-2-159», "a", some 0⟩⟩,
+  ⟨⟨«s29-2-201», "a/4", some 4⟩, ⟨«s29-2-202», "", none⟩⟩,
+  ⟨⟨«s29-2-201», "b", some 5⟩, ⟨T41.«s41-10-470», "", none⟩⟩,
+  ⟨⟨«s29-2-201», "c", some 6⟩, ⟨T41.«s41-10-472», "", none⟩⟩,
+  ⟨⟨«s29-3-16», "", none⟩, ⟨«s29-3-15», "", none⟩⟩,
+  ⟨⟨«s29-4-2», "a", some 0⟩, ⟨T36.«s36-26-10», "", none⟩⟩,
+  ⟨⟨«s29-4-4», "a", some 0⟩, ⟨«s29-1-19», "", none⟩⟩,
+  ⟨⟨«s29-4-4», "b", some 1⟩, ⟨«s29-4-4», "a", some 0⟩⟩,
+  ⟨⟨«s29-4-4», "d/1", some 4⟩, ⟨«s29-4-4», "a", some 0⟩⟩,
+  ⟨⟨«s29-4-4», "d/2", some 5⟩, ⟨«s29-4-4», "c", some 2⟩⟩,
+  ⟨⟨«s29-4-6», "d", some 3⟩, ⟨«s29-4-6», "a", some 0⟩⟩,
+  ⟨⟨«s29-4-20», "b", some 1⟩, ⟨T36.«s36-26-38», "", none⟩⟩,
+  ⟨⟨«s29-4-30», "a", some 0⟩, ⟨T36.«s36-26-38», "", none⟩⟩,
+  ⟨⟨«s29-4-51», "a/3", some 3⟩, ⟨«s29-4-51», "c", some 5⟩⟩,
+  ⟨⟨«s29-4-62», "a", some 0⟩, ⟨States.AL.Const.TIV.«s48.01», "", none⟩⟩,
+  ⟨⟨«s29-4-62», "b", some 1⟩, ⟨States.AL.Const.TIV.«s48.01», "", none⟩⟩,
+  ⟨⟨«s29-4-70», "a", some 0⟩, ⟨States.AL.Const.TIV.«s48.01», "", none⟩⟩,
+  ⟨⟨«s29-4-70», "b", some 1⟩, ⟨States.AL.Const.TIV.«s48.01», "", none⟩⟩,
+  ⟨⟨«s29-5A-21», "b", some 7⟩, ⟨«s29-5A-21», "a/1", some 1⟩⟩,
+  ⟨⟨«s29-5A-21», "b", some 7⟩, ⟨«s29-5A-21», "a/3", some 3⟩⟩,
+  ⟨⟨«s29-5A-21», "b", some 7⟩, ⟨«s29-5A-21», "a/2", some 2⟩⟩,
+  ⟨⟨«s29-5A-22», "b/2", some 20⟩, ⟨States.AL.Const.TIV.«s85», "", none⟩⟩,
+  ⟨⟨«s29-5A-22», "b/2", some 20⟩, ⟨States.AL.Const.TIV.«s45», "", none⟩⟩,
+  ⟨⟨«s29-5A-25», "c", some 2⟩, ⟨«s29-5A-25», "b", some 1⟩⟩,
+  ⟨⟨«s29-5A-29», "", none⟩, ⟨T41.«s41-28-1», "", none⟩⟩,
+  ⟨⟨«s29-5A-33», "", none⟩, ⟨T41.«s41-9-430», "", none⟩⟩,
+  ⟨⟨«s29-5A-44», "", none⟩, ⟨«s29-5A-43», "1", some 0⟩⟩,
+  ⟨⟨«s29-5A-46», "c", some 4⟩, ⟨T40.«s40-2A-10», "", none⟩⟩,
+  ⟨⟨«s29-5A-46», "e", some 6⟩, ⟨T40.«s40-18-379», "", none⟩⟩,
+  ⟨⟨«s29-5B-7», "b/4", some 5⟩, ⟨«s29-5B-6», "", none⟩⟩,
+  ⟨⟨«s29-5B-7», "b/5", some 6⟩, ⟨«s29-5B-6», "", none⟩⟩,
+  ⟨⟨«s29-5B-8», "a", some 0⟩, ⟨«s29-5B-6», "", none⟩⟩,
+  ⟨⟨«s29-5B-11», "d", some 11⟩, ⟨States.AL.Const.TIV.«s49», "", none⟩⟩,
+  ⟨⟨«s29-6-2», "c", some 5⟩, ⟨States.AL.Const.TIV.«s49», "", none⟩⟩,
+  ⟨⟨«s29-6-7.1», "a/1", some 1⟩, ⟨States.AL.Const.TIV.«s56», "", none⟩⟩,
+  ⟨⟨«s29-6-7.1», "d", some 11⟩, ⟨«s29-6-7.1», "c", some 10⟩⟩,
+  ⟨⟨«s29-6-7.1», "e", some 12⟩, ⟨«s29-6-7.1», "c", some 10⟩⟩,
+  ⟨⟨«s29-6-7.1», "f", some 13⟩, ⟨«s29-6-7.1», "c", some 10⟩⟩,
+  ⟨⟨«s29-6-7.2», "b", some 4⟩, ⟨T36.«s36-15-21.1», "", none⟩⟩,
+  ⟨⟨«s29-6-8», "b/2", some 3⟩, ⟨«s29-6-8», "b/1", some 2⟩⟩,
+  ⟨⟨«s29-9-2», "1", some 0⟩, ⟨States.AL.Const.TXI.«s219.02», "", none⟩⟩,
+  ⟨⟨«s29-9-2», "4", some 3⟩, ⟨States.AL.Const.TXIV.«s260.02», "", none⟩⟩,
+  ⟨⟨«s29-9-3», "b/2", some 3⟩, ⟨«s29-9-3», "b/1", some 2⟩⟩,
+  ⟨⟨«s29-9-3», "c", some 6⟩, ⟨States.AL.Const.TXIV.«s260.02», "", none⟩⟩,
+  ⟨⟨«s29-9-3», "d", some 7⟩, ⟨States.AL.Const.TXIV.«s260.02», "", none⟩⟩,
+  ⟨⟨«s29-9-3», "d", some 7⟩, ⟨«s29-9-3», "b", some 1⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨T16.«s16-13-231», "b/2", some 19⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨T16.«s16-13-231.3», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨T16.«s16-13-233», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨T41.«s41-4-80», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨T41.«s41-19-1», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "a/2/a", some 3⟩, ⟨«s29-9-4», "a/1", some 1⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨T16.«s16-13-231», "b/2", some 19⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨T16.«s16-13-231.3», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨T16.«s16-13-233», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨T41.«s41-4-80», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨T41.«s41-19-1», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/1", some 7⟩, ⟨«s29-9-4», "c/1", some 7⟩⟩,
+  ⟨⟨«s29-9-4», "c/1/b", some 8⟩, ⟨T41.«s41-4-80», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/1/b", some 8⟩, ⟨T41.«s41-19-1», "", none⟩⟩,
+  ⟨⟨«s29-9-4», "c/4", some 14⟩, ⟨«s29-9-4», "c/1", some 7⟩⟩,
+  ⟨⟨«s29-10-1», "d", some 22⟩, ⟨«s29-10-1», "b/2", some 3⟩⟩,
+  ⟨⟨«s29-13-4», "a", some 0⟩, ⟨«s29-13-3», "", none⟩⟩,
+  ⟨⟨«s29-13-4», "b", some 1⟩, ⟨«s29-13-4», "a", some 0⟩⟩,
+  ⟨⟨«s29-13-5», "a", some 0⟩, ⟨«s29-13-5», "b", some 1⟩⟩,
+  ⟨⟨«s29-13-5», "c", some 5⟩, ⟨«s29-13-5», "b", some 1⟩⟩,
+  ⟨⟨«s29-13-5», "d", some 6⟩, ⟨T41.«s41-4-80», "", none⟩⟩,
+  ⟨⟨«s29-13-5», "d", some 6⟩, ⟨T41.«s41-19-1», "", none⟩⟩,
+  ⟨⟨«s29-13-5», "d", some 6⟩, ⟨«s29-13-5», "b", some 1⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.AL.Code.T29.Refs0

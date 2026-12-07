@@ -133,6 +133,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | State | Sections | References proved | Rules | Reference | Structure | Text | Logic | Currency | Results |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | Alaska | 43,744 | 78,534 | pending reading | 0 | 39 | 4 | pending reading | 0 | [ak](results/states/ak/) |
+| Alabama | 69,424 | 82,008 | 465,786 | 2,142 | 1,165 | 3,703 | 131 | 482 | [al](results/states/al/) |
 | California | 162,611 | 264,922 | 690,261 | 3,484 | 127 | 2,528 | 152 | 5,692 | [ca](results/states/ca/) |
 | Connecticut | 42,453 | 74,904 | pending reading | 0 | 2 | 3 | pending reading | 0 | [ct](results/states/ct/) |
 | Delaware | 34,211 | 52,162 | 315,549 | 961 | 382 | 2,388 | 82 | 378 | [de](results/states/de/) |
