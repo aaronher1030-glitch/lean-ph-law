@@ -115,3 +115,12 @@ cases the official text itself makes doubtful; they are not a second proof.
 
 CC0 1.0 Universal (public domain dedication); see `LICENSE`. The legal texts quoted are works of the United States
 Government, which are not protected by copyright (17 U.S.C. 105).
+
+<!-- states:start -->
+## States
+
+| State | Sections | References proved | Rules | Reference | Structure | Text | Logic | Currency | Results |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Virginia | 33,702 | 58,745 | 187,317 | 301 | 20 | 631 | 48 | 150 | [va](results/states/va/) |
+
+<!-- states:end -->

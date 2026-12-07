@@ -3,3 +3,6 @@ defaultTargets = ["UsLaw"]
 
 [[lean_lib]]
 name = "UsLaw"
+
+[[lean_lib]]
+name = "States"

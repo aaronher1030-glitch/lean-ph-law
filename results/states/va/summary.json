@@ -1,0 +1,184 @@
+{
+ "state": "va",
+ "name": "Virginia",
+ "sections": 33702,
+ "sections_in_force": 31354,
+ "subdivisions": 149325,
+ "references_proved": 58745,
+ "references_section_level": 221,
+ "rules": 187317,
+ "faults": 1150,
+ "by_family": {
+  "reference": 301,
+  "structure": 20,
+  "text": 631,
+  "logic": 48,
+  "currency": 150
+ },
+ "by_basis": {
+  "proved": 175,
+  "mechanical": 104,
+  "reading": 871
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 95
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 55
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 21
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 7
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 9
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 8
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 67
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 17
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 93
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 70
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 5
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 49
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 5
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "reading",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 5
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 5
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 162
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 63
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 404
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://law.lis.virginia.gov/law-library/",
+   "format": "csv",
+   "fetched": "2026-12-07",
+   "notes": "Code of Virginia, one CSV per title (Division of Legislative Automated Systems)"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "admin",
+   "why": "the Virginia Administrative Code is served one section per request and the site's robots.txt sets Crawl-delay 10; no bulk file"
+  }
+ ]
+}

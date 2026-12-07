@@ -1,0 +1,99 @@
+{
+ "structure_rederived": {
+  "sections": 31354,
+  "agree": 31324,
+  "share": 0.999,
+  "examples": [
+   "/us/va/code/t63.2/s63.2-608",
+   "/us/va/code/t59.1/s59.1-335.2",
+   "/us/va/code/t38.2/s38.2-6200",
+   "/us/va/code/t8.9A/s8.9A-611",
+   "/us/va/code/t8.9A/s8.9A-516",
+   "/us/va/code/t8.9A/s8.9A-328",
+   "/us/va/code/t8.9A/s8.9A-310",
+   "/us/va/code/t8.9A/s8.9A-204",
+   "/us/va/code/t8.9A/s8.9A-102",
+   "/us/va/code/t8.8A/s8.8A-108"
+  ]
+ },
+ "quote_fidelity": {
+  "quotes": 193408,
+  "found": 184380,
+  "share": 0.9533
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 608,
+   "judged_fault": 75
+  },
+  "ref-to-inactive": {
+   "candidates": 152,
+   "judged_fault": 96
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 171,
+  "judged": {
+   "intended": 75,
+   "fault": 95,
+   "misread": 1
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1892,
+  "examples": [
+   [
+    "/us/va/code/t1/s1-505",
+    "/us/va/code/t2.2/s2.2-122"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-1020",
+    "/us/va/code/t10.1/s10.1-1021"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-104.02",
+    "/us/va/code/t2.2/s2.2-401.01"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-104.7",
+    "/us/va/code/t2.2/s2.2-3711"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-1119.6",
+    "/us/va/code/t10.1/s10.1-1119.7"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-113",
+    "/us/va/code/t10.1/s10.1-202"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-1135",
+    "/us/va/code/t62.1/s62.1-194.2"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-115",
+    "/us/va/code/t10.1/s10.1-120"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-1186.3:1",
+    "/us/va/code/t10.1/s10.1-1188"
+   ],
+   [
+    "/us/va/code/t10.1/s10.1-1186.3:1",
+    "/us/va/code/t62.1/s62.1-266"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 19188,
+  "share": 0.612
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/va/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "lean 4.35.0, 2026-12-07",
+  "rejected": 40,
+  "of": 40
+ }
+}
