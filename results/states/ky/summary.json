@@ -1,0 +1,196 @@
+{
+ "state": "ky",
+ "name": "Kentucky",
+ "sections": 51454,
+ "sections_in_force": 29320,
+ "subdivisions": 466845,
+ "references_proved": 106444,
+ "references_section_level": 152,
+ "rules": 200793,
+ "faults": 2017,
+ "by_family": {
+  "reference": 985,
+  "structure": 6,
+  "text": 514,
+  "logic": 127,
+  "currency": 385
+ },
+ "by_basis": {
+  "proved": 884,
+  "mechanical": 135,
+  "reading": 998
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 118
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 267
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 34
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 44
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 10
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 26
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 13
+  },
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 180
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 10
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 210
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 20
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 478
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 7
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 73
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 2
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 4
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 114
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 48
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 2
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 346
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://github.com/lexifina/united-states-kentucky-law",
+   "format": "markdown",
+   "fetched": "2026-12-08",
+   "current_through": "Kentucky Revised Statutes as published by the Legislative Research Commission (KRS database updated 2026-12-07; enactments through the 2026 Regular Session)",
+   "notes": "global-law repository at 0babf97c (one file per section from the LRC's section PDFs), checked against the official chapter lists; later versions and sections the copy lacks from the official section PDFs"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://apps.legislature.ky.gov/law/kar/titles",
+   "format": "markdown+html",
+   "fetched": "2026-12-08",
+   "current_through": "Kentucky Administrative Regulations as published by the LRC",
+   "notes": "global-law repository at 0babf97c; regulations the copy lacks from the official regulation pages"
+  },
+  {
+   "corpus": "const",
+   "url": "https://apps.legislature.ky.gov/law/constitution",
+   "format": "markdown",
+   "fetched": "2026-12-08",
+   "current_through": "as published by the LRC",
+   "notes": "global-law repository"
+  }
+ ],
+ "gaps": []
+}

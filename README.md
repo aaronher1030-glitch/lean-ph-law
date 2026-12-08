@@ -141,6 +141,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Florida | 51,560 | 186,037 | 548,594 | 2,210 | 433 | 2,639 | 76 | 566 | [fl](results/states/fl/) |
 | Iowa | 67,081 | 74,829 | 367,595 | 1,166 | 113 | 619 | 60 | 219 | [ia](results/states/ia/) |
 | Illinois | 128,234 | 177,821 | 910,620 | 3,439 | 883 | 4,353 | 231 | 1,321 | [il](results/states/il/) |
+| Kentucky | 51,454 | 106,444 | 200,793 (partial) | 985 | 6 | 514 | 127 | 385 | [ky](results/states/ky/) |
 | Maine | 46,742 | 51,563 | 213,155 | 236 | 31 | 292 | 227 | 278 | [me](results/states/me/) |
 | Minnesota | 89,954 | 204,261 | 288,083 | 8,055 | 29 | 256 | 46 | 323 | [mn](results/states/mn/) |
 | Missouri | 52,534 | 82,103 | 363,821 | 1,424 | 33 | 2,261 | 69 | 446 | [mo](results/states/mo/) |

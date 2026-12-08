@@ -1,0 +1,81 @@
+import States.KY.Admin.T400.S0
+import States.KY.Admin.T418.S0
+import States.KY.Code.T146.S0
+import States.KY.Code.T382.S0
+import States.KY.Code.T45.S0
+import States.KY.Code.T61.S0
+
+namespace States.KY.Admin.T418.Refs0
+open UsLaw States.KY.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s1:010», "S1/3", some 3⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:010», "S1/10", some 16⟩, ⟨States.KY.Code.T146.«s146.570», "4/f", some 9⟩⟩,
+  ⟨⟨«s1:010», "S1/13", some 19⟩, ⟨«s1:010», "S1/19", some 25⟩⟩,
+  ⟨⟨«s1:010», "S1/14", some 20⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:010», "S1/17", some 23⟩, ⟨States.KY.Code.T146.«s146.415», "4", some 3⟩⟩,
+  ⟨⟨«s1:010», "S1/18", some 24⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:010», "S1/20", some 26⟩, ⟨T400.«s2:080», "S6", some 23⟩⟩,
+  ⟨⟨«s1:010», "", none⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:020», "S1/1", some 1⟩, ⟨States.KY.Code.T61.«s61.820», "", none⟩⟩,
+  ⟨⟨«s1:020», "S1/2/a", some 3⟩, ⟨States.KY.Code.T61.«s61.823», "3", some 2⟩⟩,
+  ⟨⟨«s1:020», "S1/2/b", some 4⟩, ⟨States.KY.Code.T61.«s61.823», "3", some 2⟩⟩,
+  ⟨⟨«s1:020», "S1/2/b", some 4⟩, ⟨States.KY.Code.T61.«s61.823», "5", some 7⟩⟩,
+  ⟨⟨«s1:020», "S1/3", some 5⟩, ⟨States.KY.Code.T61.«s61.810», "", none⟩⟩,
+  ⟨⟨«s1:020», "S1/3", some 5⟩, ⟨States.KY.Code.T61.«s61.815», "", none⟩⟩,
+  ⟨⟨«s1:020», "S2/1/a", some 8⟩, ⟨States.KY.Code.T146.«s146.560», "1/a", some 1⟩⟩,
+  ⟨⟨«s1:020», "S2/1/b", some 9⟩, ⟨States.KY.Code.T146.«s146.560», "1/f", some 8⟩⟩,
+  ⟨⟨«s1:020», "S3/1", some 12⟩, ⟨States.KY.Code.T61.«s61.826», "", none⟩⟩,
+  ⟨⟨«s1:020», "S3/2", some 13⟩, ⟨States.KY.Code.T146.«s146.560», "1/a", some 1⟩⟩,
+  ⟨⟨«s1:020», "S4/1", some 15⟩, ⟨States.KY.Code.T61.«s61.872», "2", some 1⟩⟩,
+  ⟨⟨«s1:020», "S5", some 19⟩, ⟨States.KY.Code.T146.«s146.560», "1/f", some 8⟩⟩,
+  ⟨⟨«s1:020», "S6/2/a/1", some 24⟩, ⟨«s1:040», "", none⟩⟩,
+  ⟨⟨«s1:020», "S6/2/a/2", some 25⟩, ⟨States.KY.Code.T146.«s146.560», "2/a", some 15⟩⟩,
+  ⟨⟨«s1:020», "S6/3/b/1", some 36⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:020», "S6/3/b/4", some 39⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:020», "S6/4", some 42⟩, ⟨States.KY.Code.T146.«s146.560», "1/f", some 8⟩⟩,
+  ⟨⟨«s1:020», "", none⟩, ⟨States.KY.Code.T146.«s146.560», "2", some 14⟩⟩,
+  ⟨⟨«s1:020», "", none⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩,
+  ⟨⟨«s1:040», "S1/1", some 1⟩, ⟨States.KY.Code.T146.«s146.570», "4/f", some 9⟩⟩,
+  ⟨⟨«s1:040», "S2/1", some 14⟩, ⟨«s1:020», "S6/2/a", some 23⟩⟩,
+  ⟨⟨«s1:040», "S2/1/b", some 16⟩, ⟨States.KY.Code.T146.«s146.560», "2/a", some 15⟩⟩,
+  ⟨⟨«s1:040», "S2/1/c", some 17⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩,
+  ⟨⟨«s1:040», "S2/1/e", some 19⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:040», "S3/1", some 31⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:040», "", none⟩, ⟨States.KY.Code.T146.«s146.560», "2", some 14⟩⟩,
+  ⟨⟨«s1:040», "", none⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩,
+  ⟨⟨«s1:050», "S2", some 3⟩, ⟨«s1:040», "", none⟩⟩,
+  ⟨⟨«s1:050», "S3", some 4⟩, ⟨«s1:040», "S3", some 30⟩⟩,
+  ⟨⟨«s1:050», "S4/2/b", some 9⟩, ⟨States.KY.Code.T45.«s45.450», "", none⟩⟩,
+  ⟨⟨«s1:050», "S5", some 10⟩, ⟨States.KY.Code.T146.«s146.570», "4", some 3⟩⟩,
+  ⟨⟨«s1:050», "S5", some 10⟩, ⟨States.KY.Code.T146.«s146.570», "", none⟩⟩,
+  ⟨⟨«s1:050», "S6/1", some 12⟩, ⟨States.KY.Code.T146.«s146.570», "4/f", some 9⟩⟩,
+  ⟨⟨«s1:050», "S6/1/b", some 14⟩, ⟨States.KY.Code.T382.«s382.800», "", none⟩⟩,
+  ⟨⟨«s1:050», "S6/1/b", some 14⟩, ⟨States.KY.Code.T146.«s146.560», "", none⟩⟩,
+  ⟨⟨«s1:050», "S6/2/a", some 16⟩, ⟨States.KY.Code.T146.«s146.560», "2/d", some 18⟩⟩,
+  ⟨⟨«s1:050», "", none⟩, ⟨States.KY.Code.T146.«s146.560», "2", some 14⟩⟩,
+  ⟨⟨«s1:050», "", none⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩,
+  ⟨⟨«s1:060», "S1", some 0⟩, ⟨States.KY.Code.T146.«s146.560», "", none⟩⟩,
+  ⟨⟨«s1:060», "S1", some 0⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:060», "S2", some 1⟩, ⟨«s1:040», "", none⟩⟩,
+  ⟨⟨«s1:060», "S2", some 1⟩, ⟨«s1:040», "S4", some 36⟩⟩,
+  ⟨⟨«s1:060», "S3/1", some 3⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:060», "S4", some 6⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:060», "S6", some 8⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:060», "S12", some 24⟩, ⟨States.KY.Code.T146.«s146.570», "", none⟩⟩,
+  ⟨⟨«s1:060», "", none⟩, ⟨States.KY.Code.T146.«s146.560», "2", some 14⟩⟩,
+  ⟨⟨«s1:060», "", none⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩,
+  ⟨⟨«s1:070», "S1/1/a", some 2⟩, ⟨States.KY.Code.T146.«s146.570», "4/f", some 9⟩⟩,
+  ⟨⟨«s1:070», "S1/1/a", some 2⟩, ⟨«s1:070», "S1/1/b", some 3⟩⟩,
+  ⟨⟨«s1:070», "S1/2/a", some 5⟩, ⟨States.KY.Code.T146.«s146.570», "4/f", some 9⟩⟩,
+  ⟨⟨«s1:070», "S1/2/a", some 5⟩, ⟨«s1:070», "S1/2/b", some 6⟩⟩,
+  ⟨⟨«s1:070», "S2/1/a", some 9⟩, ⟨States.KY.Code.T146.«s146.560», "2/a", some 15⟩⟩,
+  ⟨⟨«s1:070», "S2/1/k", some 19⟩, ⟨«s1:060», "S10", some 17⟩⟩,
+  ⟨⟨«s1:070», "S2/1/l", some 20⟩, ⟨«s1:060», "S12", some 24⟩⟩,
+  ⟨⟨«s1:070», "S2/2", some 22⟩, ⟨«s1:060», "S1", some 0⟩⟩,
+  ⟨⟨«s1:070», "S3", some 23⟩, ⟨States.KY.Code.T146.«s146.550», "", none⟩⟩,
+  ⟨⟨«s1:070», "", none⟩, ⟨States.KY.Code.T146.«s146.560», "2", some 14⟩⟩,
+  ⟨⟨«s1:070», "", none⟩, ⟨States.KY.Code.T146.«s146.565», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.KY.Admin.T418.Refs0

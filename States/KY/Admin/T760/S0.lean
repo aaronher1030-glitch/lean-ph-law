@@ -1,0 +1,23 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.KY.Admin.T760
+open UsLaw
+
+noncomputable def «s1:010» : Sec := ⟨"/us/ky/admin/t760/s1:010", .inForce, [("S1", .inForce), ("S2", .inForce)]⟩
+noncomputable def «s1:020» : Sec := ⟨"/us/ky/admin/t760/s1:020", .inForce, [("S1", .inForce)]⟩
+noncomputable def «s1:030» : Sec := ⟨"/us/ky/admin/t760/s1:030", .inForce, [("S1", .inForce)]⟩
+noncomputable def «s1:040» : Sec := ⟨"/us/ky/admin/t760/s1:040", .inForce, [("S1", .inForce), ("S1/1", .inForce), ("S1/2", .inForce)]⟩
+noncomputable def «s1:050» : Sec := ⟨"/us/ky/admin/t760/s1:050", .inForce, [("S1", .inForce)]⟩
+noncomputable def «s1:060» : Sec := ⟨"/us/ky/admin/t760/s1:060", .inForce, [("S1", .inForce)]⟩
+noncomputable def «s1:070» : Sec := ⟨"/us/ky/admin/t760/s1:070", .inForce, [("S1", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s1:010», «s1:020», «s1:030», «s1:040», «s1:050», «s1:060», «s1:070»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/ky/admin/t760/s1:", "", "", secs,
+  [⟨"010", ["010"]⟩, ⟨"020", ["020"]⟩, ⟨"030", ["030"]⟩, ⟨"040", ["040"]⟩, ⟨"050", ["050"]⟩, ⟨"060", ["060"]⟩, ⟨"070", ["070"]⟩], by decide +kernel⟩
+end S0
+
+end States.KY.Admin.T760
