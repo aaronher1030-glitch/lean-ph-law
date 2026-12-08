@@ -1,283 +1,257 @@
 import UsLaw.Kernel.Fault
-import States.WV.Admin.T11.S0
-import States.WV.Admin.T5.S0
-import States.WV.Admin.T7.S0
-import States.WV.Code.T11.S3
+import States.WV.Admin.T146.Index
+import States.WV.Admin.T146.S0
+import States.WV.Admin.T148.S0
+import States.WV.Admin.T149.Index
+import States.WV.Admin.T15.S0
+import States.WV.Admin.T150.S0
+import States.WV.Admin.T150.S1
+import States.WV.Admin.T153.S0
+import States.WV.Admin.T157.S0
+import States.WV.Admin.T170.S0
+import States.WV.Admin.T175.S0
+import States.WV.Admin.T179.S0
+import States.WV.Admin.T179.S1
+import States.WV.Admin.T18.S0
+import States.WV.Admin.T19.S0
+import States.WV.Admin.T190.S0
+import States.WV.Admin.T191.Index
+import States.WV.Admin.T191.S0
+import States.WV.Admin.T217.S0
+import States.WV.Admin.T23.S0
+import States.WV.Admin.T24.S0
+import States.WV.Admin.T27.S0
+import States.WV.Admin.T29.S0
+import States.WV.Admin.T31.S0
+import States.WV.Admin.T33.S0
+import States.WV.Admin.T35.Index
+import States.WV.Admin.T35.S0
+import States.WV.Admin.T36.S1
+import States.WV.Admin.T38.Index
+import States.WV.Admin.T38.S0
+import States.WV.Admin.T45.S0
+import States.WV.Admin.T45.S1
+import States.WV.Admin.T46.Index
+import States.WV.Admin.T47.S0
 import States.WV.Code.T15.S1
-import States.WV.Code.T16.S2
-import States.WV.Code.T16B.S0
-import States.WV.Code.T22.S1
-import States.WV.Code.T29.S0
-import States.WV.Code.T29.S2
-import States.WV.Code.T29.S3
-import States.WV.Code.T29A.Index
-import States.WV.Code.T29A.S0
-import States.WV.Code.T29B.Index
-import States.WV.Code.T3.Index
-import States.WV.Code.T3.S0
-import States.WV.Code.T3.S1
-import States.WV.Code.T30.Index
-import States.WV.Code.T30.S1
-import States.WV.Code.T30.S2
-import States.WV.Code.T30.S3
-import States.WV.Code.T30.S4
-import States.WV.Code.T31.Index
-import States.WV.Code.T31.S1
-import States.WV.Code.T31A.S0
-import States.WV.Code.T31B.Index
-import States.WV.Code.T31B.S0
-import States.WV.Code.T31D.Index
-import States.WV.Code.T31E.Index
-import States.WV.Code.T31G.Index
-import States.WV.Code.T31G.S0
-import States.WV.Code.T32B.Index
-import States.WV.Code.T32B.S0
-import States.WV.Code.T33.Index
-import States.WV.Code.T33.S0
-import States.WV.Code.T33.S1
-import States.WV.Code.T33.S3
-import States.WV.Code.T33.S4
-import States.WV.Code.T33.S5
-import States.WV.Code.T36.S0
-import States.WV.Code.T37B.S0
-import States.WV.Code.T37C.S0
-import States.WV.Code.T38.S0
-import States.WV.Code.T39.Index
-import States.WV.Code.T39.S0
-import States.WV.Code.T39A.S0
-import States.WV.Code.T4.S0
-import States.WV.Code.T40.S0
-import States.WV.Code.T44.S0
-import States.WV.Code.T44A.Index
-import States.WV.Code.T44B.Index
-import States.WV.Code.T44B.S0
-import States.WV.Code.T44D.S0
-import States.WV.Code.T46A.S0
-import States.WV.Code.T47.S1
-import States.WV.Code.T5.S1
-import States.WV.Code.T5B.S0
-import States.WV.Code.T5F.S0
-import States.WV.Code.T60.S0
-import States.WV.Code.T6B.S0
-import States.WV.Code.T9.S0
 
 namespace States.WV.Faults.DanglingRef.F2
 open UsLaw
 
-/-- /us/wv/code/t5F/s5F-2-2/d: §29-6-10 uses lettered top-level subsections (a)-(d), not (5). -/
-noncomputable def f_a639dec840dd : Fault := { id := "a639dec840dd", kind := .danglingRef, site := ⟨States.WV.Code.T5F.«s5F-2-2», "d", some 27⟩, words := "§29-6-10(5)", evidence := .missing States.WV.Code.T29.«s29-6-10» "5", note := "§29-6-10 uses lettered top-level subsections (a)-(d), not (5)." }
-/-- /us/wv/code/t29/s29-1-1a/c/2: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_4ddb37739e92 : Fault := { id := "4ddb37739e92", kind := .danglingRef, site := ⟨States.WV.Code.T29.«s29-1-1a», "c/2", some 4⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5B/s5B-1-2/b/2: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_a49fe58baeef : Fault := { id := "a49fe58baeef", kind := .danglingRef, site := ⟨States.WV.Code.T5B.«s5B-1-2», "b/2", some 18⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5B/s5B-2-1/c/2: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_904ac57a0f91 : Fault := { id := "904ac57a0f91", kind := .danglingRef, site := ⟨States.WV.Code.T5B.«s5B-2-1», "c/2", some 4⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5B/s5B-2I-4/h/2: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_dffab6d341f2 : Fault := { id := "dffab6d341f2", kind := .danglingRef, site := ⟨States.WV.Code.T5B.«s5B-2I-4», "h/2", some 24⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5F/s5F-2-10/b/3: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_c173503075c0 : Fault := { id := "c173503075c0", kind := .danglingRef, site := ⟨States.WV.Code.T5F.«s5F-2-10», "b/3", some 4⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5F/s5F-2-8/b/3: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_b0667e4cc28b : Fault := { id := "b0667e4cc28b", kind := .danglingRef, site := ⟨States.WV.Code.T5F.«s5F-2-8», "b/3", some 8⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t5F/s5F-2-9/b/3: §29-6-2 was renumbered from lettered subsections to numbered subdivisions. -/
-noncomputable def f_0076f9d76b31 : Fault := { id := "0076f9d76b31", kind := .danglingRef, site := ⟨States.WV.Code.T5F.«s5F-2-9», "b/3", some 4⟩, words := "§29-6-2(g)", evidence := .missing States.WV.Code.T29.«s29-6-2» "g", note := "§29-6-2 was renumbered from lettered subsections to numbered subdivisions." }
-/-- /us/wv/code/t16/s16-35-4/3: Article and section swapped; emergency rules are in §29A-3-15, not §29A-15-3. -/
-noncomputable def f_e1c7604bd5ff : Fault := { id := "e1c7604bd5ff", kind := .danglingRef, site := ⟨States.WV.Code.T16.«s16-35-4», "3", some 2⟩, words := "section three", evidence := .notAmong "15-3" "/us/wv/code/t29A/s29A-" States.WV.Code.T29A.Idx.index 0 1, note := "Article and section swapped; emergency rules are in §29A-3-15, not §29A-15-3." }
-/-- /us/wv/code/t29A/s29A-3A-16/c: Cites non-existent §29A-3-16a instead of §29A-3A-16a. -/
-noncomputable def f_9b713d32ec35 : Fault := { id := "9b713d32ec35", kind := .danglingRef, site := ⟨States.WV.Code.T29A.«s29A-3A-16», "c", some 7⟩, words := "§29A-3-16a", evidence := .notAmong "3-16a" "/us/wv/code/t29A/s29A-" States.WV.Code.T29A.Idx.index 0 1, note := "Cites non-existent §29A-3-16a instead of §29A-3A-16a." }
-/-- /us/wv/code/t15/s15-5-3/c: Typo for §29-6-2, which defines 'classified-exempt service'; chapter 29A has no article 6. -/
-noncomputable def f_75d3bd5ccb85 : Fault := { id := "75d3bd5ccb85", kind := .danglingRef, site := ⟨States.WV.Code.T15.«s15-5-3», "c", some 5⟩, words := "§29A-6-2", evidence := .notAmong "6-2" "/us/wv/code/t29A/s29A-" States.WV.Code.T29A.Idx.index 0 1, note := "Typo for §29-6-2, which defines 'classified-exempt service'; chapter 29A has no article 6." }
-/-- /us/wv/code/t22/s22-33-11: Typo for §22B-1-9; chapter 29B is FOIA and has no §29B-1-9. -/
-noncomputable def f_7a59459b4158 : Fault := { id := "7a59459b4158", kind := .danglingRef, site := ⟨States.WV.Code.T22.«s22-33-11», "", none⟩, words := "§29B-1-9", evidence := .notAmong "9" "/us/wv/code/t29B/s29B-1-" States.WV.Code.T29B.Idx.index 1 0, note := "Typo for §22B-1-9; chapter 29B is FOIA and has no §29B-1-9." }
-/-- /us/wv/code/t3/s3-4A-13/a: Section 3-4A-12a does not exist in article 4A. -/
-noncomputable def f_f086401c1929 : Fault := { id := "f086401c1929", kind := .danglingRef, site := ⟨States.WV.Code.T3.«s3-4A-13», "a", some 0⟩, words := "twelve-a", evidence := .notAmong "4A-12a" "/us/wv/code/t3/s3-" States.WV.Code.T3.Idx.index 0 1, note := "Section 3-4A-12a does not exist in article 4A." }
-/-- /us/wv/code/t3/s3-6-2/b: Section 3-5-13(2) has no paragraph (D), only (A) through (C). -/
-noncomputable def f_e34f81b5b127 : Fault := { id := "e34f81b5b127", kind := .danglingRef, site := ⟨States.WV.Code.T3.«s3-6-2», "b", some 4⟩, words := "paragraphs (C) and (D), subdivision (2), section thirteen", evidence := .missing States.WV.Code.T3.«s3-5-13» "2/D", note := "Section 3-5-13(2) has no paragraph (D), only (A) through (C)." }
-/-- /us/wv/code/t16B/s16B-20-4: Chapter 30, article 15 (nurse-midwives) was repealed. -/
-noncomputable def f_e5af3affaf77 : Fault := { id := "e5af3affaf77", kind := .danglingRef, site := ⟨States.WV.Code.T16B.«s16B-20-4», "", none⟩, words := "§30-15-1", evidence := .notAmong "15-1" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (nurse-midwives) was repealed." }
-/-- /us/wv/code/t33/s33-15-4b/b: Chapter 30, article 15 (nurse-midwives) was repealed. -/
-noncomputable def f_ffdaef5c0f97 : Fault := { id := "ffdaef5c0f97", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-15-4b», "b", some 1⟩, words := "section one", evidence := .notAmong "15-1" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (nurse-midwives) was repealed." }
-/-- /us/wv/code/t6B/s6B-2-5/k: Chapter 30, article 15 (nurse-midwives) was repealed. -/
-noncomputable def f_85d24f326117 : Fault := { id := "85d24f326117", kind := .danglingRef, site := ⟨States.WV.Code.T6B.«s6B-2-5», "k", some 85⟩, words := "§30-15-1", evidence := .notAmong "15-1" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (nurse-midwives) was repealed." }
-/-- /us/wv/code/t9/s9-4-2: Chapter 30, article 15 (nurse-midwives) was repealed. -/
-noncomputable def f_586c24e6ad4e : Fault := { id := "586c24e6ad4e", kind := .danglingRef, site := ⟨States.WV.Code.T9.«s9-4-2», "", none⟩, words := "section one", evidence := .notAmong "15-1" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (nurse-midwives) was repealed." }
-/-- /us/wv/code/t16B/s16B-20-4: Chapter 30, article 15 (including §30-15-7) was repealed. -/
-noncomputable def f_a5b806b5a7aa : Fault := { id := "a5b806b5a7aa", kind := .danglingRef, site := ⟨States.WV.Code.T16B.«s16B-20-4», "", none⟩, words := "§30-15-7", evidence := .notAmong "15-7" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (including §30-15-7) was repealed." }
-/-- /us/wv/code/t9/s9-2-6/2: Chapter 30, article 15 (including §30-15-7) was repealed. -/
-noncomputable def f_0728a4b4c1cf : Fault := { id := "0728a4b4c1cf", kind := .danglingRef, site := ⟨States.WV.Code.T9.«s9-2-6», "2", some 1⟩, words := "§30-15-7", evidence := .notAmong "15-7" "/us/wv/code/t30/s30-" States.WV.Code.T30.Idx.index 0 1, note := "Chapter 30, article 15 (including §30-15-7) was repealed." }
-/-- /us/wv/code/t30/s30-21-7/c: §30-21-2(e) uses Roman numerals (i)-(iii), not (1)-(3). -/
-noncomputable def f_c38f7c838744 : Fault := { id := "c38f7c838744", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-21-7», "c", some 11⟩, words := "subdivision (e), (1), (2) or (3), section two", evidence := .missing States.WV.Code.T30.«s30-21-2» "1", note := "§30-21-2(e) uses Roman numerals (i)-(iii), not (1)-(3)." }
-/-- /us/wv/code/t30/s30-21-3/a: §30-21-2(e) uses Roman numerals (i)-(vii), not Arabic numerals (1)-(6). -/
-noncomputable def f_86de568ec0a3 : Fault := { id := "86de568ec0a3", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-21-3», "a", some 0⟩, words := "subparagraphs (1), (2), (3), (4) and (6), subdivision (e), section two", evidence := .missing States.WV.Code.T30.«s30-21-2» "e/2", note := "§30-21-2(e) uses Roman numerals (i)-(vii), not Arabic numerals (1)-(6)." }
-/-- /us/wv/code/t30/s30-3-14/k: Cites §30-3-4(j) (definitions) instead of §30-3-14(j). -/
-noncomputable def f_5e605a1354d3 : Fault := { id := "5e605a1354d3", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-3-14», "k", some 60⟩, words := "§30-3-4(j)", evidence := .missing States.WV.Code.T30.«s30-3-4» "j", note := "Cites §30-3-4(j) (definitions) instead of §30-3-14(j)." }
-/-- /us/wv/admin/t11/s11-1A-1/1: W. Va. Code § 30-3-7 uses subsections (a) and (b), not (1)(a). -/
-noncomputable def f_58e21c87207c : Fault := { id := "58e21c87207c", kind := .danglingRef, site := ⟨States.WV.Admin.T11.«s11-1A-1», "1", some 0⟩, words := "§ 30-3-7(1)(a)", evidence := .missing States.WV.Code.T30.«s30-3-7» "1/a", note := "W. Va. Code § 30-3-7 uses subsections (a) and (b), not (1)(a)." }
-/-- /us/wv/code/t30/s30-40-22/h: §30-40-18(j) has no subdivision (7). -/
-noncomputable def f_cfdf00ae02f2 : Fault := { id := "cfdf00ae02f2", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-40-22», "h", some 7⟩, words := "§30-40-18(j)(7)", evidence := .missing States.WV.Code.T30.«s30-40-18» "j/7", note := "§30-40-18(j) has no subdivision (7)." }
-/-- /us/wv/code/t30/s30-6-10/a/5: §30-6-8(a) has no subdivision (5). -/
-noncomputable def f_00392d34f29f : Fault := { id := "00392d34f29f", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-6-10», "a/5", some 5⟩, words := "subdivision (5), subsection (a), section eight", evidence := .missing States.WV.Code.T30.«s30-6-8» "a/5", note := "§30-6-8(a) has no subdivision (5)." }
-/-- /us/wv/admin/t7/s7-2-5/2: Typo in chapter number; engineering statutes are in W. Va. Code § 30-13-23. -/
-noncomputable def f_1e1fce66be3d : Fault := { id := "1e1fce66be3d", kind := .danglingRef, site := ⟨States.WV.Admin.T7.«s7-2-5», "2", some 0⟩, words := "§ 31-13-23", evidence := .notAmong "13-23" "/us/wv/code/t31/s31-" States.WV.Code.T31.Idx.index 0 2, note := "Typo in chapter number; engineering statutes are in W. Va. Code § 30-13-23." }
-/-- /us/wv/code/t31/s31-15-23: §31-15-6 subdivisions were renumbered from letters to numbers (1)-(40). -/
-noncomputable def f_7388fa06ef20 : Fault := { id := "7388fa06ef20", kind := .danglingRef, site := ⟨States.WV.Code.T31.«s31-15-23», "", none⟩, words := "subdivision (t), section six", evidence := .missing States.WV.Code.T31.«s31-15-6» "t", note := "§31-15-6 subdivisions were renumbered from letters to numbers (1)-(40)." }
-/-- /us/wv/code/t31/s31-17A-3/c/1: §31-17A-2 uses lettered subdivisions (a)-(p), not numbered subdivision (11). -/
-noncomputable def f_5a908f083638 : Fault := { id := "5a908f083638", kind := .danglingRef, site := ⟨States.WV.Code.T31.«s31-17A-3», "c/1", some 5⟩, words := "subdivision (11), section two", evidence := .missing States.WV.Code.T31.«s31-17A-2» "11", note := "§31-17A-2 uses lettered subdivisions (a)-(p), not numbered subdivision (11)." }
-/-- /us/wv/code/t31/s31-18B-8/b: Section 31-18B-14 does not exist in article 18B. -/
-noncomputable def f_3cf28d8a29ea : Fault := { id := "3cf28d8a29ea", kind := .danglingRef, site := ⟨States.WV.Code.T31.«s31-18B-8», "b", some 1⟩, words := "section fourteen", evidence := .notAmong "18B-14" "/us/wv/code/t31/s31-" States.WV.Code.T31.Idx.index 1 1, note := "Section 31-18B-14 does not exist in article 18B." }
-/-- /us/wv/code/t31B/s31B-10-1006/a/1/B: Typo for §31B-2-211; §31-2-211 does not exist. -/
-noncomputable def f_7dc19aa37fad : Fault := { id := "7dc19aa37fad", kind := .danglingRef, site := ⟨States.WV.Code.T31B.«s31B-10-1006», "a/1/B", some 3⟩, words := "§31-2-211", evidence := .notAmong "2-211" "/us/wv/code/t31/s31-" States.WV.Code.T31.Idx.index 2 1, note := "Typo for §31B-2-211; §31-2-211 does not exist." }
-/-- /us/wv/code/t44/s44-5A-7/a/4: Section 31-4D-1d does not exist; intended subsection (d), section one (§31-4D-1(d)). -/
-noncomputable def f_9e90635fb281 : Fault := { id := "9e90635fb281", kind := .danglingRef, site := ⟨States.WV.Code.T44.«s44-5A-7», "a/4", some 4⟩, words := "section one-d", evidence := .notAmong "4D-1d" "/us/wv/code/t31/s31-" States.WV.Code.T31.Idx.index 2 1, note := "Section 31-4D-1d does not exist; intended subsection (d), section one (§31-4D-1(d))." }
-/-- /us/wv/code/t9/s9-6-9/d: Section 31A-2A-4 was reorganized into subsections (a)-(d); bare '(13)' is stale. -/
-noncomputable def f_c79f9a5b0621 : Fault := { id := "c79f9a5b0621", kind := .danglingRef, site := ⟨States.WV.Code.T9.«s9-6-9», "d", some 3⟩, words := "§31A-2A-4(13)", evidence := .missing States.WV.Code.T31A.«s31A-2A-4» "13", note := "Section 31A-2A-4 was reorganized into subsections (a)-(d); bare '(13)' is stale." }
-/-- /us/wv/code/t31A/s31A-2B-5/a/1: §31A-2B-3 has subsections (a) and (b), not direct subdivision (14). -/
-noncomputable def f_a1f3233a173b : Fault := { id := "a1f3233a173b", kind := .danglingRef, site := ⟨States.WV.Code.T31A.«s31A-2B-5», "a/1", some 1⟩, words := "§31A-2B-3(14)", evidence := .missing States.WV.Code.T31A.«s31A-2B-3» "14", note := "§31A-2B-3 has subsections (a) and (b), not direct subdivision (14)." }
-/-- /us/wv/code/t31A/s31A-2B-6/1: §31A-2B-3 has subsections (a) and (b), not direct subdivision (14). -/
-noncomputable def f_d4b13c30fc2a : Fault := { id := "d4b13c30fc2a", kind := .danglingRef, site := ⟨States.WV.Code.T31A.«s31A-2B-6», "1", some 0⟩, words := "§31A-2B-3(14)", evidence := .missing States.WV.Code.T31A.«s31A-2B-3» "14", note := "§31A-2B-3 has subsections (a) and (b), not direct subdivision (14)." }
-/-- /us/wv/code/t40/s40-1A-14/c: Chapter 31B Article 10 begins at §31B-10-1001, not §31B-10-1. -/
-noncomputable def f_d27cd6fc882a : Fault := { id := "d27cd6fc882a", kind := .danglingRef, site := ⟨States.WV.Code.T40.«s40-1A-14», "c", some 7⟩, words := "§31B-10-1", evidence := .notAmong "10-1" "/us/wv/code/t31B/s31B-" States.WV.Code.T31B.Idx.index 0 1, note := "Chapter 31B Article 10 begins at §31B-10-1001, not §31B-10-1." }
-/-- /us/wv/admin/t5/s5-2-3/1: Article 31B-13 begins at § 31B-13-1301, not § 31B-13-1. -/
-noncomputable def f_a2eb6b99e021 : Fault := { id := "a2eb6b99e021", kind := .danglingRef, site := ⟨States.WV.Admin.T5.«s5-2-3», "1", some 0⟩, words := "§ 31B-13-1", evidence := .notAmong "13-1" "/us/wv/code/t31B/s31B-" States.WV.Code.T31B.Idx.index 0 1, note := "Article 31B-13 begins at § 31B-13-1301, not § 31B-13-1." }
-/-- /us/wv/code/t30/s30-9-2/17/A: Chapter 31B article 13 starts at §31B-13-1301, not §31B-13-1. -/
-noncomputable def f_2cd09338d4a0 : Fault := { id := "2cd09338d4a0", kind := .danglingRef, site := ⟨States.WV.Code.T30.«s30-9-2», "17/A", some 22⟩, words := "§31B-13-1", evidence := .notAmong "13-1" "/us/wv/code/t31B/s31B-" States.WV.Code.T31B.Idx.index 0 1, note := "Chapter 31B article 13 starts at §31B-13-1301, not §31B-13-1." }
-/-- /us/wv/code/t31B/s31B-14-108/a: Section 31B-14-503 has subsections (a) and (b), not top-level (2). -/
-noncomputable def f_14f08ede2c5d : Fault := { id := "14f08ede2c5d", kind := .danglingRef, site := ⟨States.WV.Code.T31B.«s31B-14-108», "a", some 0⟩, words := "§31B-14-503(2)", evidence := .missing States.WV.Code.T31B.«s31B-14-503» "2", note := "Section 31B-14-503 has subsections (a) and (b), not top-level (2)." }
-/-- /us/wv/code/t31B/s31B-14-107/23/A: Section 31B-14-803 does not exist in article 14. -/
-noncomputable def f_f40a2f0a8f18 : Fault := { id := "f40a2f0a8f18", kind := .danglingRef, site := ⟨States.WV.Code.T31B.«s31B-14-107», "23/A", some 23⟩, words := "§31B-14-803(a)(2)", evidence := .notAmong "14-803" "/us/wv/code/t31B/s31B-" States.WV.Code.T31B.Idx.index 0 1, note := "Section 31B-14-803 does not exist in article 14." }
-/-- /us/wv/code/t31B/s31B-14-107/23/B: Section 31B-14-803 does not exist in article 14. -/
-noncomputable def f_2b1e72b070f8 : Fault := { id := "2b1e72b070f8", kind := .danglingRef, site := ⟨States.WV.Code.T31B.«s31B-14-107», "23/B", some 24⟩, words := "§31B-14-803(b)(2)", evidence := .notAmong "14-803" "/us/wv/code/t31B/s31B-" States.WV.Code.T31B.Idx.index 0 1, note := "Section 31B-14-803 does not exist in article 14." }
-/-- /us/wv/code/t11/s11-15A-1/b/24/A: Article 15 of chapter 31D begins at §31D-15-1501, not §31D-15-1. -/
-noncomputable def f_5ca263f1aa4b : Fault := { id := "5ca263f1aa4b", kind := .danglingRef, site := ⟨States.WV.Code.T11.«s11-15A-1», "b/24/A", some 47⟩, words := "§31D-15-1", evidence := .notAmong "15-1" "/us/wv/code/t31D/s31D-" States.WV.Code.T31D.Idx.index 0 1, note := "Article 15 of chapter 31D begins at §31D-15-1501, not §31D-15-1." }
-/-- /us/wv/code/t11/s11-15A-1/b/24/B: Article 15 of chapter 31D begins at §31D-15-1501, not §31D-15-1. -/
-noncomputable def f_5d9e3f34bd44 : Fault := { id := "5d9e3f34bd44", kind := .danglingRef, site := ⟨States.WV.Code.T11.«s11-15A-1», "b/24/B", some 48⟩, words := "§31D-15-1", evidence := .notAmong "15-1" "/us/wv/code/t31D/s31D-" States.WV.Code.T31D.Idx.index 0 1, note := "Article 15 of chapter 31D begins at §31D-15-1501, not §31D-15-1." }
-/-- /us/wv/code/t60/s60-7-8h/a: Article 1 of Chapter 31E starts at §31E-1-101, not §31E-1-1. -/
-noncomputable def f_e845493ce365 : Fault := { id := "e845493ce365", kind := .danglingRef, site := ⟨States.WV.Code.T60.«s60-7-8h», "a", some 0⟩, words := "§31E-1-1", evidence := .notAmong "1-1" "/us/wv/code/t31E/s31E-" States.WV.Code.T31E.Idx.index 0 1, note := "Article 1 of Chapter 31E starts at §31E-1-101, not §31E-1-1." }
-/-- /us/wv/code/t60/s60-7-8h/b/_1: Article 1 of Chapter 31E starts at §31E-1-101, not §31E-1-1. -/
-noncomputable def f_120961fd8276 : Fault := { id := "120961fd8276", kind := .danglingRef, site := ⟨States.WV.Code.T60.«s60-7-8h», "b/_1", some 2⟩, words := "§31E-1-1", evidence := .notAmong "1-1" "/us/wv/code/t31E/s31E-" States.WV.Code.T31E.Idx.index 0 1, note := "Article 1 of Chapter 31E starts at §31E-1-101, not §31E-1-1." }
-/-- /us/wv/code/t11/s11-15A-1/b/24/A: Article 14 of chapter 31E begins at §31E-14-1401, not §31E-14-1. -/
-noncomputable def f_8f4236304163 : Fault := { id := "8f4236304163", kind := .danglingRef, site := ⟨States.WV.Code.T11.«s11-15A-1», "b/24/A", some 47⟩, words := "§31E-14-1", evidence := .notAmong "14-1" "/us/wv/code/t31E/s31E-" States.WV.Code.T31E.Idx.index 0 1, note := "Article 14 of chapter 31E begins at §31E-14-1401, not §31E-14-1." }
-/-- /us/wv/code/t11/s11-15A-1/b/24/B: Article 14 of chapter 31E begins at §31E-14-1401, not §31E-14-1. -/
-noncomputable def f_c96d24f64088 : Fault := { id := "c96d24f64088", kind := .danglingRef, site := ⟨States.WV.Code.T11.«s11-15A-1», "b/24/B", some 48⟩, words := "§31E-14-1", evidence := .notAmong "14-1" "/us/wv/code/t31E/s31E-" States.WV.Code.T31E.Idx.index 0 1, note := "Article 14 of chapter 31E begins at §31E-14-1401, not §31E-14-1." }
-/-- /us/wv/code/t47/s47-9A-4/b: Citation omits 'article four' needed to identify §31E-4-401. -/
-noncomputable def f_d2c9040550c2 : Fault := { id := "d2c9040550c2", kind := .danglingRef, site := ⟨States.WV.Code.T47.«s47-9A-4», "b", some 1⟩, words := "section four hundred one", evidence := .notAmong "9A-401" "/us/wv/code/t31E/s31E-" States.WV.Code.T31E.Idx.index 1 0, note := "Citation omits 'article four' needed to identify §31E-4-401." }
-/-- /us/wv/code/t31G/s31G-1A-3/g: Section 31G-1A-13 does not exist in article 1A of chapter 31G. -/
-noncomputable def f_85fb639c9e9b : Fault := { id := "85fb639c9e9b", kind := .danglingRef, site := ⟨States.WV.Code.T31G.«s31G-1A-3», "g", some 14⟩, words := "§31G-1A-13", evidence := .notAmong "1A-13" "/us/wv/code/t31G/s31G-" States.WV.Code.T31G.Idx.index 0 1, note := "Section 31G-1A-13 does not exist in article 1A of chapter 31G." }
-/-- /us/wv/code/t31G/s31G-1A-3/d/3: Section 31G-1A-9 does not exist in article 1A of chapter 31G. -/
-noncomputable def f_408a1847dcb0 : Fault := { id := "408a1847dcb0", kind := .danglingRef, site := ⟨States.WV.Code.T31G.«s31G-1A-3», "d/3", some 10⟩, words := "§31G-1A-9", evidence := .notAmong "1A-9" "/us/wv/code/t31G/s31G-" States.WV.Code.T31G.Idx.index 0 1, note := "Section 31G-1A-9 does not exist in article 1A of chapter 31G." }
-/-- /us/wv/code/t32B/s32B-2-3/a/2/F: Section 32B-3-1a does not exist in article 3 of chapter 32B. -/
-noncomputable def f_508d4613bf26 : Fault := { id := "508d4613bf26", kind := .danglingRef, site := ⟨States.WV.Code.T32B.«s32B-2-3», "a/2/F", some 8⟩, words := "section one-a", evidence := .notAmong "3-1a" "/us/wv/code/t32B/s32B-" States.WV.Code.T32B.Idx.index 0 1, note := "Section 32B-3-1a does not exist in article 3 of chapter 32B." }
-/-- /us/wv/code/t32B/s32B-2-3/a/2/F: Section 32B-3-1b does not exist in article 3 of chapter 32B. -/
-noncomputable def f_c46fdab84c2e : Fault := { id := "c46fdab84c2e", kind := .danglingRef, site := ⟨States.WV.Code.T32B.«s32B-2-3», "a/2/F", some 8⟩, words := "one-b", evidence := .notAmong "3-1b" "/us/wv/code/t32B/s32B-" States.WV.Code.T32B.Idx.index 0 1, note := "Section 32B-3-1b does not exist in article 3 of chapter 32B." }
-/-- /us/wv/code/t32B/s32B-2-2/a/4: Section 32B-3-8 does not exist in article 3 of chapter 32B. -/
-noncomputable def f_5aff2e58f087 : Fault := { id := "5aff2e58f087", kind := .danglingRef, site := ⟨States.WV.Code.T32B.«s32B-2-2», "a/4", some 4⟩, words := "section eight", evidence := .notAmong "3-8" "/us/wv/code/t32B/s32B-" States.WV.Code.T32B.Idx.index 0 1, note := "Section 32B-3-8 does not exist in article 3 of chapter 32B." }
-/-- /us/wv/code/t32B/s32B-4-2/d: Section 32B-4-11 does not exist; judicial review is in section 32B-2-11. -/
-noncomputable def f_a23efab95e84 : Fault := { id := "a23efab95e84", kind := .danglingRef, site := ⟨States.WV.Code.T32B.«s32B-4-2», "d", some 3⟩, words := "section eleven", evidence := .notAmong "4-11" "/us/wv/code/t32B/s32B-" States.WV.Code.T32B.Idx.index 0 1, note := "Section 32B-4-11 does not exist; judicial review is in section 32B-2-11." }
-/-- /us/wv/code/t33/s33-12-2/e: W. Va. Code §33-1-12b no longer exists. -/
-noncomputable def f_e317083e40d3 : Fault := { id := "e317083e40d3", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-12-2», "e", some 4⟩, words := "section twelve-b", evidence := .notAmong "1-12b" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 0 1, note := "W. Va. Code §33-1-12b no longer exists." }
-/-- /us/wv/code/t46A/s46A-6F-210: Section 33-12-1 has no subsection (a). -/
-noncomputable def f_e7aa085041cf : Fault := { id := "e7aa085041cf", kind := .danglingRef, site := ⟨States.WV.Code.T46A.«s46A-6F-210», "", none⟩, words := "subsection (a), section one", evidence := .missing States.WV.Code.T33.«s33-12-1» "a", note := "Section 33-12-1 has no subsection (a)." }
-/-- /us/wv/code/t33/s33-3-13/b: §33-12-2a no longer exists; article 12 was rewritten and continuing education moved. -/
-noncomputable def f_7edd1592edb4 : Fault := { id := "7edd1592edb4", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-3-13», "b", some 1⟩, words := "section two-a", evidence := .notAmong "12-2a" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 0 1, note := "§33-12-2a no longer exists; article 12 was rewritten and continuing education moved." }
-/-- /us/wv/code/t46A/s46A-6M-5/a: Section 33-12B-1e does not exist in article 12B. -/
-noncomputable def f_535962a7e5c5 : Fault := { id := "535962a7e5c5", kind := .danglingRef, site := ⟨States.WV.Code.T46A.«s46A-6M-5», "a", some 0⟩, words := "section one-e", evidence := .notAmong "12B-1e" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 0 1, note := "Section 33-12B-1e does not exist in article 12B." }
-/-- /us/wv/code/t33/s33-12C-12/b: Subsection (c) of §33-12C-5 has no subdivision (4). -/
-noncomputable def f_5cbb425b1773 : Fault := { id := "5cbb425b1773", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-12C-12», "b", some 1⟩, words := "subdivision (4), subsection (c), section five", evidence := .missing States.WV.Code.T33.«s33-12C-5» "c/4", note := "Subsection (c) of §33-12C-5 has no subdivision (4)." }
-/-- /us/wv/code/t33/s33-12C-7/e: Subsection (e) of §33-12C-7 has no subdivision (4). -/
-noncomputable def f_0138e778a8c7 : Fault := { id := "0138e778a8c7", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-12C-7», "e", some 13⟩, words := "subdivision (4) of this subsection", evidence := .missing States.WV.Code.T33.«s33-12C-7» "e/4", note := "Subsection (e) of §33-12C-7 has no subdivision (4)." }
-/-- /us/wv/code/t33/s33-13C-11/a/3/A: Paragraph (C) of §33-13C-2(13) has no subparagraph (iv). -/
-noncomputable def f_ac1ade48dab5 : Fault := { id := "ac1ade48dab5", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-13C-11», "a/3/A", some 10⟩, words := "subparagraph (iv), paragraph (C), subdivision (13), section two", evidence := .missing States.WV.Code.T33.«s33-13C-2» "13/C/iv", note := "Paragraph (C) of §33-13C-2(13) has no subparagraph (iv)." }
-/-- /us/wv/code/t33/s33-16F-7/a: §33-16F-11 does not exist. -/
-noncomputable def f_a23af7846c42 : Fault := { id := "a23af7846c42", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-16F-7», "a", some 0⟩, words := "section eleven", evidence := .notAmong "16F-11" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 1 1, note := "§33-16F-11 does not exist." }
-/-- /us/wv/code/t33/s33-16F-7/b: §33-16F-11 does not exist. -/
-noncomputable def f_e76a433f6966 : Fault := { id := "e76a433f6966", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-16F-7», "b", some 1⟩, words := "section eleven", evidence := .notAmong "16F-11" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 1 1, note := "§33-16F-11 does not exist." }
-/-- /us/wv/code/t33/s33-25A-9/d: §33-25A-3(1) has no paragraph (c). -/
-noncomputable def f_31db41a9544b : Fault := { id := "31db41a9544b", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-25A-9», "d", some 7⟩, words := "§33-25A-3(1)(c)", evidence := .missing States.WV.Code.T33.«s33-25A-3» "1/c", note := "§33-25A-3(1) has no paragraph (c)." }
-/-- /us/wv/code/t33/s33-25A-18/1/d: §33-25A-4 has numbered subdivisions (1)-(4), no subsection (l). -/
-noncomputable def f_bcb16874d03f : Fault := { id := "bcb16874d03f", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-25A-18», "1/d", some 4⟩, words := "subsection (l), section four", evidence := .missing States.WV.Code.T33.«s33-25A-4» "l", note := "§33-25A-4 has numbered subdivisions (1)-(4), no subsection (l)." }
-/-- /us/wv/code/t33/s33-27-3a/b/2/A: §33-27-2 uses numbered subdivisions (1)-(16), no subsection (c). -/
-noncomputable def f_c6c955955c0e : Fault := { id := "c6c955955c0e", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-27-3a», "b/2/A", some 6⟩, words := "subsection (c), section two", evidence := .missing States.WV.Code.T33.«s33-27-2» "c", note := "§33-27-2 uses numbered subdivisions (1)-(16), no subsection (c)." }
-/-- /us/wv/code/t33/s33-27-3/a/3: §33-27-3a(e) has only (i) and (ii), no subdivision (3). -/
-noncomputable def f_fed357fdf9b1 : Fault := { id := "fed357fdf9b1", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-27-3», "a/3", some 3⟩, words := "subdivision (3), subsection (e), section three-a", evidence := .missing States.WV.Code.T33.«s33-27-3a» "e/3", note := "§33-27-3a(e) has only (i) and (ii), no subdivision (3)." }
-/-- /us/wv/code/t33/s33-2-21a/e/3: Section 33-3-13b does not exist; the Insurance Commission Fund is in section 33-3-13. -/
-noncomputable def f_8599b0c7ba39 : Fault := { id := "8599b0c7ba39", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-2-21a», "e/3", some 9⟩, words := "§33-3-13b", evidence := .notAmong "3-13b" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 3 1, note := "Section 33-3-13b does not exist; the Insurance Commission Fund is in section 33-3-13." }
-/-- /us/wv/code/t33/s33-33-6/l/2: §33-33-6(l) lacks subdivision (1) despite (l)(2) citing it. -/
-noncomputable def f_f52a6c38278a : Fault := { id := "f52a6c38278a", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-33-6», "l/2", some 39⟩, words := "subdivision (1) of this subsection", evidence := .missing States.WV.Code.T33.«s33-33-6» "l/1", note := "§33-33-6(l) lacks subdivision (1) despite (l)(2) citing it." }
-/-- /us/wv/code/t5/s5-16-7g/f: Section 33-53-1 has no subsection (k). -/
-noncomputable def f_951648930e65 : Fault := { id := "951648930e65", kind := .danglingRef, site := ⟨States.WV.Code.T5.«s5-16-7g», "f", some 8⟩, words := "§33-53-1(k)", evidence := .missing States.WV.Code.T33.«s33-53-1» "k", note := "Section 33-53-1 has no subsection (k)." }
-/-- /us/wv/code/t33/s33-6C-4/c/4: Section 33-6C-39 does not exist in article 6C of chapter 33. -/
-noncomputable def f_d7207a5e6c52 : Fault := { id := "d7207a5e6c52", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-6C-4», "c/4", some 6⟩, words := "section thirty-nine", evidence := .notAmong "6C-39" "/us/wv/code/t33/s33-" States.WV.Code.T33.Idx.index 5 1, note := "Section 33-6C-39 does not exist in article 6C of chapter 33." }
-/-- /us/wv/code/t33/s33-8-12/a/1/C: §33-8-16 has subsections (a) and (b), not direct subdivision (4). -/
-noncomputable def f_1a58ec7d8a4d : Fault := { id := "1a58ec7d8a4d", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-8-12», "a/1/C", some 6⟩, words := "subdivision (4), section sixteen", evidence := .missing States.WV.Code.T33.«s33-8-16» "4", note := "§33-8-16 has subsections (a) and (b), not direct subdivision (4)." }
-/-- /us/wv/code/t33/s33-8-12/b/2: §33-8-16 has subsections (a) and (b), not direct subdivision (4). -/
-noncomputable def f_4850c9b879f2 : Fault := { id := "4850c9b879f2", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-8-12», "b/2", some 10⟩, words := "subdivision (4), section sixteen", evidence := .missing States.WV.Code.T33.«s33-8-16» "4", note := "§33-8-16 has subsections (a) and (b), not direct subdivision (4)." }
-/-- /us/wv/code/t33/s33-8-14/a: Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4). -/
-noncomputable def f_6e13774b1c1c : Fault := { id := "6e13774b1c1c", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-8-14», "a", some 0⟩, words := "subdivision (4), section five", evidence := .missing States.WV.Code.T33.«s33-8-5» "4", note := "Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4)." }
-/-- /us/wv/code/t33/s33-8-2/_2/H: Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4). -/
-noncomputable def f_84cffda86f77 : Fault := { id := "84cffda86f77", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-8-2», "_2/H", some 51⟩, words := "subdivision (4), section five", evidence := .missing States.WV.Code.T33.«s33-8-5» "4", note := "Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4)." }
-/-- /us/wv/code/t33/s33-8-28/a: Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4). -/
-noncomputable def f_87fde0f4a347 : Fault := { id := "87fde0f4a347", kind := .danglingRef, site := ⟨States.WV.Code.T33.«s33-8-28», "a", some 0⟩, words := "subdivision (4), section five", evidence := .missing States.WV.Code.T33.«s33-8-5» "4", note := "Section 33-8-5 has subsections (a)-(e), not a top-level subdivision (4)." }
-/-- /us/wv/code/t36/s36-13-26/b/1/C: Reads 'subdivision (A) ... of this paragraph' instead of 'paragraph (A) ... of this subdivision'. -/
-noncomputable def f_3f8c31ce416f : Fault := { id := "3f8c31ce416f", kind := .danglingRef, site := ⟨States.WV.Code.T36.«s36-13-26», "b/1/C", some 5⟩, words := "subdivision (A) or (B) of this paragraph", evidence := .missing States.WV.Code.T36.«s36-13-26» "b/1/C/A", note := "Reads 'subdivision (A) ... of this paragraph' instead of 'paragraph (A) ... of this subdivision'." }
-/-- /us/wv/code/t36/s36-13-26/b/1/C: Reads 'subdivision ... (B) of this paragraph' instead of 'paragraph ... (B) of this subdivision'. -/
-noncomputable def f_c2dabe5e1984 : Fault := { id := "c2dabe5e1984", kind := .danglingRef, site := ⟨States.WV.Code.T36.«s36-13-26», "b/1/C", some 5⟩, words := "subdivision (A) or (B) of this paragraph", evidence := .missing States.WV.Code.T36.«s36-13-26» "b/1/C/B", note := "Reads 'subdivision ... (B) of this paragraph' instead of 'paragraph ... (B) of this subdivision'." }
-/-- /us/wv/code/t36/s36-8-9/b/2: Reads 'subsection (a) of this subsection' instead of 'of this section'. -/
-noncomputable def f_02ee19e22910 : Fault := { id := "02ee19e22910", kind := .danglingRef, site := ⟨States.WV.Code.T36.«s36-8-9», "b/2", some 15⟩, words := "subsection (a) of this subsection", evidence := .missing States.WV.Code.T36.«s36-8-9» "b/a", note := "Reads 'subsection (a) of this subsection' instead of 'of this section'." }
-/-- /us/wv/code/t37C/s37C-1-1/a/7: §37B-1-1 has no subsection (a) or subdivision (a)(1). -/
-noncomputable def f_e2fcdc4e51ba : Fault := { id := "e2fcdc4e51ba", kind := .danglingRef, site := ⟨States.WV.Code.T37C.«s37C-1-1», "a/7", some 7⟩, words := "§37B-1-1(a)(1)", evidence := .missing States.WV.Code.T37B.«s37B-1-1» "a/1", note := "§37B-1-1 has no subsection (a) or subdivision (a)(1)." }
-/-- /us/wv/code/t37C/s37C-1-1/a/5: Section 37B-1-1 has no subsections or subdivision (a)(6). -/
-noncomputable def f_83bb78ce40c3 : Fault := { id := "83bb78ce40c3", kind := .danglingRef, site := ⟨States.WV.Code.T37C.«s37C-1-1», "a/5", some 5⟩, words := "§37B-1-1(a)(6)", evidence := .missing States.WV.Code.T37B.«s37B-1-1» "a/6", note := "Section 37B-1-1 has no subsections or subdivision (a)(6)." }
-/-- /us/wv/code/t37C/s37C-1-1/a/8: Section 37B-1-1 has no subsections or subdivision (a)(6). -/
-noncomputable def f_864c375a854c : Fault := { id := "864c375a854c", kind := .danglingRef, site := ⟨States.WV.Code.T37C.«s37C-1-1», "a/8", some 8⟩, words := "§37B-1-1(a)(6)", evidence := .missing States.WV.Code.T37B.«s37B-1-1» "a/6", note := "Section 37B-1-1 has no subsections or subdivision (a)(6)." }
-/-- /us/wv/code/t37C/s37C-1-1/a/9: Section 37B-1-1 has no subsections or subdivision (a)(6). -/
-noncomputable def f_cef0ddcc8352 : Fault := { id := "cef0ddcc8352", kind := .danglingRef, site := ⟨States.WV.Code.T37C.«s37C-1-1», "a/9", some 9⟩, words := "§37B-1-1(a)(6)", evidence := .missing States.WV.Code.T37B.«s37B-1-1» "a/6", note := "Section 37B-1-1 has no subsections or subdivision (a)(6)." }
-/-- /us/wv/code/t38/s38-10-4/e: Refers to "subdivision (a) of this subsection" when (a) and (e) are top-level subdivisions of the section. -/
-noncomputable def f_bbca36f1d289 : Fault := { id := "bbca36f1d289", kind := .danglingRef, site := ⟨States.WV.Code.T38.«s38-10-4», "e", some 4⟩, words := "subdivision (a) of this subsection", evidence := .missing States.WV.Code.T38.«s38-10-4» "e/a", note := "Refers to \"subdivision (a) of this subsection\" when (a) and (e) are top-level subdivisions of the section." }
-/-- /us/wv/code/t38/s38-14-5/b/4/B: Paragraph (b)(4)(B) has no subparagraph (ii); likely meant paragraph (A). -/
-noncomputable def f_a4fa5c07da31 : Fault := { id := "a4fa5c07da31", kind := .danglingRef, site := ⟨States.WV.Code.T38.«s38-14-5», "b/4/B", some 22⟩, words := "subparagraph (ii) or (iii) of this paragraph", evidence := .missing States.WV.Code.T38.«s38-14-5» "b/4/B/ii", note := "Paragraph (b)(4)(B) has no subparagraph (ii); likely meant paragraph (A)." }
-/-- /us/wv/code/t38/s38-14-5/b/4/B: Paragraph (b)(4)(B) has no subparagraph (iii); likely meant paragraph (A). -/
-noncomputable def f_aaf9d109d704 : Fault := { id := "aaf9d109d704", kind := .danglingRef, site := ⟨States.WV.Code.T38.«s38-14-5», "b/4/B", some 22⟩, words := "subparagraph (ii) or (iii) of this paragraph", evidence := .missing States.WV.Code.T38.«s38-14-5» "b/4/B/iii", note := "Paragraph (b)(4)(B) has no subparagraph (iii); likely meant paragraph (A)." }
-/-- /us/wv/code/t39/s39-1-2/b/2: Transfer on death deeds are in §36-12-1 et seq., not §39-12-1. -/
-noncomputable def f_2283b22ac048 : Fault := { id := "2283b22ac048", kind := .danglingRef, site := ⟨States.WV.Code.T39.«s39-1-2», "b/2", some 3⟩, words := "§39-12-1", evidence := .notAmong "12-1" "/us/wv/code/t39/s39-" States.WV.Code.T39.Idx.index 0 1, note := "Transfer on death deeds are in §36-12-1 et seq., not §39-12-1." }
-/-- /us/wv/code/t39/s39-4-15/c/4: §39-4-5 does not exist. -/
-noncomputable def f_02084c1682d0 : Fault := { id := "02084c1682d0", kind := .danglingRef, site := ⟨States.WV.Code.T39.«s39-4-15», "c/4", some 13⟩, words := "sections five", evidence := .notAmong "4-5" "/us/wv/code/t39/s39-" States.WV.Code.T39.Idx.index 0 1, note := "§39-4-5 does not exist." }
-/-- /us/wv/code/t39/s39-4-15/d: §39-4-5 does not exist. -/
-noncomputable def f_270186afd0b6 : Fault := { id := "270186afd0b6", kind := .danglingRef, site := ⟨States.WV.Code.T39.«s39-4-15», "d", some 14⟩, words := "five", evidence := .notAmong "4-5" "/us/wv/code/t39/s39-" States.WV.Code.T39.Idx.index 0 1, note := "§39-4-5 does not exist." }
-/-- /us/wv/code/t39A/s39A-1-10/4: Refers to "this subsection" when (2) and (4) are top-level subdivisions of the section. -/
-noncomputable def f_8b0f60b77b94 : Fault := { id := "8b0f60b77b94", kind := .danglingRef, site := ⟨States.WV.Code.T39A.«s39A-1-10», "4", some 8⟩, words := "Subdivisions (2) and (3) of this subsection", evidence := .missing States.WV.Code.T39A.«s39A-1-10» "4/2", note := "Refers to \"this subsection\" when (2) and (4) are top-level subdivisions of the section." }
-/-- /us/wv/code/t39A/s39A-1-10/4: Refers to "this subsection" when (3) and (4) are top-level subdivisions of the section. -/
-noncomputable def f_61abe786f9b4 : Fault := { id := "61abe786f9b4", kind := .danglingRef, site := ⟨States.WV.Code.T39A.«s39A-1-10», "4", some 8⟩, words := "Subdivisions (2) and (3) of this subsection", evidence := .missing States.WV.Code.T39A.«s39A-1-10» "4/3", note := "Refers to \"this subsection\" when (3) and (4) are top-level subdivisions of the section." }
-/-- /us/wv/code/t39A/s39A-2-1/4/A: Refers to "this subsection" when (2) and (4) are top-level subdivisions of the section. -/
-noncomputable def f_8c292e1cb54c : Fault := { id := "8c292e1cb54c", kind := .danglingRef, site := ⟨States.WV.Code.T39A.«s39A-2-1», "4/A", some 16⟩, words := "subparagraph (ii), paragraph (A), subdivision (2) of this subsection", evidence := .missing States.WV.Code.T39A.«s39A-2-1» "4/2/A/ii", note := "Refers to \"this subsection\" when (2) and (4) are top-level subdivisions of the section." }
-/-- /us/wv/code/t4/s4-13A-3/b: Section 4-13A-6 has no subsection (a); it is subdivided directly into (1)-(7). -/
-noncomputable def f_cc33e8b94714 : Fault := { id := "cc33e8b94714", kind := .danglingRef, site := ⟨States.WV.Code.T4.«s4-13A-3», "b", some 1⟩, words := "§4-13A-6(a)(1)", evidence := .missing States.WV.Code.T4.«s4-13A-6» "a/1", note := "Section 4-13A-6 has no subsection (a); it is subdivided directly into (1)-(7)." }
-/-- /us/wv/code/t40/s40-1A-8/e: §40-1A-5(a) has no subdivision (2). -/
-noncomputable def f_d0a2d96ad5e8 : Fault := { id := "d0a2d96ad5e8", kind := .danglingRef, site := ⟨States.WV.Code.T40.«s40-1A-8», "e", some 9⟩, words := "§40-1A-5(a)(2)", evidence := .missing States.WV.Code.T40.«s40-1A-5» "a/2", note := "§40-1A-5(a) has no subdivision (2)." }
-/-- /us/wv/code/t40/s40-1A-6/b: Refers to "subdivision (a) of this subsection" when (a) and (b) are subdivisions of the section. -/
-noncomputable def f_76fd9381e7bb : Fault := { id := "76fd9381e7bb", kind := .danglingRef, site := ⟨States.WV.Code.T40.«s40-1A-6», "b", some 3⟩, words := "subdivision (a) of this subsection", evidence := .missing States.WV.Code.T40.«s40-1A-6» "b/a", note := "Refers to \"subdivision (a) of this subsection\" when (a) and (b) are subdivisions of the section." }
-/-- /us/wv/code/t40/s40-1A-6/c: Refers to "subdivision (a) of this subsection" when (a) and (c) are subdivisions of the section. -/
-noncomputable def f_3fb36c6a6f4b : Fault := { id := "3fb36c6a6f4b", kind := .danglingRef, site := ⟨States.WV.Code.T40.«s40-1A-6», "c", some 4⟩, words := "subdivision (a) of this subsection", evidence := .missing States.WV.Code.T40.«s40-1A-6» "c/a", note := "Refers to \"subdivision (a) of this subsection\" when (a) and (c) are subdivisions of the section." }
-/-- /us/wv/code/t44D/s44D-8A-810/b: Typo for §44D-8A-811; Chapter 44A has no Article 8A. -/
-noncomputable def f_f412e7fd7d1f : Fault := { id := "f412e7fd7d1f", kind := .danglingRef, site := ⟨States.WV.Code.T44D.«s44D-8A-810», "b", some 3⟩, words := "§44A-8A-811", evidence := .notAmong "8A-811" "/us/wv/code/t44A/s44A-" States.WV.Code.T44A.Idx.index 1 0, note := "Typo for §44D-8A-811; Chapter 44A has no Article 8A." }
-/-- /us/wv/code/t44B/s44B-4-413/a: Section 104 is in Article 1 (§44B-1-104), not Article 4 ('of this article'). -/
-noncomputable def f_9c4786cb25ab : Fault := { id := "9c4786cb25ab", kind := .danglingRef, site := ⟨States.WV.Code.T44B.«s44B-4-413», "a", some 0⟩, words := "section one hundred four", evidence := .notAmong "4-104" "/us/wv/code/t44B/s44B-" States.WV.Code.T44B.Idx.index 0 1, note := "Section 104 is in Article 1 (§44B-1-104), not Article 4 ('of this article')." }
-/-- /us/wv/code/t44B/s44B-4-408/a: Section 104 is in Article 1 (§44B-1-104), not Article 4 ('of this article'). -/
-noncomputable def f_b5b12ccac7b3 : Fault := { id := "b5b12ccac7b3", kind := .danglingRef, site := ⟨States.WV.Code.T44B.«s44B-4-408», "a", some 0⟩, words := "subsection (c), section one hundred four", evidence := .notAmong "4-104" "/us/wv/code/t44B/s44B-" States.WV.Code.T44B.Idx.index 0 1, note := "Section 104 is in Article 1 (§44B-1-104), not Article 4 ('of this article')." }
-/-- /us/wv/code/t44/s44-5B-4/b: Typo for §44-5B-3(a); Chapter 44B has no Article 5B. -/
-noncomputable def f_36e17f766382 : Fault := { id := "36e17f766382", kind := .danglingRef, site := ⟨States.WV.Code.T44.«s44-5B-4», "b", some 1⟩, words := "§44B-5B-3(a)", evidence := .notAmong "5B-3" "/us/wv/code/t44B/s44B-" States.WV.Code.T44B.Idx.index 0 1, note := "Typo for §44-5B-3(a); Chapter 44B has no Article 5B." }
+/-- /us/wv/admin/t146/s146CSR5-13/4: Section 15 does not exist in 146CSR5. -/
+noncomputable def f_081d2d8b24d3 : Fault := { id := "081d2d8b24d3", kind := .danglingRef, site := ⟨States.WV.Admin.T146.«s146CSR5-13», "4", some 7⟩, words := "15.2", evidence := .notAmong "146CSR5-15" "/us/wv/admin/t146/s" States.WV.Admin.T146.Idx.index 0 1, note := "Section 15 does not exist in 146CSR5." }
+/-- /us/wv/admin/t148/s148CSR1-6/4/4/b/2: Section 6.4 of 148CSR1 uses numeric subdivisions 6.4.1-6.4.5, not 6.4.d.2.A. -/
+noncomputable def f_774079aa977a : Fault := { id := "774079aa977a", kind := .danglingRef, site := ⟨States.WV.Admin.T148.«s148CSR1-6», "4/4/b/2", some 43⟩, words := "Paragraph 6.4.d.2.A", evidence := .missing States.WV.Admin.T148.«s148CSR1-6» "4/d/2/A", note := "Section 6.4 of 148CSR1 uses numeric subdivisions 6.4.1-6.4.5, not 6.4.d.2.A." }
+/-- /us/wv/admin/t148/s148CSR1-6/5/4: Section 6.5 of 148CSR1 uses numeric subdivisions 6.5.1-6.5.4, not 6.5.a. -/
+noncomputable def f_01570735df22 : Fault := { id := "01570735df22", kind := .danglingRef, site := ⟨States.WV.Admin.T148.«s148CSR1-6», "5/4", some 55⟩, words := "Subsection 6.5.a", evidence := .missing States.WV.Admin.T148.«s148CSR1-6» "5/a", note := "Section 6.5 of 148CSR1 uses numeric subdivisions 6.5.1-6.5.4, not 6.5.a." }
+/-- /us/wv/code/t15/s15-2-51/c: Typo '149 CSR 215' for 149 CSR 2 (Law Enforcement Training Standards), Section 15.3. -/
+noncomputable def f_3a93d2123e54 : Fault := { id := "3a93d2123e54", kind := .danglingRef, site := ⟨States.WV.Code.T15.«s15-2-51», "c", some 5⟩, words := "149 CSR 215, Section 15.3", evidence := .notAmong "149CSR215-15" "/us/wv/admin/t149/s" States.WV.Admin.T149.Idx.index 0 1, note := "Typo '149 CSR 215' for 149 CSR 2 (Law Enforcement Training Standards), Section 15.3." }
+/-- /us/wv/admin/t15/s15CSR7-5/4: Subsection 5.2 has numbered subdivisions 5.2.1–5.2.20, not lettered 5.2.m. -/
+noncomputable def f_4ef3877f6696 : Fault := { id := "4ef3877f6696", kind := .danglingRef, site := ⟨States.WV.Admin.T15.«s15CSR7-5», "4", some 49⟩, words := "subsection 5.2.m", evidence := .missing States.WV.Admin.T15.«s15CSR7-5» "2/m", note := "Subsection 5.2 has numbered subdivisions 5.2.1–5.2.20, not lettered 5.2.m." }
+/-- /us/wv/admin/t150/s150CSR27-8/2/c: Subsection 9.1.a does not exist in 150CSR27-9. -/
+noncomputable def f_1592e061ae66 : Fault := { id := "1592e061ae66", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR27-8», "2/c", some 6⟩, words := "subsection 9.1.a", evidence := .missing States.WV.Admin.T150.«s150CSR27-9» "1/a", note := "Subsection 9.1.a does not exist in 150CSR27-9." }
+/-- /us/wv/admin/t150/s150CSR27-8/2/d: Subsection 9.1.b does not exist in 150CSR27-9. -/
+noncomputable def f_3bed80fa2807 : Fault := { id := "3bed80fa2807", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR27-8», "2/d", some 7⟩, words := "subsection 9.1.b", evidence := .missing States.WV.Admin.T150.«s150CSR27-9» "1/b", note := "Subsection 9.1.b does not exist in 150CSR27-9." }
+/-- /us/wv/admin/t150/s150CSR33-8/1/10/5/4/f/f/g/c: Section 4.2.4 does not exist in 150CSR33-4. -/
+noncomputable def f_1163734aa5e0 : Fault := { id := "1163734aa5e0", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR33-8», "1/10/5/4/f/f/g/c", some 41⟩, words := "Section 4.2.4", evidence := .missing States.WV.Admin.T150.«s150CSR33-4» "2/4", note := "Section 4.2.4 does not exist in 150CSR33-4." }
+/-- /us/wv/admin/t150/s150CSR35-1/6/a: 150CSR5-1 only has subsections 1 through 5; 1.7 does not exist. -/
+noncomputable def f_c15545c9233c : Fault := { id := "c15545c9233c", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR35-1», "6/a", some 10⟩, words := "150CSR5-1.7", evidence := .missing States.WV.Admin.T150.«s150CSR5-1» "7", note := "150CSR5-1 only has subsections 1 through 5; 1.7 does not exist." }
+/-- /us/wv/admin/t150/s150CSR35-2/1: 150CSR5-2 only has subsection 1; 2.6 does not exist. -/
+noncomputable def f_7c1250d6cfdb : Fault := { id := "7c1250d6cfdb", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR35-2», "1", some 0⟩, words := "150CSR5-2.6", evidence := .missing States.WV.Admin.T150.«s150CSR5-2» "6", note := "150CSR5-2 only has subsection 1; 2.6 does not exist." }
+/-- /us/wv/admin/t150/s150CSR6-2/2/g: Cites 150CSR6-2.f.2., omitting the numeric subsection level under section 2. -/
+noncomputable def f_d9ade23293b1 : Fault := { id := "d9ade23293b1", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR6-2», "2/g", some 73⟩, words := "150CSR6-2.f.2", evidence := .missing States.WV.Admin.T150.«s150CSR6-2» "f/2", note := "Cites 150CSR6-2.f.2., omitting the numeric subsection level under section 2." }
+/-- /us/wv/admin/t150/s150CSR6-2/3/a: Cites 150CSR6-2.f.5., omitting the numeric subsection level under section 2. -/
+noncomputable def f_a8c9a7147b17 : Fault := { id := "a8c9a7147b17", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR6-2», "3/a", some 76⟩, words := "150CSR6-2.f.5", evidence := .missing States.WV.Admin.T150.«s150CSR6-2» "f/5", note := "Cites 150CSR6-2.f.5., omitting the numeric subsection level under section 2." }
+/-- /us/wv/admin/t150/s150CSR6-15/6/d/3/3: Cites 150CSR6-6.c.1., omitting the numeric subsection level under section 6. -/
+noncomputable def f_03e557084882 : Fault := { id := "03e557084882", kind := .danglingRef, site := ⟨States.WV.Admin.T150.«s150CSR6-15», "6/d/3/3", some 115⟩, words := "150CSR6-6.c.1", evidence := .missing States.WV.Admin.T150.«s150CSR6-6» "c/1", note := "Cites 150CSR6-6.c.1., omitting the numeric subsection level under section 6." }
+/-- /us/wv/admin/t153/s153CSR29-4/6: Subdivision 7.1.2 does not exist; 7.1 has a, b, and 3. -/
+noncomputable def f_dfd5fe776b8a : Fault := { id := "dfd5fe776b8a", kind := .danglingRef, site := ⟨States.WV.Admin.T153.«s153CSR29-4», "6", some 7⟩, words := "subdivision 7.1.2", evidence := .missing States.WV.Admin.T153.«s153CSR29-7» "1/2", note := "Subdivision 7.1.2 does not exist; 7.1 has a, b, and 3." }
+/-- /us/wv/admin/t153/s153CSR45-2/8: 153CSR45-11.2 uses numbers (1-3), not letters (c). -/
+noncomputable def f_89c2013c81ea : Fault := { id := "89c2013c81ea", kind := .danglingRef, site := ⟨States.WV.Admin.T153.«s153CSR45-2», "8", some 7⟩, words := "subsection 11.2.c", evidence := .missing States.WV.Admin.T153.«s153CSR45-11» "2/c", note := "153CSR45-11.2 uses numbers (1-3), not letters (c)." }
+/-- /us/wv/admin/t157/s157CSR2-2/5/4: Section 2.5 uses numbered subdivisions 2.5.1–2.5.9, not 2.5.c. -/
+noncomputable def f_60fdb879758e : Fault := { id := "60fdb879758e", kind := .danglingRef, site := ⟨States.WV.Admin.T157.«s157CSR2-2», "5/4", some 12⟩, words := "subparagraph 2.5.c", evidence := .missing States.WV.Admin.T157.«s157CSR2-2» "5/c", note := "Section 2.5 uses numbered subdivisions 2.5.1–2.5.9, not 2.5.c." }
+/-- /us/wv/admin/t157/s157CSR3-9/21/a/12: Subdivision 9.21.a only has paragraphs 1–15, not 25. -/
+noncomputable def f_b7b89e3840f4 : Fault := { id := "b7b89e3840f4", kind := .danglingRef, site := ⟨States.WV.Admin.T157.«s157CSR3-9», "21/a/12", some 83⟩, words := "paragraph 9.21.a.25", evidence := .missing States.WV.Admin.T157.«s157CSR3-9» "21/a/25", note := "Subdivision 9.21.a only has paragraphs 1–15, not 25." }
+/-- /us/wv/admin/t157/s157CSR7-6/4/2/a: Section 6.3 has numbered subdivisions 6.3.1-6.3.4, not lettered subdivision 6.3.d. -/
+noncomputable def f_397aea1b9b14 : Fault := { id := "397aea1b9b14", kind := .danglingRef, site := ⟨States.WV.Admin.T157.«s157CSR7-6», "4/2/a", some 23⟩, words := "subdivision 6.3.d", evidence := .missing States.WV.Admin.T157.«s157CSR7-6» "3/d", note := "Section 6.3 has numbered subdivisions 6.3.1-6.3.4, not lettered subdivision 6.3.d." }
+/-- /us/wv/admin/t170/s170CSR3-3/6/3: Paragraph 5.0 does not exist; 170CSR3-5 has subsections 5.1 through 5.4. -/
+noncomputable def f_44c41790f0f7 : Fault := { id := "44c41790f0f7", kind := .danglingRef, site := ⟨States.WV.Admin.T170.«s170CSR3-3», "6/3", some 8⟩, words := "paragraph 5.0", evidence := .missing States.WV.Admin.T170.«s170CSR3-5» "0", note := "Paragraph 5.0 does not exist; 170CSR3-5 has subsections 5.1 through 5.4." }
+/-- /us/wv/admin/t170/s170CSR5-5/1: Subdivision 2.5 does not exist; 170CSR5-2 only has subsection 2.1. -/
+noncomputable def f_28ad40dc2661 : Fault := { id := "28ad40dc2661", kind := .danglingRef, site := ⟨States.WV.Admin.T170.«s170CSR5-5», "1", some 0⟩, words := "subdivision 2.5", evidence := .missing States.WV.Admin.T170.«s170CSR5-2» "5", note := "Subdivision 2.5 does not exist; 170CSR5-2 only has subsection 2.1." }
+/-- /us/wv/admin/t175/s175CSR10-11/7/3: Section 11.7 has numeric subdivisions 1 to 3, not lettered subdivision b. -/
+noncomputable def f_4f915d2c62a2 : Fault := { id := "4f915d2c62a2", kind := .danglingRef, site := ⟨States.WV.Admin.T175.«s175CSR10-11», "7/3", some 34⟩, words := "subsection 11.7.b", evidence := .missing States.WV.Admin.T175.«s175CSR10-11» "7/b", note := "Section 11.7 has numeric subdivisions 1 to 3, not lettered subdivision b." }
+/-- /us/wv/admin/t175/s175CSR10-5/1: Section 3.3 has numeric subdivisions 1 to 4, not lettered subdivision a. -/
+noncomputable def f_e6c1fd1a0759 : Fault := { id := "e6c1fd1a0759", kind := .danglingRef, site := ⟨States.WV.Admin.T175.«s175CSR10-5», "1", some 0⟩, words := "Section 3.3.a", evidence := .missing States.WV.Admin.T175.«s175CSR10-3» "3/a", note := "Section 3.3 has numeric subdivisions 1 to 4, not lettered subdivision a." }
+/-- /us/wv/admin/t175/s175CSR4-9/4/3: Subsection 9.4 of 175CSR4 has subdivisions 9.4.1-9.4.7, not 9.4.b.7. -/
+noncomputable def f_c644df20ea46 : Fault := { id := "c644df20ea46", kind := .danglingRef, site := ⟨States.WV.Admin.T175.«s175CSR4-9», "4/3", some 46⟩, words := "subsections 9.4.b.7", evidence := .missing States.WV.Admin.T175.«s175CSR4-9» "4/b/7", note := "Subsection 9.4 of 175CSR4 has subdivisions 9.4.1-9.4.7, not 9.4.b.7." }
+/-- /us/wv/admin/t175/s175CSR4-9/4/4: Subsection 9.4 of 175CSR4 has subdivisions 9.4.1-9.4.7, not 9.4.b.7. -/
+noncomputable def f_1fcddd75995c : Fault := { id := "1fcddd75995c", kind := .danglingRef, site := ⟨States.WV.Admin.T175.«s175CSR4-9», "4/4", some 47⟩, words := "subsections 9.4.b.7", evidence := .missing States.WV.Admin.T175.«s175CSR4-9» "4/b/7", note := "Subsection 9.4 of 175CSR4 has subdivisions 9.4.1-9.4.7, not 9.4.b.7." }
+/-- /us/wv/admin/t179/s179CSR1-6/3/b: Section 179CSR1-5 has only subsections 5.1 through 5.7; 5.10.3 does not exist. -/
+noncomputable def f_acd37b964ca0 : Fault := { id := "acd37b964ca0", kind := .danglingRef, site := ⟨States.WV.Admin.T179.«s179CSR1-6», "3/b", some 35⟩, words := "subdivisions 5.10.3", evidence := .missing States.WV.Admin.T179.«s179CSR1-5» "10/3", note := "Section 179CSR1-5 has only subsections 5.1 through 5.7; 5.10.3 does not exist." }
+/-- /us/wv/admin/t179/s179CSR1-6/3/b: Section 179CSR1-5 has only subsections 5.1 through 5.7; 5.10.4 does not exist. -/
+noncomputable def f_86d8b53999a4 : Fault := { id := "86d8b53999a4", kind := .danglingRef, site := ⟨States.WV.Admin.T179.«s179CSR1-6», "3/b", some 35⟩, words := "5.10.4", evidence := .missing States.WV.Admin.T179.«s179CSR1-5» "10/4", note := "Section 179CSR1-5 has only subsections 5.1 through 5.7; 5.10.4 does not exist." }
+/-- /us/wv/admin/t179/s179CSR8-4: Section 3 of 179CSR8 only has subsections 3.1 through 3.10; subsection 3.16 does not exist. -/
+noncomputable def f_2f1b94061c2f : Fault := { id := "2f1b94061c2f", kind := .danglingRef, site := ⟨States.WV.Admin.T179.«s179CSR8-4», "", none⟩, words := "section 3.16", evidence := .missing States.WV.Admin.T179.«s179CSR8-3» "16", note := "Section 3 of 179CSR8 only has subsections 3.1 through 3.10; subsection 3.16 does not exist." }
+/-- /us/wv/admin/t18/s18CSR3-2/3: Section 3 of 18CSR3 only has subsections 3.1 through 3.3; subsection 3.6 does not exist. -/
+noncomputable def f_5281aee9d5d5 : Fault := { id := "5281aee9d5d5", kind := .danglingRef, site := ⟨States.WV.Admin.T18.«s18CSR3-2», "3", some 2⟩, words := "Section 3.6", evidence := .missing States.WV.Admin.T18.«s18CSR3-3» "6", note := "Section 3 of 18CSR3 only has subsections 3.1 through 3.3; subsection 3.6 does not exist." }
+/-- /us/wv/admin/t19/s19CSR11-4/3/1: 19CSR11-2 only has subsections 2.1 through 2.5. -/
+noncomputable def f_f1f663fa1c87 : Fault := { id := "f1f663fa1c87", kind := .danglingRef, site := ⟨States.WV.Admin.T19.«s19CSR11-4», "3/1", some 13⟩, words := "subsection 2.6", evidence := .missing States.WV.Admin.T19.«s19CSR11-2» "6", note := "19CSR11-2 only has subsections 2.1 through 2.5." }
+/-- /us/wv/admin/t19/s19CSR11-4/4/2/a: 19CSR11-2 only has subsections 2.1 through 2.5. -/
+noncomputable def f_8200bebb2278 : Fault := { id := "8200bebb2278", kind := .danglingRef, site := ⟨States.WV.Admin.T19.«s19CSR11-4», "4/2/a", some 24⟩, words := "subsection 2.6", evidence := .missing States.WV.Admin.T19.«s19CSR11-2» "6", note := "19CSR11-2 only has subsections 2.1 through 2.5." }
+/-- /us/wv/admin/t19/s19CSR13-8/1/a: 19CSR13-6 only has subsection 6.1; subsection 6.5 does not exist. -/
+noncomputable def f_3b4b939935dd : Fault := { id := "3b4b939935dd", kind := .danglingRef, site := ⟨States.WV.Admin.T19.«s19CSR13-8», "1/a", some 1⟩, words := "subsection 6.5", evidence := .missing States.WV.Admin.T19.«s19CSR13-6» "5", note := "19CSR13-6 only has subsection 6.1; subsection 6.5 does not exist." }
+/-- /us/wv/admin/t19/s19CSR3-15/2: 19CSR3-15.2 has no subdivision (1); likely copied from statutory text. -/
+noncomputable def f_327bc8ee39ef : Fault := { id := "327bc8ee39ef", kind := .danglingRef, site := ⟨States.WV.Admin.T19.«s19CSR3-15», "2", some 5⟩, words := "subdivision (1) of this subsection", evidence := .missing States.WV.Admin.T19.«s19CSR3-15» "2/1", note := "19CSR3-15.2 has no subdivision (1); likely copied from statutory text." }
+/-- /us/wv/admin/t190/s190CSR2-11/3/e: 190CSR2-4 only has subsections 4.1 through 4.4. -/
+noncomputable def f_547eabe533b9 : Fault := { id := "547eabe533b9", kind := .danglingRef, site := ⟨States.WV.Admin.T190.«s190CSR2-11», "3/e", some 7⟩, words := "subsection 4.5", evidence := .missing States.WV.Admin.T190.«s190CSR2-4» "5", note := "190CSR2-4 only has subsections 4.1 through 4.4." }
+/-- /us/wv/admin/t190/s190CSR2-12/5/c: 190CSR2-4 only has subsections 4.1 through 4.4. -/
+noncomputable def f_53bed2c20025 : Fault := { id := "53bed2c20025", kind := .danglingRef, site := ⟨States.WV.Admin.T190.«s190CSR2-12», "5/c", some 7⟩, words := "subsection 4.5", evidence := .missing States.WV.Admin.T190.«s190CSR2-4» "5", note := "190CSR2-4 only has subsections 4.1 through 4.4." }
+/-- /us/wv/admin/t191/s191CSR2-4: Rule 191CSR2 has no section 6. -/
+noncomputable def f_d3d4abbd7ff3 : Fault := { id := "d3d4abbd7ff3", kind := .danglingRef, site := ⟨States.WV.Admin.T191.«s191CSR2-4», "", none⟩, words := "6", evidence := .notAmong "191CSR2-6" "/us/wv/admin/t191/s" States.WV.Admin.T191.Idx.index 0 1, note := "Rule 191CSR2 has no section 6." }
+/-- /us/wv/admin/t217/s217CSR1-8/2/1: Subsection 11.4 uses numeric subdivisions (11.4.1–11.4.12), not 11.4.j. -/
+noncomputable def f_50a772f234cc : Fault := { id := "50a772f234cc", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-8», "2/1", some 6⟩, words := "subsection 11.4.j", evidence := .missing States.WV.Admin.T217.«s217CSR1-11» "4/j", note := "Subsection 11.4 uses numeric subdivisions (11.4.1–11.4.12), not 11.4.j." }
+/-- /us/wv/admin/t217/s217CSR1-12/9/10: 217CSR1-11.6 uses numbered subdivisions 11.6.1-11.6.3, not lettered subdivision 11.6.b. -/
+noncomputable def f_6b2dd9d66b48 : Fault := { id := "6b2dd9d66b48", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-12», "9/10", some 96⟩, words := "subdivision 11.6.b", evidence := .missing States.WV.Admin.T217.«s217CSR1-11» "6/b", note := "217CSR1-11.6 uses numbered subdivisions 11.6.1-11.6.3, not lettered subdivision 11.6.b." }
+/-- /us/wv/admin/t217/s217CSR1-12/9/10: 217CSR1-11.6 uses numbered subdivisions 11.6.1-11.6.3, not lettered subdivision 11.6.c. -/
+noncomputable def f_98ee49dd79b3 : Fault := { id := "98ee49dd79b3", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-12», "9/10", some 96⟩, words := "subdivision 11.6.c", evidence := .missing States.WV.Admin.T217.«s217CSR1-11» "6/c", note := "217CSR1-11.6 uses numbered subdivisions 11.6.1-11.6.3, not lettered subdivision 11.6.c." }
+/-- /us/wv/admin/t217/s217CSR1-12/3/8: Subsection 12.4 uses numeric subdivisions (12.4.1–12.4.10), not 12.4.g. -/
+noncomputable def f_2af7881b125b : Fault := { id := "2af7881b125b", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-12», "3/8", some 25⟩, words := "subdivision 12.4.g", evidence := .missing States.WV.Admin.T217.«s217CSR1-12» "4/g", note := "Subsection 12.4 uses numeric subdivisions (12.4.1–12.4.10), not 12.4.g." }
+/-- /us/wv/admin/t217/s217CSR1-12/4/1: Subsection 12.8 uses numeric subdivisions (12.8.1–12.8.5), not 12.8.c. -/
+noncomputable def f_f05226717ac6 : Fault := { id := "f05226717ac6", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-12», "4/1", some 27⟩, words := "subdivision 12.8.c", evidence := .missing States.WV.Admin.T217.«s217CSR1-12» "8/c", note := "Subsection 12.8 uses numeric subdivisions (12.8.1–12.8.5), not 12.8.c." }
+/-- /us/wv/admin/t217/s217CSR1-11/6/2: Section 13 of 217CSR1 has no subsection 13.4.h. -/
+noncomputable def f_fc9ba6ff69ef : Fault := { id := "fc9ba6ff69ef", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-11», "6/2", some 40⟩, words := "subsection 13.4.h", evidence := .missing States.WV.Admin.T217.«s217CSR1-13» "4/h", note := "Section 13 of 217CSR1 has no subsection 13.4.h." }
+/-- /us/wv/admin/t217/s217CSR1-12/3/1: Section 14 has only 14.1–14.3; subdivision 14.8.c does not exist. -/
+noncomputable def f_4f00e9e25f96 : Fault := { id := "4f00e9e25f96", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-12», "3/1", some 10⟩, words := "subdivision 14.8.c", evidence := .missing States.WV.Admin.T217.«s217CSR1-14» "8/c", note := "Section 14 has only 14.1–14.3; subdivision 14.8.c does not exist." }
+/-- /us/wv/admin/t217/s217CSR1-4/5/1: Subsection 4.5 uses numeric subdivisions (4.5.1–4.5.2), not 4.5.b. -/
+noncomputable def f_9bda45d0a56d : Fault := { id := "9bda45d0a56d", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-4», "5/1", some 21⟩, words := "subdivision 4.5.b", evidence := .missing States.WV.Admin.T217.«s217CSR1-4» "5/b", note := "Subsection 4.5 uses numeric subdivisions (4.5.1–4.5.2), not 4.5.b." }
+/-- /us/wv/admin/t217/s217CSR1-6/3/1/a: Subsection 5.4 uses numeric subdivisions (5.4.1–5.4.4), not 5.4.a. -/
+noncomputable def f_c4589392790b : Fault := { id := "c4589392790b", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-6», "3/1/a", some 14⟩, words := "subdivision 5.4.a", evidence := .missing States.WV.Admin.T217.«s217CSR1-5» "4/a", note := "Subsection 5.4 uses numeric subdivisions (5.4.1–5.4.4), not 5.4.a." }
+/-- /us/wv/admin/t217/s217CSR1-4/8: Subsection 5.4 uses numeric subdivisions (5.4.1–5.4.4), not 5.4.b. -/
+noncomputable def f_17f40d9220d3 : Fault := { id := "17f40d9220d3", kind := .danglingRef, site := ⟨States.WV.Admin.T217.«s217CSR1-4», "8", some 27⟩, words := "subdivision 5.4.b", evidence := .missing States.WV.Admin.T217.«s217CSR1-5» "4/b", note := "Subsection 5.4 uses numeric subdivisions (5.4.1–5.4.4), not 5.4.b." }
+/-- /us/wv/admin/t23/s23CSR1-3/4/c: Subsection 3.4 has subdivisions 3.4.a–c, not 3.4.1.a. -/
+noncomputable def f_ca61d1cbf6b7 : Fault := { id := "ca61d1cbf6b7", kind := .danglingRef, site := ⟨States.WV.Admin.T23.«s23CSR1-3», "4/c", some 19⟩, words := "paragraphs 3.4.1.a", evidence := .missing States.WV.Admin.T23.«s23CSR1-3» "4/1/a", note := "Subsection 3.4 has subdivisions 3.4.a–c, not 3.4.1.a." }
+/-- /us/wv/admin/t23/s23CSR3-4/12: Section 5 of 23CSR3 has only subsections 5.1 and 5.2, no 5.8.b. -/
+noncomputable def f_03c8ca02dd7c : Fault := { id := "03c8ca02dd7c", kind := .danglingRef, site := ⟨States.WV.Admin.T23.«s23CSR3-4», "12", some 18⟩, words := "subdivision 5.8.b", evidence := .missing States.WV.Admin.T23.«s23CSR3-5» "8/b", note := "Section 5 of 23CSR3 has only subsections 5.1 and 5.2, no 5.8.b." }
+/-- /us/wv/admin/t24/s24CSR2-14/8: 24CSR2-14 only has subsections 14.1 through 14.8; subsection 14.10 does not exist. -/
+noncomputable def f_4a1629fe6407 : Fault := { id := "4a1629fe6407", kind := .danglingRef, site := ⟨States.WV.Admin.T24.«s24CSR2-14», "8", some 14⟩, words := "subsection 14.10", evidence := .missing States.WV.Admin.T24.«s24CSR2-14» "10", note := "24CSR2-14 only has subsections 14.1 through 14.8; subsection 14.10 does not exist." }
+/-- /us/wv/admin/t27/s27CSR1-2/4: 27CSR1-6.1 uses numbered subdivisions (6.1.1-6.1.4), not lettered 6.1.b. -/
+noncomputable def f_f50c62f697ae : Fault := { id := "f50c62f697ae", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR1-2», "4", some 3⟩, words := "subsection 6.1.b", evidence := .missing States.WV.Admin.T27.«s27CSR1-6» "1/b", note := "27CSR1-6.1 uses numbered subdivisions (6.1.1-6.1.4), not lettered 6.1.b." }
+/-- /us/wv/admin/t27/s27CSR1-6/2/4: 27CSR1-6.1 uses numbered subdivisions (6.1.1-6.1.4), not lettered 6.1.b. -/
+noncomputable def f_e28375e2ea6d : Fault := { id := "e28375e2ea6d", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR1-6», "2/4", some 32⟩, words := "subdivision 6.1.b", evidence := .missing States.WV.Admin.T27.«s27CSR1-6» "1/b", note := "27CSR1-6.1 uses numbered subdivisions (6.1.1-6.1.4), not lettered 6.1.b." }
+/-- /us/wv/admin/t27/s27CSR3-6/2/16/a/2/B: 27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.a.2.B. -/
+noncomputable def f_33f41606bcef : Fault := { id := "33f41606bcef", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-6», "2/16/a/2/B", some 54⟩, words := "paragraph 6.2.a.2.B", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/a/2/B", note := "27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.a.2.B." }
+/-- /us/wv/admin/t27/s27CSR3-6/2/16/a/2/B: 27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.a.2.I. -/
+noncomputable def f_e5e1a87bbb8f : Fault := { id := "e5e1a87bbb8f", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-6», "2/16/a/2/B", some 54⟩, words := "paragraph 6.2.a.2.I", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/a/2/I", note := "27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.a.2.I." }
+/-- /us/wv/admin/t27/s27CSR3-5/4: 27CSR3-6.2 uses numbered subdivisions (6.2.1-6.2.17), not 6.2.a.2.L. -/
+noncomputable def f_63e37e66a04d : Fault := { id := "63e37e66a04d", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-5», "4", some 3⟩, words := "subparagraph 6.2.a.2.L", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/a/2/L", note := "27CSR3-6.2 uses numbered subdivisions (6.2.1-6.2.17), not 6.2.a.2.L." }
+/-- /us/wv/admin/t27/s27CSR3-6/2/17/a/6: 27CSR3-6.2 uses numbered subdivisions (6.2.1-6.2.17), not 6.2.a.2.L. -/
+noncomputable def f_a4fe8f011ebf : Fault := { id := "a4fe8f011ebf", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-6», "2/17/a/6", some 67⟩, words := "paragraph 6.2.a.2.L", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/a/2/L", note := "27CSR3-6.2 uses numbered subdivisions (6.2.1-6.2.17), not 6.2.a.2.L." }
+/-- /us/wv/admin/t27/s27CSR3-2/2: 27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.b. -/
+noncomputable def f_dee97d3376c8 : Fault := { id := "dee97d3376c8", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-2», "2", some 1⟩, words := "subdivision 6.2.b", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/b", note := "27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.b." }
+/-- /us/wv/admin/t27/s27CSR3-6/2/15/c: 27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.b.4. -/
+noncomputable def f_4ca75f079499 : Fault := { id := "4ca75f079499", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR3-6», "2/15/c", some 33⟩, words := "paragraph 6.2.b.4", evidence := .missing States.WV.Admin.T27.«s27CSR3-6» "2/b/4", note := "27CSR3-6 subsection 6.2 has numbered subdivisions 6.2.1–6.2.17, not 6.2.b.4." }
+/-- /us/wv/admin/t27/s27CSR5-5/10: 27CSR5-5 subsection 5.6 has numbered subdivisions 5.6.1–5.6.3, not 5.6.b. -/
+noncomputable def f_4848e7fa2ee4 : Fault := { id := "4848e7fa2ee4", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR5-5», "10", some 16⟩, words := "subdivision 5.6.b", evidence := .missing States.WV.Admin.T27.«s27CSR5-5» "6/b", note := "27CSR5-5 subsection 5.6 has numbered subdivisions 5.6.1–5.6.3, not 5.6.b." }
+/-- /us/wv/admin/t27/s27CSR8-6/2/1/c/1: 27CSR8-6 subsection 6.2 has only subdivision 6.2.1 (now 6.2.1.c), not 6.2.c. -/
+noncomputable def f_907160617e03 : Fault := { id := "907160617e03", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR8-6», "2/1/c/1", some 24⟩, words := "subdivision 6.2.c", evidence := .missing States.WV.Admin.T27.«s27CSR8-6» "2/c", note := "27CSR8-6 subsection 6.2 has only subdivision 6.2.1 (now 6.2.1.c), not 6.2.c." }
+/-- /us/wv/admin/t27/s27CSR8-3/1/6: 27CSR8-6 subsection 6.2 has only subdivision 6.2.1, not 6.2.f. -/
+noncomputable def f_b6f49c037cc6 : Fault := { id := "b6f49c037cc6", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR8-3», "1/6", some 6⟩, words := "subdivision 6.2.f", evidence := .missing States.WV.Admin.T27.«s27CSR8-6» "2/f", note := "27CSR8-6 subsection 6.2 has only subdivision 6.2.1, not 6.2.f." }
+/-- /us/wv/admin/t27/s27CSR8-6/2/1/f/1: 27CSR8-6.2 has no subdivision 6.2.g (only 6.2.1). -/
+noncomputable def f_ca82340e1067 : Fault := { id := "ca82340e1067", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR8-6», "2/1/f/1", some 28⟩, words := "subdivision 6.2.g", evidence := .missing States.WV.Admin.T27.«s27CSR8-6» "2/g", note := "27CSR8-6.2 has no subdivision 6.2.g (only 6.2.1)." }
+/-- /us/wv/admin/t27/s27CSR8-6/2/1/g: 27CSR8-6.2 has no subdivision 6.2.g (only 6.2.1). -/
+noncomputable def f_4bac84d8c577 : Fault := { id := "4bac84d8c577", kind := .danglingRef, site := ⟨States.WV.Admin.T27.«s27CSR8-6», "2/1/g", some 31⟩, words := "subdivision 6.2.g", evidence := .missing States.WV.Admin.T27.«s27CSR8-6» "2/g", note := "27CSR8-6.2 has no subdivision 6.2.g (only 6.2.1)." }
+/-- /us/wv/admin/t29/s29CSR1-15/10/4: 29CSR1-14 has only subsections 14.1 through 14.8; subsection 14.10 does not exist. -/
+noncomputable def f_24738a2567a9 : Fault := { id := "24738a2567a9", kind := .danglingRef, site := ⟨States.WV.Admin.T29.«s29CSR1-15», "10/4", some 70⟩, words := "subsection 14.10", evidence := .missing States.WV.Admin.T29.«s29CSR1-14» "10", note := "29CSR1-14 has only subsections 14.1 through 14.8; subsection 14.10 does not exist." }
+/-- /us/wv/admin/t31/s31CSR4-4/7: 31CSR4-5 has only subsections 5.1 and 5.2, not subdivision 5.5.2. -/
+noncomputable def f_cf283f32604e : Fault := { id := "cf283f32604e", kind := .danglingRef, site := ⟨States.WV.Admin.T31.«s31CSR4-4», "7", some 22⟩, words := "subdivision 5.5.2", evidence := .missing States.WV.Admin.T31.«s31CSR4-5» "5/2", note := "31CSR4-5 has only subsections 5.1 and 5.2, not subdivision 5.5.2." }
+/-- /us/wv/admin/t31/s31CSR4-4/11: 31CSR4-5 has only subsections 5.1 and 5.2, not subsection 5.8. -/
+noncomputable def f_307b5957dceb : Fault := { id := "307b5957dceb", kind := .danglingRef, site := ⟨States.WV.Admin.T31.«s31CSR4-4», "11", some 26⟩, words := "subsection 5.8", evidence := .missing States.WV.Admin.T31.«s31CSR4-5» "8", note := "31CSR4-5 has only subsections 5.1 and 5.2, not subsection 5.8." }
+/-- /us/wv/admin/t33/s33CSR26-5/3/c: Subdivision 5.3.d does not exist; subsection 5.3 only has subdivisions a through c. -/
+noncomputable def f_795aaa5a91a7 : Fault := { id := "795aaa5a91a7", kind := .danglingRef, site := ⟨States.WV.Admin.T33.«s33CSR26-5», "3/c", some 11⟩, words := "subdivision 5.3.d", evidence := .missing States.WV.Admin.T33.«s33CSR26-5» "3/d", note := "Subdivision 5.3.d does not exist; subsection 5.3 only has subdivisions a through c." }
+/-- /us/wv/admin/t33/s33CSR9-6/2/d: Typo '3.1.d.a.D' for '3.1.d.1.D' in 33CSR8. -/
+noncomputable def f_8b7f17f7eb3c : Fault := { id := "8b7f17f7eb3c", kind := .danglingRef, site := ⟨States.WV.Admin.T33.«s33CSR9-6», "2/d", some 10⟩, words := "33 CSR 8, Section 3.1.d.a.D", evidence := .missing States.WV.Admin.T33.«s33CSR8-3» "1/d/a/D", note := "Typo '3.1.d.a.D' for '3.1.d.1.D' in 33CSR8." }
+/-- /us/wv/admin/t33/s33CSR8-5/3/g: Subdivision 4.2.a does not exist in 33CSR8-4. -/
+noncomputable def f_56c7b39494d0 : Fault := { id := "56c7b39494d0", kind := .danglingRef, site := ⟨States.WV.Admin.T33.«s33CSR8-5», "3/g", some 24⟩, words := "subdivision 4.2.a", evidence := .missing States.WV.Admin.T33.«s33CSR8-4» "2/a", note := "Subdivision 4.2.a does not exist in 33CSR8-4." }
+/-- /us/wv/admin/t35/s35CSR3-5/1: Rule 35CSR3 has no section 16. -/
+noncomputable def f_33ceaab7c21e : Fault := { id := "33ceaab7c21e", kind := .danglingRef, site := ⟨States.WV.Admin.T35.«s35CSR3-5», "1", some 0⟩, words := "section 16", evidence := .notAmong "35CSR3-16" "/us/wv/admin/t35/s" States.WV.Admin.T35.Idx.index 0 1, note := "Rule 35CSR3 has no section 16." }
+/-- /us/wv/admin/t35/s35CSR3-8/3: Rule 35CSR3 has no section 16. -/
+noncomputable def f_3aa06c76bc08 : Fault := { id := "3aa06c76bc08", kind := .danglingRef, site := ⟨States.WV.Admin.T35.«s35CSR3-8», "3", some 3⟩, words := "section 16", evidence := .notAmong "35CSR3-16" "/us/wv/admin/t35/s" States.WV.Admin.T35.Idx.index 0 1, note := "Rule 35CSR3 has no section 16." }
+/-- /us/wv/admin/t35/s35CSR3-5/6: 35CSR3-5.2 has lettered subdivisions (5.2.a, 5.2.b), not 5.2.1. -/
+noncomputable def f_0777e1a03453 : Fault := { id := "0777e1a03453", kind := .danglingRef, site := ⟨States.WV.Admin.T35.«s35CSR3-5», "6", some 7⟩, words := "subdivision 5.2.1", evidence := .missing States.WV.Admin.T35.«s35CSR3-5» "2/1", note := "35CSR3-5.2 has lettered subdivisions (5.2.a, 5.2.b), not 5.2.1." }
+/-- /us/wv/admin/t36/s36CSR8-8/3/5/a: Internal reference uses old numbering (e)(2) instead of current CSR numbering 8.3.5.b. -/
+noncomputable def f_2a99d81a07cd : Fault := { id := "2a99d81a07cd", kind := .danglingRef, site := ⟨States.WV.Admin.T36.«s36CSR8-8», "3/5/a", some 10⟩, words := "subsection (e) (2)", evidence := .missing States.WV.Admin.T36.«s36CSR8-8» "3/5/a/e/2", note := "Internal reference uses old numbering (e)(2) instead of current CSR numbering 8.3.5.b." }
+/-- /us/wv/admin/t36/s36CSR8-8/3/5/b: Internal reference uses old numbering (e)(1) instead of current CSR numbering 8.3.5.a. -/
+noncomputable def f_d32ab40298fe : Fault := { id := "d32ab40298fe", kind := .danglingRef, site := ⟨States.WV.Admin.T36.«s36CSR8-8», "3/5/b", some 11⟩, words := "subsection (e) (1)", evidence := .missing States.WV.Admin.T36.«s36CSR8-8» "3/5/b/e/1", note := "Internal reference uses old numbering (e)(1) instead of current CSR numbering 8.3.5.a." }
+/-- /us/wv/admin/t38/s38CSR2-3/14/b/7: Subdivision 14.16.m does not exist in 38CSR2-14. -/
+noncomputable def f_a42da3dd4635 : Fault := { id := "a42da3dd4635", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR2-3», "14/b/7", some 277⟩, words := "subdivision 14.16.m", evidence := .missing States.WV.Admin.T38.«s38CSR2-14» "16/m", note := "Subdivision 14.16.m does not exist in 38CSR2-14." }
+/-- /us/wv/admin/t38/s38CSR2-7/4/b/1/D/12: Section 7.4 has no subdivision d; likely intended 7.4.b.1.D. -/
+noncomputable def f_7ee59226ae6e : Fault := { id := "7ee59226ae6e", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR2-7», "4/b/1/D/12", some 91⟩, words := "subparagraph 7.4.d.1.D", evidence := .missing States.WV.Admin.T38.«s38CSR2-7» "4/d/1/D", note := "Section 7.4 has no subdivision d; likely intended 7.4.b.1.D." }
+/-- /us/wv/admin/t38/s38CSR2-7/4/b/1/J/1/b: Section 7.4 has no subdivision d; likely intended 7.4.b.1.G. -/
+noncomputable def f_bd5d2269aa1f : Fault := { id := "bd5d2269aa1f", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR2-7», "4/b/1/J/1/b", some 120⟩, words := "subparagraph 7.4.d.1.G", evidence := .missing States.WV.Admin.T38.«s38CSR2-7» "4/d/1/G", note := "Section 7.4 has no subdivision d; likely intended 7.4.b.1.G." }
+/-- /us/wv/admin/t38/s38CSR2-2/83: Subsection 2.83 refers to its own subdivisions as 85.a through d after renumbering. -/
+noncomputable def f_2c353446ba3e : Fault := { id := "2c353446ba3e", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR2-2», "83", some 118⟩, words := "subdivisions 85.a", evidence := .notAmong "38CSR2-85" "/us/wv/admin/t38/s" States.WV.Admin.T38.Idx.index 0 1, note := "Subsection 2.83 refers to its own subdivisions as 85.a through d after renumbering." }
+/-- /us/wv/admin/t38/s38CSR4-12/7/b: Section 38CSR4-17 only has subsection 17.1, not 17.5. -/
+noncomputable def f_55a14fb5a6b9 : Fault := { id := "55a14fb5a6b9", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR4-12», "7/b", some 10⟩, words := "Section 17.5", evidence := .missing States.WV.Admin.T38.«s38CSR4-17» "5", note := "Section 38CSR4-17 only has subsection 17.1, not 17.5." }
+/-- /us/wv/admin/t38/s38CSR4-12/7/c: Section 38CSR4-17 only has subsection 17.1, not 17.5. -/
+noncomputable def f_ba07cf0555d0 : Fault := { id := "ba07cf0555d0", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR4-12», "7/c", some 11⟩, words := "Section 17.5", evidence := .missing States.WV.Admin.T38.«s38CSR4-17» "5", note := "Section 38CSR4-17 only has subsection 17.1, not 17.5." }
+/-- /us/wv/admin/t38/s38CSR4-12/8/f: Section 38CSR4-17 only has subsection 17.1, not 17.5. -/
+noncomputable def f_5fdb6b4ecf34 : Fault := { id := "5fdb6b4ecf34", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR4-12», "8/f", some 19⟩, words := "Section 17.5", evidence := .missing States.WV.Admin.T38.«s38CSR4-17» "5", note := "Section 38CSR4-17 only has subsection 17.1, not 17.5." }
+/-- /us/wv/admin/t38/s38CSR4-33/3: Section 3.4.3.2 of 38CSR4 does not exist; 3.4 has subdivisions a-c. -/
+noncomputable def f_c1db61326668 : Fault := { id := "c1db61326668", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR4-33», "3", some 2⟩, words := "Section 3.4.3.2", evidence := .missing States.WV.Admin.T38.«s38CSR4-3» "4/3/2", note := "Section 3.4.3.2 of 38CSR4 does not exist; 3.4 has subdivisions a-c." }
+/-- /us/wv/admin/t38/s38CSR4-20/6: Section 8.13 of 38CSR4 does not exist; section 8 has only 8.1-8.3. -/
+noncomputable def f_edfbdf320c5c : Fault := { id := "edfbdf320c5c", kind := .danglingRef, site := ⟨States.WV.Admin.T38.«s38CSR4-20», "6", some 5⟩, words := "Section 8.13", evidence := .missing States.WV.Admin.T38.«s38CSR4-8» "13", note := "Section 8.13 of 38CSR4 does not exist; section 8 has only 8.1-8.3." }
+/-- /us/wv/admin/t45/s45CSR13-8/5: Typo '8.4a.' omits the period; should be subdivision 8.4.a. -/
+noncomputable def f_468074287cc5 : Fault := { id := "468074287cc5", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR13-8», "5", some 5⟩, words := "subdivision 8.4a", evidence := .missing States.WV.Admin.T45.«s45CSR13-8» "4a", note := "Typo '8.4a.' omits the period; should be subdivision 8.4.a." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c: Paragraph 25.10.d.1 does not exist; 25.10.d has no subdivisions. -/
+noncomputable def f_07068d8025aa : Fault := { id := "07068d8025aa", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c", some 67⟩, words := "paragraphs 25.10.d.1", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/1", note := "Paragraph 25.10.d.1 does not exist; 25.10.d has no subdivisions." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c/3: Paragraph 25.10.d.1 does not exist; 25.10.d has no subdivisions. -/
+noncomputable def f_3c0561dd70cd : Fault := { id := "3c0561dd70cd", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c/3", some 70⟩, words := "paragraphs 25.10.d.1", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/1", note := "Paragraph 25.10.d.1 does not exist; 25.10.d has no subdivisions." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c: Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions. -/
+noncomputable def f_92299f997009 : Fault := { id := "92299f997009", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c", some 67⟩, words := "25.10.d.2", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/2", note := "Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c/1: Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions. -/
+noncomputable def f_936346e236b5 : Fault := { id := "936346e236b5", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c/1", some 68⟩, words := "paragraph 25.10.d.2", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/2", note := "Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c/3: Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions. -/
+noncomputable def f_ed6b2fba68c7 : Fault := { id := "ed6b2fba68c7", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c/3", some 70⟩, words := "25.10.d.2", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/2", note := "Paragraph 25.10.d.2 does not exist; 25.10.d has no subdivisions." }
+/-- /us/wv/admin/t45/s45CSR14-25/10/c: Paragraph 25.10.d.3 does not exist in 45CSR14-25. -/
+noncomputable def f_0b0cc958e7de : Fault := { id := "0b0cc958e7de", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "10/c", some 67⟩, words := "paragraph 25.10.d.3", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/d/3", note := "Paragraph 25.10.d.3 does not exist in 45CSR14-25." }
+/-- /us/wv/admin/t45/s45CSR14-25/9/a/1: Subdivision 25.10.e does not exist in 45CSR14-25. -/
+noncomputable def f_ff54cb1bec75 : Fault := { id := "ff54cb1bec75", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-25», "9/a/1", some 54⟩, words := "subdivision 25.10.e", evidence := .missing States.WV.Admin.T45.«s45CSR14-25» "10/e", note := "Subdivision 25.10.e does not exist in 45CSR14-25." }
+/-- /us/wv/admin/t45/s45CSR14-3/4/a: Subsection 3.6 does not exist in section 3 of 45CSR14. -/
+noncomputable def f_d84424696bd0 : Fault := { id := "d84424696bd0", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR14-3», "4/a", some 4⟩, words := "3.6", evidence := .missing States.WV.Admin.T45.«s45CSR14-3» "6", note := "Subsection 3.6 does not exist in section 3 of 45CSR14." }
+/-- /us/wv/admin/t45/s45CSR20-2/5/b: 2.4.b has subdivisions 1 and 2, not B. -/
+noncomputable def f_2be2f4eb853f : Fault := { id := "2be2f4eb853f", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR20-2», "5/b", some 25⟩, words := "Subsection 2.4.b.B", evidence := .missing States.WV.Admin.T45.«s45CSR20-2» "4/b/B", note := "2.4.b has subdivisions 1 and 2, not B." }
+/-- /us/wv/admin/t45/s45CSR21-38/3/1/c/5: Typo '38.3.a.c.6' for '38.3.1.c.6' (compare adjacent '38.3.1.c.7'). -/
+noncomputable def f_612e93afb78e : Fault := { id := "612e93afb78e", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR21-38», "3/1/c/5", some 26⟩, words := "subparagraphs 38.3.a.c.6", evidence := .missing States.WV.Admin.T45.«s45CSR21-38» "3/a/c/6", note := "Typo '38.3.a.c.6' for '38.3.1.c.6' (compare adjacent '38.3.1.c.7')." }
+/-- /us/wv/admin/t45/s45CSR21-2/81: Subdivision 5.9.2 does not exist; section 5 only has subsections 1-3. -/
+noncomputable def f_3610d3030518 : Fault := { id := "3610d3030518", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR21-2», "81", some 84⟩, words := "Subdivision 5.9.2", evidence := .missing States.WV.Admin.T45.«s45CSR21-5» "9/2", note := "Subdivision 5.9.2 does not exist; section 5 only has subsections 1-3." }
+/-- /us/wv/admin/t45/s45CSR23-7/10/e/5: Typo '7.7.4.C' missing '.a.' (likely intended '7.7.a.4.C'). -/
+noncomputable def f_44cd9c136a68 : Fault := { id := "44cd9c136a68", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR23-7», "10/e/5", some 415⟩, words := "7.7.4.C", evidence := .missing States.WV.Admin.T45.«s45CSR23-7» "7/4/C", note := "Typo '7.7.4.C' missing '.a.' (likely intended '7.7.a.4.C')." }
+/-- /us/wv/admin/t45/s45CSR23-7/9/d/5: Paragraph 7.9.c.6 does not exist; 7.9.c only has paragraphs 1-4. -/
+noncomputable def f_24669ac5cfd2 : Fault := { id := "24669ac5cfd2", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR23-7», "9/d/5", some 326⟩, words := "paragraph 7.9.c.6", evidence := .missing States.WV.Admin.T45.«s45CSR23-7» "9/c/6", note := "Paragraph 7.9.c.6 does not exist; 7.9.c only has paragraphs 1-4." }
+/-- /us/wv/admin/t45/s45CSR7-2/41/3: Subsection 2.39 of 45CSR7 has no subdivision b. -/
+noncomputable def f_72a7f0664001 : Fault := { id := "72a7f0664001", kind := .danglingRef, site := ⟨States.WV.Admin.T45.«s45CSR7-2», "41/3", some 48⟩, words := "subsection 2.39.b", evidence := .missing States.WV.Admin.T45.«s45CSR7-2» "39/b", note := "Subsection 2.39 of 45CSR7 has no subdivision b." }
+/-- /us/wv/admin/t47/s47CSR11-3/3/c: 46CSR1 (Water Quality Standards) was recodified to 47CSR2. -/
+noncomputable def f_e5c173d49ae7 : Fault := { id := "e5c173d49ae7", kind := .danglingRef, site := ⟨States.WV.Admin.T47.«s47CSR11-3», "3/c", some 7⟩, words := "46CSR1, section 8", evidence := .notAmong "46CSR1-8" "/us/wv/admin/t46/s" States.WV.Admin.T46.Idx.index 0 1, note := "46CSR1 (Water Quality Standards) was recodified to 47CSR2." }
+/-- /us/wv/admin/t47/s47CSR10-6/3/g: Subdivision 5.1.f does not exist in 47CSR10-5; only 5.1.a and 5.1.b exist. -/
+noncomputable def f_da587b97d176 : Fault := { id := "da587b97d176", kind := .danglingRef, site := ⟨States.WV.Admin.T47.«s47CSR10-6», "3/g", some 16⟩, words := "subdivision 5.1.f", evidence := .missing States.WV.Admin.T47.«s47CSR10-5» "1/f", note := "Subdivision 5.1.f does not exist in 47CSR10-5; only 5.1.a and 5.1.b exist." }
+/-- /us/wv/admin/t47/s47CSR10-5/12/f/1/D: 47CSR10 paragraph 6.3.g.5 does not exist; subdivision 6.3.g has no paragraphs. -/
+noncomputable def f_4891a9bc0bc4 : Fault := { id := "4891a9bc0bc4", kind := .danglingRef, site := ⟨States.WV.Admin.T47.«s47CSR10-5», "12/f/1/D", some 51⟩, words := "paragraph 6.3.g.5", evidence := .missing States.WV.Admin.T47.«s47CSR10-6» "3/g/5", note := "47CSR10 paragraph 6.3.g.5 does not exist; subdivision 6.3.g has no paragraphs." }
+/-- /us/wv/admin/t47/s47CSR10-5/12/f/2/D: 47CSR10 paragraph 6.3.g.5 does not exist; subdivision 6.3.g has no paragraphs. -/
+noncomputable def f_f95acd5dbcb1 : Fault := { id := "f95acd5dbcb1", kind := .danglingRef, site := ⟨States.WV.Admin.T47.«s47CSR10-5», "12/f/2/D", some 56⟩, words := "paragraph 6.3.g.5", evidence := .missing States.WV.Admin.T47.«s47CSR10-6» "3/g/5", note := "47CSR10 paragraph 6.3.g.5 does not exist; subdivision 6.3.g has no paragraphs." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_a639dec840dd, f_4ddb37739e92, f_a49fe58baeef, f_904ac57a0f91, f_dffab6d341f2, f_c173503075c0, f_b0667e4cc28b, f_0076f9d76b31, f_e1c7604bd5ff, f_9b713d32ec35].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_75d3bd5ccb85, f_7a59459b4158, f_f086401c1929, f_e34f81b5b127, f_e5af3affaf77, f_ffdaef5c0f97, f_85d24f326117, f_586c24e6ad4e, f_a5b806b5a7aa, f_0728a4b4c1cf].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_c38f7c838744, f_86de568ec0a3, f_5e605a1354d3, f_58e21c87207c, f_cfdf00ae02f2, f_00392d34f29f, f_1e1fce66be3d, f_7388fa06ef20, f_5a908f083638, f_3cf28d8a29ea].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_7dc19aa37fad, f_9e90635fb281, f_c79f9a5b0621, f_a1f3233a173b, f_d4b13c30fc2a, f_d27cd6fc882a, f_a2eb6b99e021, f_2cd09338d4a0, f_14f08ede2c5d, f_f40a2f0a8f18].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_2b1e72b070f8, f_5ca263f1aa4b, f_5d9e3f34bd44, f_e845493ce365, f_120961fd8276, f_8f4236304163, f_c96d24f64088, f_d2c9040550c2, f_85fb639c9e9b, f_408a1847dcb0].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_508d4613bf26, f_c46fdab84c2e, f_5aff2e58f087, f_a23efab95e84, f_e317083e40d3, f_e7aa085041cf, f_7edd1592edb4, f_535962a7e5c5, f_5cbb425b1773, f_0138e778a8c7].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_ac1ade48dab5, f_a23af7846c42, f_e76a433f6966, f_31db41a9544b, f_bcb16874d03f, f_c6c955955c0e, f_fed357fdf9b1, f_8599b0c7ba39, f_f52a6c38278a, f_951648930e65].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_d7207a5e6c52, f_1a58ec7d8a4d, f_4850c9b879f2, f_6e13774b1c1c, f_84cffda86f77, f_87fde0f4a347, f_3f8c31ce416f, f_c2dabe5e1984, f_02ee19e22910, f_e2fcdc4e51ba].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_83bb78ce40c3, f_864c375a854c, f_cef0ddcc8352, f_bbca36f1d289, f_a4fa5c07da31, f_aaf9d109d704, f_2283b22ac048, f_02084c1682d0, f_270186afd0b6, f_8b0f60b77b94].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_61abe786f9b4, f_8c292e1cb54c, f_cc33e8b94714, f_d0a2d96ad5e8, f_76fd9381e7bb, f_3fb36c6a6f4b, f_f412e7fd7d1f, f_9c4786cb25ab, f_b5b12ccac7b3, f_36e17f766382].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_a639dec840dd, f_4ddb37739e92, f_a49fe58baeef, f_904ac57a0f91, f_dffab6d341f2, f_c173503075c0, f_b0667e4cc28b, f_0076f9d76b31, f_e1c7604bd5ff, f_9b713d32ec35, f_75d3bd5ccb85, f_7a59459b4158, f_f086401c1929, f_e34f81b5b127, f_e5af3affaf77, f_ffdaef5c0f97, f_85d24f326117, f_586c24e6ad4e, f_a5b806b5a7aa, f_0728a4b4c1cf, f_c38f7c838744, f_86de568ec0a3, f_5e605a1354d3, f_58e21c87207c, f_cfdf00ae02f2, f_00392d34f29f, f_1e1fce66be3d, f_7388fa06ef20, f_5a908f083638, f_3cf28d8a29ea, f_7dc19aa37fad, f_9e90635fb281, f_c79f9a5b0621, f_a1f3233a173b, f_d4b13c30fc2a, f_d27cd6fc882a, f_a2eb6b99e021, f_2cd09338d4a0, f_14f08ede2c5d, f_f40a2f0a8f18, f_2b1e72b070f8, f_5ca263f1aa4b, f_5d9e3f34bd44, f_e845493ce365, f_120961fd8276, f_8f4236304163, f_c96d24f64088, f_d2c9040550c2, f_85fb639c9e9b, f_408a1847dcb0, f_508d4613bf26, f_c46fdab84c2e, f_5aff2e58f087, f_a23efab95e84, f_e317083e40d3, f_e7aa085041cf, f_7edd1592edb4, f_535962a7e5c5, f_5cbb425b1773, f_0138e778a8c7, f_ac1ade48dab5, f_a23af7846c42, f_e76a433f6966, f_31db41a9544b, f_bcb16874d03f, f_c6c955955c0e, f_fed357fdf9b1, f_8599b0c7ba39, f_f52a6c38278a, f_951648930e65, f_d7207a5e6c52, f_1a58ec7d8a4d, f_4850c9b879f2, f_6e13774b1c1c, f_84cffda86f77, f_87fde0f4a347, f_3f8c31ce416f, f_c2dabe5e1984, f_02ee19e22910, f_e2fcdc4e51ba, f_83bb78ce40c3, f_864c375a854c, f_cef0ddcc8352, f_bbca36f1d289, f_a4fa5c07da31, f_aaf9d109d704, f_2283b22ac048, f_02084c1682d0, f_270186afd0b6, f_8b0f60b77b94, f_61abe786f9b4, f_8c292e1cb54c, f_cc33e8b94714, f_d0a2d96ad5e8, f_76fd9381e7bb, f_3fb36c6a6f4b, f_f412e7fd7d1f, f_9c4786cb25ab, f_b5b12ccac7b3, f_36e17f766382]
+theorem ok0 : [f_081d2d8b24d3, f_774079aa977a, f_01570735df22, f_3a93d2123e54, f_4ef3877f6696, f_1592e061ae66, f_3bed80fa2807, f_1163734aa5e0, f_c15545c9233c, f_7c1250d6cfdb].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_d9ade23293b1, f_a8c9a7147b17, f_03e557084882, f_dfd5fe776b8a, f_89c2013c81ea, f_60fdb879758e, f_b7b89e3840f4, f_397aea1b9b14, f_44c41790f0f7, f_28ad40dc2661].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_4f915d2c62a2, f_e6c1fd1a0759, f_c644df20ea46, f_1fcddd75995c, f_acd37b964ca0, f_86d8b53999a4, f_2f1b94061c2f, f_5281aee9d5d5, f_f1f663fa1c87, f_8200bebb2278].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_3b4b939935dd, f_327bc8ee39ef, f_547eabe533b9, f_53bed2c20025, f_d3d4abbd7ff3, f_50a772f234cc, f_6b2dd9d66b48, f_98ee49dd79b3, f_2af7881b125b, f_f05226717ac6].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_fc9ba6ff69ef, f_4f00e9e25f96, f_9bda45d0a56d, f_c4589392790b, f_17f40d9220d3, f_ca61d1cbf6b7, f_03c8ca02dd7c, f_4a1629fe6407, f_f50c62f697ae, f_e28375e2ea6d].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_33f41606bcef, f_e5e1a87bbb8f, f_63e37e66a04d, f_a4fe8f011ebf, f_dee97d3376c8, f_4ca75f079499, f_4848e7fa2ee4, f_907160617e03, f_b6f49c037cc6, f_ca82340e1067].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_4bac84d8c577, f_24738a2567a9, f_cf283f32604e, f_307b5957dceb, f_795aaa5a91a7, f_8b7f17f7eb3c, f_56c7b39494d0, f_33ceaab7c21e, f_3aa06c76bc08, f_0777e1a03453].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_2a99d81a07cd, f_d32ab40298fe, f_a42da3dd4635, f_7ee59226ae6e, f_bd5d2269aa1f, f_2c353446ba3e, f_55a14fb5a6b9, f_ba07cf0555d0, f_5fdb6b4ecf34, f_c1db61326668].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_edfbdf320c5c, f_468074287cc5, f_07068d8025aa, f_3c0561dd70cd, f_92299f997009, f_936346e236b5, f_ed6b2fba68c7, f_0b0cc958e7de, f_ff54cb1bec75, f_d84424696bd0].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_2be2f4eb853f, f_612e93afb78e, f_3610d3030518, f_44cd9c136a68, f_24669ac5cfd2, f_72a7f0664001, f_e5c173d49ae7, f_da587b97d176, f_4891a9bc0bc4, f_f95acd5dbcb1].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_081d2d8b24d3, f_774079aa977a, f_01570735df22, f_3a93d2123e54, f_4ef3877f6696, f_1592e061ae66, f_3bed80fa2807, f_1163734aa5e0, f_c15545c9233c, f_7c1250d6cfdb, f_d9ade23293b1, f_a8c9a7147b17, f_03e557084882, f_dfd5fe776b8a, f_89c2013c81ea, f_60fdb879758e, f_b7b89e3840f4, f_397aea1b9b14, f_44c41790f0f7, f_28ad40dc2661, f_4f915d2c62a2, f_e6c1fd1a0759, f_c644df20ea46, f_1fcddd75995c, f_acd37b964ca0, f_86d8b53999a4, f_2f1b94061c2f, f_5281aee9d5d5, f_f1f663fa1c87, f_8200bebb2278, f_3b4b939935dd, f_327bc8ee39ef, f_547eabe533b9, f_53bed2c20025, f_d3d4abbd7ff3, f_50a772f234cc, f_6b2dd9d66b48, f_98ee49dd79b3, f_2af7881b125b, f_f05226717ac6, f_fc9ba6ff69ef, f_4f00e9e25f96, f_9bda45d0a56d, f_c4589392790b, f_17f40d9220d3, f_ca61d1cbf6b7, f_03c8ca02dd7c, f_4a1629fe6407, f_f50c62f697ae, f_e28375e2ea6d, f_33f41606bcef, f_e5e1a87bbb8f, f_63e37e66a04d, f_a4fe8f011ebf, f_dee97d3376c8, f_4ca75f079499, f_4848e7fa2ee4, f_907160617e03, f_b6f49c037cc6, f_ca82340e1067, f_4bac84d8c577, f_24738a2567a9, f_cf283f32604e, f_307b5957dceb, f_795aaa5a91a7, f_8b7f17f7eb3c, f_56c7b39494d0, f_33ceaab7c21e, f_3aa06c76bc08, f_0777e1a03453, f_2a99d81a07cd, f_d32ab40298fe, f_a42da3dd4635, f_7ee59226ae6e, f_bd5d2269aa1f, f_2c353446ba3e, f_55a14fb5a6b9, f_ba07cf0555d0, f_5fdb6b4ecf34, f_c1db61326668, f_edfbdf320c5c, f_468074287cc5, f_07068d8025aa, f_3c0561dd70cd, f_92299f997009, f_936346e236b5, f_ed6b2fba68c7, f_0b0cc958e7de, f_ff54cb1bec75, f_d84424696bd0, f_2be2f4eb853f, f_612e93afb78e, f_3610d3030518, f_44cd9c136a68, f_24669ac5cfd2, f_72a7f0664001, f_e5c173d49ae7, f_da587b97d176, f_4891a9bc0bc4, f_f95acd5dbcb1]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_a639dec840dd, f_4ddb37739e92, f_a49fe58baeef, f_904ac57a0f91, f_dffab6d341f2, f_c173503075c0, f_b0667e4cc28b, f_0076f9d76b31, f_e1c7604bd5ff, f_9b713d32ec35, f_75d3bd5ccb85, f_7a59459b4158, f_f086401c1929, f_e34f81b5b127, f_e5af3affaf77, f_ffdaef5c0f97, f_85d24f326117, f_586c24e6ad4e, f_a5b806b5a7aa, f_0728a4b4c1cf, f_c38f7c838744, f_86de568ec0a3, f_5e605a1354d3, f_58e21c87207c, f_cfdf00ae02f2, f_00392d34f29f, f_1e1fce66be3d, f_7388fa06ef20, f_5a908f083638, f_3cf28d8a29ea, f_7dc19aa37fad, f_9e90635fb281, f_c79f9a5b0621, f_a1f3233a173b, f_d4b13c30fc2a, f_d27cd6fc882a, f_a2eb6b99e021, f_2cd09338d4a0, f_14f08ede2c5d, f_f40a2f0a8f18, f_2b1e72b070f8, f_5ca263f1aa4b, f_5d9e3f34bd44, f_e845493ce365, f_120961fd8276, f_8f4236304163, f_c96d24f64088, f_d2c9040550c2, f_85fb639c9e9b, f_408a1847dcb0, f_508d4613bf26, f_c46fdab84c2e, f_5aff2e58f087, f_a23efab95e84, f_e317083e40d3, f_e7aa085041cf, f_7edd1592edb4, f_535962a7e5c5, f_5cbb425b1773, f_0138e778a8c7, f_ac1ade48dab5, f_a23af7846c42, f_e76a433f6966, f_31db41a9544b, f_bcb16874d03f, f_c6c955955c0e, f_fed357fdf9b1, f_8599b0c7ba39, f_f52a6c38278a, f_951648930e65, f_d7207a5e6c52, f_1a58ec7d8a4d, f_4850c9b879f2, f_6e13774b1c1c, f_84cffda86f77, f_87fde0f4a347, f_3f8c31ce416f, f_c2dabe5e1984, f_02ee19e22910, f_e2fcdc4e51ba, f_83bb78ce40c3, f_864c375a854c, f_cef0ddcc8352, f_bbca36f1d289, f_a4fa5c07da31, f_aaf9d109d704, f_2283b22ac048, f_02084c1682d0, f_270186afd0b6, f_8b0f60b77b94, f_61abe786f9b4, f_8c292e1cb54c, f_cc33e8b94714, f_d0a2d96ad5e8, f_76fd9381e7bb, f_3fb36c6a6f4b, f_f412e7fd7d1f, f_9c4786cb25ab, f_b5b12ccac7b3, f_36e17f766382].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_081d2d8b24d3, f_774079aa977a, f_01570735df22, f_3a93d2123e54, f_4ef3877f6696, f_1592e061ae66, f_3bed80fa2807, f_1163734aa5e0, f_c15545c9233c, f_7c1250d6cfdb, f_d9ade23293b1, f_a8c9a7147b17, f_03e557084882, f_dfd5fe776b8a, f_89c2013c81ea, f_60fdb879758e, f_b7b89e3840f4, f_397aea1b9b14, f_44c41790f0f7, f_28ad40dc2661, f_4f915d2c62a2, f_e6c1fd1a0759, f_c644df20ea46, f_1fcddd75995c, f_acd37b964ca0, f_86d8b53999a4, f_2f1b94061c2f, f_5281aee9d5d5, f_f1f663fa1c87, f_8200bebb2278, f_3b4b939935dd, f_327bc8ee39ef, f_547eabe533b9, f_53bed2c20025, f_d3d4abbd7ff3, f_50a772f234cc, f_6b2dd9d66b48, f_98ee49dd79b3, f_2af7881b125b, f_f05226717ac6, f_fc9ba6ff69ef, f_4f00e9e25f96, f_9bda45d0a56d, f_c4589392790b, f_17f40d9220d3, f_ca61d1cbf6b7, f_03c8ca02dd7c, f_4a1629fe6407, f_f50c62f697ae, f_e28375e2ea6d, f_33f41606bcef, f_e5e1a87bbb8f, f_63e37e66a04d, f_a4fe8f011ebf, f_dee97d3376c8, f_4ca75f079499, f_4848e7fa2ee4, f_907160617e03, f_b6f49c037cc6, f_ca82340e1067, f_4bac84d8c577, f_24738a2567a9, f_cf283f32604e, f_307b5957dceb, f_795aaa5a91a7, f_8b7f17f7eb3c, f_56c7b39494d0, f_33ceaab7c21e, f_3aa06c76bc08, f_0777e1a03453, f_2a99d81a07cd, f_d32ab40298fe, f_a42da3dd4635, f_7ee59226ae6e, f_bd5d2269aa1f, f_2c353446ba3e, f_55a14fb5a6b9, f_ba07cf0555d0, f_5fdb6b4ecf34, f_c1db61326668, f_edfbdf320c5c, f_468074287cc5, f_07068d8025aa, f_3c0561dd70cd, f_92299f997009, f_936346e236b5, f_ed6b2fba68c7, f_0b0cc958e7de, f_ff54cb1bec75, f_d84424696bd0, f_2be2f4eb853f, f_612e93afb78e, f_3610d3030518, f_44cd9c136a68, f_24669ac5cfd2, f_72a7f0664001, f_e5c173d49ae7, f_da587b97d176, f_4891a9bc0bc4, f_f95acd5dbcb1].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.WV.Faults.DanglingRef.F2

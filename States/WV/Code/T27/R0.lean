@@ -16,7 +16,6 @@ import States.WV.Code.T44A.S0
 import States.WV.Code.T6.S0
 import States.WV.Code.T60A.S0
 import States.WV.Code.T61.S1
-import States.WV.Code.T64.S0
 import States.WV.Const.TIV.S0
 
 namespace States.WV.Code.T27.Refs0
@@ -204,7 +203,6 @@ noncomputable def r1 : List Ref := [
   ⟨⟨«s27-9-1», "", none⟩, ⟨T29A.«s29A-3-1», "", none⟩⟩,
   ⟨⟨«s27-9-2», "", none⟩, ⟨T29A.«s29A-3-1», "", none⟩⟩,
   ⟨⟨«s27-9-2», "", none⟩, ⟨T29A.«s29A-3-15», "", none⟩⟩,
-  ⟨⟨«s27-9-2», "", none⟩, ⟨T64.«s64-11-1», "", none⟩⟩,
   ⟨⟨«s27-9-2», "2", some 1⟩, ⟨«s27-9-2», "1", some 0⟩⟩,
   ⟨⟨«s27-17-3», "a", some 0⟩, ⟨T29A.«s29A-3-1», "", none⟩⟩]
 theorem r1_ok : r1.all Ref.ok = true := by decide +kernel

@@ -1,19 +1,19 @@
 {
  "structure_rederived": {
-  "sections": 27069,
-  "agree": 26721,
-  "share": 0.9871,
+  "sections": 41754,
+  "agree": 41743,
+  "share": 0.9997,
   "examples": [
-   "/us/wv/code/t11/s11-15B-2",
-   "/us/wv/code/t5B/s5B-1-10",
-   "/us/wv/code/t33/s33-7-9",
-   "/us/wv/code/t55/s55-7C-2",
-   "/us/wv/code/t33/s33-13C-2",
+   "/us/wv/admin/t150/s150CSR6-1",
    "/us/wv/code/t19/s19-2B-2",
-   "/us/wv/code/t11/s11-1C-10",
-   "/us/wv/code/t11/s11-15-9b",
-   "/us/wv/code/t11/s11-15-2",
-   "/us/wv/code/t11/s11-13R-3"
+   "/us/wv/code/t64/s64-5-1",
+   "/us/wv/code/t64/s64-5A-1",
+   "/us/wv/admin/t38/s38CSR2-12",
+   "/us/wv/code/t64/s64-8-2",
+   "/us/wv/admin/t76/s76CSR4-1",
+   "/us/wv/admin/t64/s64CSR46-3",
+   "/us/wv/admin/t38/s38CSR2-14",
+   "/us/wv/admin/t164/s164CSR3-3"
   ]
  },
  "quote_fidelity": {
@@ -21,70 +21,70 @@
  },
  "broken_references": {
   "dangling-ref": {
-   "candidates": 911,
-   "judged_fault": 440
+   "candidates": 2365,
+   "judged_fault": 1099
   },
   "ref-to-inactive": {
-   "candidates": 576,
-   "judged_fault": 452
+   "candidates": 858,
+   "judged_fault": 692
   }
  },
  "deadlines_passed": {
-  "candidates": 340,
+  "candidates": 388,
   "judged": {
-   "fault": 232,
-   "intended": 81,
+   "fault": 264,
+   "intended": 97,
    "misread": 27
   }
  },
  "reference_cycles": {
-  "mutual_pairs": 802,
+  "mutual_pairs": 1015,
   "examples": [
    [
-    "/us/wv/code/t11/s11-10-10",
-    "/us/wv/code/t11/s11-10-9"
+    "/us/wv/admin/t1/s1CSR1-12",
+    "/us/wv/admin/t1/s1CSR1-8"
    ],
    [
-    "/us/wv/code/t11/s11-10-14",
-    "/us/wv/code/t11/s11-14-10"
+    "/us/wv/admin/t1/s1CSR1-14",
+    "/us/wv/admin/t1/s1CSR1-19"
    ],
    [
-    "/us/wv/code/t11/s11-10-14",
-    "/us/wv/code/t11/s11-14-11"
+    "/us/wv/admin/t110/s110CSR13J-2",
+    "/us/wv/admin/t110/s110CSR13J-4"
    ],
    [
-    "/us/wv/code/t11/s11-10-14",
-    "/us/wv/code/t11/s11-14-12"
+    "/us/wv/admin/t110/s110CSR16-16",
+    "/us/wv/admin/t110/s110CSR16-18"
    ],
    [
-    "/us/wv/code/t11/s11-10-14",
-    "/us/wv/code/t11/s11-14A-11"
+    "/us/wv/admin/t110/s110CSR1K-3",
+    "/us/wv/admin/t110/s110CSR1K-4"
    ],
    [
-    "/us/wv/code/t11/s11-10-15",
-    "/us/wv/code/t11/s11-21-59"
+    "/us/wv/admin/t110/s110CSR21C-4",
+    "/us/wv/admin/t110/s110CSR21C-5"
    ],
    [
-    "/us/wv/code/t11/s11-10-15",
-    "/us/wv/code/t11/s11-24-20"
+    "/us/wv/admin/t110/s110CSR42-7",
+    "/us/wv/admin/t110/s110CSR42-8"
    ],
    [
-    "/us/wv/code/t11/s11-10-19a",
-    "/us/wv/code/t11/s11-24-13b"
+    "/us/wv/admin/t112/s112CSR18-10",
+    "/us/wv/admin/t112/s112CSR19-11"
    ],
    [
-    "/us/wv/code/t11/s11-10-8",
-    "/us/wv/code/t11/s11-10-9"
+    "/us/wv/admin/t114/s114CSR1-2",
+    "/us/wv/admin/t114/s114CSR1-3"
    ],
    [
-    "/us/wv/code/t11/s11-10D-6",
-    "/us/wv/code/t11/s11-10D-7"
+    "/us/wv/admin/t114/s114CSR102-2",
+    "/us/wv/admin/t114/s114CSR102-3"
    ]
   ]
  },
  "uncited": {
-  "sections": 19397,
-  "share": 0.7166
+  "sections": 30428,
+  "share": 0.7287
  },
  "proof_mutations": {
   "written": 40,
@@ -93,7 +93,7 @@
   "run": "done",
   "rejected": 40,
   "of": 40,
-  "when": "2026-12-07",
-  "where": "lake env lean Mutations.lean after lake build States.WV States.WV.Faults States.WV.Rules in RAM (1336 jobs, 314 s)"
+  "when": "2026-12-08",
+  "where": "lake env lean Mutations.lean after lake build States.WV States.WV.Faults States.WV.Rules in RAM (2459 jobs, 965 s)"
  }
 }

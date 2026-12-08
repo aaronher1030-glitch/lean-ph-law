@@ -1,0 +1,26 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.WV.Admin.T144
+open UsLaw
+
+noncomputable def «s144CSR3-1» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-1", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s144CSR3-10» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-10", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce)]⟩
+noncomputable def «s144CSR3-2» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-2", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce)]⟩
+noncomputable def «s144CSR3-3» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-3", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s144CSR3-4» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-4", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/2/a", .inForce), ("1/2/b", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/8", .inForce), ("1/9", .inForce), ("1/10", .inForce), ("1/11", .inForce), ("1/12", .inForce), ("1/12/a", .inForce), ("1/12/b", .inForce), ("1/12/c", .inForce), ("1/12/d", .inForce), ("1/13", .inForce)]⟩
+noncomputable def «s144CSR3-5» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-5", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("2/4", .inForce), ("2/5", .inForce), ("2/6", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce)]⟩
+noncomputable def «s144CSR3-6» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-6", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("2/1", .inForce), ("3", .inForce), ("3/1", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("5/4", .inForce), ("5/5", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("6/2/a", .inForce), ("6/2/b", .inForce), ("6/3", .inForce), ("6/3/a", .inForce), ("6/4", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/3", .inForce), ("8", .inForce), ("8/1", .inForce), ("8/1/a", .inForce), ("8/1/b", .inForce), ("8/1/c", .inForce), ("9", .inForce), ("9/1", .inForce), ("9/2", .inForce)]⟩
+noncomputable def «s144CSR3-7» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-7", .inForce, [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/2", .inForce), ("2/3", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("4/6", .inForce), ("4/7", .inForce), ("4/8", .inForce), ("4/8/a", .inForce), ("4/8/b", .inForce), ("4/8/c", .inForce), ("4/8/d", .inForce), ("4/8/e", .inForce), ("4/9", .inForce), ("4/10", .inForce), ("4/11", .inForce), ("4/12", .inForce), ("4/13", .inForce), ("4/14", .inForce), ("4/15", .inForce), ("4/16", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/2/a", .inForce), ("5/2/b", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("6/3", .inForce), ("6/4", .inForce), ("6/5", .inForce), ("6/5/a", .inForce), ("6/5/b", .inForce), ("6/5/c", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/2/a", .inForce), ("7/2/b", .inForce), ("7/3", .inForce), ("7/4", .inForce), ("7/5", .inForce), ("7/5/a", .inForce), ("7/5/b", .inForce), ("7/5/c", .inForce)]⟩
+noncomputable def «s144CSR3-8» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-8", .inForce, [("1", .inForce), ("2", .inForce), ("2/1", .inForce), ("2/1/a", .inForce), ("2/1/b", .inForce), ("2/1/c", .inForce), ("2/1/d", .inForce), ("2/1/e", .inForce), ("2/1/f", .inForce), ("2/2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("4", .inForce), ("4/1", .inForce), ("5", .inForce), ("5/1", .inForce), ("5/2", .inForce), ("5/3", .inForce), ("5/4", .inForce), ("6", .inForce), ("6/1", .inForce), ("6/2", .inForce), ("7", .inForce), ("7/1", .inForce), ("7/2", .inForce), ("7/3", .inForce)]⟩
+noncomputable def «s144CSR3-9» : Sec := ⟨"/us/wv/admin/t144/s144CSR3-9", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("4", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s144CSR3-1», «s144CSR3-10», «s144CSR3-2», «s144CSR3-3», «s144CSR3-4», «s144CSR3-5», «s144CSR3-6», «s144CSR3-7», «s144CSR3-8», «s144CSR3-9»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/wv/admin/t144/s144CSR3-", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"2", ["2"]⟩, ⟨"3", ["3"]⟩, ⟨"4", ["4"]⟩, ⟨"5", ["5"]⟩, ⟨"6", ["6"]⟩, ⟨"7", ["7"]⟩, ⟨"8", ["8"]⟩, ⟨"9", ["9"]⟩], by decide +kernel⟩
+end S0
+
+end States.WV.Admin.T144

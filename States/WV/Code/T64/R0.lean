@@ -1,3 +1,5 @@
+import States.WV.Admin.T33.S0
+import States.WV.Admin.T47.S0
 import States.WV.Code.T11.S0
 import States.WV.Code.T11.S1
 import States.WV.Code.T11.S2
@@ -340,6 +342,7 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s64-11-4», "b", some 1⟩, ⟨T22.«s22-11-3», "", none⟩⟩,
   ⟨⟨«s64-11-4», "b", some 1⟩, ⟨T22.«s22-11-1», "", none⟩⟩,
   ⟨⟨«s64-11-4», "b", some 1⟩, ⟨T22.«s22-11-8», "b/6", some 7⟩⟩,
+  ⟨⟨«s64-11-4», "b", some 1⟩, ⟨States.WV.Admin.T47.«s47CSR11-1», "", none⟩⟩,
   ⟨⟨«s64-11-4», "c", some 2⟩, ⟨T22.«s22-11-14», "", none⟩⟩,
   ⟨⟨«s64-11-4», "c", some 2⟩, ⟨T22.«s22-11-24», "", none⟩⟩,
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T20.«s20-5A-3», "b/2", some 5⟩⟩,
@@ -348,6 +351,8 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T22.«s22-11-3», "", none⟩⟩,
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T20.«s20-5A-1», "", none⟩⟩,
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T22.«s22-11-1», "", none⟩⟩,
+  ⟨⟨«s64-11-4», "d", some 3⟩, ⟨States.WV.Admin.T33.«s33CSR20-4», "", none⟩⟩,
+  ⟨⟨«s64-11-4», "d", some 3⟩, ⟨States.WV.Admin.T33.«s33CSR20-8», "5", some 5⟩⟩,
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T22.«s22-11-19», "", none⟩⟩,
   ⟨⟨«s64-11-4», "d", some 3⟩, ⟨T22.«s22-18-1», "", none⟩⟩,
   ⟨⟨«s64-11-4», "e", some 6⟩, ⟨T22.«s22-11-10», "", none⟩⟩,
@@ -385,10 +390,13 @@ noncomputable def r2 : List Ref := [
   ⟨⟨«s64-11-5», "a", some 0⟩, ⟨T22.«s22-15-15», "", none⟩⟩,
   ⟨⟨«s64-11-5», "a", some 0⟩, ⟨T22.«s22-18-1», "", none⟩⟩,
   ⟨⟨«s64-11-5», "a", some 0⟩, ⟨T22.«s22-15-1», "", none⟩⟩,
+  ⟨⟨«s64-11-5», "b", some 1⟩, ⟨States.WV.Admin.T33.«s33CSR20-2», "", none⟩⟩,
+  ⟨⟨«s64-11-5», "d", some 3⟩, ⟨States.WV.Admin.T33.«s33CSR30-4», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-20», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-21», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-6», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-1», "", none⟩⟩,
+  ⟨⟨«s64-11-5», "e", some 4⟩, ⟨States.WV.Admin.T33.«s33CSR30-4», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-8», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-15», "", none⟩⟩,
   ⟨⟨«s64-11-5», "e", some 4⟩, ⟨T22.«s22-17-16», "", none⟩⟩,

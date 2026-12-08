@@ -6,7 +6,7 @@ files (`IndexPart`), checked when this file is built to run from the unit's firs
 namespace States.WV.Admin.T8.Idx
 open UsLaw
 
-noncomputable def index : Index := ⟨false, "/us/wv/admin/t8/s8-",
+noncomputable def index : Index := ⟨false, "/us/wv/admin/t8/s",
   [States.WV.Admin.T8.S0.index], by decide +kernel⟩
 
 end States.WV.Admin.T8.Idx

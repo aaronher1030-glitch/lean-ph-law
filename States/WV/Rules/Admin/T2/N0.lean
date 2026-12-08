@@ -4,462 +4,527 @@ import States.WV.Admin.T2.S0
 namespace States.WV.Rules.Admin.T2.N0
 open UsLaw
 
-noncomputable abbrev x0 : Sec := States.WV.Admin.T2.«s2-1-1»
-noncomputable abbrev x1 : Sec := States.WV.Admin.T2.«s2-1-10»
-noncomputable abbrev x2 : Sec := States.WV.Admin.T2.«s2-1-2»
-noncomputable abbrev x3 : Sec := States.WV.Admin.T2.«s2-1-3»
-noncomputable abbrev x4 : Sec := States.WV.Admin.T2.«s2-1-4»
-noncomputable abbrev x5 : Sec := States.WV.Admin.T2.«s2-1-5»
-noncomputable abbrev x6 : Sec := States.WV.Admin.T2.«s2-1-6»
-noncomputable abbrev x7 : Sec := States.WV.Admin.T2.«s2-1-7»
-noncomputable abbrev x8 : Sec := States.WV.Admin.T2.«s2-1-8»
-noncomputable abbrev x9 : Sec := States.WV.Admin.T2.«s2-1-9»
-noncomputable abbrev x10 : Sec := States.WV.Admin.T2.«s2-2-1»
-noncomputable abbrev x11 : Sec := States.WV.Admin.T2.«s2-2-10»
-noncomputable abbrev x12 : Sec := States.WV.Admin.T2.«s2-2-11»
-noncomputable abbrev x13 : Sec := States.WV.Admin.T2.«s2-2-12»
-noncomputable abbrev x14 : Sec := States.WV.Admin.T2.«s2-2-2»
-noncomputable abbrev x15 : Sec := States.WV.Admin.T2.«s2-2-3»
-noncomputable abbrev x16 : Sec := States.WV.Admin.T2.«s2-2-4»
-noncomputable abbrev x17 : Sec := States.WV.Admin.T2.«s2-2-5»
-noncomputable abbrev x18 : Sec := States.WV.Admin.T2.«s2-2-6»
-noncomputable abbrev x19 : Sec := States.WV.Admin.T2.«s2-2-7»
-noncomputable abbrev x20 : Sec := States.WV.Admin.T2.«s2-2-8»
-noncomputable abbrev x21 : Sec := States.WV.Admin.T2.«s2-2-9»
-noncomputable abbrev x22 : Sec := States.WV.Admin.T2.«s2-3-1»
-noncomputable abbrev x23 : Sec := States.WV.Admin.T2.«s2-3-2»
-noncomputable abbrev x24 : Sec := States.WV.Admin.T2.«s2-3-3»
+noncomputable abbrev x0 : Sec := States.WV.Admin.T2.«s2CSR1-1»
+noncomputable abbrev x1 : Sec := States.WV.Admin.T2.«s2CSR1-10»
+noncomputable abbrev x2 : Sec := States.WV.Admin.T2.«s2CSR1-2»
+noncomputable abbrev x3 : Sec := States.WV.Admin.T2.«s2CSR1-3»
+noncomputable abbrev x4 : Sec := States.WV.Admin.T2.«s2CSR1-4»
+noncomputable abbrev x5 : Sec := States.WV.Admin.T2.«s2CSR1-5»
+noncomputable abbrev x6 : Sec := States.WV.Admin.T2.«s2CSR1-6»
+noncomputable abbrev x7 : Sec := States.WV.Admin.T2.«s2CSR1-7»
+noncomputable abbrev x8 : Sec := States.WV.Admin.T2.«s2CSR1-8»
+noncomputable abbrev x9 : Sec := States.WV.Admin.T2.«s2CSR1-9»
+noncomputable abbrev x10 : Sec := States.WV.Admin.T2.«s2CSR2-1»
+noncomputable abbrev x11 : Sec := States.WV.Admin.T2.«s2CSR2-10»
+noncomputable abbrev x12 : Sec := States.WV.Admin.T2.«s2CSR2-11»
+noncomputable abbrev x13 : Sec := States.WV.Admin.T2.«s2CSR2-12»
+noncomputable abbrev x14 : Sec := States.WV.Admin.T2.«s2CSR2-2»
+noncomputable abbrev x15 : Sec := States.WV.Admin.T2.«s2CSR2-3»
+noncomputable abbrev x16 : Sec := States.WV.Admin.T2.«s2CSR2-4»
+noncomputable abbrev x17 : Sec := States.WV.Admin.T2.«s2CSR2-5»
+noncomputable abbrev x18 : Sec := States.WV.Admin.T2.«s2CSR2-6»
+noncomputable abbrev x19 : Sec := States.WV.Admin.T2.«s2CSR2-7»
+noncomputable abbrev x20 : Sec := States.WV.Admin.T2.«s2CSR2-8»
+noncomputable abbrev x21 : Sec := States.WV.Admin.T2.«s2CSR2-9»
+noncomputable abbrev x22 : Sec := States.WV.Admin.T2.«s2CSR3-1»
+noncomputable abbrev x23 : Sec := States.WV.Admin.T2.«s2CSR3-2»
+noncomputable abbrev x24 : Sec := States.WV.Admin.T2.«s2CSR3-3»
 
-noncomputable def c_s2_1_1 : Coverage :=
+noncomputable def c_s2CSR1_1 : Coverage :=
   ⟨x0, [
-    ⟨⟨x0, "1", some 0⟩, [⟨.purpose, "this Rule", "interprets and implements W. Va. Code § 30-12-1", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x0, "2", some 1⟩, [⟨.other, "this Rule", "authorized by cited Code sections", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x0, "3", some 2⟩, [⟨.procedure, "this Rule", "filed April 30, 2025", [], [], "April 30, 2025", "", "", [], ""⟩], true⟩,
-    ⟨⟨x0, "4", some 3⟩, [⟨.effect, "this Rule", "effective April 30, 2025", [], [], "April 30, 2025", "", "", [], ""⟩], true⟩,
-    ⟨⟨x0, "5", some 4⟩, [⟨.effect, "this Rule", "terminates August 1, 2030", [], [], "August 1, 2030", "", "", [], ""⟩], true⟩],
+    ⟨⟨x0, "1", some 0⟩, [⟨.purpose, "rule", "interprets and implements W Va Code 30-12", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "2", some 1⟩, [⟨.effect, "rule authority", "W Va Code 30-12 and 30-1-7a", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "3", some 2⟩, [⟨.procedure, "Board", "filed rule", [], [], "April 6 2026", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "4", some 3⟩, [⟨.effect, "rule", "effective", [], [], "June 1 2026", "", "", [], ""⟩], true⟩,
+    ⟨⟨x0, "5", some 4⟩, [⟨.effect, "rule", "terminates and has no force", [], [], "August 1 2031", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 4]⟩
 
-noncomputable def c_s2_1_10 : Coverage :=
+noncomputable def c_s2CSR1_10 : Coverage :=
   ⟨x1, [
-    ⟨⟨x1, "", none⟩, [⟨.power, "Board", "discipline applicant or architect", [], [], "", "civil penalty up to $2000", "", [], ""⟩,
-        ⟨.duty, "Board", "evaluate applicants with criminal convictions", [], [], "", "", "per W. Va. Code 30-1-24", [], ""⟩], true⟩],
+    ⟨⟨x1, "", none⟩, [⟨.power, "Board", "deny, suspend, revoke registration or impose penalty", [], [], "", "up to $2,000 per violation", "", [], ""⟩,
+        ⟨.duty, "Board", "evaluate applicants with convictions under §30-1-24", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
-noncomputable def c_s2_1_2 : Coverage :=
+noncomputable def c_s2CSR1_2 : Coverage :=
   ⟨x2, [
-    ⟨⟨x2, "1", some 0⟩, [⟨.definition, "W. Va. Code § 30-12-2 terms", "same meanings in this rule", [], ["context requires different interpretation"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/1", some 1⟩, [⟨.definition, "Applicant", "individual applying for registration or renewal", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/2", some 2⟩, [⟨.definition, "ARE®", "current Architect Registration Examination by NCARB", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/3", some 3⟩, [⟨.definition, "AXP", "Architectural Experience Program by NCARB", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/4", some 4⟩, [⟨.definition, "Calendar Year", "twelve-month period January 1 to December 31", [], [], "", "12 months", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/5", some 5⟩, [⟨.definition, "Certificate, license or registration", "certificate of registration issued by Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/6", some 6⟩, [⟨.definition, "Commercial Structure", "structure used for commerce, education, public", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/7", some 7⟩, [⟨.definition, "Continuing Education", "post-licensure learning safeguarding public welfare", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/8", some 8⟩, [⟨.definition, "Continuing Education Hour", "one continuous instructional hour in Health Subjects", [], [], "", "1 hour", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/9", some 9⟩, [⟨.definition, "Division", "unit of ARE testing subject area", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/10", some 10⟩, [⟨.definition, "Education Requirements", "education requirements established by NCARB", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/11", some 11⟩, [⟨.definition, "Emeritus Architect", "retired registrant meeting rule criteria", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/12", some 12⟩, [⟨.definition, "Examination", "Architect Registration Examination accepted by Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/13/a", some 13⟩, [⟨.definition, "crime demonstrating lack of integrity", "false swearing or perjury in architectural practice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/13/b", some 14⟩, [⟨.definition, "crime demonstrating lack of integrity", "theft, bribery, embezzlement, forgery, fraud felonies", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/13/c", some 15⟩, [⟨.definition, "crime demonstrating lack of integrity", "any felony demonstrating lack of business honesty", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/14", some 16⟩, [⟨.definition, "Fiscal Year", "twelve-month period July 1 to June 30", [], [], "", "12 months", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/16", some 17⟩, [⟨.definition, "Intern", "individual satisfying Board's training requirements", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/17", some 18⟩, [⟨.definition, "Multi-family Residential Structure", "residential structures having three or more units", [], [], "", "at least 3 units", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/18", some 19⟩, [⟨.definition, "NAAB", "National Architectural Accrediting Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/19", some 20⟩, [⟨.definition, "NCARB", "National Council of Architectural Registration Boards", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/20", some 21⟩, [⟨.definition, "Principal", "registered architect in charge of architectural practice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/21", some 22⟩, [⟨.definition, "Professional negligence", "negligence demonstrating wanton indifference causing serious harm", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x2, "1", some 0⟩, [⟨.effect, "statutory definitions", "apply to rule", [], ["context requires different interpretation"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2", some 1⟩, [], true⟩,
+    ⟨⟨x2, "2/1", some 2⟩, [⟨.definition, "Applicant", "individual submitting application for architectural registration", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/2", some 3⟩, [⟨.definition, "ARE®", "Architect Registration Examination prepared by NCARB", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/3", some 4⟩, [⟨.definition, "AXP", "Architectural Experience Program developed by NCARB", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/4", some 5⟩, [⟨.definition, "Calendar Year", "12-month period from January 1 to December 31", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/5", some 6⟩, [⟨.definition, "Certificate, license or registration", "certificate of registration issued by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/6", some 7⟩, [⟨.definition, "Commercial Structure", "structure used for commerce, assembly, or public transient use", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/7", some 8⟩, [⟨.definition, "Competence", "knowledge, experience, and skill required for practice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/8", some 9⟩, [⟨.definition, "Continuing Education", "post-licensure learning in structured educational activities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/9", some 10⟩, [⟨.definition, "Continuing Education Hour", "one continuous instructional hour in structured activities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/10", some 11⟩, [⟨.definition, "Division", "unit of ARE testing certain subject area", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/11", some 12⟩, [⟨.definition, "Education Requirements", "NCARB education requirements accepted by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/12", some 13⟩, [⟨.definition, "Emeritus Architect", "registrant retired from active architectural practice meeting criteria", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/13", some 14⟩, [⟨.definition, "Examination", "Architect Registration Examination accepted by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/14", some 15⟩, [], true⟩,
+    ⟨⟨x2, "2/14/a", some 16⟩, [⟨.definition, "Felony", "false swearing or perjury in architectural practice proceeding", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/14/b", some 17⟩, [⟨.definition, "Felony", "theft, bribery, embezzlement, forgery, fraud, or misrepresentation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/14/c", some 18⟩, [⟨.definition, "Felony", "any felony demonstrating lack of business honesty", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/15", some 19⟩, [⟨.definition, "Fiscal Year", "12-month period from July 1 to June 30", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16", some 20⟩, [], true⟩,
+    ⟨⟨x2, "2/16/a", some 21⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "construction contract administration and post-occupancy evaluation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16/b", some 22⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "management of architectural practice and business operations", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16/c", some 23⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "evaluation of project requirements, constraints, and opportunities", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16/d", some 24⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "integration of building systems, materials, and documentation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16/e", some 25⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "management of architectural projects through execution", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/16/f", some 26⟩, [⟨.definition, "Health, Safety, and Welfare Subjects", "preliminary design of sites and buildings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/17", some 27⟩, [⟨.definition, "Intern", "individual satisfying training requirements for initial registration", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/18", some 28⟩, [⟨.definition, "Multi-family Residential Structure", "residential structures having three or more residential units", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/19", some 29⟩, [⟨.definition, "NAAB", "National Architectural Accrediting Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/20", some 30⟩, [⟨.definition, "NCARB", "National Council of Architectural Registration Boards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/21", some 31⟩, [⟨.definition, "Principal", "registered architect in charge of organization's architectural practice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/22", some 32⟩, [⟨.definition, "Professional negligence", "negligence demonstrating wanton indifference causing public harm", [], [], "", "", "", [], ""⟩,
         ⟨.effect, "malpractice civil judgment", "not conclusive proof of professional negligence", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/22", some 23⟩, [⟨.definition, "Prototypical Building", "commercial structure constructed in multiple locations", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/23", some 24⟩, [⟨.definition, "Prototypical Building Documents", "technical submissions for prototypical buildings marked as such", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "Prototypical Building Documents", "do not comprise final comprehensive documents", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/24", some 25⟩, [⟨.definition, "Reinstatement", "restoring registration after inactive or emeritus status", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/25", some 26⟩, [⟨.definition, "Renewal", "continuing active registration between fiscal years", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/26", some 27⟩, [⟨.definition, "Responsible Control", "ordinary professional control and detailed knowledge", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "review after preparation by others", "does not constitute responsible control", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/27", some 28⟩, [⟨.definition, "Structured Educational Activities", "systematic presentation of Health Subjects", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/28/a", some 29⟩, [⟨.definition, "cause for debarment or discipline", "default on state architectural obligations", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/28/b", some 30⟩, [⟨.definition, "cause for debarment or discipline", "willful failure to substantially perform contract", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/28/c", some 31⟩, [⟨.definition, "cause for debarment or discipline", "performance violating standards amounting to gross negligence", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/28/d", some 32⟩, [⟨.definition, "cause for debarment or discipline", "specifying substandard materials or gross design defects", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x2, "2/28/e", some 33⟩, [⟨.definition, "cause for debarment or discipline", "serious cause amounting to willful misconduct", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33]⟩
+    ⟨⟨x2, "2/23", some 33⟩, [⟨.definition, "Prototypical Building", "commercial structure constructed in multiple locations with uniform plan", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/24", some 34⟩, [⟨.definition, "Prototypical Building Documents", "technical submissions for prototypical buildings not for construction", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "Prototypical Building Documents", "do not comprise final comprehensive construction documents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/25", some 35⟩, [⟨.definition, "Reinstatement", "restoring registration after inactive or emeritus status", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/26", some 36⟩, [⟨.definition, "Renewal", "continuing active registration from one fiscal year", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/27", some 37⟩, [⟨.definition, "Responsible Control", "architect's ultimate authority and oversight of technical decisions", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "reviewer of prepared submissions", "exercise responsible control solely by post-preparation review", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/28", some 38⟩, [⟨.definition, "Structured Educational Activities", "continuing education systematically presenting health, safety, welfare subjects", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/29", some 39⟩, [], true⟩,
+    ⟨⟨x2, "2/29/a", some 40⟩, [⟨.definition, "Willful departure from accepted standards of professional conduct", "default on obligations owed to state", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/29/b", some 41⟩, [⟨.definition, "Willful departure from accepted standards of professional conduct", "willful failure to substantially perform contract terms", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/29/c", some 42⟩, [⟨.definition, "Willful departure from accepted standards of professional conduct", "performance violating standards amounting to gross negligence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/29/d", some 43⟩, [⟨.definition, "Willful departure from accepted standards of professional conduct", "specifying substandard materials or design defects", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x2, "2/29/e", some 44⟩, [⟨.definition, "Willful departure from accepted standards of professional conduct", "serious cause amounting to knowing willful misconduct", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44]⟩
 
-noncomputable def c_s2_1_3 : Coverage :=
+noncomputable def c_s2CSR1_3 : Coverage :=
   ⟨x3, [
-    ⟨⟨x3, "1", some 0⟩, [⟨.duty, "Board", "hold at least two regular meetings annually", [], [], "", "at least 2 meetings", "", [], ""⟩,
-        ⟨.procedure, "Board president", "designate time and place of regular meetings", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "Board secretary", "call special meetings at president's direction", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "any three Board members", "request special meeting in writing", [], [], "", "3 members", "", [], ""⟩,
-        ⟨.procedure, "calling board members", "designate time and place of special meeting", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "2", some 1⟩, [⟨.duty, "Board", "elect president and secretary from members", [], [], "at last anticipated meeting of fiscal year", "", "", [], ""⟩,
-        ⟨.duty, "elected officers", "take office next fiscal year until successor elected", [], [], "beginning of next fiscal year", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "1", some 0⟩, [⟨.duty, "Board", "hold minimum two regular meetings annually", [], [], "", "at least 2 meetings", "", [], ""⟩,
+        ⟨.power, "Board president", "designate time and place of regular meetings", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "secretary", "call special meetings", ["direction of president or three members"], [], "", "", "", [], ""⟩,
+        ⟨.power, "calling board members", "designate time and place of special meetings", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "2", some 1⟩, [⟨.duty, "Board", "elect president and secretary from members", [], [], "last anticipated meeting in fiscal year", "", "", [], ""⟩,
+        ⟨.duty, "officers", "hold office until fiscal year end or successor elected", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x3, "3", some 2⟩, [⟨.power, "Board", "designate office of Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "4", some 3⟩, [⟨.duty, "Board members", "compensated as stipulated by law", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "5", some 4⟩, [⟨.duty, "Board", "adopt seal inscribed as specified; maintain in office", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "apply seal to all certificates of registration", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "4", some 3⟩, [⟨.right, "Board members", "compensation as stipulated by law", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "5", some 4⟩, [⟨.duty, "Board", "adopt and maintain official inscribed seal", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "apply seal to certificates, renewal cards, official documents", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x3, "6", some 5⟩, [⟨.duty, "president", "preside, appoint committees, sign certificates, cards, minutes", [], [], "", "", "", [], ""⟩,
         ⟨.power, "president", "issue call for special meetings through secretary", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "president", "designate presiding officer if unable to attend", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "quorum of Board members", "choose presiding officer if none designated", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "7", some 6⟩, [⟨.duty, "secretary", "conduct all duties prescribed by law", [], [], "", "", "", [], ""⟩,
-        ⟨.permission, "secretary", "perform duties with assistance of employed personnel", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "8", some 7⟩, [⟨.procedure, "Board", "follow Robert's Rules of Order for business", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "9", some 8⟩, [⟨.effect, "four Board members", "constitute a quorum", [], [], "", "4 members", "", [], ""⟩,
+        ⟨.duty, "president", "designate presiding officer if unable to attend", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "quorum of Board members", "choose presiding officer", ["president absent without designation"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "7", some 6⟩, [⟨.duty, "secretary", "conduct all duties prescribed by law", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "8", some 7⟩, [⟨.procedure, "Board", "conduct business under Robert's Rules of Order", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "9", some 8⟩, [⟨.effect, "four Board members", "constitute quorum", [], [], "", "4 members", "", [], ""⟩,
         ⟨.effect, "Board action", "requires three votes in accord", [], [], "", "3 votes", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "10", some 9⟩, [⟨.duty, "Board", "issue certificates of registration to qualified applicants", ["applicant meets qualifications and pays required fee"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "11/1", some 10⟩, [⟨.duty, "Board", "maintain public roster of registered architects", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "11/2/a", some 11⟩, [⟨.exemption, "ARE and related testing documents", "exempt from public inspection", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "11/2/b", some 12⟩, [⟨.exemption, "letters of recommendation", "exempt from public inspection", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "11/2/c", some 13⟩, [⟨.exemption, "Social Security numbers", "exempt from public inspection", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "11/2/d", some 14⟩, [⟨.exemption, "documents exempt under § 29B-1-4", "exempt from public inspection", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "12", some 15⟩, [⟨.permission, "person", "communicate verbally and in writing with Board", [], ["while application or proceeding is pending"], "", "", "", [], ""⟩,
-        ⟨.prohibition, "Board member or staff", "indicate specific action Board may take on merits", [], [], "", "", "", [], ""⟩,
-        ⟨.permission, "Board member or staff", "give general advice regarding application or procedure", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "applicant or licensee", "initiate communication with members concerning pending matter", ["matter pending before Board"], [], "", "", "", [], ""⟩,
-        ⟨.duty, "applicant or licensee", "make inquiries to staff or in writing", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x3, "13", some 16⟩, [⟨.procedure, "Board", "make forms available electronically or printed", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16]⟩
+    ⟨⟨x3, "10", some 9⟩, [⟨.duty, "Board", "issue certificates of registration to qualified applicants", ["payment of required fee"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "11", some 10⟩, [], false⟩,
+    ⟨⟨x3, "11/1", some 11⟩, [⟨.duty, "Board", "maintain public roster of registered architects", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "11/2", some 12⟩, [], true⟩,
+    ⟨⟨x3, "11/2/a", some 13⟩, [⟨.prohibition, "Board", "treat ARE and related grading documents as public", [], [], "", "", "public record", [], ""⟩], true⟩,
+    ⟨⟨x3, "11/2/b", some 14⟩, [⟨.prohibition, "Board", "treat letters of recommendation as public records", [], [], "", "", "public record", [], ""⟩], true⟩,
+    ⟨⟨x3, "11/2/c", some 15⟩, [⟨.prohibition, "Board", "treat Social Security numbers as public records", [], [], "", "", "public record", [], ""⟩], true⟩,
+    ⟨⟨x3, "11/2/d", some 16⟩, [⟨.prohibition, "Board", "disclose documents exempt under W Va Code 29B-1-4", [], [], "", "", "public record", [], ""⟩], true⟩,
+    ⟨⟨x3, "12", some 17⟩, [⟨.permission, "Board members, staff, public", "communicate before application or after final action", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "Board members or staff", "indicate specific action on merits of application", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "Board members or staff", "give general advice on application and disciplinary procedures", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "applicant or licensee", "initiate communication with members on pending matters", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant or licensee", "direct inquiries to staff or in writing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x3, "13", some 18⟩, [⟨.effect, "prescribed forms", "available electronically on website or upon request", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18]⟩
 
-noncomputable def c_s2_1_4 : Coverage :=
+noncomputable def c_s2CSR1_4 : Coverage :=
   ⟨x4, [
-    ⟨⟨x4, "1", some 0⟩, [⟨.duty, "applicant for certificate of registration", "submit prescribed application with non-refundable fee", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x4, "1", some 0⟩, [⟨.duty, "applicant for registration", "submit application on prescribed form with fee", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x4, "2", some 1⟩, [⟨.duty, "applicant submitting supplemental material", "include copies of original application and materials", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0, some 1]⟩
 
-noncomputable def c_s2_1_5 : Coverage :=
+noncomputable def c_s2CSR1_5 : Coverage :=
   ⟨x5, [
-    ⟨⟨x5, "1/1", some 0⟩, [⟨.duty, "applicant for registration", "be of good professional and ethical character", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "1/2", some 1⟩, [⟨.duty, "applicant for registration", "hold accredited professional degree or satisfy NCARB standards", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "1/3", some 2⟩, [⟨.duty, "applicant for registration", "meet all training requirements under AXP", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "1/4", some 3⟩, [⟨.duty, "applicant for registration", "have passed ARE under NCARB standards", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "2", some 4⟩, [⟨.power, "Board", "substitute equivalent or better experience for requirements", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "applicant", "prove equivalency of experience by clear convincing evidence", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "3", some 5⟩, [⟨.duty, "Board", "apply NCARB standards in evaluating applicant records", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x5, "4", some 6⟩, [⟨.power, "Board", "require substantiation of quality and character of experience", [], [], "", "", "", [], ""⟩], true⟩],
+    ⟨⟨x5, "1", some 0⟩, [], true⟩,
+    ⟨⟨x5, "1/1", some 1⟩, [⟨.duty, "applicant", "be judged capable of abiding by conduct rules", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "1/2", some 2⟩, [⟨.duty, "applicant", "hold accredited professional degree or satisfy NCARB standard", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "1/3", some 3⟩, [⟨.duty, "applicant", "meet all AXP training requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "1/3/a", some 4⟩, [⟨.power, "Board", "consider Armed Services experience as AXP substitution", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "prove equivalency of Armed Services experience", [], [], "", "", "clear and convincing evidence", [], ""⟩,
+        ⟨.duty, "applicant", "provide DD214 showing honorable discharge", ["seeking military experience credit"], [], "", "", "", [], ""⟩,
+        ⟨.right, "applicant", "waiver of initial registration fees", ["providing DD214 honorable discharge"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "1/4", some 5⟩, [⟨.duty, "applicant", "pass ARE under current pass/fail standards", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x5, "2", some 6⟩, [⟨.power, "Board", "require substantiation of applicant experience quality", [], [], "prior to granting certificate", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
 
-noncomputable def c_s2_1_6 : Coverage :=
+noncomputable def c_s2CSR1_6 : Coverage :=
   ⟨x6, [
-    ⟨⟨x6, "1/1", some 0⟩, [⟨.duty, "applicant for reciprocal registration", "hold and submit valid registration from recognized authority", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x6, "1/2", some 1⟩, [⟨.duty, "applicant for reciprocal registration", "file completed application and pay applicable fee", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x6, "2/1", some 2⟩, [⟨.right, "applicant passing ARE", "eligible for reciprocal registration", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x6, "2/2", some 3⟩, [⟨.duty, "applicant passing ARE", "complete five years practical experience after registration", [], [], "", "5 years", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3]⟩
+    ⟨⟨x6, "1", some 0⟩, [⟨.duty, "Board", "register NCARB certificate holder without section 5.1.1", [], ["provisions of subdivision 5.1.1"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/1", some 1⟩, [⟨.duty, "applicant", "hold valid registration from recognized authority", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "1/2", some 2⟩, [⟨.duty, "applicant", "file application form and pay applicable fee", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2", some 3⟩, [⟨.power, "Board", "award reciprocal registration to non-NCARB holder", ["meets 6.1.1 and 6.1.2"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2/1", some 4⟩, [⟨.duty, "applicant", "have passed the ARE", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "2/2", some 5⟩, [⟨.duty, "applicant", "complete three years post-registration practical experience", [], [], "", "3 years", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3", some 6⟩, [⟨.duty, "Board", "register applicant without section five requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/1", some 7⟩, [⟨.duty, "applicant", "establish residence in this state", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "3/2", some 8⟩, [⟨.duty, "applicant", "submit evidence of meeting W. Va. Code §30-1-27", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4", some 9⟩, [⟨.duty, "Board", "register military spouse without section five requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/1", some 10⟩, [⟨.duty, "applicant", "be married to active-duty US armed forces member", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/2", some 11⟩, [⟨.duty, "applicant", "accompany member on official PCS to state installation", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x6, "4/3", some 12⟩, [⟨.duty, "applicant", "submit evidence of meeting W. Va. Code §30-1-27", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12]⟩
 
-noncomputable def c_s2_1_7 : Coverage :=
+noncomputable def c_s2CSR1_7 : Coverage :=
   ⟨x7, [
-    ⟨⟨x7, "1", some 0⟩, [⟨.definition, "Examination", "current ARE accepted by Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x7, "2", some 1⟩, [⟨.duty, "Board", "follow NCARB policies on scheduling and retakes", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x7, "3/1", some 2⟩, [⟨.permission, "applicant", "take examination at any NCARB-approved test center", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x7, "3/2", some 3⟩, [⟨.duty, "Board", "accept NCARB pass/fail determination and report to applicant", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x7, "3/3", some 4⟩, [⟨.duty, "Board", "investigate alleged exam misbehavior and discipline if true", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x7, "3/4", some 5⟩, [⟨.power, "Board", "forward or receive ARE grades to or from jurisdictions", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "applicant requesting grade transfer", "state reason for requesting transfer", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "grade transfer to another jurisdiction", "terminates initial application pending before transmitting board", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5]⟩
+    ⟨⟨x7, "1", some 0⟩, [⟨.effect, "examination used by Board", "current ARE as accepted by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "2", some 1⟩, [⟨.duty, "Board", "follow NCARB scheduling and retaking policies", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3", some 2⟩, [], true⟩,
+    ⟨⟨x7, "3/1", some 3⟩, [⟨.permission, "applicant", "take examination at any NCARB-approved test center", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3/2", some 4⟩, [⟨.duty, "Board", "accept NCARB pass/fail determination and report result", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3/3", some 5⟩, [⟨.duty, "Board", "investigate misbehavior and take disciplinary action", ["misbehavior alleged and determined true"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x7, "3/4", some 6⟩, [⟨.power, "Board", "forward or receive applicant ARE grades to/from boards", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "applicant", "state reason for requesting transfer", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "transfer to another jurisdiction", "terminates initial application pending before transmitting Board", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6]⟩
 
-noncomputable def c_s2_1_8 : Coverage :=
+noncomputable def c_s2CSR1_8 : Coverage :=
   ⟨x8, [
     ⟨⟨x8, "1", some 0⟩, [⟨.duty, "Board", "issue certificate of registration", ["applicant satisfies registration standards"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "2", some 1⟩, [⟨.effect, "registration issued by Board", "valid for one fiscal year", [], [], "", "1 fiscal year", "", [], ""⟩,
-        ⟨.procedure, "person", "verify active registration electronically on website", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "3", some 2⟩, [⟨.permission, "registered architect", "renew registration per W. Va. Code 30-12-5", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "make application available electronically or by mail", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/1", some 3⟩, [⟨.duty, "registered architect", "acquire twelve Continuing Education Hours annually", [], ["exempt under this subsection"], "", "12 CE hours", "", [], ""⟩,
-        ⟨.duty, "registered architect", "obtain CE hours in HSW subjects", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "registrant", "maintain CE records for two calendar years", [], [], "", "min 2 calendar years", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/2", some 4⟩, [⟨.prohibition, "registered architect", "carry over CE hours to subsequent year", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x8, "2", some 1⟩, [⟨.effect, "registration", "valid for one fiscal year", [], [], "", "1 fiscal year", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "3", some 2⟩, [⟨.permission, "registered architect", "renew registration under W. Va. Code §30-12-5", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "make renewal application available electronically or by mail", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4", some 3⟩, [⟨.duty, "registered architect", "complete required continuing education each calendar year", [], ["exemptions provided below"], "", "", "", [], ""⟩,
+        ⟨.effect, "architect's registration", "not renewed", ["failure to comply with CE requirements"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4/1", some 4⟩, [⟨.duty, "registered architect", "acquire 12 CE hours in HSW subjects", [], [], "each calendar year", "12 hours", "", [], ""⟩,
+        ⟨.duty, "registered architect", "maintain completed CE records for two calendar years", [], [], "", "2 calendar years", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4/2", some 5⟩, [⟨.prohibition, "registered architect", "carry over CE hours to subsequent calendar year", [], [], "", "", "", [], ""⟩,
         ⟨.permission, "registered architect", "acquire CE hours within any jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/3", some 5⟩, [⟨.duty, "Board", "verify CE compliance by auditing 5%", [], [], "", "5 percent", "", [], ""⟩,
-        ⟨.duty, "audited registrant", "certify acquired CE hours on Board forms", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "audit submitted CE verification forms", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "architect", "remedy CE deficiency within sixty days", ["deficient or disallowed hours"], [], "within 60 days", "", "", [], ""⟩,
-        ⟨.prohibition, "architect", "use remedial hours for next period", [], [], "", "", "", [], ""⟩,
-        ⟨.penalty, "architect", "disciplinary action", ["willful disregard or falsified CE documentation"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/4", some 6⟩, [⟨.duty, "Board", "follow active duty military CE laws", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/5/a", some 7⟩, [⟨.exemption, "architect", "continuing education requirements", ["granted inactive or Emeritus status"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/5/b", some 8⟩, [⟨.exemption, "architect", "continuing education requirements", ["military service, illness, disability, or hardship"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "4/5/c", some 9⟩, [⟨.exemption, "architect", "continuing education requirements", ["registered in qualifying reciprocal jurisdiction"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "5", some 10⟩, [⟨.prohibition, "registration", "not transferable", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "6", some 11⟩, [⟨.duty, "registered architect", "discontinue practice and return certificate", ["denial, revocation, suspension, or non-renewal"], [], "", "", "", [], ""⟩,
-        ⟨.right, "applicant or licensee", "appeal Board's decision", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "Board", "conduct appeal per cited statutes", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "7/1", some 12⟩, [⟨.duty, "Board", "issue renewal notices to active registrants", [], [], "not later than June 1", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "7/2", some 13⟩, [⟨.effect, "registration", "maximum inactive status renewal period six months", [], [], "", "6 months", "", [], ""⟩,
-        ⟨.permission, "inactive registrant", "seek reinstatement of registration", [], [], "after six months inactive", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "8", some 14⟩, [⟨.procedure, "Board", "reinstatement pursuant to rules and statutes", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "registration", "maximum inactive status reinstatement five years", [], [], "", "5 years", "", [], ""⟩,
-        ⟨.permission, "inactive registrant", "seek new registration", [], [], "after five years inactive", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "9", some 15⟩, [⟨.effect, "unrenewed architect", "placed on inactive status", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "unrenewed architect", "practice architecture in West Virginia", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "10/1", some 16⟩, [⟨.power, "Board", "reinstate Emeritus registrant to active practice", ["application and 12 CE hours completed"], [], "within 12 months prior", "", "", [], ""⟩], true⟩,
-    ⟨⟨x8, "10/2", some 17⟩, [⟨.duty, "Emeritus licensee", "pay fee equal to annual renewal", ["seeking reinstatement to active practice"], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17]⟩
+    ⟨⟨x8, "4/3", some 6⟩, [⟨.duty, "Board", "audit five percent of registrants randomly selected", [], [], "", "5 percent", "", [], ""⟩,
+        ⟨.duty, "selected registrant", "submit completed audit form certifying CE hours", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "registered architect", "60 days to provide evidence of completion", ["deficient or disallowed hours"], [], "60 calendar days from notice", "", "", [], ""⟩,
+        ⟨.prohibition, "registered architect", "use remedy CE hours for next reporting period", [], [], "", "", "", [], ""⟩,
+        ⟨.penalty, "registered architect", "disciplinary action", ["willful disregard or falsified documentation"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4/4", some 7⟩, [⟨.duty, "Board", "follow W. Va. Code §30-1B-1 et seq.", [], [], "", "", "active duty military and spouses", [], ""⟩], true⟩,
+    ⟨⟨x8, "4/5", some 8⟩, [], true⟩,
+    ⟨⟨x8, "4/5/a", some 9⟩, [⟨.exemption, "architect on inactive or Emeritus status", "exempt from continuing education requirements", ["not engaged in architectural practice"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "4/5/b", some 10⟩, [⟨.exemption, "architect with military callup, illness, or hardship", "exempt from continuing education requirements", ["meets all other renewal requirements"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "5", some 11⟩, [⟨.prohibition, "registered architect", "transfer registration", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "6", some 12⟩, [⟨.duty, "registered architect", "discontinue practice and return certificate immediately", ["denial, revocation, cancellation, suspension, non-renewal"], [], "", "", "", [], ""⟩,
+        ⟨.right, "applicant or licensee", "appeal Board decision", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "Board", "conduct appeal pursuant to cited code sections", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "7", some 13⟩, [⟨.effect, "terms of renewal", "governed by 2 CSR 03 and cited statutes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "7/1", some 14⟩, [⟨.duty, "Board", "issue renewal notices to active registrants", [], [], "not later than June 1 annually", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "7/2", some 15⟩, [⟨.effect, "inactive status renewal", "allowed up to six months from renewal date", [], [], "", "6 months", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "8", some 16⟩, [⟨.procedure, "inactive registrant", "reinstatement governed by 2 CSR 03 and cited statutes", [], [], "within five years of renewal date", "", "", [], ""⟩,
+        ⟨.effect, "inactive registrant", "may seek new registration after five years inactive", [], [], "after five years from renewal date", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "9", some 17⟩, [⟨.effect, "unrenewed architect", "placed on inactive status and banned from practicing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "10", some 18⟩, [⟨.right, "retired architect 65 or older", "request emeritus status", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "grant emeritus status to incapacitated registrant", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "emeritus status registrant", "use title Architect", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "emeritus status registrant", "practice architecture", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "emeritus status registrant", "exempt from continuing education requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "10/1", some 19⟩, [⟨.power, "emeritus status registrant", "be reinstated to active practice", ["proper application", "12 CE hours completed"], [], "within 12 months prior", "", "", [], ""⟩], true⟩,
+    ⟨⟨x8, "10/2", some 20⟩, [⟨.duty, "emeritus status registrant", "pay fee equal to annual renewal fee", ["seeking reinstatement to active practice"], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20]⟩
 
-noncomputable def c_s2_1_9 : Coverage :=
+noncomputable def c_s2CSR1_9 : Coverage :=
   ⟨x9, [
-    ⟨⟨x9, "1/1", some 0⟩, [⟨.duty, "registered architect", "protect public health, safety, and welfare", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "registered architect", "act with reasonable care, competence, and skill", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "1/2", some 1⟩, [⟨.duty, "registered architect", "account for applicable building laws and ordinances", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x9, "1", some 0⟩, [], true⟩,
+    ⟨⟨x9, "1/1", some 1⟩, [⟨.duty, "registered architect", "protect public health, safety, and welfare", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "registered architect", "act with care and competence ordinary in locality", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "1/2", some 2⟩, [⟨.duty, "registered architect", "account for building laws, rules, and ordinances", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "registered architect", "rely on advice of other professionals", [], [], "", "", "", [], ""⟩,
         ⟨.prohibition, "registered architect", "knowingly design project violating building laws", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "1/3", some 2⟩, [⟨.duty, "registered architect", "perform services only when technically qualified", [], [], "", "", "", [], ""⟩,
-        ⟨.definition, "Practice of Architecture", "includes coordination of technical submissions", [], [], "", "", "", [], ""⟩,
-        ⟨.definition, "Practice of Architecture", "excludes engineering except incidental competent work", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "1/4", some 3⟩, [⟨.prohibition, "individual", "engage in architecture if substantially impaired", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "2/1", some 4⟩, [⟨.prohibition, "registered architect", "accept compensation from multiple parties", [], ["disclosed and agreed in writing"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "2/2", some 5⟩, [⟨.duty, "registered architect", "disclose substantial business or financial interest", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "registered architect", "terminate interest or offer to resign", ["client or employer objects"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "2/3", some 6⟩, [⟨.prohibition, "registered architect", "solicit or accept compensation from suppliers", [], [], "", "", "", [], ""⟩,
-        ⟨.definition, "compensation", "excludes customary hospitality, entertainment, product education", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "2/4", some 7⟩, [⟨.duty, "registered architect", "render decisions impartially", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/1", some 8⟩, [⟨.duty, "registered architect", "disclose compensation or economic interest in statements", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/2", some 9⟩, [⟨.duty, "registered architect", "make accurate representations of qualifications and responsibility", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "registered architect", "accurately represent personnel qualifications and experience", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/3/a", some 10⟩, [⟨.duty, "registered architect", "report noncompliant decision to public official", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/3/b", some 11⟩, [⟨.duty, "registered architect", "refuse to consent to noncompliant decision", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/3/c", some 12⟩, [⟨.duty, "registered architect", "terminate project services", ["similar noncompliant decisions reasonably expected"], [], "", "", "", [], ""⟩,
-        ⟨.exemption, "registered architect", "no liability to client on termination", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/4", some 13⟩, [⟨.prohibition, "registered architect", "make false statement or conceal facts", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/5", some 14⟩, [⟨.prohibition, "registered architect", "assist unqualified individual's registration application", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "3/6", some 15⟩, [⟨.duty, "registered architect", "report professional conduct violations to Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "4/1", some 16⟩, [⟨.prohibition, "registered architect", "knowingly violate criminal law in practice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "4/2", some 17⟩, [⟨.prohibition, "registered architect", "pay or gift official to influence", [], ["lawful political campaign contributions"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "4/3", some 18⟩, [⟨.duty, "registered architect", "comply with professional practice laws", [], [], "", "", "", [], ""⟩,
-        ⟨.penalty, "registered architect", "disciplinary action for discipline elsewhere", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "5/1", some 19⟩, [⟨.duty, "office in West Virginia", "have regularly employed resident registered architect", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "5/2", some 20⟩, [⟨.duty, "registered architect", "seal all required technical submissions", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "signature and seal", "means responsible control and standard met", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "registered architect", "sign and seal specified technical submissions", [], [], "", "", "", [], ""⟩,
-        ⟨.permission, "registered architect", "sign and seal non-mandated integrated work", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "registered architect", "maintain and produce control records", [], [], "for at least 5 years", "", "", [], ""⟩,
-        ⟨.duty, "registered architect", "maintain and produce integration records", [], [], "for at least 5 years", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "5/3", some 21⟩, [⟨.prohibition, "registered architect", "offer gifts to influence client", [], ["gifts of nominal value"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "5/4", some 22⟩, [⟨.prohibition, "registered architect", "engage in fraud or wanton disregard", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "5/5", some 23⟩, [⟨.prohibition, "architect", "make misleading, deceptive, or false statements", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/2/1/a", some 24⟩, [⟨.duty, "registrant", "affix seal to drawing sheets", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/2/1/b", some 25⟩, [⟨.duty, "registrant", "affix seal to specification index", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/2/1/c", some 26⟩, [⟨.duty, "registrant", "affix seal to cover or index", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/2/2", some 27⟩, [⟨.permission, "registrant", "use specified seal formats, signature, date", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/2/3", some 28⟩, [⟨.duty, "registrant", "superimpose signature and date across seal", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x9, "1/3", some 3⟩, [⟨.duty, "registered architect", "perform services only when qualified", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "practice of architecture", "includes coordinating technical submissions by others", [], [], "", "", "", [], ""⟩,
+        ⟨.effect, "practice of architecture", "excludes practice of engineering", [], ["incidental competent engineering work"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "1/4", some 4⟩, [⟨.prohibition, "individual", "practice architecture", ["competence substantially impaired by disabilities"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2", some 5⟩, [], true⟩,
+    ⟨⟨x9, "2/1", some 6⟩, [⟨.prohibition, "registered architect", "accept multiclient compensation without written agreement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2/2", some 7⟩, [⟨.duty, "registered architect", "disclose substantial business or financial interest in writing", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "registered architect", "terminate interest or offer resignation", ["client or employer objects"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2/3", some 8⟩, [⟨.prohibition, "registered architect", "accept supplier compensation for specifying products", [], [], "", "", "", [], ""⟩,
+        ⟨.definition, "compensation", "customary hospitality, entertainment, or education excluded", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "2/4", some 9⟩, [⟨.duty, "compensation", "render decisions impartially when interpreting contracts", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3", some 10⟩, [], true⟩,
+    ⟨⟨x9, "3/1", some 11⟩, [⟨.duty, "compensation", "disclose compensation or economic interest in public statements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/2", some 12⟩, [⟨.duty, "compensation", "make accurate representations regarding qualifications and experience", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "compensation", "make accurate representations regarding firm personnel qualifications", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/3", some 13⟩, [], true⟩,
+    ⟨⟨x9, "3/3/a", some 14⟩, [⟨.duty, "compensation", "report employer or client code violation", ["advice ignored and safety affected"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/3/b", some 15⟩, [⟨.duty, "compensation", "refuse to consent to violation decision", ["advice ignored and safety affected"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/3/c", some 16⟩, [⟨.duty, "compensation", "terminate services with project", ["similar decisions expected", "resolution fails"], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "compensation", "no liability to client on termination", ["services terminated under subdivision"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/4", some 17⟩, [⟨.prohibition, "compensation", "make false statements to Board", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "compensation", "disclose material facts requested by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/5", some 18⟩, [⟨.prohibition, "compensation", "assist application of unqualified individual", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "3/6", some 19⟩, [⟨.duty, "compensation", "report known rule violations to Board", [], [], "", "", "subdivisions 9.1 through 9.7", [], ""⟩], true⟩,
+    ⟨⟨x9, "4", some 20⟩, [], true⟩,
+    ⟨⟨x9, "4/1", some 21⟩, [⟨.prohibition, "compensation", "knowingly violate criminal law", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "4/2", some 22⟩, [⟨.prohibition, "compensation", "make payments to influence government official", [], [], "", "", "", [], ""⟩,
+        ⟨.exemption, "compensation", "lawful political campaign contributions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "4/3", some 23⟩, [⟨.duty, "compensation", "comply with registration laws and rules", [], [], "", "", "", [], ""⟩,
+        ⟨.penalty, "compensation", "disciplinary action for out-of-state discipline", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5", some 24⟩, [], true⟩,
+    ⟨⟨x9, "5/1", some 25⟩, [⟨.duty, "office in West Virginia", "have registered architect employed and residing therein", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/2", some 26⟩, [], true⟩,
+    ⟨⟨x9, "5/2/a", some 27⟩, [⟨.power, "registered architect", "sign and seal technical submissions", ["prepared by architect"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/2/b", some 28⟩, [⟨.power, "registered architect", "sign and seal technical submissions", ["prepared under architect's responsible control"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/2/c", some 29⟩, [⟨.power, "registered architect", "sign and seal technical submissions", ["prepared by another registered architect and reviewed"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/2/d", some 30⟩, [⟨.power, "registered architect", "sign and seal technical submissions", ["prepared by NCARB certified architect and reviewed"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/3", some 31⟩, [], true⟩,
+    ⟨⟨x9, "5/3/a", some 32⟩, [⟨.permission, "registered architect", "include prototypical building documents", ["prepared by NCARB jurisdiction architect"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/3/b", some 33⟩, [⟨.duty, "registered architect", "modify prototypical documents to WV requirements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/3/c", some 34⟩, [⟨.duty, "registered architect", "sign and seal modified prototypical documents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/4", some 35⟩, [⟨.permission, "registered architect", "sign and seal non-mandated work", ["reviewed and integrated into submissions"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/5", some 36⟩, [⟨.duty, "registered architect", "maintain integrated work records for Board review", [], [], "for at least five years", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/6", some 37⟩, [⟨.prohibition, "registered architect", "give non-nominal gifts to influence clients", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/7", some 38⟩, [⟨.prohibition, "registered architect", "engage in fraud or wanton disregard", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "5/8", some 39⟩, [⟨.prohibition, "architect", "make misleading, deceptive or false statements", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6", some 40⟩, [], true⟩,
+    ⟨⟨x9, "6/1", some 41⟩, [⟨.duty, "registered architect", "procure seal shown in Figure A", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2", some 42⟩, [⟨.duty, "registered architect", "imprint seal on all technical submissions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/a", some 43⟩, [], true⟩,
+    ⟨⟨x9, "6/2/a/1", some 44⟩, [⟨.duty, "registered architect", "affix seal on drawings index or each sheet", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "each registrant or consultant", "seal work under responsible control", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/a/2", some 45⟩, [⟨.duty, "registered architect", "affix seal on specifications index sheet", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "each registrant or consultant", "seal specifications index indicating responsible work", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/a/3", some 46⟩, [⟨.duty, "registered architect", "affix seal on cover or index sheet", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b", some 47⟩, [⟨.permission, "registered architect", "use rubber, embossed, transparent, or digital seals", [], [], "", "", "", [], ""⟩,
+        ⟨.permission, "registered architect", "use original manual, electronic, or digital signatures", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "registered architect", "affix signature and date to all submissions", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/1", some 48⟩, [⟨.definition, "manual signature", "handwritten name of registrant applied to document", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/2", some 49⟩, [], true⟩,
+    ⟨⟨x9, "6/2/b/2/A", some 50⟩, [⟨.duty, "registrant", "use unique digital signature for native format", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/2/B", some 51⟩, [⟨.duty, "registrant", "use verifiable digital signature", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/2/C", some 52⟩, [⟨.duty, "registrant", "maintain sole control of digital signature", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/2/D", some 53⟩, [⟨.duty, "registrant", "use digital signature invalidated by data changes", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/b/3", some 54⟩, [⟨.permission, "registrant", "use electronic scanned signature on static formats", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "architect sealing document", "provide adequate security when distributing electronic documents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "6/2/c", some 55⟩, [⟨.duty, "registrant", "superimpose signature and date across seal", [], [], "", "", "", [], ""⟩,
         ⟨.permission, "registrant", "reproduce signed documents for distribution", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "6/3", some 29⟩, [⟨.effect, "seal on technical submission", "prima facie evidence of preparation supervision", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x9, "7", some 30⟩, [⟨.procedure, "Board", "amend rules by unanimous quorum vote", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "issue notice to members 10 days prior", [], [], "at least 10 days prior", "", "", [], ""⟩,
-        ⟨.effect, "proposed amendments", "subject to statutory rule making process", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30]⟩
+    ⟨⟨x9, "6/3", some 56⟩, [⟨.effect, "seal on technical submission", "prima facie evidence of preparation or supervision", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x9, "7", some 57⟩, [⟨.procedure, "Board", "adopt proposed amendments by unanimous quorum vote", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "issue 10-day notice of proposed amendments", [], [], "at least 10 days prior", "", "", [], ""⟩,
+        ⟨.effect, "proposed amendments", "subject to Chapter 29A rule making process", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57]⟩
 
-noncomputable def c_s2_2_1 : Coverage :=
+noncomputable def c_s2CSR2_1 : Coverage :=
   ⟨x10, [
-    ⟨⟨x10, "1", some 0⟩, [⟨.purpose, "rule", "specify procedure for complaint resolution", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x10, "2", some 1⟩, [⟨.other, "rule", "authority cited", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x10, "3", some 2⟩, [⟨.other, "rule", "filing date October 6, 2023", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x10, "4", some 3⟩, [⟨.effect, "rule", "effective November 8, 2023", [], [], "", "", "", [], ""⟩], true⟩],
+    ⟨⟨x10, "1", some 0⟩, [⟨.purpose, "rule", "specify procedure for complaint investigation and resolution", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "2", some 1⟩, [⟨.other, "rule", "authorized under §§30-12-1 et seq. and 30-1-1 et seq.", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "3", some 2⟩, [⟨.procedure, "rule", "filed October 6, 2023", [], [], "October 6, 2023", "", "", [], ""⟩], true⟩,
+    ⟨⟨x10, "4", some 3⟩, [⟨.effect, "rule", "effective November 8, 2023", [], [], "November 8, 2023", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3]⟩
 
-noncomputable def c_s2_2_10 : Coverage :=
+noncomputable def c_s2CSR2_10 : Coverage :=
   ⟨x11, [
-    ⟨⟨x11, "1", some 0⟩, [⟨.duty, "Board", "support final disciplinary order with findings", [], [], "within 45 days", "", "", [], ""⟩], true⟩,
-    ⟨⟨x11, "2", some 1⟩, [⟨.duty, "majority of Board", "approve findings of fact and conclusions", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x11, "1", some 0⟩, [⟨.duty, "Board", "support final disciplinary order with findings", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "enter final order following hearing", [], [], "within 45 days of submission", "", "", [], ""⟩], true⟩,
+    ⟨⟨x11, "2", some 1⟩, [⟨.duty, "majority of Board", "approve findings of fact and conclusions", [], [], "before final order is entered", "", "", [], ""⟩,
         ⟨.duty, "Board", "serve copy of final order", [], [], "within 10 days after entry", "", "", [], ""⟩], true⟩],
     [some 0, some 1]⟩
 
-noncomputable def c_s2_2_11 : Coverage :=
+noncomputable def c_s2CSR2_11 : Coverage :=
   ⟨x12, [
-    ⟨⟨x12, "1", some 0⟩, [⟨.duty, "Board", "promptly send copy of order to NCARB", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x12, "1", some 0⟩, [⟨.duty, "Board", "send copy of disciplinary order to NCARB", [], [], "promptly", "", "", [], ""⟩,
         ⟨.duty, "Board", "supply reasonably requested relevant documentation", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0]⟩
 
-noncomputable def c_s2_2_12 : Coverage :=
+noncomputable def c_s2CSR2_12 : Coverage :=
   ⟨x13, [
-    ⟨⟨x13, "1", some 0⟩, [⟨.right, "adversely affected party", "appeal final order to Intermediate Court", [], [], "", "", "Intermediate Court of Appeals", [], ""⟩], true⟩],
+    ⟨⟨x13, "1", some 0⟩, [⟨.right, "adversely affected party", "appeal final order or decision", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0]⟩
 
-noncomputable def c_s2_2_2 : Coverage :=
+noncomputable def c_s2CSR2_2 : Coverage :=
   ⟨x14, [
-    ⟨⟨x14, "", none⟩, [⟨.effect, "rule", "applies to persons registered or seeking", [], [], "", "", "", [], ""⟩], true⟩],
+    ⟨⟨x14, "", none⟩, [⟨.effect, "rule", "applies to persons registered or seeking registration", [], [], "", "", "", [], ""⟩], true⟩],
     [none]⟩
 
-noncomputable def c_s2_2_3 : Coverage :=
+noncomputable def c_s2CSR2_3 : Coverage :=
   ⟨x15, [
     ⟨⟨x15, "", none⟩, [], true⟩,
-    ⟨⟨x15, "1", some 0⟩, [⟨.definition, "Applicant", "person submitting registration application to Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x15, "2", some 1⟩, [⟨.definition, "Architect", "person engaging in architecture practice", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "1", some 0⟩, [⟨.definition, "Applicant", "person submitting initial or renewal registration application", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "2", some 1⟩, [⟨.definition, "Architect", "person engaging in practice of architecture", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x15, "3", some 2⟩, [⟨.definition, "Board", "West Virginia Board of Architects", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x15, "4", some 3⟩, [⟨.definition, "Certificate, license or registration", "certificate of registration issued by board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x15, "5", some 4⟩, [⟨.definition, "Investigator", "person assigned to evaluate and report complaint", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "4", some 3⟩, [⟨.definition, "Certificate, license or registration", "certificate of registration issued by Board", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x15, "5", some 4⟩, [⟨.definition, "Investigator", "person assigned preliminary evaluation and investigation duties", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x15, "6", some 5⟩, [⟨.definition, "NCARB", "National Council of Architectural Registration Boards", [], [], "", "", "", [], ""⟩], true⟩],
     [none, some 0, some 1, some 2, some 3, some 4, some 5]⟩
 
-noncomputable def c_s2_2_4 : Coverage :=
+noncomputable def c_s2CSR2_4 : Coverage :=
   ⟨x16, [
-    ⟨⟨x16, "1", some 0⟩, [⟨.permission, "person aggrieved by architect", "make initial inquiry to Board", [], [], "", "", "by letter or telephone", [], ""⟩,
-        ⟨.duty, "Board", "make record of telephone calls and mailings", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "complaint", "considered filed only when written and received", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "2/1", some 1⟩, [⟨.duty, "person making complaint", "provide name, address, telephone number", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "2/2", some 2⟩, [⟨.duty, "person making complaint", "provide architect's name, address, telephone number", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "2/3", some 3⟩, [⟨.duty, "person making complaint", "provide contract info; submit copy if any", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "2/4", some 4⟩, [⟨.duty, "person making complaint", "submit relevant additional documents in possession", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "3", some 5⟩, [⟨.power, "Board member", "file written complaint against architect", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "Board member filing complaint", "deliberate or vote on final disposition", [], ["determined filed as form without prejudgment"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "4", some 6⟩, [⟨.exemption, "complainants", "immune from liability for complaint allegations", [], ["filed in bad faith or maliciously"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "5", some 7⟩, [⟨.duty, "Board", "maintain detailed log book of complaints", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "6", some 8⟩, [⟨.duty, "Board", "keep active case file status sheet", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "7", some 9⟩, [⟨.duty, "Board", "maintain separate numbered file for complaint", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "8/1", some 10⟩, [⟨.procedure, "Board", "acknowledge complaint stating review by Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "8/2", some 11⟩, [⟨.procedure, "Board", "acknowledge complaint stating lack of jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "8/3", some 12⟩, [⟨.procedure, "Board", "acknowledge complaint requesting additional needed information", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x16, "1", some 0⟩, [⟨.permission, "person aggrieved by architect", "make initial inquiry by letter or phone", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "record inquiry call time, date, form mailing", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "complainant", "reduce complaint to writing", [], [], "before considered filed", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2", some 1⟩, [⟨.permission, "person, firm, corporation, member, officer", "file complaint against architect", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "provide complaint form", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "complainant", "file complaint in writing substantially containing info", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2/1", some 2⟩, [⟨.procedure, "complainant", "include complainant name, address, phone number", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2/2", some 3⟩, [⟨.procedure, "complainant", "include architect name, address, phone number", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2/3", some 4⟩, [⟨.procedure, "complainant", "include contract info and attach copy", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "2/4", some 5⟩, [⟨.procedure, "complainant", "attach additional relevant documents", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "3", some 6⟩, [⟨.power, "Board member", "file written complaint against architect", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "Board member filing complaint", "participate in deliberations or vote", [], ["complaint filed as matter of form"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "4", some 7⟩, [⟨.exemption, "complainants", "immune from liability for allegations", [], ["complaint filed in bad faith"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "5", some 8⟩, [⟨.duty, "Board", "maintain detailed complaint log book", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "6", some 9⟩, [⟨.duty, "Board", "keep active case file status sheet", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "7", some 10⟩, [⟨.duty, "Board", "maintain separate numbered file per complaint", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "8", some 11⟩, [], true⟩,
+    ⟨⟨x16, "8/1", some 12⟩, [⟨.duty, "Board", "acknowledge complaint stating Board will review", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "8/2", some 13⟩, [⟨.duty, "Board", "acknowledge complaint stating lack of jurisdiction", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "8/3", some 14⟩, [⟨.duty, "Board", "acknowledge complaint stating more information required", [], [], "", "", "", [], ""⟩,
         ⟨.power, "Board", "request additional relevant information from complainant", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "9", some 13⟩, [⟨.duty, "Board", "retain copy of summarily dismissed complaint", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "summarily dismissed complaint", "not assigned file number; not considered filed", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "make dismissed complaints available to members", [], [], "upon request or next meeting", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "10", some 14⟩, [⟨.duty, "Board", "send complaint and Notice by certified mail", [], ["complaint summarily determined outside jurisdiction"], "", "", "", [], ""⟩,
+    ⟨⟨x16, "9", some 15⟩, [⟨.duty, "Board", "retain copy, acknowledgment, log notation", ["summarily determined outside jurisdiction"], [], "", "", "", [], ""⟩,
+        ⟨.effect, "summarily dismissed complaint", "not assigned file number or filed", ["summarily determined outside jurisdiction"], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "make summarily dismissed complaints available", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "10", some 16⟩, [⟨.duty, "Board", "send complaint copy and notice by mail", [], ["summarily determined outside jurisdiction"], "", "", "", [], ""⟩,
         ⟨.duty, "architect", "submit written response to Board", [], [], "within 30 days of correspondence", "", "", [], ""⟩,
-        ⟨.power, "Board", "issue Order to show cause", ["architect fails to respond"], [], "", "", "", [], ""⟩,
-        ⟨.right, "architect", "hearing on Order to show cause", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "11", some 15⟩, [⟨.effect, "complaint and Notice", "properly served when sent to address", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "issue order to show cause", ["architect fails to respond"], [], "", "", "", [], ""⟩,
+        ⟨.right, "architect", "hearing", ["order to show cause issued"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "11", some 17⟩, [⟨.effect, "complaint and notice", "properly served when sent to address", [], [], "", "", "", [], ""⟩,
         ⟨.duty, "architect or applicant", "keep Board informed of current address", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "12", some 16⟩, [⟨.duty, "Board", "conduct reasonable inquiry or investigation", [], ["complaint falls within subdivision 4.8.2"], "", "", "", [], ""⟩,
-        ⟨.power, "Board", "assign complaint review to Board committee", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "13", some 17⟩, [⟨.power, "Board", "assign complaint investigation to investigator", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "14", some 18⟩, [⟨.duty, "investigator", "investigate and report to Board", [], [], "within 60 days of receipt", "", "", [], ""⟩,
-        ⟨.duty, "investigator", "include allegations, facts, analysis, findings, recommendations", [], [], "", "", "", [], ""⟩,
-        ⟨.right, "investigator", "interview persons with knowledge upon request", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x16, "12", some 18⟩, [⟨.duty, "Board", "conduct reasonable inquiry or investigation", [], ["falls within subdivision 4.8.2"], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "assign complaint review to committee", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "13", some 19⟩, [⟨.power, "Board", "assign matter to investigator", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "14", some 20⟩, [⟨.duty, "investigator", "review, investigate, and provide report", [], [], "within 60 days of receipt", "", "", [], ""⟩,
+        ⟨.procedure, "investigator", "include allegations, facts, analysis, recommendations", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "investigator", "interview person having knowledge upon request", [], [], "", "", "", [], ""⟩,
         ⟨.duty, "Board", "place report and statements in file", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "15", some 19⟩, [⟨.right, "architect", "request informal conference before Board", [], [], "before order disposing of complaint", "", "", [], ""⟩,
+    ⟨⟨x16, "15", some 21⟩, [⟨.permission, "architect", "request informal conference before Board", [], [], "before order disposing of complaint", "", "", [], ""⟩,
         ⟨.power, "Board or committee", "request persons attend informal conference", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board or committee", "give conference notice stating issues", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board or committee", "give conference notice with issues statement", [], [], "", "", "", [], ""⟩,
         ⟨.duty, "investigating member or staff", "attend informal conference", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "parties", "admit conference statements at subsequent hearing", [], ["consent of all parties"], "", "", "", [], ""⟩,
+        ⟨.prohibition, "parties", "admit informal conference statements at hearing", [], ["all parties consent"], "", "", "", [], ""⟩,
         ⟨.exemption, "architect", "not required to attend informal conference", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "Board", "penalize architect for refusing informal conference", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "complainant", "say in agreed disposition at conference", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x16, "16", some 20⟩, [⟨.power, "Board, President, committee, Secretary", "issue subpoenas and subpoenas duces tecum", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "investigator", "request Board or President issue subpoena", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "requesting investigator", "include statement specifying necessity", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "any Board member or Secretary", "sign subpoenas and subpoenas duces tecum", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "party requesting subpoenas", "deliver written request to Board", [], [], "at least 10 days before", "", "", [], ""⟩,
-        ⟨.duty, "party requesting subpoenas duces tecum", "serve subpoenas under W. Va. Code", [], [], "", "", "W. Va. Code § 29A-5-1(b)", [], ""⟩], true⟩,
-    ⟨⟨x16, "17", some 21⟩, [⟨.power, "Board", "determine evidence insufficient or dismiss complaint", [], ["committee or investigator report submitted first"], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21]⟩
+        ⟨.prohibition, "Board", "penalize architect for refusing conference", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "complainant", "say in agreed disposition of complaint", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "16", some 22⟩, [⟨.power, "Board, President, committee, Secretary", "issue subpoenas and subpoenas duces tecum", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "investigator", "request subpoena or subpoena duces tecum", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "investigator", "accompany subpoena request with necessity statement", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board member or Secretary", "sign subpoena or subpoena duces tecum", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "party requesting subpoena", "submit written request to Board", [], [], "at least 10 days before", "", "", [], ""⟩,
+        ⟨.duty, "party requesting subpoena", "properly serve subpoenas duces tecum", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x16, "17", some 23⟩, [⟨.power, "Board", "determine insufficient evidence exists to proceed", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "committee or investigator", "make findings and recommendations to Board", [], [], "prior to Board dismissing complaint", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23]⟩
 
-noncomputable def c_s2_2_5 : Coverage :=
+noncomputable def c_s2CSR2_5 : Coverage :=
   ⟨x17, [
     ⟨⟨x17, "1", some 0⟩, [⟨.right, "applicant denied registration", "request hearing on denial", [], [], "within 30 days of action", "", "", [], ""⟩], true⟩,
-    ⟨⟨x17, "2", some 1⟩, [⟨.effect, "denial of registration renewal", "treated as disciplinary matter under section 6", ["denied for professional discipline grounds"], [], "", "", "", [], ""⟩], true⟩],
+    ⟨⟨x17, "2", some 1⟩, [⟨.effect, "denial of registration renewal", "treated as disciplinary matter", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0, some 1]⟩
 
-noncomputable def c_s2_2_6 : Coverage :=
+noncomputable def c_s2CSR2_6 : Coverage :=
   ⟨x18, [
-    ⟨⟨x18, "1", some 0⟩, [⟨.right, "applicant denied certificate", "hearing on denial", ["written demand within 30 days"], [], "", "", "", [], ""⟩,
-        ⟨.right, "architect charged in complaint", "hearing upon written demand", [], [], "before show cause order issued", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "2", some 1⟩, [⟨.duty, "President or designee", "schedule hearing within 45 days", [], ["postponed by mutual agreement"], "within 45 days of receipt", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "3", some 2⟩, [⟨.duty, "Secretary", "serve show cause order by certified mail", ["probable cause found", "response received"], [], "at least 30 days prior", "", "", [], ""⟩,
-        ⟨.duty, "Board", "state charged matters with particularity", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "state date, time and place for hearing", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "Board", "amend charges set forth in Order", [], [], "subject to 30 day notice", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "4/1", some 3⟩, [⟨.procedure, "parties", "exchange list of proposed witnesses", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "4/2", some 4⟩, [⟨.procedure, "parties", "exchange documentary evidence and exhibit lists", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "4/3", some 5⟩, [⟨.procedure, "Board", "provide copies of witness statements", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "4/4", some 6⟩, [⟨.power, "parties", "extend discovery exchange timeframe by agreement", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "4/5", some 7⟩, [⟨.duty, "Board", "disclose exculpatory evidence", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "5", some 8⟩, [⟨.duty, "Board", "provide more definite statement upon motion", ["motion received 20 days prior"], [], "at least 15 days prior", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/1", some 9⟩, [⟨.right, "party to hearing", "representation by qualified West Virginia attorney", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/2", some 10⟩, [⟨.duty, "Board", "be represented by AG or attorney", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x18, "1", some 0⟩, [⟨.right, "applicant denied certificate", "hearing on action denying certificate", [], [], "within 30 days following denial", "", "", [], ""⟩,
+        ⟨.right, "architect facing complaint", "demand hearing before show cause order", [], [], "after notice of alleged violation", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "2", some 1⟩, [⟨.duty, "President or designee", "schedule hearing within 45 days", [], [], "within 45 days of demand", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "3", some 2⟩, [⟨.duty, "Secretary", "provide architect show cause order", ["probable cause of misconduct found"], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "Secretary", "serve show cause order by mail", [], [], "at least 30 days prior", "", "", [], ""⟩,
+        ⟨.procedure, "Secretary", "state matters charged, date, time, place", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "amend charges in show cause order", [], [], "subject to 30 day notice", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4", some 3⟩, [⟨.duty, "parties to disciplinary action", "exchange witness lists, exhibits, statements", [], [], "within 15 days of service", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4/1", some 4⟩, [⟨.procedure, "parties to disciplinary action", "exchange witness list with contact info", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4/2", some 5⟩, [⟨.procedure, "parties to disciplinary action", "exchange documentary evidence and exhibit lists", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4/3", some 6⟩, [⟨.procedure, "parties to disciplinary action", "exchange witness statements in Board control", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4/4", some 7⟩, [⟨.power, "parties", "extend exchange time frame by agreement", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "4/5", some 8⟩, [⟨.duty, "Board", "disclose exculpatory evidence", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "5", some 9⟩, [⟨.duty, "Board", "provide more definite statement", ["motion at least 20 days prior"], [], "at least 15 days prior", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6", some 10⟩, [], true⟩,
+    ⟨⟨x18, "6/1", some 11⟩, [⟨.right, "party to hearing", "represented by qualified WV attorney", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/2", some 12⟩, [⟨.duty, "Board", "represented by Attorney General or attorney", [], [], "", "", "", [], ""⟩,
         ⟨.prohibition, "attorney member representing Board", "participate in deliberations or vote", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/3", some 11⟩, [⟨.prohibition, "presiding officer", "admit irrelevant, immaterial, or repetitious evidence", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "presiding officer", "follow circuit court civil evidence rules", [], ["prudent person standard when necessary"], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/4", some 12⟩, [⟨.procedure, "presiding officer", "follow West Virginia rules of privilege", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/5", some 13⟩, [⟨.duty, "presiding officer", "note evidentiary objections in record", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x18, "6/3", some 13⟩, [⟨.duty, "Board", "exclude irrelevant, immaterial, or repetitious evidence", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "Board", "follow civil rules of evidence", [], ["admitting reasonably prudent relied evidence"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/4", some 14⟩, [⟨.duty, "Board", "follow WV rules of privilege", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/5", some 15⟩, [⟨.duty, "Board", "note evidentiary objections in record", [], [], "", "", "", [], ""⟩,
         ⟨.right, "party to hearing", "vouch record as to excluded evidence", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/6", some 14⟩, [⟨.right, "party to hearing", "present witnesses and evidence; cross-examine", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/7", some 15⟩, [⟨.duty, "Board", "serve hearing notice at least 30 days", [], [], "at least 30 days prior", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/8", some 16⟩, [⟨.effect, "hearing", "open to general public", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/9", some 17⟩, [⟨.effect, "Board members, officers, agents, employees", "competent to testify at hearing", [], [], "", "", "", [], ""⟩,
+    ⟨⟨x18, "6/6", some 16⟩, [⟨.right, "party to hearing", "appear, testify, present evidence, cross-examine", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/7", some 17⟩, [⟨.procedure, "Board", "hold hearing at designated time, place", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "Board", "serve written hearing notice", [], [], "at least 30 days prior", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/8", some 18⟩, [⟨.effect, "hearing", "open to general public", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/9", some 19⟩, [⟨.right, "Board members, officers, employees", "testify at hearing", [], [], "", "", "", [], ""⟩,
         ⟨.prohibition, "testifying Board member", "participate in deliberations or decisions", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/10", some 18⟩, [⟨.duty, "quorum of Board or examiner", "conduct hearing", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "Board", "hire licensed attorney as hearing examiner", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/11", some 19⟩, [⟨.duty, "Board", "make record and maintain transcript", [], [], "", "", "", [], ""⟩,
-        ⟨.right, "either party", "receive copy of transcript at expense", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/12", some 20⟩, [⟨.permission, "presiding officer", "receive documentary evidence as copies or excerpts", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/13", some 21⟩, [⟨.duty, "Board", "carry burden of proof and present first", [], [], "", "", "hearing on architect complaint", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/14", some 22⟩, [⟨.duty, "demanding party", "carry burden of proof and present first", [], [], "", "", "denial of registration hearing", [], ""⟩,
-        ⟨.power, "Board", "require demanding party to give cost security", [], [], "", "", "", [], ""⟩,
-        ⟨.effect, "hearing costs", "assessable against demanding party", ["demanding party does not prevail"], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/15", some 23⟩, [⟨.right, "charged party", "submit evidence in defense after Board", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/16", some 24⟩, [⟨.right, "Board", "offer evidence in rebuttal after demanding party", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/17", some 25⟩, [⟨.power, "Board", "call witnesses, present evidence, cross-examine", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/18", some 26⟩, [⟨.right, "all parties", "offer opening and closing arguments", [], [], "", "up to 10 minutes each", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/19", some 27⟩, [⟨.power, "Board or designee", "continue or adjourn hearing upon notice", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/20", some 28⟩, [⟨.power, "Board or officers", "grant motion for continuance", ["showing of good cause"], [], "", "", "", [], ""⟩,
-        ⟨.duty, "party seeking continuance", "submit written motion 7 days before", [], [], "no later than 7 days", "", "", [], ""⟩,
-        ⟨.power, "President or Secretary", "rule on continuance motions filed before hearing", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "presiding Board members", "rule on all other continuance motions", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x18, "6/21", some 29⟩, [⟨.duty, "party making motion", "file written motion at least 10 days", [], ["continuance or during hearing"], "at least 10 days before", "", "", [], ""⟩,
-        ⟨.power, "presiding Board members", "hear and rule on prehearing motions", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29]⟩
+    ⟨⟨x18, "6/10", some 20⟩, [⟨.power, "Board", "conduct hearing by quorum or examiner", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/11", some 21⟩, [⟨.duty, "Board", "make record and maintain transcript", [], [], "", "", "", [], ""⟩,
+        ⟨.right, "either party", "furnished copy of transcript at expense", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/12", some 22⟩, [⟨.permission, "Board", "receive documentary evidence as copies or excerpts", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/13", some 23⟩, [⟨.effect, "Board", "burden of proof on complaint hearing", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "Board", "present evidence and testimony first", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/14", some 24⟩, [⟨.effect, "demanding party", "burden of proof on registration denial", [], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "demanding party", "present evidence first", [], [], "", "", "", [], ""⟩,
+        ⟨.power, "Board", "require demanding party give cost security", [], [], "", "", "", [], ""⟩,
+        ⟨.penalty, "demanding party", "costs assessed and collected civilly", ["demanding party does not prevail"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/15", some 25⟩, [⟨.right, "Respondent or charged party", "submit evidence in defense", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/16", some 26⟩, [⟨.right, "Board", "offer evidence in rebuttal", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/17", some 27⟩, [⟨.power, "Board", "call witnesses, present evidence, cross-examine", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/18", some 28⟩, [⟨.right, "all parties", "offer opening and closing arguments", [], [], "", "up to 10 minutes each", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/19", some 29⟩, [⟨.power, "Board or designee", "continue or adjourn hearing", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/20", some 30⟩, [⟨.power, "President, Secretary, presiding member", "grant motions for continuance", ["showing of good cause"], [], "", "", "", [], ""⟩,
+        ⟨.procedure, "party requesting continuance", "file written motion", [], [], "at least 7 days before", "", "", [], ""⟩], true⟩,
+    ⟨⟨x18, "6/21", some 31⟩, [⟨.procedure, "party filing motion", "file in writing", [], ["continuance or hearing motions"], "at least 10 days before", "", "", [], ""⟩,
+        ⟨.duty, "presiding Board members", "hear and rule on motions", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31]⟩
 
-noncomputable def c_s2_2_7 : Coverage :=
+noncomputable def c_s2CSR2_7 : Coverage :=
   ⟨x19, [
-    ⟨⟨x19, "1", some 0⟩, [⟨.duty, "court reporter or Board", "report testimony, evidence, arguments and rulings", [], [], "", "", "stenographic or mechanical means", [], ""⟩], true⟩,
-    ⟨⟨x19, "2", some 1⟩, [⟨.duty, "court reporter or Board", "transcribe all reported materials", [], [], "", "", "", [], ""⟩,
-        ⟨.duty, "Board", "make arrangements for transcription", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x19, "3", some 2⟩, [⟨.duty, "President, presiding member, or examiner", "settle transcript disputes and direct corrections", ["upon motion assigning error"], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x19, "1", some 0⟩, [⟨.duty, "Board", "report testimony, evidence, arguments, rulings stenographically", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x19, "2", some 1⟩, [⟨.duty, "Board", "transcribe all reported materials", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x19, "3", some 2⟩, [⟨.power, "President, presiding member, examiner", "settle transcript disputes and direct corrections", ["upon motion assigning error"], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x19, "4", some 3⟩, [⟨.duty, "Board", "provide transcript to members for review", [], [], "at least 10 days before", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3]⟩
 
-noncomputable def c_s2_2_8 : Coverage :=
+noncomputable def c_s2CSR2_8 : Coverage :=
   ⟨x20, [
     ⟨⟨x20, "1", some 0⟩, [⟨.permission, "party", "submit proposed findings and conclusions", [], [], "", "", "", [], ""⟩], true⟩,
     ⟨⟨x20, "2", some 1⟩, [⟨.power, "Board", "initiate or consider informal disposition proposals", [], [], "", "", "", [], ""⟩,
-        ⟨.power, "Board", "enter agreed stipulation and order without conference", [], [], "", "", "", [], ""⟩], true⟩],
+        ⟨.power, "Board", "enter agreed stipulation and order", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0, some 1]⟩
 
-noncomputable def c_s2_2_9 : Coverage :=
+noncomputable def c_s2CSR2_9 : Coverage :=
   ⟨x21, [
-    ⟨⟨x21, "1", some 0⟩, [⟨.permission, "parties", "take voluntary evidentiary depositions", [], [], "", "", "", [], ""⟩,
-        ⟨.prohibition, "Board and architect", "subpoena witnesses for discovery depositions", [], [], "", "", "", [], ""⟩], true⟩],
+    ⟨⟨x21, "1", some 0⟩, [⟨.permission, "parties", "take evidentiary depositions on voluntary basis", [], [], "", "", "", [], ""⟩,
+        ⟨.prohibition, "Board or architect", "subpoena witnesses for discovery depositions", [], [], "", "", "", [], ""⟩], true⟩],
     [some 0]⟩
 
-noncomputable def c_s2_3_1 : Coverage :=
+noncomputable def c_s2CSR3_1 : Coverage :=
   ⟨x22, [
-    ⟨⟨x22, "1", some 0⟩, [⟨.purpose, "rule", "sets architect registration fees", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x22, "2", some 1⟩, [⟨.other, "rule", "authorized by W. Va. Code § 30-1-6", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x22, "3", some 2⟩, [], true⟩,
-    ⟨⟨x22, "4", some 3⟩, [], true⟩,
-    ⟨⟨x22, "5", some 4⟩, [⟨.effect, "rule", "terminates on August 1, 2030", [], [], "August 1, 2030", "", "", [], ""⟩], true⟩],
+    ⟨⟨x22, "1", some 0⟩, [⟨.purpose, "rule", "set fees for architect registration", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "2", some 1⟩, [⟨.other, "rule", "authorized by W. Va. Code 30-1-6", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "3", some 2⟩, [⟨.procedure, "rule", "filed April 6, 2026", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "4", some 3⟩, [⟨.effect, "rule", "effective April 6, 2026", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x22, "5", some 4⟩, [⟨.effect, "rule", "terminates on August 1, 2031", [], [], "August 1, 2031", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 4]⟩
 
-noncomputable def c_s2_3_2 : Coverage :=
+noncomputable def c_s2CSR3_2 : Coverage :=
   ⟨x23, [
-    ⟨⟨x23, "1", some 0⟩, [⟨.effect, "statutory definitions", "apply to this rule", [], [], "", "", "W. Va. Code § 30-12-2", [], ""⟩], true⟩,
-    ⟨⟨x23, "3/1", some 1⟩, [⟨.definition, "Initial", "obtaining WV architecture license first time", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x23, "3/2", some 2⟩, [⟨.definition, "Low income individuals", "individuals in local market under 130% poverty", [], [], "", "", "", [], ""⟩,
-        ⟨.definition, "Military Families", "active service members, reservists, veterans, spouses", [], [], "", "", "", [], ""⟩], true⟩],
-    [some 0, some 1, some 2]⟩
+    ⟨⟨x23, "1", some 0⟩, [⟨.effect, "W. Va. Code §30-12-2 definitions", "apply to this rule", [], ["context requires different interpretation"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "2", some 1⟩, [⟨.effect, "Series 1 definitions", "apply to this rule", [], ["context requires different interpretation"], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "3", some 2⟩, [], true⟩,
+    ⟨⟨x23, "3/1", some 3⟩, [⟨.definition, "Initial", "obtaining WV architect license first time", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "3/2", some 4⟩, [⟨.definition, "Low income individuals", "local labor market individuals below 130% poverty", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x23, "3/3", some 5⟩, [⟨.definition, "Military Families", "active military, National Guard, reserves, veterans, spouses", [], [], "", "", "", [], ""⟩], true⟩],
+    [some 0, some 1, some 2, some 3, some 4, some 5]⟩
 
-noncomputable def c_s2_3_3 : Coverage :=
+noncomputable def c_s2CSR3_3 : Coverage :=
   ⟨x24, [
-    ⟨⟨x24, "1", some 0⟩, [⟨.duty, "applicant", "pay $100 non-refundable filing fee", [], ["fee waiver accepted by Board"], "", "$100.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "2", some 1⟩, [⟨.duty, "applicant", "pay A.R.E. fees to NCARB", [], [], "", "", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "3", some 2⟩, [⟨.duty, "applicant", "pay Board $50 for printed certification", [], ["fee waiver accepted by Board"], "", "$50.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "4", some 3⟩, [⟨.duty, "applicant", "pay Board $75 annual renewal fee", [], [], "", "$75.00", "", [], ""⟩,
-        ⟨.effect, "certificate of registration", "expires June 30th annually", [], [], "June 30th", "", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "5", some 4⟩, [⟨.duty, "nonresident reciprocal applicant", "pay Board $250 registration fee", [], ["fee waiver accepted by Board"], "", "$250.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "6", some 5⟩, [⟨.duty, "applicant", "pay $150 to renew inactive certificate", ["renewed within six months"], [], "within six months", "$150.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "7", some 6⟩, [⟨.duty, "applicant", "pay $250 to reinstate inactive certificate", ["reinstated between 12 months and 5 years"], [], "12 months to 5 years", "$250.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "8", some 7⟩, [⟨.duty, "registered architect", "pay Board $25 for verification", [], [], "", "$25.00", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "9", some 8⟩, [⟨.permission, "low-income individual", "seek waiver of initial fees", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "low-income individual", "submit waiver request with verification documents", [], [], "at application", "", "", [], ""⟩,
-        ⟨.duty, "Board", "process fee waiver request", [], [], "within 30 days", "", "", [], ""⟩], true⟩,
-    ⟨⟨x24, "10", some 9⟩, [⟨.permission, "military families", "seek waiver of initial fees", [], [], "", "", "", [], ""⟩,
-        ⟨.procedure, "military families", "submit waiver request with verification documents", [], [], "at application", "", "", [], ""⟩,
-        ⟨.duty, "Board", "process fee waiver request", [], [], "within 30 days", "", "", [], ""⟩], true⟩],
+    ⟨⟨x24, "1", some 0⟩, [⟨.duty, "applicant for registration", "pay non-refundable $100 filing fee", [], ["waiver accepted by Board"], "", "$100", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "2", some 1⟩, [⟨.duty, "applicant", "pay A.R.E. fees directly to NCARB", [], [], "", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "3", some 2⟩, [⟨.duty, "applicant for registration", "pay Board $50 for printed certification", [], ["waiver accepted by Board"], "", "$50", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "4", some 3⟩, [⟨.duty, "applicant", "pay Board $75 annual renewal fee", [], [], "", "$75", "", [], ""⟩,
+        ⟨.effect, "initial certificate of registration", "expires June 30 of following year", [], [], "June 30", "", "", [], ""⟩,
+        ⟨.effect, "annual registration renewal", "expires June 30 of each year", [], [], "June 30", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "5", some 4⟩, [⟨.duty, "applicant for reciprocal registration", "pay Board $250 registration fee", [], ["waiver accepted by Board"], "", "$250", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "6", some 5⟩, [⟨.duty, "applicant", "pay $150 to renew inactive certificate", ["renewed within six months after renewal"], [], "", "$150", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "7", some 6⟩, [⟨.duty, "applicant", "pay $250 to reinstate inactive certificate", ["reinstated 12 months to five years"], [], "", "$250", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "8", some 7⟩, [⟨.duty, "registered architect", "pay Board $25 for certification verification", [], [], "", "$25", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "9", some 8⟩, [⟨.permission, "low-income individuals", "seek waiver of initial registration fees", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "waiver applicant", "submit request at application with verifications", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "process fee waiver request within 30 days", [], [], "within 30 days", "", "", [], ""⟩], true⟩,
+    ⟨⟨x24, "10", some 9⟩, [⟨.permission, "military families", "seek waiver of initial registration fees", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "waiver applicant", "submit request at application with verifications", [], [], "", "", "", [], ""⟩,
+        ⟨.duty, "Board", "process fee waiver request within 30 days", [], [], "within 30 days", "", "", [], ""⟩], true⟩],
     [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9]⟩
 
-noncomputable def all : List Coverage := [c_s2_1_1, c_s2_1_10, c_s2_1_2, c_s2_1_3, c_s2_1_4, c_s2_1_5, c_s2_1_6, c_s2_1_7, c_s2_1_8, c_s2_1_9, c_s2_2_1, c_s2_2_10, c_s2_2_11, c_s2_2_12, c_s2_2_2, c_s2_2_3, c_s2_2_4, c_s2_2_5, c_s2_2_6, c_s2_2_7, c_s2_2_8, c_s2_2_9, c_s2_3_1, c_s2_3_2, c_s2_3_3]
+noncomputable def all : List Coverage := [c_s2CSR1_1, c_s2CSR1_10, c_s2CSR1_2, c_s2CSR1_3, c_s2CSR1_4, c_s2CSR1_5, c_s2CSR1_6, c_s2CSR1_7, c_s2CSR1_8, c_s2CSR1_9, c_s2CSR2_1, c_s2CSR2_10, c_s2CSR2_11, c_s2CSR2_12, c_s2CSR2_2, c_s2CSR2_3, c_s2CSR2_4, c_s2CSR2_5, c_s2CSR2_6, c_s2CSR2_7, c_s2CSR2_8, c_s2CSR2_9, c_s2CSR3_1, c_s2CSR3_2, c_s2CSR3_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for. -/
-theorem ok0 : [c_s2_1_1, c_s2_1_10, c_s2_1_2, c_s2_1_3, c_s2_1_4, c_s2_1_5, c_s2_1_6, c_s2_1_7, c_s2_1_8, c_s2_1_9, c_s2_2_1, c_s2_2_10, c_s2_2_11, c_s2_2_12, c_s2_2_2, c_s2_2_3, c_s2_2_4, c_s2_2_5, c_s2_2_6, c_s2_2_7, c_s2_2_8, c_s2_2_9, c_s2_3_1, c_s2_3_2, c_s2_3_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s2CSR1_1, c_s2CSR1_10, c_s2CSR1_2, c_s2CSR1_3, c_s2CSR1_4, c_s2CSR1_5, c_s2CSR1_6, c_s2CSR1_7, c_s2CSR1_8, c_s2CSR1_9, c_s2CSR2_1, c_s2CSR2_10, c_s2CSR2_11, c_s2CSR2_12, c_s2CSR2_2, c_s2CSR2_3, c_s2CSR2_4, c_s2CSR2_5, c_s2CSR2_6, c_s2CSR2_7, c_s2CSR2_8, c_s2CSR2_9, c_s2CSR3_1, c_s2CSR3_2, c_s2CSR3_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end States.WV.Rules.Admin.T2.N0

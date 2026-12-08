@@ -1,4 +1,6 @@
 import UsLaw.Kernel.Fault
+import States.WV.Admin.T178.S0
+import States.WV.Code.T11.S2
 import States.WV.Code.T20.S0
 import States.WV.Code.T29.S1
 import States.WV.Code.T29.S2
@@ -7,6 +9,10 @@ import States.WV.Code.T44.S0
 namespace States.WV.Faults.ImpossibleCondition.F0
 open UsLaw
 
+/-- /us/wv/admin/t178/s178CSR1-23/1/e: Subdivision 24.1.i is not shown, but the text itself contains an impossible exception for "Persons under the age of 16 years" who have "been issued a permit at age 16". -/
+noncomputable def f_Re9c2248ace8e : Fault := { id := "Re9c2248ace8e", kind := .impossibleCondition, site := ⟨States.WV.Admin.T178.«s178CSR1-23», "1/e", some 5⟩, words := "exception specified in subdivision 24.1.i.", evidence := .reading "exception specified in subdivision 24.1.i." "Subdivision 24.1.i is not shown, but the text itself contains an impossible exception for \"Persons under the age of 16 years\" who have \"been issued a permit at age 16\".", note := "Subdivision 24.1.i is not shown, but the text itself contains an impossible exception for \"Persons under the age of 16 years\" who have \"been issued a permit at age 16\"." }
+/-- /us/wv/code/t11/s11-13II-4/a/4/D: Reading "That employees holding the new direct jobs:" with "Did not exist as of the date the employer filed the application" states an impossible condition about employees rather than the jobs. -/
+noncomputable def f_R29ea6343f690 : Fault := { id := "R29ea6343f690", kind := .impossibleCondition, site := ⟨States.WV.Code.T11.«s11-13II-4», "a/4/D", some 8⟩, words := "Did not exist as of the date", evidence := .reading "Did not exist as of the date" "Reading \"That employees holding the new direct jobs:\" with \"Did not exist as of the date the employer filed the application\" states an impossible condition about employees rather than the jobs.", note := "Reading \"That employees holding the new direct jobs:\" with \"Did not exist as of the date the employer filed the application\" states an impossible condition about employees rather than the jobs." }
 /-- /us/wv/code/t20/s20-2-5i/d: The condition "through no carelessness, neglect, or otherwise" literally negates every possible cause of being unable to locate the carcass, leaving no case that satisfies it. -/
 noncomputable def f_D247fe19696d7 : Fault := { id := "D247fe19696d7", kind := .impossibleCondition, site := ⟨States.WV.Code.T20.«s20-2-5i», "d", some 6⟩, words := "through no carelessness, neglect, or otherwise, is unable to locate the carcass", evidence := .reading "through no carelessness, neglect, or otherwise, is unable to locate the carcass" "The condition \"through no carelessness, neglect, or otherwise\" literally negates every possible cause of being unable to locate the carcass, leaving no case that satisfies it.", note := "The condition \"through no carelessness, neglect, or otherwise\" literally negates every possible cause of being unable to locate the carcass, leaving no case that satisfies it." }
 /-- /us/wv/code/t29/s29-22B-1105/c: Subsection (d) defines "received" for the entire section as "physically received ... by 4:30 p.m. on August 1, 2001", making it impossible for an application to be "received after August 1, 2001" unde -/
@@ -17,7 +23,7 @@ noncomputable def f_D38483315569c : Fault := { id := "D38483315569c", kind := .i
 noncomputable def f_R472d8e6c623a : Fault := { id := "R472d8e6c623a", kind := .impossibleCondition, site := ⟨States.WV.Code.T44.«s44-3-5», "", none⟩, words := "Any fiduciary commissioner who fails", evidence := .reading "Any fiduciary commissioner who fails" "The section imposes duties solely on \"The clerk of the county commission\", yet penalizes \"Any fiduciary commissioner who fails, refuses or declines to comply with the provisions of this section\".", note := "The section imposes duties solely on \"The clerk of the county commission\", yet penalizes \"Any fiduciary commissioner who fails, refuses or declines to comply with the provisions of this section\"." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_D247fe19696d7, f_D3bac6c331c73, f_D38483315569c, f_R472d8e6c623a].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_D247fe19696d7, f_D3bac6c331c73, f_D38483315569c, f_R472d8e6c623a]
+theorem ok0 : [f_Re9c2248ace8e, f_R29ea6343f690, f_D247fe19696d7, f_D3bac6c331c73, f_D38483315569c, f_R472d8e6c623a].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_Re9c2248ace8e, f_R29ea6343f690, f_D247fe19696d7, f_D3bac6c331c73, f_D38483315569c, f_R472d8e6c623a]
 
 end States.WV.Faults.ImpossibleCondition.F0

@@ -1,173 +1,246 @@
 import UsLaw.Kernel.Fault
-import States.WV.Admin.T6.S0
-import States.WV.Code.T11.S1
-import States.WV.Code.T11.S6
+import States.WV.Admin.T114.S0
+import States.WV.Admin.T46.S0
+import States.WV.Admin.T85.S0
+import States.WV.Admin.T85.S1
+import States.WV.Admin.T90.S0
+import States.WV.Code.T12.S0
 import States.WV.Code.T15.S0
-import States.WV.Code.T15.S1
-import States.WV.Code.T15A.S0
-import States.WV.Code.T16.S1
-import States.WV.Code.T16B.S0
-import States.WV.Code.T17.S1
-import States.WV.Code.T17.S2
-import States.WV.Code.T18.S1
 import States.WV.Code.T18.S2
-import States.WV.Code.T18B.S0
-import States.WV.Code.T18B.S1
-import States.WV.Code.T19.S0
-import States.WV.Code.T21.S1
+import States.WV.Code.T21A.S0
+import States.WV.Code.T22.S0
 import States.WV.Code.T22.S1
-import States.WV.Code.T24.S0
+import States.WV.Code.T22B.S0
+import States.WV.Code.T22C.S0
+import States.WV.Code.T23.S0
 import States.WV.Code.T25.S0
+import States.WV.Code.T28.S0
 import States.WV.Code.T29.S1
-import States.WV.Code.T29.S2
-import States.WV.Code.T47.S0
-import States.WV.Code.T48.S0
-import States.WV.Code.T48.S1
-import States.WV.Code.T49.S0
-import States.WV.Code.T5.S0
-import States.WV.Code.T5.S1
+import States.WV.Code.T31B.S0
+import States.WV.Code.T33.S4
+import States.WV.Code.T4.S0
 import States.WV.Code.T51.S0
-import States.WV.Code.T58.S0
-import States.WV.Code.T59.S0
-import States.WV.Code.T5A.S0
-import States.WV.Code.T5B.S0
-import States.WV.Code.T5F.S0
-import States.WV.Code.T60.S0
 import States.WV.Code.T61.S0
-import States.WV.Code.T61.S1
 import States.WV.Code.T62.S0
-import States.WV.Code.T6C.S0
-import States.WV.Code.T7.S0
-import States.WV.Code.T7.S1
-import States.WV.Code.T8.S0
-import States.WV.Code.T8.S1
-import States.WV.Code.T9.S0
+import States.WV.Code.T64.S0
 
 namespace States.WV.Faults.RefToInactive.F4
 open UsLaw
 
-/-- /us/wv/code/t47/s47-21-28: Exempts state fair raffle licenses from repealed §47-21-14. -/
-noncomputable def f_ff965a85a085 : Fault := { id := "ff965a85a085", kind := .refToInactive, site := ⟨States.WV.Code.T47.«s47-21-28», "", none⟩, words := "fourteen", evidence := .inactive States.WV.Code.T47.«s47-21-14» "", note := "Exempts state fair raffle licenses from repealed §47-21-14." }
-/-- /us/wv/code/t51/s51-2A-2/a/4: Cites repealed §48-10-1; grandparent visitation was recodified at §48-10-101 et seq. -/
-noncomputable def f_fe1c4b3567c6 : Fault := { id := "fe1c4b3567c6", kind := .refToInactive, site := ⟨States.WV.Code.T51.«s51-2A-2», "a/4", some 4⟩, words := "§48-10-1", evidence := .inactive States.WV.Code.T48.«s48-10-1» "", note := "Cites repealed §48-10-1; grandparent visitation was recodified at §48-10-101 et seq." }
-/-- /us/wv/code/t59/s59-1-28a/b/2: Directs fee deposits to account under repealed §48-2-604. -/
-noncomputable def f_ccb350a7ff68 : Fault := { id := "ccb350a7ff68", kind := .refToInactive, site := ⟨States.WV.Code.T59.«s59-1-28a», "b/2", some 6⟩, words := "§48-2-604", evidence := .inactive States.WV.Code.T48.«s48-2-604» "", note := "Directs fee deposits to account under repealed §48-2-604." }
-/-- /us/wv/code/t16B/s16B-16-1/c/2: Live statute cites repealed §49-9-102 for reporting requirements. -/
-noncomputable def f_407f75895428 : Fault := { id := "407f75895428", kind := .refToInactive, site := ⟨States.WV.Code.T16B.«s16B-16-1», "c/2", some 20⟩, words := "§49-9-102", evidence := .inactive States.WV.Code.T49.«s49-9-102» "", note := "Live statute cites repealed §49-9-102 for reporting requirements." }
-/-- /us/wv/code/t16B/s16B-16-2/a: §49-9-102 was recodified as §16B-16-2; reference was not updated. -/
-noncomputable def f_d2367471365f : Fault := { id := "d2367471365f", kind := .refToInactive, site := ⟨States.WV.Code.T16B.«s16B-16-2», "a", some 0⟩, words := "§49-9-102(c)", evidence := .inactive States.WV.Code.T49.«s49-9-102» "", note := "§49-9-102 was recodified as §16B-16-2; reference was not updated." }
-/-- /us/wv/code/t5/s5-1-13: Live range references in §5-1-13 include repealed §5-1-7. -/
-noncomputable def f_961bdb645479 : Fault := { id := "961bdb645479", kind := .refToInactive, site := ⟨States.WV.Code.T5.«s5-1-13», "", none⟩, words := "sections seven", evidence := .inactive States.WV.Code.T5.«s5-1-7» "", note := "Live range references in §5-1-13 include repealed §5-1-7." }
-/-- /us/wv/code/t5/s5-1-13: Live range references in §5-1-13 include repealed §5-1-7. -/
-noncomputable def f_72b75cdf9c7b : Fault := { id := "72b75cdf9c7b", kind := .refToInactive, site := ⟨States.WV.Code.T5.«s5-1-13», "", none⟩, words := "Sections seven", evidence := .inactive States.WV.Code.T5.«s5-1-7» "", note := "Live range references in §5-1-13 include repealed §5-1-7." }
-/-- /us/wv/code/t15/s15-2-7/e: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_639e2e1a9c82 : Fault := { id := "639e2e1a9c82", kind := .refToInactive, site := ⟨States.WV.Code.T15.«s15-2-7», "e", some 4⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t18/s18-2-9b/c/4: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_d1fe3ae07339 : Fault := { id := "d1fe3ae07339", kind := .refToInactive, site := ⟨States.WV.Code.T18.«s18-2-9b», "c/4", some 16⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t18/s18-5-55: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_412c2eb08406 : Fault := { id := "412c2eb08406", kind := .refToInactive, site := ⟨States.WV.Code.T18.«s18-5-55», "", none⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t18B/s18B-1G-2/c/13: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_392e0e86eac0 : Fault := { id := "392e0e86eac0", kind := .refToInactive, site := ⟨States.WV.Code.T18B.«s18B-1G-2», "c/13", some 20⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t18B/s18B-1G-3/a/1: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_fff713477a4c : Fault := { id := "fff713477a4c", kind := .refToInactive, site := ⟨States.WV.Code.T18B.«s18B-1G-3», "a/1", some 1⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t18B/s18B-1G-3/b/1: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_d3da61235432 : Fault := { id := "d3da61235432", kind := .refToInactive, site := ⟨States.WV.Code.T18B.«s18B-1G-3», "b/1", some 7⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-2/c: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_76beb5e164f1 : Fault := { id := "76beb5e164f1", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-2», "c", some 2⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-2/d: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_b193567ec541 : Fault := { id := "b193567ec541", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-2», "d", some 3⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-2/e: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_8634a8fd1079 : Fault := { id := "8634a8fd1079", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-2», "e", some 4⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-3: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_452f4a294645 : Fault := { id := "452f4a294645", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-3», "", none⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-4/a: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_489d9a664191 : Fault := { id := "489d9a664191", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-4», "a", some 0⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-4/b: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_4cf61470c4ed : Fault := { id := "4cf61470c4ed", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-4», "b", some 24⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t21/s21-5I-5: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_bbad205bded2 : Fault := { id := "bbad205bded2", kind := .refToInactive, site := ⟨States.WV.Code.T21.«s21-5I-5», "", none⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t5A/s5A-13-5/b: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_1da522a8e87d : Fault := { id := "1da522a8e87d", kind := .refToInactive, site := ⟨States.WV.Code.T5A.«s5A-13-5», "b", some 1⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t5F/s5F-2-1/g/1: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_6117d7324f2c : Fault := { id := "6117d7324f2c", kind := .refToInactive, site := ⟨States.WV.Code.T5F.«s5F-2-1», "g/1", some 39⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t6C/s6C-2-2/i/2/B: Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq. -/
-noncomputable def f_e8b43a4fb31f : Fault := { id := "e8b43a4fb31f", kind := .refToInactive, site := ⟨States.WV.Code.T6C.«s6C-2-2», "i/2/B", some 20⟩, words := "§5-11-1", evidence := .inactive States.WV.Code.T5.«s5-11-1» "", note := "Cites repealed §5-11-1 et seq., recodified to §16B-17-1 et seq." }
-/-- /us/wv/code/t16B/s16B-9-1: Live savings clause cites repealed §5-11A-1 et seq. -/
-noncomputable def f_3334663e0659 : Fault := { id := "3334663e0659", kind := .refToInactive, site := ⟨States.WV.Code.T16B.«s16B-9-1», "", none⟩, words := "§5-11A-1", evidence := .inactive States.WV.Code.T5.«s5-11A-1» "", note := "Live savings clause cites repealed §5-11A-1 et seq." }
-/-- /us/wv/code/t5/s5-16D-7/b: Live directive cites repealed section 5-16-5b. -/
-noncomputable def f_343390bddd82 : Fault := { id := "343390bddd82", kind := .refToInactive, site := ⟨States.WV.Code.T5.«s5-16D-7», "b", some 1⟩, words := "section five-b", evidence := .inactive States.WV.Code.T5.«s5-16-5b» "", note := "Live directive cites repealed section 5-16-5b." }
-/-- /us/wv/code/t58/s58-4-15: Cites repealed §58-5-19 for appellate procedure rules. -/
-noncomputable def f_421b33ee22b2 : Fault := { id := "421b33ee22b2", kind := .refToInactive, site := ⟨States.WV.Code.T58.«s58-4-15», "", none⟩, words := "section nineteen", evidence := .inactive States.WV.Code.T58.«s58-5-19» "", note := "Cites repealed §58-5-19 for appellate procedure rules." }
-/-- /us/wv/code/t19/s19-12A-5/c/2: Live land-transfer rule directs disposal pursuant to repealed §5A-11-4. -/
-noncomputable def f_485d11d9fa7e : Fault := { id := "485d11d9fa7e", kind := .refToInactive, site := ⟨States.WV.Code.T19.«s19-12A-5», "c/2", some 4⟩, words := "§5A-11-4", evidence := .inactive States.WV.Code.T5A.«s5A-11-4» "", note := "Live land-transfer rule directs disposal pursuant to repealed §5A-11-4." }
-/-- /us/wv/code/t19/s19-12A-5/c/2: Live land-transfer rule directs disposal pursuant to repealed §5A-11-5. -/
-noncomputable def f_0371cb79f299 : Fault := { id := "0371cb79f299", kind := .refToInactive, site := ⟨States.WV.Code.T19.«s19-12A-5», "c/2", some 4⟩, words := "§5A-11-5", evidence := .inactive States.WV.Code.T5A.«s5A-11-5» "", note := "Live land-transfer rule directs disposal pursuant to repealed §5A-11-5." }
-/-- /us/wv/code/t29/s29-22B-1806/b/1: Live reference to §5A-2-15, repealed in 2004. -/
-noncomputable def f_4fa00173de83 : Fault := { id := "4fa00173de83", kind := .refToInactive, site := ⟨States.WV.Code.T29.«s29-22B-1806», "b/1", some 4⟩, words := "section 5A-2-15", evidence := .inactive States.WV.Code.T5A.«s5A-2-15» "", note := "Live reference to §5A-2-15, repealed in 2004." }
-/-- /us/wv/code/t24/s24-7-4/e: Live notwithstanding clause cites repealed §5A-2-18. -/
-noncomputable def f_8d66d8e01821 : Fault := { id := "8d66d8e01821", kind := .refToInactive, site := ⟨States.WV.Code.T24.«s24-7-4», "e", some 4⟩, words := "section eighteen", evidence := .inactive States.WV.Code.T5A.«s5A-2-18» "", note := "Live notwithstanding clause cites repealed §5A-2-18." }
-/-- /us/wv/code/t17/s17-2A-16: Live statute requires compliance with §5A-3-14a, which was repealed in 1990. -/
-noncomputable def f_e86dc57eaef7 : Fault := { id := "e86dc57eaef7", kind := .refToInactive, site := ⟨States.WV.Code.T17.«s17-2A-16», "", none⟩, words := "section fourteen-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-14a» "", note := "Live statute requires compliance with §5A-3-14a, which was repealed in 1990." }
-/-- /us/wv/code/t5A/s5A-3-16/2: Live provision cites section 5A-3-27, repealed in 2008. -/
-noncomputable def f_50cdb2562fc4 : Fault := { id := "50cdb2562fc4", kind := .refToInactive, site := ⟨States.WV.Code.T5A.«s5A-3-16», "2", some 1⟩, words := "section twenty-seven", evidence := .inactive States.WV.Code.T5A.«s5A-3-27» "", note := "Live provision cites section 5A-3-27, repealed in 2008." }
-/-- /us/wv/code/t17/s17-4-19/d: Live vendor debarment sections cite range starting at repealed §5A-3-33a. -/
-noncomputable def f_03e931d15bff : Fault := { id := "03e931d15bff", kind := .refToInactive, site := ⟨States.WV.Code.T17.«s17-4-19», "d", some 3⟩, words := "sections thirty-three-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-33a» "", note := "Live vendor debarment sections cite range starting at repealed §5A-3-33a." }
-/-- /us/wv/code/t18B/s18B-5-5/b: Live vendor debarment sections cite range starting at repealed §5A-3-33a. -/
-noncomputable def f_e1a55496f3fe : Fault := { id := "e1a55496f3fe", kind := .refToInactive, site := ⟨States.WV.Code.T18B.«s18B-5-5», "b", some 3⟩, words := "sections thirty-three-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-33a» "", note := "Live vendor debarment sections cite range starting at repealed §5A-3-33a." }
-/-- /us/wv/code/t5A/s5A-3-33b: Live vendor debarment sections cite range starting at repealed §5A-3-33a. -/
-noncomputable def f_d9cfb5631f4d : Fault := { id := "d9cfb5631f4d", kind := .refToInactive, site := ⟨States.WV.Code.T5A.«s5A-3-33b», "", none⟩, words := "sections thirty-three-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-33a» "", note := "Live vendor debarment sections cite range starting at repealed §5A-3-33a." }
-/-- /us/wv/code/t5A/s5A-3-33c/f: Live vendor debarment sections cite range starting at repealed §5A-3-33a. -/
-noncomputable def f_656a2bdbc158 : Fault := { id := "656a2bdbc158", kind := .refToInactive, site := ⟨States.WV.Code.T5A.«s5A-3-33c», "f", some 5⟩, words := "sections thirty-three-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-33a» "", note := "Live vendor debarment sections cite range starting at repealed §5A-3-33a." }
-/-- /us/wv/code/t7/s7-1-11/b: Live vendor debarment sections cite range starting at repealed §5A-3-33a. -/
-noncomputable def f_d6b145cab630 : Fault := { id := "d6b145cab630", kind := .refToInactive, site := ⟨States.WV.Code.T7.«s7-1-11», "b", some 1⟩, words := "sections thirty-three-a", evidence := .inactive States.WV.Code.T5A.«s5A-3-33a» "", note := "Live vendor debarment sections cite range starting at repealed §5A-3-33a." }
-/-- /us/wv/code/t15A/s15A-4-7/d: Typo for §15A-4-7(a); dropped the '1' in citing the section's own subsection (a). -/
-noncomputable def f_a52512bf819a : Fault := { id := "a52512bf819a", kind := .refToInactive, site := ⟨States.WV.Code.T15A.«s15A-4-7», "d", some 11⟩, words := "§5A-4-7(a)", evidence := .inactive States.WV.Code.T5A.«s5A-4-7» "", note := "Typo for §15A-4-7(a); dropped the '1' in citing the section's own subsection (a)." }
-/-- /us/wv/code/t11/s11-13-30/a: Live tax credit cites section 5B-2-7, repealed in 2015. -/
-noncomputable def f_196e04bc4998 : Fault := { id := "196e04bc4998", kind := .refToInactive, site := ⟨States.WV.Code.T11.«s11-13-30», "a", some 0⟩, words := "section seven", evidence := .inactive States.WV.Code.T5B.«s5B-2-7» "", note := "Live tax credit cites section 5B-2-7, repealed in 2015." }
-/-- /us/wv/code/t5B/s5B-2A-5/3: Live duty cites repealed §5B-2A-10. -/
-noncomputable def f_7a380a628ae7 : Fault := { id := "7a380a628ae7", kind := .refToInactive, site := ⟨States.WV.Code.T5B.«s5B-2A-5», "3", some 2⟩, words := "§5B-2A-10", evidence := .inactive States.WV.Code.T5B.«s5B-2A-10» "", note := "Live duty cites repealed §5B-2A-10." }
-/-- /us/wv/code/t22/s22-5-11c/a: Live permitting provisions cite repealed §5B-2O-1 et seq. -/
-noncomputable def f_884e1f6a1571 : Fault := { id := "884e1f6a1571", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-5-11c», "a", some 0⟩, words := "§5B-2O-1", evidence := .inactive States.WV.Code.T5B.«s5B-2O-1» "", note := "Live permitting provisions cite repealed §5B-2O-1 et seq." }
-/-- /us/wv/code/t22/s22-5-11c/b: Live permitting provisions cite repealed §5B-2O-1 et seq. -/
-noncomputable def f_fec3a9807f77 : Fault := { id := "fec3a9807f77", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-5-11c», "b", some 1⟩, words := "§5B-2O-1", evidence := .inactive States.WV.Code.T5B.«s5B-2O-1» "", note := "Live permitting provisions cite repealed §5B-2O-1 et seq." }
-/-- /us/wv/code/t60/s60-8-23/a/4: Authorizes subpoenas for hearings under repealed §60-8-12. -/
-noncomputable def f_379b8f1c0738 : Fault := { id := "379b8f1c0738", kind := .refToInactive, site := ⟨States.WV.Code.T60.«s60-8-23», "a/4", some 7⟩, words := "§60-8-12", evidence := .inactive States.WV.Code.T60.«s60-8-12» "", note := "Authorizes subpoenas for hearings under repealed §60-8-12." }
-/-- /us/wv/admin/t6/s6-1-24/1/2: W. Va. Code § 61-12-1 was repealed in 1986. -/
-noncomputable def f_b99400ae3e4b : Fault := { id := "b99400ae3e4b", kind := .refToInactive, site := ⟨States.WV.Admin.T6.«s6-1-24», "1/2", some 1⟩, words := "§ 61-12-1", evidence := .inactive States.WV.Code.T61.«s61-12-1» "", note := "W. Va. Code § 61-12-1 was repealed in 1986." }
-/-- /us/wv/admin/t6/s6-2-14/1/2/b: W. Va. Code § 61-12-1 was repealed in 1986. -/
-noncomputable def f_58734ca36cba : Fault := { id := "58734ca36cba", kind := .refToInactive, site := ⟨States.WV.Admin.T6.«s6-2-14», "1/2/b", some 2⟩, words := "§§ 61-12-1", evidence := .inactive States.WV.Code.T61.«s61-12-1» "", note := "W. Va. Code § 61-12-1 was repealed in 1986." }
-/-- /us/wv/code/t16/s16-19-22/i: Live compliance mandate cites §61-12-1 et seq., but §61-12-1 was repealed in 1986. -/
-noncomputable def f_820c086ed418 : Fault := { id := "820c086ed418", kind := .refToInactive, site := ⟨States.WV.Code.T16.«s16-19-22», "i", some 10⟩, words := "§61-12-1", evidence := .inactive States.WV.Code.T61.«s61-12-1» "", note := "Live compliance mandate cites §61-12-1 et seq., but §61-12-1 was repealed in 1986." }
-/-- /us/wv/code/t25/s25-5-18/c: Live reference to §61-6-11, repealed in 1996. -/
-noncomputable def f_cdf0477f7c6f : Fault := { id := "cdf0477f7c6f", kind := .refToInactive, site := ⟨States.WV.Code.T25.«s25-5-18», "c", some 2⟩, words := "section eleven", evidence := .inactive States.WV.Code.T61.«s61-6-11» "", note := "Live reference to §61-6-11, repealed in 1996." }
-/-- /us/wv/code/t15/s15-1I-2/b/12: Cites repealed §62-11E-1 et seq. as a live statutory reference. -/
-noncomputable def f_7e4782c7353e : Fault := { id := "7e4782c7353e", kind := .refToInactive, site := ⟨States.WV.Code.T15.«s15-1I-2», "b/12", some 13⟩, words := "§62-11E-1", evidence := .inactive States.WV.Code.T62.«s62-11E-1» "", note := "Cites repealed §62-11E-1 et seq. as a live statutory reference." }
-/-- /us/wv/code/t7/s7-7-20: Live penalty provision cites section 7-7-17, repealed in 2008. -/
-noncomputable def f_13f93d5fe1b8 : Fault := { id := "13f93d5fe1b8", kind := .refToInactive, site := ⟨States.WV.Code.T7.«s7-7-20», "", none⟩, words := "section seventeen", evidence := .inactive States.WV.Code.T7.«s7-7-17» "", note := "Live penalty provision cites section 7-7-17, repealed in 2008." }
-/-- /us/wv/code/t8/s8-12-5c/b: Live municipal restriction cites section 8-24-50, repealed in 2004. -/
-noncomputable def f_1be61d57c778 : Fault := { id := "1be61d57c778", kind := .refToInactive, site := ⟨States.WV.Code.T8.«s8-12-5c», "b", some 1⟩, words := "section fifty", evidence := .inactive States.WV.Code.T8.«s8-24-50» "", note := "Live municipal restriction cites section 8-24-50, repealed in 2004." }
-/-- /us/wv/code/t19/s19-1-4d: Live funding rule cites repealed §8-24-72 et seq., recodified in §8A-12-1 et seq. -/
-noncomputable def f_3393ffdae47f : Fault := { id := "3393ffdae47f", kind := .refToInactive, site := ⟨States.WV.Code.T19.«s19-1-4d», "", none⟩, words := "section seventy-two", evidence := .inactive States.WV.Code.T8.«s8-24-72» "", note := "Live funding rule cites repealed §8-24-72 et seq., recodified in §8A-12-1 et seq." }
-/-- /us/wv/code/t11/s11-4-3/a/_8/C: Live references to repealed §9-4B-1. -/
-noncomputable def f_a6ae165f9447 : Fault := { id := "a6ae165f9447", kind := .refToInactive, site := ⟨States.WV.Code.T11.«s11-4-3», "a/_8/C", some 14⟩, words := "§9-4B-1", evidence := .inactive States.WV.Code.T9.«s9-4B-1» "", note := "Live references to repealed §9-4B-1." }
-/-- /us/wv/code/t29/s29-29-3/e/6: Live references to repealed §9-4B-1. -/
-noncomputable def f_21a34bc1ee91 : Fault := { id := "21a34bc1ee91", kind := .refToInactive, site := ⟨States.WV.Code.T29.«s29-29-3», "e/6", some 10⟩, words := "section one", evidence := .inactive States.WV.Code.T9.«s9-4B-1» "", note := "Live references to repealed §9-4B-1." }
-/-- /us/wv/code/t9/s9-4C-11: Live effective-date rule cites section 9-4C-10, repealed in 1993. -/
-noncomputable def f_68d4a1bc3b41 : Fault := { id := "68d4a1bc3b41", kind := .refToInactive, site := ⟨States.WV.Code.T9.«s9-4C-11», "", none⟩, words := "section ten", evidence := .inactive States.WV.Code.T9.«s9-4C-10» "", note := "Live effective-date rule cites section 9-4C-10, repealed in 1993." }
-/-- /us/wv/admin/t6/s6-1-25/6/2: W. Va. Code § 9-5-18 was repealed in 2018. -/
-noncomputable def f_021efaabd595 : Fault := { id := "021efaabd595", kind := .refToInactive, site := ⟨States.WV.Admin.T6.«s6-1-25», "6/2", some 15⟩, words := "§ 9-5-18", evidence := .inactive States.WV.Code.T9.«s9-5-18» "", note := "W. Va. Code § 9-5-18 was repealed in 2018." }
-/-- /us/wv/admin/t6/s6-2-24/6/2: W. Va. Code § 9-5-18 was repealed in 2018. -/
-noncomputable def f_33db190fda7b : Fault := { id := "33db190fda7b", kind := .refToInactive, site := ⟨States.WV.Admin.T6.«s6-2-24», "6/2", some 15⟩, words := "§ 9-5-18", evidence := .inactive States.WV.Code.T9.«s9-5-18» "", note := "W. Va. Code § 9-5-18 was repealed in 2018." }
+/-- /us/wv/code/t22/s22-11-24/a: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_1f276817a731 : Fault := { id := "1f276817a731", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-24», "a", some 0⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-24/b: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_2a04743c0e87 : Fault := { id := "2a04743c0e87", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-24», "b", some 1⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-24/c: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_4ec963ae3c19 : Fault := { id := "4ec963ae3c19", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-24», "c", some 2⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-24/d: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_560aa2bd535e : Fault := { id := "560aa2bd535e", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-24», "d", some 3⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-25: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_5bebdb457de7 : Fault := { id := "5bebdb457de7", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-25», "", none⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-4/a/10: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_1f0506535b80 : Fault := { id := "1f0506535b80", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-4», "a/10", some 10⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-4/a/12: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_88bff2f3fae6 : Fault := { id := "88bff2f3fae6", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-4», "a/12", some 12⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-4/a/14: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_5f2b2d6fbba8 : Fault := { id := "5f2b2d6fbba8", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-4», "a/14", some 14⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11-4/b: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_20b282173089 : Fault := { id := "20b282173089", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11-4», "b", some 23⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-11B-3/d: Live enforcement and permit provisions cite repealed §22-11A-1 et seq. -/
+noncomputable def f_9c2e9d838c02 : Fault := { id := "9c2e9d838c02", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-11B-3», "d", some 3⟩, words := "§22-11A-1", evidence := .inactive States.WV.Code.T22.«s22-11A-1» "", note := "Live enforcement and permit provisions cite repealed §22-11A-1 et seq." }
+/-- /us/wv/code/t22/s22-26-3/m: Live duty requires recommendations to commission in repealed §22-26-5. -/
+noncomputable def f_aae7eba6001d : Fault := { id := "aae7eba6001d", kind := .refToInactive, site := ⟨States.WV.Code.T22.«s22-26-3», "m", some 15⟩, words := "section five", evidence := .inactive States.WV.Code.T22.«s22-26-5» "", note := "Live duty requires recommendations to commission in repealed §22-26-5." }
+/-- /us/wv/admin/t46/s46CSR6-1/1: Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority. -/
+noncomputable def f_a537c1ad4e84 : Fault := { id := "a537c1ad4e84", kind := .refToInactive, site := ⟨States.WV.Admin.T46.«s46CSR6-1», "1", some 0⟩, words := "§22B-3-4", evidence := .inactive States.WV.Code.T22B.«s22B-3-4» "", note := "Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority." }
+/-- /us/wv/admin/t46/s46CSR6-1/3: Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority. -/
+noncomputable def f_98e5991bfa91 : Fault := { id := "98e5991bfa91", kind := .refToInactive, site := ⟨States.WV.Admin.T46.«s46CSR6-1», "3", some 2⟩, words := "§§22B-3-4", evidence := .inactive States.WV.Code.T22B.«s22B-3-4» "", note := "Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority." }
+/-- /us/wv/admin/t46/s46CSR6-6/2: Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority. -/
+noncomputable def f_f930d9408133 : Fault := { id := "f930d9408133", kind := .refToInactive, site := ⟨States.WV.Admin.T46.«s46CSR6-6», "2", some 1⟩, words := "§22B-3-4", evidence := .inactive States.WV.Code.T22B.«s22B-3-4» "", note := "Cites W. Va. Code §22B-3-4, repealed in 2005, as live statutory authority." }
+/-- /us/wv/admin/t46/s46CSR6-6/1: W. Va. Code §22B-3-4 has been repealed or has no subsection (c). -/
+noncomputable def f_d87f0c4d4dfc : Fault := { id := "d87f0c4d4dfc", kind := .refToInactive, site := ⟨States.WV.Admin.T46.«s46CSR6-6», "1", some 0⟩, words := "§22B-3-4(c)", evidence := .inactive States.WV.Code.T22B.«s22B-3-4» "", note := "W. Va. Code §22B-3-4 has been repealed or has no subsection (c)." }
+/-- /us/wv/code/t22C/s22C-6-3/b/3: Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015. -/
+noncomputable def f_36d326b86882 : Fault := { id := "36d326b86882", kind := .refToInactive, site := ⟨States.WV.Code.T22C.«s22C-6-3», "b/3", some 7⟩, words := "§22C-5-1", evidence := .inactive States.WV.Code.T22C.«s22C-5-1» "", note := "Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015." }
+/-- /us/wv/code/t22C/s22C-9-10/c: Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015. -/
+noncomputable def f_93ce57fa6460 : Fault := { id := "93ce57fa6460", kind := .refToInactive, site := ⟨States.WV.Code.T22C.«s22C-9-10», "c", some 2⟩, words := "section one", evidence := .inactive States.WV.Code.T22C.«s22C-5-1» "", note := "Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015." }
+/-- /us/wv/code/t64/s64-11-5/c: Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015. -/
+noncomputable def f_36f4537e51a3 : Fault := { id := "36f4537e51a3", kind := .refToInactive, site := ⟨States.WV.Code.T64.«s64-11-5», "c", some 2⟩, words := "§22C-5-1", evidence := .inactive States.WV.Code.T22C.«s22C-5-1» "", note := "Live reference in §22C-6-3 to §22C-5-1 et seq., repealed in 2015." }
+/-- /us/wv/code/t22C/s22C-6-2/a: Live definition cites board established in repealed §22C-5-3. -/
+noncomputable def f_b0003064d335 : Fault := { id := "b0003064d335", kind := .refToInactive, site := ⟨States.WV.Code.T22C.«s22C-6-2», "a", some 0⟩, words := "section three", evidence := .inactive States.WV.Code.T22C.«s22C-5-3» "", note := "Live definition cites board established in repealed §22C-5-3." }
+/-- /us/wv/admin/t85/s85CSR10-1/2: Live rules define Board by citing §23-1-1a, repealed in 2015. -/
+noncomputable def f_5363178492b2 : Fault := { id := "5363178492b2", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR10-1», "2", some 1⟩, words := "§§23-1-1a", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "Live rules define Board by citing §23-1-1a, repealed in 2015." }
+/-- /us/wv/admin/t85/s85CSR27-3/16: Live rules define Board by citing §23-1-1a, repealed in 2015. -/
+noncomputable def f_5b5a52d3fb55 : Fault := { id := "5b5a52d3fb55", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR27-3», "16", some 23⟩, words := "§23-1-1a", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "Live rules define Board by citing §23-1-1a, repealed in 2015." }
+/-- /us/wv/admin/t85/s85CSR4-2/2: Live rules define Board by citing §23-1-1a, repealed in 2015. -/
+noncomputable def f_618b399e8dab : Fault := { id := "618b399e8dab", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR4-2», "2", some 1⟩, words := "§23-1-1a", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "Live rules define Board by citing §23-1-1a, repealed in 2015." }
+/-- /us/wv/admin/t85/s85CSR5-2/6: Live rules define Board by citing §23-1-1a, repealed in 2015. -/
+noncomputable def f_ae11103dac0f : Fault := { id := "ae11103dac0f", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR5-2», "6", some 5⟩, words := "Section 23-1-1a", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "Live rules define Board by citing §23-1-1a, repealed in 2015." }
+/-- /us/wv/code/t33/s33-46A-7/c/1: §23-1-1a has no subsections (repealed). -/
+noncomputable def f_6b6806fd4c9d : Fault := { id := "6b6806fd4c9d", kind := .refToInactive, site := ⟨States.WV.Code.T33.«s33-46A-7», "c/1", some 7⟩, words := "subdivision (2), subsection (j), section one-a", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "§23-1-1a has no subsections (repealed)." }
+/-- /us/wv/admin/t85/s85CSR15-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_798288ef8d28 : Fault := { id := "798288ef8d28", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR15-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR20-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_43ca60673eb7 : Fault := { id := "43ca60673eb7", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR21-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_96a183fc8d64 : Fault := { id := "96a183fc8d64", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR21-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR26-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_918d2aeb1abe : Fault := { id := "918d2aeb1abe", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR26-1», "2", some 1⟩, words := "23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR27-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_24855b7de7eb : Fault := { id := "24855b7de7eb", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR27-1», "2", some 1⟩, words := "23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR27-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_d95cbf750368 : Fault := { id := "d95cbf750368", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR27-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR5-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_7c882bf5d09c : Fault := { id := "7c882bf5d09c", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR5-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/admin/t85/s85CSR7-1/2: W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling. -/
+noncomputable def f_ac95db542f95 : Fault := { id := "ac95db542f95", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR7-1», "2", some 1⟩, words := "§23-1-1a(j)(3)", evidence := .inactive States.WV.Code.T23.«s23-1-1a» "", note := "W. Va. Code §23-1-1a was repealed, leaving the citation to subsection (j)(3) dangling." }
+/-- /us/wv/code/t21A/s21A-2-6c/b: Live disclosure authorization cites repealed §23-1-1c. -/
+noncomputable def f_645e33540aee : Fault := { id := "645e33540aee", kind := .refToInactive, site := ⟨States.WV.Code.T21A.«s21A-2-6c», "b", some 1⟩, words := "section one-c", evidence := .inactive States.WV.Code.T23.«s23-1-1c» "", note := "Live disclosure authorization cites repealed §23-1-1c." }
+/-- /us/wv/admin/t114/s114CSR101-1/2: Rule authority section cites W. Va. Code §23-1-1g, which has been repealed. -/
+noncomputable def f_83bb2ad01720 : Fault := { id := "83bb2ad01720", kind := .refToInactive, site := ⟨States.WV.Admin.T114.«s114CSR101-1», "2", some 1⟩, words := "§23-1-1g", evidence := .inactive States.WV.Code.T23.«s23-1-1g» "", note := "Rule authority section cites W. Va. Code §23-1-1g, which has been repealed." }
+/-- /us/wv/admin/t85/s85CSR7-3/3: Cites W. Va. Code §23-2-15, which has been repealed. -/
+noncomputable def f_1657d8e03f3b : Fault := { id := "1657d8e03f3b", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR7-3», "3", some 2⟩, words := "§23-2-15", evidence := .inactive States.WV.Code.T23.«s23-2-15» "", note := "Cites W. Va. Code §23-2-15, which has been repealed." }
+/-- /us/wv/admin/t85/s85CSR8-6/3/2/b: Cites W. Va. Code §23-2-1b, which has been repealed. -/
+noncomputable def f_3a21601528ea : Fault := { id := "3a21601528ea", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR8-6», "3/2/b", some 15⟩, words := "§23-2-1b", evidence := .inactive States.WV.Code.T23.«s23-2-1b» "", note := "Cites W. Va. Code §23-2-1b, which has been repealed." }
+/-- /us/wv/code/t31B/s31B-12-1207/a: Live reference to repealed §23-2-1b. -/
+noncomputable def f_8757f93d1b2a : Fault := { id := "8757f93d1b2a", kind := .refToInactive, site := ⟨States.WV.Code.T31B.«s31B-12-1207», "a", some 0⟩, words := "section one-b", evidence := .inactive States.WV.Code.T23.«s23-2-1b» "", note := "Live reference to repealed §23-2-1b." }
+/-- /us/wv/admin/t85/s85CSR6-1/1: Cites W. Va. Code §23-2D-5, which has been repealed. -/
+noncomputable def f_3998a2f1bf40 : Fault := { id := "3998a2f1bf40", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR6-1», "1", some 0⟩, words := "§23-2D-5", evidence := .inactive States.WV.Code.T23.«s23-2D-5» "", note := "Cites W. Va. Code §23-2D-5, which has been repealed." }
+/-- /us/wv/code/t29/s29-22A-10b/a/9/A: Ongoing statutory deposit directives to a fund whose creating section §23-2D-5 is repealed. -/
+noncomputable def f_58c760894e36 : Fault := { id := "58c760894e36", kind := .refToInactive, site := ⟨States.WV.Code.T29.«s29-22A-10b», "a/9/A", some 21⟩, words := "§23-2D-5", evidence := .inactive States.WV.Code.T23.«s23-2D-5» "", note := "Ongoing statutory deposit directives to a fund whose creating section §23-2D-5 is repealed." }
+/-- /us/wv/code/t4/s4-11A-2/d: Ongoing statutory deposit directives to a fund whose creating section §23-2D-5 is repealed. -/
+noncomputable def f_19612c460205 : Fault := { id := "19612c460205", kind := .refToInactive, site := ⟨States.WV.Code.T4.«s4-11A-2», "d", some 9⟩, words := "section five", evidence := .inactive States.WV.Code.T23.«s23-2D-5» "", note := "Ongoing statutory deposit directives to a fund whose creating section §23-2D-5 is repealed." }
+/-- /us/wv/code/t23/s23-4-9b: Live workers' compensation provisions cite repealed §23-3-1. -/
+noncomputable def f_491de234f856 : Fault := { id := "491de234f856", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-4-9b», "", none⟩, words := "section one", evidence := .inactive States.WV.Code.T23.«s23-3-1» "", note := "Live workers' compensation provisions cite repealed §23-3-1." }
+/-- /us/wv/code/t23/s23-5-1a/a: Live workers' compensation provisions cite repealed §23-3-1. -/
+noncomputable def f_efe80752a557 : Fault := { id := "efe80752a557", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-5-1a», "a", some 0⟩, words := "§23-3-1", evidence := .inactive States.WV.Code.T23.«s23-3-1» "", note := "Live workers' compensation provisions cite repealed §23-3-1." }
+/-- /us/wv/code/t18/s18-7A-20: Limits investments by reference to repealed §23-3-2. -/
+noncomputable def f_e771182380b0 : Fault := { id := "e771182380b0", kind := .refToInactive, site := ⟨States.WV.Code.T18.«s18-7A-20», "", none⟩, words := "section two", evidence := .inactive States.WV.Code.T23.«s23-3-2» "", note := "Limits investments by reference to repealed §23-3-2." }
+/-- /us/wv/admin/t85/s85CSR17-1/1: Live rule cites repealed §23-3-5 as scope and authority. -/
+noncomputable def f_2eeaaa496550 : Fault := { id := "2eeaaa496550", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR17-1», "1", some 0⟩, words := "§23-3-5", evidence := .inactive States.WV.Code.T23.«s23-3-5» "", note := "Live rule cites repealed §23-3-5 as scope and authority." }
+/-- /us/wv/admin/t85/s85CSR17-1/2: Live rule cites repealed §23-3-5 as scope and authority. -/
+noncomputable def f_a0cc0152544d : Fault := { id := "a0cc0152544d", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR17-1», "2", some 1⟩, words := "23-3-5", evidence := .inactive States.WV.Code.T23.«s23-3-5» "", note := "Live rule cites repealed §23-3-5 as scope and authority." }
+/-- /us/wv/admin/t85/s85CSR17-2: Live rule cites repealed §23-3-5 as scope and authority. -/
+noncomputable def f_f92c567e236c : Fault := { id := "f92c567e236c", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR17-2», "", none⟩, words := "§23-3-5", evidence := .inactive States.WV.Code.T23.«s23-3-5» "", note := "Live rule cites repealed §23-3-5 as scope and authority." }
+/-- /us/wv/code/t23/s23-4-16/a/1: Live exception clause cites repealed §23-4-22. -/
+noncomputable def f_0e6a8dbd8aaa : Fault := { id := "0e6a8dbd8aaa", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-4-16», "a/1", some 1⟩, words := "§23-4-22", evidence := .inactive States.WV.Code.T23.«s23-4-22» "", note := "Live exception clause cites repealed §23-4-22." }
+/-- /us/wv/admin/t85/s85CSR26-1/1: Live rule cites repealed §23-4-3b for Health Care Advisory Panel. -/
+noncomputable def f_8144a859bd95 : Fault := { id := "8144a859bd95", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR26-1», "1", some 0⟩, words := "§§23-4-3b", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "Live rule cites repealed §23-4-3b for Health Care Advisory Panel." }
+/-- /us/wv/admin/t85/s85CSR26-2/4: Live rule cites repealed §23-4-3b for Health Care Advisory Panel. -/
+noncomputable def f_6207b954e11c : Fault := { id := "6207b954e11c", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR26-2», "4", some 3⟩, words := "§23-4-3b", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "Live rule cites repealed §23-4-3b for Health Care Advisory Panel." }
+/-- /us/wv/admin/t85/s85CSR27-2/1: Live rule cites repealed §23-4-3b for Health Care Advisory Panel. -/
+noncomputable def f_c6e55399acd0 : Fault := { id := "c6e55399acd0", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR27-2», "1", some 0⟩, words := "23-4-3b", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "Live rule cites repealed §23-4-3b for Health Care Advisory Panel." }
+/-- /us/wv/admin/t85/s85CSR20-1/1: W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling. -/
+noncomputable def f_e53e36f6cffc : Fault := { id := "e53e36f6cffc", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-1», "1", some 0⟩, words := "§23-4-3b(b)", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling." }
+/-- /us/wv/admin/t85/s85CSR20-2/1: W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling. -/
+noncomputable def f_7a02021f1686 : Fault := { id := "7a02021f1686", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-2», "1", some 0⟩, words := "§23-4-3b(b)", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling." }
+/-- /us/wv/admin/t85/s85CSR20-63: W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling. -/
+noncomputable def f_a997f174260e : Fault := { id := "a997f174260e", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-63», "", none⟩, words := "§23-4-3b(b)", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling." }
+/-- /us/wv/admin/t85/s85CSR20-64/1: W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling. -/
+noncomputable def f_04000570f9ec : Fault := { id := "04000570f9ec", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-64», "1", some 0⟩, words := "§23-4-3b(b)", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling." }
+/-- /us/wv/admin/t85/s85CSR26-12/2: W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling. -/
+noncomputable def f_72e9fcfb7e02 : Fault := { id := "72e9fcfb7e02", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR26-12», "2", some 4⟩, words := "§23-4-3b(b)", evidence := .inactive States.WV.Code.T23.«s23-4-3b» "", note := "W. Va. Code §23-4-3b was repealed, leaving the citation to subsection (b) dangling." }
+/-- /us/wv/admin/t85/s85CSR15-2/4: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_97bc7795cd3f : Fault := { id := "97bc7795cd3f", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR15-2», "4", some 11⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR15-2/5: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_60cfc2fbf868 : Fault := { id := "60cfc2fbf868", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR15-2», "5", some 12⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR15-9/3: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_a37ceb8d6dbf : Fault := { id := "a37ceb8d6dbf", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR15-9», "3", some 4⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-4/3: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_33fa6d2e343d : Fault := { id := "33fa6d2e343d", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-4», "3", some 2⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-5/2: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_eebe13b784af : Fault := { id := "eebe13b784af", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-5», "2", some 3⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-56: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_823dfd8dafae : Fault := { id := "823dfd8dafae", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-56», "", none⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-6/6: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_b90ffb0911d4 : Fault := { id := "b90ffb0911d4", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-6», "6", some 5⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-64/6: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_616a3e402925 : Fault := { id := "616a3e402925", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-64», "6", some 5⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-7/1: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_6dc88a49ef8a : Fault := { id := "6dc88a49ef8a", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-7», "1", some 0⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR20-9/26: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_f806cd5a497a : Fault := { id := "f806cd5a497a", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-9», "26", some 104⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR28-4/1: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_ecf5dea5a044 : Fault := { id := "ecf5dea5a044", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR28-4», "1", some 0⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR28-4/2: Live rule cites repealed W. Va. Code §23-4-3c. -/
+noncomputable def f_c1073a6549b1 : Fault := { id := "c1073a6549b1", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR28-4», "2", some 4⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live rule cites repealed W. Va. Code §23-4-3c." }
+/-- /us/wv/code/t23/s23-1-1b/12/B/iii: Live enforcement provision cites violations of repealed §23-4-3c. -/
+noncomputable def f_2370c42d9533 : Fault := { id := "2370c42d9533", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-1b», "12/B/iii", some 20⟩, words := "§23-4-3c", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "Live enforcement provision cites violations of repealed §23-4-3c." }
+/-- /us/wv/admin/t85/s85CSR28-9: W. Va. Code §23-4-3c has no subsection (a)(5) as cited. -/
+noncomputable def f_cb0f7b67038d : Fault := { id := "cb0f7b67038d", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR28-9», "", none⟩, words := "§23-4-3c(a)(5)", evidence := .inactive States.WV.Code.T23.«s23-4-3c» "", note := "W. Va. Code §23-4-3c has no subsection (a)(5) as cited." }
+/-- /us/wv/admin/t85/s85CSR7-1/1: Cites W. Va. Code §23-5-1 et seq., which has been repealed. -/
+noncomputable def f_457cdd896d63 : Fault := { id := "457cdd896d63", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR7-1», "1", some 0⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Cites W. Va. Code §23-5-1 et seq., which has been repealed." }
+/-- /us/wv/code/t23/s23-1-13/e: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_475a3fdd1d8d : Fault := { id := "475a3fdd1d8d", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-13», "e", some 12⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-1-13/g: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_f45812bca1d8 : Fault := { id := "f45812bca1d8", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-13», "g", some 14⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-1-18: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_1c56e34c1808 : Fault := { id := "1c56e34c1808", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-18», "", none⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-1-1h/c: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_e46946b12425 : Fault := { id := "e46946b12425", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-1h», "c", some 4⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-1-1h/c/1: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_47865eb5024b : Fault := { id := "47865eb5024b", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-1-1h», "c/1", some 5⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-2C-16/a: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_205d384897cd : Fault := { id := "205d384897cd", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-2C-16», "a", some 0⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-2C-8/c: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_9001b3f6aff5 : Fault := { id := "9001b3f6aff5", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-2C-8», "c", some 11⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-4-16/d/3: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_0e836e1bbb63 : Fault := { id := "0e836e1bbb63", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-4-16», "d/3", some 10⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-4-1b: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_a5813a49b957 : Fault := { id := "a5813a49b957", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-4-1b», "", none⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t23/s23-4-6/j/3: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_0aad634260ef : Fault := { id := "0aad634260ef", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-4-6», "j/3", some 15⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/code/t51/s51-11-4/b/7: Live definitions in §23-1-1h cite repealed §23-5-1 et seq. -/
+noncomputable def f_76465bffec34 : Fault := { id := "76465bffec34", kind := .refToInactive, site := ⟨States.WV.Code.T51.«s51-11-4», "b/7", some 8⟩, words := "§23-5-1", evidence := .inactive States.WV.Code.T23.«s23-5-1» "", note := "Live definitions in §23-1-1h cite repealed §23-5-1 et seq." }
+/-- /us/wv/admin/t85/s85CSR4-5: Cites W. Va. Code §23-5-10 for appeals, which has been repealed. -/
+noncomputable def f_c4aa52681c11 : Fault := { id := "c4aa52681c11", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR4-5», "", none⟩, words := "§23-5-10", evidence := .inactive States.WV.Code.T23.«s23-5-10» "", note := "Cites W. Va. Code §23-5-10 for appeals, which has been repealed." }
+/-- /us/wv/admin/t85/s85CSR4-4/2: Live rule relies on repealed W. Va. Code §23-5-16 for attorney's fees. -/
+noncomputable def f_6a413029fa98 : Fault := { id := "6a413029fa98", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR4-4», "2", some 1⟩, words := "§23-5-16", evidence := .inactive States.WV.Code.T23.«s23-5-16» "", note := "Live rule relies on repealed W. Va. Code §23-5-16 for attorney's fees." }
+/-- /us/wv/admin/t85/s85CSR4-4/2/a: Live rule relies on repealed W. Va. Code §23-5-16 for attorney's fees. -/
+noncomputable def f_25d135d05660 : Fault := { id := "25d135d05660", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR4-4», "2/a", some 2⟩, words := "§23-5-16", evidence := .inactive States.WV.Code.T23.«s23-5-16» "", note := "Live rule relies on repealed W. Va. Code §23-5-16 for attorney's fees." }
+/-- /us/wv/admin/t85/s85CSR20-3/5: Live rules define Office of Judges by citing repealed §23-5-8. -/
+noncomputable def f_4f6a22fa953a : Fault := { id := "4f6a22fa953a", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR20-3», "5", some 4⟩, words := "§23-5-8", evidence := .inactive States.WV.Code.T23.«s23-5-8» "", note := "Live rules define Office of Judges by citing repealed §23-5-8." }
+/-- /us/wv/admin/t85/s85CSR28-2/8: Live rules define Office of Judges by citing repealed §23-5-8. -/
+noncomputable def f_771869d4d6fd : Fault := { id := "771869d4d6fd", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR28-2», "8", some 7⟩, words := "§23-5-8", evidence := .inactive States.WV.Code.T23.«s23-5-8» "", note := "Live rules define Office of Judges by citing repealed §23-5-8." }
+/-- /us/wv/admin/t85/s85CSR4-2/7: Live rules define Office of Judges by citing repealed §23-5-8. -/
+noncomputable def f_eb78867dc690 : Fault := { id := "eb78867dc690", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR4-2», "7", some 6⟩, words := "§23-5-8", evidence := .inactive States.WV.Code.T23.«s23-5-8» "", note := "Live rules define Office of Judges by citing repealed §23-5-8." }
+/-- /us/wv/code/t23/s23-5-5a/a: Live hearing directive cites repealed §23-5-9. -/
+noncomputable def f_f32e9a8d86c9 : Fault := { id := "f32e9a8d86c9", kind := .refToInactive, site := ⟨States.WV.Code.T23.«s23-5-5a», "a", some 0⟩, words := "§23-5-9", evidence := .inactive States.WV.Code.T23.«s23-5-9» "", note := "Live hearing directive cites repealed §23-5-9." }
+/-- /us/wv/admin/t85/s85CSR15-2/3: W. Va. Code §23-5-9 has no subsection (b). -/
+noncomputable def f_ca11b252ac47 : Fault := { id := "ca11b252ac47", kind := .refToInactive, site := ⟨States.WV.Admin.T85.«s85CSR15-2», "3", some 10⟩, words := "§23-5-9(b)", evidence := .inactive States.WV.Code.T23.«s23-5-9» "", note := "W. Va. Code §23-5-9 has no subsection (b)." }
+/-- /us/wv/code/t25/s25-4-4: Live provision incorporates warden powers from repealed §25-1-11. -/
+noncomputable def f_3cff2c7cfb10 : Fault := { id := "3cff2c7cfb10", kind := .refToInactive, site := ⟨States.WV.Code.T25.«s25-4-4», "", none⟩, words := "sections eleven", evidence := .inactive States.WV.Code.T25.«s25-1-11» "", note := "Live provision incorporates warden powers from repealed §25-1-11." }
+/-- /us/wv/code/t25/s25-4-4: Live provision incorporates warden powers from repealed §25-1-11a. -/
+noncomputable def f_cd3dad1c3209 : Fault := { id := "cd3dad1c3209", kind := .refToInactive, site := ⟨States.WV.Code.T25.«s25-4-4», "", none⟩, words := "eleven-a", evidence := .inactive States.WV.Code.T25.«s25-1-11a» "", note := "Live provision incorporates warden powers from repealed §25-1-11a." }
+/-- /us/wv/code/t12/s12-3-14: Live exception cites §25-1-13, which was repealed in 2018. -/
+noncomputable def f_d79f8cccb996 : Fault := { id := "d79f8cccb996", kind := .refToInactive, site := ⟨States.WV.Code.T12.«s12-3-14», "", none⟩, words := "section thirteen", evidence := .inactive States.WV.Code.T25.«s25-1-13» "", note := "Live exception cites §25-1-13, which was repealed in 2018." }
+/-- /us/wv/admin/t90/s90CSR8-1/2: Authority cites repealed W. Va. Code §25-1-14. -/
+noncomputable def f_c055f2871b58 : Fault := { id := "c055f2871b58", kind := .refToInactive, site := ⟨States.WV.Admin.T90.«s90CSR8-1», "2", some 1⟩, words := "§25-1-14", evidence := .inactive States.WV.Code.T25.«s25-1-14» "", note := "Authority cites repealed W. Va. Code §25-1-14." }
+/-- /us/wv/code/t15/s15-1I-2/b/6: Cites repealed §25-1-22 as a live statutory reference. -/
+noncomputable def f_b9e5148232bb : Fault := { id := "b9e5148232bb", kind := .refToInactive, site := ⟨States.WV.Code.T15.«s15-1I-2», "b/6", some 7⟩, words := "§25-1-22", evidence := .inactive States.WV.Code.T25.«s25-1-22» "", note := "Cites repealed §25-1-22 as a live statutory reference." }
+/-- /us/wv/code/t25/s25-7-12/f: Live reference to §25-1-3a, repealed in 2018. -/
+noncomputable def f_9ef3e569899a : Fault := { id := "9ef3e569899a", kind := .refToInactive, site := ⟨States.WV.Code.T25.«s25-7-12», "f", some 5⟩, words := "section three-a", evidence := .inactive States.WV.Code.T25.«s25-1-3a» "", note := "Live reference to §25-1-3a, repealed in 2018." }
+/-- /us/wv/admin/t90/s90CSR1-1/2: Authority cites repealed W. Va. Code §25-1-5. -/
+noncomputable def f_6cd90a4afbb2 : Fault := { id := "6cd90a4afbb2", kind := .refToInactive, site := ⟨States.WV.Admin.T90.«s90CSR1-1», "2", some 1⟩, words := "§25-1-5", evidence := .inactive States.WV.Code.T25.«s25-1-5» "", note := "Authority cites repealed W. Va. Code §25-1-5." }
+/-- /us/wv/code/t61/s61-11-16: Live sentencing provisions cite repealed §28-5-27, recodified in §15A-4-17. -/
+noncomputable def f_7769ea6564ee : Fault := { id := "7769ea6564ee", kind := .refToInactive, site := ⟨States.WV.Code.T61.«s61-11-16», "", none⟩, words := "sections twenty-seven", evidence := .inactive States.WV.Code.T28.«s28-5-27» "", note := "Live sentencing provisions cite repealed §28-5-27, recodified in §15A-4-17." }
+/-- /us/wv/code/t62/s62-11B-4/c: Live sentencing provisions cite repealed §28-5-27, recodified in §15A-4-17. -/
+noncomputable def f_73ab9aa7e69e : Fault := { id := "73ab9aa7e69e", kind := .refToInactive, site := ⟨States.WV.Code.T62.«s62-11B-4», "c", some 2⟩, words := "section twenty-seven", evidence := .inactive States.WV.Code.T28.«s28-5-27» "", note := "Live sentencing provisions cite repealed §28-5-27, recodified in §15A-4-17." }
+/-- /us/wv/code/t62/s62-15-6a/a: Subsections (o) and (p) of §28-5-27 no longer exist. -/
+noncomputable def f_bb2472a6b207 : Fault := { id := "bb2472a6b207", kind := .refToInactive, site := ⟨States.WV.Code.T62.«s62-15-6a», "a", some 0⟩, words := "subsections (o) and (p), section twenty-seven", evidence := .inactive States.WV.Code.T28.«s28-5-27» "", note := "Subsections (o) and (p) of §28-5-27 no longer exist." }
+/-- /us/wv/code/t61/s61-11-16: Cites repealed §28-5-27a for good time allowances. -/
+noncomputable def f_265a724e7f27 : Fault := { id := "265a724e7f27", kind := .refToInactive, site := ⟨States.WV.Code.T61.«s61-11-16», "", none⟩, words := "twenty-seven-a", evidence := .inactive States.WV.Code.T28.«s28-5-27a» "", note := "Cites repealed §28-5-27a for good time allowances." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_ff965a85a085, f_fe1c4b3567c6, f_ccb350a7ff68, f_407f75895428, f_d2367471365f, f_961bdb645479, f_72b75cdf9c7b, f_639e2e1a9c82, f_d1fe3ae07339, f_412c2eb08406].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_392e0e86eac0, f_fff713477a4c, f_d3da61235432, f_76beb5e164f1, f_b193567ec541, f_8634a8fd1079, f_452f4a294645, f_489d9a664191, f_4cf61470c4ed, f_bbad205bded2].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_1da522a8e87d, f_6117d7324f2c, f_e8b43a4fb31f, f_3334663e0659, f_343390bddd82, f_421b33ee22b2, f_485d11d9fa7e, f_0371cb79f299, f_4fa00173de83, f_8d66d8e01821].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_e86dc57eaef7, f_50cdb2562fc4, f_03e931d15bff, f_e1a55496f3fe, f_d9cfb5631f4d, f_656a2bdbc158, f_d6b145cab630, f_a52512bf819a, f_196e04bc4998, f_7a380a628ae7].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_884e1f6a1571, f_fec3a9807f77, f_379b8f1c0738, f_b99400ae3e4b, f_58734ca36cba, f_820c086ed418, f_cdf0477f7c6f, f_7e4782c7353e, f_13f93d5fe1b8, f_1be61d57c778].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_3393ffdae47f, f_a6ae165f9447, f_21a34bc1ee91, f_68d4a1bc3b41, f_021efaabd595, f_33db190fda7b].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_ff965a85a085, f_fe1c4b3567c6, f_ccb350a7ff68, f_407f75895428, f_d2367471365f, f_961bdb645479, f_72b75cdf9c7b, f_639e2e1a9c82, f_d1fe3ae07339, f_412c2eb08406, f_392e0e86eac0, f_fff713477a4c, f_d3da61235432, f_76beb5e164f1, f_b193567ec541, f_8634a8fd1079, f_452f4a294645, f_489d9a664191, f_4cf61470c4ed, f_bbad205bded2, f_1da522a8e87d, f_6117d7324f2c, f_e8b43a4fb31f, f_3334663e0659, f_343390bddd82, f_421b33ee22b2, f_485d11d9fa7e, f_0371cb79f299, f_4fa00173de83, f_8d66d8e01821, f_e86dc57eaef7, f_50cdb2562fc4, f_03e931d15bff, f_e1a55496f3fe, f_d9cfb5631f4d, f_656a2bdbc158, f_d6b145cab630, f_a52512bf819a, f_196e04bc4998, f_7a380a628ae7, f_884e1f6a1571, f_fec3a9807f77, f_379b8f1c0738, f_b99400ae3e4b, f_58734ca36cba, f_820c086ed418, f_cdf0477f7c6f, f_7e4782c7353e, f_13f93d5fe1b8, f_1be61d57c778, f_3393ffdae47f, f_a6ae165f9447, f_21a34bc1ee91, f_68d4a1bc3b41, f_021efaabd595, f_33db190fda7b]
+theorem ok0 : [f_1f276817a731, f_2a04743c0e87, f_4ec963ae3c19, f_560aa2bd535e, f_5bebdb457de7, f_1f0506535b80, f_88bff2f3fae6, f_5f2b2d6fbba8, f_20b282173089, f_9c2e9d838c02].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_aae7eba6001d, f_a537c1ad4e84, f_98e5991bfa91, f_f930d9408133, f_d87f0c4d4dfc, f_36d326b86882, f_93ce57fa6460, f_36f4537e51a3, f_b0003064d335, f_5363178492b2].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_5b5a52d3fb55, f_618b399e8dab, f_ae11103dac0f, f_6b6806fd4c9d, f_798288ef8d28, f_43ca60673eb7, f_96a183fc8d64, f_918d2aeb1abe, f_24855b7de7eb, f_d95cbf750368].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_7c882bf5d09c, f_ac95db542f95, f_645e33540aee, f_83bb2ad01720, f_1657d8e03f3b, f_3a21601528ea, f_8757f93d1b2a, f_3998a2f1bf40, f_58c760894e36, f_19612c460205].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_491de234f856, f_efe80752a557, f_e771182380b0, f_2eeaaa496550, f_a0cc0152544d, f_f92c567e236c, f_0e6a8dbd8aaa, f_8144a859bd95, f_6207b954e11c, f_c6e55399acd0].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_e53e36f6cffc, f_7a02021f1686, f_a997f174260e, f_04000570f9ec, f_72e9fcfb7e02, f_97bc7795cd3f, f_60cfc2fbf868, f_a37ceb8d6dbf, f_33fa6d2e343d, f_eebe13b784af].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_823dfd8dafae, f_b90ffb0911d4, f_616a3e402925, f_6dc88a49ef8a, f_f806cd5a497a, f_ecf5dea5a044, f_c1073a6549b1, f_2370c42d9533, f_cb0f7b67038d, f_457cdd896d63].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_475a3fdd1d8d, f_f45812bca1d8, f_1c56e34c1808, f_e46946b12425, f_47865eb5024b, f_205d384897cd, f_9001b3f6aff5, f_0e836e1bbb63, f_a5813a49b957, f_0aad634260ef].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_76465bffec34, f_c4aa52681c11, f_6a413029fa98, f_25d135d05660, f_4f6a22fa953a, f_771869d4d6fd, f_eb78867dc690, f_f32e9a8d86c9, f_ca11b252ac47, f_3cff2c7cfb10].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_cd3dad1c3209, f_d79f8cccb996, f_c055f2871b58, f_b9e5148232bb, f_9ef3e569899a, f_6cd90a4afbb2, f_7769ea6564ee, f_73ab9aa7e69e, f_bb2472a6b207, f_265a724e7f27].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_1f276817a731, f_2a04743c0e87, f_4ec963ae3c19, f_560aa2bd535e, f_5bebdb457de7, f_1f0506535b80, f_88bff2f3fae6, f_5f2b2d6fbba8, f_20b282173089, f_9c2e9d838c02, f_aae7eba6001d, f_a537c1ad4e84, f_98e5991bfa91, f_f930d9408133, f_d87f0c4d4dfc, f_36d326b86882, f_93ce57fa6460, f_36f4537e51a3, f_b0003064d335, f_5363178492b2, f_5b5a52d3fb55, f_618b399e8dab, f_ae11103dac0f, f_6b6806fd4c9d, f_798288ef8d28, f_43ca60673eb7, f_96a183fc8d64, f_918d2aeb1abe, f_24855b7de7eb, f_d95cbf750368, f_7c882bf5d09c, f_ac95db542f95, f_645e33540aee, f_83bb2ad01720, f_1657d8e03f3b, f_3a21601528ea, f_8757f93d1b2a, f_3998a2f1bf40, f_58c760894e36, f_19612c460205, f_491de234f856, f_efe80752a557, f_e771182380b0, f_2eeaaa496550, f_a0cc0152544d, f_f92c567e236c, f_0e6a8dbd8aaa, f_8144a859bd95, f_6207b954e11c, f_c6e55399acd0, f_e53e36f6cffc, f_7a02021f1686, f_a997f174260e, f_04000570f9ec, f_72e9fcfb7e02, f_97bc7795cd3f, f_60cfc2fbf868, f_a37ceb8d6dbf, f_33fa6d2e343d, f_eebe13b784af, f_823dfd8dafae, f_b90ffb0911d4, f_616a3e402925, f_6dc88a49ef8a, f_f806cd5a497a, f_ecf5dea5a044, f_c1073a6549b1, f_2370c42d9533, f_cb0f7b67038d, f_457cdd896d63, f_475a3fdd1d8d, f_f45812bca1d8, f_1c56e34c1808, f_e46946b12425, f_47865eb5024b, f_205d384897cd, f_9001b3f6aff5, f_0e836e1bbb63, f_a5813a49b957, f_0aad634260ef, f_76465bffec34, f_c4aa52681c11, f_6a413029fa98, f_25d135d05660, f_4f6a22fa953a, f_771869d4d6fd, f_eb78867dc690, f_f32e9a8d86c9, f_ca11b252ac47, f_3cff2c7cfb10, f_cd3dad1c3209, f_d79f8cccb996, f_c055f2871b58, f_b9e5148232bb, f_9ef3e569899a, f_6cd90a4afbb2, f_7769ea6564ee, f_73ab9aa7e69e, f_bb2472a6b207, f_265a724e7f27]
 /-- These faults are proved from the official structure, not merely recorded. -/
-theorem proved : [f_ff965a85a085, f_fe1c4b3567c6, f_ccb350a7ff68, f_407f75895428, f_d2367471365f, f_961bdb645479, f_72b75cdf9c7b, f_639e2e1a9c82, f_d1fe3ae07339, f_412c2eb08406, f_392e0e86eac0, f_fff713477a4c, f_d3da61235432, f_76beb5e164f1, f_b193567ec541, f_8634a8fd1079, f_452f4a294645, f_489d9a664191, f_4cf61470c4ed, f_bbad205bded2, f_1da522a8e87d, f_6117d7324f2c, f_e8b43a4fb31f, f_3334663e0659, f_343390bddd82, f_421b33ee22b2, f_485d11d9fa7e, f_0371cb79f299, f_4fa00173de83, f_8d66d8e01821, f_e86dc57eaef7, f_50cdb2562fc4, f_03e931d15bff, f_e1a55496f3fe, f_d9cfb5631f4d, f_656a2bdbc158, f_d6b145cab630, f_a52512bf819a, f_196e04bc4998, f_7a380a628ae7, f_884e1f6a1571, f_fec3a9807f77, f_379b8f1c0738, f_b99400ae3e4b, f_58734ca36cba, f_820c086ed418, f_cdf0477f7c6f, f_7e4782c7353e, f_13f93d5fe1b8, f_1be61d57c778, f_3393ffdae47f, f_a6ae165f9447, f_21a34bc1ee91, f_68d4a1bc3b41, f_021efaabd595, f_33db190fda7b].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_1f276817a731, f_2a04743c0e87, f_4ec963ae3c19, f_560aa2bd535e, f_5bebdb457de7, f_1f0506535b80, f_88bff2f3fae6, f_5f2b2d6fbba8, f_20b282173089, f_9c2e9d838c02, f_aae7eba6001d, f_a537c1ad4e84, f_98e5991bfa91, f_f930d9408133, f_d87f0c4d4dfc, f_36d326b86882, f_93ce57fa6460, f_36f4537e51a3, f_b0003064d335, f_5363178492b2, f_5b5a52d3fb55, f_618b399e8dab, f_ae11103dac0f, f_6b6806fd4c9d, f_798288ef8d28, f_43ca60673eb7, f_96a183fc8d64, f_918d2aeb1abe, f_24855b7de7eb, f_d95cbf750368, f_7c882bf5d09c, f_ac95db542f95, f_645e33540aee, f_83bb2ad01720, f_1657d8e03f3b, f_3a21601528ea, f_8757f93d1b2a, f_3998a2f1bf40, f_58c760894e36, f_19612c460205, f_491de234f856, f_efe80752a557, f_e771182380b0, f_2eeaaa496550, f_a0cc0152544d, f_f92c567e236c, f_0e6a8dbd8aaa, f_8144a859bd95, f_6207b954e11c, f_c6e55399acd0, f_e53e36f6cffc, f_7a02021f1686, f_a997f174260e, f_04000570f9ec, f_72e9fcfb7e02, f_97bc7795cd3f, f_60cfc2fbf868, f_a37ceb8d6dbf, f_33fa6d2e343d, f_eebe13b784af, f_823dfd8dafae, f_b90ffb0911d4, f_616a3e402925, f_6dc88a49ef8a, f_f806cd5a497a, f_ecf5dea5a044, f_c1073a6549b1, f_2370c42d9533, f_cb0f7b67038d, f_457cdd896d63, f_475a3fdd1d8d, f_f45812bca1d8, f_1c56e34c1808, f_e46946b12425, f_47865eb5024b, f_205d384897cd, f_9001b3f6aff5, f_0e836e1bbb63, f_a5813a49b957, f_0aad634260ef, f_76465bffec34, f_c4aa52681c11, f_6a413029fa98, f_25d135d05660, f_4f6a22fa953a, f_771869d4d6fd, f_eb78867dc690, f_f32e9a8d86c9, f_ca11b252ac47, f_3cff2c7cfb10, f_cd3dad1c3209, f_d79f8cccb996, f_c055f2871b58, f_b9e5148232bb, f_9ef3e569899a, f_6cd90a4afbb2, f_7769ea6564ee, f_73ab9aa7e69e, f_bb2472a6b207, f_265a724e7f27].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end States.WV.Faults.RefToInactive.F4
