@@ -1,0 +1,84 @@
+{
+ "structure_rederived": {
+  "sections": 25575,
+  "agree": 25575,
+  "share": 1.0,
+  "examples": []
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "dangling-ref": {
+   "candidates": 222,
+   "judged_fault": 38
+  },
+  "ref-to-inactive": {
+   "candidates": 221,
+   "judged_fault": 96
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 142,
+  "judged": {
+   "intended": 39,
+   "fault": 93,
+   "misread": 10
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1812,
+  "examples": [
+   [
+    "/us/me/code/t1/s1002",
+    "/us/me/code/t5/s12004-G"
+   ],
+   [
+    "/us/me/code/t1/s1013",
+    "/us/me/code/t1/s1014"
+   ],
+   [
+    "/us/me/code/t1/s1104",
+    "/us/me/code/t5/s4632"
+   ],
+   [
+    "/us/me/code/t1/s354",
+    "/us/me/code/t5/s90-D"
+   ],
+   [
+    "/us/me/code/t1/s402",
+    "/us/me/code/t23/s7311"
+   ],
+   [
+    "/us/me/code/t1/s408-A",
+    "/us/me/code/t1/s409"
+   ],
+   [
+    "/us/me/code/t1/s411",
+    "/us/me/code/t1/s412"
+   ],
+   [
+    "/us/me/code/t1/s412",
+    "/us/me/code/t1/s413"
+   ],
+   [
+    "/us/me/code/t1/s501-A",
+    "/us/me/code/t27/s66"
+   ],
+   [
+    "/us/me/code/t1/s534",
+    "/us/me/code/t5/s12004-G"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 16046,
+  "share": 0.6274
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/me/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "pending the build server"
+ }
+}
