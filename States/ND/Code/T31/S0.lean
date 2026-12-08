@@ -1,0 +1,156 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.ND.Code.T31
+open UsLaw
+
+noncomputable def «s31-01-01» : Sec := ⟨"/us/nd/code/t31/s31-01-01", .repealed, []⟩
+noncomputable def «s31-01-02» : Sec := ⟨"/us/nd/code/t31/s31-01-02", .repealed, []⟩
+noncomputable def «s31-01-03» : Sec := ⟨"/us/nd/code/t31/s31-01-03", .repealed, []⟩
+noncomputable def «s31-01-04» : Sec := ⟨"/us/nd/code/t31/s31-01-04", .repealed, []⟩
+noncomputable def «s31-01-05» : Sec := ⟨"/us/nd/code/t31/s31-01-05", .repealed, []⟩
+noncomputable def «s31-01-06» : Sec := ⟨"/us/nd/code/t31/s31-01-06", .inForce, [("1", .repealed), ("2", .repealed), ("3", .repealed), ("4", .inForce)]⟩
+noncomputable def «s31-01-06.1» : Sec := ⟨"/us/nd/code/t31/s31-01-06.1", .inForce, []⟩
+noncomputable def «s31-01-06.2» : Sec := ⟨"/us/nd/code/t31/s31-01-06.2", .inForce, []⟩
+noncomputable def «s31-01-06.3» : Sec := ⟨"/us/nd/code/t31/s31-01-06.3", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s31-01-06.4» : Sec := ⟨"/us/nd/code/t31/s31-01-06.4", .inForce, []⟩
+noncomputable def «s31-01-06.5» : Sec := ⟨"/us/nd/code/t31/s31-01-06.5", .inForce, []⟩
+noncomputable def «s31-01-06.6» : Sec := ⟨"/us/nd/code/t31/s31-01-06.6", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-01-07» : Sec := ⟨"/us/nd/code/t31/s31-01-07", .repealed, []⟩
+noncomputable def «s31-01-08» : Sec := ⟨"/us/nd/code/t31/s31-01-08", .repealed, []⟩
+noncomputable def «s31-01-09» : Sec := ⟨"/us/nd/code/t31/s31-01-09", .inForce, []⟩
+noncomputable def «s31-01-10» : Sec := ⟨"/us/nd/code/t31/s31-01-10", .repealed, []⟩
+noncomputable def «s31-01-11» : Sec := ⟨"/us/nd/code/t31/s31-01-11", .repealed, []⟩
+noncomputable def «s31-01-12» : Sec := ⟨"/us/nd/code/t31/s31-01-12", .repealed, []⟩
+noncomputable def «s31-01-13» : Sec := ⟨"/us/nd/code/t31/s31-01-13", .repealed, []⟩
+noncomputable def «s31-01-14» : Sec := ⟨"/us/nd/code/t31/s31-01-14", .inForce, []⟩
+noncomputable def «s31-01-15» : Sec := ⟨"/us/nd/code/t31/s31-01-15", .inForce, []⟩
+noncomputable def «s31-01-16» : Sec := ⟨"/us/nd/code/t31/s31-01-16", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("2", .inForce)]⟩
+noncomputable def «s31-01-16.1» : Sec := ⟨"/us/nd/code/t31/s31-01-16.1", .inForce, []⟩
+noncomputable def «s31-01-16.2» : Sec := ⟨"/us/nd/code/t31/s31-01-16.2", .inForce, []⟩
+noncomputable def «s31-01-17» : Sec := ⟨"/us/nd/code/t31/s31-01-17", .inForce, []⟩
+noncomputable def «s31-01-18» : Sec := ⟨"/us/nd/code/t31/s31-01-18", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s31-01-19» : Sec := ⟨"/us/nd/code/t31/s31-01-19", .inForce, []⟩
+noncomputable def «s31-01-20» : Sec := ⟨"/us/nd/code/t31/s31-01-20", .repealed, []⟩
+noncomputable def «s31-01-21» : Sec := ⟨"/us/nd/code/t31/s31-01-21", .repealed, []⟩
+noncomputable def «s31-01-22» : Sec := ⟨"/us/nd/code/t31/s31-01-22", .repealed, []⟩
+noncomputable def «s31-03-01» : Sec := ⟨"/us/nd/code/t31/s31-03-01", .inForce, []⟩
+noncomputable def «s31-03-02» : Sec := ⟨"/us/nd/code/t31/s31-03-02", .repealed, []⟩
+noncomputable def «s31-03-03» : Sec := ⟨"/us/nd/code/t31/s31-03-03", .repealed, []⟩
+noncomputable def «s31-03-04» : Sec := ⟨"/us/nd/code/t31/s31-03-04", .repealed, []⟩
+noncomputable def «s31-03-05» : Sec := ⟨"/us/nd/code/t31/s31-03-05", .repealed, []⟩
+noncomputable def «s31-03-06» : Sec := ⟨"/us/nd/code/t31/s31-03-06", .repealed, []⟩
+noncomputable def «s31-03-07» : Sec := ⟨"/us/nd/code/t31/s31-03-07", .repealed, []⟩
+noncomputable def «s31-03-08» : Sec := ⟨"/us/nd/code/t31/s31-03-08", .repealed, []⟩
+noncomputable def «s31-03-09» : Sec := ⟨"/us/nd/code/t31/s31-03-09", .repealed, []⟩
+noncomputable def «s31-03-10» : Sec := ⟨"/us/nd/code/t31/s31-03-10", .repealed, []⟩
+noncomputable def «s31-03-11» : Sec := ⟨"/us/nd/code/t31/s31-03-11", .repealed, []⟩
+noncomputable def «s31-03-12» : Sec := ⟨"/us/nd/code/t31/s31-03-12", .repealed, []⟩
+noncomputable def «s31-03-13» : Sec := ⟨"/us/nd/code/t31/s31-03-13", .repealed, []⟩
+noncomputable def «s31-03-14» : Sec := ⟨"/us/nd/code/t31/s31-03-14", .repealed, []⟩
+noncomputable def «s31-03-15» : Sec := ⟨"/us/nd/code/t31/s31-03-15", .inForce, []⟩
+noncomputable def «s31-03-16» : Sec := ⟨"/us/nd/code/t31/s31-03-16", .inForce, []⟩
+noncomputable def «s31-03-17» : Sec := ⟨"/us/nd/code/t31/s31-03-17", .inForce, []⟩
+noncomputable def «s31-03-18» : Sec := ⟨"/us/nd/code/t31/s31-03-18", .inForce, []⟩
+noncomputable def «s31-03-19» : Sec := ⟨"/us/nd/code/t31/s31-03-19", .inForce, [("1", .inForce), ("2", .inForce)]⟩
+noncomputable def «s31-03-20» : Sec := ⟨"/us/nd/code/t31/s31-03-20", .inForce, []⟩
+noncomputable def «s31-03-21» : Sec := ⟨"/us/nd/code/t31/s31-03-21", .repealed, []⟩
+noncomputable def «s31-03-22» : Sec := ⟨"/us/nd/code/t31/s31-03-22", .repealed, []⟩
+noncomputable def «s31-03-23» : Sec := ⟨"/us/nd/code/t31/s31-03-23", .repealed, []⟩
+noncomputable def «s31-03-24» : Sec := ⟨"/us/nd/code/t31/s31-03-24", .inForce, []⟩
+noncomputable def «s31-03-25» : Sec := ⟨"/us/nd/code/t31/s31-03-25", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-03-26» : Sec := ⟨"/us/nd/code/t31/s31-03-26", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-03-27» : Sec := ⟨"/us/nd/code/t31/s31-03-27", .inForce, []⟩
+noncomputable def «s31-03-28» : Sec := ⟨"/us/nd/code/t31/s31-03-28", .inForce, []⟩
+noncomputable def «s31-03-29» : Sec := ⟨"/us/nd/code/t31/s31-03-29", .inForce, []⟩
+noncomputable def «s31-03-30» : Sec := ⟨"/us/nd/code/t31/s31-03-30", .inForce, []⟩
+noncomputable def «s31-03-31» : Sec := ⟨"/us/nd/code/t31/s31-03-31", .inForce, []⟩
+noncomputable def «s31-04-01» : Sec := ⟨"/us/nd/code/t31/s31-04-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-04-02» : Sec := ⟨"/us/nd/code/t31/s31-04-02", .inForce, []⟩
+noncomputable def «s31-04-03» : Sec := ⟨"/us/nd/code/t31/s31-04-03", .inForce, []⟩
+noncomputable def «s31-04-04» : Sec := ⟨"/us/nd/code/t31/s31-04-04", .inForce, []⟩
+noncomputable def «s31-04-04.1» : Sec := ⟨"/us/nd/code/t31/s31-04-04.1", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("1/d", .inForce), ("1/e", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce)]⟩
+noncomputable def «s31-04-04.2» : Sec := ⟨"/us/nd/code/t31/s31-04-04.2", .inForce, [("1", .inForce), ("1/a", .inForce), ("1/b", .inForce), ("1/c", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("4/c", .inForce), ("4/d", .inForce), ("4/e", .inForce), ("4/f", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s31-04-05» : Sec := ⟨"/us/nd/code/t31/s31-04-05", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s31-04-06» : Sec := ⟨"/us/nd/code/t31/s31-04-06", .inForce, []⟩
+noncomputable def «s31-04-07» : Sec := ⟨"/us/nd/code/t31/s31-04-07", .inForce, []⟩
+noncomputable def «s31-04-08» : Sec := ⟨"/us/nd/code/t31/s31-04-08", .inForce, []⟩
+noncomputable def «s31-04-09» : Sec := ⟨"/us/nd/code/t31/s31-04-09", .inForce, []⟩
+noncomputable def «s31-04-10» : Sec := ⟨"/us/nd/code/t31/s31-04-10", .inForce, []⟩
+noncomputable def «s31-04-11» : Sec := ⟨"/us/nd/code/t31/s31-04-11", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)]⟩
+noncomputable def «s31-04-12» : Sec := ⟨"/us/nd/code/t31/s31-04-12", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/a/1", .inForce), ("2/a/2", .inForce), ("2/a/3", .inForce), ("2/b", .inForce), ("2/c", .inForce)]⟩
+noncomputable def «s31-08-01» : Sec := ⟨"/us/nd/code/t31/s31-08-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-08-01.1» : Sec := ⟨"/us/nd/code/t31/s31-08-01.1", .inForce, []⟩
+noncomputable def «s31-08-01.2» : Sec := ⟨"/us/nd/code/t31/s31-08-01.2", .inForce, []⟩
+noncomputable def «s31-08-01.3» : Sec := ⟨"/us/nd/code/t31/s31-08-01.3", .inForce, []⟩
+noncomputable def «s31-08-02» : Sec := ⟨"/us/nd/code/t31/s31-08-02", .inForce, []⟩
+noncomputable def «s31-08-02.1» : Sec := ⟨"/us/nd/code/t31/s31-08-02.1", .inForce, []⟩
+noncomputable def «s31-08-03» : Sec := ⟨"/us/nd/code/t31/s31-08-03", .repealed, []⟩
+noncomputable def «s31-08-04» : Sec := ⟨"/us/nd/code/t31/s31-08-04", .repealed, []⟩
+noncomputable def «s31-08-05» : Sec := ⟨"/us/nd/code/t31/s31-08-05", .inForce, []⟩
+noncomputable def «s31-08-06» : Sec := ⟨"/us/nd/code/t31/s31-08-06", .inForce, []⟩
+noncomputable def «s31-08-07» : Sec := ⟨"/us/nd/code/t31/s31-08-07", .inForce, []⟩
+noncomputable def «s31-08.1-01» : Sec := ⟨"/us/nd/code/t31/s31-08.1-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-08.1-02» : Sec := ⟨"/us/nd/code/t31/s31-08.1-02", .inForce, []⟩
+noncomputable def «s31-08.1-03» : Sec := ⟨"/us/nd/code/t31/s31-08.1-03", .inForce, []⟩
+noncomputable def «s31-08.1-04» : Sec := ⟨"/us/nd/code/t31/s31-08.1-04", .inForce, []⟩
+noncomputable def «s31-09-01» : Sec := ⟨"/us/nd/code/t31/s31-09-01", .inForce, []⟩
+noncomputable def «s31-09-01.1» : Sec := ⟨"/us/nd/code/t31/s31-09-01.1", .inForce, []⟩
+noncomputable def «s31-09-02» : Sec := ⟨"/us/nd/code/t31/s31-09-02", .inForce, []⟩
+noncomputable def «s31-09-03» : Sec := ⟨"/us/nd/code/t31/s31-09-03", .inForce, []⟩
+noncomputable def «s31-09-04» : Sec := ⟨"/us/nd/code/t31/s31-09-04", .inForce, []⟩
+noncomputable def «s31-09-05» : Sec := ⟨"/us/nd/code/t31/s31-09-05", .inForce, []⟩
+noncomputable def «s31-09-06» : Sec := ⟨"/us/nd/code/t31/s31-09-06", .inForce, []⟩
+noncomputable def «s31-09-07» : Sec := ⟨"/us/nd/code/t31/s31-09-07", .repealed, []⟩
+noncomputable def «s31-09-08» : Sec := ⟨"/us/nd/code/t31/s31-09-08", .inForce, []⟩
+noncomputable def «s31-09-09» : Sec := ⟨"/us/nd/code/t31/s31-09-09", .inForce, []⟩
+noncomputable def «s31-09-10» : Sec := ⟨"/us/nd/code/t31/s31-09-10", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s31-09-11» : Sec := ⟨"/us/nd/code/t31/s31-09-11", .repealed, []⟩
+noncomputable def «s31-09-12» : Sec := ⟨"/us/nd/code/t31/s31-09-12", .repealed, []⟩
+noncomputable def «s31-10-01» : Sec := ⟨"/us/nd/code/t31/s31-10-01", .repealed, []⟩
+noncomputable def «s31-10-02» : Sec := ⟨"/us/nd/code/t31/s31-10-02", .repealed, []⟩
+noncomputable def «s31-10-03» : Sec := ⟨"/us/nd/code/t31/s31-10-03", .inForce, []⟩
+noncomputable def «s31-10-04» : Sec := ⟨"/us/nd/code/t31/s31-10-04", .inForce, []⟩
+noncomputable def «s31-10-05» : Sec := ⟨"/us/nd/code/t31/s31-10-05", .inForce, []⟩
+noncomputable def «s31-11-01» : Sec := ⟨"/us/nd/code/t31/s31-11-01", .repealed, []⟩
+noncomputable def «s31-11-02» : Sec := ⟨"/us/nd/code/t31/s31-11-02", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)]⟩
+noncomputable def «s31-11-03» : Sec := ⟨"/us/nd/code/t31/s31-11-03", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce), ("20", .inForce), ("21", .inForce), ("22", .inForce), ("23", .inForce), ("24", .inForce), ("25", .inForce), ("26", .inForce), ("27", .inForce), ("28", .inForce), ("29", .inForce), ("30", .inForce), ("31", .inForce), ("32", .inForce), ("33", .inForce), ("34", .inForce), ("35", .inForce), ("36", .inForce), ("37", .inForce), ("38", .inForce), ("39", .inForce), ("40", .inForce)]⟩
+noncomputable def «s31-11-04» : Sec := ⟨"/us/nd/code/t31/s31-11-04", .inForce, []⟩
+noncomputable def «s31-11-04.1» : Sec := ⟨"/us/nd/code/t31/s31-11-04.1", .inForce, []⟩
+noncomputable def «s31-11-04.2» : Sec := ⟨"/us/nd/code/t31/s31-11-04.2", .inForce, []⟩
+noncomputable def «s31-11-04.3» : Sec := ⟨"/us/nd/code/t31/s31-11-04.3", .inForce, []⟩
+noncomputable def «s31-11-05» : Sec := ⟨"/us/nd/code/t31/s31-11-05", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("10", .inForce), ("11", .inForce), ("12", .inForce), ("13", .inForce), ("14", .inForce), ("15", .inForce), ("16", .inForce), ("17", .inForce), ("18", .inForce), ("19", .inForce), ("20", .inForce), ("21", .inForce), ("22", .inForce), ("23", .inForce), ("24", .inForce), ("25", .inForce), ("26", .inForce), ("27", .inForce), ("28", .inForce), ("29", .inForce), ("30", .inForce), ("31", .inForce), ("32", .inForce), ("33", .inForce), ("34", .inForce)]⟩
+noncomputable def «s31-11-06» : Sec := ⟨"/us/nd/code/t31/s31-11-06", .inForce, []⟩
+noncomputable def «s31-11-07» : Sec := ⟨"/us/nd/code/t31/s31-11-07", .inForce, []⟩
+noncomputable def «s31-13-01» : Sec := ⟨"/us/nd/code/t31/s31-13-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-13-02» : Sec := ⟨"/us/nd/code/t31/s31-13-02", .inForce, []⟩
+noncomputable def «s31-13-03» : Sec := ⟨"/us/nd/code/t31/s31-13-03", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s31-13-04» : Sec := ⟨"/us/nd/code/t31/s31-13-04", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-13-05» : Sec := ⟨"/us/nd/code/t31/s31-13-05", .inForce, []⟩
+noncomputable def «s31-13-06» : Sec := ⟨"/us/nd/code/t31/s31-13-06", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-13-07» : Sec := ⟨"/us/nd/code/t31/s31-13-07", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
+noncomputable def «s31-13-08» : Sec := ⟨"/us/nd/code/t31/s31-13-08", .inForce, []⟩
+noncomputable def «s31-13-09» : Sec := ⟨"/us/nd/code/t31/s31-13-09", .inForce, []⟩
+noncomputable def «s31-13-10» : Sec := ⟨"/us/nd/code/t31/s31-13-10", .inForce, []⟩
+noncomputable def «s31-14-01» : Sec := ⟨"/us/nd/code/t31/s31-14-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce)]⟩
+noncomputable def «s31-14-02» : Sec := ⟨"/us/nd/code/t31/s31-14-02", .inForce, []⟩
+noncomputable def «s31-14-03» : Sec := ⟨"/us/nd/code/t31/s31-14-03", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce)]⟩
+noncomputable def «s31-14-04» : Sec := ⟨"/us/nd/code/t31/s31-14-04", .inForce, []⟩
+noncomputable def «s31-14-05» : Sec := ⟨"/us/nd/code/t31/s31-14-05", .inForce, []⟩
+noncomputable def «s31-14-06» : Sec := ⟨"/us/nd/code/t31/s31-14-06", .inForce, []⟩
+noncomputable def «s31-15-01» : Sec := ⟨"/us/nd/code/t31/s31-15-01", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/a", .inForce), ("4/b", .inForce), ("5", .inForce), ("6", .inForce)]⟩
+noncomputable def «s31-15-02» : Sec := ⟨"/us/nd/code/t31/s31-15-02", .inForce, []⟩
+noncomputable def «s31-15-03» : Sec := ⟨"/us/nd/code/t31/s31-15-03", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/e", .inForce)]⟩
+noncomputable def «s31-15-04» : Sec := ⟨"/us/nd/code/t31/s31-15-04", .inForce, []⟩
+noncomputable def «s31-15-05» : Sec := ⟨"/us/nd/code/t31/s31-15-05", .inForce, []⟩
+noncomputable def «s31-15-06» : Sec := ⟨"/us/nd/code/t31/s31-15-06", .inForce, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s31-01-01», «s31-01-02», «s31-01-03», «s31-01-04», «s31-01-05», «s31-01-06», «s31-01-06.1», «s31-01-06.2», «s31-01-06.3», «s31-01-06.4», «s31-01-06.5», «s31-01-06.6», «s31-01-07», «s31-01-08», «s31-01-09», «s31-01-10», «s31-01-11», «s31-01-12», «s31-01-13», «s31-01-14», «s31-01-15», «s31-01-16», «s31-01-16.1», «s31-01-16.2», «s31-01-17», «s31-01-18», «s31-01-19», «s31-01-20», «s31-01-21», «s31-01-22», «s31-03-01», «s31-03-02», «s31-03-03», «s31-03-04», «s31-03-05», «s31-03-06», «s31-03-07», «s31-03-08», «s31-03-09», «s31-03-10», «s31-03-11», «s31-03-12», «s31-03-13», «s31-03-14», «s31-03-15», «s31-03-16», «s31-03-17», «s31-03-18», «s31-03-19», «s31-03-20», «s31-03-21», «s31-03-22», «s31-03-23», «s31-03-24», «s31-03-25», «s31-03-26», «s31-03-27», «s31-03-28», «s31-03-29», «s31-03-30», «s31-03-31», «s31-04-01», «s31-04-02», «s31-04-03», «s31-04-04», «s31-04-04.1», «s31-04-04.2», «s31-04-05», «s31-04-06», «s31-04-07», «s31-04-08», «s31-04-09», «s31-04-10», «s31-04-11», «s31-04-12», «s31-08-01», «s31-08-01.1», «s31-08-01.2», «s31-08-01.3», «s31-08-02», «s31-08-02.1», «s31-08-03», «s31-08-04», «s31-08-05», «s31-08-06», «s31-08-07», «s31-08.1-01», «s31-08.1-02», «s31-08.1-03», «s31-08.1-04», «s31-09-01», «s31-09-01.1», «s31-09-02», «s31-09-03», «s31-09-04», «s31-09-05», «s31-09-06», «s31-09-07», «s31-09-08», «s31-09-09», «s31-09-10», «s31-09-11», «s31-09-12», «s31-10-01», «s31-10-02», «s31-10-03», «s31-10-04», «s31-10-05», «s31-11-01», «s31-11-02», «s31-11-03», «s31-11-04», «s31-11-04.1», «s31-11-04.2», «s31-11-04.3», «s31-11-05», «s31-11-06», «s31-11-07», «s31-13-01», «s31-13-02», «s31-13-03», «s31-13-04», «s31-13-05», «s31-13-06», «s31-13-07», «s31-13-08», «s31-13-09», «s31-13-10», «s31-14-01», «s31-14-02», «s31-14-03», «s31-14-04», «s31-14-05», «s31-14-06», «s31-15-01», «s31-15-02», «s31-15-03», «s31-15-04», «s31-15-05», «s31-15-06»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/nd/code/t31/s31-", "", "", secs,
+  [⟨"01", ["01-01", "01-02", "01-03", "01-04", "01-05", "01-06", "01-06.1", "01-06.2", "01-06.3", "01-06.4", "01-06.5", "01-06.6", "01-07", "01-08", "01-09", "01-10", "01-11", "01-12", "01-13", "01-14", "01-15", "01-16", "01-16.1", "01-16.2", "01-17", "01-18", "01-19", "01-20", "01-21", "01-22"]⟩, ⟨"03", ["03-01", "03-02", "03-03", "03-04", "03-05", "03-06", "03-07", "03-08", "03-09", "03-10", "03-11", "03-12", "03-13", "03-14", "03-15", "03-16", "03-17", "03-18", "03-19", "03-20", "03-21", "03-22", "03-23", "03-24", "03-25", "03-26", "03-27", "03-28", "03-29", "03-30", "03-31"]⟩, ⟨"04", ["04-01", "04-02", "04-03", "04-04", "04-04.1", "04-04.2", "04-05", "04-06", "04-07", "04-08", "04-09", "04-10", "04-11", "04-12"]⟩, ⟨"08", ["08-01", "08-01.1", "08-01.2", "08-01.3", "08-02", "08-02.1", "08-03", "08-04", "08-05", "08-06", "08-07", "08.1-01", "08.1-02", "08.1-03", "08.1-04"]⟩, ⟨"09", ["09-01", "09-01.1", "09-02", "09-03", "09-04", "09-05", "09-06", "09-07", "09-08", "09-09", "09-10", "09-11", "09-12"]⟩, ⟨"10", ["10-01", "10-02", "10-03", "10-04", "10-05"]⟩, ⟨"11", ["11-01", "11-02", "11-03", "11-04", "11-04.1", "11-04.2", "11-04.3", "11-05", "11-06", "11-07"]⟩, ⟨"13", ["13-01", "13-02", "13-03", "13-04", "13-05", "13-06", "13-07", "13-08", "13-09", "13-10"]⟩, ⟨"14", ["14-01", "14-02", "14-03", "14-04", "14-05", "14-06"]⟩, ⟨"15", ["15-01", "15-02", "15-03", "15-04", "15-05", "15-06"]⟩], by decide +kernel⟩
+end S0
+
+end States.ND.Code.T31
