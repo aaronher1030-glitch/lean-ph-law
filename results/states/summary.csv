@@ -13,6 +13,7 @@ mt,Montana,55861,44235,114217,182867,504,42,10,251,72,129,72,results/states/mt/,
 nc,North Carolina,96839,49210,125365,224820,6389,5434,28,588,144,195,144,results/states/nc/,partial
 nd,North Dakota,43349,36849,63392,140881,1405,970,18,259,69,89,69,results/states/nd/,partial
 nv,Nevada,81122,80007,188368,243819,2563,2228,2,218,65,50,65,results/states/nv/,partial
+or,Oregon,114207,80377,365687,265433,9307,8739,8,316,138,106,138,results/states/or/,partial
 sc,South Carolina,38076,36584,43331,241846,2716,1284,87,1078,81,186,81,results/states/sc/,complete
 sd,South Dakota,84350,59645,78875,211669,2840,1679,46,959,39,117,39,results/states/sd/,complete
 tx,Texas,122866,122516,129241,518672,752,280,68,252,81,71,81,results/states/tx/,complete

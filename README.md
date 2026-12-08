@@ -147,6 +147,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | North Carolina | 96,839 | 125,365 | 224,820 (partial) | 5,434 | 28 | 588 | 144 | 195 | [nc](results/states/nc/) |
 | North Dakota | 43,349 | 63,392 | 140,881 (partial) | 970 | 18 | 259 | 69 | 89 | [nd](results/states/nd/) |
 | Nevada | 81,122 | 188,368 | 243,819 (partial) | 2,228 | 2 | 218 | 65 | 50 | [nv](results/states/nv/) |
+| Oregon | 114,207 | 365,687 | 265,433 (partial) | 8,739 | 8 | 316 | 138 | 106 | [or](results/states/or/) |
 | South Carolina | 38,076 | 43,331 | 241,846 | 1,284 | 87 | 1,078 | 81 | 186 | [sc](results/states/sc/) |
 | South Dakota | 84,350 | 78,875 | 211,669 | 1,679 | 46 | 959 | 39 | 117 | [sd](results/states/sd/) |
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
