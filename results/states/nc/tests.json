@@ -1,0 +1,96 @@
+{
+ "structure_rederived": {
+  "sections": 49210,
+  "agree": 49204,
+  "share": 0.9999,
+  "examples": [
+   "/us/nc/code/t135/s135-5",
+   "/us/nc/code/t90/s90-89",
+   "/us/nc/code/t128/s128-27",
+   "/us/nc/code/t20/s20-7",
+   "/us/nc/admin/t15A/s15A_NCAC_10B_.0127",
+   "/us/nc/admin/t04/s04_NCAC_11_R09-09"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 1025,
+   "judged_fault": 704
+  },
+  "dangling-ref": {
+   "candidates": 2296,
+   "judged_fault": 1564
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 219,
+  "judged": {
+   "intended": 94,
+   "fault": 79,
+   "misread": 2,
+   "not judged": 44
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 1965,
+  "examples": [
+   [
+    "/us/nc/admin/t01/s01_NCAC_05A_.0112",
+    "/us/nc/admin/t01/s01_NCAC_05B_.0301"
+   ],
+   [
+    "/us/nc/admin/t01/s01_NCAC_05B_.0319",
+    "/us/nc/admin/t01/s01_NCAC_05B_.0321"
+   ],
+   [
+    "/us/nc/admin/t01/s01_NCAC_05B_.0501",
+    "/us/nc/admin/t01/s01_NCAC_05B_.0503"
+   ],
+   [
+    "/us/nc/admin/t01/s01_NCAC_35B_.0105",
+    "/us/nc/admin/t01/s01_NCAC_35B_.0107"
+   ],
+   [
+    "/us/nc/admin/t02/s02_NCAC_09L_.2202",
+    "/us/nc/admin/t02/s02_NCAC_09L_.2203"
+   ],
+   [
+    "/us/nc/admin/t02/s02_NCAC_34_.0101",
+    "/us/nc/admin/t02/s02_NCAC_34_.0313"
+   ],
+   [
+    "/us/nc/admin/t02/s02_NCAC_52L_.0301",
+    "/us/nc/admin/t02/s02_NCAC_52L_.0401"
+   ],
+   [
+    "/us/nc/admin/t02/s02_NCAC_59A_.0301",
+    "/us/nc/admin/t02/s02_NCAC_59A_.0302"
+   ],
+   [
+    "/us/nc/admin/t04/s04_NCAC_15_.0119",
+    "/us/nc/admin/t04/s04_NCAC_15_.0121"
+   ],
+   [
+    "/us/nc/admin/t04/s04_NCAC_16G_.0720",
+    "/us/nc/admin/t04/s04_NCAC_16G_.0722"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 32701,
+  "share": 0.6645
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/nc/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-08",
+  "where": "lake env lean Mutations.lean after lake build States.NC with Faults and Rules in RAM (3065 jobs)"
+ }
+}

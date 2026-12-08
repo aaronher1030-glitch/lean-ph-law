@@ -1,0 +1,111 @@
+import States.NC.Code.T105.S4
+import States.NC.Code.T113.S0
+import States.NC.Code.T130A.S0
+import States.NC.Code.T14.S0
+import States.NC.Code.T14.S2
+import States.NC.Code.T143.S2
+import States.NC.Code.T15A.S0
+import States.NC.Code.T15A.S2
+import States.NC.Code.T160A.S0
+import States.NC.Code.T20.S2
+import States.NC.Code.T25.S1
+import States.NC.Code.T75A.S0
+
+namespace States.NC.Code.T75A.Refs0
+open UsLaw States.NC.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s75A-2», "6", some 12⟩, ⟨T113.«s113-129», "", none⟩⟩,
+  ⟨⟨«s75A-2», "7", some 13⟩, ⟨«s75A-2», "1d", some 4⟩⟩,
+  ⟨⟨«s75A-3», "c", some 2⟩, ⟨T143.«s143-250», "", none⟩⟩,
+  ⟨⟨«s75A-3», "c", some 2⟩, ⟨T105.«s105-449.126», "", none⟩⟩,
+  ⟨⟨«s75A-3», "c", some 2⟩, ⟨«s75A-5», "", none⟩⟩,
+  ⟨⟨«s75A-3», "c", some 2⟩, ⟨T143.«s143-215.73F», "", none⟩⟩,
+  ⟨⟨«s75A-4», "", none⟩, ⟨«s75A-7», "", none⟩⟩,
+  ⟨⟨«s75A-5», "a", some 0⟩, ⟨«s75A-5», "a1", some 1⟩⟩,
+  ⟨⟨«s75A-5», "b", some 8⟩, ⟨«s75A-7», "a/1", some 1⟩⟩,
+  ⟨⟨«s75A-5», "b", some 8⟩, ⟨«s75A-5», "a", some 0⟩⟩,
+  ⟨⟨«s75A-5», "c", some 9⟩, ⟨«s75A-5», "a1", some 1⟩⟩,
+  ⟨⟨«s75A-5», "h", some 14⟩, ⟨«s75A-5», "a1", some 1⟩⟩,
+  ⟨⟨«s75A-5», "i", some 15⟩, ⟨«s75A-5», "a", some 0⟩⟩,
+  ⟨⟨«s75A-5», "i", some 15⟩, ⟨«s75A-5», "b", some 8⟩⟩,
+  ⟨⟨«s75A-5», "k", some 22⟩, ⟨«s75A-5», "a", some 0⟩⟩,
+  ⟨⟨«s75A-5.2», "d", some 17⟩, ⟨«s75A-5.2», "a", some 0⟩⟩,
+  ⟨⟨«s75A-5.2», "h/7", some 41⟩, ⟨«s75A-5.2», "h/1", some 33⟩⟩,
+  ⟨⟨«s75A-6.1», "b", some 1⟩, ⟨«s75A-6.1», "a", some 0⟩⟩,
+  ⟨⟨«s75A-6.1», "c", some 2⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-10», "b2", some 5⟩, ⟨T20.«s20-4.01», "", none⟩⟩,
+  ⟨⟨«s75A-10», "b2", some 5⟩, ⟨«s75A-10», "b", some 1⟩⟩,
+  ⟨⟨«s75A-10», "b2", some 5⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10», "b2", some 5⟩, ⟨«s75A-10», "b2", some 5⟩⟩,
+  ⟨⟨«s75A-10», "b3", some 6⟩, ⟨«s75A-10», "a", some 0⟩⟩,
+  ⟨⟨«s75A-10», "b3", some 6⟩, ⟨«s75A-10», "b", some 1⟩⟩,
+  ⟨⟨«s75A-10», "b4", some 9⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10», "d", some 11⟩, ⟨T130A.«s130A-290», "", none⟩⟩,
+  ⟨⟨«s75A-10», "e", some 12⟩, ⟨«s75A-10», "d", some 11⟩⟩,
+  ⟨⟨«s75A-10.3», "a/2", some 2⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "a/3", some 3⟩, ⟨«s75A-10.3», "a/2", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "b/2", some 6⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "b/3", some 7⟩, ⟨«s75A-10.3», "b/2", some 6⟩⟩,
+  ⟨⟨«s75A-10.3», "c/2", some 10⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "c/3", some 11⟩, ⟨«s75A-10.3», "c/2", some 10⟩⟩,
+  ⟨⟨«s75A-10.3», "c/4", some 12⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "d/2", some 15⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "d/3", some 16⟩, ⟨«s75A-10.3», "d/2", some 15⟩⟩,
+  ⟨⟨«s75A-10.3», "d/4", some 17⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "e/1", some 19⟩, ⟨«s75A-10.3», "a", some 0⟩⟩,
+  ⟨⟨«s75A-10.3», "e/1", some 19⟩, ⟨«s75A-10.3», "d", some 13⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/a", some 21⟩, ⟨«s75A-10.3», "a", some 0⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/b", some 22⟩, ⟨«s75A-10.3», "d", some 13⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/c", some 23⟩, ⟨T14.«s14-17», "", none⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/c", some 23⟩, ⟨T14.«s14-18», "", none⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/c", some 23⟩, ⟨«s75A-10», "b1", some 2⟩⟩,
+  ⟨⟨«s75A-10.3», "e/2/c", some 23⟩, ⟨T15A.«s15A-928», "", none⟩⟩,
+  ⟨⟨«s75A-10.3», "f/2", some 26⟩, ⟨T15A.«s15A-1340.17», "", none⟩⟩,
+  ⟨⟨«s75A-10.3», "f/3", some 27⟩, ⟨T15A.«s15A-1340.17», "", none⟩⟩,
+  ⟨⟨«s75A-12», "", none⟩, ⟨«s75A-11», "b", some 1⟩⟩,
+  ⟨⟨«s75A-13», "c", some 5⟩, ⟨«s75A-13», "a", some 0⟩⟩,
+  ⟨⟨«s75A-13», "c", some 5⟩, ⟨«s75A-13», "b", some 4⟩⟩,
+  ⟨⟨«s75A-13.1», "d", some 3⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "b/1", some 3⟩, ⟨«s75A-16.2», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "b/2", some 4⟩, ⟨«s75A-16.2», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "b1", some 7⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "b1", some 7⟩, ⟨«s75A-13.3», "b", some 2⟩⟩,
+  ⟨⟨«s75A-13.3», "c", some 8⟩, ⟨«s75A-13.3», "b", some 2⟩⟩,
+  ⟨⟨«s75A-13.3», "c2", some 10⟩, ⟨«s75A-13.3», "c1", some 9⟩⟩,
+  ⟨⟨«s75A-13.3», "c3", some 11⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "e", some 18⟩, ⟨«s75A-10», "", none⟩⟩,
+  ⟨⟨«s75A-13.3», "h", some 27⟩, ⟨T160A.«s160A-176.2», "", none⟩⟩,
+  ⟨⟨«s75A-15», "a", some 0⟩, ⟨«s75A-15», "b", some 4⟩⟩,
+  ⟨⟨«s75A-15», "b", some 4⟩, ⟨«s75A-15», "a", some 0⟩⟩,
+  ⟨⟨«s75A-15», "d", some 14⟩, ⟨«s75A-15», "a", some 0⟩⟩,
+  ⟨⟨«s75A-15», "d", some 14⟩, ⟨«s75A-15», "b", some 4⟩⟩,
+  ⟨⟨«s75A-15», "d", some 14⟩, ⟨«s75A-15», "b1", some 5⟩⟩,
+  ⟨⟨«s75A-16.2», "b/1", some 2⟩, ⟨«s75A-16.1», "", none⟩⟩,
+  ⟨⟨«s75A-16.2», "c", some 13⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-16.2», "e", some 15⟩, ⟨«s75A-13.3», "", none⟩⟩,
+  ⟨⟨«s75A-17», "f", some 5⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-18», "a", some 0⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-18», "f", some 2⟩, ⟨T14.«s14-3.1», "", none⟩⟩,
+  ⟨⟨«s75A-26», "c", some 5⟩, ⟨«s75A-26», "b", some 1⟩⟩,
+  ⟨⟨«s75A-33», "", none⟩, ⟨«s75A-2», "", none⟩⟩,
+  ⟨⟨«s75A-34», "a", some 0⟩, ⟨«s75A-13.3», "a", some 0⟩⟩,
+  ⟨⟨«s75A-34», "a", some 0⟩, ⟨«s75A-5», "a", some 0⟩⟩,
+  ⟨⟨«s75A-34», "a", some 0⟩, ⟨«s75A-5», "c", some 9⟩⟩,
+  ⟨⟨«s75A-38», "b", some 1⟩, ⟨T143.«s143-215.73F», "", none⟩⟩,
+  ⟨⟨«s75A-39», "", none⟩, ⟨«s75A-38», "b", some 1⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-309», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-310», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-312», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-320», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-322», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-323», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-324», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-331», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-404», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-405», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-406», "", none⟩⟩,
+  ⟨⟨«s75A-42», "", none⟩, ⟨T25.«s25-9-501», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.NC.Code.T75A.Refs0

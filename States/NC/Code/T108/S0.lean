@@ -1,0 +1,153 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.NC.Code.T108
+open UsLaw
+
+noncomputable def «s108-1» : Sec := ⟨"/us/nc/code/t108/s108-1", .repealed, []⟩
+noncomputable def «s108-10» : Sec := ⟨"/us/nc/code/t108/s108-10", .repealed, []⟩
+noncomputable def «s108-100» : Sec := ⟨"/us/nc/code/t108/s108-100", .repealed, []⟩
+noncomputable def «s108-101» : Sec := ⟨"/us/nc/code/t108/s108-101", .repealed, []⟩
+noncomputable def «s108-102» : Sec := ⟨"/us/nc/code/t108/s108-102", .repealed, []⟩
+noncomputable def «s108-103» : Sec := ⟨"/us/nc/code/t108/s108-103", .repealed, []⟩
+noncomputable def «s108-104» : Sec := ⟨"/us/nc/code/t108/s108-104", .repealed, []⟩
+noncomputable def «s108-105» : Sec := ⟨"/us/nc/code/t108/s108-105", .repealed, []⟩
+noncomputable def «s108-106» : Sec := ⟨"/us/nc/code/t108/s108-106", .repealed, []⟩
+noncomputable def «s108-107» : Sec := ⟨"/us/nc/code/t108/s108-107", .repealed, []⟩
+noncomputable def «s108-108» : Sec := ⟨"/us/nc/code/t108/s108-108", .repealed, []⟩
+noncomputable def «s108-109» : Sec := ⟨"/us/nc/code/t108/s108-109", .repealed, []⟩
+noncomputable def «s108-11» : Sec := ⟨"/us/nc/code/t108/s108-11", .repealed, []⟩
+noncomputable def «s108-110» : Sec := ⟨"/us/nc/code/t108/s108-110", .repealed, []⟩
+noncomputable def «s108-111» : Sec := ⟨"/us/nc/code/t108/s108-111", .repealed, []⟩
+noncomputable def «s108-112» : Sec := ⟨"/us/nc/code/t108/s108-112", .repealed, []⟩
+noncomputable def «s108-113» : Sec := ⟨"/us/nc/code/t108/s108-113", .repealed, []⟩
+noncomputable def «s108-114» : Sec := ⟨"/us/nc/code/t108/s108-114", .repealed, []⟩
+noncomputable def «s108-115» : Sec := ⟨"/us/nc/code/t108/s108-115", .repealed, []⟩
+noncomputable def «s108-116» : Sec := ⟨"/us/nc/code/t108/s108-116", .repealed, []⟩
+noncomputable def «s108-117» : Sec := ⟨"/us/nc/code/t108/s108-117", .repealed, []⟩
+noncomputable def «s108-118» : Sec := ⟨"/us/nc/code/t108/s108-118", .repealed, []⟩
+noncomputable def «s108-119» : Sec := ⟨"/us/nc/code/t108/s108-119", .repealed, []⟩
+noncomputable def «s108-12» : Sec := ⟨"/us/nc/code/t108/s108-12", .repealed, []⟩
+noncomputable def «s108-120» : Sec := ⟨"/us/nc/code/t108/s108-120", .repealed, []⟩
+noncomputable def «s108-121» : Sec := ⟨"/us/nc/code/t108/s108-121", .repealed, []⟩
+noncomputable def «s108-122» : Sec := ⟨"/us/nc/code/t108/s108-122", .repealed, []⟩
+noncomputable def «s108-123» : Sec := ⟨"/us/nc/code/t108/s108-123", .repealed, []⟩
+noncomputable def «s108-13» : Sec := ⟨"/us/nc/code/t108/s108-13", .repealed, []⟩
+noncomputable def «s108-14» : Sec := ⟨"/us/nc/code/t108/s108-14", .repealed, []⟩
+noncomputable def «s108-15» : Sec := ⟨"/us/nc/code/t108/s108-15", .repealed, []⟩
+noncomputable def «s108-16» : Sec := ⟨"/us/nc/code/t108/s108-16", .repealed, []⟩
+noncomputable def «s108-17» : Sec := ⟨"/us/nc/code/t108/s108-17", .repealed, []⟩
+noncomputable def «s108-18» : Sec := ⟨"/us/nc/code/t108/s108-18", .repealed, []⟩
+noncomputable def «s108-19» : Sec := ⟨"/us/nc/code/t108/s108-19", .repealed, []⟩
+noncomputable def «s108-2» : Sec := ⟨"/us/nc/code/t108/s108-2", .repealed, []⟩
+noncomputable def «s108-20» : Sec := ⟨"/us/nc/code/t108/s108-20", .repealed, []⟩
+noncomputable def «s108-21» : Sec := ⟨"/us/nc/code/t108/s108-21", .repealed, []⟩
+noncomputable def «s108-22» : Sec := ⟨"/us/nc/code/t108/s108-22", .repealed, []⟩
+noncomputable def «s108-23» : Sec := ⟨"/us/nc/code/t108/s108-23", .repealed, []⟩
+noncomputable def «s108-24» : Sec := ⟨"/us/nc/code/t108/s108-24", .repealed, []⟩
+noncomputable def «s108-25» : Sec := ⟨"/us/nc/code/t108/s108-25", .repealed, []⟩
+noncomputable def «s108-26» : Sec := ⟨"/us/nc/code/t108/s108-26", .repealed, []⟩
+noncomputable def «s108-27» : Sec := ⟨"/us/nc/code/t108/s108-27", .repealed, []⟩
+noncomputable def «s108-28» : Sec := ⟨"/us/nc/code/t108/s108-28", .repealed, []⟩
+noncomputable def «s108-29» : Sec := ⟨"/us/nc/code/t108/s108-29", .repealed, []⟩
+noncomputable def «s108-3» : Sec := ⟨"/us/nc/code/t108/s108-3", .repealed, []⟩
+noncomputable def «s108-30» : Sec := ⟨"/us/nc/code/t108/s108-30", .repealed, []⟩
+noncomputable def «s108-31» : Sec := ⟨"/us/nc/code/t108/s108-31", .repealed, []⟩
+noncomputable def «s108-32» : Sec := ⟨"/us/nc/code/t108/s108-32", .repealed, []⟩
+noncomputable def «s108-33» : Sec := ⟨"/us/nc/code/t108/s108-33", .repealed, []⟩
+noncomputable def «s108-34» : Sec := ⟨"/us/nc/code/t108/s108-34", .repealed, []⟩
+noncomputable def «s108-35» : Sec := ⟨"/us/nc/code/t108/s108-35", .repealed, []⟩
+noncomputable def «s108-36» : Sec := ⟨"/us/nc/code/t108/s108-36", .repealed, []⟩
+noncomputable def «s108-37» : Sec := ⟨"/us/nc/code/t108/s108-37", .repealed, []⟩
+noncomputable def «s108-38» : Sec := ⟨"/us/nc/code/t108/s108-38", .repealed, []⟩
+noncomputable def «s108-39» : Sec := ⟨"/us/nc/code/t108/s108-39", .repealed, []⟩
+noncomputable def «s108-4» : Sec := ⟨"/us/nc/code/t108/s108-4", .repealed, []⟩
+noncomputable def «s108-40» : Sec := ⟨"/us/nc/code/t108/s108-40", .repealed, []⟩
+noncomputable def «s108-41» : Sec := ⟨"/us/nc/code/t108/s108-41", .repealed, []⟩
+noncomputable def «s108-42» : Sec := ⟨"/us/nc/code/t108/s108-42", .repealed, []⟩
+noncomputable def «s108-43» : Sec := ⟨"/us/nc/code/t108/s108-43", .repealed, []⟩
+noncomputable def «s108-44» : Sec := ⟨"/us/nc/code/t108/s108-44", .repealed, []⟩
+noncomputable def «s108-45» : Sec := ⟨"/us/nc/code/t108/s108-45", .repealed, []⟩
+noncomputable def «s108-46» : Sec := ⟨"/us/nc/code/t108/s108-46", .repealed, []⟩
+noncomputable def «s108-47» : Sec := ⟨"/us/nc/code/t108/s108-47", .repealed, []⟩
+noncomputable def «s108-48» : Sec := ⟨"/us/nc/code/t108/s108-48", .repealed, []⟩
+noncomputable def «s108-49» : Sec := ⟨"/us/nc/code/t108/s108-49", .repealed, []⟩
+noncomputable def «s108-5» : Sec := ⟨"/us/nc/code/t108/s108-5", .repealed, []⟩
+noncomputable def «s108-50» : Sec := ⟨"/us/nc/code/t108/s108-50", .repealed, []⟩
+noncomputable def «s108-51» : Sec := ⟨"/us/nc/code/t108/s108-51", .repealed, []⟩
+noncomputable def «s108-52» : Sec := ⟨"/us/nc/code/t108/s108-52", .repealed, []⟩
+noncomputable def «s108-53» : Sec := ⟨"/us/nc/code/t108/s108-53", .repealed, []⟩
+noncomputable def «s108-54» : Sec := ⟨"/us/nc/code/t108/s108-54", .repealed, []⟩
+noncomputable def «s108-55» : Sec := ⟨"/us/nc/code/t108/s108-55", .repealed, []⟩
+noncomputable def «s108-56» : Sec := ⟨"/us/nc/code/t108/s108-56", .repealed, []⟩
+noncomputable def «s108-57» : Sec := ⟨"/us/nc/code/t108/s108-57", .repealed, []⟩
+noncomputable def «s108-58» : Sec := ⟨"/us/nc/code/t108/s108-58", .repealed, []⟩
+noncomputable def «s108-59» : Sec := ⟨"/us/nc/code/t108/s108-59", .repealed, []⟩
+noncomputable def «s108-6» : Sec := ⟨"/us/nc/code/t108/s108-6", .repealed, []⟩
+noncomputable def «s108-60» : Sec := ⟨"/us/nc/code/t108/s108-60", .repealed, []⟩
+noncomputable def «s108-61» : Sec := ⟨"/us/nc/code/t108/s108-61", .repealed, []⟩
+noncomputable def «s108-62» : Sec := ⟨"/us/nc/code/t108/s108-62", .repealed, []⟩
+noncomputable def «s108-63» : Sec := ⟨"/us/nc/code/t108/s108-63", .repealed, []⟩
+noncomputable def «s108-64» : Sec := ⟨"/us/nc/code/t108/s108-64", .repealed, []⟩
+noncomputable def «s108-65» : Sec := ⟨"/us/nc/code/t108/s108-65", .repealed, []⟩
+noncomputable def «s108-66» : Sec := ⟨"/us/nc/code/t108/s108-66", .repealed, []⟩
+noncomputable def «s108-67» : Sec := ⟨"/us/nc/code/t108/s108-67", .repealed, []⟩
+noncomputable def «s108-68» : Sec := ⟨"/us/nc/code/t108/s108-68", .repealed, []⟩
+noncomputable def «s108-69» : Sec := ⟨"/us/nc/code/t108/s108-69", .repealed, []⟩
+noncomputable def «s108-7» : Sec := ⟨"/us/nc/code/t108/s108-7", .repealed, []⟩
+noncomputable def «s108-70» : Sec := ⟨"/us/nc/code/t108/s108-70", .repealed, []⟩
+noncomputable def «s108-71» : Sec := ⟨"/us/nc/code/t108/s108-71", .repealed, []⟩
+noncomputable def «s108-72» : Sec := ⟨"/us/nc/code/t108/s108-72", .repealed, []⟩
+noncomputable def «s108-73» : Sec := ⟨"/us/nc/code/t108/s108-73", .repealed, []⟩
+noncomputable def «s108-74» : Sec := ⟨"/us/nc/code/t108/s108-74", .repealed, []⟩
+noncomputable def «s108-75» : Sec := ⟨"/us/nc/code/t108/s108-75", .repealed, []⟩
+noncomputable def «s108-75.11» : Sec := ⟨"/us/nc/code/t108/s108-75.11", .repealed, []⟩
+noncomputable def «s108-75.12» : Sec := ⟨"/us/nc/code/t108/s108-75.12", .repealed, []⟩
+noncomputable def «s108-75.18» : Sec := ⟨"/us/nc/code/t108/s108-75.18", .repealed, []⟩
+noncomputable def «s108-75.2» : Sec := ⟨"/us/nc/code/t108/s108-75.2", .repealed, []⟩
+noncomputable def «s108-75.20» : Sec := ⟨"/us/nc/code/t108/s108-75.20", .repealed, []⟩
+noncomputable def «s108-75.22» : Sec := ⟨"/us/nc/code/t108/s108-75.22", .repealed, []⟩
+noncomputable def «s108-75.23» : Sec := ⟨"/us/nc/code/t108/s108-75.23", .repealed, []⟩
+noncomputable def «s108-75.25» : Sec := ⟨"/us/nc/code/t108/s108-75.25", .repealed, []⟩
+noncomputable def «s108-75.3» : Sec := ⟨"/us/nc/code/t108/s108-75.3", .repealed, []⟩
+noncomputable def «s108-75.4» : Sec := ⟨"/us/nc/code/t108/s108-75.4", .repealed, []⟩
+noncomputable def «s108-75.5» : Sec := ⟨"/us/nc/code/t108/s108-75.5", .repealed, []⟩
+noncomputable def «s108-75.6» : Sec := ⟨"/us/nc/code/t108/s108-75.6", .repealed, []⟩
+noncomputable def «s108-75.7» : Sec := ⟨"/us/nc/code/t108/s108-75.7", .repealed, []⟩
+noncomputable def «s108-75.8» : Sec := ⟨"/us/nc/code/t108/s108-75.8", .repealed, []⟩
+noncomputable def «s108-76» : Sec := ⟨"/us/nc/code/t108/s108-76", .repealed, []⟩
+noncomputable def «s108-77» : Sec := ⟨"/us/nc/code/t108/s108-77", .repealed, []⟩
+noncomputable def «s108-78» : Sec := ⟨"/us/nc/code/t108/s108-78", .repealed, []⟩
+noncomputable def «s108-79» : Sec := ⟨"/us/nc/code/t108/s108-79", .repealed, []⟩
+noncomputable def «s108-8» : Sec := ⟨"/us/nc/code/t108/s108-8", .repealed, []⟩
+noncomputable def «s108-80» : Sec := ⟨"/us/nc/code/t108/s108-80", .repealed, []⟩
+noncomputable def «s108-81» : Sec := ⟨"/us/nc/code/t108/s108-81", .repealed, []⟩
+noncomputable def «s108-82» : Sec := ⟨"/us/nc/code/t108/s108-82", .repealed, []⟩
+noncomputable def «s108-83» : Sec := ⟨"/us/nc/code/t108/s108-83", .repealed, []⟩
+noncomputable def «s108-84» : Sec := ⟨"/us/nc/code/t108/s108-84", .repealed, []⟩
+noncomputable def «s108-85» : Sec := ⟨"/us/nc/code/t108/s108-85", .repealed, []⟩
+noncomputable def «s108-86» : Sec := ⟨"/us/nc/code/t108/s108-86", .repealed, []⟩
+noncomputable def «s108-87» : Sec := ⟨"/us/nc/code/t108/s108-87", .repealed, []⟩
+noncomputable def «s108-88» : Sec := ⟨"/us/nc/code/t108/s108-88", .repealed, []⟩
+noncomputable def «s108-89» : Sec := ⟨"/us/nc/code/t108/s108-89", .repealed, []⟩
+noncomputable def «s108-9» : Sec := ⟨"/us/nc/code/t108/s108-9", .repealed, []⟩
+noncomputable def «s108-90» : Sec := ⟨"/us/nc/code/t108/s108-90", .repealed, []⟩
+noncomputable def «s108-91» : Sec := ⟨"/us/nc/code/t108/s108-91", .repealed, []⟩
+noncomputable def «s108-92» : Sec := ⟨"/us/nc/code/t108/s108-92", .repealed, []⟩
+noncomputable def «s108-93» : Sec := ⟨"/us/nc/code/t108/s108-93", .repealed, []⟩
+noncomputable def «s108-94» : Sec := ⟨"/us/nc/code/t108/s108-94", .repealed, []⟩
+noncomputable def «s108-95» : Sec := ⟨"/us/nc/code/t108/s108-95", .repealed, []⟩
+noncomputable def «s108-96» : Sec := ⟨"/us/nc/code/t108/s108-96", .repealed, []⟩
+noncomputable def «s108-97» : Sec := ⟨"/us/nc/code/t108/s108-97", .repealed, []⟩
+noncomputable def «s108-98» : Sec := ⟨"/us/nc/code/t108/s108-98", .repealed, []⟩
+noncomputable def «s108-99» : Sec := ⟨"/us/nc/code/t108/s108-99", .repealed, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s108-1», «s108-10», «s108-100», «s108-101», «s108-102», «s108-103», «s108-104», «s108-105», «s108-106», «s108-107», «s108-108», «s108-109», «s108-11», «s108-110», «s108-111», «s108-112», «s108-113», «s108-114», «s108-115», «s108-116», «s108-117», «s108-118», «s108-119», «s108-12», «s108-120», «s108-121», «s108-122», «s108-123», «s108-13», «s108-14», «s108-15», «s108-16», «s108-17», «s108-18», «s108-19», «s108-2», «s108-20», «s108-21», «s108-22», «s108-23», «s108-24», «s108-25», «s108-26», «s108-27», «s108-28», «s108-29», «s108-3», «s108-30», «s108-31», «s108-32», «s108-33», «s108-34», «s108-35», «s108-36», «s108-37», «s108-38», «s108-39», «s108-4», «s108-40», «s108-41», «s108-42», «s108-43», «s108-44», «s108-45», «s108-46», «s108-47», «s108-48», «s108-49», «s108-5», «s108-50», «s108-51», «s108-52», «s108-53», «s108-54», «s108-55», «s108-56», «s108-57», «s108-58», «s108-59», «s108-6», «s108-60», «s108-61», «s108-62», «s108-63», «s108-64», «s108-65», «s108-66», «s108-67», «s108-68», «s108-69», «s108-7», «s108-70», «s108-71», «s108-72», «s108-73», «s108-74», «s108-75», «s108-75.11», «s108-75.12», «s108-75.18», «s108-75.2», «s108-75.20», «s108-75.22», «s108-75.23», «s108-75.25», «s108-75.3», «s108-75.4», «s108-75.5», «s108-75.6», «s108-75.7», «s108-75.8», «s108-76», «s108-77», «s108-78», «s108-79», «s108-8», «s108-80», «s108-81», «s108-82», «s108-83», «s108-84», «s108-85», «s108-86», «s108-87», «s108-88», «s108-89», «s108-9», «s108-90», «s108-91», «s108-92», «s108-93», «s108-94», «s108-95», «s108-96», «s108-97», «s108-98», «s108-99»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/nc/code/t108/s108-", "", "", secs,
+  [⟨"1", ["1"]⟩, ⟨"10", ["10"]⟩, ⟨"100", ["100"]⟩, ⟨"101", ["101"]⟩, ⟨"102", ["102"]⟩, ⟨"103", ["103"]⟩, ⟨"104", ["104"]⟩, ⟨"105", ["105"]⟩, ⟨"106", ["106"]⟩, ⟨"107", ["107"]⟩, ⟨"108", ["108"]⟩, ⟨"109", ["109"]⟩, ⟨"11", ["11"]⟩, ⟨"110", ["110"]⟩, ⟨"111", ["111"]⟩, ⟨"112", ["112"]⟩, ⟨"113", ["113"]⟩, ⟨"114", ["114"]⟩, ⟨"115", ["115"]⟩, ⟨"116", ["116"]⟩, ⟨"117", ["117"]⟩, ⟨"118", ["118"]⟩, ⟨"119", ["119"]⟩, ⟨"12", ["12"]⟩, ⟨"120", ["120"]⟩, ⟨"121", ["121"]⟩, ⟨"122", ["122"]⟩, ⟨"123", ["123"]⟩, ⟨"13", ["13"]⟩, ⟨"14", ["14"]⟩, ⟨"15", ["15"]⟩, ⟨"16", ["16"]⟩, ⟨"17", ["17"]⟩, ⟨"18", ["18"]⟩, ⟨"19", ["19"]⟩, ⟨"2", ["2"]⟩, ⟨"20", ["20"]⟩, ⟨"21", ["21"]⟩, ⟨"22", ["22"]⟩, ⟨"23", ["23"]⟩, ⟨"24", ["24"]⟩, ⟨"25", ["25"]⟩, ⟨"26", ["26"]⟩, ⟨"27", ["27"]⟩, ⟨"28", ["28"]⟩, ⟨"29", ["29"]⟩, ⟨"3", ["3"]⟩, ⟨"30", ["30"]⟩, ⟨"31", ["31"]⟩, ⟨"32", ["32"]⟩, ⟨"33", ["33"]⟩, ⟨"34", ["34"]⟩, ⟨"35", ["35"]⟩, ⟨"36", ["36"]⟩, ⟨"37", ["37"]⟩, ⟨"38", ["38"]⟩, ⟨"39", ["39"]⟩, ⟨"4", ["4"]⟩, ⟨"40", ["40"]⟩, ⟨"41", ["41"]⟩, ⟨"42", ["42"]⟩, ⟨"43", ["43"]⟩, ⟨"44", ["44"]⟩, ⟨"45", ["45"]⟩, ⟨"46", ["46"]⟩, ⟨"47", ["47"]⟩, ⟨"48", ["48"]⟩, ⟨"49", ["49"]⟩, ⟨"5", ["5"]⟩, ⟨"50", ["50"]⟩, ⟨"51", ["51"]⟩, ⟨"52", ["52"]⟩, ⟨"53", ["53"]⟩, ⟨"54", ["54"]⟩, ⟨"55", ["55"]⟩, ⟨"56", ["56"]⟩, ⟨"57", ["57"]⟩, ⟨"58", ["58"]⟩, ⟨"59", ["59"]⟩, ⟨"6", ["6"]⟩, ⟨"60", ["60"]⟩, ⟨"61", ["61"]⟩, ⟨"62", ["62"]⟩, ⟨"63", ["63"]⟩, ⟨"64", ["64"]⟩, ⟨"65", ["65"]⟩, ⟨"66", ["66"]⟩, ⟨"67", ["67"]⟩, ⟨"68", ["68"]⟩, ⟨"69", ["69"]⟩, ⟨"7", ["7"]⟩, ⟨"70", ["70"]⟩, ⟨"71", ["71"]⟩, ⟨"72", ["72"]⟩, ⟨"73", ["73"]⟩, ⟨"74", ["74"]⟩, ⟨"75", ["75", "75.11", "75.12", "75.18", "75.2", "75.20", "75.22", "75.23", "75.25", "75.3", "75.4", "75.5", "75.6", "75.7", "75.8"]⟩, ⟨"76", ["76"]⟩, ⟨"77", ["77"]⟩, ⟨"78", ["78"]⟩, ⟨"79", ["79"]⟩, ⟨"8", ["8"]⟩, ⟨"80", ["80"]⟩, ⟨"81", ["81"]⟩, ⟨"82", ["82"]⟩, ⟨"83", ["83"]⟩, ⟨"84", ["84"]⟩, ⟨"85", ["85"]⟩, ⟨"86", ["86"]⟩, ⟨"87", ["87"]⟩, ⟨"88", ["88"]⟩, ⟨"89", ["89"]⟩, ⟨"9", ["9"]⟩, ⟨"90", ["90"]⟩, ⟨"91", ["91"]⟩, ⟨"92", ["92"]⟩, ⟨"93", ["93"]⟩, ⟨"94", ["94"]⟩, ⟨"95", ["95"]⟩, ⟨"96", ["96"]⟩, ⟨"97", ["97"]⟩, ⟨"98", ["98"]⟩, ⟨"99", ["99"]⟩], by decide +kernel⟩
+end S0
+
+end States.NC.Code.T108

@@ -1,0 +1,202 @@
+{
+ "state": "nc",
+ "name": "North Carolina",
+ "sections": 96839,
+ "sections_in_force": 49210,
+ "subdivisions": 331920,
+ "references_proved": 125365,
+ "references_section_level": 608,
+ "rules": 224820,
+ "faults": 6389,
+ "by_family": {
+  "reference": 5434,
+  "structure": 28,
+  "text": 588,
+  "logic": 144,
+  "currency": 195
+ },
+ "by_basis": {
+  "proved": 5250,
+  "mechanical": 106,
+  "reading": 1033
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 79
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 116
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 20
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 2
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 42
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 4
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 49
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 27
+  },
+  {
+   "family": "reference",
+   "kind": "authorityInactive",
+   "basis": "proved",
+   "count": 2827
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "mechanical",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "authorityMissing",
+   "basis": "proved",
+   "count": 176
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 820
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 66
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 1399
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 8
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 114
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 9
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 1
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 18
+  },
+  {
+   "family": "text",
+   "kind": "compilerFlagged",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 112
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 55
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "mechanical",
+   "count": 6
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 414
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://www.ncleg.gov/Laws/GeneralStatutesTOC",
+   "format": "html",
+   "fetched": "2026-12-08",
+   "current_through": "session laws of 2026 (official chapter files)",
+   "notes": "General Statutes of North Carolina, the General Assembly's chapter files (ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_<n>.html, 397 chapters incl. repealed ones), each section with its history note. Cross-checked against lexifina/united-states-north-carolina-law (ad61f879, record to 2026-12-01), mostly archived captures of the same pages"
+  },
+  {
+   "corpus": "const",
+   "url": "https://www.ncleg.gov/Laws/Constitution",
+   "format": "html",
+   "fetched": "2026-12-08",
+   "current_through": "2026-12-08",
+   "notes": "North Carolina Constitution (ncleg.gov/EnactedLegislation/Constitution/NCConstitution.html), Articles I-XIV; the preamble is not modelled"
+  },
+  {
+   "corpus": "admin",
+   "url": "http://reports.oah.state.nc.us/ncac.asp",
+   "format": "html",
+   "fetched": "2026-12-08",
+   "current_through": "2026-12-08 (official chapter pages)",
+   "notes": "North Carolina Administrative Code, the Office of Administrative Hearings' chapter files (30 titles, 533 chapter folders), each rule with its History Note (Authority, effective dates)"
+  }
+ ],
+ "gaps": []
+}

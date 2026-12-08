@@ -1,0 +1,57 @@
+import States.NC.Code.T33A.S0
+
+namespace States.NC.Code.T33A.Refs0
+open UsLaw States.NC.Code
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s33A-1», "15", some 16⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-2», "a", some 0⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-3», "b", some 1⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-3», "c", some 2⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-4», "", none⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-5», "a", some 0⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-5», "b", some 1⟩, ⟨«s33A-3», "", none⟩⟩,
+  ⟨⟨«s33A-5», "c", some 2⟩, ⟨«s33A-3», "", none⟩⟩,
+  ⟨⟨«s33A-5», "c", some 2⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-6», "a", some 0⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-6», "a", some 0⟩, ⟨«s33A-6», "c", some 2⟩⟩,
+  ⟨⟨«s33A-6», "a", some 0⟩, ⟨«s33A-6», "a", some 0⟩⟩,
+  ⟨⟨«s33A-6», "b", some 1⟩, ⟨«s33A-6», "c", some 2⟩⟩,
+  ⟨⟨«s33A-6», "b", some 1⟩, ⟨«s33A-6», "a", some 0⟩⟩,
+  ⟨⟨«s33A-6», "c", some 2⟩, ⟨«s33A-6», "a", some 0⟩⟩,
+  ⟨⟨«s33A-6», "c", some 2⟩, ⟨«s33A-6», "b", some 1⟩⟩,
+  ⟨⟨«s33A-7», "a", some 0⟩, ⟨«s33A-7», "b", some 1⟩⟩,
+  ⟨⟨«s33A-7», "a", some 0⟩, ⟨«s33A-7», "c", some 2⟩⟩,
+  ⟨⟨«s33A-7», "a", some 0⟩, ⟨«s33A-7», "a", some 0⟩⟩,
+  ⟨⟨«s33A-9», "a/1/b", some 3⟩, ⟨«s33A-9», "b", some 14⟩⟩,
+  ⟨⟨«s33A-9», "a/7", some 13⟩, ⟨«s33A-9», "a/1", some 1⟩⟩,
+  ⟨⟨«s33A-9», "a/7", some 13⟩, ⟨«s33A-9», "b", some 14⟩⟩,
+  ⟨⟨«s33A-9», "b", some 14⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-11», "a/1", some 1⟩, ⟨«s33A-9», "c", some 15⟩⟩,
+  ⟨⟨«s33A-11», "a/2", some 2⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-11», "a/3", some 3⟩, ⟨«s33A-3», "", none⟩⟩,
+  ⟨⟨«s33A-11», "a/3", some 3⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-11», "b", some 5⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-13», "b", some 1⟩, ⟨«s33A-12», "", none⟩⟩,
+  ⟨⟨«s33A-15», "b", some 1⟩, ⟨«s33A-4», "", none⟩⟩,
+  ⟨⟨«s33A-15», "c", some 2⟩, ⟨«s33A-18», "f", some 5⟩⟩,
+  ⟨⟨«s33A-18», "a", some 0⟩, ⟨«s33A-3», "", none⟩⟩,
+  ⟨⟨«s33A-18», "a", some 0⟩, ⟨«s33A-9», "", none⟩⟩,
+  ⟨⟨«s33A-18», "a", some 0⟩, ⟨«s33A-9», "a", some 0⟩⟩,
+  ⟨⟨«s33A-18», "b", some 1⟩, ⟨«s33A-4», "", none⟩⟩,
+  ⟨⟨«s33A-18», "d", some 3⟩, ⟨«s33A-18», "b", some 1⟩⟩,
+  ⟨⟨«s33A-18», "e", some 4⟩, ⟨«s33A-18», "a", some 0⟩⟩,
+  ⟨⟨«s33A-18», "e", some 4⟩, ⟨«s33A-18», "c", some 2⟩⟩,
+  ⟨⟨«s33A-18», "f", some 5⟩, ⟨«s33A-4», "", none⟩⟩,
+  ⟨⟨«s33A-19», "a", some 0⟩, ⟨«s33A-17», "", none⟩⟩,
+  ⟨⟨«s33A-19», "d", some 5⟩, ⟨«s33A-18», "f", some 5⟩⟩,
+  ⟨⟨«s33A-20», "1", some 0⟩, ⟨«s33A-4», "", none⟩⟩,
+  ⟨⟨«s33A-20», "1", some 0⟩, ⟨«s33A-5», "", none⟩⟩,
+  ⟨⟨«s33A-20», "2", some 1⟩, ⟨«s33A-6», "", none⟩⟩,
+  ⟨⟨«s33A-20», "2", some 1⟩, ⟨«s33A-7», "", none⟩⟩,
+  ⟨⟨«s33A-21», "", none⟩, ⟨«s33A-2», "", none⟩⟩,
+  ⟨⟨«s33A-22», "c", some 2⟩, ⟨«s33A-1», "", none⟩⟩,
+  ⟨⟨«s33A-22», "c", some 2⟩, ⟨«s33A-20», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.NC.Code.T33A.Refs0
