@@ -151,6 +151,7 @@ Government, which are not protected by copyright (17 U.S.C. 105).
 | Texas | 122,866 | 129,241 | 518,672 | 280 | 68 | 252 | 81 | 71 | [tx](results/states/tx/) |
 | Utah | 47,785 | 150,182 | 253,577 (partial) | 483 | 4 | 626 | 41 | 332 | [ut](results/states/ut/) |
 | Virginia | 67,494 | 121,120 | 413,494 | 2,327 | 134 | 1,769 | 96 | 542 | [va](results/states/va/) |
+| Vermont | 27,895 | 34,940 | 153,166 (partial) | 916 | 47 | 419 | 176 | 199 | [vt](results/states/vt/) |
 | Wisconsin | 37,904 | 210,589 | 235,101 (partial) | 237 | 10 | 335 | 42 | 213 | [wi](results/states/wi/) |
 | West Virginia | 46,789 | 60,170 | 410,869 | 2,142 | 555 | 3,799 | 184 | 659 | [wv](results/states/wv/) |
 | Wyoming | 36,329 | 35,981 | 117,007 (partial) | 379 | 31 | 241 | 56 | 79 | [wy](results/states/wy/) |

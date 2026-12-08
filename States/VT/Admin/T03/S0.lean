@@ -1,0 +1,22 @@
+import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
+
+namespace States.VT.Admin.T03
+open UsLaw
+
+noncomputable def «s03-000-001» : Sec := ⟨"/us/vt/admin/t03/s03-000-001", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("b", .inForce), ("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("d", .inForce), ("e", .inForce), ("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("b", .inForce), ("a", .inForce), ("b", .inForce)]⟩
+noncomputable def «s03-000-002» : Sec := ⟨"/us/vt/admin/t03/s03-000-002", .inForce, [("A", .inForce), ("B", .inForce), ("C", .inForce), ("D", .inForce), ("A", .inForce), ("B", .inForce), ("_1", .inForce), ("_1/A", .inForce), ("_1/B", .inForce), ("_1/C", .inForce), ("_1/D", .inForce), ("_1/E", .inForce), ("_1/F", .inForce), ("_1/H", .inForce), ("_1/I", .inForce), ("_2", .inForce), ("_2/A", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/D", .inForce), ("_2/E", .inForce), ("_2/F", .inForce), ("_2/G", .inForce), ("_2/H", .inForce), ("_2/I", .inForce), ("_2/J", .inForce), ("_2/K", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/A", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/C/1", .inForce), ("_2/C/2", .inForce), ("_2/C/3", .inForce), ("_2/C/4", .inForce), ("_2/C", .inForce), ("_2/C/1", .inForce), ("_2/C/2", .inForce), ("_2/C/3", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/D", .inForce), ("_2/D/1", .inForce), ("_2/D/2", .inForce), ("_2/D/3", .inForce)]⟩
+noncomputable def «s03-030-001» : Sec := ⟨"/us/vt/admin/t03/s03-030-001", .inForce, [("1", .inForce)]⟩
+noncomputable def «s03-030-002» : Sec := ⟨"/us/vt/admin/t03/s03-030-002", .inForce, [("1", .inForce), ("2", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/a", .inForce), ("2/b", .inForce), ("2/c", .inForce), ("2/d", .inForce), ("2/d/1", .inForce), ("2/d/2", .inForce), ("2/d/3", .inForce), ("2/d/4", .inForce), ("2/d/5", .inForce), ("2/d/1", .inForce), ("2/d/2", .inForce), ("2/d/3", .inForce), ("2/d/4", .inForce), ("2/d/5", .inForce), ("2/d/6", .inForce), ("2/g", .inForce), ("2/h", .inForce), ("2/h/1", .inForce), ("2/h/2", .inForce), ("2/h/3", .inForce), ("2/h/4", .inForce), ("2/h/5", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce), ("9/A", .inForce), ("9/B", .inForce), ("9/C", .inForce), ("9/C/1", .inForce), ("9/C/2", .inForce), ("9/C/3", .inForce), ("9/C/4", .inForce), ("9/C/5", .inForce), ("9/B", .inForce), ("9/C", .inForce), ("9/D", .inForce)]⟩
+noncomputable def «s03-030-003» : Sec := ⟨"/us/vt/admin/t03/s03-030-003", .inForce, [("A", .inForce), ("A/1", .inForce), ("A/2", .inForce), ("A/3", .inForce), ("A/4", .inForce), ("A", .inForce), ("A/1", .inForce), ("A/2", .inForce), ("A", .inForce), ("A", .inForce), ("B", .inForce), ("C", .inForce), ("A", .inForce), ("B", .inForce)]⟩
+noncomputable def «s03-030-004» : Sec := ⟨"/us/vt/admin/t03/s03-030-004", .inForce, [("A", .inForce), ("B", .inForce), ("C", .inForce), ("D", .inForce), ("A", .inForce), ("_1", .inForce), ("_1/A", .inForce), ("_1/B", .inForce), ("_1/C", .inForce), ("_1/D", .inForce), ("_1/E", .inForce), ("_1/F", .inForce), ("_1/G", .inForce), ("_1/H", .inForce), ("_1/I", .inForce), ("_2", .inForce), ("_2/A", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/D", .inForce), ("_2/E", .inForce), ("_2/F", .inForce), ("_2/G", .inForce), ("_2/H", .inForce), ("_2/I", .inForce), ("_2/J", .inForce), ("_2/K", .inForce), ("_2/A", .inForce), ("_2/B", .inForce), ("_2/A", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/C/1", .inForce), ("_2/C/2", .inForce), ("_2/C/3", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/C/1", .inForce), ("_2/C/2", .inForce), ("_2/C/3", .inForce), ("_2/B", .inForce), ("_2/C", .inForce), ("_2/D", .inForce), ("_2/D/1", .inForce), ("_2/D/2", .inForce), ("_2/D/3", .inForce), ("_2/B", .inForce)]⟩
+
+namespace S0
+/-- The sections of this file, in the order of the unit's index. -/
+noncomputable def secs : List Sec := [«s03-000-001», «s03-000-002», «s03-030-001», «s03-030-002», «s03-030-003», «s03-030-004»]
+/-- This file's part of the unit's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/vt/admin/t03/s03-", "", "", secs,
+  [⟨"000", ["000-001", "000-002"]⟩, ⟨"030", ["030-001", "030-002", "030-003", "030-004"]⟩], by decide +kernel⟩
+end S0
+
+end States.VT.Admin.T03
