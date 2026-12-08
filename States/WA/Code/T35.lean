@@ -1,0 +1,12 @@
+import States.WA.Code.T35.C0
+import States.WA.Code.T35.Index
+import States.WA.Code.T35.R0
+import States.WA.Code.T35.R1
+import States.WA.Code.T35.S0
+import States.WA.Code.T35.S1
+import States.WA.Code.T35.S2
+import States.WA.Code.T35.S3
+import States.WA.Code.T35.S4
+import States.WA.Code.T35.S5
+import States.WA.Code.T35.S6
+import States.WA.Code.T35.S7

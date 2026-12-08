@@ -1,0 +1,12 @@
+import States.WA.Code.T19.C0
+import States.WA.Code.T19.Index
+import States.WA.Code.T19.R0
+import States.WA.Code.T19.R1
+import States.WA.Code.T19.S0
+import States.WA.Code.T19.S1
+import States.WA.Code.T19.S2
+import States.WA.Code.T19.S3
+import States.WA.Code.T19.S4
+import States.WA.Code.T19.S5
+import States.WA.Code.T19.S6
+import States.WA.Code.T19.S7

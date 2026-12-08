@@ -1,0 +1,14 @@
+import States.WA.Code.T82.C0
+import States.WA.Code.T82.Index
+import States.WA.Code.T82.R0
+import States.WA.Code.T82.R1
+import States.WA.Code.T82.R2
+import States.WA.Code.T82.R3
+import States.WA.Code.T82.S0
+import States.WA.Code.T82.S1
+import States.WA.Code.T82.S2
+import States.WA.Code.T82.S3
+import States.WA.Code.T82.S4
+import States.WA.Code.T82.S5
+import States.WA.Code.T82.S6
+import States.WA.Code.T82.S7

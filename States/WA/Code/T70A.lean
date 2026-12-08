@@ -1,0 +1,10 @@
+import States.WA.Code.T70A.C0
+import States.WA.Code.T70A.Index
+import States.WA.Code.T70A.R0
+import States.WA.Code.T70A.R1
+import States.WA.Code.T70A.R2
+import States.WA.Code.T70A.S0
+import States.WA.Code.T70A.S1
+import States.WA.Code.T70A.S2
+import States.WA.Code.T70A.S3
+import States.WA.Code.T70A.S4

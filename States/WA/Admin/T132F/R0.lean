@@ -1,0 +1,127 @@
+import States.WA.Admin.T10.S0
+import States.WA.Admin.T131.S0
+import States.WA.Admin.T132F.S0
+import States.WA.Admin.T197.S0
+import States.WA.Admin.T44.S0
+import States.WA.Code.T10.S3
+import States.WA.Code.T26.S3
+import States.WA.Code.T28B.S0
+import States.WA.Code.T28B.S4
+import States.WA.Code.T34.S0
+import States.WA.Code.T42.S1
+import States.WA.Code.T42.S2
+import States.WA.Code.T46.S0
+import States.WA.Code.T5.S0
+import States.WA.Code.T9.S0
+
+namespace States.WA.Admin.T132F.Refs0
+open UsLaw States.WA.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s132F-01-010», "1", some 0⟩, ⟨States.WA.Code.T28B.«s28B.50.140», "", none⟩⟩,
+  ⟨⟨«s132F-01-010», "1", some 0⟩, ⟨States.WA.Code.T28B.«s28B.10.528», "", none⟩⟩,
+  ⟨⟨«s132F-01-010», "1", some 0⟩, ⟨States.WA.Code.T28B.«s28B.50.140», "14", some 15⟩⟩,
+  ⟨⟨«s132F-20-040», "3", some 2⟩, ⟨«s132F-20-050», "", none⟩⟩,
+  ⟨⟨«s132F-20-060», "", none⟩, ⟨«s132F-20-040», "", none⟩⟩,
+  ⟨⟨«s132F-20-070», "", none⟩, ⟨«s132F-20-040», "", none⟩⟩,
+  ⟨⟨«s132F-20-070», "2", some 1⟩, ⟨«s132F-20-040», "", none⟩⟩,
+  ⟨⟨«s132F-108-010», "", none⟩, ⟨States.WA.Code.T34.«s34.05.250», "", none⟩⟩,
+  ⟨⟨«s132F-108-030», "", none⟩, ⟨T10.«s10-08-170», "", none⟩⟩,
+  ⟨⟨«s132F-108-050», "", none⟩, ⟨States.WA.Code.T34.«s34.05.482», "", none⟩⟩,
+  ⟨⟨«s132F-108-090», "", none⟩, ⟨«s132F-108-070», "", none⟩⟩,
+  ⟨⟨«s132F-112-009», "", none⟩, ⟨«s132F-112-006», "", none⟩⟩,
+  ⟨⟨«s132F-112-012», "", none⟩, ⟨«s132F-112-009», "", none⟩⟩,
+  ⟨⟨«s132F-112-012», "", none⟩, ⟨«s132F-112-003», "", none⟩⟩,
+  ⟨⟨«s132F-112-015», "", none⟩, ⟨«s132F-112-003», "", none⟩⟩,
+  ⟨⟨«s132F-112-018», "", none⟩, ⟨«s132F-112-024», "", none⟩⟩,
+  ⟨⟨«s132F-112-018», "", none⟩, ⟨«s132F-112-036», "", none⟩⟩,
+  ⟨⟨«s132F-112-021», "", none⟩, ⟨«s132F-112-003», "", none⟩⟩,
+  ⟨⟨«s132F-112-054», "", none⟩, ⟨«s132F-112-048», "", none⟩⟩,
+  ⟨⟨«s132F-112-054», "", none⟩, ⟨«s132F-112-012», "", none⟩⟩,
+  ⟨⟨«s132F-112-057», "", none⟩, ⟨«s132F-112-003», "", none⟩⟩,
+  ⟨⟨«s132F-112-060», "", none⟩, ⟨«s132F-112-003», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "2", some 1⟩, ⟨States.WA.Code.T46.«s46.04.071», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "14", some 13⟩, ⟨States.WA.Code.T46.«s46.04.169», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "16", some 15⟩, ⟨States.WA.Code.T46.«s46.04.1695», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "24", some 23⟩, ⟨States.WA.Code.T46.«s46.04.304», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "25", some 24⟩, ⟨States.WA.Code.T46.«s46.04.320», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "26", some 25⟩, ⟨States.WA.Code.T46.«s46.04.330», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "39", some 38⟩, ⟨States.WA.Code.T46.«s46.04.590», "", none⟩⟩,
+  ⟨⟨«s132F-116-003», "40", some 39⟩, ⟨States.WA.Code.T46.«s46.04.670», "", none⟩⟩,
+  ⟨⟨«s132F-116-074», "2", some 1⟩, ⟨«s132F-108-050», "", none⟩⟩,
+  ⟨⟨«s132F-116-074», "2", some 1⟩, ⟨«s132F-116-074», "3", some 2⟩⟩,
+  ⟨⟨«s132F-116-074», "3", some 2⟩, ⟨«s132F-116-074», "4", some 3⟩⟩,
+  ⟨⟨«s132F-116-074», "4", some 3⟩, ⟨«s132F-116-074», "2", some 1⟩⟩,
+  ⟨⟨«s132F-116-074», "4", some 3⟩, ⟨«s132F-116-074», "3", some 2⟩⟩,
+  ⟨⟨«s132F-116-077», "", none⟩, ⟨«s132F-116-005», "", none⟩⟩,
+  ⟨⟨«s132F-121-005», "", none⟩, ⟨«s132F-121-110», "1", some 0⟩⟩,
+  ⟨⟨«s132F-121-010», "2", some 1⟩, ⟨T10.«s10-08-080», "", none⟩⟩,
+  ⟨⟨«s132F-121-020», "_1/a/ii", some 4⟩, ⟨States.WA.Code.T28B.«s28B.50.090», "", none⟩⟩,
+  ⟨⟨«s132F-121-035», "1", some 0⟩, ⟨«s132F-121-110», "15", some 47⟩⟩,
+  ⟨⟨«s132F-121-100», "1", some 0⟩, ⟨States.WA.Code.T28B.«s28B.50.140», "", none⟩⟩,
+  ⟨⟨«s132F-121-110», "2", some 1⟩, ⟨«s132F-121-280», "", none⟩⟩,
+  ⟨⟨«s132F-121-110», "2/b/vii", some 12⟩, ⟨«s132F-121-110», "21", some 55⟩⟩,
+  ⟨⟨«s132F-121-110», "14/b", some 44⟩, ⟨States.WA.Code.T9.«s9.41.050», "", none⟩⟩,
+  ⟨⟨«s132F-121-160», "1/e", some 5⟩, ⟨«s132F-121-240», "", none⟩⟩,
+  ⟨⟨«s132F-121-160», "4", some 15⟩, ⟨«s132F-121-250», "", none⟩⟩,
+  ⟨⟨«s132F-121-170», "4", some 3⟩, ⟨«s132F-121-250», "", none⟩⟩,
+  ⟨⟨«s132F-121-180», "1", some 0⟩, ⟨«s132F-108-020», "", none⟩⟩,
+  ⟨⟨«s132F-121-180», "5", some 9⟩, ⟨States.WA.Code.T34.«s34.05.425», "", none⟩⟩,
+  ⟨⟨«s132F-121-190», "3", some 2⟩, ⟨States.WA.Code.T34.«s34.05.434», "", none⟩⟩,
+  ⟨⟨«s132F-121-190», "3", some 2⟩, ⟨T10.«s10-08-040», "", none⟩⟩,
+  ⟨⟨«s132F-121-190», "3", some 2⟩, ⟨T10.«s10-08-045», "", none⟩⟩,
+  ⟨⟨«s132F-121-190», "9", some 10⟩, ⟨States.WA.Code.T34.«s34.05.455», "", none⟩⟩,
+  ⟨⟨«s132F-121-190», "11", some 12⟩, ⟨States.WA.Code.T34.«s34.05.482», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "1", some 0⟩, ⟨States.WA.Code.T34.«s34.05.440», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "2", some 3⟩, ⟨States.WA.Code.T34.«s34.05.449», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "2", some 3⟩, ⟨«s132F-108-070», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "2", some 3⟩, ⟨«s132F-108-080», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "3", some 4⟩, ⟨States.WA.Code.T34.«s34.05.449», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "3", some 4⟩, ⟨States.WA.Code.T34.«s34.05.476», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "3", some 4⟩, ⟨T10.«s10-08-190», "", none⟩⟩,
+  ⟨⟨«s132F-121-200», "6", some 7⟩, ⟨States.WA.Code.T34.«s34.05.452», "", none⟩⟩,
+  ⟨⟨«s132F-121-210», "2", some 1⟩, ⟨States.WA.Code.T34.«s34.05.461», "", none⟩⟩,
+  ⟨⟨«s132F-121-210», "2", some 1⟩, ⟨T10.«s10-08-210», "", none⟩⟩,
+  ⟨⟨«s132F-121-220», "1", some 0⟩, ⟨States.WA.Code.T34.«s34.05.461», "2", some 4⟩⟩,
+  ⟨⟨«s132F-121-220», "1", some 0⟩, ⟨States.WA.Code.T34.«s34.05.464», "", none⟩⟩,
+  ⟨⟨«s132F-121-220», "6", some 5⟩, ⟨States.WA.Code.T34.«s34.05.461», "", none⟩⟩,
+  ⟨⟨«s132F-121-220», "6", some 5⟩, ⟨States.WA.Code.T34.«s34.05.464», "", none⟩⟩,
+  ⟨⟨«s132F-121-220», "6", some 5⟩, ⟨States.WA.Code.T34.«s34.05.510», "", none⟩⟩,
+  ⟨⟨«s132F-121-270», "", none⟩, ⟨«s132F-121-110», "", none⟩⟩,
+  ⟨⟨«s132F-121-280», "", none⟩, ⟨States.WA.Code.T28B.«s28B.50.140», "13", some 14⟩⟩,
+  ⟨⟨«s132F-121-280», "4", some 7⟩, ⟨States.WA.Code.T10.«s10.99.020», "", none⟩⟩,
+  ⟨⟨«s132F-121-280», "4", some 7⟩, ⟨States.WA.Code.T26.«s26.55.010», "", none⟩⟩,
+  ⟨⟨«s132F-121-290», "3", some 5⟩, ⟨«s132F-121-110», "", none⟩⟩,
+  ⟨⟨«s132F-121-290», "3", some 5⟩, ⟨«s132F-121-290», "1/a", some 1⟩⟩,
+  ⟨⟨«s132F-121-310», "1", some 0⟩, ⟨«s132F-121-180», "", none⟩⟩,
+  ⟨⟨«s132F-121-320», "1", some 0⟩, ⟨«s132F-121-110», "", none⟩⟩,
+  ⟨⟨«s132F-121-330», "6/f", some 13⟩, ⟨States.WA.Code.T5.«s5.60.060», "", none⟩⟩,
+  ⟨⟨«s132F-121-340», "", none⟩, ⟨«s132F-121-210», "", none⟩⟩,
+  ⟨⟨«s132F-121-350», "6", some 5⟩, ⟨States.WA.Code.T34.«s34.05.542», "", none⟩⟩,
+  ⟨⟨«s132F-124-011», "", none⟩, ⟨«s132F-124-010», "", none⟩⟩,
+  ⟨⟨«s132F-126-040», "1", some 0⟩, ⟨States.WA.Code.T34.«s34.05.461», "2", some 4⟩⟩,
+  ⟨⟨«s132F-126-040», "1", some 0⟩, ⟨States.WA.Code.T34.«s34.05.464», "", none⟩⟩,
+  ⟨⟨«s132F-126-040», "5", some 4⟩, ⟨States.WA.Code.T34.«s34.05.461», "", none⟩⟩,
+  ⟨⟨«s132F-126-040», "5", some 4⟩, ⟨States.WA.Code.T34.«s34.05.464», "", none⟩⟩,
+  ⟨⟨«s132F-126-040», "5", some 4⟩, ⟨States.WA.Code.T34.«s34.05.510», "", none⟩⟩,
+  ⟨⟨«s132F-136-030», "4/b", some 5⟩, ⟨States.WA.Code.T9.«s9.41.050», "", none⟩⟩,
+  ⟨⟨«s132F-142-040», "2", some 1⟩, ⟨States.WA.Code.T42.«s42.30.050», "", none⟩⟩,
+  ⟨⟨«s132F-168-010», "1", some 0⟩, ⟨States.WA.Code.T28B.«s28B.50.040», "", none⟩⟩,
+  ⟨⟨«s132F-168-020», "1", some 0⟩, ⟨States.WA.Code.T42.«s42.56.070», "1", some 0⟩⟩,
+  ⟨⟨«s132F-168-020», "1", some 0⟩, ⟨States.WA.Code.T42.«s42.56.070», "2", some 1⟩⟩,
+  ⟨⟨«s132F-168-030», "2", some 1⟩, ⟨States.WA.Code.T42.«s42.56.070», "5", some 12⟩⟩,
+  ⟨⟨«s132F-168-030», "2", some 1⟩, ⟨«s132F-168-060», "", none⟩⟩,
+  ⟨⟨«s132F-168-040», "3", some 2⟩, ⟨States.WA.Code.T42.«s42.56.530», "", none⟩⟩,
+  ⟨⟨«s132F-168-040», "3", some 2⟩, ⟨T44.«s44-06-160», "", none⟩⟩,
+  ⟨⟨«s132F-168-040», "4", some 3⟩, ⟨States.WA.Code.T42.«s42.56.550», "", none⟩⟩,
+  ⟨⟨«s132F-168-050», "1", some 0⟩, ⟨States.WA.Code.T5.«s5.60.060», "2", some 1⟩⟩,
+  ⟨⟨«s132F-168-050», "4", some 3⟩, ⟨States.WA.Code.T42.«s42.56.540», "", none⟩⟩,
+  ⟨⟨«s132F-168-060», "2", some 1⟩, ⟨States.WA.Code.T42.«s42.56.120», "", none⟩⟩,
+  ⟨⟨«s132F-325-010», "1", some 0⟩, ⟨T131.«s131-24-030», "", none⟩⟩,
+  ⟨⟨«s132F-325-030», "1", some 0⟩, ⟨T197.«s197-11-330», "", none⟩⟩,
+  ⟨⟨«s132F-325-030», "2", some 1⟩, ⟨T197.«s197-11-305», "", none⟩⟩,
+  ⟨⟨«s132F-325-030», "2", some 1⟩, ⟨T197.«s197-11-315», "", none⟩⟩,
+  ⟨⟨«s132F-325-050», "", none⟩, ⟨T197.«s197-11-400», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.WA.Admin.T132F.Refs0

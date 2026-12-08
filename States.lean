@@ -20,3 +20,4 @@ import States.MT
 import States.ND
 import States.NC
 import States.VT
+import States.WA

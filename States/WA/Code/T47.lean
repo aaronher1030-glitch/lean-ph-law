@@ -1,0 +1,10 @@
+import States.WA.Code.T47.C0
+import States.WA.Code.T47.Index
+import States.WA.Code.T47.R0
+import States.WA.Code.T47.S0
+import States.WA.Code.T47.S1
+import States.WA.Code.T47.S2
+import States.WA.Code.T47.S3
+import States.WA.Code.T47.S4
+import States.WA.Code.T47.S5
+import States.WA.Code.T47.S6

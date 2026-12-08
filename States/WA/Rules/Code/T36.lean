@@ -1,0 +1,16 @@
+import States.WA.Rules.Code.T36.N0
+import States.WA.Rules.Code.T36.N1
+import States.WA.Rules.Code.T36.N10
+import States.WA.Rules.Code.T36.N11
+import States.WA.Rules.Code.T36.N12
+import States.WA.Rules.Code.T36.N13
+import States.WA.Rules.Code.T36.N14
+import States.WA.Rules.Code.T36.N15
+import States.WA.Rules.Code.T36.N2
+import States.WA.Rules.Code.T36.N3
+import States.WA.Rules.Code.T36.N4
+import States.WA.Rules.Code.T36.N5
+import States.WA.Rules.Code.T36.N6
+import States.WA.Rules.Code.T36.N7
+import States.WA.Rules.Code.T36.N8
+import States.WA.Rules.Code.T36.N9

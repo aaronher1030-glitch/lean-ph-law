@@ -1,0 +1,13 @@
+import States.WA.Code.T36.C0
+import States.WA.Code.T36.Index
+import States.WA.Code.T36.R0
+import States.WA.Code.T36.R1
+import States.WA.Code.T36.R2
+import States.WA.Code.T36.S0
+import States.WA.Code.T36.S1
+import States.WA.Code.T36.S2
+import States.WA.Code.T36.S3
+import States.WA.Code.T36.S4
+import States.WA.Code.T36.S5
+import States.WA.Code.T36.S6
+import States.WA.Code.T36.S7

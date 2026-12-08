@@ -1,0 +1,13 @@
+import States.WA.Rules.Code.T19.N0
+import States.WA.Rules.Code.T19.N1
+import States.WA.Rules.Code.T19.N10
+import States.WA.Rules.Code.T19.N11
+import States.WA.Rules.Code.T19.N12
+import States.WA.Rules.Code.T19.N2
+import States.WA.Rules.Code.T19.N3
+import States.WA.Rules.Code.T19.N4
+import States.WA.Rules.Code.T19.N5
+import States.WA.Rules.Code.T19.N6
+import States.WA.Rules.Code.T19.N7
+import States.WA.Rules.Code.T19.N8
+import States.WA.Rules.Code.T19.N9

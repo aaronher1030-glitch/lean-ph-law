@@ -1,0 +1,187 @@
+{
+ "state": "wa",
+ "name": "Washington",
+ "sections": 156772,
+ "sections_in_force": 105103,
+ "subdivisions": 702523,
+ "references_proved": 165365,
+ "references_section_level": 1283,
+ "rules": 303944,
+ "faults": 4426,
+ "by_family": {
+  "reference": 2590,
+  "structure": 21,
+  "text": 395,
+  "logic": 209,
+  "currency": 1211
+ },
+ "by_basis": {
+  "proved": 2435,
+  "mechanical": 439,
+  "reading": 1552
+ },
+ "rows": [
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "mechanical",
+   "count": 438
+  },
+  {
+   "family": "currency",
+   "kind": "expired",
+   "basis": "reading",
+   "count": 773
+  },
+  {
+   "family": "logic",
+   "kind": "circular",
+   "basis": "reading",
+   "count": 98
+  },
+  {
+   "family": "logic",
+   "kind": "conflictingDefinition",
+   "basis": "reading",
+   "count": 7
+  },
+  {
+   "family": "logic",
+   "kind": "contradiction",
+   "basis": "reading",
+   "count": 38
+  },
+  {
+   "family": "logic",
+   "kind": "impossibleCondition",
+   "basis": "reading",
+   "count": 18
+  },
+  {
+   "family": "logic",
+   "kind": "numericInconsistency",
+   "basis": "reading",
+   "count": 32
+  },
+  {
+   "family": "logic",
+   "kind": "undefinedTerm",
+   "basis": "reading",
+   "count": 16
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "proved",
+   "count": 388
+  },
+  {
+   "family": "reference",
+   "kind": "danglingRef",
+   "basis": "reading",
+   "count": 34
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "proved",
+   "count": 2029
+  },
+  {
+   "family": "reference",
+   "kind": "refToInactive",
+   "basis": "reading",
+   "count": 12
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "mechanical",
+   "count": 1
+  },
+  {
+   "family": "reference",
+   "kind": "wrongReference",
+   "basis": "reading",
+   "count": 126
+  },
+  {
+   "family": "structure",
+   "kind": "designationGap",
+   "basis": "proved",
+   "count": 7
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "proved",
+   "count": 6
+  },
+  {
+   "family": "structure",
+   "kind": "duplicateDesignation",
+   "basis": "reading",
+   "count": 3
+  },
+  {
+   "family": "structure",
+   "kind": "unbalancedParens",
+   "basis": "proved",
+   "count": 5
+  },
+  {
+   "family": "text",
+   "kind": "missingWord",
+   "basis": "reading",
+   "count": 61
+  },
+  {
+   "family": "text",
+   "kind": "punctuation",
+   "basis": "reading",
+   "count": 20
+  },
+  {
+   "family": "text",
+   "kind": "typo",
+   "basis": "reading",
+   "count": 314
+  }
+ ],
+ "sources": [
+  {
+   "corpus": "code",
+   "url": "https://lawfilesext.leg.wa.gov/law/RCWPDF/",
+   "format": "pdf",
+   "fetched": "2026-12-07",
+   "current_through": "2026 regular session (certified combined title files)",
+   "notes": "Revised Code of Washington, the Code Reviser's certified combined title files on the Legislature's file server (lawfilesext.leg.wa.gov/law/RCWPDF, one per title), text by pdftotext -layout; former sections from the Reviser's 2026 disposition table (RCWArchive/2026/pdf/Dispositions.pdf). app.leg.wa.gov is closed to automated reading by its robots.txt. No lexifina/united-states-washington-law repository exists."
+  },
+  {
+   "corpus": "const",
+   "url": "https://leg.wa.gov/state-laws-and-rules/washington-state-constitution/",
+   "format": "html",
+   "fetched": "2026-12-07",
+   "current_through": "Amendment 110",
+   "notes": "Constitution of the State of Washington, the Legislature's pages, one per article"
+  },
+  {
+   "corpus": "admin",
+   "url": "https://lawfilesext.leg.wa.gov/law/WACPDF/",
+   "format": "pdf",
+   "fetched": "2026-12-08",
+   "current_through": "2026-12-08 (each chapter's certified combined file)",
+   "notes": "Washington Administrative Code, the Code Reviser's certified combined chapter files (lawfilesext.leg.wa.gov/law/WACPDF, one per chapter); former sections from each chapter's disposition table"
+  }
+ ],
+ "gaps": [
+  {
+   "corpus": "code",
+   "why": "chapters 29A.76C and 44.07F (congressional and legislative district descriptions) are printed as the Code Reviser's material, not as sections; not modelled"
+  },
+  {
+   "corpus": "admin",
+   "why": "chapter 237-990 (the appendix of geographic names determined by the board) is a table printed without sections; chapters 296-134 and 332-26 hold only a note; not modelled"
+  }
+ ]
+}
