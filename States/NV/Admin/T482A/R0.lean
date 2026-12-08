@@ -1,0 +1,72 @@
+import States.NV.Admin.T482A.S0
+import States.NV.Code.T425.S0
+import States.NV.Code.T482A.S0
+import States.NV.Code.T485.S0
+
+namespace States.NV.Admin.T482A.Refs0
+open UsLaw States.NV.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s482A.001», "", none⟩, ⟨«s482A.005», "", none⟩⟩,
+  ⟨⟨«s482A.001», "", none⟩, ⟨«s482A.015», "", none⟩⟩,
+  ⟨⟨«s482A.001», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.005», "", none⟩, ⟨«s482A.220», "", none⟩⟩,
+  ⟨⟨«s482A.005», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.015», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.020», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.020», "", none⟩, ⟨States.NV.Code.T482A.«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.050», "2/a", some 2⟩, ⟨States.NV.Code.T485.«s485.185», "", none⟩⟩,
+  ⟨⟨«s482A.050», "2/a", some 2⟩, ⟨States.NV.Code.T485.«s485.186», "", none⟩⟩,
+  ⟨⟨«s482A.050», "2/b", some 3⟩, ⟨«s482A.050», "3", some 7⟩⟩,
+  ⟨⟨«s482A.050», "3", some 7⟩, ⟨«s482A.050», "2", some 1⟩⟩,
+  ⟨⟨«s482A.050», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.060», "2", some 3⟩, ⟨«s482A.060», "1", some 0⟩⟩,
+  ⟨⟨«s482A.060», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.104», "1", some 0⟩, ⟨«s482A.110», "", none⟩⟩,
+  ⟨⟨«s482A.104», "3/b", some 6⟩, ⟨States.NV.Code.T482A.«s482A.070», "", none⟩⟩,
+  ⟨⟨«s482A.104», "3/b", some 6⟩, ⟨States.NV.Code.T482A.«s482A.080», "", none⟩⟩,
+  ⟨⟨«s482A.104», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.110», "1", some 0⟩, ⟨States.NV.Code.T482A.«s482A.060», "", none⟩⟩,
+  ⟨⟨«s482A.110», "1/b", some 2⟩, ⟨States.NV.Code.T482A.«s482A.070», "", none⟩⟩,
+  ⟨⟨«s482A.110», "1/b", some 2⟩, ⟨States.NV.Code.T482A.«s482A.080», "", none⟩⟩,
+  ⟨⟨«s482A.110», "3/a", some 5⟩, ⟨States.NV.Code.T482A.«s482A.095», "", none⟩⟩,
+  ⟨⟨«s482A.110», "", none⟩, ⟨States.NV.Code.T482A.«s482A.095», "", none⟩⟩,
+  ⟨⟨«s482A.110», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.200», "", none⟩, ⟨«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.200», "", none⟩, ⟨«s482A.220», "", none⟩⟩,
+  ⟨⟨«s482A.200», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.210», "2", some 1⟩, ⟨«s482A.104», "3", some 4⟩⟩,
+  ⟨⟨«s482A.210», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.220», "5", some 4⟩, ⟨«s482A.104», "3", some 4⟩⟩,
+  ⟨⟨«s482A.220», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.230», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.240», "3", some 2⟩, ⟨«s482A.240», "2", some 1⟩⟩,
+  ⟨⟨«s482A.240», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.250», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.260», "1/a", some 1⟩, ⟨«s482A.230», "", none⟩⟩,
+  ⟨⟨«s482A.260», "1/f", some 6⟩, ⟨«s482A.240», "", none⟩⟩,
+  ⟨⟨«s482A.260», "1/g", some 7⟩, ⟨«s482A.250», "", none⟩⟩,
+  ⟨⟨«s482A.260», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.270», "5", some 6⟩, ⟨«s482A.270», "4", some 3⟩⟩,
+  ⟨⟨«s482A.270», "6", some 7⟩, ⟨«s482A.270», "1", some 0⟩⟩,
+  ⟨⟨«s482A.270», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.280», "1", some 0⟩, ⟨«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.280», "1", some 0⟩, ⟨States.NV.Code.T425.«s425.520», "", none⟩⟩,
+  ⟨⟨«s482A.280», "2", some 1⟩, ⟨«s482A.280», "1", some 0⟩⟩,
+  ⟨⟨«s482A.280», "3", some 4⟩, ⟨«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.280», "3/a", some 5⟩, ⟨«s482A.280», "1", some 0⟩⟩,
+  ⟨⟨«s482A.280», "3/b", some 6⟩, ⟨«s482A.280», "1", some 0⟩⟩,
+  ⟨⟨«s482A.280», "4", some 7⟩, ⟨«s482A.280», "1", some 0⟩⟩,
+  ⟨⟨«s482A.280», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩,
+  ⟨⟨«s482A.290», "1", some 0⟩, ⟨States.NV.Code.T425.«s425.540», "", none⟩⟩,
+  ⟨⟨«s482A.290», "1", some 0⟩, ⟨«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.290», "1", some 0⟩, ⟨States.NV.Code.T425.«s425.550», "", none⟩⟩,
+  ⟨⟨«s482A.290», "1", some 0⟩, ⟨States.NV.Code.T425.«s425.560», "", none⟩⟩,
+  ⟨⟨«s482A.290», "2", some 1⟩, ⟨«s482A.200», "", none⟩⟩,
+  ⟨⟨«s482A.290», "2", some 1⟩, ⟨States.NV.Code.T425.«s425.540», "", none⟩⟩,
+  ⟨⟨«s482A.290», "2", some 1⟩, ⟨States.NV.Code.T425.«s425.550», "", none⟩⟩,
+  ⟨⟨«s482A.290», "2", some 1⟩, ⟨States.NV.Code.T425.«s425.560», "", none⟩⟩,
+  ⟨⟨«s482A.290», "", none⟩, ⟨States.NV.Code.T482A.«s482A.100», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.NV.Admin.T482A.Refs0

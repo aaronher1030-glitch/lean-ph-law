@@ -1,0 +1,93 @@
+{
+ "structure_rederived": {
+  "sections": 80007,
+  "agree": 80004,
+  "share": 1.0,
+  "examples": [
+   "/us/nv/code/t104/s104.9102",
+   "/us/nv/admin/t477/s477.281",
+   "/us/nv/admin/t445B/s445B.816"
+  ]
+ },
+ "quote_fidelity": {
+  "share": null
+ },
+ "broken_references": {
+  "ref-to-inactive": {
+   "candidates": 203,
+   "judged_fault": 188
+  },
+  "dangling-ref": {
+   "candidates": 357,
+   "judged_fault": 306
+  }
+ },
+ "deadlines_passed": {
+  "candidates": 45,
+  "judged": {
+   "intended": 15,
+   "fault": 12,
+   "misread": 1,
+   "not judged": 17
+  }
+ },
+ "reference_cycles": {
+  "mutual_pairs": 3522,
+  "examples": [
+   [
+    "/us/nv/admin/t116A/s116A.137",
+    "/us/nv/admin/t116A/s116A.138"
+   ],
+   [
+    "/us/nv/admin/t116A/s116A.155",
+    "/us/nv/admin/t116A/s116A.160"
+   ],
+   [
+    "/us/nv/admin/t116A/s116A.230",
+    "/us/nv/admin/t116A/s116A.232"
+   ],
+   [
+    "/us/nv/admin/t127/s127.495",
+    "/us/nv/admin/t127/s127.500"
+   ],
+   [
+    "/us/nv/admin/t180/s180.320",
+    "/us/nv/admin/t180/s180.550"
+   ],
+   [
+    "/us/nv/admin/t213/s213.512",
+    "/us/nv/admin/t213/s213.516"
+   ],
+   [
+    "/us/nv/admin/t213/s213.514",
+    "/us/nv/admin/t213/s213.516"
+   ],
+   [
+    "/us/nv/admin/t213/s213.516",
+    "/us/nv/admin/t213/s213.518"
+   ],
+   [
+    "/us/nv/admin/t228/s228.110",
+    "/us/nv/admin/t228/s228.112"
+   ],
+   [
+    "/us/nv/admin/t228/s228.110",
+    "/us/nv/admin/t228/s228.114"
+   ]
+  ]
+ },
+ "uncited": {
+  "sections": 51478,
+  "share": 0.6434
+ },
+ "proof_mutations": {
+  "written": 40,
+  "file": "build/nv/mutations/Mutations.lean",
+  "expect": "every example fails to check",
+  "run": "done",
+  "rejected": 40,
+  "of": 40,
+  "when": "2026-12-08",
+  "where": "lake env lean Mutations.lean after lake build States.NV with Faults and Rules in RAM (8047 jobs)"
+ }
+}

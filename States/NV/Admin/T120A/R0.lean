@@ -1,0 +1,70 @@
+import States.NV.Admin.T120A.S0
+import States.NV.Code.T120A.S0
+import States.NV.Code.T353.S0
+import States.NV.Code.T663.S0
+
+namespace States.NV.Admin.T120A.Refs0
+open UsLaw States.NV.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s120A.003», "", none⟩, ⟨«s120A.006», "", none⟩⟩,
+  ⟨⟨«s120A.003», "", none⟩, ⟨«s120A.009», "", none⟩⟩,
+  ⟨⟨«s120A.003», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.006», "", none⟩, ⟨States.NV.Code.T120A.«s120A.690», "", none⟩⟩,
+  ⟨⟨«s120A.006», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.009», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.015», "", none⟩, ⟨States.NV.Code.T120A.«s120A.730», "", none⟩⟩,
+  ⟨⟨«s120A.015», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.020», "1", some 0⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.020», "2", some 4⟩, ⟨«s120A.020», "1", some 0⟩⟩,
+  ⟨⟨«s120A.020», "2/c", some 7⟩, ⟨«s120A.020», "2/a", some 5⟩⟩,
+  ⟨⟨«s120A.020», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.020», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.025», "", none⟩, ⟨«s120A.020», "", none⟩⟩,
+  ⟨⟨«s120A.025», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.025», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.035», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.035», "", none⟩, ⟨States.NV.Code.T120A.«s120A.690», "", none⟩⟩,
+  ⟨⟨«s120A.040», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.040», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.045», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.045», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.050», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.050», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.060», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.060», "", none⟩, ⟨States.NV.Code.T120A.«s120A.640», "", none⟩⟩,
+  ⟨⟨«s120A.060», "", none⟩, ⟨States.NV.Code.T120A.«s120A.740», "", none⟩⟩,
+  ⟨⟨«s120A.065», "1", some 0⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.065», "2", some 1⟩, ⟨«s120A.065», "1", some 0⟩⟩,
+  ⟨⟨«s120A.065», "3", some 9⟩, ⟨«s120A.065», "5", some 30⟩⟩,
+  ⟨⟨«s120A.065», "4", some 22⟩, ⟨«s120A.065», "5", some 30⟩⟩,
+  ⟨⟨«s120A.065», "5", some 30⟩, ⟨«s120A.065», "3", some 9⟩⟩,
+  ⟨⟨«s120A.065», "5", some 30⟩, ⟨«s120A.065», "4", some 22⟩⟩,
+  ⟨⟨«s120A.065», "6", some 33⟩, ⟨States.NV.Code.T120A.«s120A.550», "", none⟩⟩,
+  ⟨⟨«s120A.065», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.065», "", none⟩, ⟨States.NV.Code.T120A.«s120A.550», "", none⟩⟩,
+  ⟨⟨«s120A.065», "", none⟩, ⟨States.NV.Code.T120A.«s120A.690», "", none⟩⟩,
+  ⟨⟨«s120A.070», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.080», "1", some 0⟩, ⟨States.NV.Code.T663.«s663.085», "", none⟩⟩,
+  ⟨⟨«s120A.080», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.080», "", none⟩, ⟨States.NV.Code.T120A.«s120A.510», "", none⟩⟩,
+  ⟨⟨«s120A.090», "1", some 0⟩, ⟨States.NV.Code.T120A.«s120A.500», "3", some 28⟩⟩,
+  ⟨⟨«s120A.090», "1/b", some 4⟩, ⟨«s120A.090», "1/a", some 1⟩⟩,
+  ⟨⟨«s120A.090», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.090», "", none⟩, ⟨States.NV.Code.T120A.«s120A.500», "", none⟩⟩,
+  ⟨⟨«s120A.100», "1", some 0⟩, ⟨States.NV.Code.T120A.«s120A.640», "", none⟩⟩,
+  ⟨⟨«s120A.100», "2", some 1⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.100», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.100», "", none⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.100», "", none⟩, ⟨States.NV.Code.T120A.«s120A.640», "", none⟩⟩,
+  ⟨⟨«s120A.110», "2", some 1⟩, ⟨States.NV.Code.T353.«s353.1467», "", none⟩⟩,
+  ⟨⟨«s120A.110», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.110», "", none⟩, ⟨States.NV.Code.T120A.«s120A.570», "", none⟩⟩,
+  ⟨⟨«s120A.120», "1", some 0⟩, ⟨States.NV.Code.T120A.«s120A.730», "", none⟩⟩,
+  ⟨⟨«s120A.120», "2", some 1⟩, ⟨«s120A.120», "3", some 4⟩⟩,
+  ⟨⟨«s120A.120», "3/a/1", some 6⟩, ⟨States.NV.Code.T120A.«s120A.560», "", none⟩⟩,
+  ⟨⟨«s120A.120», "", none⟩, ⟨States.NV.Code.T120A.«s120A.140», "", none⟩⟩,
+  ⟨⟨«s120A.120», "", none⟩, ⟨States.NV.Code.T120A.«s120A.730», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.NV.Admin.T120A.Refs0

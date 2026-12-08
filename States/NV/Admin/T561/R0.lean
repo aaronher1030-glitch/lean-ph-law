@@ -1,0 +1,68 @@
+import States.NV.Admin.T561.S0
+import States.NV.Code.T233B.S0
+import States.NV.Code.T561.S0
+
+namespace States.NV.Admin.T561.Refs0
+open UsLaw States.NV.Admin
+
+noncomputable def r0 : List Ref := [
+  ⟨⟨«s561.200», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.300», "", none⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.300», "", none⟩, ⟨«s561.310», "", none⟩⟩,
+  ⟨⟨«s561.300», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.310», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.320», "", none⟩, ⟨States.NV.Code.T233B.«s233B.032», "", none⟩⟩,
+  ⟨⟨«s561.320», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.330», "", none⟩, ⟨States.NV.Code.T233B.«s233B.121», "", none⟩⟩,
+  ⟨⟨«s561.330», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.340», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.350», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.360», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.370», "", none⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.370», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.380», "1", some 0⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.380», "2", some 1⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.380», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.390», "1", some 0⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.390», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.400», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.410», "", none⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.410», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.420», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.430», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.440», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.450», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.460», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.470», "1", some 0⟩, ⟨States.NV.Code.T233B.«s233B.124», "", none⟩⟩,
+  ⟨⟨«s561.470», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.480», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.490», "1/b", some 2⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.490», "2/b", some 6⟩, ⟨«s561.500», "", none⟩⟩,
+  ⟨⟨«s561.490», "2/c", some 7⟩, ⟨«s561.300», "", none⟩⟩,
+  ⟨⟨«s561.490», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.500», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.510», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.520», "1", some 0⟩, ⟨States.NV.Code.T561.«s561.146», "", none⟩⟩,
+  ⟨⟨«s561.520», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.520», "", none⟩, ⟨States.NV.Code.T561.«s561.146», "", none⟩⟩,
+  ⟨⟨«s561.530», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.540», "1/h", some 8⟩, ⟨«s561.540», "1/f", some 6⟩⟩,
+  ⟨⟨«s561.540», "1/h", some 8⟩, ⟨«s561.540», "1/g", some 7⟩⟩,
+  ⟨⟨«s561.540», "2", some 13⟩, ⟨«s561.540», "1/f", some 6⟩⟩,
+  ⟨⟨«s561.540», "2", some 13⟩, ⟨«s561.540», "1/g", some 7⟩⟩,
+  ⟨⟨«s561.540», "2", some 13⟩, ⟨«s561.540», "1/h", some 8⟩⟩,
+  ⟨⟨«s561.540», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.550», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.560», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.570», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.580», "", none⟩, ⟨States.NV.Code.T561.«s561.105», "", none⟩⟩,
+  ⟨⟨«s561.600», "1", some 0⟩, ⟨States.NV.Code.T561.«s561.153», "", none⟩⟩,
+  ⟨⟨«s561.600», "1", some 0⟩, ⟨«s561.600», "3", some 2⟩⟩,
+  ⟨⟨«s561.600», "2", some 1⟩, ⟨«s561.600», "1", some 0⟩⟩,
+  ⟨⟨«s561.600», "3", some 2⟩, ⟨«s561.600», "1", some 0⟩⟩,
+  ⟨⟨«s561.600», "", none⟩, ⟨States.NV.Code.T561.«s561.153», "", none⟩⟩,
+  ⟨⟨«s561.610», "", none⟩, ⟨States.NV.Code.T561.«s561.153», "", none⟩⟩,
+  ⟨⟨«s561.610», "", none⟩, ⟨States.NV.Code.T561.«s561.315», "", none⟩⟩]
+theorem r0_ok : r0.all Ref.ok = true := by decide +kernel
+
+end States.NV.Admin.T561.Refs0
