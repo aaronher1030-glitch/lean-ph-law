@@ -15,11 +15,14 @@ import UsLaw.Cfr.T42.S13
 import UsLaw.Cfr.T6.S0
 import UsLaw.Cfr.T7.S21
 import UsLaw.Cfr.T7.S28
+import UsLaw.Cfr.T7.S43
+import UsLaw.Cfr.T7.S54
 import UsLaw.Cfr.T8.S0
 import UsLaw.Cfr.T8.S1
 import UsLaw.Cfr.T8.S2
 import UsLaw.Cfr.T8.S3
 import UsLaw.Usc.T7.S10
+import UsLaw.Usc.T7.S8
 import UsLaw.Usc.T7.S9
 import UsLaw.Usc.T8.S0
 import UsLaw.Usc.T8.S1
@@ -28,6 +31,10 @@ import UsLaw.Usc.T8.S2
 namespace UsLaw.Faults.Cfr.RefToInactive.F68
 open UsLaw
 
+/-- /us/cfr/t7/s980.1/g: 7 U.S.C. 608e was repealed; section 8e is codified at 7 U.S.C. 608e-1. -/
+noncomputable def f_2e99082961e9 : Fault := { id := "2e99082961e9", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s980.1», "g", some 18⟩, words := "7 U.S.C. 608e", evidence := .inactive UsLaw.Usc.T7.«s608e» "", note := "7 U.S.C. 608e was repealed; section 8e is codified at 7 U.S.C. 608e-1." }
+/-- /us/cfr/t7/s600.1: authority cites a statute section the Code marks transferred -/
+noncomputable def f_5d09d2e87443 : Fault := { id := "5d09d2e87443", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s600.1», "", none⟩, words := "7 U.S.C. 6962", evidence := .inactive UsLaw.Usc.T7.«s6962» "", note := "authority cites a statute section the Code marks transferred", authorityNote := true }
 /-- /us/cfr/t7/s2.21/a/1/clxv: cites a section the Code lists as repealed -/
 noncomputable def f_bad2e54e5f4a : Fault := { id := "bad2e54e5f4a", kind := .refToInactive, site := ⟨UsLaw.Cfr.T7.«s2.21», "a/1/clxv", some 92⟩, words := "7 U.S.C. 7671", evidence := .inactive UsLaw.Usc.T7.«s7671» "", note := "cites a section the Code lists as repealed" }
 /-- /us/cfr/t7/s2.22/a/2/xxxv: Live delegation citing repealed 7 U.S.C. 7761. -/
@@ -140,16 +147,16 @@ noncomputable def f_85d152ac9dd0 : Fault := { id := "85d152ac9dd0", kind := .ref
 noncomputable def f_4c5b21559760 : Fault := { id := "4c5b21559760", kind := .refToInactive, site := ⟨UsLaw.Cfr.T8.«s349.1», "", none⟩, words := "8 U.S.C. 801, 1946", evidence := .inactive UsLaw.Usc.T8.«s801» "", note := "authority cites a statute section the Code marks repealed", authorityNote := true }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315, f_77099d0a9393, f_860045565b0e].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f, f_f3a56d30cdba, f_02e3cbd61b9f].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14, f_918f791a0b4e, f_bca03334ee30].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d, f_28a61c1d6da1, f_d0ed4f652ac6].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10, f_fd50b94a3752, f_d5506861491b].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315, f_77099d0a9393, f_860045565b0e, f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f, f_f3a56d30cdba, f_02e3cbd61b9f, f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14, f_918f791a0b4e, f_bca03334ee30, f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d, f_28a61c1d6da1, f_d0ed4f652ac6, f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10, f_fd50b94a3752, f_d5506861491b, f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760]
+theorem ok0 : [f_2e99082961e9, f_5d09d2e87443, f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_77099d0a9393, f_860045565b0e, f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_f3a56d30cdba, f_02e3cbd61b9f, f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_918f791a0b4e, f_bca03334ee30, f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_28a61c1d6da1, f_d0ed4f652ac6, f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_fd50b94a3752, f_d5506861491b, f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_2e99082961e9, f_5d09d2e87443, f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315, f_77099d0a9393, f_860045565b0e, f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f, f_f3a56d30cdba, f_02e3cbd61b9f, f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14, f_918f791a0b4e, f_bca03334ee30, f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d, f_28a61c1d6da1, f_d0ed4f652ac6, f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10, f_fd50b94a3752, f_d5506861491b, f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315, f_77099d0a9393, f_860045565b0e, f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f, f_f3a56d30cdba, f_02e3cbd61b9f, f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14, f_918f791a0b4e, f_bca03334ee30, f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d, f_28a61c1d6da1, f_d0ed4f652ac6, f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10, f_fd50b94a3752, f_d5506861491b, f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_2e99082961e9, f_5d09d2e87443, f_bad2e54e5f4a, f_d0ac3a7579ab, f_51c361260c16, f_b54ad75c1971, f_3cadc0f48f66, f_e797dbd3c043, f_0024425eb21e, f_e273f9f80315, f_77099d0a9393, f_860045565b0e, f_cb071b6abe01, f_e6743584005d, f_b0231ab5fd13, f_68ad32280df7, f_27282f828456, f_c31d95efcc63, f_02f2f8db7b2d, f_19f06a210d3f, f_f3a56d30cdba, f_02e3cbd61b9f, f_d6ae45436940, f_edc958a888b6, f_f3070b8df42a, f_43a7e5000a77, f_4c1fa49c6538, f_7a4c448d13ce, f_25beed40877d, f_32ed7cc1fc14, f_918f791a0b4e, f_bca03334ee30, f_ac0be21b1c04, f_62d2c77e51bb, f_26161a881e71, f_177c3ab0eb0c, f_aa671f262b26, f_73c3e711da74, f_2696bd81c5f7, f_407678f2ad2d, f_28a61c1d6da1, f_d0ed4f652ac6, f_787cedba9f47, f_9e40ca7f3d36, f_f62fcc636616, f_e0b9d503d1e4, f_98bb07ec4a4e, f_46e60986f815, f_b77859538152, f_3c8b65e9df10, f_fd50b94a3752, f_d5506861491b, f_71a939c35305, f_1647983ef778, f_864d445d422d, f_85d152ac9dd0, f_4c5b21559760].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.RefToInactive.F68

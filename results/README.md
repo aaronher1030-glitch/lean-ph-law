@@ -7,15 +7,15 @@ Every fault found in the build, with how it is known: the full list in six forma
 <!-- files:start -->
 | File | Holds | Rows |
 |---|---|---|
-| [faults.csv](faults.csv) / .jsonl / .json / .parquet / .xlsx / .sqlite | every fault | 65,288 |
-| [by-family/reference.csv](by-family/reference.csv) / .jsonl | reference faults | 33,991 |
-| [by-family/numbering.csv](by-family/numbering.csv) / .jsonl | numbering faults | 311 |
-| [by-family/wording.csv](by-family/wording.csv) / .jsonl | wording faults | 21,777 |
+| [faults.csv](faults.csv) / .jsonl / .json / .parquet / .xlsx / .sqlite | every fault | 65,233 |
+| [by-family/reference.csv](by-family/reference.csv) / .jsonl | reference faults | 33,989 |
+| [by-family/numbering.csv](by-family/numbering.csv) / .jsonl | numbering faults | 263 |
+| [by-family/wording.csv](by-family/wording.csv) / .jsonl | wording faults | 21,772 |
 | [by-family/logic.csv](by-family/logic.csv) / .jsonl | logic faults | 1,516 |
 | [by-family/outdated.csv](by-family/outdated.csv) / .jsonl | outdated faults | 7,693 |
-| [mechanical.csv](mechanical.csv) / .jsonl | proved, or found mechanically | 33,776 |
+| [mechanical.csv](mechanical.csv) / .jsonl | proved, or found mechanically | 33,726 |
 | [logical.csv](logical.csv) / .jsonl | logic faults | 1,516 |
-| [proved.csv](proved.csv) / .jsonl | proved in Lean | 26,199 |
+| [proved.csv](proved.csv) / .jsonl | proved in Lean | 26,188 |
 | [summary.json](summary.json) / .csv | counts by family, kind and basis | 37 |
 <!-- files:end -->
 

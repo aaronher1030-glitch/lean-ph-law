@@ -5,32 +5,17 @@ import UsLaw.Cfr.T46.S15
 import UsLaw.Cfr.T46.S16
 import UsLaw.Cfr.T46.S17
 import UsLaw.Cfr.T46.S18
-import UsLaw.Cfr.T46.S2
 import UsLaw.Cfr.T46.S20
-import UsLaw.Cfr.T46.S24
 import UsLaw.Cfr.T46.S26
-import UsLaw.Cfr.T46.S3
-import UsLaw.Cfr.T46.S7
 import UsLaw.Cfr.T46.S8
 import UsLaw.Cfr.T46.S9
 import UsLaw.Cfr.T47.S0
+import UsLaw.Cfr.T47.S10
 import UsLaw.Cfr.T47.S5
 
 namespace UsLaw.Faults.Cfr.DanglingRef.F45
 open UsLaw
 
-/-- Words quoted from the official text, one line a paragraph. -/
-noncomputable def x_2985aa919951 : List (List Char) := lines! ["(a) General. The enclosure for each motor controller or motor-control center must meet either NEMA ICS 2 and NEMA ICS 2.3, or Table 1 of IEC 60092-201:2019 (all incorporated by reference; see § 110.10-1 of this subchapter), as appropriate, for the location where it is installed. In addition, each such enclosure in a hazardous location must meet the requirements of subpart 111.105 of this part. NEMA ICS 2.4 (incorporated by reference; see § 110.10-1 of this subchapter) provides guidance on the differences between devices meeting NEMA and those meeting IEC for motor service.", "(b) Low-voltage release. Each motor controller for a fire pump, elevator, steering gear, or auxiliary that is vital to the vessel's propulsion system, except a motor controller for a vital propulsion auxiliary which can be restarted from a central control station, must have low-voltage release if automatic restart after a voltage failure or its resumption to operation is not hazardous. If automatic restart is hazardous, the motor controller must have low-voltage protection. Motor controllers for other motors must not have low-voltage release unless the starting current and the short-time sustained current of the additional low-voltage release load is within the capacity of one ship's service generator. Automatic sequential starting of low-voltage release controllers is acceptable to meet this paragraph.", "(c) Low-voltage protection. Each motor controller must have low-voltage protection, except for the following motor controllers:", "(1) A motor controller that has low-voltage release under paragraph (b) of this section.", "(2) A motor controller for a motor of less than 2 horsepower (1.5 kW).", "(d) Identification of controllers. (1) Each motor controller and motor control center must be marked externally with the following information:", "(i) Manufacturer's name or identification.", "(ii) Voltage.", "(iii) Number of phases.", "(iv) Current.", "(v) kW (Horsepower).", "(vi) Identification of motor being controlled.", "(vii) Current rating of trip setting.", "(2) Each controller must be provided with heat durable and permanent elementary wiring/schematic diagrams of the controller located on the door interior."]
-/-- /us/cfr/t46/s62.50-30/k/3: Section 111.70-3 only has paragraphs (a) through (d); paragraph (g) does not exist. -/
-noncomputable def f_8dda2828776b : Fault := { id := "8dda2828776b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s62.50-30», "k/3", some 22⟩, words := "§ 111.70-3(g) of this chapter", evidence := .missingWords UsLaw.Cfr.T46.«s111.70-3» "g" "" ['g'] x_2985aa919951, note := "Section 111.70-3 only has paragraphs (a) through (d); paragraph (g) does not exist." }
-/-- Words quoted from the official text, one line a paragraph. -/
-noncomputable def x_6199d83e0b4f : List (List Char) := lines! ["(a) General. An applicant for any STCW endorsement must hold the appropriate national endorsement, unless otherwise specified. The Coast Guard will issue an STCW endorsement to qualified applicants for any of the following ratings or qualifications:", "(1) Able Seafarer-Deck.", "(2) Ratings Forming Part of a Navigational Watch (RFPNW).", "(3) Able Seafarer-Engine.", "(4) Ratings Forming Part of an Engineering Watch in a manned engineroom or designated to perform duties in a periodically unmanned engineroom (RFPEW).", "(5) Electro-technical Rating on vessels powered by main propulsion machinery of 750 kW/1,000 HP or more.", "(6) Proficiency in Survival Craft and Rescue Boats, other than Fast Rescue Boats (PSC).", "(7) Proficiency in Survival Craft and Rescue Boats, other than lifeboats and Fast Rescue Boats (PSC-Limited).", "(8) Proficiency in Fast Rescue Boats.", "(9) Medical First-aid Provider.", "(10) Person in Charge of Medical Care.", "(11) GMDSS At-sea Maintainer.", "(12) Vessel Personnel with Designated Security Duties.", "(13) Security Awareness.", "(b) Standard of competence. (1) The Coast Guard will accept one or more methods listed in the STCW Code to demonstrate meeting the standard of competence in this subpart. See Column 3, “Methods for demonstrating competence,” of the Tables of Competence in the STCW Code (incorporated by reference, see § 12.103 of this part). The Coast Guard will accept the following as evidence of meeting the standard of competence under each of these methods:", "(i) In-service experience: Documentation of successful completion of assessments, approved or accepted by the Coast Guard, and signed by a Qualified Assessor, deck or engineering, as appropriate.", "(ii) Training ship experience: Documentation of successful completion of an approved training program involving formal training and assessment onboard a training ship.", "(iii) Simulator training: Documentation of successful completion of training and assessment from a Coast Guard-approved course involving maritime simulation.", "(iv) Laboratory equipment training: Documentation of successful completion of training and assessments from an approved training course or completion certificate from an approved training school or facility.", "(v) Practical training or instruction:", "(A) Documentation of successful completion of assessment as part of structured/formal training or instruction provided by an organization or company as part of an accepted safety or quality management system; or", "(B) Documentation of successful completion of an approved training course from a school or facility.", "(vi) Specialist training: Documentation of successful completion of assessment as part of a company training or specialized training provided by a maritime or equipment specialist.", "(vii) Workshop skills training: Documentation of successful completion of assessments or completion certificate from an approved training program, school or facility.", "(viii) Training program: Documentation of successful completion of an approved training program.", "(ix) Practical demonstration and practical demonstration of competence: Documentation of successful completion of assessments approved or accepted by the Coast Guard.", "(x) Practical test and practical experience: Documentation of successful completion of assessments approved or accepted by the Coast Guard.", "(xi) Examination: Successful completion of a Coast Guard examination.", "(xii) Instruction or course: Documentation of successful completion of a course of instruction offered by an approved training school or facility.", "(2) Knowledge components may be documented by—", "(i) Successful completion of the Coast Guard examination for the associated rating endorsement;", "(ii) Successful completion of an approved course; or", "(iii) Successful completion of an approved program.", "(3) The Coast Guard will publish assessment guidelines that should be used to document assessments that demonstrate meeting the standard of competence, as required by paragraph (b)(1) of this section. Organizations may develop alternative assessment documentation for demonstrations of competence; however, such documentation must be approved by the Coast Guard prior to its use and submittal with an application."]
-/-- /us/cfr/t46/s12.615/a/3: 46 CFR 12.601 only has paragraphs (a) and (b), not (c). -/
-noncomputable def f_dda0c03d3131 : Fault := { id := "dda0c03d3131", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s12.615», "a/3", some 3⟩, words := "§ 12.601(c)", evidence := .missingWords UsLaw.Cfr.T46.«s12.601» "c" "" ['c'] x_6199d83e0b4f, note := "46 CFR 12.601 only has paragraphs (a) and (b), not (c)." }
-/-- Words quoted from the official text, one line a paragraph. -/
-noncomputable def x_f15f0f424b84 : List (List Char) := lines! ["(a) When table 1 references this section, a cargo containment system must have a cargo high level alarm meeting § 153.409 and one of the following additional systems:", "(1) A second high level (cargo overflow) alarm.", "(2) A system that automatically stops cargo flow to the tank (automatic shutdown system).", "(b) The high level alarm and the cargo overflow alarm or automatic shutdown system must:", "(1) Be independent of one-another; and", "(2) Operate on loss of power.", "(c) The cargo overflow alarm or the automatic shutdown system must operate early enough to:", "(1) Stop the loading operation before the cargo tank overflows; and", "(2) Avoid surge pressures that exceed the working pressure specified in § 153.294(b).", "(d) A tank overflow must be identified with the legend “TANK OVERFLOW ALARM” in lettering as specified for the warning sign in § 153.955.", "(e) A tank overflow alarm must be audible and visible in that part of the deck where the containment systems are located and at the point where cargo loading is controlled on the tankship.", "(f) The automatic shutdown system or tank overflow alarm must be able to be checked at the tank for proper operation (for example, by electrically simulating an overfill at the tank gauge connection).", "(g) In this section, “independent” as applied to two systems means that one system will operate with a failure of any part of the other system except high level power sources and electrical feeder panels. Conduit need not be independent; the control wiring for several independent systems may be carried in a single conduit."]
-/-- /us/cfr/t46/s153.409/d: 46 CFR 153.408(c) only has paragraphs (1) and (2), not (6). -/
-noncomputable def f_fec61901244c : Fault := { id := "fec61901244c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T46.«s153.409», "d", some 3⟩, words := "§ 153.408(c)(6)", evidence := .missingWords UsLaw.Cfr.T46.«s153.408» "c/6" "" ['6'] x_f15f0f424b84, note := "46 CFR 153.408(c) only has paragraphs (1) and (2), not (6)." }
 /-- Words quoted from the official text, one line a paragraph. -/
 noncomputable def x_3969c6a139fc : List (List Char) := lines! ["(a) Rocket type line-throwing appliances are approved by the Coast Guard under the procedures in subpart 159.005 of this chapter.", "(b) [Reserved]"]
 /-- /us/cfr/t46/s160.040-4/c: 46 CFR 160.040-7 has only paragraphs (a) and (b), no (c). -/
@@ -95,32 +80,38 @@ noncomputable def f_9d28deddd180 : Fault := { id := "9d28deddd180", kind := .dan
 noncomputable def x_f8d23052e9c3 : List (List Char) := lines! ["(a) Field offices are located throughout the United States. For the address and phone number of the closest office contact the Enforcement Bureau or see the U.S. Government Manual.", "(b) Protected field offices are located at the following geographical coordinates (coordinates are referenced to North American Datum 1983 (NAD83)): Allegan, Michigan, 42°36′20.1″ N. Latitude, 85°57′20.1″ W. Longitude Belfast, Maine, 44°26′42.3″ N. Latitude, 69°04′56.1″ W. Longitude Canandaigua, New York, 42°54′48.2″ N. Latitude, 77°15′57.9″ W. Longitude Douglas, Arizona, 31°30′02.3″ N. Latitude, 109°39′14.3″ W. Longitude Ferndale, Washington, 48°57′20.4″ N. Latitude, 122°33′17.6″ W. Longitude Grand Island, Nebraska, 40°55′21.0″ N. Latitude, 98°25′43.2″ W. Longitude Kenai, Alaska, 60°43′26.0″ N. Latitude, 151°20′15.0″ W. Longitude Kingsville, Texas, 27°26′30.1″ N. Latitude, 97°53′01.0″ W. Longitude Laurel, Maryland, 39°09′54.4″ N. Latitude, 76°49′15.9″ W. Longitude Livermore, California, 37°43′29.7″ N. Latitude, 121°45′15.8″ W. Longitude Powder Springs, Georgia, 33°51′44.4″ N. Latitude, 84°43′25.8″ W. Longitude Santa Isabel, Puerto Rico, 18°00′18.9″ N. Latitude, 66°22′30.6″ W. Longitude Vero Beach, Florida, 27°36′22.1″ N. Latitude, 80°38′05.2″ W. Longitude Waipahu, Hawaii, 21°22′33.6″ N. Latitude, 157°59′44.1″ W. Longitude"]
 /-- /us/cfr/t47/s25.203/g/1: 47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists. -/
 noncomputable def f_5a1ebdc49bb7 : Fault := { id := "5a1ebdc49bb7", kind := .danglingRef, site := ⟨UsLaw.Cfr.T47.«s25.203», "g/1", some 33⟩, words := "§ 0.121(c) of this chapter", evidence := .missingWords UsLaw.Cfr.T47.«s0.121» "c" "" ['c'] x_f8d23052e9c3, note := "47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists." }
+/-- /us/cfr/t47/s25.203/g/4: 47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists. -/
+noncomputable def f_b1a84603f478 : Fault := { id := "b1a84603f478", kind := .danglingRef, site := ⟨UsLaw.Cfr.T47.«s25.203», "g/4", some 40⟩, words := "§ 0.121(c) of this chapter", evidence := .missingWords UsLaw.Cfr.T47.«s0.121» "c" "" ['c'] x_f8d23052e9c3, note := "47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists." }
+/-- /us/cfr/t47/s73.1030/c/1: 47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists. -/
+noncomputable def f_60a9e4d3cb8a : Fault := { id := "60a9e4d3cb8a", kind := .danglingRef, site := ⟨UsLaw.Cfr.T47.«s73.1030», "c/1", some 14⟩, words := "§ 0.121(c)", evidence := .missingWords UsLaw.Cfr.T47.«s0.121» "c" "" ['c'] x_f8d23052e9c3, note := "47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists." }
+/-- /us/cfr/t47/s73.1030/c/4: 47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists. -/
+noncomputable def f_629b16b3439b : Fault := { id := "629b16b3439b", kind := .danglingRef, site := ⟨UsLaw.Cfr.T47.«s73.1030», "c/4", some 21⟩, words := "§ 0.121(c)", evidence := .missingWords UsLaw.Cfr.T47.«s0.121» "c" "" ['c'] x_f8d23052e9c3, note := "47 CFR 0.121 has only paragraphs (a) and (b); paragraph (c) no longer exists." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_8dda2828776b].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_dda0c03d3131].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_fec61901244c].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_37aec2310473].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_3912b87ac834].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_7f5b77df4c86].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_dc2772e141eb].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_f221ae5a615b].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_ab8423c07b1d].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_c4b120790c50].all Fault.ok = true := by decide +kernel
-theorem ok10 : [f_33bf2136ae85].all Fault.ok = true := by decide +kernel
-theorem ok11 : [f_48782bd7c6da].all Fault.ok = true := by decide +kernel
-theorem ok12 : [f_5b3ce1b029cf].all Fault.ok = true := by decide +kernel
-theorem ok13 : [f_509d85c625ba].all Fault.ok = true := by decide +kernel
-theorem ok14 : [f_ac4e87afc4a8].all Fault.ok = true := by decide +kernel
-theorem ok15 : [f_3aff09db6395].all Fault.ok = true := by decide +kernel
-theorem ok16 : [f_52ac2ce5bac7].all Fault.ok = true := by decide +kernel
-theorem ok17 : [f_bb0bcd30c585].all Fault.ok = true := by decide +kernel
-theorem ok18 : [f_9d28deddd180].all Fault.ok = true := by decide +kernel
-theorem ok19 : [f_5a1ebdc49bb7].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_8dda2828776b, f_dda0c03d3131, f_fec61901244c, f_37aec2310473, f_3912b87ac834, f_7f5b77df4c86, f_dc2772e141eb, f_f221ae5a615b, f_ab8423c07b1d, f_c4b120790c50, f_33bf2136ae85, f_48782bd7c6da, f_5b3ce1b029cf, f_509d85c625ba, f_ac4e87afc4a8, f_3aff09db6395, f_52ac2ce5bac7, f_bb0bcd30c585, f_9d28deddd180, f_5a1ebdc49bb7]
+theorem ok0 : [f_37aec2310473].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_3912b87ac834].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_7f5b77df4c86].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_dc2772e141eb].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_f221ae5a615b].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_ab8423c07b1d].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_c4b120790c50].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_33bf2136ae85].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_48782bd7c6da].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_5b3ce1b029cf].all Fault.ok = true := by decide +kernel
+theorem ok10 : [f_509d85c625ba].all Fault.ok = true := by decide +kernel
+theorem ok11 : [f_ac4e87afc4a8].all Fault.ok = true := by decide +kernel
+theorem ok12 : [f_3aff09db6395].all Fault.ok = true := by decide +kernel
+theorem ok13 : [f_52ac2ce5bac7].all Fault.ok = true := by decide +kernel
+theorem ok14 : [f_bb0bcd30c585].all Fault.ok = true := by decide +kernel
+theorem ok15 : [f_9d28deddd180].all Fault.ok = true := by decide +kernel
+theorem ok16 : [f_5a1ebdc49bb7].all Fault.ok = true := by decide +kernel
+theorem ok17 : [f_b1a84603f478].all Fault.ok = true := by decide +kernel
+theorem ok18 : [f_60a9e4d3cb8a].all Fault.ok = true := by decide +kernel
+theorem ok19 : [f_629b16b3439b].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_37aec2310473, f_3912b87ac834, f_7f5b77df4c86, f_dc2772e141eb, f_f221ae5a615b, f_ab8423c07b1d, f_c4b120790c50, f_33bf2136ae85, f_48782bd7c6da, f_5b3ce1b029cf, f_509d85c625ba, f_ac4e87afc4a8, f_3aff09db6395, f_52ac2ce5bac7, f_bb0bcd30c585, f_9d28deddd180, f_5a1ebdc49bb7, f_b1a84603f478, f_60a9e4d3cb8a, f_629b16b3439b]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_8dda2828776b, f_dda0c03d3131, f_fec61901244c, f_37aec2310473, f_3912b87ac834, f_7f5b77df4c86, f_dc2772e141eb, f_f221ae5a615b, f_ab8423c07b1d, f_c4b120790c50, f_33bf2136ae85, f_48782bd7c6da, f_5b3ce1b029cf, f_509d85c625ba, f_ac4e87afc4a8, f_3aff09db6395, f_52ac2ce5bac7, f_bb0bcd30c585, f_9d28deddd180, f_5a1ebdc49bb7].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_37aec2310473, f_3912b87ac834, f_7f5b77df4c86, f_dc2772e141eb, f_f221ae5a615b, f_ab8423c07b1d, f_c4b120790c50, f_33bf2136ae85, f_48782bd7c6da, f_5b3ce1b029cf, f_509d85c625ba, f_ac4e87afc4a8, f_3aff09db6395, f_52ac2ce5bac7, f_bb0bcd30c585, f_9d28deddd180, f_5a1ebdc49bb7, f_b1a84603f478, f_60a9e4d3cb8a, f_629b16b3439b].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F45

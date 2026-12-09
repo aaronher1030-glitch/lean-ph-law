@@ -1,16 +1,21 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T42.S0
 import UsLaw.Usc.T42.S11
 import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T42.S13
 import UsLaw.Usc.T42.S18
 import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S2
 import UsLaw.Usc.T42.S20
 import UsLaw.Usc.T42.S22
 import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
 import UsLaw.Usc.T42.S25
 import UsLaw.Usc.T42.S26
 import UsLaw.Usc.T42.S27
 import UsLaw.Usc.T42.S28
+import UsLaw.Usc.T42.S3
 import UsLaw.Usc.T42.S30
 import UsLaw.Usc.T42.S31
 import UsLaw.Usc.T42.S32
@@ -23,13 +28,16 @@ import UsLaw.Usc.T45.S0
 import UsLaw.Usc.T46.S2
 import UsLaw.Usc.T47.S1
 import UsLaw.Usc.T48.S2
+import UsLaw.Usc.T49.S0
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T50.S0
 import UsLaw.Usc.T50.S2
 import UsLaw.Usc.T50.S4
+import UsLaw.Usc.T6.S0
 import UsLaw.Usc.T7.S0
+import UsLaw.Usc.T7.S1
 import UsLaw.Usc.T7.S10
 import UsLaw.Usc.T7.S2
 import UsLaw.Usc.T7.S3
@@ -42,6 +50,18 @@ import UsLaw.Usc.T8.S0
 namespace UsLaw.Faults.Usc.WrongReference.F23
 open UsLaw
 
+/-- /us/usc/t41/s4712/c/2: Refers to subparagraph (b)(2)(B) as 'paragraph (b)(2)(B)'. -/
+noncomputable def f_e870c6da8b61 : Fault := { id := "e870c6da8b61", kind := .wrongReference, site := ⟨UsLaw.Usc.T41.«s4712», "c/2", some 29⟩, words := "paragraph (b)(2)(B)", evidence := .levelSlip UsLaw.Usc.T41.«s4712» "c/b/2/B" "b/2/B", note := "Refers to subparagraph (b)(2)(B) as 'paragraph (b)(2)(B)'." }
+/-- /us/usc/t42/s1007/d/2/D/i: Calls subclause (II) of 42 U.S.C. 1007(d)(2)(D)(i) 'clause (II)'. -/
+noncomputable def f_335ca295056f : Fault := { id := "335ca295056f", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s1007», "d/2/D/i", some 58⟩, words := "clause (II)", evidence := .levelSlip UsLaw.Usc.T42.«s1007» "d/2/D/II" "d/2/D/i/II", note := "Calls subclause (II) of 42 U.S.C. 1007(d)(2)(D)(i) 'clause (II)'." }
+/-- /us/usc/t42/s10161/e: Refers to subsection (b)(1) as paragraph (b)(1). -/
+noncomputable def f_6ffd7281d222 : Fault := { id := "6ffd7281d222", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s10161», "e", some 23⟩, words := "paragraph (b)(1)", evidence := .levelSlip UsLaw.Usc.T42.«s10161» "e/b/1" "b/1", note := "Refers to subsection (b)(1) as paragraph (b)(1)." }
+/-- /us/usc/t42/s12653b/d/1/D/ii: Letter-case slip: the words cite (e)(3)(b); the provision is (e)(3)(B). -/
+noncomputable def f_c9fbfb9812af : Fault := { id := "c9fbfb9812af", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s12653b», "d/1/D/ii", some 51⟩, words := "subsection (e)(3)(b)", evidence := .missing UsLaw.Usc.T42.«s12653b» "e/3/b", note := "Letter-case slip: the words cite (e)(3)(b); the provision is (e)(3)(B)." }
+/-- /us/usc/t42/s1320f-1/f/1/B/i/I: Calls paragraph (2)(A) of 42 U.S.C. 1320f-1(f) 'subparagraph (2)(A)'. -/
+noncomputable def f_c2a9c0f9e9f2 : Fault := { id := "c2a9c0f9e9f2", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s1320f–1», "f/1/B/i/I", some 71⟩, words := "subparagraph (2)(A)", evidence := .levelSlip UsLaw.Usc.T42.«s1320f–1» "f/1/2/A" "f/2/A", note := "Calls paragraph (2)(A) of 42 U.S.C. 1320f-1(f) 'subparagraph (2)(A)'." }
+/-- /us/usc/t42/s1395rr-1/b/1/B: Calls paragraph (2)(B) of 42 U.S.C. 1395rr-1(b) 'subparagraph (2)(B)'. -/
+noncomputable def f_04c79d9f274e : Fault := { id := "04c79d9f274e", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s1395rr–1», "b/1/B", some 9⟩, words := "subparagraph (2)(B)", evidence := .levelSlip UsLaw.Usc.T42.«s1395rr–1» "b/1/2/B" "b/2/B", note := "Calls paragraph (2)(B) of 42 U.S.C. 1395rr-1(b) 'subparagraph (2)(B)'." }
 /-- /us/usc/t42/s1395rr/b/14/A/ii: Refers to nonexistent subclause (I) inside clause (ii) of 42 U.S.C. 1395rr(b)(14)(A). -/
 noncomputable def f_bb5b0f13a4ad : Fault := { id := "bb5b0f13a4ad", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s1395rr», "b/14/A/ii", some 89⟩, words := "subclause (I)", evidence := .levelSlip UsLaw.Usc.T42.«s1395rr» "b/14/A/ii/I" "b/14/I", note := "Refers to nonexistent subclause (I) inside clause (ii) of 42 U.S.C. 1395rr(b)(14)(A)." }
 /-- /us/usc/t42/s1395w-22/e/3/B/ii: Calls clause (iii) of 42 U.S.C. 1395w-22(e)(3)(B) 'subclause (iii)'. -/
@@ -102,6 +122,8 @@ noncomputable def f_68a96bd9d1e3 : Fault := { id := "68a96bd9d1e3", kind := .wro
 noncomputable def f_496b8645cfab : Fault := { id := "496b8645cfab", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s405», "c/2/C/iii/IV", some 37⟩, words := "clause (II)", evidence := .levelSlip UsLaw.Usc.T42.«s405» "c/2/C/II" "c/2/C/iii/II", note := "Calls subclause (II) of 42 U.S.C. 405(c)(2)(C)(iii) 'clause (II)'." }
 /-- /us/usc/t42/s405/r/2/A/i/II: Calls paragraph (3)(A) of 42 U.S.C. 405(r) 'subparagraph (3)(A)'. -/
 noncomputable def f_8cc04b2dce16 : Fault := { id := "8cc04b2dce16", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s405», "r/2/A/i/II", some 331⟩, words := "subparagraph (3)(A)", evidence := .levelSlip UsLaw.Usc.T42.«s405» "r/2/3/A" "r/3/A", note := "Calls paragraph (3)(A) of 42 U.S.C. 405(r) 'subparagraph (3)(A)'." }
+/-- /us/usc/t43/s1751/b/1: Letter-case slip: the words cite (c); the provision is (C). -/
+noncomputable def f_05ce276d6e7c : Fault := { id := "05ce276d6e7c", kind := .wrongReference, site := ⟨UsLaw.Usc.T43.«s1751», "b/1", some 2⟩, words := "section 4332(c) of title 42", evidence := .missing UsLaw.Usc.T42.«s4332» "c", note := "Letter-case slip: the words cite (c); the provision is (C)." }
 /-- /us/usc/t42/s506/f/4/B: Calls subparagraph (A) of 42 U.S.C. 506(f)(4) 'subclause (A)'. -/
 noncomputable def f_d2139fb809c1 : Fault := { id := "d2139fb809c1", kind := .wrongReference, site := ⟨UsLaw.Usc.T42.«s506», "f/4/B", some 47⟩, words := "subclause (A)", evidence := .levelSlip UsLaw.Usc.T42.«s506» "f/4/B/A" "f/4/A", note := "Calls subparagraph (A) of 42 U.S.C. 506(f)(4) 'subclause (A)'." }
 /-- /us/usc/t42/s5908/a/2: Uses 'clause' for paragraph (1) of subsection (a). -/
@@ -168,6 +190,8 @@ noncomputable def f_f0acc4df286e : Fault := { id := "f0acc4df286e", kind := .wro
 noncomputable def f_c38980b231f3 : Fault := { id := "c38980b231f3", kind := .wrongReference, site := ⟨UsLaw.Usc.T47.«s553», "a/2", some 2⟩, words := "subparagraph (1)", evidence := .levelSlip UsLaw.Usc.T47.«s553» "a/2/1" "a/1", note := "(1) is a paragraph of subsection (a), not a subparagraph." }
 /-- /us/usc/t48/s2212/b/1/C: (A) is a subparagraph of paragraph (1), not a paragraph. -/
 noncomputable def f_765b3c22447d : Fault := { id := "765b3c22447d", kind := .wrongReference, site := ⟨UsLaw.Usc.T48.«s2212», "b/1/C", some 5⟩, words := "paragraph (A)", evidence := .levelSlip UsLaw.Usc.T48.«s2212» "b/A" "b/1/A", note := "(A) is a subparagraph of paragraph (1), not a paragraph." }
+/-- /us/usc/t6/s1137a/d/1: Letter-case slip: the words cite (t)(1)(c); the provision is (t)(1)(C). -/
+noncomputable def f_5d3efc8626c7 : Fault := { id := "5d3efc8626c7", kind := .wrongReference, site := ⟨UsLaw.Usc.T6.«s1137a», "d/1", some 11⟩, words := "section 114(t)(1)(c) of title 49", evidence := .missing UsLaw.Usc.T49.«s114» "t/1/c", note := "Letter-case slip: the words cite (t)(1)(c); the provision is (t)(1)(C)." }
 /-- /us/usc/t5/s1213/e/4: Subsection (e)(4) refers to "the time prescribed in subsection (c)(2) of this section", but subsection (c)(1)(B)—not (c)(2)—prescribes the 60-day time limit; meanwhile (e)(1) expressly yields via "exc -/
 noncomputable def f_52c9072f0c09 : Fault := { id := "52c9072f0c09", kind := .wrongReference, site := ⟨UsLaw.Usc.T5.«s1213», "e/4", some 31⟩, words := "within the time prescribed in subsection (c)(2) of this section", evidence := .reading "within the time prescribed in subsection (c)(2) of this section" "Subsection (e)(4) refers to \"the time prescribed in subsection (c)(2) of this section\", but subsection (c)(1)(B)—not (c)(2)—prescribes the 60-day time limit; meanwhile (e)(1) expressly yields via \"except as provided under subsection (f)\".", note := "Subsection (e)(4) refers to \"the time prescribed in subsection (c)(2) of this section\", but subsection (c)(1)(B)—not (c)(2)—prescribes the 60-day time limit; meanwhile (e)(1) expressly yields via \"except as provided under subsection (f)\"." }
 /-- /us/usc/t5/s3318/c/1: Subdivision (2) under subsection (c) is a paragraph, not a subparagraph. -/
@@ -188,6 +212,8 @@ noncomputable def f_917373a36333 : Fault := { id := "917373a36333", kind := .wro
 noncomputable def f_21b7878c9ef4 : Fault := { id := "21b7878c9ef4", kind := .wrongReference, site := ⟨UsLaw.Usc.T50.«s4114», "a/1/A/ii", some 4⟩, words := "subparagraph (i)", evidence := .levelSlip UsLaw.Usc.T50.«s4114» "a/1/i" "a/1/A/i", note := "Refers to clause (i) of subparagraph (A) as 'subparagraph (i)'." }
 /-- /us/usc/t7/s1334/c/2: Refers to paragraph (2) of subsection (c) as 'subparagraph (2)'. -/
 noncomputable def f_f4c2f9891588 : Fault := { id := "f4c2f9891588", kind := .wrongReference, site := ⟨UsLaw.Usc.T7.«s1334», "c/2", some 4⟩, words := "this subparagraph (2)", evidence := .levelSlip UsLaw.Usc.T7.«s1334» "c/2/2" "c/2", note := "Refers to paragraph (2) of subsection (c) as 'subparagraph (2)'." }
+/-- /us/usc/t7/s1431/b/7/E: Letter-case slip: the words cite (b)(5)(a); the provision is (b)(5)(A). -/
+noncomputable def f_8e2bd2b02642 : Fault := { id := "8e2bd2b02642", kind := .wrongReference, site := ⟨UsLaw.Usc.T7.«s1431», "b/7/E", some 40⟩, words := "paragraph (5)(a)", evidence := .missing UsLaw.Usc.T7.«s1431» "b/5/a", note := "Letter-case slip: the words cite (b)(5)(a); the provision is (b)(5)(A)." }
 /-- /us/usc/t7/s178d/g: Refers to subsections (a) through (f) as 'clauses (a) through (f)'. -/
 noncomputable def f_89ae83e69050 : Fault := { id := "89ae83e69050", kind := .wrongReference, site := ⟨UsLaw.Usc.T7.«s178d», "g", some 6⟩, words := "clauses (a) through (f)", evidence := .levelSlip UsLaw.Usc.T7.«s178d» "g/f" "f", note := "Refers to subsections (a) through (f) as 'clauses (a) through (f)'." }
 /-- /us/usc/t7/s1941/b/1: Refers to paragraphs (2) and (3) of subsection (a) as 'clauses'. -/
@@ -218,28 +244,28 @@ noncomputable def f_99c7f2b8c2a5 : Fault := { id := "99c7f2b8c2a5", kind := .wro
 noncomputable def f_e7601845b0d1 : Fault := { id := "e7601845b0d1", kind := .wrongReference, site := ⟨UsLaw.Usc.T7.«s6c», "d/2/B/i", some 48⟩, words := "subclause (A) of this clause", evidence := .levelSlip UsLaw.Usc.T7.«s6c» "d/2/B/i/A" "d/2/A", note := "Refers to subparagraph (A) of paragraph (2) as 'subclause (A) of this clause'." }
 /-- /us/usc/t7/s7956/b/1: Subsection (b)(1) prohibits planting "an agricultural commodity specified in paragraph (2)", whereas covered commodities are actually listed in paragraph (3) ("Paragraphs (1) and (2) apply to"). -/
 noncomputable def f_82228f3ffb56 : Fault := { id := "82228f3ffb56", kind := .wrongReference, site := ⟨UsLaw.Usc.T7.«s7956», "b/1", some 2⟩, words := "The planting of an agricultural commodity specified in paragraph (2) shall be prohibited on base acres for peanuts", evidence := .reading "The planting of an agricultural commodity specified in paragraph (2) shall be prohibited on base acres for peanuts" "Subsection (b)(1) prohibits planting \"an agricultural commodity specified in paragraph (2)\", whereas covered commodities are actually listed in paragraph (3) (\"Paragraphs (1) and (2) apply to\").", note := "Subsection (b)(1) prohibits planting \"an agricultural commodity specified in paragraph (2)\", whereas covered commodities are actually listed in paragraph (3) (\"Paragraphs (1) and (2) apply to\")." }
+/-- /us/usc/t8/s1367/d: Letter-case slip: the words cite (a)(15)(u); the provision is (a)(15)(U). -/
+noncomputable def f_2265b6ce1cc3 : Fault := { id := "2265b6ce1cc3", kind := .wrongReference, site := ⟨UsLaw.Usc.T8.«s1367», "d", some 19⟩, words := "8 U.S.C. 1101(a)(15)(u)", evidence := .missing UsLaw.Usc.T8.«s1101» "a/15/u", note := "Letter-case slip: the words cite (a)(15)(u); the provision is (a)(15)(U)." }
 /-- /us/usc/t8/s1153/b/5/H/ii/III: Refers to subclauses (I) and (II) as 'subparagraphs'. -/
 noncomputable def f_beb6cd7a4153 : Fault := { id := "beb6cd7a4153", kind := .wrongReference, site := ⟨UsLaw.Usc.T8.«s1153», "b/5/H/ii/III", some 235⟩, words := "subparagraphs (I) and (II)", evidence := .levelSlip UsLaw.Usc.T8.«s1153» "b/5/II" "b/5/H/ii/II", note := "Refers to subclauses (I) and (II) as 'subparagraphs'." }
 /-- /us/usc/t8/s1184/r/1: Refers to paragraph/clause (5)(B)(i) as 'subsection (5)(B)(i)'. -/
 noncomputable def f_82d4300e235f : Fault := { id := "82d4300e235f", kind := .wrongReference, site := ⟨UsLaw.Usc.T8.«s1184», "r/1", some 290⟩, words := "subsection (5)(B)(i)", evidence := .levelSlip UsLaw.Usc.T8.«s1184» "5/B/i" "r/5/B/i", note := "Refers to paragraph/clause (5)(B)(i) as 'subsection (5)(B)(i)'." }
-/-- /us/usc/t8/s1424/a/6: Refers to paragraph (5) of subsection (a) as 'subparagraph (5)'. -/
-noncomputable def f_8a728dab0ce0 : Fault := { id := "8a728dab0ce0", kind := .wrongReference, site := ⟨UsLaw.Usc.T8.«s1424», "a/6", some 6⟩, words := "subparagraph (5) of this subsection", evidence := .levelSlip UsLaw.Usc.T8.«s1424» "a/6/5" "a/5", note := "Refers to paragraph (5) of subsection (a) as 'subparagraph (5)'." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640, f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7, f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc, f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63, f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54, f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e, f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d, f_52c9072f0c09, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_917373a36333, f_21b7878c9ef4, f_f4c2f9891588, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_52386d1d25bd, f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_82228f3ffb56, f_beb6cd7a4153, f_82d4300e235f].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_8a728dab0ce0].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640, f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da, f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7, f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18, f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc, f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16, f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63, f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4, f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54, f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae, f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e, f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a, f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d, f_52c9072f0c09, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e, f_917373a36333, f_21b7878c9ef4, f_f4c2f9891588, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911, f_52386d1d25bd, f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_82228f3ffb56, f_beb6cd7a4153, f_82d4300e235f, f_8a728dab0ce0]
+theorem ok0 : [f_e870c6da8b61, f_335ca295056f, f_6ffd7281d222, f_c9fbfb9812af, f_c2a9c0f9e9f2, f_04c79d9f274e, f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da, f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18, f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16, f_05ce276d6e7c, f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4, f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae, f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a, f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_5d3efc8626c7, f_52c9072f0c09, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e, f_917373a36333, f_21b7878c9ef4].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_f4c2f9891588, f_8e2bd2b02642, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911, f_52386d1d25bd].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_82228f3ffb56, f_2265b6ce1cc3, f_beb6cd7a4153, f_82d4300e235f].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_e870c6da8b61, f_335ca295056f, f_6ffd7281d222, f_c9fbfb9812af, f_c2a9c0f9e9f2, f_04c79d9f274e, f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640, f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da, f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7, f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18, f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc, f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16, f_05ce276d6e7c, f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63, f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4, f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54, f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae, f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e, f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a, f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d, f_5d3efc8626c7, f_52c9072f0c09, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e, f_917373a36333, f_21b7878c9ef4, f_f4c2f9891588, f_8e2bd2b02642, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911, f_52386d1d25bd, f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_82228f3ffb56, f_2265b6ce1cc3, f_beb6cd7a4153, f_82d4300e235f]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640, f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da, f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7, f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18, f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc, f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16, f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63, f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4, f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54, f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae, f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e, f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a, f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e, f_917373a36333, f_21b7878c9ef4, f_f4c2f9891588, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911, f_52386d1d25bd, f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_beb6cd7a4153, f_82d4300e235f, f_8a728dab0ce0].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_e870c6da8b61, f_335ca295056f, f_6ffd7281d222, f_c9fbfb9812af, f_c2a9c0f9e9f2, f_04c79d9f274e, f_bb5b0f13a4ad, f_edd066c85e01, f_61d870bf047c, f_eec91554d640, f_12ecac4c6c26, f_56811d3699d4, f_1e8a30fb0298, f_96f31912c14c, f_b8f9a5577e16, f_8191216aa2da, f_ec91130b8045, f_49f0b0d21dd5, f_7c76d62677be, f_da414c9bb1e7, f_4b4caf918c61, f_e8fa6b38252d, f_2c3fc35c86aa, f_dbf95c294497, f_f566ee62e5ad, f_0fc421071c18, f_54f43fe5f9a9, f_68fb6ced0863, f_f5d3c88a871a, f_d1c5757771bc, f_f4fd6f6591ad, f_86f16bfd65b7, f_b0ca1ee30557, f_68a96bd9d1e3, f_496b8645cfab, f_8cc04b2dce16, f_05ce276d6e7c, f_d2139fb809c1, f_6457496fb8fc, f_82e019f42e63, f_42fb4dfdae22, f_42f945f0e490, f_4a9ca45cc8a4, f_327ce09c74ee, f_3f838a7e0da8, f_572f368faa34, f_f42993a5f7a4, f_33feeb45a9f9, f_b7acc91fb5d9, f_40f68c422d54, f_4f1d008ee2f0, f_33c4a38dc109, f_dc91f6fb8dd3, f_d5b85ae3192b, f_df02373f42c3, f_652234a29f1b, f_209b31570fae, f_94ced4382e67, f_41196d7738df, f_aa9fb126d95e, f_23c6325c5c7c, f_8a65577f8cf1, f_21d07eb3eb36, f_3bcfb9444c3a, f_953e5bac1f4f, f_8efe733c327d, f_de25b555b68a, f_f0acc4df286e, f_c38980b231f3, f_765b3c22447d, f_5d3efc8626c7, f_5ea9f7c367ee, f_ec22c8ed0ed5, f_c8d059e2af71, f_5236812e1ce3, f_e2c1fa9f167b, f_634fc50f248e, f_917373a36333, f_21b7878c9ef4, f_f4c2f9891588, f_8e2bd2b02642, f_89ae83e69050, f_559bfc3e1d67, f_d8ef4c035de8, f_e64dd83a5a25, f_953b088e28ec, f_8b1aa89fb2cf, f_ea389d7e0911, f_52386d1d25bd, f_e793c76df680, f_b4086e39ed16, f_0ad0c57d8134, f_7f544e97564f, f_99c7f2b8c2a5, f_e7601845b0d1, f_2265b6ce1cc3, f_beb6cd7a4153, f_82d4300e235f].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Usc.WrongReference.F23

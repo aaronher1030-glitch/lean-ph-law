@@ -1,5 +1,9 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Guid.Y1998.S0
+import UsLaw.Guid.Y1999.S0
+import UsLaw.Guid.Y2000.S0
 import UsLaw.Guid.Y2004.S0
+import UsLaw.Guid.Y2008.S0
 import UsLaw.Guid.Y2013.S0
 import UsLaw.Guid.Y2014.S0
 import UsLaw.Guid.Y2015.S0
@@ -13,6 +17,12 @@ import UsLaw.Guid.Y2023.S0
 import UsLaw.Guid.Y2024.S0
 import UsLaw.Guid.Y2025.S0
 import UsLaw.Guid.Y2026.S0
+import UsLaw.Usc.T20.S1
+import UsLaw.Usc.T23.S0
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S4
 
 namespace UsLaw.Faults.Guid.WrongReference.F1
 open UsLaw
@@ -171,8 +181,22 @@ noncomputable def f_2afc3e7acba0 : Fault := { id := "2afc3e7acba0", kind := .wro
 noncomputable def f_f20c7092fc38 : Fault := { id := "f20c7092fc38", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2026.«2026-20247», "h70/p17", some 475⟩, words := "See Schuermann (2014), supra note 95.", evidence := .reading "See Schuermann (2014), supra note 95." "Schuermann (2014) is cited in footnote 96, not footnote 95.", note := "Schuermann (2014) is cited in footnote 96, not footnote 95." }
 /-- /us/fr/2026/2026-20247/h70/p20: Schuermann (2014) is cited in footnote 96, not footnote 95. -/
 noncomputable def f_cae0434d0d32 : Fault := { id := "cae0434d0d32", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2026.«2026-20247», "h70/p20", some 478⟩, words := "See Schuermann (2014), supra note 95.", evidence := .reading "See Schuermann (2014), supra note 95." "Schuermann (2014) is cited in footnote 96, not footnote 95.", note := "Schuermann (2014) is cited in footnote 96, not footnote 95." }
+/-- /us/fr/1998/98-8001/p55: Letter-case slip: the words cite (C); the provision is (c). -/
+noncomputable def f_d34457fbe4fa : Fault := { id := "d34457fbe4fa", kind := .wrongReference, site := ⟨UsLaw.Guid.Y1998.«98-8001», "p55", some 54⟩, words := "17 CFR 230.902(C)", evidence := .reading "17 CFR 230.902(C)" "Capitalization typo: (C) instead of (c) for Rule 902(c).", note := "Letter-case slip: the words cite (C); the provision is (c)." }
 /-- /us/fr/2004/04-10849/h8/p4: Typo for 45 CFR 94.5(a); there is no Title 54 in the CFR. -/
 noncomputable def f_6c109b5a5793 : Fault := { id := "6c109b5a5793", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2004.«04-10849», "h8/p4", some 16⟩, words := "54 CFR 94.5(a)", evidence := .reading "54 CFR 94.5(a)" "Typo for 45 CFR 94.5(a); there is no Title 54 in the CFR.", note := "Typo for 45 CFR 94.5(a); there is no Title 54 in the CFR." }
+/-- /us/fr/2025/2025-12554/h5/p10: Letter-case slip: the words cite (d)(1)(b)(iii); the provision is (d)(1)(B)(iii). -/
+noncomputable def f_ff8cbcb65d0e : Fault := { id := "ff8cbcb65d0e", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2025.«2025-12554», "h5/p10", some 24⟩, words := "20 U.S.C. 1094(d)(1)(b)(iii)", evidence := .missing UsLaw.Usc.T20.«s1094» "d/1/b/iii", note := "Letter-case slip: the words cite (d)(1)(b)(iii); the provision is (d)(1)(B)(iii)." }
+/-- /us/fr/2008/E8-24704/h23/p4: Letter-case slip: the words cite (f)(2)(c); the provision is (f)(2)(C). -/
+noncomputable def f_ac9484b8bf3d : Fault := { id := "ac9484b8bf3d", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2008.«E8-24704», "h23/p4", some 114⟩, words := "23 U.S.C. 149(f)(2)(c)", evidence := .missing UsLaw.Usc.T23.«s149» "f/2/c", note := "Letter-case slip: the words cite (f)(2)(c); the provision is (f)(2)(C)." }
+/-- /us/fr/1999/99-16945/p226: Letter-case slip: the words cite (B); the provision is (b). -/
+noncomputable def f_e5d89632e55e : Fault := { id := "e5d89632e55e", kind := .wrongReference, site := ⟨UsLaw.Guid.Y1999.«99-16945», "p226", some 225⟩, words := "42 U.S.C. 1320a-7b(B)", evidence := .missing UsLaw.Usc.T42.«s1320a–7b» "B", note := "Letter-case slip: the words cite (B); the provision is (b)." }
+/-- /us/fr/1999/99-16945/p14: Letter-case slip: the words cite (s)(2)(f); the provision is (s)(2)(F). -/
+noncomputable def f_7a06a0c36cfa : Fault := { id := "7a06a0c36cfa", kind := .wrongReference, site := ⟨UsLaw.Guid.Y1999.«99-16945», "p14", some 13⟩, words := "42 U.S.C. 1395x(s)(2)(f)", evidence := .missing UsLaw.Usc.T42.«s1395x» "s/2/f", note := "Letter-case slip: the words cite (s)(2)(f); the provision is (s)(2)(F)." }
+/-- /us/fr/2000/00-19573/h5/p3: Letter-case slip: the words cite (I); the provision is (i). -/
+noncomputable def f_b4c71b1941fc : Fault := { id := "b4c71b1941fc", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2000.«00-19573», "h5/p3", some 23⟩, words := "42 U.S.C. 2201(I)", evidence := .missing UsLaw.Usc.T42.«s2201» "I", note := "Letter-case slip: the words cite (I); the provision is (i)." }
+/-- /us/fr/2021/2021-28007/h11/p19: Letter-case slip: the words cite (o)(2)(b)(i)(II); the provision is (o)(2)(B)(i)(II). -/
+noncomputable def f_c990c1be2e01 : Fault := { id := "c990c1be2e01", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2021.«2021-28007», "h11/p19", some 136⟩, words := "42 U.S.C. 6295(o)(2)(b)(i)(II)", evidence := .missing UsLaw.Usc.T42.«s6295» "o/2/b/i/II", note := "Letter-case slip: the words cite (o)(2)(b)(i)(II); the provision is (o)(2)(B)(i)(II)." }
 /-- /us/fr/2019/2019-24944/h10/p2: No Title 59 exists; typo for 5 U.S.C. 801-808 -/
 noncomputable def f_91621697a24a : Fault := { id := "91621697a24a", kind := .wrongReference, site := ⟨UsLaw.Guid.Y2019.«2019-24944», "h10/p2", some 69⟩, words := "59 U.S.C. 801-808", evidence := .reading "59 U.S.C. 801-808" "No Title 59 exists; typo for 5 U.S.C. 801-808", note := "No Title 59 exists; typo for 5 U.S.C. 801-808" }
 /-- /us/fr/2021/2021-05233/h6/p2: Title 75 does not exist; typo for 5 U.S.C. 553(d). -/
@@ -186,9 +210,12 @@ theorem ok3 : [f_684be095522d, f_227991b7b1f3, f_3cdb6d2c7b1f, f_37877b5e7d0b, f
 theorem ok4 : [f_a126e67f1498, f_dbe474993af8, f_981639829a5d, f_3cfd3b112ea8, f_1413bf39e216, f_43b23d43b28f, f_21b30da57abd, f_ff0a21739c1b, f_3333181f2942, f_09de8f4139e1].all Fault.ok = true := by decide +kernel
 theorem ok5 : [f_c3e28dfcce6b, f_02e29e7b5d59, f_38d9634d6d5b, f_59b6610f5574, f_8504617669e6, f_8c611c3be4af, f_b3ffbeb180d5, f_5eddda105c4f, f_7aeb5a4f3d88, f_34ab2cb14088].all Fault.ok = true := by decide +kernel
 theorem ok6 : [f_331788a3880f, f_ca947859120b, f_951423698d6e, f_c1fa8d4f9995, f_a3b5abdd4fae, f_b291c8abb058, f_2ffb622dc86e, f_f26be60f79cb, f_90d83e2741b5, f_dfe01060ec6c].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_cb3acdabab4a, f_117b27a4e1e6, f_1d8063d0c230, f_52d88daade9e, f_2afc3e7acba0, f_f20c7092fc38, f_cae0434d0d32, f_6c109b5a5793, f_91621697a24a, f_c5e9497e32a1].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_7174234cdf5f, f_ff950e38c85c, f_b5a524e0df03, f_07480d19ec93, f_28764ee7e0fc, f_cd647398daa2, f_b380498b17fa, f_9adff7ac3e28, f_a6466e79d3d6, f_f2b155621e49, f_95e55c456548, f_30ea7ce2c8bb, f_e6713af421a5, f_38f2a92d6f1b, f_77d79fb95623, f_1af48d0d8f62, f_d6d3c184fd93, f_e26a0a67601a, f_9e0bbf42856b, f_261d9e5ab967, f_955f508826f1, f_555d3fe8f6c9, f_918fabf79ec4, f_6186e587fe2e, f_17fe5607dbed, f_8f1e266f591c, f_d8d8c1005a39, f_be786b8e3b42, f_a2286a87a582, f_5b036e05ad01, f_684be095522d, f_227991b7b1f3, f_3cdb6d2c7b1f, f_37877b5e7d0b, f_430acbf51275, f_b37c06ba80c4, f_7855780a871b, f_ee53b0140f40, f_8cbe4621ccfb, f_e966cf030fc7, f_a126e67f1498, f_dbe474993af8, f_981639829a5d, f_3cfd3b112ea8, f_1413bf39e216, f_43b23d43b28f, f_21b30da57abd, f_ff0a21739c1b, f_3333181f2942, f_09de8f4139e1, f_c3e28dfcce6b, f_02e29e7b5d59, f_38d9634d6d5b, f_59b6610f5574, f_8504617669e6, f_8c611c3be4af, f_b3ffbeb180d5, f_5eddda105c4f, f_7aeb5a4f3d88, f_34ab2cb14088, f_331788a3880f, f_ca947859120b, f_951423698d6e, f_c1fa8d4f9995, f_a3b5abdd4fae, f_b291c8abb058, f_2ffb622dc86e, f_f26be60f79cb, f_90d83e2741b5, f_dfe01060ec6c, f_cb3acdabab4a, f_117b27a4e1e6, f_1d8063d0c230, f_52d88daade9e, f_2afc3e7acba0, f_f20c7092fc38, f_cae0434d0d32, f_6c109b5a5793, f_91621697a24a, f_c5e9497e32a1]
+theorem ok7 : [f_cb3acdabab4a, f_117b27a4e1e6, f_1d8063d0c230, f_52d88daade9e, f_2afc3e7acba0, f_f20c7092fc38, f_cae0434d0d32, f_d34457fbe4fa, f_6c109b5a5793, f_ff8cbcb65d0e].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_ac9484b8bf3d, f_e5d89632e55e, f_7a06a0c36cfa, f_b4c71b1941fc, f_c990c1be2e01, f_91621697a24a, f_c5e9497e32a1].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_7174234cdf5f, f_ff950e38c85c, f_b5a524e0df03, f_07480d19ec93, f_28764ee7e0fc, f_cd647398daa2, f_b380498b17fa, f_9adff7ac3e28, f_a6466e79d3d6, f_f2b155621e49, f_95e55c456548, f_30ea7ce2c8bb, f_e6713af421a5, f_38f2a92d6f1b, f_77d79fb95623, f_1af48d0d8f62, f_d6d3c184fd93, f_e26a0a67601a, f_9e0bbf42856b, f_261d9e5ab967, f_955f508826f1, f_555d3fe8f6c9, f_918fabf79ec4, f_6186e587fe2e, f_17fe5607dbed, f_8f1e266f591c, f_d8d8c1005a39, f_be786b8e3b42, f_a2286a87a582, f_5b036e05ad01, f_684be095522d, f_227991b7b1f3, f_3cdb6d2c7b1f, f_37877b5e7d0b, f_430acbf51275, f_b37c06ba80c4, f_7855780a871b, f_ee53b0140f40, f_8cbe4621ccfb, f_e966cf030fc7, f_a126e67f1498, f_dbe474993af8, f_981639829a5d, f_3cfd3b112ea8, f_1413bf39e216, f_43b23d43b28f, f_21b30da57abd, f_ff0a21739c1b, f_3333181f2942, f_09de8f4139e1, f_c3e28dfcce6b, f_02e29e7b5d59, f_38d9634d6d5b, f_59b6610f5574, f_8504617669e6, f_8c611c3be4af, f_b3ffbeb180d5, f_5eddda105c4f, f_7aeb5a4f3d88, f_34ab2cb14088, f_331788a3880f, f_ca947859120b, f_951423698d6e, f_c1fa8d4f9995, f_a3b5abdd4fae, f_b291c8abb058, f_2ffb622dc86e, f_f26be60f79cb, f_90d83e2741b5, f_dfe01060ec6c, f_cb3acdabab4a, f_117b27a4e1e6, f_1d8063d0c230, f_52d88daade9e, f_2afc3e7acba0, f_f20c7092fc38, f_cae0434d0d32, f_d34457fbe4fa, f_6c109b5a5793, f_ff8cbcb65d0e, f_ac9484b8bf3d, f_e5d89632e55e, f_7a06a0c36cfa, f_b4c71b1941fc, f_c990c1be2e01, f_91621697a24a, f_c5e9497e32a1]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
+/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
+theorem proved : [f_ff8cbcb65d0e, f_ac9484b8bf3d, f_e5d89632e55e, f_7a06a0c36cfa, f_b4c71b1941fc, f_c990c1be2e01].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Guid.WrongReference.F1

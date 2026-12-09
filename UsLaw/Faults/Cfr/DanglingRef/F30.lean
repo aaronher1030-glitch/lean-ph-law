@@ -11,12 +11,6 @@ open UsLaw
 
 /-- Words quoted from the official text, one line a paragraph. -/
 noncomputable def x_115d90048547 : List (List Char) := lines! ["(a) The state shall submit a projected attainment date as part of its attainment plan submission under § 51.1003 for any PM2.5 NAAQS nonattainment area located in whole or in part within its boundaries. The state shall justify the projected attainment date for each such nonattainment area (or portion of a nonattainment area) as part of the demonstration of attainment developed and submitted according to the requirements set forth at § 51.1011 and according to the following:", "(1) Nonattainment areas initially classified as Moderate.", "(i) Except for nonattainment areas that meet the criterion under paragraph (a)(1)(ii) of this section, the projected attainment date for a Moderate PM2.5 nonattainment area shall be as expeditious as practicable through the implementation of all control measures required under § 51.1009. The attainment date may be as late as the end of the sixth calendar year after the effective date of designation if the state demonstrates that the implementation of the control measures that qualify as RACM, RACT, and additional reasonable measures, but that are not necessary for demonstrating attainment by the end of the sixth calendar year after the effective date of designation, will not collectively advance the attainment date by at least 1 year.", "(ii) The projected attainment date for a Moderate PM2.5 nonattainment area which the state demonstrates cannot practicably attain the applicable PM2.5 NAAQS by the end of the sixth calendar year after the effective date of designation of the area with the implementation of all control measures required under § 51.1009 shall be the end of the sixth calendar year after the effective date of designation unless and until the area is reclassified as Serious according to § 51.1002.", "(2) Nonattainment areas reclassified to Serious. (i) Except for nonattainment areas that meet the criterion under paragraph (a)(2)(ii) of this section, the projected attainment date for a Serious PM2.5 nonattainment area shall be as expeditious as practicable with the implementation of all control measures required under § 51.1010 but no later than the end of the tenth calendar year after the effective date of designation.", "(ii) A state that submits an attainment plan that demonstrates that a Serious PM2.5 nonattainment area cannot practicably attain the PM2.5 NAAQS by the end of the tenth calendar year following the effective date of designation of the area with the implementation of all control measures required under § 51.1010(a) must request an extension of the Serious area attainment date consistent with § 51.1005(b). The request must propose a projected attainment date for the nonattainment area that is as expeditious as practicable, but no later than the end of the fifteenth calendar year following the effective date of designation of the area.", "(3) Serious nonattainment areas subject to CAA section 189(d) for failing to attain by the applicable Serious area attainment date. The projected attainment date for a Serious PM2.5 nonattainment area that failed to attain the PM2.5 NAAQS by the applicable Serious area attainment date shall be as expeditious as practicable, but no later than 5 years following the effective date of the EPA's finding that the area failed to attain by the original Serious area attainment date, except that the Administrator may extend the attainment date to the extent the Administrator deems appropriate, for a period no greater than 10 years from the effective date of the EPA's determination that the area failed to attain, considering the severity of nonattainment and the availability and feasibility of pollution control measures.", "(b) Except for attainment plans that meet the conditions of paragraphs (a)(1)(ii) or (a)(3) of this section, the Administrator shall approve an attainment date at the same time and in the same manner in which the Administrator approves the attainment plan for the area.", "(1) In accordance with paragraph (a)(1)(ii) of this section, if a state demonstrates that a Moderate PM2.5 nonattainment area cannot practicably attain the PM2.5 NAAQS by the end of the sixth calendar year following the effective date of designation of the area, the EPA shall proceed under the provisions of § 51.1002(b)(1) to reclassify the area to Serious through notice-and-comment rulemaking.", "(2) [Reserved]"]
-/-- /us/cfr/t40/s52.1081/c: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
-noncomputable def f_b74522383611 : Fault := { id := "b74522383611", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.1081», "c", some 2⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
-/-- /us/cfr/t40/s52.1173/h: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
-noncomputable def f_738744ac8ffb : Fault := { id := "738744ac8ffb", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.1173», "h", some 24⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
-/-- /us/cfr/t40/s52.1341/a: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
-noncomputable def f_d6d9222bdaf8 : Fault := { id := "d6d9222bdaf8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.1341», "a", some 0⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
 /-- /us/cfr/t40/s52.1602/c: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
 noncomputable def f_43df18a6274c : Fault := { id := "43df18a6274c", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.1602», "c", some 2⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
 /-- /us/cfr/t40/s52.1602/d: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
@@ -51,32 +45,40 @@ noncomputable def f_9a9d700f16c7 : Fault := { id := "9a9d700f16c7", kind := .dan
 noncomputable def f_ab50296422f8 : Fault := { id := "ab50296422f8", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.725», "k", some 10⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
 /-- /us/cfr/t40/s52.776/s: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
 noncomputable def f_2d0f6e4bc8d4 : Fault := { id := "2d0f6e4bc8d4", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.776», "s", some 19⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
+/-- /us/cfr/t40/s52.776/t: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
+noncomputable def f_6110a4fbcdb6 : Fault := { id := "6110a4fbcdb6", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.776», "t", some 20⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
+/-- /us/cfr/t40/s52.933/b: 40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015. -/
+noncomputable def f_0403e590c230 : Fault := { id := "0403e590c230", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s52.933», "b", some 1⟩, words := "40 CFR 51.1004(c)", evidence := .missingWords UsLaw.Cfr.T40.«s51.1004» "c" "" ['c'] x_115d90048547, note := "40 CFR 51.1004(c) clean data determination rule was relocated to 40 CFR 51.1015." }
+/-- Words quoted from the official text, one line a paragraph. -/
+noncomputable def x_a08342b00c09 : List (List Char) := lines! ["(a) States should periodically reevaluate priority classifications of all Regions or portion of Regions within their borders. The reevaluation must consider the three most recent years of air quality data. If the evaluation indicates a change to a higher priority classification, appropriate changes in the episode plan must be made as expeditiously as practicable.", "(b) [Reserved]"]
+/-- /us/cfr/t40/s51.123/aa/3: 40 CFR 51.153 has only (a) and (b); likely a typo for § 51.123(o)(1). -/
+noncomputable def f_475c5b742018 : Fault := { id := "475c5b742018", kind := .danglingRef, site := ⟨UsLaw.Cfr.T40.«s51.123», "aa/3", some 195⟩, words := "§ 51.153(o)(1)", evidence := .missingWords UsLaw.Cfr.T40.«s51.153» "o/1" "" ['o'] x_a08342b00c09, note := "40 CFR 51.153 has only (a) and (b); likely a typo for § 51.123(o)(1)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_b74522383611].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_738744ac8ffb].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_d6d9222bdaf8].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_43df18a6274c].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_af00e8580e7f].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_8c663759a6f5].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_137ffb0b64f2].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_50c9a0777ca0].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_87de88c0e9fa].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_c92f006d89b5].all Fault.ok = true := by decide +kernel
-theorem ok10 : [f_ecbe65dd7c8a].all Fault.ok = true := by decide +kernel
-theorem ok11 : [f_c2499151933a].all Fault.ok = true := by decide +kernel
-theorem ok12 : [f_a21f07c0b18c].all Fault.ok = true := by decide +kernel
-theorem ok13 : [f_5d34cdc378fb].all Fault.ok = true := by decide +kernel
-theorem ok14 : [f_a1c3ce815ace].all Fault.ok = true := by decide +kernel
-theorem ok15 : [f_2a0615ea2e01].all Fault.ok = true := by decide +kernel
-theorem ok16 : [f_b4057e7b8994].all Fault.ok = true := by decide +kernel
-theorem ok17 : [f_9a9d700f16c7].all Fault.ok = true := by decide +kernel
-theorem ok18 : [f_ab50296422f8].all Fault.ok = true := by decide +kernel
-theorem ok19 : [f_2d0f6e4bc8d4].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_b74522383611, f_738744ac8ffb, f_d6d9222bdaf8, f_43df18a6274c, f_af00e8580e7f, f_8c663759a6f5, f_137ffb0b64f2, f_50c9a0777ca0, f_87de88c0e9fa, f_c92f006d89b5, f_ecbe65dd7c8a, f_c2499151933a, f_a21f07c0b18c, f_5d34cdc378fb, f_a1c3ce815ace, f_2a0615ea2e01, f_b4057e7b8994, f_9a9d700f16c7, f_ab50296422f8, f_2d0f6e4bc8d4]
+theorem ok0 : [f_43df18a6274c].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_af00e8580e7f].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_8c663759a6f5].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_137ffb0b64f2].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_50c9a0777ca0].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_87de88c0e9fa].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_c92f006d89b5].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_ecbe65dd7c8a].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_c2499151933a].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_a21f07c0b18c].all Fault.ok = true := by decide +kernel
+theorem ok10 : [f_5d34cdc378fb].all Fault.ok = true := by decide +kernel
+theorem ok11 : [f_a1c3ce815ace].all Fault.ok = true := by decide +kernel
+theorem ok12 : [f_2a0615ea2e01].all Fault.ok = true := by decide +kernel
+theorem ok13 : [f_b4057e7b8994].all Fault.ok = true := by decide +kernel
+theorem ok14 : [f_9a9d700f16c7].all Fault.ok = true := by decide +kernel
+theorem ok15 : [f_ab50296422f8].all Fault.ok = true := by decide +kernel
+theorem ok16 : [f_2d0f6e4bc8d4].all Fault.ok = true := by decide +kernel
+theorem ok17 : [f_6110a4fbcdb6].all Fault.ok = true := by decide +kernel
+theorem ok18 : [f_0403e590c230].all Fault.ok = true := by decide +kernel
+theorem ok19 : [f_475c5b742018].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_43df18a6274c, f_af00e8580e7f, f_8c663759a6f5, f_137ffb0b64f2, f_50c9a0777ca0, f_87de88c0e9fa, f_c92f006d89b5, f_ecbe65dd7c8a, f_c2499151933a, f_a21f07c0b18c, f_5d34cdc378fb, f_a1c3ce815ace, f_2a0615ea2e01, f_b4057e7b8994, f_9a9d700f16c7, f_ab50296422f8, f_2d0f6e4bc8d4, f_6110a4fbcdb6, f_0403e590c230, f_475c5b742018]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_b74522383611, f_738744ac8ffb, f_d6d9222bdaf8, f_43df18a6274c, f_af00e8580e7f, f_8c663759a6f5, f_137ffb0b64f2, f_50c9a0777ca0, f_87de88c0e9fa, f_c92f006d89b5, f_ecbe65dd7c8a, f_c2499151933a, f_a21f07c0b18c, f_5d34cdc378fb, f_a1c3ce815ace, f_2a0615ea2e01, f_b4057e7b8994, f_9a9d700f16c7, f_ab50296422f8, f_2d0f6e4bc8d4].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_43df18a6274c, f_af00e8580e7f, f_8c663759a6f5, f_137ffb0b64f2, f_50c9a0777ca0, f_87de88c0e9fa, f_c92f006d89b5, f_ecbe65dd7c8a, f_c2499151933a, f_a21f07c0b18c, f_5d34cdc378fb, f_a1c3ce815ace, f_2a0615ea2e01, f_b4057e7b8994, f_9a9d700f16c7, f_ab50296422f8, f_2d0f6e4bc8d4, f_6110a4fbcdb6, f_0403e590c230, f_475c5b742018].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Cfr.DanglingRef.F30

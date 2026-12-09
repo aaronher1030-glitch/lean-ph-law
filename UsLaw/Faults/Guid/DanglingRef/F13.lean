@@ -23,20 +23,6 @@ import UsLaw.Usc.T7.S7
 namespace UsLaw.Faults.Guid.DanglingRef.F13
 open UsLaw
 
-/-- /us/fr/2020/2020-05675/h9/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_690a578839b9 : Fault := { id := "690a578839b9", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-05675», "h9/p1", some 20⟩, words := "5 U.S.C 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-07523/h3/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_47a302d8ee4a : Fault := { id := "47a302d8ee4a", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-07523», "h3/p1", some 5⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-09152/h4/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_46a9197f594b : Fault := { id := "46a9197f594b", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-09152», "h4/p1", some 9⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-09353/h4/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_12cbe24c12b9 : Fault := { id := "12cbe24c12b9", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-09353», "h4/p1", some 8⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-11551/h3/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_79c400552976 : Fault := { id := "79c400552976", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-11551», "h3/p1", some 6⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-16474/h7/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_88c87f1c7525 : Fault := { id := "88c87f1c7525", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-16474», "h7/p1", some 14⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
-/-- /us/fr/2020/2020-17878/h4/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
-noncomputable def f_0ebd3fd83fe2 : Fault := { id := "0ebd3fd83fe2", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-17878», "h4/p1", some 34⟩, words := "5 U.S.C. 553 (b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
 /-- /us/fr/2020/2020-18604/h4/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
 noncomputable def f_22225b506cc1 : Fault := { id := "22225b506cc1", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2020.«2020-18604», "h4/p1", some 17⟩, words := "5 U.S.C. 553(b)(3)(A)", evidence := .missing UsLaw.Usc.T5.«s553» "b/3/A", note := "Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A)." }
 /-- /us/fr/2020/2020-24915/h4/p1: Interpretive-rule exception is in 5 U.S.C. 553(b)(A), not (b)(3)(A). -/
@@ -87,14 +73,13 @@ noncomputable def f_0f753cd27c40 : Fault := { id := "0f753cd27c40", kind := .dan
 noncomputable def f_7b1023adf4da : Fault := { id := "7b1023adf4da", kind := .danglingRef, site := ⟨UsLaw.Guid.Y2026.«2026-22863», "h6/p3", some 33⟩, words := "7 U.S.C. 5(d)(12)", evidence := .missing UsLaw.Usc.T7.«s5» "d/12", note := "CEA sec. 5(d)(12) is codified at 7 U.S.C. 7(d)(12), not 7 U.S.C. 5(d)(12)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_690a578839b9, f_47a302d8ee4a, f_46a9197f594b, f_12cbe24c12b9, f_79c400552976, f_88c87f1c7525, f_0ebd3fd83fe2, f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e, f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19, f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_7b1023adf4da].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_690a578839b9, f_47a302d8ee4a, f_46a9197f594b, f_12cbe24c12b9, f_79c400552976, f_88c87f1c7525, f_0ebd3fd83fe2, f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3, f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e, f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8, f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19, f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40, f_7b1023adf4da]
+theorem ok0 : [f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3, f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8, f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40, f_7b1023adf4da].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3, f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e, f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8, f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19, f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40, f_7b1023adf4da]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
 /-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
-theorem proved : [f_690a578839b9, f_47a302d8ee4a, f_46a9197f594b, f_12cbe24c12b9, f_79c400552976, f_88c87f1c7525, f_0ebd3fd83fe2, f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3, f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e, f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8, f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19, f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40, f_7b1023adf4da].all (fun f => f.evidence.proves) = true := by decide +kernel
+theorem proved : [f_22225b506cc1, f_e43f533e3324, f_b1c845266fe3, f_e4fc0d7fb3cd, f_610d2db23ed1, f_2b62a51a8e9b, f_3a43d14c5154, f_ee5f5f578e5a, f_761608d75276, f_e059106f902e, f_6952e8c04193, f_2a22c9f20d35, f_398bce0c21c8, f_993daac777f4, f_7514d0996c34, f_b76e04a78470, f_721156cf6465, f_402fab57301e, f_4b877c2c7c4d, f_a219cc208f19, f_b69cf5061b1e, f_d2786b949265, f_0f753cd27c40, f_7b1023adf4da].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Guid.DanglingRef.F13

@@ -344,14 +344,32 @@ def keep_chars(line, *parts):
     return key
 
 
+RESERVED_RANGE = re.compile(r"\(([a-z]|\d{1,3})\)\s*(?:[—–-]|through)\s*\(([a-z]|\d{1,3})\)\s*\[Reserved\]")
+
+
+def in_reserved_range(d, texts):
+    """`d`, a designation of the section's first level, lies in a range printed as reserved where a paragraph opens with
+    it ("(a)—(f) [Reserved]"): it exists, reserved. A range further down ("(iv)(a) through (e) [Reserved]") is not."""
+    for t in texts:
+        m = RESERVED_RANGE.match(t.lstrip())
+        for a, b in ([m.groups()] if m else []):
+            if a.isdigit() and b.isdigit() and d.isdigit() and int(a) <= int(d) <= int(b):
+                return True
+            if len(a) == len(b) == len(d) == 1 and a.isalpha() and b.isalpha() and d.isalpha() and a <= d <= b:
+                return True
+    return False
+
+
 def missing_words(s, p):
     """The words that show CFR subdivision `p` of `s` missing, as (scope, designation, words key); "printed" when its
-    designation is printed where it would be (the parser lost the paragraph: no fault); None when they cannot be put in
-    Lean."""
+    designation is printed where it would be (the parser lost the paragraph: no fault); "reserved" when it lies in a
+    range printed as reserved; None when they cannot be put in Lean."""
     lines = cfr_lines(s)
     if not lines:
         return None
     texts = [t for _, t in lines]
+    if in_reserved_range(p.split("/")[0], texts):
+        return "reserved"
     if sum(map(len, texts)) > WORDS_MAX:
         stats["CFR section over the words limit (recorded)"] += 1
         return None
@@ -493,6 +511,21 @@ def add(fid, kind, site, target, words, note, ev, ev_ok, proves, source, sev="")
     stats[f"{kind} ({'proved' if proves and ev_ok else 'recorded'})"] += 1
 
 
+case_slip = {}      # target -> (as cited, as the law has it): a reference that misses only by letter case
+reserved_cited = set()      # targets in a range of paragraphs their section prints as reserved ("(a)—(f) [Reserved]")
+
+
+def note_case(target, s, p):
+    """Note a cited subdivision that exists in another letter case ("(a)" for "(A)")."""
+    sg = p.split("/")
+    for k, seg in enumerate(sg):
+        if seg.swapcase() != seg:
+            v = "/".join(sg[:k] + [seg.swapcase()] + sg[k + 1:])
+            if has(s, v):
+                case_slip[canon(target)] = ("(" + p.replace("/", ")(") + ")", "(" + v.replace("/", ")(") + ")")
+                return
+
+
 def ref_evidence(target, kind_hint):
     """Evidence that a reference to `target` cannot be followed: (lean evidence, holds, kind, imports)."""
     s, p = split(target)
@@ -515,15 +548,42 @@ def ref_evidence(target, kind_hint):
             w = missing_words(s, p)
             if w == "printed":
                 return "DROP", False, None, set()
+            if w == "reserved":     # cites a paragraph the section prints as reserved, in a range
+                reserved_cited.add(canon(target))
+                return "RECORD", True, "refToInactive", set()
+            note_case(target, s, p)
             if not w:
                 return "RECORD", True, "danglingRef", set()
             return f".missingWords {index[s][0]} {lit(p)} {lit(w[0])} {desig_chars(w[1])} @W{w[2]}", True, "danglingRef", {index[s][1]}
+        note_case(target, s, p)
         return f".missing {index[s][0]} {lit(p)}", True, "danglingRef", {index[s][1]}
     m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s(\d[^/]*)", canon(target))
     if m and (m.group(1), m.group(2).lower()) in nums:
         corpus, t, n = m.group(1), m.group(2).lower(), m.group(3)
         ns = f"UsLaw.{corpus.capitalize()}.T{t}"
         g = groups[(corpus, t)]
+        if corpus == "usc":
+            # The Code writes a hyphenated section number with an en dash ("1395w–4"), as its identifiers do; a citation's
+            # hyphen means the same. Looked up with the hyphen, every such number is absent whatever the index holds.
+            n = n.replace("-", "–")
+            rm = re.fullmatch(r"(\d+)([A-Za-z]*)–(\d+)([A-Za-z]*)", n)
+            if rm and int(rm.group(3)) > int(rm.group(1)) and len(rm.group(3)) >= len(rm.group(1)):
+                # a range of sections ("1–4") read as one number: judged by its ends
+                a, z = rm.group(1) + rm.group(2), rm.group(3) + rm.group(4)
+                sa, sz = f"/us/usc/t{t}/s{a}", f"/us/usc/t{t}/s{z}"
+                if sa in struct and sz in struct:
+                    if live(sa, "") and live(sz, ""):
+                        stats["Code range whose sections are in force (not a fault, dropped)"] += 1
+                        return "DROP", False, None, set()
+                    if not live(sa, "") and not live(sz, ""):
+                        return f".inactive {index[sa][0]} {lit('')}", True, "refToInactive", {index[sa][1]}
+                    return "RECORD", True, "refToInactive", set()
+                if sa in struct or sz in struct:
+                    return "RECORD", True, "danglingRef", set()
+                n = a       # neither end is a section: the range's first section is proved absent
+        low = {x.lower(): x for x in nums[(corpus, t)]}
+        if n not in nums[(corpus, t)] and n.lower() in low:
+            case_slip[canon(target)] = (f"§ {n}", f"§ {low[n.lower()]}")
         b = bucket(corpus, n)
         word = "part" if corpus == "cfr" else "leading number"
         # not among the sections that share its part (CFR) or leading digits (Code), which the title's index, checked
@@ -879,7 +939,13 @@ for cid, c in cand.items():
         for ch in unquoted(re.sub(r"\s+", " ", c["phrase"]).strip()):
             d += (ch == "(") - (ch == ")")
             lo = min(lo, d)
-        ev, ok, kind = ".parens", (d != 0 or lo < 0), "unbalancedParens"
+        pd_, plo = 0, 0
+        for ch in re.sub(r"\s+", " ", c["phrase"]).strip():
+            pd_ += (ch == "(") - (ch == ")")
+            plo = min(plo, pd_)
+        if not (pd_ != 0 or plo < 0):
+            stats["parenthesis count: the plain count balances (not proved)"] += 1
+        ev, ok, kind = ".parens", (d != 0 or lo < 0) and (pd_ != 0 or plo < 0), "unbalancedParens"
     elif k == "definition-ref-missing":
         ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "definitionRefMissing"
     if ev == "DROP":
@@ -1200,6 +1266,40 @@ if (B / "layout.jsonl").exists():
     left = [f for f in faults if f["kind"] in LEGACY]
     assert not left, f"faults left in the earlier layout: {dict(Counter(f['kind'] for f in left))}: " + "; ".join(
         f"{f['id']} {f['kind']} {f['site'][0]} {f['site'][1]} {f['words'][:60]!r}" for f in left)
+
+# 8. the review of 9 December 2026 (review1209.jsonl, from data/verify/review1209.jsonl): the kernel and structure
+# reviews found faults whose kind did not fit their evidence, references that miss only by letter case, recorded
+# duplicate designations at a place a proved one covers, and a few faults a reading withdraws or records anew.
+n0 = len(faults)
+for f in faults:            # evidence that the cited provision exists but is not in force makes a reference to repealed law
+    if f["kind"] == "danglingRef" and f["ev"].startswith(".inactive"):
+        f["kind"] = "refToInactive"
+        stats["review: reference to a provision not in force, placed as such"] += 1
+    if f["kind"] == "danglingRef" and f["target"] in reserved_cited:
+        f["kind"] = "refToInactive"
+        f["note"] = "The cited paragraph lies in a range of paragraphs its section prints as reserved."
+        stats["review: reference into a range printed as reserved, placed as a reference to a provision not in force"] += 1
+    if f["kind"] == "danglingRef" and f["target"] in case_slip:
+        said, has_ = case_slip[f["target"]]
+        f["kind"] = "wrongReference"
+        f["note"] = f"Letter-case slip: the words cite {said}; the provision is {has_}."
+        stats["review: letter-case slip, placed as a wrong reference"] += 1
+proved_dup = {f["site"] for f in faults if f["kind"] == "duplicateDesignation" and f["proves"] and f["ev_ok"]}
+faults[:] = [f for f in faults if not (f["kind"] == "duplicateDesignation" and not (f["proves"] and f["ev_ok"])
+                                       and f["site"] in proved_dup)]
+stats["review: recorded duplicate designation at a place a proved one covers (dropped)"] += n0 - len(faults)
+if (B / "review1209.jsonl").exists():
+    rv = {json.loads(ln)["id"]: json.loads(ln) for ln in open(B / "review1209.jsonl", encoding="utf-8") if ln.strip()}
+    n0 = len(faults)
+    faults[:] = [f for f in faults if rv.get(f["id"], {}).get("op") != "withdraw"]
+    stats["review: withdrawn"] += n0 - len(faults)
+    for f in faults:
+        r = rv.get(f["id"])
+        if r and r["op"] == "record":
+            f["kind"], f["note"] = r["kind"], r["note"]
+            f["ev"], f["ev_ok"], f["proves"] = f".reading {lit(r['quote'])} {lit(r['note'])}", True, False
+            f["source"] = "reading, confirmed by a second reading"
+            stats["review: recorded anew"] += 1
 
 # ---- write ----
 FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongReference": "reference",

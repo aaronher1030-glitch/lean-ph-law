@@ -1,5 +1,7 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Stat.C100.S4
 import UsLaw.Stat.C114.S3
+import UsLaw.Stat.C118.S0
 import UsLaw.Stat.C119.S0
 import UsLaw.Stat.C119.S1
 import UsLaw.Stat.C119.S10
@@ -24,6 +26,8 @@ import UsLaw.Stat.C98.S2
 import UsLaw.Stat.C99.S0
 import UsLaw.Stat.C99.S1
 import UsLaw.Stat.C99.S2
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T6.S0
 
 namespace UsLaw.Faults.Stat.WrongReference.F4
 open UsLaw
@@ -156,6 +160,10 @@ noncomputable def f_d506887f4d7a : Fault := { id := "d506887f4d7a", kind := .wro
 noncomputable def f_73faf8df4deb : Fault := { id := "73faf8df4deb", kind := .wrongReference, site := ⟨UsLaw.Stat.C99.«514_s644», "e/6", some 30⟩, words := "reason of paragraph (a)", evidence := .reading "reason of paragraph (a)" "Subsection (e) has numbered paragraphs, not lettered ones; 'paragraph (a)' should be 'paragraph (1)'.", note := "Subsection (e) has numbered paragraphs, not lettered ones; 'paragraph (a)' should be 'paragraph (1)'." }
 /-- /us/pl/114/322/s4007/e: Subsection (e) governs both a "federally owned storage project" (subsection (b)) and a "State-led storage project" (subsection (c)), but cites agreements "under this subsection" instead of "under this -/
 noncomputable def f_92fb59b1f655 : Fault := { id := "92fb59b1f655", kind := .wrongReference, site := ⟨UsLaw.Stat.C114.«322_s4007», "e", some 30⟩, words := "for which the Secretary of the Interior has entered into an agreement under this subsection", evidence := .reading "for which the Secretary of the Interior has entered into an agreement under this subsection" "Subsection (e) governs both a \"federally owned storage project\" (subsection (b)) and a \"State-led storage project\" (subsection (c)), but cites agreements \"under this subsection\" instead of \"under this section\" since subsection (e) itself authorizes no agreements.", note := "Subsection (e) governs both a \"federally owned storage project\" (subsection (b)) and a \"State-led storage project\" (subsection (c)), but cites agreements \"under this subsection\" instead of \"under this section\" since subsection (e) itself authorizes no agreements." }
+/-- /us/pl/100/319/s5: Letter-case slip: the words cite (A)(2); the provision is (a)(2). -/
+noncomputable def f_66f1a4aca843 : Fault := { id := "66f1a4aca843", kind := .wrongReference, site := ⟨UsLaw.Stat.C100.«319_s5», "", none⟩, words := "42 U.S.C. 2021d(A)(2)", evidence := .missing UsLaw.Usc.T42.«s2021d» "A/2", note := "Letter-case slip: the words cite (A)(2); the provision is (a)(2)." }
+/-- /us/pl/118/103/s2/b/2/B/i: Letter-case slip: the words cite (b)(7)(a); the provision is (b)(7)(A). -/
+noncomputable def f_f0e7d8f9b070 : Fault := { id := "f0e7d8f9b070", kind := .wrongReference, site := ⟨UsLaw.Stat.C118.«103_s2», "b/2/B/i", some 11⟩, words := "6 U.S.C. 348(b)(7)(a)", evidence := .missing UsLaw.Usc.T6.«s348» "b/7/a", note := "Letter-case slip: the words cite (b)(7)(a); the provision is (b)(7)(A)." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_2b32aa18306b, f_74350bb3538e, f_ce0ad4fa3351, f_c8cb001683ca, f_ca30b381beb0, f_eeb88b252b02, f_2c943cd7ae5d, f_0748a0d5ff49, f_73a0d469b2b5, f_360a0d917c6e].all Fault.ok = true := by decide +kernel
@@ -164,9 +172,11 @@ theorem ok2 : [f_dfddad881050, f_17e81825cc63, f_75f6c7db092a, f_b77f5a2a73f8, f
 theorem ok3 : [f_a5016845703d, f_0bb412ab74f9, f_59fc604f9fb9, f_4db539817f02, f_19198ba63d10, f_8efb2b30d847, f_929555b8a719, f_78afedee179a, f_2ce9a68dd0c9, f_af56a989e1de].all Fault.ok = true := by decide +kernel
 theorem ok4 : [f_450784f36c9f, f_906407872ffd, f_93f1617157b0, f_20de45de68f5, f_b78d47ebcd44, f_d87e708f06e5, f_e50317adf6e9, f_a1b1e64d781b, f_b7703ea20643, f_4e487e776ce3].all Fault.ok = true := by decide +kernel
 theorem ok5 : [f_ac5b0c67fbc2, f_8467769c6070, f_da58ce193d3e, f_8cdd8ec8b21c, f_b569c291b972, f_40a67c7aaf4d, f_c27dce64a7db, f_e68ef8a653c8, f_ac7507fa50b6, f_98d0dc3a12be].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_28c3ce2b4eb4, f_d506887f4d7a, f_73faf8df4deb, f_92fb59b1f655].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_2b32aa18306b, f_74350bb3538e, f_ce0ad4fa3351, f_c8cb001683ca, f_ca30b381beb0, f_eeb88b252b02, f_2c943cd7ae5d, f_0748a0d5ff49, f_73a0d469b2b5, f_360a0d917c6e, f_5f164a3df110, f_79f76f53a93c, f_fdb544c1efd1, f_b69c65e10918, f_9398baf0db25, f_016e13c7c5f7, f_179057ee7de5, f_8fc198bf053b, f_90022f655707, f_1b0137ba3fe9, f_dfddad881050, f_17e81825cc63, f_75f6c7db092a, f_b77f5a2a73f8, f_c8d60a50c61b, f_3a433d88d9e1, f_7e71938642db, f_a16bdebb16ab, f_b026a1761ae9, f_e562383de354, f_a5016845703d, f_0bb412ab74f9, f_59fc604f9fb9, f_4db539817f02, f_19198ba63d10, f_8efb2b30d847, f_929555b8a719, f_78afedee179a, f_2ce9a68dd0c9, f_af56a989e1de, f_450784f36c9f, f_906407872ffd, f_93f1617157b0, f_20de45de68f5, f_b78d47ebcd44, f_d87e708f06e5, f_e50317adf6e9, f_a1b1e64d781b, f_b7703ea20643, f_4e487e776ce3, f_ac5b0c67fbc2, f_8467769c6070, f_da58ce193d3e, f_8cdd8ec8b21c, f_b569c291b972, f_40a67c7aaf4d, f_c27dce64a7db, f_e68ef8a653c8, f_ac7507fa50b6, f_98d0dc3a12be, f_28c3ce2b4eb4, f_d506887f4d7a, f_73faf8df4deb, f_92fb59b1f655]
+theorem ok6 : [f_28c3ce2b4eb4, f_d506887f4d7a, f_73faf8df4deb, f_92fb59b1f655, f_66f1a4aca843, f_f0e7d8f9b070].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_2b32aa18306b, f_74350bb3538e, f_ce0ad4fa3351, f_c8cb001683ca, f_ca30b381beb0, f_eeb88b252b02, f_2c943cd7ae5d, f_0748a0d5ff49, f_73a0d469b2b5, f_360a0d917c6e, f_5f164a3df110, f_79f76f53a93c, f_fdb544c1efd1, f_b69c65e10918, f_9398baf0db25, f_016e13c7c5f7, f_179057ee7de5, f_8fc198bf053b, f_90022f655707, f_1b0137ba3fe9, f_dfddad881050, f_17e81825cc63, f_75f6c7db092a, f_b77f5a2a73f8, f_c8d60a50c61b, f_3a433d88d9e1, f_7e71938642db, f_a16bdebb16ab, f_b026a1761ae9, f_e562383de354, f_a5016845703d, f_0bb412ab74f9, f_59fc604f9fb9, f_4db539817f02, f_19198ba63d10, f_8efb2b30d847, f_929555b8a719, f_78afedee179a, f_2ce9a68dd0c9, f_af56a989e1de, f_450784f36c9f, f_906407872ffd, f_93f1617157b0, f_20de45de68f5, f_b78d47ebcd44, f_d87e708f06e5, f_e50317adf6e9, f_a1b1e64d781b, f_b7703ea20643, f_4e487e776ce3, f_ac5b0c67fbc2, f_8467769c6070, f_da58ce193d3e, f_8cdd8ec8b21c, f_b569c291b972, f_40a67c7aaf4d, f_c27dce64a7db, f_e68ef8a653c8, f_ac7507fa50b6, f_98d0dc3a12be, f_28c3ce2b4eb4, f_d506887f4d7a, f_73faf8df4deb, f_92fb59b1f655, f_66f1a4aca843, f_f0e7d8f9b070]
 /-- Every fault in this file is of a kind in the current layout. -/
 theorem current : all.all (fun f => f.kind.current) = true := by decide +kernel
+/-- These faults are proved from the official structure (their evidence is of a proving kind, and checks above), not merely recorded. -/
+theorem proved : [f_66f1a4aca843, f_f0e7d8f9b070].all (fun f => f.evidence.proves) = true := by decide +kernel
 
 end UsLaw.Faults.Stat.WrongReference.F4

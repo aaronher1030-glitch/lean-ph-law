@@ -1,31 +1,31 @@
 {
- "faults": 65288,
+ "faults": 65233,
  "by_basis": {
-  "proved": 26199,
-  "mechanical": 7577,
-  "reading": 31512
+  "proved": 26188,
+  "mechanical": 7538,
+  "reading": 31507
  },
  "by_family": {
-  "reference": 33991,
-  "numbering": 311,
-  "wording": 21777,
+  "reference": 33989,
+  "numbering": 263,
+  "wording": 21772,
   "logic": 1516,
   "outdated": 7693
  },
- "in_force": 65261,
+ "in_force": 65206,
  "screened": 8,
  "rows": [
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "mechanical",
-   "faults": 1524
+   "faults": 1523
   },
   {
    "family": "reference",
    "kind": "danglingRef",
    "basis": "proved",
-   "faults": 14925
+   "faults": 14778
   },
   {
    "family": "reference",
@@ -37,31 +37,31 @@
    "family": "reference",
    "kind": "refToInactive",
    "basis": "mechanical",
-   "faults": 416
+   "faults": 417
   },
   {
    "family": "reference",
    "kind": "refToInactive",
    "basis": "proved",
-   "faults": 9281
+   "faults": 9325
   },
   {
    "family": "reference",
    "kind": "refToInactive",
    "basis": "reading",
-   "faults": 10
+   "faults": 11
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "mechanical",
-   "faults": 1128
+   "faults": 1129
   },
   {
    "family": "reference",
    "kind": "wrongReference",
    "basis": "proved",
-   "faults": 269
+   "faults": 368
   },
   {
    "family": "reference",
@@ -91,7 +91,7 @@
    "family": "numbering",
    "kind": "duplicateDesignation",
    "basis": "mechanical",
-   "faults": 50
+   "faults": 10
   },
   {
    "family": "numbering",
@@ -103,7 +103,7 @@
    "family": "numbering",
    "kind": "duplicateDesignation",
    "basis": "reading",
-   "faults": 23
+   "faults": 15
   },
   {
    "family": "wording",
@@ -151,13 +151,13 @@
    "family": "wording",
    "kind": "punctuation",
    "basis": "proved",
-   "faults": 1532
+   "faults": 1525
   },
   {
    "family": "wording",
    "kind": "punctuation",
    "basis": "reading",
-   "faults": 1471
+   "faults": 1473
   },
   {
    "family": "wording",
@@ -239,14 +239,14 @@
   }
  ],
  "files": {
-  "faults": 65288,
-  "by-family/reference": 33991,
-  "by-family/numbering": 311,
-  "by-family/wording": 21777,
+  "faults": 65233,
+  "by-family/reference": 33989,
+  "by-family/numbering": 263,
+  "by-family/wording": 21772,
   "by-family/logic": 1516,
   "by-family/outdated": 7693,
-  "mechanical": 33776,
+  "mechanical": 33726,
   "logical": 1516,
-  "proved": 26199
+  "proved": 26188
  }
 }

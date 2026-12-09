@@ -97,9 +97,7 @@ import UsLaw.Faults.Cfr.DanglingRef.F175
 import UsLaw.Faults.Cfr.DanglingRef.F176
 import UsLaw.Faults.Cfr.DanglingRef.F177
 import UsLaw.Faults.Cfr.DanglingRef.F178
-import UsLaw.Faults.Cfr.DanglingRef.F179
 import UsLaw.Faults.Cfr.DanglingRef.F18
-import UsLaw.Faults.Cfr.DanglingRef.F180
 import UsLaw.Faults.Cfr.DanglingRef.F19
 import UsLaw.Faults.Cfr.DanglingRef.F2
 import UsLaw.Faults.Cfr.DanglingRef.F20
@@ -433,6 +431,8 @@ import UsLaw.Faults.Cfr.WrongReference.F43
 import UsLaw.Faults.Cfr.WrongReference.F44
 import UsLaw.Faults.Cfr.WrongReference.F45
 import UsLaw.Faults.Cfr.WrongReference.F46
+import UsLaw.Faults.Cfr.WrongReference.F47
+import UsLaw.Faults.Cfr.WrongReference.F48
 import UsLaw.Faults.Cfr.WrongReference.F5
 import UsLaw.Faults.Cfr.WrongReference.F6
 import UsLaw.Faults.Cfr.WrongReference.F7
@@ -623,7 +623,6 @@ import UsLaw.Faults.Usc.DanglingRef.F9
 import UsLaw.Faults.Usc.DesignationGap.F0
 import UsLaw.Faults.Usc.DuplicateDesignation.F0
 import UsLaw.Faults.Usc.DuplicateDesignation.F1
-import UsLaw.Faults.Usc.DuplicateDesignation.F2
 import UsLaw.Faults.Usc.Expired.F0
 import UsLaw.Faults.Usc.Expired.F1
 import UsLaw.Faults.Usc.Expired.F10
@@ -749,6 +748,7 @@ import UsLaw.Faults.Usc.WrongReference.F20
 import UsLaw.Faults.Usc.WrongReference.F21
 import UsLaw.Faults.Usc.WrongReference.F22
 import UsLaw.Faults.Usc.WrongReference.F23
+import UsLaw.Faults.Usc.WrongReference.F24
 import UsLaw.Faults.Usc.WrongReference.F3
 import UsLaw.Faults.Usc.WrongReference.F4
 import UsLaw.Faults.Usc.WrongReference.F5

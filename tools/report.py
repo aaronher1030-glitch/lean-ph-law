@@ -279,6 +279,19 @@ CHANGES = [
     "rules on the paragraph above. Faults 65,231 to 65,288, proved 26,186 to 26,199; numbering 350 to "
     "311, reference 33,984 to 33,991, wording 21,688 to 21,777 (`designationGap` 114 to 75, `danglingRef` 16,563 to 16,570, "
     "`punctuation` 4,927 to 5,016).",
+    "**Section numbers, ranges, letter case and reserved ranges** (9 December 2026). A check of the kernel's checks and of "
+    "the encoded structure found faults that were wrong, of the wrong kind, proved by nothing, or counted twice; the "
+    "generator now prevents each. A Code section number is looked up as the Code writes it, with an en dash (\"1395w–4\"): "
+    "looked up with the citation's hyphen, 331 section proofs held whatever the title's index said. A range of sections "
+    "read as one number (\"16 U.S.C. 1–4\") is judged by its ends: 2 whose sections are in force are not faults (40 U.S.C. "
+    "601–611, 31 U.S.C. 6705–6707), 44 whose sections are repealed are references to repealed law, proved from the first "
+    "section's status, and those whose sections do not exist are proved by the first section's absence. A citation that misses "
+    "only by letter case (\"10 U.S.C. 101(a)(13)(a)\", \"§ 240.17Ad-27\") is a wrong reference, not a reference to nothing "
+    "(100). A parenthesis count proves a fault only where the plain count fails too: a quotation inside a quotation had "
+    "made 5 balanced provisions unbalanced (withdrawn), and 2 slips are in the quotation marks, recorded as such. A CFR "
+    "paragraph in a range printed as reserved (\"(a)—(f) [Reserved]\") is reserved, not missing (2 references, now "
+    "references to a provision not in force). 48 recorded duplicate designations at a place a proved one covers are "
+    "dropped. Faults 65,288 to 65,233; proved in Lean 26,199 to 26,188.",
 ]
 if CHANGES:
     w("## Changes\n")
