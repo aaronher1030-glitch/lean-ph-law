@@ -10,6 +10,9 @@ name = "States"
 [[lean_lib]]
 name = "Godel"
 
+[[lean_lib]]
+name = "Logic"
+
 [[lean_exe]]
 name = "weights"
 root = "Godel.tools.Weights"
