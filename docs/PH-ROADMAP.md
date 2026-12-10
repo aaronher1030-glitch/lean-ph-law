@@ -109,7 +109,7 @@ English citations. A sketch of `tools/countries/ph.json`, not yet written:
   "name": "Philippines",
   "repo": "philippines-law",
   "lang": "en",
-  "system": "hybrid",
+  "system": "mixed",
   "system_note": "Civil law in the Civil Code and Family Code, Spanish in origin; commercial, procedural and constitutional law American in origin; customary and Shari'ah law in the personal-law codes of Muslim Filipinos, metadata only",
   "date": "2026-12-10",
   "key_rules": [

@@ -7,7 +7,7 @@ country, and it is the one this project adopts:
 | | `lean-us-law` | `lean-africa-law` |
 |---|---|---|
 | kernel | `UsLaw/Kernel` — `Basic`, `Index`, `Words`, `Norm`, `Fault`, `Chars` | `LawKernel` — `Source`, `Structure`, `Index`, `Words`, `Fault`, `Norm`, `Chars`, `CopyControls` |
-| logic | `Logic/` | `LawLogic/` — 16 files, including `Time`, `Amend`, `Comply`, `Grid`, `Refine`, `Unify`, `Reading` |
+| logic | `Logic/` | `LawLogic/` — 14 files plus `Schemes/`, including `Time`, `Amend`, `Comply`, `Grid`, `Refine`, `Unify`, `Reading` |
 | used by | one jurisdiction | seven: Ghana, Kenya, Nigeria, Tanzania, Uganda, South Africa, Zambia |
 | a provision | `Sec` — id, status, subdivisions | `Provision` — id, kind, status, subdivisions, **and the days it is in force** |
 | statuses | `inForce repealed omitted transferred renumbered reserved vacant unknown` | `inForce repealed spent omitted reserved unknown` |
