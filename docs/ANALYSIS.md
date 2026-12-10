@@ -4,6 +4,12 @@ A reading of `lexifina/lean-us-law` (forked here as `lean-ph-law`), for the purp
 Philippine law. Everything below is from the repository itself: `README.md`, `REPORT.md`, `REPRODUCE.md`,
 `UsLaw/Kernel/*`, `Logic/README.md`, `results/SCHEMA.md`, `tools/*`.
 
+> **Read `docs/KERNEL.md` first.** This document describes the US repository, and its §9 concludes that
+> `UsLaw/Kernel/*` and `Logic/**` port unchanged. That is no longer the base: Lexifina has since extracted the same
+> kernel into `lexifina/lean-africa-law` as `LawKernel` and `LawLogic`, with a `Provision` that carries the days it is
+> in force and seven countries using it. `docs/KERNEL.md` is the current account; everything here about *why* the
+> method works still stands.
+
 - Upstream: <https://github.com/lexifina/lean-us-law> — 301 stars, 27 forks, created 5 December 2026, CC0-1.0.
 - Toolchain: `leanprover/lean4:v4.35.0`, **core Lean only** (no Mathlib). `lake-manifest.json` is 137 bytes.
 - Scale: 3,235,128 provisions in force modelled; 1,215,935 cross-references proved sound; 2,175,330 rules; 65,233 faults

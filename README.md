@@ -1,5 +1,13 @@
 # lean-us-law
 
+> **This is a fork: [`aaronher1030-glitch/lean-ph-law`](https://github.com/aaronher1030-glitch/lean-ph-law).** The
+> federal-law text below is upstream's, unchanged, and describes the United States. The Philippine plan is in
+> [`docs/PH-ROADMAP.md`](docs/PH-ROADMAP.md), on the shared kernel in
+> [`docs/KERNEL.md`](docs/KERNEL.md), and the corpus defects were filed as
+> [`philippines-law#1`](https://github.com/lexifina/philippines-law/issues/1) and
+> [`#2`](https://github.com/lexifina/philippines-law/pull/2). Provenance:
+> [`UPSTREAM.md`](UPSTREAM.md).
+
 The federal law of the United States in force today, written in Lean 4, so that a proof checker can check what the text
 says about itself and find where it fails.
 

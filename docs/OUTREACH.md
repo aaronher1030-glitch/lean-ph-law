@@ -1,165 +1,155 @@
 # Outreach: proposing collaboration to Lexifina
 
+## Where this stands
+
+**Already done, 2026-12-10, from `aaronher1030-glitch`:**
+
+- Issue **`lexifina/philippines-law#1`** — "eo/1987/292: Section 1 opens thirty times, so 80 files cannot address the
+  Administrative Code". The first issue the repository has ever had.
+- Pull request **`lexifina/philippines-law#2`** — `tools/check_structure.py`, one file added, nothing changed. The
+  first pull request the repository has ever had.
+
+So the "do not open an issue first" advice in the first draft of this file is spent. The public record is open, it is
+specific, and it is the strongest thing to point an email at. Nothing has been said about the Lean layer in either
+thread.
+
 ## Who, and where
 
 | Channel | Address | Notes |
 |---|---|---|
-| Email | **hello@lexifina.com** | listed on lexifina.com and on their GitHub org profile |
-| GitHub | open an issue on `lexifina/philippines-law` or a Discussion | public, searchable, shows the fork; slower |
-| Blog author | **Alan Yahya** — "Formally detecting logical errors in US law", 5 Dec 2026 | the person who can actually judge the proposal |
-| X | `@lexifinadotcom` | for a one-line pointer only |
-| LinkedIn | linked from lexifina.com footer | good for a warm intro after email |
+| Email | **hello@lexifina.com** | on lexifina.com and the org profile. The right place for the partnership-shaped question |
+| GitHub | `lexifina/philippines-law` **#1** and **#2** | already open; the place for the technical answer |
+| `global-law` | issues on `lexifina/global-law` | their active project; `CONTRIBUTING.md` lives there and is the process that governs #2 |
+| `awesome-formal-law` | issues on its `STANDARDS.md` | they invite discussion there; §5 is the standard this plan adopts |
+| Blog author | **Alan Yahya** — "Formally detecting logical errors in US law", 5 Dec 2026 | the person who can judge the Lean proposal |
+| X | `@lexifinadotcom` | one line, with the issue link |
+| LinkedIn | linked from lexifina.com | a warm intro after a reply, not before |
 
-**Recommended order:** email `hello@lexifina.com` first (short, with links), then open a public issue a few days later
-if there is no reply. Do not open an issue first — a company inbox is where a partnership-shaped proposal belongs.
+**Order now:** wait a few days for #1/#2, then email `hello@lexifina.com` with them as links. If a week passes with no
+reply, one short comment on #2 asking whether the tool belongs in `tools/` or is out of scope — not a second issue.
 
-**Framing that matters:** the work is already CC0. Do not say "we want to make it open source" — say "we want to keep
-it open, and add a jurisdiction you have said you want". Do not imply affiliation with Lexifina. Do not ask for their
-internal reading prompts in the first message; ask what they would need from a contributor.
+**Framing that matters:** the work is already CC0. Do not say "we want to make it open source"; say "we want to keep it
+open, and add a jurisdiction you have said you want". Do not imply affiliation. Do not ask for their internal reading
+prompts in the first message; ask what they would need from a contributor.
 
 ---
 
-## Draft A — first email (short; send this one)
+## Draft A — the email (send this one)
 
-> **Subject:** `lean-ph-law` — a Philippines fork of `lean-us-law`, offered as a contribution
+> **Subject:** `philippines-law#1` — the Administrative Code's 30 numbering series, and a Lean layer on your African kernel
 >
 > Hello,
 >
-> I read *Formally detecting logical errors in US law* and `lexifina/lean-us-law`, and then the line in
-> `philippines-law/vulnerabilities/README.md` that this will later be formalised in Lean. I have started that.
+> I opened `philippines-law#1` and `#2` yesterday, so this is only the part that does not belong in an issue.
 >
-> I have forked `lean-us-law` to **<https://github.com/aaronher1030-glitch/lean-ph-law>** (a real GitHub fork, so it
-> sits in your fork list; upstream stays configured so I can rebase on your commits). Nothing has been rewritten — the
-> fork is currently identical apart from two documents:
+> **#1** is the one that matters: `eo/1987/292` is stored as 80 files named `sec-001.md` to `sec-080.md`, but the
+> Code opens "Section 1" thirty times — once per Book, and again in every Title of Book IV and every commission of
+> Book V. No numeral in it is above 80, so the folder can name at most 80 of its 1,009 section lines, and
+> `sec-071.md` ends up holding 790 of them. `sec-052.md` holds Book IV's Section 52, not Book I's, because Book I ends
+> at 51. The fix is not a harder split: 30 series over numerals 1–80 give thirty files called `sec-001.md`. The
+> conversion has to keep the BOOK/TITLE/CHAPTER headings it currently drops, and the path has to carry them — as
+> `constitution/constitution/art-03-sec-01.md` already carries the article. You have done this once: Article IX of the
+> Constitution restarts at Section 1 in each of its four sub-articles, and the files are `art-09-a-sec-01.md` onward.
+> The Administrative Code needs the same, one level deeper.
 >
-> - `docs/ANALYSIS.md` — my reading of how your five layers, the kernel, the evidence taxonomy and the reading protocol
->   fit together, and which parts are jurisdiction-neutral.
-> - `docs/PH-ROADMAP.md` — a phased plan for the 1987 Constitution, the Civil Code, the Revised Penal Code, the Family
->   Code, the Labor Code, the Rules of Court, the Administrative Code and the NIRC: about 5,000 provisions, with the
->   `Sec`/`Ref`/`Fault`/`Norm` layers ported unchanged and only the parsers and the readings new.
+> **#2** is `tools/check_structure.py`, which finds that defect and eleven others like it across all 18,814 law
+> folders. It counts designations rather than bytes, so an appropriation act with one 108 KB section is not flagged,
+> and it tracks quotation marks so an amended act's quoted "SEC. 12" is not read as a second series.
 >
-> The one design problem I would value your view on is the one the US corpus hides: the Philippines has no official
-> consolidated code, and `philippines-law` holds laws as made with no repeal tracking. My plan is a status ledger — one
-> row per provision with status, the provision that decided it, and a quote — using `unknown` wherever only an implied
-> repeal would decide, rather than inferring one. If you have already solved this for another jurisdiction in
-> `global-law`, I would rather use your answer than invent mine.
+> The Lean part. You wrote in `vulnerabilities/README.md` that this corpus will later be formalised in Lean, similar to
+> the US work. The kernel you extracted into `lean-africa-law` is the right base for that now — it is no longer
+> US-specific, `LawKernel` and `LawLogic` are shared by seven countries, and its `Provision` carries the days it is in
+> force. `lean-us-law`'s `UsLaw.Kernel` would be a step backwards. I have written up what a Philippine port on that
+> kernel would need: `docs/KERNEL.md` and `docs/PH-ROADMAP.md` in my fork.
 >
-> Three questions:
+> Three questions, in order of usefulness:
 >
-> 1. Is this something you would want as `lexifina/philippines-law-lean` (we send PRs), or should it stay a community
->    fork that you link to? Either works for me; I would rather it be where you can review it.
-> 2. Do you have ID conventions for non-US jurisdictions in `global-law` that a Lean layer should follow? I have
->    assumed `/ph/ra/1950/386/art-0001`, `/ph/const/art-03/sec-01`, `/ph/rules-court/rule-045/sec-001`.
-> 3. Would you be willing to publish, or point me at, the instructions given to the readers in the US build (the
->    `build/rules/*.jsonl` schema and what a "reading" is asked to produce)? I can reconstruct the schema from
->    `gen_rules.py` and `results/SCHEMA.md`, but the protocol — what a reader is told to look for, and what the second
->    reader is not shown — is the part that decides whether the PH result is worth anything.
+> 1. **Is a country a fork of `lean-africa-law` or a sibling repo on the same kernel?** The country config
+>    (`tools/countries/<cc>.json`) is the whole interface, so the Philippines may be one more JSON file and no Lean.
+>    If that is right, I would rather send it there than start `lean-ph-law`.
+> 2. **Will the EO 292 conversion keep its Book/Title/Chapter headings?** Everything else in the plan depends on the
+>    answer, and it is a scraper change I am willing to write.
+> 3. **The reading protocol.** I can reconstruct the schema from `gen_rules.py` and `results/SCHEMA.md`. What a reader
+>    is told to look for, and what the second reader is not shown, is the part that decides whether a Philippine
+>    reading is worth anything.
 >
-> I am not asking for money or for your time beyond a reply. The corpus work is mine; the method is yours and I will
-> credit it. If you would rather this not exist under a name close to yours, tell me and I will rename it.
+> I am not asking for money or for your time beyond a reply. The corpus work is mine and the method is yours, which I
+> will credit. If you would rather this not exist under a name close to yours, tell me and I will rename it.
 >
 > [Your name]
 > [GitHub handle] · [email] · [city]
 
 ---
 
-## Draft B — longer email, if you prefer to lead with the technical case
+## Draft B — the shorter email, if you prefer to lead with the technical case
 
-> **Subject:** Formalising Philippine law in Lean: a fork of `lean-us-law`, and a question about in-force modelling
+> **Subject:** Philippine law on the `lean-africa-law` kernel
 >
 > Hello,
 >
-> I have forked `lean-us-law` to `aaronher1030-glitch/lean-ph-law` and written up both the method and a plan. Summary of
-> what I take your method to be, so you can correct me:
+> I filed `philippines-law#1` (the Administrative Code is 80 files for 1,009 sections, because it restarts Section 1
+> thirty times) and `#2` (the check that finds it, plus eleven more). This is about the Lean layer.
 >
-> 1. **Structure first, and prove absence cheaply.** `Sec` + `Loc` with the list position, and `Index` parts that are
->    proved to cover their file exactly, so "the cited section does not exist" is a theorem at constant cost
->    (`UsLaw/Kernel/Index.lean`, `Index.lacks`).
-> 2. **Evidence is a type, not a label.** `Evidence.proves` separates the 26,188 proved faults from the 31,507 that rest
->    on a reading confirmed by a second reading. Everything quotes its words.
-> 3. **The rule layer is self-accounting.** `Coverage.complete` fails the build if a subdivision with words was skipped.
-> 4. **The fault list is derived, not enumerated.** `Logic/Kernel/Sound.lean`'s `sound_iff_no_fault` makes the six logic
->    kinds the complete set of failures of one notion of soundness, and `Resolution.lean` separates drafting faults
->    (cured by a canon) from genuine ones.
+> I take your method to be three things: structure first, with absence of a section proved rather than asserted;
+> evidence as a type, so a theorem and a second reading are not the same claim; and a fault list derived from one
+> notion of soundness rather than enumerated. All three port. What does not is the US compiler's notion of "in force":
+> the Philippines has no official consolidated text, so status has to be recorded per provision with its basis, and
+> `unknown` has to be a real answer wherever only an implied repeal would decide.
 >
-> For the Philippines, items 2–4 port unchanged. Item 1 does not, because there is no official consolidated text: the US
-> structure is the compiler's, and the Philippines has no compiler. The plan is a **status ledger**: status per
-> provision, the provision that decided it, a quote, and `unknown` where only an implied repeal would decide. On top of
-> that, amendments become a timeline (provision × date) built from `philippines-law`'s `In-force:` trailers, which is
-> closer to your `Time.lean` than the US snapshot is.
+> `lean-africa-law` already carries the kernel for this, and `tools/countries/<cc>.json` looks like the whole
+> interface a country needs. If the Philippines is one more of those files rather than its own repository, that is a
+> better answer than the fork I started, and I will send it that way.
 >
-> A first corpus of about 5,000 provisions: the 1987 Constitution, Civil Code, Revised Penal Code, Family Code, Labor
-> Code, Rules of Court, Administrative Code (EO 292) and the NIRC. I know four files in `philippines-law` need splitting
-> before their tree is usable (EO 292 §71, RA 8424 §18, RA 10863, PD 1096) — I would send those fixes upstream as PRs
-> regardless of what happens with the Lean layer.
->
-> What I would ask of you, in order of usefulness to me: (a) a yes/no on hosting it under your org; (b) your ID scheme
-> for non-US corpora; (c) the reading protocol; (d) nothing else.
+> The concrete blocker on my side is `eo/1987/292` and `ra/1997/8424`: two folders that hold whole codes in 80 and 4
+> files. A Lean layer generated from them would cover 8% of the Administrative Code and say nothing about it. That is
+> #1, and it is why I wrote the check in #2 before writing any Lean.
 >
 > [Your name]
 
 ---
 
-## Draft C — public GitHub issue (post 3–7 days after the email)
+## Draft C — a comment on #2, if there is no reply after a week
 
-Open on **`lexifina/philippines-law`**, titled:
-
-> **Formalising Philippine law in Lean — fork of `lean-us-law`, and an offer to do the corpus work**
-
-> Following the note in `vulnerabilities/README.md` that this repository will later be formalised in Lean, I have forked
-> `lexifina/lean-us-law` to <https://github.com/aaronher1030-glitch/lean-ph-law> and written a plan
-> (`docs/PH-ROADMAP.md` in the fork).
+> One question so I can put this where you want it: does a corpus-structure check belong in `tools/` here, or is it
+> the kind of thing `global-law` should own for every corpus? It has no dependencies and exits 1 on the twelve laws
+> that restart their numbering, so it could run as a gate on any of the repositories with the same folder shape.
 >
-> Scope of a first corpus: 1987 Constitution (308 provisions), Civil Code (2,269), Revised Penal Code (370), Family Code
-> (257), Labor Code (342), Rules of Court (~800), Administrative Code EO 292 (~1,000, after splitting `sec-071.md`),
-> NIRC (~300). About 5,000 provisions — 0.15% of the US corpus.
->
-> What ports unchanged: `UsLaw/Kernel` (6 files), all of `Logic/` (1,143 proofs, jurisdiction-neutral by construction),
-> `gen_rules.py`, `gen_faults.py`, `export_results.py`. What is new: a markdown parser for this repository's layout, a
-> reference extractor for prose citations ("Section 5, paragraph (2) of this Article"), and the readings.
->
-> Three things I would like from the maintainers:
-> 1. Whether you want this hosted under the org or kept as a community fork.
-> 2. ID conventions for non-US corpora in `global-law`.
-> 3. The reading protocol used for the US build (what a reader is asked to produce, and what the second reader is not
->    shown). I can infer the schema from `gen_rules.py`; I cannot infer the protocol from the outputs.
->
-> Separately, and independently of the Lean question: I have four split defects to report in this repository's texts
-> (`eo/1987/292/sec-071.md`, `ra/1997/8424/sec-018.md`, `ra/10863`, `pd/1096`). Happy to open PRs.
->
-> Licence: the fork keeps CC0. No affiliation is claimed.
+> Happy to close it if the answer is neither.
 
 ---
 
-## Draft D — one-line note for X or LinkedIn
+## Draft D — one line for X or LinkedIn
 
-> Forked `lean-us-law` to formalise Philippine law the same way — 1987 Constitution, Civil Code, RPC, Labor Code,
-> Rules of Court — with the kernel and logic library ported unchanged. Plan and open questions here:
-> github.com/aaronher1030-glitch/lean-ph-law. @lexifinadotcom, if you would rather host it, say so and I will send PRs.
+> Filed the first issue on `lexifina/philippines-law`: the Administrative Code is stored in 80 files but opens
+> "Section 1" thirty times, so 90% of it sits inside one file. A checker for it, and for eleven other laws, is in the
+> first PR. Lean port on their African kernel next: github.com/aaronher1030-glitch/lean-ph-law
 
 ---
 
 ## What to ask for, ranked
 
-1. **Hosting:** org repo + PRs, or a linked community fork. (Decides the governance of everything else.)
-2. **ID scheme** for non-US corpora — cheap for them, expensive for you to get wrong.
-3. **The reading protocol.** The single highest-value ask. Without it you will reproduce the *format* of the US rules
-   and faults but not the *standard of proof*, and the second reading becomes theatre.
-4. **Their triage verdicts** for the PH vulnerability flags (`philippines-law/vulnerabilities/data/reviewed.csv`
-   exists; the reasoning behind the 13 survivors is the closest thing to a PH reading they have published).
-5. **Nothing financial.** Asking for money changes the conversation from "contribution" to "vendor".
+1. **Where a country lives.** One more `tools/countries/<cc>.json` on `lean-africa-law`, or a sibling repo on the same
+   kernel. This decides the governance of everything else and it is now a real question, not a hypothetical.
+2. **The EO 292 conversion.** Keep the Book/Title/Chapter headings. Without it there is no Philippine structure to
+   generate, and it is a scraper change you can write.
+3. **The reading protocol.** The single highest-value ask. Without it you reproduce the *format* of the US rules and
+   faults but not the *standard of proof*, and the second reading becomes theatre.
+4. **Their triage verdicts** for the Philippine vulnerability flags. `vulnerabilities/data/reviewed.csv` exists; the
+   reasoning behind the 13 survivors is the closest thing to a Philippine reading they have published.
+5. **Nothing financial.** Asking for money turns "contribution" into "vendor".
 
 ## What to offer
 
-- The corpus split fixes as PRs to `philippines-law` (independent of any Lean agreement, and immediately useful).
-- The status ledger (in-force, with basis) as a dataset they can use in `global-law` and in their search product.
-- The readings, in their schema, dedicated CC0.
-- Credit in a way they choose; the method is theirs.
+- The corpus work: the EO 292 conversion, and the eleven other folders `check_structure.py` names.
+- The check itself, in their `tools/`, running against a pinned `corpus_commit`.
+- The Lean layer and the readings, in `LawLogic`'s schema, CC0.
+- Credit in whatever form they choose. The method is theirs.
 
 ## What not to say
 
-- Do not claim the fork is "official" or that you represent them.
+- Do not claim the fork is official, or that you represent them.
 - Do not say "make it open source" — it is CC0 already. Say "keep it open".
-- Do not offer to "improve" their corpus before reading `CONTRIBUTING.md` in `global-law`; they have a review process.
-- Do not lead with the Gödel/1987-Constitution idea in the first message. It is the most exciting part and the easiest
-  to misread as a stunt; lead with the boring, verifiable corpus work, and raise it once someone is engaged.
+- Do not propose splitting EO 292 at `^Section \d+`. It is the obvious answer and it is wrong; #1 says why.
+- Do not lead with Article XVII and the Gödel question. It is the most interesting part and the easiest to read as a
+  stunt; raise it once someone has answered about the corpus.
+- Do not describe `philippines-law-caselaw` as private. Their `STRUCTURE.md` says so; the repository is public.
