@@ -11,9 +11,10 @@ Prerequisites: [elan](https://github.com/leanprover/elan) and nothing else. `lea
 lake build
 ```
 
-`lakefile.toml` names three libraries and builds them in order of dependency: `LawKernel`, `Ph`, `LawLogic`. On a
-7 GB Windows machine the whole tree takes about six minutes if `Ph` is compiled one module at a time; on a machine
-with 16 GB or more, `lake build Ph` parallelises and does it in under three.
+`lakefile.toml` names three libraries and builds them in order of dependency: `LawKernel`, `Ph`, `LawLogic`. On this
+7 GB Windows machine the whole tree takes about **twenty minutes** if `Ph` is compiled one module at a time (measured:
+1,192 s, 188 jobs, zero failures). Lake's default parallel jobs exhaust 7 GB while compiling 151 generated modules,
+which is why the sequential loop below exists; on a machine with more RAM it is several times faster.
 
 `LawKernel` and `LawLogic` are copied unchanged from
 [`lexifina/lean-africa-law`](https://github.com/lexifina/lean-africa-law) at `b12ef0d73c93`; do not edit them here.

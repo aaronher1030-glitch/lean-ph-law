@@ -34,6 +34,8 @@ an `Index` whose construction is the check that the sections run consecutively w
 corpus has two versions of a provision, the module proves the versions follow one another (`Provision.chain`).
 
 Structure only, so far. References (`Ph/R/`), faults (`Ph/Faults/`) and readings (`Ph/Rules/`) are the next phases.
+A clean build of this tree is 188 jobs and 1,192 s on a 7 GB machine; [`docs/BUILD.md`](docs/BUILD.md) has the
+module-at-a-time loop that makes it fit.
 
 ## What is missing, and deliberately visible
 
