@@ -157,6 +157,12 @@ country needed:
     ["^(act|ca|ra|bp)/", "statute"]
   ],
   "keys_are_cites": true,
+  "dated_cites": true,
+  "unit_digits": 4,
+  "unit_abbrev": ["sec", "art", "subsec"],
+  "rule_instrument": "roc-{}",
+  "articles_are_own": true,
+  "regulation_sections_own": true,
   "constitution_key": "const",
   "repeals": false,
   "corpus_commit": "43889465"
@@ -168,6 +174,19 @@ country needed:
 instrument: the Family Code is key `eo-209-1987` but sits in `eo/1988/209`, because EO 209 was made in 1987 and took
 effect on 3 August 1988. So `corpus.py` joins on the URL `laws.csv` gives and takes `key`, title, kind and the
 `In-force:` day from there.
+
+**The reference grammar is configured, not forked.** The five reference keys are the Philippine part of reading
+citations, and each is a defect the English defaults would hide:
+
+- `unit_digits: 4` — the Civil Code runs to Article 2,270; the default three digits silently dropped every article
+  from 1000 up, which is most of the Civil Code's cross-references.
+- `unit_abbrev: ["sec", "art", "subsec"]` — Philippine courts write `Sec. 5`, `Art. 1234`; the default matched the
+  words only.
+- `rule_instrument: "roc-{}"` — `Rule 45` *is* the instrument `roc-45` (144 Rules, one file each), and
+  `Rule 45, Sec. 3` is section 3 of that Rule. Scoped to the Rules of Court's own words: the RPC's "rule 5 of
+  article 62" stays the RPC's, not `roc-5`.
+- `articles_are_own` — a bare "article 1234" inside the Civil Code is the Civil Code's own; outside it, the Constitution's.
+- `regulation_sections_own` — a Rule of Court's "section 5" is its own section, not its parent Act's.
 
 **Executive Orders take the year in the key.** EO numbers repeat: `eo-292` is 1987, 2000 and 2004; 484 EO numbers have
 more than one year variant. The corpus key is `eo-<num>-<year>`, so a bare "Executive Order No. 292" is ambiguous and
@@ -217,9 +236,9 @@ Done at `ph-build/lakefile.toml`: `name = "PhLaw"`, `defaultTargets = ["LawKerne
    `art-NN-sec-MM` / `art-NN-x-sec-MM` stems) and `title_rx` (144 `roc-N` titles). `key` is taken from `laws.csv` by
    URL, not invented from the folder, so `eo-209-1987` (folder `eo/1988/209`) is keyed correctly.
 3. **Do not split EO 292 or RA 8424 by hand.** They are `philippines-law#1`; until the conversion keeps the
-   Book/Title/Chapter headings, `Ph/S/Eo292_1987.lean` states 81 provisions and `Ph/S/Ra8424.lean` 5, and the `Rules`
-   entry for each leaves `Coverage.complete` false, naming the 929 and 273 subdivisions no file holds, so the gap fails
-   loudly rather than passing on 8% of the Code.
+   Book/Title/Chapter headings, `Ph/S/Eo292_1987.lean` states 81 provisions and `Ph/S/Ra8424.lean` 5. No `Coverage` is
+   written for them until the readings begin (Phase 3); the gap is visible today in the module sizes and in every
+   citation that lands in it, which the resolver reports as `corpus-gap` rather than resolving to a neighbour.
 4. `tools/structure.py` → 52,759 subdivisions, 366 units with no subdivision, 4,675 duplicate rows (measured);
    `tools/gen_lean.py ph ../audit/full2 ../ph-build <keys>` → **151 `Ph/S/*.lean`** (5,001 provisions, 164 modules with
    `Basic`, 160 s, green).
@@ -229,17 +248,30 @@ Done at `ph-build/lakefile.toml`: `name = "PhLaw"`, `defaultTargets = ["LawKerne
 **Done when:** `lake build` compiles `Ph/S/Const.lean` and the six codes, and `Ph/S/Const.lean`'s index proves Article
 III has 22 sections and no other. — the build is green; the Article III index is the next check to write down.
 
-### Phase 2 — References (2–3 weeks)
+### Phase 2 — References (done for the first corpus, 2026-12-11)
 
-1. `tools/refs/en.py` already reads "Section 5", "Article III, Section 1", "paragraph (2)", "this Code", "hereunder".
-   Add the Philippine forms: "Art. 1234", "RA No. 1234", "PD 442, as amended", "Batas Pambansa Blg. 22", "Rule 45,
-   Sec. 3", "the Local Government Code".
-2. `tools/resolve.py` → `R/*.lean`; every list carries `Ref.all_sound`.
-3. The seed: `philippines-law/vulnerabilities/` already ran five detectors over the corpus (5,734 flags, 13 survived
-   triage). Map the survivors onto `FaultKind` and re-check them under the kernel — some will be `wrongReference`,
-   some will be the corpus reading a general repealing clause as a repeal.
+1. **Done.** `tools/refs/en.py` reads "Section 5", "Article III, Section 1", "paragraph (2)", "this Code". The
+   Philippine additions are config, not grammar: `unit_digits: 4` (Civil Code articles run to 2,270, which the
+   three-digit default drops silently), `unit_abbrev: ["sec", "art", "subsec"]` (`Sec. 5`, `Art. 1234`),
+   `rule_instrument: "roc-{}"` (`Rule 45` *is* `roc-45`, and `Rule 45, Sec. 3` is its section 3), 15 `cites` patterns
+   (`RA No. 1234`, `PD 442`, `Batas Pambansa Blg. 22`, dated `EO 209 (1987)`, the Constitution), 78 `short_names`
+   ("the Civil Code", "the Labor Code"), `articles_are_own` (a bare "article 1234" *in* the Civil Code is its own),
+   `regulation_sections_own` (a Rule of Court's "section 5" is its own, not its parent Act's), `keys_are_cites` and
+   `dated_cites` (an undated "EO 292" resolves only where one year bears it).
+2. **Done.** `tools/resolve.py ph ../audit/first` → **1,493 references** (1,403 internal, 90 other; 576 citing
+   provisions, 661 distinct cited places) in 59 `Ph/R/*.lean`, each chunk a `List Ref` with a `decide +kernel` proof of
+   `Ref.ok` at `Ph.date`. The resolver reads 7,289 references and publishes every one it cannot resolve: 274
+   `corpus-gap`, 78 `unheld` (an instrument the corpus does not hold), 69 `unparsed` (every designation is printed, so
+   the parse missed it), 30 `dangling-unit`, 12 `unresolved`, 10 `dangling-sub`, 7 `level`, 6 `inactive`, 8 `source
+   not in force`.
+3. The seed (not started): `philippines-law/vulnerabilities/` ran five detectors over the corpus (5,734 flags, 13
+   survived triage). Map the survivors onto `FaultKind` and re-check them under the kernel — some will be
+   `wrongReference`, some the corpus reading a general repealing clause as a repeal.
 
-**Done when:** `lake build` proves every `Ref.ok`, and the count of unresolvable citations is published, not hidden.
+**Done when:** `lake build` proves every `Ref.ok`, and the count of unresolvable citations is published, not hidden. —
+met for the first corpus. The 69 `unparsed` are the parse's fault and the next target (mostly `ART. 321` arson and
+Rule designations that name a section inside another article); the 274 `corpus-gap` are the corpus's (EO 292 and the
+NIRC are the bulk).
 
 ### Phase 3 — Readings (6–10 weeks, the real cost)
 

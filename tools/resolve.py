@@ -359,6 +359,8 @@ def main():
             else:
                 groups.append([k, st["para"][k], line])
         mentions_other = bool(OTHER_INSTR.search(" ".join(p["lines"])))  # (once per provision)
+        amend_flag = ins["amendment"]  # an instrument whose title says it amends another: a bare "section 5" is that one's
+        c["_act"] = p["act"]  # the citing instrument, so the grammar can tell "Rule 45" from a rule of this Code
         for k, src_path, line in groups:
             line = EDITORIAL.sub(lambda m: " " * len(m.group(0)), line)
             amends = bool(AMX.search(gram.mask_quotes(line)))
@@ -380,7 +382,7 @@ def main():
                         pre = [x for x in dated[of[1]] if inst[x].get("start") and inst[x]["start"] <= p["start"]]
                         if len(pre) == 1:
                             act = pre[0]
-                    if (act and of[2] and c.get("grammar", 1) >= 2
+                    if (act and of[2] and c.get("grammar", 1) >= 2 and not c.get("keys_are_cites")
                             and not title_agrees(of[2], inst[act].get("parent_title") or inst[act]["title"])
                             and not title_agrees(of[2], inst[act]["title"])):
                         act = None  # the number names another instrument now (a reused Cap. number): go by the title
@@ -418,6 +420,9 @@ def main():
                 elif of is None or (isinstance(of, str) and of.startswith("this")):
                     if r.get("this_unit"):
                         continue  # "this section": the provision itself
+                    if (r["unit_word"] == "article" and p["act"] != const and of is None
+                            and c.get("articles_are_own") and nums.get((p["act"], "a"))):
+                        of = ("act", p["act"])  # its own articles: the Civil Code, the Labor Code, ...
                     if r["unit_word"] == "article" and p["act"] != const and of is None:
                         treaty = re.search(r"\b(?:Treaty|Convention|Protocol|Agreement|Charter)\b", " ".join(p["lines"]))
                         if c.get("article_guard") and (ins["kind"] == "treaty" or (
@@ -442,18 +447,19 @@ def main():
                             issues.append(dict(base, kind="unresolved", why="article with no instrument named"))
                             continue
                     if of != "const":
-                        if (ins["amendment"] or amends) and of is None:
+                        if amend_flag and of is None:
                             counts["unresolved"] += 1
                             issues.append(dict(base, kind="unresolved", why="amending instrument: the principal enactment"))
                             continue
                         act = p["act"]
                         if c.get("grammar", 1) >= 2 and of is None and r["units"]:
-                            if not re.fullmatch(r"(?:s|a|r|rule|p|o|sch\d*\.\w+)", p["body"]):
+                            if p["body"] in ("", "act") or not re.fullmatch(r"\w+(?:\.\w+)*", p["body"]):
                                 counts["unresolved"] += 1  # words of a file holding a whole text: its numbering is not held
                                 issues.append(dict(base, kind="unresolved", why="unit cited from a text held as one file"))
                                 continue
                             if (ins["kind"] == "regulation" and r["unit_word"] == "section"
-                                    and unit_word[p["act"]] != "section"):
+                                    and unit_word[p["act"]] != "section"
+                                    and not c.get("regulation_sections_own")):
                                 # a regulation's bare "section 12" is its parent Act's section
                                 if p["act"] in parent:
                                     act = parent[p["act"]]
@@ -477,7 +483,7 @@ def main():
                     counts["unresolved"] += 1
                     issues.append(dict(base, kind="unresolved", why=str(of)))
                     continue
-                if act == p["act"] and of != "this" and (ins["amendment"] or amends) and not r.get("whole"):
+                if act == p["act"] and of != "this" and amend_flag and not r.get("whole"):
                     counts["unresolved"] += 1  # an amending text naming itself (often a running header)
                     issues.append(dict(base, kind="unresolved", why="amending instrument: the principal enactment"))
                     continue
@@ -502,6 +508,9 @@ def main():
                     bodies = BODY.get(r["unit_word"], ["s"])
                     if r["unit_word"] == "article" and act == p["act"] and p["body"].endswith(".a"):
                         bodies = [p["body"]] + bodies
+                    if (c.get("grammar", 1) >= 2 and act == p["act"] and "." in p["body"]
+                            and p["body"].rsplit(".", 1)[1] in bodies and nums.get((act, p["body"]))):
+                        bodies = [p["body"]] + bodies  # a series nested in a body ("a.10.s"): numbered within it
                     if (c.get("grammar", 1) >= 2 and act == p["act"] and not any(nums.get((act, b)) for b in bodies)
                             and re.fullmatch(r"(?:s|a|r|rule|p|o)", p["body"])):
                         bodies = [p["body"]]  # an instrument filed in one series whatever its words call its units
@@ -539,9 +548,10 @@ def main():
                                            src_start=p["start"]))
                         continue
                     if dst not in latest:
-                        top = max([int(re.match(r"\d+", x).group(0)) for x in nums[(act, body)] if re.match(r"\d+", x)] or [0])
+                        ns = [int(re.match(r"\d+", x).group(0)) for x in nums[(act, body)] if re.match(r"\d+", x)]
+                        top = max(ns or [0])
                         un = int(re.match(r"\d+", u).group(0))
-                        if un <= top:
+                        if un <= top or len(ns) < top:  # the numbering is held only in part: a section the corpus lacks
                             counts["corpus-gap"] += 1  # inside the instrument's own numbering: the corpus lacks it
                             issues.append(dict(base, kind="corpus-gap", dst=dst, act=act, num=u))
                             continue

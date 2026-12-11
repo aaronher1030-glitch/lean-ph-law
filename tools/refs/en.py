@@ -56,6 +56,49 @@ OF_TRANS = re.compile(OF + r"the\s+(?:transitional\s+provisions|First\s+Schedule
 OF_OTHER = re.compile(OF + r"(?:the\s+)?(?:[A-Z][\w'\-]*(?![\w'\-])\s*)+(?:Act|Decree|Law|Code|Ordinance|Regulations|Rules|Instrument|Charter|Treaty|Convention|Protocol|Agreement)\b")
 
 
+# ("unit_digits", "unit_abbrev", "rule_instrument") the unit numbers a country writes, compiled once per shape:
+# unit_digits 4 lets Civil Code articles 1000-2270 parse; unit_abbrev adds "Sec." and "Art."; rule_instrument maps
+# "Rule 45" to the instrument key the country files it as ("roc-45").
+_GRAM = {}
+
+
+def gram(cfg):
+    key = (id(cfg.get("cites")), cfg.get("unit_digits", 3), tuple(cfg.get("unit_abbrev") or ()))
+    if key not in _GRAM:
+        d = cfg.get("unit_digits", 3)
+        ab = cfg.get("unit_abbrev") or []
+        uw = UW
+        if "sec" in ab:
+            uw = r"(?:sections?|secs?\.?|" + UW[3:-1] + ")"
+        if "art" in ab:
+            uw = uw[:-1] + r"|articles?|arts?\.?" + ")"
+        unum = rf"[0-9]{{1,{d}}}[A-Z]{{0,2}}(?![0-9A-Za-z]|[,.][0-9])"
+        udes = rf"{unum}(?:\s*{PD})*"
+        _GRAM[key] = {
+            "UNUM": unum,
+            "UNIT_REF": re.compile(rf"\b({uw})\s+((?:{udes})(?:{JOIN}(?:{udes}))*)", re.I),
+            "UNIT_REF2": re.compile(rf"\b({uw})\s+((?:{udes})(?:{JOIN}(?:{udes}|{SDES}))*)", re.I),
+            "OF_UNIT": re.compile(OF + rf"({uw})\s+({udes})", re.I),
+        }
+    return _GRAM[key]
+
+
+def word_of(w):
+    """The unit word a match names, abbreviations included: "Sec." -> section, "Art." -> article."""
+    w = w.lower().rstrip(".")
+    if w.startswith("subsec"):
+        return "subsection"
+    if w.startswith("sec"):
+        return "section"
+    if w.startswith("art"):
+        return "article"
+    return UNIT_WORDS.get(w)
+
+
+UNIT_WORDS["sec."] = "section"
+UNIT_WORDS["art."] = "article"
+
+
 # ("number_words" in tools/countries/<cc>.json, off by default) unit numbers written in words, as older Acts of the
 # Revised Editions print them: "section three", "subsection (2) of section twenty-one", "section one hundred and two"
 _ONES = r"one|two|three|four|five|six|seven|eight|nine"
@@ -95,9 +138,9 @@ def nw(cfg):
     return _NW
 
 
-def unit_num(s, rx=None):
+def unit_num(s, rx=None, cfg=None):
     """The unit number at the start of `s` ('20', '12A'; with a number-word pattern `rx`, 'five' -> '5'), or None."""
-    m = re.match(UNUM, s)
+    m = re.match(gram(cfg)["UNUM"] if cfg is not None else UNUM, s)
     if m:
         return m.group(0)
     m = rx.match(s) if rx is not None else None
@@ -154,7 +197,7 @@ def mask_quotes(t):
     return "".join(out)
 
 
-def split_list(s, single, nwrx=None):
+def split_list(s, single, nwrx=None, cfg=None):
     """'20 (1) (a), 21 and 22' -> [('20', '1/a'), ('21', ''), ('22', '')] for unit lists (single=False), or
     '(1) (a) and (2)' -> [(None, '1/a'), (None, '2')] for subdivision lists. A range keeps its two ends."""
     if nwrx is not None:  # "one hundred and two" is one number
@@ -174,7 +217,7 @@ def split_list(s, single, nwrx=None):
             first = first or ds
             out.append((None, "/".join(ds)))
         else:
-            u = unit_num(p, nwrx)
+            u = unit_num(p, nwrx, cfg)
             if u is None:
                 continue
             out.append((u, "/".join(ds)))
@@ -208,7 +251,8 @@ def context(masked, pos, cfg):
     sub_path = None
     end = pos
     N = nw(cfg)
-    of_unit = N["OF_UNIT"] if N else OF_UNIT
+    G = gram(cfg)
+    of_unit = N["OF_UNIT"] if N else G["OF_UNIT"]
     for _ in range(6):
         m = OF_SUB.match(masked, end)
         if m and unit is None:  # "of paragraph (b) of subsection (2)": each further "of" names the level above
@@ -218,11 +262,11 @@ def context(masked, pos, cfg):
             continue
         m = of_unit.match(masked, end)
         if m and unit is None:
-            unit_word = UNIT_WORDS[m.group(1).lower()]
+            unit_word = word_of(m.group(1))
             if N:
-                unit = unit_num(m.group(2), N["NUMW"])
+                unit = unit_num(m.group(2), N["NUMW"], cfg)
             else:
-                um = re.match(UNUM, m.group(2), re.I)
+                um = re.match(G["UNUM"], m.group(2), re.I)
                 unit = um.group(0)
             ds = re.findall(r"\(([^)]+)\)", m.group(2))
             if ds:
@@ -281,12 +325,14 @@ def scan(text, cfg):
         return all(b <= x or a >= y for x, y in taken)
 
     N = nw(cfg)
-    for m in ((N["UNIT_REF2"] if N else UNIT_REF2) if cfg.get("grammar", 1) >= 2 else (N["UNIT_REF"] if N else UNIT_REF)).finditer(masked):
+    G = gram(cfg)
+    for m in ((N["UNIT_REF2"] if N else G["UNIT_REF2"]) if cfg.get("grammar", 1) >= 2
+              else (N["UNIT_REF"] if N else G["UNIT_REF"])).finditer(masked):
         if not free(m.start(), m.end()):
             continue
         said = bool(re.search(r"\b(?:said|that|same|former|repealed)\s+$", masked[max(0, m.start() - 12):m.start()], re.I))
-        word = UNIT_WORDS[m.group(1).lower()]
-        items = split_list(m.group(2), False, N["NUMW"] if N else None)
+        word = word_of(m.group(1))
+        items = split_list(m.group(2), False, N["NUMW"] if N else None, cfg)
         of, iw, iu, ip, end = context(masked, m.end(), cfg)
         rng = bool(re.search(r"\s+to\s+", m.group(2)))
         taken.append((m.start(), end))
@@ -299,7 +345,7 @@ def scan(text, cfg):
         if not free(m.start(), m.end()):
             continue
         sw = SUB_WORDS.get(re.sub(r"sub[- ]", "sub", m.group(1).lower()))
-        items = split_list(m.group(2), True)
+        items = split_list(m.group(2), True, None, cfg)
         of, iw, iu, ip, end = context(masked, m.end(), cfg)
         if re.match(r"\s*,?\s*of\s+(?:sub[- ]?sections?|sections?|paragraphs?|articles?|clauses?)\s*$", masked[end:], re.I):
             of = "cut"  # the chain runs past the end of the words held
@@ -343,5 +389,29 @@ def scan(text, cfg):
                              "units": [], "paths": [], "sub_word": None,
                              "of": ("cite", key, tm.group(1).strip() if tm else None), "rel": False, "range": False,
                              "whole": True, "level_word": None, "level_desig": None})
+    ri = cfg.get("rule_instrument")
+    if ri:  # "Rule 45" is the instrument roc-45, and a section after it sits in that instrument
+        act = cfg.get("_act") or ""
+        last = None
+        for r in refs:
+            tail = masked[r["span"][1]:r["span"][1] + 60]
+            # only where the words are the Rules of Court's: a Rule of Court's own ("Rule 90" in roc-109), an explicit
+            # "of the [Revised] Rules [of Court]", or the "Rule 45, Sec. 3" citation form. The RPC's "rule 5 of
+            # article 62" is the RPC's own rule 5, and stays unresolved rather than becoming roc-5.
+            theirs = (act.startswith("roc-")
+                      or re.search(r"\brules of court\b", r.get("words") or "", re.I)
+                      or re.match(r"\s*of\s+(?:the\s+)?(?:Revised\s+)?Rules\b", tail, re.I)
+                      or re.match(r"\s*,\s*(?:Secs?\.?|Sections?)\s+\d", tail, re.I))
+            if (r.get("unit_word") == "rule" and len(r.get("units") or []) == 1 and not r.get("range")
+                    and (not r.get("paths") or r["paths"] in ([], [""])) and theirs):
+                r["of"] = ("act", ri.format(r["units"][0]))
+                r["whole"] = True
+                r["units"], r["paths"] = [], []
+                last = r["of"][1]
+            elif last and r.get("unit_word") == "section" and r.get("of") is None and r.get("units"):
+                r["of"] = ("act", last)
+                last = None
+            else:
+                last = None
     refs.sort(key=lambda r: r["span"][0])
     return refs

@@ -12,8 +12,9 @@ lake build
 ```
 
 `lakefile.toml` names three libraries and builds them in order of dependency: `LawKernel`, `Ph`, `LawLogic`. On this
-7 GB Windows machine the whole tree takes about **twenty minutes** if `Ph` is compiled one module at a time (measured:
-1,192 s, 188 jobs, zero failures). Lake's default parallel jobs exhaust 7 GB while compiling 151 generated modules,
+7 GB Windows machine the whole tree takes about **twenty-four minutes** if `Ph` is compiled one module at a time
+(measured: 1,192 s for the 188 jobs of the structure layer, then 226 s for the 59 reference modules; 247 jobs, zero
+failures). Lake's default parallel jobs exhaust 7 GB while compiling 151 generated modules,
 which is why the sequential loop below exists; on a machine with more RAM it is several times faster.
 
 `LawKernel` and `LawLogic` are copied unchanged from
@@ -26,9 +27,12 @@ which is why the sequential loop below exists; on a machine with more RAM it is 
 corrupt install. Compile the modules sequentially:
 
 ```powershell
-Get-ChildItem Ph\S\*.lean | Sort-Object Name | ForEach-Object {
-    lake build ("Ph.S." + $_.BaseName)
+foreach ($d in "S", "R") {
+    Get-ChildItem "Ph\$d\*.lean" | Sort-Object Name | ForEach-Object {
+        lake build ("Ph." + $d + "." + $_.BaseName)
+    }
 }
+lake build
 ```
 
 ## The text, from the corpus
@@ -60,6 +64,19 @@ PY
 The generator writes `Ph/S/<Instrument>.lean`, one module per key, and `Ph.lean` importing them. Without the
 fifth argument it states every instrument, which is 180,632 provisions in 19,334 modules and does not build on a
 machine this size.
+
+For references, resolve them first, in the same work directory:
+
+```bash
+python3 tools/resolve.py ph ../audit/first
+```
+
+`resolve.py` reads `provisions.jsonl`, `structure.jsonl` and `instruments.json`, and writes `refs.jsonl` and
+`issues.jsonl`. `gen_lean.py` then also writes `Ph/R/<Instrument>.lean`: each file is a `List Ref` in chunks of 200
+and a theorem that `Ref.ok` holds for every one at `Ph.date`. Run against the 151-instrument first corpus that is
+**1,493 references in 59 modules**; against the full corpus it is minutes rather than seconds and produces a
+`issues.jsonl` of several hundred megabytes, which is why the first corpus is the place to start. The R modules are
+built after the S modules they cite, so the sequential loop below has to cover both directories.
 
 A module's layout is upstream's: every provision version as a `Provision` value (`id`, `kind`, `status`, `subs`,
 `start`, `stop`), the index of each numbered series with its check, and a theorem that each provision's versions

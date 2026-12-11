@@ -57,6 +57,10 @@
    "ra-{1}"
   ],
   [
+   "\\bRA\\s+(?:No\\.?\\s*)?(\\d+)",
+   "ra-{1}"
+  ],
+  [
    "\\bR\\.\\s?A\\.\\s*(?:No\\.?)?\\s*(\\d+)",
    "ra-{1}"
   ],
@@ -197,5 +201,14 @@
  "grammar": 2,
  "amendment_titles": "(?i)\\bamend(?:ing|ment)\\b",
  "repeals": false,
- "corpus_commit": "43889465a159e7e0f787d5cac2e655bf108eb211"
+ "corpus_commit": "43889465a159e7e0f787d5cac2e655bf108eb211",
+ "unit_digits": 4,
+ "unit_abbrev": [
+  "sec",
+  "art",
+  "subsec"
+ ],
+ "rule_instrument": "roc-{}",
+ "articles_are_own": true,
+ "regulation_sections_own": true
 }

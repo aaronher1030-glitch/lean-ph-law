@@ -24,7 +24,8 @@ lake build       # LawKernel, Ph, LawLogic — 188 jobs
 |---|---:|
 | Instruments | **151** (7 codes + `roc-1` … `roc-144`) |
 | Provisions | **5,001** |
-| Lean modules | 152 (`Ph/S/*.lean` + `Ph/Basic.lean`) |
+| Lean modules | 211 (`Ph/S/*.lean` + `Ph/R/*.lean` + `Ph/Basic.lean`) |
+| References proved | **1,493** (576 citing provisions, 661 distinct cited places) |
 | Provision versions in the corpus, all instruments | 180,632 |
 | Instruments in the corpus | 19,334 |
 
@@ -33,8 +34,10 @@ an `Index` whose construction is the check that the sections run consecutively w
 `Ph/S/Const.lean` *proves* that Article III has sections 1 to 22 and no other, rather than asserting it. Where the
 corpus has two versions of a provision, the module proves the versions follow one another (`Provision.chain`).
 
-Structure only, so far. References (`Ph/R/`), faults (`Ph/Faults/`) and readings (`Ph/Rules/`) are the next phases.
-A clean build of this tree is 188 jobs and 1,192 s on a 7 GB machine; [`docs/BUILD.md`](docs/BUILD.md) has the
+Structure and references, so far. Every reference the resolver reads from the words — 1,493 of them, 1,403 inside the
+instrument and 90 to another — is a `Ref` whose `Ref.ok` on `Ph.date` the module proves at build time: both ends exist
+and the cited place is in force. Faults (`Ph/Faults/`) and readings (`Ph/Rules/`) are the next phases. A clean build
+of this tree is 247 jobs and about twenty-five minutes on a 7 GB machine; [`docs/BUILD.md`](docs/BUILD.md) has the
 module-at-a-time loop that makes it fit.
 
 ## What is missing, and deliberately visible
@@ -59,9 +62,10 @@ Executive Order numbers repeat) are in [`docs/PH-ROADMAP.md`](docs/PH-ROADMAP.md
 | `LawLogic/` | shared logic: `Time`, `Amend`, `Comply`, `Grid`, `Refine`, `Unify`, `Reading`, `Resolution`, `Schemes` |
 | `Ph/Basic.lean` | the day results are stated at (`20261210`), `lang`, `system` |
 | `Ph/S/*.lean` | generated: one module per instrument, every provision version and its subdivisions |
+| `Ph/R/*.lean` | generated: the references each instrument makes, each one proved sound on `Ph.date` |
 | `Ph.lean` | imports every module above |
 | `tools/` | the shared Python pipeline, `tools/countries/ph.json`, and `check_structure.py` |
-| `tools/countries/ph.json` | keys, kinds, 14 citation patterns, 78 short names, dated EO resolution |
+| `tools/countries/ph.json` | keys, kinds, 15 citation patterns, 78 short names, dated EO resolution |
 | `tests/KernelChecks.lean` | the kernel's own checks |
 | `docs/` | roadmap, kernel, build, upstream analysis, outreach drafts |
 
