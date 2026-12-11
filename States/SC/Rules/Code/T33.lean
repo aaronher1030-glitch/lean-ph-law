@@ -1,9 +1,0 @@
-import States.SC.Rules.Code.T33.N0
-import States.SC.Rules.Code.T33.N1
-import States.SC.Rules.Code.T33.N2
-import States.SC.Rules.Code.T33.N3
-import States.SC.Rules.Code.T33.N4
-import States.SC.Rules.Code.T33.N5
-import States.SC.Rules.Code.T33.N6
-import States.SC.Rules.Code.T33.N7
-import States.SC.Rules.Code.T33.N8

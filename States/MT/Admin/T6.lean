@@ -1,9 +1,0 @@
-import States.MT.Admin.T6.C0
-import States.MT.Admin.T6.Index
-import States.MT.Admin.T6.R0
-import States.MT.Admin.T6.R1
-import States.MT.Admin.T6.R2
-import States.MT.Admin.T6.R3
-import States.MT.Admin.T6.S0
-import States.MT.Admin.T6.S1
-import States.MT.Admin.T6.S2

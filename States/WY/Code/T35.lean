@@ -1,9 +1,0 @@
-import States.WY.Code.T35.C0
-import States.WY.Code.T35.Index
-import States.WY.Code.T35.R0
-import States.WY.Code.T35.R1
-import States.WY.Code.T35.S0
-import States.WY.Code.T35.S1
-import States.WY.Code.T35.S2
-import States.WY.Code.T35.S3
-import States.WY.Code.T35.S4

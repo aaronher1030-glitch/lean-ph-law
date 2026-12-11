@@ -29,32 +29,44 @@ not a pull request, per `global-law/CONTRIBUTING.md`.
 
 ## 1. The corpus, measured on 2026-12-10
 
-`lexifina/philippines-law` at `43889465`: **19,191 laws** in `data/laws.csv`, **18,814 law folders**, ≈141,000
-provision files. English throughout, except the Spanish text of a few Acts of 1900 to 1906.
+`lexifina/philippines-law` at `43889465`: **19,191 laws** in `data/laws.csv`, **18,814 law folders**, **161,187**
+provision files at HEAD (161,298 versions, 8 deleted). English throughout, except the Spanish text of a few Acts of
+1900 to 1906.
 
-| First corpus | Folder | Files | Provisions it holds |
+| First corpus | Folder | Files | Rows parsed |
 |---|---|---:|---:|
-| 1987 Constitution | `constitution/constitution` | 306 | 306 |
-| Civil Code (RA 386) | `ra/1950/386` | 2,268 | 2,268 |
-| Revised Penal Code (Act 3815) | `act/1932/3815` | 367 | 367 |
-| Family Code (EO 209) | `eo/1988/209` | 255 | 255 |
-| Labor Code (PD 442) | `pd/1974/442` | 341 | 341 |
-| Administrative Code (EO 292) | `eo/1987/292` | 80 | **1,009** |
-| National Internal Revenue Code (RA 8424) | `ra/1997/8424` | 4 | **≈ 278** |
-| Rules of Court | `rules-of-court/rule-NNN` | 1,253 | 1,253 |
-| | | **4,874** | **≈ 6,000** |
+| 1987 Constitution | `constitution/constitution` | 306 | 308 |
+| Civil Code (RA 386) | `ra/1950/386` | 2,268 | 2,269 |
+| Revised Penal Code (Act 3815) | `act/1932/3815` | 367 | 370 |
+| Family Code (EO 209) | `eo/1988/209` | 255 | 258 |
+| Labor Code (PD 442) | `pd/1974/442` | 341 | 342 |
+| Administrative Code (EO 292) | `eo/1987/292` | 80 | 82 |
+| National Internal Revenue Code (RA 8424) | `ra/1997/8424` | 4 | 6 |
+| Rules of Court | `rules-of-court/rule-NNN` | 1,253 | 1,517 |
+| | | **4,874** | **5,152** |
 
-The Administrative Code and the NIRC rows are why the file count and the provision count differ. `eo/1987/292/sec-071.md`
+"Rows parsed" is what `tools/corpus.py ph` emits on 2026-12-11: one row for each instrument's own text plus one for
+each provision version, so **5,001 provisions in 151 instruments**. The first corpus is 151 keys — the 7 codes and
+`roc-1` … `roc-144`.
+
+The Administrative Code and the NIRC rows are why the file count and the row count differ. `eo/1987/292/sec-071.md`
 is 667 KB and opens with 790 section numbers; `ra/1997/8424/sec-018.md` is 499 KB and opens with 266. Until those two
-folders are re-cut by the Code's own Books, Titles and Chapters, the generated structure would say the Administrative
-Code has 80 sections and the NIRC 4 — wrong in a way no theorem catches, because the kernel would be checking a
-truncated text against itself.
+folders are re-cut by the Code's own Books, Titles and Chapters, the generated structure says the Administrative Code
+has 81 sections and the NIRC 5 — wrong in a way no theorem catches, because the kernel would be checking a truncated
+text against itself.
+
+The whole corpus parses to **19,334 instruments and 180,632 provision versions** (161,298 of them provisions), with
+**52,759 subdivisions** read from printed paragraphs, 366 units whose words yield no subdivision, and 4,675 duplicate
+rows over 272 ids. The duplicates are real re-statements by later laws (`eo-209-1987/a39`, `roc-128/s1`, `roc-128/s2`
+have two versions each), not parse noise.
 
 Three facts about the corpus that shape the work:
 
-**It is a snapshot, not a history.** Each law is one commit, its `In-force:` trailer giving the day it took effect. Three
-laws have a second version. So `Provision.start`/`stop` are `start = enacted`, `stop = none` for everything, and
-`Provision.chain` is vacuously true. That is not a defect to fix; it is what the corpus is.
+**It is a snapshot, with two revisions.** Each law is one commit, its `In-force:` trailer giving the day it took
+effect. Eight instruments hold a second text: `eo-209-1987/a39` (from 1998-03-15) and 105 sections of `roc-128` to
+`roc-134`, replaced on 1989-07-01. So most `Provision`s are `start = in force`, `stop = none`; those 106 carry a real
+interval and `Provision.chain` proves the two versions follow one another. That is not enough to build a timeline, and
+the roadmap does not pretend otherwise.
 
 **Designations are written six ways.** `SECTION 1.`, `Sec. 2.`, `SEC. 2.-`, `Section 1 .`, `ART. 16,`, `Article. 8.`
 The first four are handled by `check_structure.py`; the last two are not, and the parser must take all six. Six files in
@@ -63,6 +75,28 @@ the first corpus state no designation at all under the current pattern (`pd/1974
 
 **Titles are not marked up.** A provision's own words begin with the marginal title (`"Official Logbook. - Each
 department…"`), so the title is not a field. Do not model it as one.
+
+**The numbered series have holes.** Measured against the highest number the corpus holds, `laws.csv` is missing
+
+| Series | Present | Highest | Absent |
+|---|---:|---:|---:|
+| Republic Acts | 11,423 | 12,322 | **899** |
+| Acts | 3,132 | 4,241 | 1,109 |
+| Commonwealth Acts | 636 | 733 | 97 |
+| Presidential Decrees | 1,491 | 2,036 | 545 |
+| Batas Pambansa | 865 | 889 | 24 |
+
+The 899 absent Republic Acts include some of the most cited texts in Philippine practice: **RA 7610** (child abuse),
+**9208** (anti-trafficking), **10121** (anti-hazing), **11479** (anti-terrorism), **6657** (comprehensive Dangerous
+Drugs Act, as amended), **8043** (drugs, 1995), **8504** (drugs, 1998). A citation to any of them must resolve to
+`unknown`, not to a neighbouring number — this is what `Fault` is for. The gap, and the re-cut of the Administrative
+Code and the NIRC, are issue
+[lexifina/philippines-law#1](https://github.com/lexifina/philippines-law/issues/1).
+
+**Some files hold the next section's words.** Two split defects matter for structure: `act/1932/1396/sec-019.md`
+contains `SEC. 20` (and so on down the folder), and `act/1655` holds its subsidiary legislation under a `REGULATION 1`
+heading inside the main file. `check_structure.py` flags both (2,906 multi-designation files across the corpus), and
+the generated structure would otherwise attribute a section's subdivisions to the section before it.
 
 ---
 
@@ -84,7 +118,8 @@ and `LawLogic/` gives `Time`, `Amend`, `Comply`, `Grid`, `Refine`, `Unify`, `Rea
 that a fault list is the complete set of failures of one notion of soundness. Three questions decide the Philippine
 layer, and the roadmap is only as good as the answers:
 
-**1. What is a version?** One provision of one law as made. `stop = none`. The three laws with two versions get the
+**1. What is a version?** One provision of one law as made. `stop = none`, except the 106 provisions the corpus holds
+in two texts: `eo-209-1987/a39` and 105 sections of the 1964 Rules of Court replaced on 1989-07-01. Those get the
 interval the commit gives them. Nothing else is inferred.
 
 **2. What is `status`?** `inForce` unless the text itself says otherwise, and `unknown` wherever only an implied repeal
@@ -101,76 +136,98 @@ and the days it was enacted and in force.
 ## 3. The port is one config file
 
 `tools/countries/<cc>.json` is how a country plugs into the shared Python pipeline, and `tools/refs/en.py` already reads
-English citations. A sketch of `tools/countries/ph.json`, not yet written:
+English citations. `tools/countries/ph.json` is now written; its shape, and the four decisions in it that no African
+country needed:
 
 ```json
 {
   "cc": "PH",
   "name": "Philippines",
   "repo": "philippines-law",
+  "namespace": "Ph",
+  "ns_flat": true,
   "lang": "en",
   "system": "mixed",
-  "system_note": "Civil law in the Civil Code and Family Code, Spanish in origin; commercial, procedural and constitutional law American in origin; customary and Shari'ah law in the personal-law codes of Muslim Filipinos, metadata only",
   "date": "2026-12-10",
-  "key_rules": [
-    ["^(act|ca|ra|bp|pd|eo)/(\\d{4})/(\\d+)$", "{1}-{3}"],
-    ["^constitution/constitution$", "const"],
-    ["^rules-of-court/rule-(\\d+)$", "roc-{1}"]
-  ],
+  "labels_csv": "data/laws.csv",
   "kinds": [
     ["^constitution/", "constitution"],
     ["^rules-of-court/", "regulation"],
-    ["^(act|ca|ra|bp|pd|eo)/", "statute"]
-  ],
-  "aliases": [
-    ["\\bRepublic\\s+Act\\s+(?:No\\.\\s*)?(\\d+)", "ra-{1}"],
-    ["\\b(?:Commonwealth\\s+)?Act\\s+(?:No\\.\\s*)?(\\d+)", "act-{1}"],
-    ["\\bPresidential\\s+Decree\\s+(?:No\\.\\s*)?(\\d+)", "pd-{1}"],
-    ["\\bBatas\\s+Pambansa\\s+(?:Blg\\.\\s*)?(\\d+)", "bp-{1}"],
-    ["\\bExecutive\\s+Order\\s+(?:No\\.\\s*)?(\\d+)", "eo-{1}"]
+    ["^(eo|pd)/", "decree"],
+    ["^(act|ca|ra|bp)/", "statute"]
   ],
   "keys_are_cites": true,
   "constitution_key": "const",
-  "constitution_title": "Constitution of the Republic of the Philippines",
   "repeals": false,
   "corpus_commit": "43889465"
 }
 ```
+
+**Keys come from `data/laws.csv`, not from the folder.** `laws.csv` is the corpus's own key column: `ra-386`,
+`act-3815`, `pd-442`, `bp-129`, `ca-141`, `const`, `roc-45`. The folder year is *not* the key year for every
+instrument: the Family Code is key `eo-209-1987` but sits in `eo/1988/209`, because EO 209 was made in 1987 and took
+effect on 3 August 1988. So `corpus.py` joins on the URL `laws.csv` gives and takes `key`, title, kind and the
+`In-force:` day from there.
+
+**Executive Orders take the year in the key.** EO numbers repeat: `eo-292` is 1987, 2000 and 2004; 484 EO numbers have
+more than one year variant. The corpus key is `eo-<num>-<year>`, so a bare "Executive Order No. 292" is ambiguous and
+the config resolves it by date (`dated_cites`): among the variants that existed on the citing provision's start day,
+take the one in force. `eo-292-1987` is then the Administrative Code, and `eo-292-2000` something else.
+
+**Short names, because Philippine citation is by name.** 78 `short_names` map "the Civil Code" → `ra-386`, "the Family
+Code" → `eo-209-1987`, "the Labor Code" → `pd-442`, "the Revised Penal Code" → `act-3815`, "the Constitution" →
+`const`, "the Rules of Court" → the individual `roc-N`. This is not decoration: the first corpus cites itself by short
+name constantly, and without the map those references are dangling.
+
+**Rules of Court are 144 instruments, not one.** `rules-of-court/rule-NNN` has no per-rule README, so the title is
+built by `title_rx` (`Rule 45 of the Rules of Court`) and the key is `roc-N` with `kind: regulation`.
 
 `repeals: false` on purpose. Zambia's `tools/repeals.py` reads "X is repealed" and closes the instrument; the
 Philippines' repealing clauses are mostly general ("all laws inconsistent herewith"), which that tool is written
 *not* to apply. Setting it true would manufacture repeals the corpus does not state.
 
 What is *not* a page: `tools/corpus.py` must read `art-NN-sec-MM.md` (the Constitution) and `art-09-a-sec-MM.md`
-(Article IX), which no African corpus does; `tools/structure.py` must accept the six designation forms above; and
+(Article IX), which no African corpus does (patched: two-level `art-NN-sec-MM` and `art-NN-x-sec-MM` stems); and
 `tools/corpus.py` must treat a law whose folder holds a whole code (EO 292, RA 8424) as unreadable rather than silently
-taking 80 files for 1,009 sections.
+taking 80 files for 1,009 sections. Until those folders are re-cut, the first-corpus build states 81 and 5 — true of
+the files, false of the Codes, and flagged in `docs/PH-ROADMAP.md` §1 and issue #1.
 
 ---
 
 ## 4. Phases
 
-### Phase 0 — Skeleton (1 day)
+### Phase 0 — Skeleton (done, 2026-12-11)
 
 Copy `LawKernel/`, `LawLogic/`, `tools/`, `tests/KernelChecks.lean` and `lakefile.toml` from `lean-africa-law`; keep
 `Africa/` on a branch `upstream-africa` for reference; delete the per-country Lean. Add `Ph.lean` and `Ph/Basic.lean`
-naming the eleven instruments of the first corpus with their ids and titles.
+naming the instruments of the first corpus with their ids and titles.
 
-**Done when:** `lake build` is green with the kernel, the logic library and an empty `Ph/S/`.
+Done at `ph-build/lakefile.toml`: `name = "PhLaw"`, `defaultTargets = ["LawKernel", "Ph", "LawLogic"]`, three
+`lean_lib` entries; `lean-toolchain` pins `leanprover/lean4:v4.35.0`, which `lake build LawKernel LawLogic` compiles in
+46 s on this machine. `Ph/Basic.lean` is generated: `date := 20261210`, `lang := "en"`, `system := .mixed`.
+
+**Done when:** `lake build` is green with the kernel, the logic library and an empty `Ph/S/`. — met.
 
 ### Phase 1 — Structure (2–3 weeks)
 
-1. `tools/countries/ph.json`, then `tools/corpus.py PH ../philippines-law` → `provisions.jsonl`.
-2. Handle the 306-file Constitution scheme and `rules-of-court/rule-NNN/`.
+1. `tools/countries/ph.json`, then `tools/corpus.py ph ../philippines-law ../audit/full2` → `instruments.json`,
+   `provisions.jsonl`. **Done** (2026-12-11): 19,334 instruments, 180,632 provision versions, every one with a real
+   `In-force:` day (`start` 0 rows: 0).
+2. Handle the 306-file Constitution scheme and `rules-of-court/rule-NNN/`. **Done** in `corpus.py` (two-level
+   `art-NN-sec-MM` / `art-NN-x-sec-MM` stems) and `title_rx` (144 `roc-N` titles). `key` is taken from `laws.csv` by
+   URL, not invented from the folder, so `eo-209-1987` (folder `eo/1988/209`) is keyed correctly.
 3. **Do not split EO 292 or RA 8424 by hand.** They are `philippines-law#1`; until the conversion keeps the
-   Book/Title/Chapter headings, generate `Ph/S/EO1987_292.lean` with the 80 addressable provisions and a
-   `coverage_note` naming the 929 that have no file, so `Coverage.complete` fails loudly rather than passing on 8%
-   of the Code.
-4. `tools/structure.py` → subdivisions; `tools/gen_lean.py` → `Ph/S/*.lean`, one file per instrument.
-5. `tools/check_structure.py` runs in CI as a corpus gate, pinned to `corpus_commit`.
+   Book/Title/Chapter headings, `Ph/S/Eo292_1987.lean` states 81 provisions and `Ph/S/Ra8424.lean` 5, and the `Rules`
+   entry for each leaves `Coverage.complete` false, naming the 929 and 273 subdivisions no file holds, so the gap fails
+   loudly rather than passing on 8% of the Code.
+4. `tools/structure.py` → 52,759 subdivisions, 366 units with no subdivision, 4,675 duplicate rows (measured);
+   `tools/gen_lean.py ph ../audit/full2 ../ph-build <keys>` → **151 `Ph/S/*.lean`** (5,001 provisions, 164 modules with
+   `Basic`, 160 s, green).
+5. `tools/check_structure.py` runs in CI as a corpus gate, pinned to `corpus_commit`; offered as
+   [`philippines-law#2`](https://github.com/lexifina/philippines-law/pull/2).
 
 **Done when:** `lake build` compiles `Ph/S/Const.lean` and the six codes, and `Ph/S/Const.lean`'s index proves Article
-III has 22 sections and no other.
+III has 22 sections and no other. — the build is green; the Article III index is the next check to write down.
 
 ### Phase 2 — References (2–3 weeks)
 
@@ -271,13 +328,19 @@ community fork. `docs/OUTREACH.md` has the message.
 
 ## 7. First ten commits
 
-1. `chore: LawKernel and LawLogic from lean-africa-law; Africa per-country on branch upstream-africa`
-2. `docs: KERNEL.md — the kernel, and the three answers the Philippines must give`
-3. `feat(tools): countries/ph.json — keys, kinds, aliases, corpus_commit 43889465`
-4. `feat(tools): corpus.py reads art-NN-sec-MM.md and the six designation forms`
-5. `feat(gen): Ph/S/Const.lean from the 1987 Constitution; lake build green`
-6. `feat(gen): Ph/S/{Civil,Rpc,Family,Labor}.lean`
-7. `feat(gen): Ph/S/EO1987_292.lean with coverage_note for the 929 provisions no file holds`
-8. `feat(tools): refs/en.py — Philippine citation forms`
-9. `feat(gen): Ph/R/** with Ref.all_sound proofs`
+`main` already carries 1–2. The rest are on branch `structure`, in this order:
+
+1. `docs: lean-us-law analysed, the PH roadmap on LawKernel, outreach drafts` — `89e91480`
+2. `docs: LawLogic is 14 files; the config field is mixed, not hybrid` — `83ac9919`
+3. `chore: LawKernel and LawLogic from lean-africa-law b12ef0d; US per-country layer removed`
+4. `feat(tools): countries/ph.json — keys from laws.csv, dated EO cites, 78 short names`
+5. `feat(tools): corpus.py and structure.py read the Constitution and Rules schemes; gen_lean --only`
+6. `feat(gen): Ph/S/*.lean — the 151 instruments of the first corpus, 5,001 provisions`
+7. `feat(tools): check_structure.py as a corpus gate, pinned to commit 43889465` (offered as #2)
+8. `docs: measured corpus — 899 absent Republic Acts, the two split defects, first-corpus counts`
+9. `feat(gen): Ph/R/** — Philippine citation forms, `Ref.all_sound` proved`
 10. `docs: results/SCHEMA.md and checked-sample.csv — precision before the first published fault`
+
+The generated `Ph/S/*.lean` is committed, as `Africa/*/S/*.lean` is upstream: the build is the artefact, and it must be
+reproducible byte for byte from `corpus_commit` + the tools. `ph-build/` and `audit/` are working directories, not in
+the repository.

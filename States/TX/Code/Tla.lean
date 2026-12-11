@@ -1,9 +1,0 @@
-import States.TX.Code.Tla.Index
-import States.TX.Code.Tla.R0
-import States.TX.Code.Tla.R1
-import States.TX.Code.Tla.S0
-import States.TX.Code.Tla.S1
-import States.TX.Code.Tla.S2
-import States.TX.Code.Tla.S3
-import States.TX.Code.Tla.S4
-import States.TX.Code.Tla.S5

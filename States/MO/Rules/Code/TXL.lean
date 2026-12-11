@@ -1,9 +1,0 @@
-import States.MO.Rules.Code.TXL.N0
-import States.MO.Rules.Code.TXL.N1
-import States.MO.Rules.Code.TXL.N2
-import States.MO.Rules.Code.TXL.N3
-import States.MO.Rules.Code.TXL.N4
-import States.MO.Rules.Code.TXL.N5
-import States.MO.Rules.Code.TXL.N6
-import States.MO.Rules.Code.TXL.N7
-import States.MO.Rules.Code.TXL.N8

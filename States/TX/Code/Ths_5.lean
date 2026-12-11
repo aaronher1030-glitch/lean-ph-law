@@ -1,9 +1,0 @@
-import States.TX.Code.Ths_5.C0
-import States.TX.Code.Ths_5.Index
-import States.TX.Code.Ths_5.R0
-import States.TX.Code.Ths_5.R1
-import States.TX.Code.Ths_5.S0
-import States.TX.Code.Ths_5.S1
-import States.TX.Code.Ths_5.S2
-import States.TX.Code.Ths_5.S3
-import States.TX.Code.Ths_5.S4

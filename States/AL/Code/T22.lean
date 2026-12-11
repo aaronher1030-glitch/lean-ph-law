@@ -1,9 +1,0 @@
-import States.AL.Code.T22.C0
-import States.AL.Code.T22.Index
-import States.AL.Code.T22.R0
-import States.AL.Code.T22.S0
-import States.AL.Code.T22.S1
-import States.AL.Code.T22.S2
-import States.AL.Code.T22.S3
-import States.AL.Code.T22.S4
-import States.AL.Code.T22.S5

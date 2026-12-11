@@ -1,0 +1,201 @@
+{
+ "cc": "PH",
+ "name": "Philippines",
+ "namespace": "Ph",
+ "ns_flat": true,
+ "repo": "philippines-law",
+ "lang": "en",
+ "system": "mixed",
+ "system_note": "civil law in the Civil Code and the Family Code, Spanish in origin; constitutional, commercial and procedural law American in origin; the Code of Muslim Personal Laws (PD 1083) and the Indigenous Peoples' Rights Act (RA 8371) add religious and customary personal law, metadata only",
+ "date": "2026-12-10",
+ "key_rules": [
+  [
+   "^constitution/constitution$",
+   "const"
+  ],
+  [
+   "^rules-of-court/rule-0*(\\d+)$",
+   "roc-{1}"
+  ],
+  [
+   "^eo/(\\d{4})/(\\d+)$",
+   "eo-{2}-{1}"
+  ],
+  [
+   "^(act|ca|ra|bp|pd)/(\\d{4})/(\\d+)$",
+   "{1}-{3}"
+  ]
+ ],
+ "kinds": [
+  [
+   "^constitution/",
+   "constitution"
+  ],
+  [
+   "^rules-of-court/",
+   "regulation"
+  ],
+  [
+   "^(pd|eo)/",
+   "decree"
+  ],
+  [
+   "^(act|ca|ra|bp)/",
+   "statute"
+  ]
+ ],
+ "title_rx": [
+  [
+   "^rules-of-court/rule-0*(\\d+)$",
+   "Rule {1} of the Rules of Court"
+  ]
+ ],
+ "labels_csv": "data/laws.csv",
+ "cites": [
+  [
+   "\\bRepublic\\s+Act\\s*(?:No\\.?)?\\s*(\\d+)",
+   "ra-{1}"
+  ],
+  [
+   "\\bR\\.\\s?A\\.\\s*(?:No\\.?)?\\s*(\\d+)",
+   "ra-{1}"
+  ],
+  [
+   "\\bCommonwealth\\s+Act\\s*(?:No\\.?)?\\s*(\\d+)",
+   "ca-{1}"
+  ],
+  [
+   "\\bPresidential\\s+Decree\\s*(?:No\\.?)?\\s*(\\d+)",
+   "pd-{1}"
+  ],
+  [
+   "\\bP\\.\\s?D\\.\\s*(?:No\\.?)?\\s*(\\d+)",
+   "pd-{1}"
+  ],
+  [
+   "\\bExecutive\\s+Order\\s*(?:No\\.?)?\\s*(\\d+)\\s*(?:\\(\\s*|,?\\s*s\\.\\s*)(\\d{4})\\s*\\)?",
+   "eo-{1}-{2}"
+  ],
+  [
+   "\\bE\\.\\s?O\\.\\s*(?:No\\.?)?\\s*(\\d+)\\s*(?:\\(\\s*|,?\\s*s\\.\\s*)(\\d{4})\\s*\\)?",
+   "eo-{1}-{2}"
+  ],
+  [
+   "\\bExecutive\\s+Order\\s*(?:No\\.?)?\\s*(\\d+)",
+   "eo-{1}"
+  ],
+  [
+   "\\bE\\.\\s?O\\.\\s*(?:No\\.?)?\\s*(\\d+)",
+   "eo-{1}"
+  ],
+  [
+   "\\bBatas\\s+Pambansa\\s+(?:Blg\\.?|No\\.?)?\\s*(\\d+)",
+   "bp-{1}"
+  ],
+  [
+   "\\bB\\.\\s?P\\.\\s*(?:Blg\\.?|No\\.?)?\\s*(\\d+)",
+   "bp-{1}"
+  ],
+  [
+   "\\bAct\\s+(?:No\\.?)?\\s*(\\d+)",
+   "act-{1}"
+  ],
+  [
+   "\\b(?:the\\s+)?(?:1987\\s+)?Constitution\\b",
+   "const"
+  ],
+  [
+   "\\bRule\\s+(\\d+)",
+   "roc-{1}"
+  ]
+ ],
+ "titles": "norm",
+ "short_names": {
+  "civil code": "ra-386",
+  "civil code of the philippines": "ra-386",
+  "revised penal code": "act-3815",
+  "penal code": "act-3815",
+  "labor code": "pd-442",
+  "labor code of the philippines": "pd-442",
+  "family code": "eo-209-1987",
+  "family code of the philippines": "eo-209-1987",
+  "administrative code": "eo-292-1987",
+  "administrative code of 1987": "eo-292-1987",
+  "national internal revenue code": "ra-8424",
+  "tax code": "ra-8424",
+  "local government code": "ra-7160",
+  "local government code of 1991": "ra-7160",
+  "corporation code": "bp-68",
+  "revised corporation code": "ra-11232",
+  "rules of court": "roc-1",
+  "revised rules of criminal procedure": "roc-110",
+  "revised rules of civil procedure": "roc-1",
+  "code of muslim personal laws": "pd-1083",
+  "indigenous peoples' rights act": "ra-8371",
+  "indigenous peoples rights act": "ra-8371",
+  "anti-graft and corrupt practices act": "ra-3019",
+  "anti-graft and corrupt practices act of 1960": "ra-3019",
+  "ombudsman act": "ra-6770",
+  "code of conduct and ethical standards for public officials and employees": "ra-6713",
+  "government procurement reform act": "ra-9184",
+  "electronic commerce act": "ra-8792",
+  "e-commerce act": "ra-8792",
+  "anti-money laundering act": "ra-9160",
+  "anti-trafficking in persons act": "ra-9208",
+  "anti-violence against women and their children act": "ra-9262",
+  "anti-child abuse law": "ra-7610",
+  "special protection of children against abuse, exploitation and discrimination act": "ra-7610",
+  "anti-terrorism act": "ra-11479",
+  "human security act": "ra-9372",
+  "cybercrime prevention act": "ra-10175",
+  "responsible parenthood and reproductive health act": "ra-10354",
+  "reproductive health law": "ra-10354",
+  "expanded senior citizens act": "ra-9994",
+  "senior citizens act": "ra-7432",
+  "solo parents welfare act": "ra-8972",
+  "magna carta of women": "ra-9710",
+  "juvenile justice and welfare act": "ra-9344",
+  "anti-hazing act": "ra-11053",
+  "safe spaces act": "ra-11313",
+  "anti-rape law": "ra-8353",
+  "comprehensive dangerous drugs act": "ra-9165",
+  "dangerous drugs act": "ra-6425",
+  "electric power industry reform act": "ra-9136",
+  "electricity pricing and reliability": "ra-9136",
+  "clean air act": "ra-8749",
+  "clean water act": "ra-9275",
+  "solid waste management act": "ra-9003",
+  "national building code": "pd-1096",
+  "fire code": "pd-1185",
+  "sanitation code": "pd-856",
+  "national plumbing code": "ra-1378",
+  "judiciary reorganization act": "bp-129",
+  "judiciary reorganization act of 1980": "bp-129",
+  "sandiganbayan law": "pd-1606",
+  "plunder law": "ra-7080",
+  "anti-graft law": "ra-3019",
+  "witness protection act": "ra-6981",
+  "probation law": "pd-968",
+  "parole and probation administration act": "ra-10707",
+  "bureau of jail management and penology act": "ra-6975",
+  "department of the interior and local government act": "ra-6975",
+  "philippine national police reform and reorganization act": "ra-8551",
+  "government service insurance system act": "ra-8291",
+  "social security act": "ra-8282",
+  "social security law": "ra-1161",
+  "labor code of the philippines as amended": "pd-442",
+  "national labor relations act": "pd-442",
+  "agricultural land reform code": "ra-3844",
+  "comprehensive agrarian reform law": "ra-6657",
+  "carabao law": "ra-7307",
+  "magnificent seven": "ra-6657"
+ },
+ "constitution_key": "const",
+ "constitution_title": "Constitution of the Republic of the Philippines (1987)",
+ "keys_are_cites": true,
+ "dated_cites": true,
+ "grammar": 2,
+ "amendment_titles": "(?i)\\bamend(?:ing|ment)\\b",
+ "repeals": false,
+ "corpus_commit": "43889465a159e7e0f787d5cac2e655bf108eb211"
+}

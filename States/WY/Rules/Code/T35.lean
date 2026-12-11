@@ -1,9 +1,0 @@
-import States.WY.Rules.Code.T35.N0
-import States.WY.Rules.Code.T35.N1
-import States.WY.Rules.Code.T35.N2
-import States.WY.Rules.Code.T35.N3
-import States.WY.Rules.Code.T35.N4
-import States.WY.Rules.Code.T35.N5
-import States.WY.Rules.Code.T35.N6
-import States.WY.Rules.Code.T35.N7
-import States.WY.Rules.Code.T35.N8

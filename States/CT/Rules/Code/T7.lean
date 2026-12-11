@@ -1,9 +1,0 @@
-import States.CT.Rules.Code.T7.N0
-import States.CT.Rules.Code.T7.N1
-import States.CT.Rules.Code.T7.N2
-import States.CT.Rules.Code.T7.N3
-import States.CT.Rules.Code.T7.N4
-import States.CT.Rules.Code.T7.N5
-import States.CT.Rules.Code.T7.N6
-import States.CT.Rules.Code.T7.N7
-import States.CT.Rules.Code.T7.N8

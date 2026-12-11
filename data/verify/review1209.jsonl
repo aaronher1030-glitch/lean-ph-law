@@ -1,8 +1,0 @@
-{"id": "64e404e6c2bf", "op": "withdraw", "why": "40 CFR 147.52(c): the parentheses balance; the count misread a quotation inside a quotation"}
-{"id": "cca006128f34", "op": "withdraw", "why": "46 CFR 355.4(b): the parentheses balance; the count misread a quotation inside a quotation"}
-{"id": "aeb611cc959a", "op": "withdraw", "why": "46 CFR 356.5(g): the parentheses balance; the count misread a quotation inside a quotation"}
-{"id": "d0fcb3389d64", "op": "withdraw", "why": "20 CFR 422.122(b): the parentheses balance; the count misread a quotation inside a quotation"}
-{"id": "4ad4cd9baed4", "op": "withdraw", "why": "21 CFR 355.50(b): the parentheses balance; the count misread a quotation inside a quotation"}
-{"id": "106f36c4c0cc", "op": "record", "kind": "punctuation", "quote": "(hereinafter, “the Service).”", "note": "The closing quotation mark is placed after the closing parenthesis: “the Service).” for “the Service”)."}
-{"id": "e3c3306c41cb", "op": "record", "kind": "punctuation", "quote": "“good source of calcium per [insert reference amount (e.g., per 8 ounces)]),", "note": "The quotation “good source of calcium per [insert reference amount (e.g., per 8 ounces)] is never closed."}
-{"id": "e017a128e307", "op": "record", "kind": "refToInactive", "quote": "§ 648.60(d)(1)", "note": "Cites 50 CFR 648.60(d)(1); paragraphs (a) through (f) of § 648.60 are printed as reserved."}

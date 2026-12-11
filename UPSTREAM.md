@@ -3,16 +3,18 @@
 ## What this repository is
 
 A fork of **[lexifina/lean-us-law](https://github.com/lexifina/lean-us-law)** — "US federal and state law in force, in
-Lean 4" — renamed `lean-ph-law`, intended to become the same thing for the **Philippines**. The US layers are still in
-the tree and are kept on purpose: they are the worked example, and the diff between them and the Philippine layer is
-the only honest measure of what a port costs.
+Lean 4" — renamed `lean-ph-law`, to become the same thing for the **Philippines**. The US layers were the worked
+example while the plan was written, and the diff between them and the Philippine layer was the measure of what a port
+costs. They are no longer in the tree: branch `structure` removes `UsLaw/`, `Logic/`, `Godel/`, `data/`, `results/` and
+`visualisations/`, and adds the Philippine layer on the shared kernel. The US tree is still readable in this fork's
+history (it is `main`), in `lexifina/lean-us-law`, and in `docs/ANALYSIS.md`.
 
 - Fork created: 10 December 2026, from `lexifina/lean-us-law@07d1dc15` ("Logical errors in Lean"), `main`.
 - It is a true GitHub fork, so it appears in the upstream fork list and shares the upstream object graph.
 - Two remotes are configured:
   - `origin` → `https://github.com/aaronher1030-glitch/lean-ph-law.git`
   - `upstream` → `https://github.com/lexifina/lean-us-law.git`
-- To take upstream changes: `git fetch upstream && git rebase upstream/main` (or merge, per branch policy).
+- To read upstream changes: `git fetch upstream`. Do not rebase the Philippine branch onto it: the trees no longer share a layout. Take a generator fix by hand, with the diff in view.
 
 The base for the Philippine layer is **not** `UsLaw/Kernel`. It is the kernel Lexifina extracted for shared use in
 **[lexifina/lean-africa-law](https://github.com/lexifina/lean-africa-law)** at `b12ef0d73c93` (10 December 2026):

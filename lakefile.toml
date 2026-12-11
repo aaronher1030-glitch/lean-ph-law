@@ -1,22 +1,11 @@
-name = "UsLaw"
-defaultTargets = ["UsLaw"]
+name = "PhLaw"
+defaultTargets = ["LawKernel", "Ph", "LawLogic"]
 
 [[lean_lib]]
-name = "UsLaw"
+name = "LawKernel"
 
 [[lean_lib]]
-name = "States"
+name = "Ph"
 
 [[lean_lib]]
-name = "Godel"
-
-[[lean_lib]]
-name = "Logic"
-
-[[lean_exe]]
-name = "weights"
-root = "Godel.tools.Weights"
-
-[[lean_exe]]
-name = "routes"
-root = "Godel.tools.RoutesDump"
+name = "LawLogic"

@@ -1,9 +1,0 @@
-import UsLaw.Rules.Usc.T2.N0
-import UsLaw.Rules.Usc.T2.N1
-import UsLaw.Rules.Usc.T2.N2
-import UsLaw.Rules.Usc.T2.N3
-import UsLaw.Rules.Usc.T2.N4
-import UsLaw.Rules.Usc.T2.N5
-import UsLaw.Rules.Usc.T2.N6
-import UsLaw.Rules.Usc.T2.N7
-import UsLaw.Rules.Usc.T2.N8

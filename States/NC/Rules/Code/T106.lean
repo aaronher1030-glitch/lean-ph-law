@@ -1,9 +1,0 @@
-import States.NC.Rules.Code.T106.N0
-import States.NC.Rules.Code.T106.N1
-import States.NC.Rules.Code.T106.N2
-import States.NC.Rules.Code.T106.N3
-import States.NC.Rules.Code.T106.N4
-import States.NC.Rules.Code.T106.N5
-import States.NC.Rules.Code.T106.N6
-import States.NC.Rules.Code.T106.N7
-import States.NC.Rules.Code.T106.N8

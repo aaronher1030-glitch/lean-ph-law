@@ -1,9 +1,0 @@
-import States.MT.Rules.Code.T20.N0
-import States.MT.Rules.Code.T20.N1
-import States.MT.Rules.Code.T20.N2
-import States.MT.Rules.Code.T20.N3
-import States.MT.Rules.Code.T20.N4
-import States.MT.Rules.Code.T20.N5
-import States.MT.Rules.Code.T20.N6
-import States.MT.Rules.Code.T20.N7
-import States.MT.Rules.Code.T20.N8
