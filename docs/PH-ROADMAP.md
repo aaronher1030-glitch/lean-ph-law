@@ -30,8 +30,8 @@ not a pull request, per `global-law/CONTRIBUTING.md`.
 ## 1. The corpus, measured on 2026-12-10
 
 `lexifina/philippines-law` at `43889465`: **19,191 laws** in `data/laws.csv`, **18,814 law folders**, **161,187**
-provision files at HEAD (161,298 versions, 8 deleted). English throughout, except the Spanish text of a few Acts of
-1900 to 1906.
+provision files at HEAD, with 8 deleted and 114 earlier texts in history. English throughout, except the Spanish text
+of a few Acts of 1900 to 1906.
 
 | First corpus | Folder | Files | Rows parsed |
 |---|---|---:|---:|
